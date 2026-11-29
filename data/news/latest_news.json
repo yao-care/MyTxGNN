@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T02:48:27.252654",
+  "fetched": "2026-11-29T11:29:47.014570",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 12,
+  "total_items": 13,
   "items": [
     {
       "title": "The Difference Between Originators And Generics Or Biosimilars",
@@ -112,24 +112,34 @@
       ]
     },
     {
-      "title": "Nepali man climbs KLIA window frame, sent to hospital for psychiatric care",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/29/nepali-man-climbs-klia-window-frame-sent-to-hospital-for-psychiatric-care/245188",
+      "title": "‘Not healthy’: DAP’s Alice Lau says 29 uncontested seats in Sarawak polls deprive 630,000 voters of choice",
+      "url": "https://www.malaymail.com/news/malaysia/2026/11/29/not-healthy-daps-alice-lau-says-29-uncontested-seats-in-sarawak-polls-deprive-630000-voters-of-choice/245254",
       "source": "Malay Mail",
-      "published": "2026-11-29T01:47:00",
-      "summary": "SEPANG, Nov 29 — A 50-year-old Nepali man was taken to Kajang Hospital for psychiatric care after he climbed a window fr...",
+      "published": "2026-11-29T09:26:00",
+      "summary": "SIBU, Nov 29 — The 29 uncontested seats in the 13th Sarawak state election have deprived approximately 630,000 voters of...",
       "keywords_matched": [
-        "hospital",
-        "hospital"
+        "health"
       ]
     },
     {
-      "title": "Kota Bharu by train, for free: Eager travellers snap up ECRL trial seats at Yakin Madani in Negeri Sembilan",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/28/kota-bharu-by-train-for-free-eager-travellers-snap-up-ecrl-trial-seats-at-yakin-madani-in-negeri-sembilan/245164",
+      "title": "‘My enemies are those who betray the country’: PM slams use of military assets for drug smuggling",
+      "url": "https://www.malaymail.com/news/malaysia/2026/11/29/my-enemies-are-those-who-betray-the-country-pm-slams-use-of-military-assets-for-drug-smuggling/245242",
       "source": "Malay Mail",
-      "published": "2026-11-28T11:05:00",
-      "summary": "SEREMBAN, Nov 28 — Visitors to the Yakin Madani Negeri Sembilan edition are snapping up free seats to experience the Eas...",
+      "published": "2026-11-29T07:47:00",
+      "summary": "GEORGE TOWN, Nov 29 — Using military assets to smuggle drugs is an unacceptable act of betrayal, Prime Minister Datuk Se...",
       "keywords_matched": [
-        "trial"
+        "drug"
+      ]
+    },
+    {
+      "title": "Muslim women were giving birth at home to protect their ‘aurat’ — MOH is trying to change that",
+      "url": "https://www.malaymail.com/news/malaysia/2026/11/29/muslim-women-were-giving-birth-at-home-to-protect-their-aurat-moh-is-trying-to-change-that/245234",
+      "source": "Malay Mail",
+      "published": "2026-11-29T06:29:00",
+      "summary": "KOTA BHARU, Nov 29 — The Ministry of Health (MOH) has introduced guidelines on protecting patients’ aurat (parts of the...",
+      "keywords_matched": [
+        "health",
+        "patient"
       ]
     }
   ]
