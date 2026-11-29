@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-28T21:31:33.636192",
+  "fetched": "2026-11-29T02:48:27.252654",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -112,6 +112,17 @@
       ]
     },
     {
+      "title": "Nepali man climbs KLIA window frame, sent to hospital for psychiatric care",
+      "url": "https://www.malaymail.com/news/malaysia/2026/11/29/nepali-man-climbs-klia-window-frame-sent-to-hospital-for-psychiatric-care/245188",
+      "source": "Malay Mail",
+      "published": "2026-11-29T01:47:00",
+      "summary": "SEPANG, Nov 29 — A 50-year-old Nepali man was taken to Kajang Hospital for psychiatric care after he climbed a window fr...",
+      "keywords_matched": [
+        "hospital",
+        "hospital"
+      ]
+    },
+    {
       "title": "Kota Bharu by train, for free: Eager travellers snap up ECRL trial seats at Yakin Madani in Negeri Sembilan",
       "url": "https://www.malaymail.com/news/malaysia/2026/11/28/kota-bharu-by-train-for-free-eager-travellers-snap-up-ecrl-trial-seats-at-yakin-madani-in-negeri-sembilan/245164",
       "source": "Malay Mail",
@@ -119,16 +130,6 @@
       "summary": "SEREMBAN, Nov 28 — Visitors to the Yakin Madani Negeri Sembilan edition are snapping up free seats to experience the Eas...",
       "keywords_matched": [
         "trial"
-      ]
-    },
-    {
-      "title": "Drug smuggling cases do not define Malaysia’s security, home minister says after comparisons with Colombia",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/28/drug-smuggling-cases-do-not-define-malaysias-security-home-minister-says-after-comparisons-with-colombia/245141",
-      "source": "Malay Mail",
-      "published": "2026-11-28T09:33:00",
-      "summary": "BALING, Nov 28 — Malaysia should not be compared to Colombia, Home Minister Datuk Seri Saifuddin Nasution Ismail said to...",
-      "keywords_matched": [
-        "drug"
       ]
     }
   ]
