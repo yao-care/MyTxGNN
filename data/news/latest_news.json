@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T01:47:52.228699",
+  "fetched": "2026-11-30T11:03:12.773103",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,48 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 12,
+  "total_items": 14,
   "items": [
+    {
+      "title": "Senator Wants Food Amendment Bill Pulled From Dewan Negara Tabling",
+      "url": "https://codeblue.galencentre.org/2026/11/senator-wants-food-amendment-bill-pulled-from-dewan-negara-tabling/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-11-30T06:00:00",
+      "summary": "Senator Lingeshwaran urges the government to withdraw the Food (Amendment) Bill 2026 from tabling in Dewan Negara, citing objections from health inspector associations against proposing to name food technologists as authorised enforcement officers. The post Senator Wants Food Amendment Bill Pulled From Dewan Negara Tabling appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health"
+      ]
+    },
+    {
+      "title": "Drug Reform Group Wants Registration Of Criminals Bill Referred To Select Committee",
+      "url": "https://codeblue.galencentre.org/2026/11/drug-reform-group-wants-registration-of-criminals-bill-referred-to-select-committee/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-11-30T04:00:00",
+      "summary": "Drug Policy Program Malaysia wants the Registration of Criminals and Undesirable Persons (Amendment) Bill referred to a parliament special select committee, due to several problematic clauses that perpetuate lifelong punishment on people who use drugs. The post Drug Reform Group Wants Registration Of Criminals Bill Referred To Select Committee appeared first on CodeBlue .",
+      "keywords_matched": [
+        "drug"
+      ]
+    },
+    {
+      "title": "Review Travel Safety For Health Care Workers — MMA",
+      "url": "https://codeblue.galencentre.org/2026/11/review-travel-safety-for-health-care-workers-mma/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-11-30T02:11:38",
+      "summary": "Those who dedicate their lives to caring for the nation deserve the assurance that the nation will care for their families should they lose their lives in the line of service. The post Review Travel Safety For Health Care Workers — MMA appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health"
+      ]
+    },
+    {
+      "title": "BNM Suggests Seven-Year Claims Contestability Period For All New And Existing Medical Insurance Policies",
+      "url": "https://codeblue.galencentre.org/2026/11/bnm-suggests-seven-year-claims-contestability-period-for-all-new-and-existing-medical-insurance-policies/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-11-30T02:00:00",
+      "summary": "BNM moots a 7-year claims contestability period for all new and existing medical insurance policies/takaful certs, after which ITOs can't probe claims for non-disclosure (\"no-look-back\"). This is longer than the current but unwritten 2-year contestability. The post BNM Suggests Seven-Year Claims Contestability Period For All New And Existing Medical Insurance Policies appeared first on CodeBlue .",
+      "keywords_matched": [
+        "medical"
+      ]
+    },
     {
       "title": "The Difference Between Originators And Generics Or Biosimilars",
       "url": "https://codeblue.galencentre.org/2026/11/the-difference-between-originators-and-generics-or-biosimilars/",
@@ -73,62 +113,45 @@
       ]
     },
     {
-      "title": "Strengthening The Chain Of Survival: Why Every Malaysian Should Be Ready To Save A Life — Dr Noor Hasliza Che Seman, et al",
-      "url": "https://codeblue.galencentre.org/2026/11/strengthening-the-chain-of-survival-why-every-malaysian-should-be-ready-to-save-a-life/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-11-25T03:30:00",
-      "summary": "Every Malaysian should be encouraged to learn CPR, understand the importance of AEDs, and recognise the steps to take during a cardiac emergency. The post Strengthening The Chain Of Survival: Why Every Malaysian Should Be Ready To Save A Life — Dr Noor Hasliza Che Seman, et al appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "LIAM Denies Agents’ Claims Medical Insurance Products To Be Withdrawn January 2027",
-      "url": "https://codeblue.galencentre.org/2026/11/liam-denies-agents-claims-medical-insurance-products-to-be-withdrawn-january-2027/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-11-25T02:00:00",
-      "summary": "LIAM says MediAsas won’t be the only option, denying insurance agents’ claim that ITOs will withdraw existing medical insurance/takaful products on Jan 1, 2027. At least one insurer, GE, will stop accepting new applications for individual medical products. The post LIAM Denies Agents’ Claims Medical Insurance Products To Be Withdrawn January 2027 appeared first on CodeBlue .",
+      "title": "Health Ministry to decide on Sarawak flying doctor service after final safety audit on Dec 7",
+      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/health-ministry-to-decide-on-sarawak-flying-doctor-service-after-final-safety-audit-on-dec-7/245378",
+      "source": "Malay Mail",
+      "published": "2026-11-30T08:43:00",
+      "summary": "BELAGA, Nov 30 — The Health Ministry will decide on the operations of the Flying Doctor Service (FDS), which was tempora...",
       "keywords_matched": [
-        "medical"
+        "health",
+        "doctor"
       ]
     },
     {
-      "title": "MediAsas: Affordable Assurance Means Little Without Affordable Health Care",
-      "url": "https://codeblue.galencentre.org/2026/11/mediasas-affordable-assurance-means-little-without-affordable-health-care/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-11-24T07:25:00",
-      "summary": "We cannot build affordable medical assurance on top of an unaffordable health care system. There is no evidence that MediAsas will halt future premium increase. The government must confront the more difficult issue of making health care itself affordable. The post MediAsas: Affordable Assurance Means Little Without Affordable Health Care appeared first on CodeBlue .",
+      "title": "Court hears RM8m transfer at centre of Fashion Valet CBT case did not follow agreed procedure",
+      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/court-hears-rm8m-transfer-at-centre-of-fashion-valet-cbt-case-did-not-follow-agreed-procedure/245376",
+      "source": "Malay Mail",
+      "published": "2026-11-30T08:42:00",
+      "summary": "KUALA LUMPUR, Nov 30 — An RM8 million transfer at the centre of the Fashion Valet criminal breach of trust (CBT) trial w...",
+      "keywords_matched": [
+        "trial"
+      ]
+    },
+    {
+      "title": "Health Ministry opens 750 voluntary medical officer posts in Sabah, Sarawak to tackle staff shortages",
+      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/health-ministry-opens-750-voluntary-medical-officer-posts-in-sabah-sarawak-to-tackle-staff-shortages/245372",
+      "source": "Malay Mail",
+      "published": "2026-11-30T08:33:00",
+      "summary": "BELAGA, Nov 30 — The Ministry of Health (MOH) is offering 750 medical officer vacancies for placement in Sabah and Saraw...",
       "keywords_matched": [
         "health",
         "medical"
       ]
     },
     {
-      "title": "MMA Calls For Fair On-Call Pay For Pre-Gazettement Doctors — MMA",
-      "url": "https://codeblue.galencentre.org/2026/11/mma-calls-for-fair-on-call-pay-for-pre-gazettement-doctors/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-11-24T06:40:50",
-      "summary": "Doctors deciding whether to build their careers in public service should be able to count on proper supervision and fair pay for the work they are already doing. The post MMA Calls For Fair On-Call Pay For Pre-Gazettement Doctors — MMA appeared first on CodeBlue .",
-      "keywords_matched": [
-        "doctor"
-      ]
-    },
-    {
-      "title": "AI risks, 2027 Year One classroom capacity and rogue medicines on Dewan Negara agenda",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/ai-risks-2027-year-one-classroom-capacity-and-rogue-medicines-on-dewan-negara-agenda/245274",
+      "title": "Six arrested as KL police dismantle party drug ring in Cheras, Brickfields and Teluk Panglima Garang",
+      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/six-arrested-as-kl-police-dismantle-party-drug-ring-in-cheras-brickfields-and-teluk-panglima-garang/245363",
       "source": "Malay Mail",
-      "published": "2026-11-30T01:05:00",
-      "summary": "KUALA LUMPUR, Nov 30 — The risk of a global investment slowdown in artificial intelligence (AI) and preparations for the...",
+      "published": "2026-11-30T07:48:00",
+      "summary": "KUALA LUMPUR, Nov 30 — Police have dismantled two syndicate networks operating across the Klang Valley, arresting six su...",
       "keywords_matched": [
-        "medicine"
-      ]
-    },
-    {
-      "title": "‘Not healthy’: DAP’s Alice Lau says 29 uncontested seats in Sarawak polls deprive 630,000 voters of choice",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/29/not-healthy-daps-alice-lau-says-29-uncontested-seats-in-sarawak-polls-deprive-630000-voters-of-choice/245254",
-      "source": "Malay Mail",
-      "published": "2026-11-29T09:26:00",
-      "summary": "SIBU, Nov 29 — The 29 uncontested seats in the 13th Sarawak state election have deprived approximately 630,000 voters of...",
-      "keywords_matched": [
-        "health"
+        "drug"
       ]
     }
   ]
