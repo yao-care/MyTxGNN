@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T19:55:33.467839",
+  "fetched": "2026-11-30T01:47:52.228699",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 13,
+  "total_items": 12,
   "items": [
     {
       "title": "The Difference Between Originators And Generics Or Biosimilars",
@@ -112,6 +112,16 @@
       ]
     },
     {
+      "title": "AI risks, 2027 Year One classroom capacity and rogue medicines on Dewan Negara agenda",
+      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/ai-risks-2027-year-one-classroom-capacity-and-rogue-medicines-on-dewan-negara-agenda/245274",
+      "source": "Malay Mail",
+      "published": "2026-11-30T01:05:00",
+      "summary": "KUALA LUMPUR, Nov 30 — The risk of a global investment slowdown in artificial intelligence (AI) and preparations for the...",
+      "keywords_matched": [
+        "medicine"
+      ]
+    },
+    {
       "title": "‘Not healthy’: DAP’s Alice Lau says 29 uncontested seats in Sarawak polls deprive 630,000 voters of choice",
       "url": "https://www.malaymail.com/news/malaysia/2026/11/29/not-healthy-daps-alice-lau-says-29-uncontested-seats-in-sarawak-polls-deprive-630000-voters-of-choice/245254",
       "source": "Malay Mail",
@@ -119,27 +129,6 @@
       "summary": "SIBU, Nov 29 — The 29 uncontested seats in the 13th Sarawak state election have deprived approximately 630,000 voters of...",
       "keywords_matched": [
         "health"
-      ]
-    },
-    {
-      "title": "‘My enemies are those who betray the country’: PM slams use of military assets for drug smuggling",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/29/my-enemies-are-those-who-betray-the-country-pm-slams-use-of-military-assets-for-drug-smuggling/245242",
-      "source": "Malay Mail",
-      "published": "2026-11-29T07:47:00",
-      "summary": "GEORGE TOWN, Nov 29 — Using military assets to smuggle drugs is an unacceptable act of betrayal, Prime Minister Datuk Se...",
-      "keywords_matched": [
-        "drug"
-      ]
-    },
-    {
-      "title": "Muslim women were giving birth at home to protect their ‘aurat’ — MOH is trying to change that",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/29/muslim-women-were-giving-birth-at-home-to-protect-their-aurat-moh-is-trying-to-change-that/245234",
-      "source": "Malay Mail",
-      "published": "2026-11-29T06:29:00",
-      "summary": "KOTA BHARU, Nov 29 — The Ministry of Health (MOH) has introduced guidelines on protecting patients’ aurat (parts of the...",
-      "keywords_matched": [
-        "health",
-        "patient"
       ]
     }
   ]
