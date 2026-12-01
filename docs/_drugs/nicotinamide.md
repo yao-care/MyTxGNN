@@ -11,7 +11,7 @@ brands: []
 permalink: /drugs/nicotinamide/
 nav_exclude: true
 search_exclude: true
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -23,11 +23,11 @@ evidence_level: N/A
 
 | Atribut | Nilai |
 |-----------|-------|
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 283 daripada 297) |
-| Bilangan Pendaftaran | 297 (sah: 283) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 282 daripada 297) |
+| Bilangan Pendaftaran | 297 (sah: 282) |
 | **Nama Ubat** | Nicotinamide |
 | **ID DrugBank** | [DB02701](https://go.drugbank.com/drugs/DB02701) |
 | **Ramalan DL (≥0.7)** | 35 |
-| **Status NPRA** | Dipasarkan (pendaftaran sah: 283 daripada 297) |
+| **Status NPRA** | Dipasarkan (pendaftaran sah: 282 daripada 297) |
 
 ---

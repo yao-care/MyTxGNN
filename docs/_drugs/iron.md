@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Iron"
 predicted_indications: ["vitamin B12- and folate-independent constitutional megaloblastic anemia", "non-syndromic esophageal malformation", "biotin metabolic disease", "vitamin deficiency disorder", "esophageal disease"]
-last_modified_at: 2026-11-24
-description: "Iron: indikasi baharu diramal Vitamin B12- and folate-independent constitutional megaloblastic anemia (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 79 (sah: 78)"
+last_modified_at: 2026-12-02
+description: "Iron: indikasi baharu diramal Vitamin B12- and folate-independent constitutional megaloblastic anemia (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 79 (sah: 77)"
 ---
 
 # Iron
@@ -51,8 +51,8 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **anemia megaloblastik konstitu
 | Indikasi Baharu yang Diramalkan | Vitamin B12- and folate-independent constitutional megaloblastic anemia |
 | Skor Ramalan TxGNN | 0.9989 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 78 daripada 79) |
-| Bilangan Pendaftaran | 79 (sah: 78) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 77 daripada 79) |
+| Bilangan Pendaftaran | 79 (sah: 77) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

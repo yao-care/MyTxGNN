@@ -6,8 +6,8 @@
    "L1": 11,
    "L2": 28
   },
-  "with_current": 39,
-  "none_current": 0,
+  "with_current": 38,
+  "none_current": 1,
   "without_data": 0,
   "with_reviews": 38,
   "rows": [
@@ -303,7 +303,7 @@
     "l": "L2",
     "i": "Agorafobia",
     "lt": 1,
-    "lv": 1,
+    "lv": 0,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
     "x": 0
@@ -441,7 +441,12 @@
     "x": 0
    }
   ],
-  "none_current_list": [],
+  "none_current_list": [
+   {
+    "t": "Moclobemide",
+    "u": "/drugs/moclobemide/"
+   }
+  ],
   "cross": {
    "median_share": 5.5,
    "unique_drugs": 0
@@ -1017,7 +1022,7 @@
     "l": "L5",
     "i": "Malformasi esofagus tidak sindromik",
     "lt": 1245,
-    "lv": 1199,
+    "lv": 1196,
     "r": 2,
     "rs": "Dipadam: \"Butiran setiap pendaftaran (nombor kebenaran, nama produk, bentuk dos) tidak disenaraikan dalam…",
     "x": 0
@@ -1028,7 +1033,7 @@
     "l": "L5",
     "i": "Displasia akromesomelik jenis Campailla Martinelli",
     "lt": 924,
-    "lv": 902,
+    "lv": 901,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
     "x": 0
@@ -1039,7 +1044,7 @@
     "l": "L5",
     "i": "biotin metabolic disease",
     "lt": 530,
-    "lv": 519,
+    "lv": 518,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
@@ -1050,7 +1055,7 @@
     "l": "L5",
     "i": "biotin metabolic disease",
     "lt": 486,
-    "lv": 470,
+    "lv": 468,
     "r": 2,
     "rs": "Bilangan pendaftaran: “Jumlah pendaftaran ialah 428, termasuk 415 produk kombinasi” → “Kebanyakan pendaftaran…",
     "x": 0
@@ -1061,7 +1066,7 @@
     "l": "L5",
     "i": "Dispepsia",
     "lt": 372,
-    "lv": 363,
+    "lv": 362,
     "r": 1,
     "rs": "Dipadam: \"Menurut data tempatan, status pasaran biotin ialah dipasarkan, dengan 338 lesen sah dan tiada lesen…",
     "x": 0
@@ -1083,7 +1088,7 @@
     "l": "L5",
     "i": "inborn disorder of bilirubin metabolism",
     "lt": 251,
-    "lv": 230,
+    "lv": 229,
     "r": 2,
     "rs": "Bilangan pendaftaran: “Vitamin E didaftarkan dalam 245 produk (semuanya sah).” → “Vitamin E didaftarkan dalam…",
     "x": 0
@@ -1193,7 +1198,7 @@
     "l": "L5",
     "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
     "lt": 79,
-    "lv": 78,
+    "lv": 77,
     "r": 2,
     "rs": "Bilangan pendaftaran: “Sebanyak 80 lesen direkodkan, kesemuanya sah (30 produk bahan tunggal ” → “Lesen yang…",
     "x": 0
@@ -1331,17 +1336,6 @@
     "x": 0
    },
    {
-    "t": "Glycine",
-    "u": "/drugs/glycine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 50,
-    "lv": 46,
-    "r": 1,
-    "rs": "Dipadam: \"Data yang dihimpun menunjukkan 209 pendaftaran sah, dan senarai ini lengkap\"",
-    "x": 0
-   },
-   {
     "t": "Irbesartan",
     "u": "/drugs/irbesartan/",
     "l": "L5",
@@ -1350,17 +1344,6 @@
     "lv": 46,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": 0
-   },
-   {
-    "t": "Magnesium Hydroxide",
-    "u": "/drugs/magnesium-hydroxide/",
-    "l": "L5",
-    "i": "stomach disease",
-    "lt": 46,
-    "lv": 46,
-    "r": 1,
-    "rs": "Bilangan pendaftaran: “Daripada 41 pendaftaran NPRA, hanya 1 ialah produk bahan tunggal.” → “Kebanyakan…",
     "x": 0
    },
    {
@@ -1386,14 +1369,25 @@
     "x": 0
    },
    {
-    "t": "Triamcinolone",
-    "u": "/drugs/triamcinolone/",
+    "t": "Glycine",
+    "u": "/drugs/glycine/",
     "l": "L5",
-    "i": "alopecia mucinosa",
-    "lt": 47,
+    "i": "nasal cavity disease",
+    "lt": 50,
     "lv": 45,
     "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "rs": "Dipadam: \"Data yang dihimpun menunjukkan 209 pendaftaran sah, dan senarai ini lengkap\"",
+    "x": 0
+   },
+   {
+    "t": "Magnesium Hydroxide",
+    "u": "/drugs/magnesium-hydroxide/",
+    "l": "L5",
+    "i": "stomach disease",
+    "lt": 46,
+    "lv": 45,
+    "r": 1,
+    "rs": "Bilangan pendaftaran: “Daripada 41 pendaftaran NPRA, hanya 1 ialah produk bahan tunggal.” → “Kebanyakan…",
     "x": 0
    },
    {
@@ -1435,6 +1429,17 @@
     "l": "L5",
     "i": "beta-ketothiolase deficiency",
     "lt": 46,
+    "lv": 43,
+    "r": 1,
+    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "x": 0
+   },
+   {
+    "t": "Triamcinolone",
+    "u": "/drugs/triamcinolone/",
+    "l": "L5",
+    "i": "alopecia mucinosa",
+    "lt": 47,
     "lv": 43,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
@@ -1661,17 +1666,6 @@
     "x": 0
    },
    {
-    "t": "Pantoprazole",
-    "u": "/drugs/pantoprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 31,
-    "lv": 31,
-    "r": 1,
-    "rs": "Dipadam: \"Ubat ini tidak berdaftar di Malaysia dan\"",
-    "x": 0
-   },
-   {
     "t": "Apixaban",
     "u": "/drugs/apixaban/",
     "l": "L5",
@@ -1735,6 +1729,17 @@
     "lv": 29,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "x": 0
+   },
+   {
+    "t": "Pantoprazole",
+    "u": "/drugs/pantoprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 31,
+    "lv": 29,
+    "r": 1,
+    "rs": "Dipadam: \"Ubat ini tidak berdaftar di Malaysia dan\"",
     "x": 0
    },
    {
@@ -1864,7 +1869,7 @@
     "l": "L5",
     "i": "Sindrom hiperkelikatan poliklonal",
     "lt": 29,
-    "lv": 26,
+    "lv": 25,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
@@ -2453,17 +2458,6 @@
     "x": 0
    },
    {
-    "t": "Carvedilol",
-    "u": "/drugs/carvedilol/",
-    "l": "L5",
-    "i": "Penyakit buah pinggang hipertensi malignan",
-    "lt": 14,
-    "lv": 14,
-    "r": 2,
-    "rs": "„Menurut data tempatan, status pasaran ialah dipasarkan, dengan 14 lesen sah dan tiada lese…“ → Bilangan dan…",
-    "x": 0
-   },
-   {
     "t": "Dutasteride",
     "u": "/drugs/dutasteride/",
     "l": "L5",
@@ -2604,6 +2598,17 @@
     "lv": 13,
     "r": 2,
     "rs": "„Jumlah pendaftaran ialah 12, semuanya sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran…",
+    "x": 0
+   },
+   {
+    "t": "Carvedilol",
+    "u": "/drugs/carvedilol/",
+    "l": "L5",
+    "i": "Penyakit buah pinggang hipertensi malignan",
+    "lt": 14,
+    "lv": 12,
+    "r": 2,
+    "rs": "„Menurut data tempatan, status pasaran ialah dipasarkan, dengan 14 lesen sah dan tiada lese…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -2761,17 +2766,6 @@
     "x": 0
    },
    {
-    "t": "Trastuzumab",
-    "u": "/drugs/trastuzumab/",
-    "l": "L5",
-    "i": "malignant cutaneous granular cell skin tumor",
-    "lt": 11,
-    "lv": 11,
-    "r": 2,
-    "rs": "Bilangan pendaftaran: “(data menunjukkan 0 pendaftaran)” → “(data menunjukkan pendaftaran yang sah; bilangan…",
-    "x": 0
-   },
-   {
     "t": "Adalimumab",
     "u": "/drugs/adalimumab/",
     "l": "L5",
@@ -2846,6 +2840,17 @@
     "lv": 10,
     "r": 2,
     "rs": "Dipadam: \"(memandangkan produk tidak berdaftar di Malaysia, rujuk sumber sisipan pakej lain)\"",
+    "x": 0
+   },
+   {
+    "t": "Trastuzumab",
+    "u": "/drugs/trastuzumab/",
+    "l": "L5",
+    "i": "malignant cutaneous granular cell skin tumor",
+    "lt": 11,
+    "lv": 10,
+    "r": 2,
+    "rs": "Bilangan pendaftaran: “(data menunjukkan 0 pendaftaran)” → “(data menunjukkan pendaftaran yang sah; bilangan…",
     "x": 0
    },
    {

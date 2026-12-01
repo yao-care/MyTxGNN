@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Glycine"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 description: "Glycine: indikasi baharu diramal Penyakit rongga hidung (tahap bukti L5). Indikasi asal: Rinitis alergi, rinitis vasomotor, faringitis, selesema biasa…"
 ---
 
@@ -50,9 +50,9 @@ Glycine ialah asid amino yang dikaitkan dengan keadaan seperti rinitis alergi, r
 | Indikasi Baharu yang Diramalkan | Penyakit rongga hidung |
 | Skor Ramalan TxGNN | 0.9985 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 46 daripada 50) |
-| Bilangan Pendaftaran | 50 (sah: 46) |
-| Bilangan Kelulusan | 50 (sah: 46) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 45 daripada 50) |
+| Bilangan Pendaftaran | 50 (sah: 45) |
+| Bilangan Kelulusan | 50 (sah: 45) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---
@@ -98,7 +98,7 @@ Teks indikasi yang diluluskan dan bentuk dos tidak tersedia untuk rekod-rekod in
 
 | No. Pendaftaran | Nama Produk (NPRA, bahasa asal) | Jenis | Pemegang Pendaftaran | Status |
 |------|------|------|------|------|
-| MAL21116043N | DZR PHARMA L-GLYCINE 250MG CAPSULE | Bahan tunggal | DZR PHARMA MANUFACTURE SDN. BHD. | Sah |
+| MAL21116043N | DZR PHARMA L-GLYCINE 250MG CAPSULE | Bahan tunggal | DZR PHARMA MANUFACTURE SDN. BHD. | Tamat tempoh (tiada dalam daftar semasa NPRA) |
 
 Jadual di atas menyenaraikan 1 daripada 50 pendaftaran NPRA bagi ubat ini.
 

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "BIOTIN"
 predicted_indications: ["dyspepsia", "gastroparesis (disease)"]
-last_modified_at: 2026-11-24
-description: "Biotin: indikasi baharu diramal Dispepsia (dyspepsia) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 372 (sah: 363)"
+last_modified_at: 2026-12-02
+description: "Biotin: indikasi baharu diramal Dispepsia (dyspepsia) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 372 (sah: 362)"
 ---
 
 # Biotin
@@ -50,8 +50,8 @@ Biotin ialah vitamin larut air yang berfungsi sebagai kofaktor kepada enzim karb
 | Indikasi Baharu yang Diramalkan | Dispepsia (dyspepsia) |
 | Skor Ramalan TxGNN | 0.9943 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 363 daripada 372) |
-| Bilangan Pendaftaran | 372 (sah: 363) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 362 daripada 372) |
+| Bilangan Pendaftaran | 372 (sah: 362) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

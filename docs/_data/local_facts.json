@@ -13,12 +13,12 @@
  "licence_snapshot": "my_licenses.json.gz",
  "licence": {
   "drugs_with_data": 639,
-  "drugs_with_current": 636,
-  "drugs_none_current": 3,
+  "drugs_with_current": 635,
+  "drugs_none_current": 4,
   "drugs_without_data": 0,
   "drugs_partial": 0,
   "items_total": 12923,
-  "items_current": 12510
+  "items_current": 12488
  },
  "reviews": {
   "records": 902,
@@ -39,7 +39,7 @@
    "u": "/drugs/ascorbic-acid/",
    "l": "L5",
    "lt": 1245,
-   "lv": 1199,
+   "lv": 1196,
    "r": 2,
    "i": "Malformasi esofagus tidak sindromik"
   },
@@ -48,7 +48,7 @@
    "u": "/drugs/cholecalciferol/",
    "l": "L5",
    "lt": 924,
-   "lv": 902,
+   "lv": 901,
    "r": 1,
    "i": "Displasia akromesomelik jenis Campailla Martinelli"
   },
@@ -57,7 +57,7 @@
    "u": "/drugs/folic-acid/",
    "l": "L5",
    "lt": 530,
-   "lv": 519,
+   "lv": 518,
    "r": 1,
    "i": "biotin metabolic disease"
   },
@@ -66,7 +66,7 @@
    "u": "/drugs/cyanocobalamin/",
    "l": "L5",
    "lt": 486,
-   "lv": 470,
+   "lv": 468,
    "r": 2,
    "i": "biotin metabolic disease"
   },
@@ -75,7 +75,7 @@
    "u": "/drugs/calcium-carbonate/",
    "l": "N/A",
    "lt": 378,
-   "lv": 366,
+   "lv": 365,
    "r": 0,
    "i": ""
   },
@@ -84,7 +84,7 @@
    "u": "/drugs/biotin/",
    "l": "L5",
    "lt": 372,
-   "lv": 363,
+   "lv": 362,
    "r": 1,
    "i": "Dispepsia"
   },
@@ -125,6 +125,15 @@
    "lv": 0,
    "r": 1,
    "i": "Sindrom imunodefisiensi kucing yang diperoleh"
+  },
+  {
+   "t": "Moclobemide",
+   "u": "/drugs/moclobemide/",
+   "l": "L2",
+   "lt": 1,
+   "lv": 0,
+   "r": 1,
+   "i": "Agorafobia"
   },
   {
    "t": "Zanamivir",
@@ -409,7 +418,7 @@
   },
   "L2": {
    "n": 28,
-   "current": 28
+   "current": 27
   },
   "L3": {
    "n": 14,

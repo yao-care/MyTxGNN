@@ -11,7 +11,7 @@ brands: []
 permalink: /drugs/riboflavin/
 nav_exclude: true
 search_exclude: true
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -23,11 +23,11 @@ evidence_level: N/A
 
 | Atribut | Nilai |
 |-----------|-------|
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 494 daripada 513) |
-| Bilangan Pendaftaran | 513 (sah: 494) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 493 daripada 513) |
+| Bilangan Pendaftaran | 513 (sah: 493) |
 | **Nama Ubat** | Riboflavin |
 | **ID DrugBank** | [DB00140](https://go.drugbank.com/drugs/DB00140) |
 | **Ramalan DL (≥0.7)** | 0 |
-| **Status NPRA** | Dipasarkan (pendaftaran sah: 494 daripada 513) |
+| **Status NPRA** | Dipasarkan (pendaftaran sah: 493 daripada 513) |
 
 ---

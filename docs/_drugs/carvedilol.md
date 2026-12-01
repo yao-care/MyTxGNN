@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "CARVEDILOL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
-last_modified_at: 2026-11-24
-description: "Carvedilol: indikasi baharu diramal Penyakit buah pinggang hipertensi malignan (malignant hypertensive renal disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 14 (sah: 14)"
+last_modified_at: 2026-12-02
+description: "Carvedilol: indikasi baharu diramal Penyakit buah pinggang hipertensi malignan (malignant hypertensive renal disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 14 (sah: 12)"
 ---
 
 # Carvedilol
@@ -50,8 +50,8 @@ tetapi setakat ini **tiada ujian klinikal** dan **tiada penerbitan** yang mengka
 | Indikasi Baharu yang Diramalkan | Penyakit buah pinggang hipertensi malignan (malignant hypertensive renal disease) |
 | Skor Ramalan TxGNN | 0,9955 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 14 daripada 14) |
-| Bilangan Pendaftaran | 14 (sah: 14) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 12 daripada 14) |
+| Bilangan Pendaftaran | 14 (sah: 12) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?
@@ -85,8 +85,8 @@ Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Panta
 | MAL05090004AZ | CASLOT TABLETS 25 mg | Bahan tunggal | RANBAXY (MALAYSIA) SDN. BHD. | Sah |
 | MAL06021195AZ | CASLOT TABLETS 6.25 mg | Bahan tunggal | RANBAXY (MALAYSIA) SDN. BHD. | Sah |
 | MAL06021196AZ | CASLOT TABLETS 12.5 mg | Bahan tunggal | RANBAXY (MALAYSIA) SDN. BHD. | Sah |
-| MAL06111374ARZ | Apo-Carvedilol 6.25 mg Tablet USP | Bahan tunggal | PHARMAFORTE (MALAYSIA) SDN. BHD. | Sah |
-| MAL06111375ARZ | Apo-Carvedilol 25 mg Tablet USP | Bahan tunggal | PHARMAFORTE (MALAYSIA) SDN. BHD. | Sah |
+| MAL09100261AZ | Vacodil 25mg Tablet | Bahan tunggal | UNIMED SDN. BHD. | Sah |
+| MAL09100262AZ | Vacodil 6.25mg Tablets | Bahan tunggal | UNIMED SDN. BHD. | Sah |
 
 Jadual di atas menyenaraikan 5 daripada 14 pendaftaran NPRA bagi ubat ini.
 
