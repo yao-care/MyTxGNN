@@ -721,3 +721,10 @@ amlodipine_besilate 81→128 張（有效 76→123）、diphenhydramine_hcl 21�
 - `scripts/sync_known_rows.py`：「**Status NPRA**」（狀態）、「Status Pasar Malaysia」（狀態）、「Bilangan Kelulusan」（張數）、「Bilangan kelulusan」（張數）、「Bilangan Lesen」（張數）、「Bilangan Lesen Berdaftar」（張數）、「Jumlah Kelulusan」（張數）、「Jumlah Pendaftaran」（張數），照同頁程式列的值同步（狀態類照狀態列、張數類照張數列）；寫「見上列」的指向寫法、頁上沒有程式列的頁、轉址頁、查核紀錄 claim／replacement／anchor 用到的列不動。`apply_drug_reviews.py`（非 --check）結尾每次跑（sync_notes_to_docs.py、每週排程 4b 都經過）；`check_seo_docs.py` 第 23 項擋兩列不一致。
 - 2026-12-01 套用：147 頁（noindex 75 頁）同步，last_modified_at 改 2026-12-01；受查核紀錄保護而沒同步的 0 列；正文沒有因此矛盾的句子，沒有新查核紀錄。bleomycin_sulfate 的「Status Pasaran Malaysia」是該頁的程式狀態列（標籤寫法不同），不在同步清單。
 - 驗證：apply --check 0、gate exit 0、full_check.sh 通過。
+
+## 搜尋索引的原適應症改讀頁面（2026-12-01）
+
+用戶 2026-12-01 決定「全部改讀頁面」（照 TwTxGNN 第七輪、JpTxGNN 51bc129）：搜尋索引 `docs/data/search-index.json` 的 drugs[].original 以前取自證據包（知識圖譜的英文已知適應症，或收錯品項的適應症），跟頁面對不上，SMART App 與站內搜尋顯示的是這個值。
+- `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
+- `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
+- 2026-12-01 套用：639 個藥中 627 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 34 個）。頁面沒有改。
