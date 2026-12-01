@@ -491,7 +491,7 @@
     "i": "Keratosis seboroik",
     "lt": 6,
     "lv": 6,
-    "r": 2,
+    "r": 3,
     "rs": "„Data tempatan menunjukkan status dipasarkan, dengan 6 lesen sah dan tiada lesen yang d…“ → Bilangan dan…",
     "x": 0
    },
@@ -557,7 +557,7 @@
     "i": "Penyakit trombotik",
     "lt": 12,
     "lv": 11,
-    "r": 1,
+    "r": 2,
     "rs": "Dipadam: \"Data tempatan merekodkan 12 lesen yang semuanya sah, iaitu 6 produk bahan tunggal dan 6 produk…",
     "x": 0
    },
@@ -887,7 +887,7 @@
     "i": "renal tubular acidosis",
     "lt": 98,
     "lv": 98,
-    "r": 1,
+    "r": 2,
     "rs": "„Semuanya berstatus sah dan tiada yang dibatalkan.“ → Status semasa setiap pendaftaran terdapat dalam…",
     "x": 0
    },
@@ -1009,7 +1009,7 @@
   "with_current": 520,
   "none_current": 3,
   "without_data": 0,
-  "with_reviews": 463,
+  "with_reviews": 465,
   "rows": [
    {
     "t": "Ascorbic Acid",
@@ -1150,7 +1150,7 @@
     "i": "Gastroparesis",
     "lt": 115,
     "lv": 103,
-    "r": 1,
+    "r": 2,
     "rs": "Dipadam: \"Data yang dikumpulkan menunjukkan 138 lesen sah dan tiada lesen dibatalkan. Senarai terperinci…",
     "x": 0
    },
@@ -1524,8 +1524,8 @@
     "i": "Penyakit renal hipertensif malignan",
     "lt": 43,
     "lv": 38,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
    },
    {
@@ -1689,7 +1689,7 @@
     "i": "Miopati viseral keluarga",
     "lt": 31,
     "lv": 30,
-    "r": 1,
+    "r": 2,
     "rs": "Dipadam: \"Data yang dikumpulkan menunjukkan 31 lesen yang sah, terdiri daripada 5 produk ramuan tunggal dan…",
     "x": 0
    },
@@ -1755,7 +1755,7 @@
     "i": "Zink plasma meningkat",
     "lt": 28,
     "lv": 28,
-    "r": 1,
+    "r": 2,
     "rs": "„Kesemua 28 lesen yang aktif ialah produk gabungan (etinilestradiol bersama progestogen);“ → Lesen yang…",
     "x": 0
    },
@@ -2536,7 +2536,7 @@
     "i": "Prinzmetal angina",
     "lt": 14,
     "lv": 14,
-    "r": 1,
+    "r": 2,
     "rs": "Dipadam: \"Olmesartan juga tidak mempunyai pendaftaran di Malaysia\"",
     "x": 0
    },
@@ -6353,8 +6353,8 @@
     "i": "Keratokonjunktivitis epitelium berpunktat",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
    },
    {

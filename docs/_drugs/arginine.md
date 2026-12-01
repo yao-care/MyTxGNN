@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "ARGININE"
 predicted_indications: ["gastroparesis (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginine: indikasi baharu diramal Gastroparesis (gastroparesis (disease)) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 115 (sah: 103)"
 ---
 
@@ -54,7 +54,7 @@ Arginine ialah asid amino yang berperanan sebagai substrat untuk sintesis nitrik
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci tentang mekanisme tindakan asal tidak tersedia dalam data yang dikumpulkan untuk laporan ini. Namun, berdasarkan literatur praklinikal, arginine ialah substrat bagi nitrik oksida sintase neuron (nNOS) dalam neuron perencat enterik. Isyarat nitrergik ini mengawal akomodasi gastrik dan kelonggaran pilorus.
+Menurut bahagian “Clinical Pharmacology” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Arginine (terjemahan tidak rasmi): “Infusi intravena R-Gene ® 10 sering mencetuskan peningkatan ketara dalam paras plasma hormon pertumbuhan manusia (HGH) pada subjek dengan fungsi pituitari yang utuh. Peningkatan ini biasanya berkurangan atau tiada pada pesakit yang mengalami kemerosotan fungsi ini.” Teks asal bahasa Inggeris: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), versi 2024-04-02; diakses 2026-12-01). Namun, berdasarkan literatur praklinikal, arginine ialah substrat bagi nitrik oksida sintase neuron (nNOS) dalam neuron perencat enterik. Isyarat nitrergik ini mengawal akomodasi gastrik dan kelonggaran pilorus.
 
 Beberapa kajian haiwan menyokong kaitan ini. Gastroparesis aruhan glukokortikoid pada tikus mencit dikaitkan dengan susutan L-arginine (PMID 25057793). Kelonggaran nitrergik pilorus terjejas dalam model tikus penyakit Parkinson (PMID 35380456). Neuropati mienterik pada tikus BB diabetik, yang melibatkan kehilangan neuron yang mengekspresikan nNOS, selaras dengan laluan ini (PMID 18312542).
 
@@ -130,11 +130,12 @@ Ramalan ini hanya disokong oleh kajian haiwan dan mekanisme; tiada kajian yang m
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Data yang dikumpulkan menunjukkan 138 lesen sah dan tiada lesen dibatalkan. Senarai terperinci lesen tidak tersedia dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

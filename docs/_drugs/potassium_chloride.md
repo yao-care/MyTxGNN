@@ -7,7 +7,7 @@ evidence_level: L4
 indication_count: 1
 monitor_inn: "Potassium Chloride"
 predicted_indications: ["renal tubular acidosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Potassium Chloride: indikasi baharu diramal Renal tubular acidosis (tahap bukti L4). Di Malaysia, pendaftaran NPRA: 98 (sah: 98)"
 ---
 
@@ -58,7 +58,7 @@ Kalium klorida ialah garam kalium yang digunakan untuk menambah kalium dalam bad
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci tentang mekanisme tindakan (MOA) tidak tersedia buat masa ini. Kalium klorida menambah kalium dan digunakan untuk kekurangan kalium.
+Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Potassium Chloride (terjemahan tidak rasmi): “Ion kalium (K + ) ialah kation intrasel utama bagi kebanyakan tisu badan. Ion kalium terlibat dalam beberapa proses fisiologi penting termasuk pengekalan tonisiti intrasel; transmisi impuls saraf; pengecutan otot jantung, rangka dan licin; serta pengekalan fungsi ginjal yang normal.” Teks asal bahasa Inggeris: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), versi 2026-11-03; diakses 2026-12-01). Kalium klorida menambah kalium dan digunakan untuk kekurangan kalium.
 
 Dalam asidosis tubul renal, terutamanya jenis distal (jenis 1), buah pinggang kehilangan kalium melalui air kencing. Ini menyebabkan hipokalemia, kelemahan otot dan kadangkala lumpuh berkala. Penambahan kalium membetulkan hipokalemia dan merupakan langkah sokongan lazim. Ia biasanya diberi bersama terapi alkali seperti bikarbonat atau sitrat.
 
@@ -148,11 +148,12 @@ Amaran utama dan kontraindikasi daripada label tidak tersedia dalam data. Sila r
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Semuanya berstatus sah dan tiada yang dibatalkan.“ → Status semasa setiap pendaftaran terdapat dalam Gambaran Pantas dan jadual pendaftaran di … | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 

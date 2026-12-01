@@ -55,7 +55,7 @@ Etinilestradiol ialah estrogen sintetik yang terdapat dalam banyak produk gabung
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci tentang mekanisme tindakan asal tidak tersedia pada masa ini, maka tiada penaakulan pada peringkat laluan yang boleh dibuat. Skor TxGNN yang sangat tinggi (0.9963) mencerminkan ramalan model TxGNN (pembelajaran mendalam) sahaja dan tidak disokong oleh data klinikal atau penerbitan.
+Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi norgestimate and ethinyl estradiol (ubat gabungan yang mengandungi Ethinylestradiol) (terjemahan tidak rasmi): “Walaupun gabungan ethinyl estradiol dan norgestimate meningkatkan globulin pengikat hormon seks (SHBG) dan mengurangkan testosteron bebas, hubungan antara perubahan ini dengan pengurangan keterukan jerawat muka pada wanita yang selainnya sihat dengan keadaan kulit ini belum dibuktikan.” Teks asal bahasa Inggeris: "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), versi 2026-10-12; diakses 2026-12-01). Skor TxGNN yang sangat tinggi (0.9963) mencerminkan ramalan model TxGNN (pembelajaran mendalam) sahaja dan tidak disokong oleh data klinikal atau penerbitan.
 
 Secara tidak langsung, estrogen (termasuk etinilestradiol) diketahui mempengaruhi logam surih dalam peredaran. Penggunaan kontraseptif oral umumnya dilaporkan menaikkan kuprum dan seruloplasmin serum serta menurunkan zink serum. Ini bermakna kesan terhadap zink plasma, jika ada, mungkin bertentangan dengan arah rawatan zink yang meningkat. Ini ialah pengetahuan latar belakang, bukan bukti daripada data yang dikumpulkan untuk laporan ini.
 
@@ -117,11 +117,12 @@ Ramalan ini tidak mempunyai sebarang percubaan klinikal atau penerbitan (tahap b
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Kesemua 28 lesen yang aktif ialah produk gabungan (etinilestradiol bersama progestogen);“ → Lesen yang direkodkan ialah produk gabungan (etinilestradiol bersama progestogen); | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
 
 <!-- review:end log -->
 

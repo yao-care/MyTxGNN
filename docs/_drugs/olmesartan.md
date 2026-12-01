@@ -5,7 +5,7 @@ parent: Low Evidence (L4-L5)
 nav_order: 543
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Olmesartan: indikasi baharu diramal Angina Prinzmetal (tahap bukti L5). Indikasi asal: Tiada dalam data pendaftaran NPRA (secara umum: hipertensi)"
 monitor_inn: "olmesartan"
 predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]
@@ -59,7 +59,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **Angina Prinzmetal**, tetapi r
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci tentang mekanisme tindakan olmesartan tidak tersedia pada masa ini. Berdasarkan maklumat sedia ada, olmesartan tergolong dalam kelas penyekat reseptor AT1. Kelas ini diketahui menurunkan tonus vaskular, dan secara mekanistik ia mungkin boleh digunakan untuk angina Prinzmetal.
+Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Olmesartan (terjemahan tidak rasmi): “Angiotensin II terbentuk daripada angiotensin I dalam tindak balas yang dimangkinkan oleh enzim penukar angiotensin (ACE, kininase II). Angiotensin II ialah agen presor utama sistem renin-angiotensin, dengan kesan termasuk vasokonstriksi, rangsangan sintesis dan pembebasan aldosteron, rangsangan jantung dan penyerapan semula natrium oleh ginjal. […] Olmesartan menyekat kesan vasokonstriktor angiotensin II dengan menyekat secara selektif pengikatan angiotensin II kepada reseptor AT 1 dalam otot licin vaskular.” Teks asal bahasa Inggeris: "Angiotensin II is formed from angiotensin I in a reaction catalyzed by angiotensin converting enzyme (ACE, kininase II). Angiotensin II is the principal pressor agent of the renin-angiotensin system, with effects that include vasoconstriction, stimulation of synthesis and release of aldosterone, cardiac stimulation and renal reabsorption of sodium. […] Olmesartan blocks the vasoconstrictor effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor in vascular smooth muscle." ([DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df), versi 2025-09-23; diakses 2026-12-01). Berdasarkan maklumat sedia ada, olmesartan tergolong dalam kelas penyekat reseptor AT1. Kelas ini diketahui menurunkan tonus vaskular, dan secara mekanistik ia mungkin boleh digunakan untuk angina Prinzmetal.
 
 Angina Prinzmetal berpunca daripada vasospasme arteri koronari. Jika sekatan reseptor AT1 mengurangkan tonus vaskular, ia secara teori boleh mengurangkan vasospasme. Namun hubungan ini **bersifat spekulatif**. Ia tidak disokong oleh bukti langsung, dan hanya bersandar pada skor ramalan model TxGNN.
 
@@ -130,11 +130,12 @@ Untuk amaran utama dan kontraindikasi, sila rujuk sisipan pakej.
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Olmesartan juga tidak mempunyai pendaftaran di Malaysia" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Benicar (olmesartan medoxomil) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df) |
 
 <!-- review:end log -->
 

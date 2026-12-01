@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Potassium citrate"
 predicted_indications: ["familial visceral myopathy", "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies", "Pendred syndrome", "cystinosis", "autosomal recessive nonsyndromic deafness", "exocrine pancreatic insufficiency", "leukocyte adhesion deficiency", "adult Fanconi syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Potassium Citrate: indikasi baharu diramal Miopati viseral keluarga (familial visceral myopathy) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 31 (sah: 30)"
 ---
 
@@ -56,7 +56,7 @@ tetapi pada masa ini **tiada percubaan klinikal** dan **tiada penerbitan** yang 
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci tentang mekanisme tindakan tidak tersedia pada masa ini. Kalium sitrat ialah agen pengalkali dan sumber kalium.
+Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Potassium Citrate (terjemahan tidak rasmi): “Apabila kalium sitrat diberikan secara oral, metabolisme sitrat yang diserap menghasilkan beban alkali. Beban alkali yang dicetuskan ini seterusnya meningkatkan pH air kencing dan menaikkan sitrat air kencing dengan meningkatkan klearans sitrat tanpa mengubah secara ketara sitrat serum yang boleh diultraturas.” Teks asal bahasa Inggeris: "When potassium citrate is given orally, the metabolism of absorbed citrate produces an alkaline load. The induced alkaline load in turn increases urinary pH and raises urinary citrate by augmenting citrate clearance without measurably altering ultrafilterable serum citrate." ([DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94), versi 2025-10-23; diakses 2026-12-01). Kalium sitrat ialah agen pengalkali dan sumber kalium.
 
 Tiada hubungan mekanistik yang jelas dapat dikenal pasti antara ubat ini dengan disfungsi otot licin atau neuromuskular enterik yang mendasari miopati viseral. Walaupun skor model sangat tinggi (0,9995), tiada percubaan atau literatur menyokongnya. Ramalan ini perlu dianggap sebagai ramalan model semata-mata.
 
@@ -117,11 +117,12 @@ Ramalan ini hanya berasaskan model tanpa sebarang percubaan klinikal atau litera
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Data yang dikumpulkan menunjukkan 31 lesen yang sah, terdiri daripada 5 produk ramuan tunggal dan 26 produk gabungan. Tiada lesen yang dibat" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94) |
 
 <!-- review:end log -->
 

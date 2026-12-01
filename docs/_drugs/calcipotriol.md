@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 10
 monitor_inn: "CALCIPOTRIOL"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcipotriol: indikasi baharu diramal Keratosis seboroik (seborrheic keratosis) (tahap bukti L3). Di Malaysia, pendaftaran NPRA: 6 (sah: 6)"
 ---
 
@@ -60,7 +60,7 @@ dengan **4 penerbitan** yang berkaitan, tetapi **tiada percubaan klinikal berdaf
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data mekanisme tindakan terperinci tidak tersedia dalam data yang dikumpulkan untuk laporan ini. Namun, calcipotriol diketahui sebagai analog vitamin D3 yang mengikat reseptor vitamin D pada keratinosit. Tindakan ini menghalang percambahan berlebihan, menggalakkan pembezaan sel dan mendorong apoptosis.
+Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Calcipotriol (terjemahan tidak rasmi): “Calcipotriene ialah analog vitamin D3 sintetik yang mempunyai afiniti pengikatan reseptor yang serupa dengan vitamin D3 semula jadi. Walau bagaimanapun, mekanisme tindakan sebenar yang menyumbang kepada keberkesanan klinikal dalam rawatan psoriasis tidak diketahui.” Teks asal bahasa Inggeris: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), versi 2024-05-09; diakses 2026-12-01). Namun, calcipotriol diketahui sebagai analog vitamin D3 yang mengikat reseptor vitamin D pada keratinosit. Tindakan ini menghalang percambahan berlebihan, menggalakkan pembezaan sel dan mendorong apoptosis.
 
 Keratosis seboroik ialah tumor epitelium jinak yang berkembang perlahan, terutamanya pada orang tua dan kawasan terdedah matahari. Kesan antipercambahan dan pro-pembezaan pada keratinosit secara mekanistik boleh menjelaskan tindak balas yang dilaporkan pada lesi keratosis seboroik rata dan ketuat senil (senile warts, istilah klinikal lain bagi keratosis seboroik). Ini baru hipotesis yang munasabah, belum bukti efikasi yang pasti.
 
@@ -142,12 +142,13 @@ Data amaran utama dan kontraindikasi daripada sisipan pek tidak tersedia. Sila r
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Dipadam: "Butiran setiap lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | „Data tempatan menunjukkan status **dipasarkan**, dengan 6 lesen sah dan tiada lesen yang d…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
 
 <!-- review:end log -->
 

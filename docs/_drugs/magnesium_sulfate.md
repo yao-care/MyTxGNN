@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 8
 monitor_inn: "MAGNESIUM SULFATE"
 predicted_indications: ["thrombotic disease", "pharyngitis", "nasal cavity disease", "psychotic disorder", "acute laryngopharyngitis", "headache disorder", "trigeminal autonomic cephalalgia", "treatment-refractory schizophrenia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Magnesium Sulfate: indikasi baharu diramal Penyakit trombotik (thrombotic disease) (tahap bukti L3). Di Malaysia, pendaftaran NPRA: 12 (sah: 11)"
 ---
 
@@ -54,7 +54,7 @@ Magnesium sulfat ialah garam magnesium yang telah didaftarkan dan dipasarkan di 
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci tentang mekanisme tindakan magnesium sulfat tidak tersedia dalam data yang dikumpulkan. Berdasarkan maklumat sedia ada, kajian praklinikal pada arnab, anjing dan tikus menunjukkan magnesium boleh mengurangkan pemendapan platelet dan pembentukan trombus selepas kerosakan endotelium atau penyempitan arteri. Mekanisme yang mungkin ialah kesan antagonis kalsium, kesan ke atas pengagregatan platelet dan kesan ke atas tonus vaskular.
+Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Magnesium Sulfate (terjemahan tidak rasmi): “Magnesium mencegah sawan pada pesakit dengan preeklampsia dan mengawal sawan pada pesakit dengan eklampsia dengan menyekat transmisi neuromuskular dan mengurangkan jumlah asetilkolina yang dibebaskan di plat hujung oleh impuls saraf motor. Magnesium mempunyai kesan depresan ke atas sistem saraf pusat.” Teks asal bahasa Inggeris: "Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system." ([DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a), versi 2026-09-30; diakses 2026-12-01). Berdasarkan maklumat sedia ada, kajian praklinikal pada arnab, anjing dan tikus menunjukkan magnesium boleh mengurangkan pemendapan platelet dan pembentukan trombus selepas kerosakan endotelium atau penyempitan arteri. Mekanisme yang mungkin ialah kesan antagonis kalsium, kesan ke atas pengagregatan platelet dan kesan ke atas tonus vaskular.
 
 Kajian perintis tanpa rawak (PMID 14506544) menguji kebolehlaksanaan pemberian magnesium kepada pesakit yang menjalani pemasangan stent koronari. Satu percubaan Fasa 3 berawak juga sedang menilai magnesium sulfat dalam purpura trombositopenik trombotik (TTP), iaitu sejenis mikroangiopati trombotik.
 
@@ -126,11 +126,12 @@ Untuk amaran utama dan kontraindikasi, sila rujuk sisipan pek produk.
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Data tempatan merekodkan 12 lesen yang semuanya sah, iaitu 6 produk bahan tunggal dan 6 produk kombinasi" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) |
 
 <!-- review:end log -->
 

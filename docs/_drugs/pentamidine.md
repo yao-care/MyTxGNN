@@ -5,7 +5,7 @@ parent: Low Evidence (L4-L5)
 nav_order: 563
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "pentamidine"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "neurotrophic keratopathy", "exposure keratitis", "non-human animal disease", "congenital analbuminemia"]
 description: "Pentamidine: indikasi baharu diramal Keratokonjunktivitis epitelium berpunktat (punctate epithelial keratoconjunctivitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)"
@@ -56,7 +56,7 @@ tetapi pada masa ini **tiada ujian klinikal** dan **tiada penerbitan** yang meny
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data mekanisme tindakan (MOA) terperinci tidak tersedia pada masa ini. Berdasarkan maklumat yang diketahui, pentamidine ialah ubat antiprotozoa dan antikulat, keberkesanannya dalam jangkitan seperti pneumocystosis dan trypanosomiasis telah diketahui, tetapi hubungan mekanistiknya dengan keratokonjunktivitis epitelium berpunktat belum dapat dibuktikan.
+Menurut bahagian “Clinical Pharmacology” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Pentamidine (terjemahan tidak rasmi): “Pentamidine isethionate, sejenis diamidina aromatik, diketahui mempunyai aktiviti terhadap Pneumocystis carinii. Cara tindakan pentamidine tidak difahami sepenuhnya.” Teks asal bahasa Inggeris: "Pentamidine isethionate, an aromatic diamidine, is known to have activity against Pneumocystis carinii. The mode of action of pentamidine is not fully understood." ([DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8), versi 2022-09-13; diakses 2026-12-01). Berdasarkan maklumat yang diketahui, pentamidine ialah ubat antiprotozoa dan antikulat, keberkesanannya dalam jangkitan seperti pneumocystosis dan trypanosomiasis telah diketahui, tetapi hubungan mekanistiknya dengan keratokonjunktivitis epitelium berpunktat belum dapat dibuktikan.
 
 Data yang dikumpulkan untuk laporan ini tidak menunjukkan sebarang hubungan mekanistik yang kukuh. Skor 0.9973 datang daripada model TxGNN (pembelajaran mendalam) dan mungkin mencerminkan persamaan yang dipelajari oleh model antara penyakit yang berkaitan, bukan bukti biologi. Sebarang kaitan dengan keradangan atau jangkitan permukaan mata (contohnya keratokonjunktivitis adenovirus) adalah spekulatif.
 
@@ -106,6 +106,19 @@ Sila rujuk sisipan pakej untuk maklumat amaran dan kontraindikasi rasmi.
 - Kajian praklinikal atau literatur yang menghubungkan pentamidine dengan penyakit permukaan mata
 - Penilaian kesesuaian laluan pemberian (contohnya formulasi topikal oftalmik) dan keselamatan
 - Penentuan semula atau pengecualian ramalan yang tidak spesifik seperti "non-human animal disease"
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Pentam 300 (pentamidine isethionate) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc2b635e-4840-4dc3-a177-5484371680e8) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

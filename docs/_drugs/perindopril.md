@@ -5,7 +5,7 @@ parent: Low Evidence (L4-L5)
 nav_order: 566
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "PERINDOPRIL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome"]
 description: "Perindopril: indikasi baharu diramal Penyakit renal hipertensif malignan (malignant hypertensive renal disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 43 (sah: 38)"
@@ -60,7 +60,7 @@ tetapi pada masa ini **tiada percubaan klinikal** didaftarkan dan **tiada litera
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci mengenai mekanisme tindakan (MOA) tidak tersedia dalam data yang dikumpulkan untuk laporan ini. Berdasarkan maklumat sedia ada, perindopril tergolong dalam kelas perencat ACE, keberkesanannya dalam hipertensi telah terbukti, dan secara mekanistik ia mungkin sesuai untuk penyakit renal hipertensif malignan.
+Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Perindopril (terjemahan tidak rasmi): “Perindopril erbumine ialah pro-ubat bagi perindoprilat, yang merencat ACE pada subjek manusia dan haiwan. Mekanisme yang melaluinya perindoprilat menurunkan tekanan darah dipercayai terutamanya melalui perencatan aktiviti ACE.” Teks asal bahasa Inggeris: "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity." ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef), versi 2024-03-13; diakses 2026-12-01). Berdasarkan maklumat sedia ada, perindopril tergolong dalam kelas perencat ACE, keberkesanannya dalam hipertensi telah terbukti, dan secara mekanistik ia mungkin sesuai untuk penyakit renal hipertensif malignan.
 
 Perencat ACE menurunkan tekanan darah dan mengurangkan tekanan intraglomerulus melalui penurunan aktiviti angiotensin II. Ini munasabah secara biologi untuk kerosakan buah pinggang akibat hipertensi. Namun, ini sebahagian besarnya hanyalah lanjutan daripada indikasi hipertensi asal.
 
@@ -130,6 +130,19 @@ Jadual di atas menyenaraikan 5 daripada 43 pendaftaran NPRA bagi ubat ini.
 - Carian literatur dan percubaan klinikal yang lebih khusus untuk nefropati hipertensif malignan
 - Penilaian status pendaftaran dan ketersediaan produk di Malaysia
 - Pelan pemantauan keselamatan fungsi renal, kalium serum dan risiko angioedema
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.
