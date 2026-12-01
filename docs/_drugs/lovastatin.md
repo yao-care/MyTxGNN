@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "LOVASTATIN"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Lovastatin: indikasi baharu diramal Cholesterol-ester transfer protein deficiency (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 4 (sah: 4)"
 ---
 
@@ -53,7 +53,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **kekurangan protein pemindahan
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 4 daripada 4) |
 | Bilangan Pendaftaran | 4 (sah: 4) |
-| Bilangan Kelulusan | 4 pendaftaran (semua produk bahan tunggal, sah) |
+| Bilangan Kelulusan | 4 (sah: 4) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

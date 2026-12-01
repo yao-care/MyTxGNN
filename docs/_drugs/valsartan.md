@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Valsartan"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease", "Prinzmetal angina"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Valsartan: indikasi baharu diramal Penyakit buah pinggang hipertensi malignan (tahap bukti L5). Indikasi asal: Hipertensi (hubungan direkodkan dalam graf pengetahuan"
 ---
 
@@ -52,7 +52,7 @@ tetapi setakat ini **tiada ujian klinikal** dan **hanya 1 penerbitan** (mengenai
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 46 daripada 46) |
 | Bilangan Pendaftaran | 46 (sah: 46) |
-| Bilangan Kelulusan | 46 pendaftaran (23 produk tunggal, 23 produk kombinasi) |
+| Bilangan Kelulusan | 46 (sah: 46) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

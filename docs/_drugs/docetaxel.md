@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 7
 monitor_inn: "Docetaxel"
 predicted_indications: ["Ewing sarcoma", "primary pulmonary lymphoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "pulmonary blastoma", "rhabdomyosarcoma (disease)", "embryonal extrahepatic bile duct rhabdomyosarcoma", "parameningeal embryonal rhabdomyosarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Docetaxel: indikasi baharu diramal Sarkoma Ewing (Ewing sarcoma) (tahap bukti L2). Di Malaysia, pendaftaran NPRA: 10 (sah: 10)"
 ---
 
@@ -51,7 +51,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **Sarkoma Ewing**. Data yang di
 | Tahap Bukti | L2 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 10 daripada 10) |
 | Bilangan Pendaftaran | 10 (sah: 10) |
-| Bilangan Kelulusan | 10 pendaftaran produk (semua ubat satu bahan) |
+| Bilangan Kelulusan | 10 (sah: 10) |
 | Keputusan Disyorkan | Proceed with Guardrails |
 
 ## Mengapa Ramalan Ini Munasabah?

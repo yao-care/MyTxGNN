@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "IODIXANOL"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Iodixanol: indikasi baharu diramal Osteoartritis (tahap bukti L5). Indikasi asal: Tiada teks indikasi diluluskan dalam data pendaftaran tempatan"
 ---
 
@@ -52,7 +52,7 @@ Iodixanol ialah agen kontras radiografi beryodium, bukan ionik dan iso-osmolar y
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 4 daripada 4) |
 | Bilangan Pendaftaran | 4 (sah: 4) |
-| Bilangan Kelulusan | 4 pendaftaran produk (semua sah, produk tunggal) |
+| Bilangan Kelulusan | 4 (sah: 4) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

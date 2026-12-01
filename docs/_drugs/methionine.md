@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Methionine"
 predicted_indications: ["acne (disease)", "severe nonproliferative diabetic retinopathy", "nuclear senile cataract", "immature cataract", "mature cataract", "tetanic cataract", "cortical cataract", "diabetes mellitus type 2 associated cataract", "craniostenosis cataract", "diabetic cataract"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Methionine: indikasi baharu diramal Jerawat (acne) (tahap bukti L5). Indikasi asal: Tiada teks indikasi yang diluluskan dalam data pendaftaran tempatan"
 ---
 
@@ -54,7 +54,7 @@ Setakat ini terdapat **0 ujian klinikal** dan hanya kajian asas/mekanistik serta
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 48 daripada 55) |
 | Bilangan Pendaftaran | 55 (sah: 48) |
-| Bilangan Kelulusan | 156 pendaftaran (5 produk bahan tunggal, 151 produk kombinasi) |
+| Bilangan Kelulusan | 55 (sah: 48) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

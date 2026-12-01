@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Glycine"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Glycine: indikasi baharu diramal Penyakit rongga hidung (tahap bukti L5). Indikasi asal: Rinitis alergi, rinitis vasomotor, faringitis, selesema biasa…"
 ---
 
@@ -52,7 +52,7 @@ Glycine ialah asid amino yang dikaitkan dengan keadaan seperti rinitis alergi, r
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 46 daripada 50) |
 | Bilangan Pendaftaran | 50 (sah: 46) |
-| Bilangan Kelulusan | 209 pendaftaran (16 produk bahan tunggal, 193 produk kombinasi) |
+| Bilangan Kelulusan | 50 (sah: 46) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

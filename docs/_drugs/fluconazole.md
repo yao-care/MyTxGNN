@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Fluconazole"
 predicted_indications: ["punctate epithelial keratoconjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Fluconazole: indikasi baharu diramal Keratokonjunktivitis epitelium berpunktum (punctate epithelial keratoconjunctivitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 28 (sah: 27)"
 ---
 
@@ -52,7 +52,7 @@ Fluconazole ialah ubat antikulat yang dalam pangkalan pengetahuan TxGNN direkodk
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 27 daripada 28) |
 | Bilangan Pendaftaran | 28 (sah: 27) |
-| Bilangan Kelulusan | 28 pendaftaran |
+| Bilangan Kelulusan | 28 (sah: 27) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

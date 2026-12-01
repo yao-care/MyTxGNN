@@ -11,7 +11,7 @@ brands: []
 permalink: /drugs/nicotinamide/
 nav_exclude: true
 search_exclude: true
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -28,6 +28,6 @@ evidence_level: N/A
 | **Nama Ubat** | Nicotinamide |
 | **ID DrugBank** | [DB02701](https://go.drugbank.com/drugs/DB02701) |
 | **Ramalan DL (≥0.7)** | 35 |
-| **Status NPRA** | Approved |
+| **Status NPRA** | Dipasarkan (pendaftaran sah: 283 daripada 297) |
 
 ---

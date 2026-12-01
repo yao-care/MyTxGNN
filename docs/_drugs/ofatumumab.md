@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 4
 monitor_inn: "OFATUMUMAB"
 predicted_indications: ["follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma", "Langerhans cell histiocytosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ofatumumab: indikasi baharu diramal Limfoma folikular (tahap bukti L2). Indikasi asal: Leukemia limfoblastik/limfositik akut dan sindrom Richter (hubungan y…"
 ---
 
@@ -52,7 +52,7 @@ Ofatumumab ialah antibodi monoklonal manusia anti-CD20. Dalam graf pengetahuan, 
 | Tahap Bukti | L2 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
 | Bilangan Pendaftaran | 1 (sah: 1) |
-| Bilangan Kelulusan | 1 lesen (jenis lesen tidak dinyatakan dalam data) |
+| Bilangan Kelulusan | 1 (sah: 1) |
 | Keputusan Disyorkan | Teruskan dengan Langkah Perlindungan |
 
 ---

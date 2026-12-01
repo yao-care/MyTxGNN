@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Trimethoprim"
 predicted_indications: ["punctate epithelial keratoconjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Trimethoprim: indikasi baharu diramal Keratokonjunktivitis epitelium berpunktat (tahap bukti L5). Indikasi asal: Hubungan yang direkodkan dalam graf pengetahuan: jangkitan saluran ke…"
 ---
 
@@ -53,7 +53,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **keratokonjunktivitis epiteliu
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 70 daripada 70) |
 | Bilangan Pendaftaran | 70 (sah: 70) |
-| Bilangan Kelulusan | Sekurang-kurangnya 70 lesen yang sah, semuanya produk kombinasi; tiada produk bahan tunggal |
+| Bilangan Kelulusan | 70 (sah: 70) |
 | Keputusan yang Disyorkan | Hold |
 
 ---

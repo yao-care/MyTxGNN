@@ -11,7 +11,7 @@ brands: []
 permalink: /drugs/tibolone/
 nav_exclude: true
 search_exclude: true
-last_modified_at: 2026-11-06
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -28,6 +28,6 @@ evidence_level: N/A
 | **Nama Ubat** | Tibolone |
 | **ID DrugBank** | [DB09070](https://go.drugbank.com/drugs/DB09070) |
 | **Ramalan DL (≥0.7)** | 38 |
-| **Status NPRA** | Approved |
+| **Status NPRA** | Dipasarkan (pendaftaran sah: 2 daripada 2) |
 
 ---

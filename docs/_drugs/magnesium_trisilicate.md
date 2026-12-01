@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Magnesium Trisilicate"
 predicted_indications: ["gastroduodenitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Magnesium Trisilicate: indikasi baharu diramal Gastroduodenitis (tahap bukti L5). Indikasi asal: Penyakit ulser peptik, GERD, esofagitis, dispepsia"
 ---
 
@@ -54,7 +54,7 @@ tetapi buat masa ini terdapat **0 percubaan klinikal** dan **0 penerbitan** yang
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 15 daripada 15) |
 | Bilangan Pendaftaran | 15 (sah: 15) |
-| Bilangan Kelulusan | 14 pendaftaran (semuanya produk kombinasi) |
+| Bilangan Kelulusan | 15 (sah: 15) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

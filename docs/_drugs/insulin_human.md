@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Insulin Human"
 predicted_indications: ["autoimmune oophoritis", "focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "pancreatic agenesis", "idiopathic localized lipodystrophy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Insulin Human: indikasi baharu diramal Autoimmune oophoritis (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 22 (sah: 22)"
 ---
 
@@ -50,7 +50,7 @@ Insulin Human ialah hormon pengganti yang digunakan untuk merawat diabetes melli
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 22 daripada 22) |
 | Bilangan Pendaftaran | 22 (sah: 22) |
-| Bilangan Kelulusan | 22 pendaftaran |
+| Bilangan Kelulusan | 22 (sah: 22) |
 | Keputusan yang Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Erythromycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "lymphogranuloma venereum", "necrotizing ulcerative gingivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Erythromycin: indikasi baharu diramal Keratokonjunktivitis epitelium punktat (punctate epithelial keratoconjunctivitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 40 (sah: 40)"
 ---
 
@@ -53,7 +53,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **keratokonjunktivitis epiteliu
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 40 daripada 40) |
 | Bilangan Pendaftaran | 40 (sah: 40) |
-| Bilangan Kelulusan | 40 pendaftaran (39 produk bahan tunggal, 1 produk gabungan) |
+| Bilangan Kelulusan | 40 (sah: 40) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

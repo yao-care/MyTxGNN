@@ -5,7 +5,7 @@ layout: default
 title: Acalabrutinib Maleate
 parent: Kegunaan diketahui sahaja (tiada ramalan baharu)
 nav_order: 15
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -45,8 +45,8 @@ Tahap bukti: **N/A** | Indikasi diramal: **0**
 | Bilangan Pendaftaran | 1 (sah: 1) |
 | Indikasi Asli | Tidak tersedia dalam data saat ini |
 | Indikasi Baru yang Diprediksi | Tidak ada prediksi yang dihasilkan |
-| Status Pasar Malaysia | ✓ Dipasarkan |
-| Jumlah Pendaftaran | 1 |
+| Status Pasar Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
+| Jumlah Pendaftaran | 1 (sah: 1) |
 
 ---
 

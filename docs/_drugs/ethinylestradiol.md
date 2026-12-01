@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Ethinylestradiol"
 predicted_indications: ["zinc, elevated plasma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ethinylestradiol: indikasi baharu diramal Zink plasma meningkat (zinc, elevated plasma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 28 (sah: 28)"
 ---
 
@@ -50,7 +50,7 @@ Etinilestradiol ialah estrogen sintetik yang terdapat dalam banyak produk gabung
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 28 daripada 28) |
 | Bilangan Pendaftaran | 28 (sah: 28) |
-| Bilangan Kelulusan | 27 pendaftaran (semuanya produk gabungan) |
+| Bilangan Kelulusan | 28 (sah: 28) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "Olanzapine"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Olanzapine: indikasi baharu diramal Benign paroxysmal torticollis of infancy (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 34 (sah: 32)"
 ---
 
@@ -53,7 +53,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **agorafobia**, tetapi setakat 
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 32 daripada 34) |
 | Bilangan Pendaftaran | 34 (sah: 32) |
-| Bilangan Kelulusan | 34 lesen pendaftaran (semuanya produk bahan tunggal yang sah) |
+| Bilangan Kelulusan | 34 (sah: 32) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

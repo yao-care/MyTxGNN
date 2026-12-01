@@ -11,7 +11,7 @@ brands: []
 permalink: /drugs/urea/
 nav_exclude: true
 search_exclude: true
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -28,6 +28,6 @@ evidence_level: N/A
 | **Nama Ubat** | Urea |
 | **ID DrugBank** | [DB03904](https://go.drugbank.com/drugs/DB03904) |
 | **Ramalan DL (≥0.7)** | 27 |
-| **Status NPRA** | Approved |
+| **Status NPRA** | Dipasarkan (pendaftaran sah: 2 daripada 2) |
 
 ---

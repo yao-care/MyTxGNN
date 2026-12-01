@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "IOPROMIDE"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "brachyolmia", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "alopecia", "myosclerosis", "hemoglobinopathy", "pseudoachondroplasia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Iopromide: indikasi baharu diramal Osteoartritis (tahap bukti L5). Indikasi asal: Tiada data (teks indikasi yang diluluskan tidak tersedia dalam rekod…"
 ---
 
@@ -54,7 +54,7 @@ Ramalan ini hanya berdasarkan model komputer (L5) dan tidak mempunyai asas mekan
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
 | Bilangan Pendaftaran | 2 (sah: 2) |
-| Bilangan Kelulusan | 2 pendaftaran |
+| Bilangan Kelulusan | 2 (sah: 2) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Vancomycin"
 predicted_indications: ["diffuse scleroderma", "paratyphoid fever", "salmonellosis", "congenital analbuminemia", "hyperamylasemia", "polyclonal hyperviscosity syndrome", "typhoid fever", "blood group incompatibility", "streptococcal pneumonia", "premalignant hematological system disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Vancomycin: indikasi baharu diramal Diffuse scleroderma (tahap bukti L5). Indikasi asal: Tiada teks indikasi diluluskan dalam data pendaftaran tempatan"
 ---
 
@@ -52,7 +52,7 @@ Vancomycin ialah antibiotik glikopeptida yang berdaftar di Malaysia (7 pendaftar
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 7 daripada 7) |
 | Bilangan Pendaftaran | 7 (sah: 7) |
-| Bilangan Kelulusan | 7 pendaftaran (semua produk tunggal, sah) |
+| Bilangan Kelulusan | 7 (sah: 7) |
 | Keputusan Disyorkan | Hold |
 
 ---

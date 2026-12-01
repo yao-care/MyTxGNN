@@ -11,7 +11,7 @@ brands: []
 permalink: /drugs/romosozumab/
 nav_exclude: true
 search_exclude: true
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -28,6 +28,6 @@ evidence_level: N/A
 | **Nama Ubat** | Romosozumab |
 | **ID DrugBank** | [DB11866](https://go.drugbank.com/drugs/DB11866) |
 | **Ramalan DL (≥0.7)** | 30 |
-| **Status NPRA** | Approved |
+| **Status NPRA** | Dipasarkan (pendaftaran sah: 1 daripada 1) |
 
 ---

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Zinc Oxide"
 predicted_indications: ["acne (disease)", "anorectal stricture", "anal polyp", "papillary conjunctivitis", "postinfectious vasculitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Zinc Oxide: indikasi baharu diramal Jerawat (acne) (tahap bukti L5). Indikasi asal: Tiada teks indikasi diluluskan dalam rekod lesen tempatan. Hubungan y…"
 ---
 
@@ -52,7 +52,7 @@ Zinc oxide ialah bahan pelindung kulit yang digunakan secara topikal. Model TxGN
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 304 daripada 314) |
 | Bilangan Pendaftaran | 314 (sah: 304) |
-| Bilangan Kelulusan | Sekurang-kurangnya 280 lesen (7 produk bahan tunggal, 273 produk kombinasi) |
+| Bilangan Kelulusan | 314 (sah: 304) |
 | Keputusan Disyorkan | Hold |
 
 Nota: tiga penerbitan yang disenaraikan hanya menyentuh jerawat secara umum, nanozarah atau bahan lain. Tiada satu pun menguji zinc oxide secara langsung untuk jerawat, maka tahap bukti ditetapkan pada L5.

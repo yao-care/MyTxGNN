@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Daunorubicin"
 predicted_indications: ["Hodgkins lymphoma", "vertebral anomalies and variable endocrine and T-cell dysfunction", "ganglioneuroblastoma (disease)", "neuroblastoma", "ALK-positive large B-cell lymphoma", "adenosarcoma", "retroperitoneal neoplasm", "small cell lung carcinoma", "primary pulmonary lymphoma", "pulmonary blastoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Daunorubicin: indikasi baharu diramal Limfoma Hodgkin (tahap bukti L5). Indikasi asal: Tiada maklumat indikasi diluluskan dalam data lesen tempatan"
 ---
 
@@ -52,7 +52,7 @@ Daunorubicin ialah ubat sitotoksik daripada kumpulan antrasiklin. Data kelulusan
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
 | Bilangan Pendaftaran | 2 (sah: 2) |
-| Bilangan Kelulusan | 3 lesen (semua sah, produk tunggal) |
+| Bilangan Kelulusan | 2 (sah: 2) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

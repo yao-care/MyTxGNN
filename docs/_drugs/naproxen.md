@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Naproxen"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Naproxen: indikasi baharu diramal brachydactyly-syndactyly syndrome (tahap bukti L5). Indikasi asal: Bursitis, artritis reumatoid, spondilitis ankilosis, tendinitis, gout…"
 ---
 
@@ -52,7 +52,7 @@ Naproxen ialah ubat antiradang bukan steroid (NSAID) yang hubungannya dengan kea
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 17 daripada 17) |
 | Bilangan Pendaftaran | 17 (sah: 17) |
-| Bilangan Kelulusan | 17 pendaftaran (16 produk tunggal, 1 produk gabungan) |
+| Bilangan Kelulusan | 17 (sah: 17) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Cabozantinib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "amyotrophic lateral sclerosis", "bilateral parasagittal parieto-occipital polymicrogyria", "angiolipoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Cabozantinib: indikasi baharu diramal Liposarkoma (tahap bukti L5). Indikasi asal: Tiada data (teks indikasi lesen tidak tersedia)"
 ---
 
@@ -54,7 +54,7 @@ dengan **1 percubaan klinikal** (Fasa 2, sarkoma tisu lembut secara umum) dan **
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 3 daripada 3) |
 | Bilangan Pendaftaran | 3 (sah: 3) |
-| Bilangan Kelulusan | 3 lesen (semuanya lesen ramuan tunggal yang sah) |
+| Bilangan Kelulusan | 3 (sah: 3) |
 | Keputusan Disyorkan | Hold |
 
 ---

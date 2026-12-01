@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Theophylline"
 predicted_indications: ["thrombotic disease", "nasal cavity disease", "laryngotracheitis", "tracheal disease", "pharyngitis", "acute laryngopharyngitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Theophylline: indikasi baharu diramal Penyakit trombotik (tahap bukti L5). Indikasi asal: Asma, bronkitis…"
 ---
 
@@ -52,7 +52,7 @@ Theophylline ialah bronkodilator kumpulan xanthine yang dalam pangkalan pengetah
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 8 daripada 8) |
 | Bilangan Pendaftaran | 8 (sah: 8) |
-| Bilangan Kelulusan | 8 pendaftaran produk tunggal-bahan (semua sah) |
+| Bilangan Kelulusan | 8 (sah: 8) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

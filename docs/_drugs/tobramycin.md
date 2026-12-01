@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Tobramycin"
 predicted_indications: ["exposure keratitis", "non-human animal disease", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "epidemic keratoconjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Tobramycin: indikasi baharu diramal Keratitis pendedahan (exposure keratitis) (tahap bukti L5). Indikasi asal: Hubungan yang direkodkan dalam graf pengetahuan: meningitis bakteria…"
 ---
 
@@ -52,7 +52,7 @@ Tobramycin ialah antibiotik aminoglikosida yang pada asalnya digunakan untuk jan
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 3 daripada 3) |
 | Bilangan Pendaftaran | 3 (sah: 3) |
-| Bilangan Lesen | 3 lesen (1 produk bahan tunggal, 2 produk kombinasi) |
+| Bilangan Lesen | 3 (sah: 3) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

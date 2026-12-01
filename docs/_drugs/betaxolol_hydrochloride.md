@@ -5,7 +5,7 @@ layout: default
 title: Betaxolol Hydrochloride
 parent: Kegunaan diketahui sahaja (tiada ramalan baharu)
 nav_order: 145
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -44,7 +44,7 @@ Tahap bukti: **N/A** | Indikasi diramal: **0**
 | Indikasi Baru yang Diramalkan | **Tiada** (tiada ramalan TxGNN dihasilkan) |
 | Status Pasaran di Malaysia | Tidak dipasarkan (tiada pendaftaran semasa: 1 daripada 1 dibatalkan, tamat tempoh atau tidak lagi tersenarai dalam daftar NPRA) |
 | Bilangan Pendaftaran | 1 (sah: 0) |
-| Jumlah Pendaftaran | 1 |
+| Jumlah Pendaftaran | 1 (sah: 0) |
 
 ---
 

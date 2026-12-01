@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Insulin Glargine"
 predicted_indications: ["autoimmune oophoritis", "thiamine-responsive dysfunction syndrome", "focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Insulin Glargine: indikasi baharu diramal Autoimmune oophoritis (tahap bukti L5). Indikasi asal: Diabetes mellitus jenis 2, diabetes mellitus jenis 1…"
 ---
 
@@ -52,7 +52,7 @@ Insulin glargine ialah analog insulin basal yang pada asalnya digunakan untuk me
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 15 daripada 15) |
 | Bilangan Pendaftaran | 15 (sah: 15) |
-| Bilangan Kelulusan | 13 pendaftaran (11 produk bahan tunggal, 2 produk kombinasi) |
+| Bilangan Kelulusan | 15 (sah: 15) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Tadalafil"
 predicted_indications: ["Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial isolated trichomegaly", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Tadalafil: indikasi baharu diramal Ambras type hypertrichosis universalis congenita (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 29 (sah: 27)"
 ---
 
@@ -50,7 +50,7 @@ Tadalafil ialah perencat PDE5 yang hubungannya dengan disfungsi erektil, hiperte
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 27 daripada 29) |
 | Bilangan Pendaftaran | 29 (sah: 27) |
-| Bilangan Kelulusan | 23 pendaftaran sah (semua produk bahan tunggal) |
+| Bilangan Kelulusan | 29 (sah: 27) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

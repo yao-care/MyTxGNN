@@ -11,7 +11,7 @@ brands: []
 permalink: /drugs/nicotine/
 nav_exclude: true
 search_exclude: true
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -28,6 +28,6 @@ evidence_level: N/A
 | **Nama Ubat** | Nicotine |
 | **ID DrugBank** | [DB00184](https://go.drugbank.com/drugs/DB00184) |
 | **Ramalan DL (≥0.7)** | 0 |
-| **Status NPRA** | Approved |
+| **Status NPRA** | Dipasarkan (pendaftaran sah: 16 daripada 16) |
 
 ---

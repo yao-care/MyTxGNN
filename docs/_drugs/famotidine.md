@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Famotidine"
 predicted_indications: ["duodenal obstruction", "abnormality of glucagon secretion", "multiple endocrine neoplasia", "acne (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Famotidine: indikasi baharu diramal Halangan duodenum (tahap bukti L5). Indikasi asal: Ulser gastrik, penyakit refluks gastroesofagus, esofagitis, dispepsia…"
 ---
 
@@ -53,7 +53,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **halangan duodenum (duodenal o
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 15 daripada 15) |
 | Bilangan Pendaftaran | 15 (sah: 15) |
-| Bilangan Kelulusan | 15 (semua produk bahan tunggal, sah) |
+| Bilangan Kelulusan | 15 (sah: 15) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Desloratadine"
 predicted_indications: ["nasal cavity disease", "recalcitrant atopic dermatitis", "IgE responsiveness, atopic", "rosacea conjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Desloratadine: indikasi baharu diramal Penyakit rongga hidung (tahap bukti L5). Indikasi asal: Rinitis alergi, rinitis vasomotor…"
 ---
 
@@ -52,7 +52,7 @@ Desloratadine ialah antagonis reseptor H1 periferi terpilih yang pada asalnya di
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 23 daripada 23) |
 | Bilangan Pendaftaran | 23 (sah: 23) |
-| Bilangan Kelulusan | 23 pendaftaran (22 produk bahan tunggal, 1 produk kombinasi) |
+| Bilangan Kelulusan | 23 (sah: 23) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

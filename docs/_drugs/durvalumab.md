@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Durvalumab"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Durvalumab: indikasi baharu diramal Uterine ligament adenocarcinoma (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)"
 ---
 
@@ -53,7 +53,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **karsinoma endoserviks**, deng
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
 | Bilangan Pendaftaran | 1 (sah: 1) |
-| Bilangan Kelulusan | 1 pendaftaran |
+| Bilangan Kelulusan | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 **Nota tahap bukti:** Percubaan Fasa 1 yang ada menyasarkan kanser serviks, faraj atau vulva secara campuran, dengan kombinasi radioterapi dan tremelimumab, dan tiada data keberkesanan. Kajian sedemikian tidak menyiasat karsinoma endoserviks secara langsung sebagai penyakit sasaran, maka tahap bukti ditetapkan pada L5 mengikut had yang ditetapkan, walaupun penilaian dalaman mencadangkan L3.

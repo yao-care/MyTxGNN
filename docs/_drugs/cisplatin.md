@@ -9,7 +9,7 @@ kg_predictions: 42
 dl_predictions: 115
 brands: []
 permalink: /drugs/cisplatin/
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -26,6 +26,6 @@ evidence_level: N/A
 | **Nama Ubat** | Cisplatin |
 | **ID DrugBank** | [DB00515](https://go.drugbank.com/drugs/DB00515) |
 | **Ramalan DL (≥0.7)** | 115 |
-| **Status NPRA** | Approved |
+| **Status NPRA** | Dipasarkan (pendaftaran sah: 3 daripada 3) |
 
 ---

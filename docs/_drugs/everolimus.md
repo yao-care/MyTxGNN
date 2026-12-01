@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 8
 monitor_inn: "Everolimus"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "prostate embryonal rhabdomyosarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Everolimus: indikasi baharu diramal Liposarkoma (tahap bukti L2). Indikasi asal: Karsinoma sel renal, karsinoma payudara, angiomiolipoma buah pinggang…"
 ---
 
@@ -52,7 +52,7 @@ Everolimus ialah perencat mTOR yang hubungannya dengan karsinoma sel renal, kars
 | Tahap Bukti | L2 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 8 daripada 8) |
 | Bilangan Pendaftaran | 8 (sah: 8) |
-| Bilangan Kelulusan | 8 pendaftaran (sah, semuanya produk bahan tunggal) |
+| Bilangan Kelulusan | 8 (sah: 8) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

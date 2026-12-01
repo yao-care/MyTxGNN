@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "ELVITEGRAVIR"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Elvitegravir: indikasi baharu diramal Sindrom imunodefisiensi kucing yang diperoleh (feline acquired immunodeficiency syndrome) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 0)"
 ---
 
@@ -52,7 +52,7 @@ Ramalan ini masih pada tahap model sahaja (tahap bukti L5).
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Tidak dipasarkan (tiada pendaftaran semasa: 1 daripada 1 dibatalkan, tamat tempoh atau tidak lagi tersenarai dalam daftar NPRA) |
 | Bilangan Pendaftaran | 1 (sah: 0) |
-| Bilangan Kelulusan | 1 pendaftaran (produk gabungan) |
+| Bilangan Kelulusan | 1 (sah: 0) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

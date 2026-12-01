@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Carbamazepine"
 predicted_indications: ["trigeminal nerve neoplasm", "beta-ketothiolase deficiency", "Rett syndrome, congenital variant"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Carbamazepine: indikasi baharu diramal Neoplasma saraf trigeminal (tahap bukti L5). Indikasi asal: Epilepsi, neuralgia trigeminal…"
 ---
 
@@ -51,7 +51,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **neoplasma saraf trigeminal**,
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 8 daripada 8) |
 | Bilangan Pendaftaran | 8 (sah: 8) |
-| Bilangan Kelulusan | 8 pendaftaran (semua produk bahan tunggal yang sah) |
+| Bilangan Kelulusan | 8 (sah: 8) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

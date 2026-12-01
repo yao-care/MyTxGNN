@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Fenofibrate"
 predicted_indications: ["cholesterol-ester transfer protein deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Fenofibrate: indikasi baharu diramal Kekurangan protein pemindahan ester kolesterol (CETP deficiency) (tahap bukti L5). Indikasi asal: Hipertrigliseridemia dan hiperlipidemia (hubungan yang direkodka…"
 ---
 
@@ -52,7 +52,7 @@ Fenofibrate ialah agonis PPAR-alfa yang pada asalnya direkodkan dalam graf penge
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 14 daripada 14) |
 | Bilangan Pendaftaran | 14 (sah: 14) |
-| Bilangan Kelulusan | 13 pendaftaran (10 produk tunggal, 3 produk gabungan) |
+| Bilangan Kelulusan | 14 (sah: 14) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

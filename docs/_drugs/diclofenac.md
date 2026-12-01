@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Diclofenac"
 predicted_indications: ["hypotrichosis simplex of the scalp", "acromesomelic dysplasia, Hunter-Thompson type", "pseudoachondroplasia", "brachyolmia", "brachyolmia-amelogenesis imperfecta syndrome", "congenital hypotrichosis milia", "myosclerosis", "diffuse alopecia areata", "juvenile idiopathic arthritis", "WHIM syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Diclofenac: indikasi baharu diramal Hypotrichosis simplex of the scalp (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 82 (sah: 79)"
 ---
 
@@ -50,7 +50,7 @@ Diclofenac ialah ubat anti-radang bukan steroid (NSAID) yang berdaftar di Malays
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 79 daripada 82) |
 | Bilangan Pendaftaran | 82 (sah: 79) |
-| Bilangan Lesen | 81 lesen produk tunggal yang sah |
+| Bilangan Lesen | 82 (sah: 79) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

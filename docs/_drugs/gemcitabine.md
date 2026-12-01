@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Gemcitabine"
 predicted_indications: ["rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "villoglandular endometrial endometrioid adenocarcinoma", "endometrial mixed adenocarcinoma", "endometrial mucinous adenocarcinoma", "cervical mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "mucin-rich endometrial endometrioid adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Gemcitabine: indikasi baharu diramal Adenokarsinoma mukinus rektum (tahap bukti L5). Indikasi asal: Kanser ovari (hubungan yang direkodkan dalam graf pengetahuan"
 ---
 
@@ -52,7 +52,7 @@ Gemcitabine ialah ubat sitotoksik (analog nukleosida) yang, menurut hubungan yan
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 16 daripada 16) |
 | Bilangan Pendaftaran | 16 (sah: 16) |
-| Bilangan Kelulusan | 16 pendaftaran (semua produk bahan tunggal, sah) |
+| Bilangan Kelulusan | 16 (sah: 16) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

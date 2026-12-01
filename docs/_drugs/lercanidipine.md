@@ -11,7 +11,7 @@ brands: []
 permalink: /drugs/lercanidipine/
 nav_exclude: true
 search_exclude: true
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -28,6 +28,6 @@ evidence_level: N/A
 | **Nama Ubat** | Lercanidipine |
 | **ID DrugBank** | [DB00528](https://go.drugbank.com/drugs/DB00528) |
 | **Ramalan DL (≥0.7)** | 9 |
-| **Status NPRA** | Approved |
+| **Status NPRA** | Dipasarkan (pendaftaran sah: 4 daripada 4) |
 
 ---

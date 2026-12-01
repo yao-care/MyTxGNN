@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Imatinib"
 predicted_indications: ["heart fibrosarcoma", "fibroblastic neoplasm", "conventional fibrosarcoma", "kidney fibrosarcoma", "low grade fibromyxoid sarcoma", "liposarcoma", "liver fibrosarcoma", "autosomal recessive familial Mediterranean fever", "ovarian myxoid liposarcoma", "familial rhabdoid tumor"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Imatinib: indikasi baharu diramal Heart fibrosarcoma (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 22 (sah: 22)"
 ---
 
@@ -50,7 +50,7 @@ Imatinib ialah perencat tirosin kinase. Menurut literatur yang dikumpulkan, ia m
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 22 daripada 22) |
 | Bilangan Pendaftaran | 22 (sah: 22) |
-| Bilangan Lesen | 22 |
+| Bilangan Lesen | 22 (sah: 22) |
 | Keputusan yang Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "GUAIACOL"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Guaiacol: indikasi baharu diramal Penyakit rongga hidung (tahap bukti L5). Indikasi asal: Faringitis, selesema, rinitis…"
 ---
 
@@ -50,7 +50,7 @@ Guaiacol ialah bahan yang dikaitkan dengan keadaan saluran pernafasan atas (fari
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
 | Bilangan Pendaftaran | 2 (sah: 2) |
-| Bilangan Kelulusan | 2 pendaftaran (kedua-duanya produk kombinasi) |
+| Bilangan Kelulusan | 2 (sah: 2) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

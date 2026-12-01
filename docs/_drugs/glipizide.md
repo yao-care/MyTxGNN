@@ -11,7 +11,7 @@ brands: []
 permalink: /drugs/glipizide/
 nav_exclude: true
 search_exclude: true
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -28,6 +28,6 @@ evidence_level: N/A
 | **Nama Ubat** | Glipizide |
 | **ID DrugBank** | [DB01067](https://go.drugbank.com/drugs/DB01067) |
 | **Ramalan DL (≥0.7)** | 12 |
-| **Status NPRA** | Approved |
+| **Status NPRA** | Dipasarkan (pendaftaran sah: 2 daripada 2) |
 
 ---

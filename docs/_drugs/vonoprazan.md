@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Vonoprazan"
 predicted_indications: ["peptic ulcer perforation", "hiatus hernia (disease)", "achlorhydria", "cascade stomach", "Dieulafoy lesion", "pylorospasm", "gastric dilatation", "hemorrhagic duodenitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Vonoprazan: indikasi baharu diramal Perforasi ulser peptik (tahap bukti L5). Indikasi asal: Tiada teks indikasi diluluskan dalam rekod lesen tempatan"
 ---
 
@@ -50,7 +50,7 @@ Vonoprazan ialah penyekat asid bersaing kalium (P-CAB) yang menekan rembesan asi
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 4 daripada 4) |
 | Bilangan Pendaftaran | 4 (sah: 4) |
-| Bilangan Kelulusan | 4 lesen (semua produk tunggal, sah) |
+| Bilangan Kelulusan | 4 (sah: 4) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

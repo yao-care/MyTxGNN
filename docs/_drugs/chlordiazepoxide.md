@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Chlordiazepoxide"
 predicted_indications: ["insomnia (disease)", "cauda equina syndrome", "obsolete neurogenic bladder (disease)", "attention deficit hyperactivity disorder, inattentive type", "specific developmental disorder", "sleep disorder, initiating and maintaining sleep", "hallucinogen abuse", "antidepressant type abuse", "barbiturate abuse", "myofascial pain syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Chlordiazepoxide: indikasi baharu diramal Insomnia (tahap bukti L5). Indikasi asal: Tiada teks indikasi dalam rekod lesen tempatan"
 ---
 
@@ -52,7 +52,7 @@ Chlordiazepoxide ialah benzodiazepin yang bertindak sebagai penenang dan antians
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
 | Bilangan Pendaftaran | 1 (sah: 1) |
-| Bilangan Kelulusan | 1 lesen (produk kombinasi) |
+| Bilangan Kelulusan | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

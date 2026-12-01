@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Nefopam"
 predicted_indications: ["tetanic cataract", "craniostenosis cataract", "diabetes mellitus type 2 associated cataract", "immature cataract", "mature cataract", "nuclear senile cataract", "cortical cataract", "senile cataract", "diabetic cataract", "lumbar spinal stenosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Nefopam: indikasi baharu diramal Tetanic cataract (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)"
 ---
 
@@ -52,7 +52,7 @@ Nefopam ialah analgesik bukan opioid yang bertindak secara pusat dan didaftarkan
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
 | Bilangan Pendaftaran | 1 (sah: 1) |
-| Bilangan Kelulusan | 1 pendaftaran (suntikan, status sah) |
+| Bilangan Kelulusan | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Wajar Dipertimbangkan (atau Tidak)?

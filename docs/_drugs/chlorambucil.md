@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "CHLORAMBUCIL"
 predicted_indications: ["ALK-positive large B-cell lymphoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "pulmonary blastoma", "small cell lung carcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Chlorambucil: indikasi baharu diramal ALK-positive large B-cell lymphoma (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)"
 ---
 
@@ -52,7 +52,7 @@ Chlorambucil ialah agen pengalkil sitotoksik. Skor ini datang daripada model TxG
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
 | Bilangan Pendaftaran | 1 (sah: 1) |
-| Bilangan Lesen | 1 |
+| Bilangan Lesen | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

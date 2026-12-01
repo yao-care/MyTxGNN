@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Prednisolone acetate"
 predicted_indications: ["serous conjunctivitis except viral", "chronic follicular conjunctivitis", "parasitic conjunctivitis", "conjunctival folliculosis", "papillary conjunctivitis", "Angelucci syndrome", "pseudomembranous conjunctivitis", "acute hemorrhagic conjunctivitis", "vernal conjunctivitis", "postinfectious vasculitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Prednisolone Acetate: indikasi baharu diramal Serous conjunctivitis except viral (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 6 (sah: 6)"
 ---
 
@@ -52,7 +52,7 @@ Untuk ramalan teratas ini, **tiada satu pun ujian klinikal atau penerbitan** yan
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 6 daripada 6) |
 | Bilangan Pendaftaran | 6 (sah: 6) |
-| Bilangan Kelulusan | 6 pendaftaran (4 produk tunggal, 2 produk kombinasi) |
+| Bilangan Kelulusan | 6 (sah: 6) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

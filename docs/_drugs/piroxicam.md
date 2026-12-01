@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Piroxicam"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "WHIM syndrome", "rheumatoid nodulosis", "juvenile idiopathic arthritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Piroxicam: indikasi baharu diramal Colobomatous microphthalmia-rhizomelic dysplasia syndrome (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 8 (sah: 8)"
 ---
 
@@ -54,7 +54,7 @@ Perlu diingat bahawa penggunaan NSAID dalam JIA sudah wujud, jadi ini bukan peng
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 8 daripada 8) |
 | Bilangan Pendaftaran | 8 (sah: 8) |
-| Bilangan Kelulusan | 8 pendaftaran (semua produk sah, ramuan tunggal) |
+| Bilangan Kelulusan | 8 (sah: 8) |
 | Keputusan Disyorkan | Hold (soalan penyelidikan; bukan Go) |
 
 ---

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "PROPYLENE GLYCOL"
 predicted_indications: ["bronchitis", "severe nonproliferative diabetic retinopathy", "diabetic retinopathy", "cortical cataract", "nuclear senile cataract", "senile cataract", "diabetic cataract", "mature cataract", "immature cataract", "tetanic cataract"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Propylene Glycol: indikasi baharu diramal Bronkitis (tahap bukti L5). Indikasi asal: Sindrom mata kering dan xerophthalmia (hubungan direkodkan dalam graf…"
 ---
 
@@ -50,7 +50,7 @@ Propylene glycol ialah bahan yang digunakan dalam produk penjagaan mata, dan hub
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
 | Bilangan Pendaftaran | 1 (sah: 1) |
-| Bilangan kelulusan | 3 pendaftaran (2 produk tunggal, 1 produk gabungan) |
+| Bilangan kelulusan | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah (atau Tidak)?

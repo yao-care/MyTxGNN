@@ -9,7 +9,7 @@ kg_predictions: 42
 dl_predictions: 0
 brands: []
 permalink: /drugs/midostaurin/
-last_modified_at: 2026-10-29
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -26,6 +26,6 @@ evidence_level: N/A
 | **Nama Ubat** | Midostaurin |
 | **ID DrugBank** | [DB06595](https://go.drugbank.com/drugs/DB06595) |
 | **Ramalan DL (≥0.7)** | 0 |
-| **Status NPRA** | Approved |
+| **Status NPRA** | Dipasarkan (pendaftaran sah: 2 daripada 2) |
 
 ---

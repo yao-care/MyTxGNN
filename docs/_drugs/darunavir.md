@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "DARUNAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Darunavir: indikasi baharu diramal Simian immunodeficiency virus infection (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)"
 ---
 
@@ -52,7 +52,7 @@ tetapi setakat ini hanya terdapat **0 percubaan klinikal** dan **4 penerbitan** 
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
 | Bilangan Pendaftaran | 1 (sah: 1) |
-| Bilangan Kelulusan | 1 pendaftaran (MAL19046001ARZ) |
+| Bilangan Kelulusan | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 Nota: Kajian yang diperoleh menggunakan model makak SIV, iaitu jangkitan haiwan. Tiada kajian yang menilai darunavir secara langsung untuk penyakit ini, jadi tahap bukti ditetapkan pada L5 mengikut had yang ditetapkan, walaupun data terkumpul menandakan L4 secara praklinikal.

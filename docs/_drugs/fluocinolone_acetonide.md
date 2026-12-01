@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "FLUOCINOLONE ACETONIDE"
 predicted_indications: ["lichen planus pemphigoides"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Fluocinolone Acetonide: indikasi baharu diramal Lichen planus pemphigoides (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 3 (sah: 3)"
 ---
 
@@ -50,7 +50,7 @@ Fluocinolone acetonide ialah kortikosteroid topikal berkuasa tinggi yang hubunga
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 3 daripada 3) |
 | Bilangan Pendaftaran | 3 (sah: 3) |
-| Bilangan Kelulusan | 3 lesen (1 produk bahan tunggal, 2 produk kombinasi) |
+| Bilangan Kelulusan | 3 (sah: 3) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Beclomethasone Dipropionate"
 predicted_indications: ["atopic eczema"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Beclomethasone Dipropionate: indikasi baharu diramal Ekzema atopik (tahap bukti L5). Indikasi asal: Asma, asma intrinsik, asma alergi, rinitis alergi, rinitis vasomotor…"
 ---
 
@@ -52,7 +52,7 @@ tetapi setakat ini **tiada ujian klinikal berdaftar** dan hanya **9 penerbitan**
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 27 daripada 27) |
 | Bilangan Pendaftaran | 27 (sah: 27) |
-| Bilangan Kelulusan | 27 pendaftaran (15 produk tunggal, 12 produk kombinasi) |
+| Bilangan Kelulusan | 27 (sah: 27) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

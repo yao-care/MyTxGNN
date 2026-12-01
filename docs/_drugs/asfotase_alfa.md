@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Asfotase alfa"
 predicted_indications: ["mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies", "Steel syndrome", "exocrine pancreatic insufficiency", "Scheie syndrome", "Hurler syndrome", "lysosomal storage disease with skeletal involvement", "familial apolipoprotein C-II deficiency", "esophageal varices without bleeding", "esophageal varices with bleeding", "cystinosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Asfotase Alfa: indikasi baharu diramal Gangguan fosforilasi oksidatif mitokondria akibat anomali DNA nukleus (tahap bukti L5). Indikasi asal: Tiada maklumat (teks indikasi pada lesen tidak tersedia)"
 ---
 
@@ -52,7 +52,7 @@ Ramalan ini hanya berasaskan model (tahap bukti L5).
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
 | Bilangan Pendaftaran | 2 (sah: 2) |
-| Bilangan Kelulusan | 2 lesen berdaftar |
+| Bilangan Kelulusan | 2 (sah: 2) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

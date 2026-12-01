@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Entacapone"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "lethal infantile mitochondrial myopathy", "Lewy body dementia", "fructose-1,6-bisphosphatase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "progressive supranuclear palsy-corticobasal syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Entacapone: indikasi baharu diramal PLA2G6-associated neurodegeneration (tahap bukti L5). Indikasi asal: Penyakit Parkinson (hubungan yang direkodkan dalam graf pengetahuan"
 ---
 
@@ -52,7 +52,7 @@ Entacapone ialah perencat COMT periferi yang digunakan sebagai tambahan kepada l
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 11 daripada 11) |
 | Bilangan Pendaftaran | 11 (sah: 11) |
-| Bilangan Kelulusan | 11 lesen (3 produk bahan tunggal, 8 produk kombinasi) |
+| Bilangan Kelulusan | 11 (sah: 11) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

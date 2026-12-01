@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Tamoxifen"
 predicted_indications: ["mammary Paget disease", "Ehrlich tumor carcinoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Tamoxifen: indikasi baharu diramal Penyakit Paget payudara (mammary Paget disease) (tahap bukti L5). Indikasi asal: Tiada data (teks petunjuk kelulusan dalam rekod lesen kosong)"
 ---
 
@@ -54,7 +54,7 @@ Bukti langsung bahawa tamoxifen merawat penyakit ini adalah sangat terhad, jadi 
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
 | Bilangan Pendaftaran | 1 (sah: 1) |
-| Bilangan Kelulusan | 1 pendaftaran (MAL19870703ARZ) |
+| Bilangan Kelulusan | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold |
 
 ---

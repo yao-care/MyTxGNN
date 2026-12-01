@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Cyanocobalamin"
 predicted_indications: ["biotin metabolic disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Cyanocobalamin: indikasi baharu diramal biotin metabolic disease (tahap bukti L5). Indikasi asal: Kekurangan vitamin B12, anemia pernisiosa…"
 ---
 
@@ -53,7 +53,7 @@ Model TxGNN (pembelajaran mendalam) meramalkan ia mungkin berkesan untuk **penya
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 470 daripada 486) |
 | Bilangan Pendaftaran | 486 (sah: 470) |
-| Bilangan Kelulusan | Sekurang-kurangnya 428 pendaftaran (13 produk bahan tunggal, 415 produk kombinasi) |
+| Bilangan Kelulusan | 486 (sah: 470) |
 | Keputusan yang Disyorkan | Hold (Tangguh) |
 
 ---

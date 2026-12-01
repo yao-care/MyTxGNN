@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Ranibizumab"
 predicted_indications: ["tetanic cataract", "immature cataract", "mature cataract", "craniostenosis cataract", "diabetes mellitus type 2 associated cataract", "nuclear senile cataract", "cortical cataract", "senile cataract", "hemorrhagic disease of newborn"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ranibizumab: indikasi baharu diramal Tetanic cataract (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)"
 ---
 
@@ -50,7 +50,7 @@ Ranibizumab ialah serpihan Fab antibodi anti-VEGF-A yang diberikan melalui sunti
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
 | Bilangan Pendaftaran | 1 (sah: 1) |
-| Bilangan Kelulusan | 1 pendaftaran |
+| Bilangan Kelulusan | 1 (sah: 1) |
 | Keputusan yang Disyorkan | Hold (Tangguh) |
 
 Nota: Tahap bukti ditetapkan pada L5 kerana tiada kajian yang dipetik mengkaji katarak matang sebagai penyakit sasaran rawatan ranibizumab secara langsung. Penerbitan yang ada hanya berkaitan dengan pembedahan katarak bersama rawatan retina.

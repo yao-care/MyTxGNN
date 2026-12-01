@@ -11,7 +11,7 @@ brands: []
 permalink: /drugs/tolbutamide/
 nav_exclude: true
 search_exclude: true
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -28,6 +28,6 @@ evidence_level: N/A
 | **Nama Ubat** | Tolbutamide |
 | **ID DrugBank** | [DB01124](https://go.drugbank.com/drugs/DB01124) |
 | **Ramalan DL (≥0.7)** | 12 |
-| **Status NPRA** | Approved |
+| **Status NPRA** | Tidak dipasarkan (tiada pendaftaran semasa: 1 daripada 1 dibatalkan, tamat tempoh atau tidak lagi tersenarai dalam daftar NPRA) |
 
 ---
