@@ -58,7 +58,7 @@ Piperacillin ialah antibiotik beta-laktam (kumpulan penisilin) yang digunakan un
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci tentang mekanisme tindakan (MOA) pada masa ini tidak tersedia daripada data yang dikumpulkan untuk laporan ini. Berdasarkan maklumat sedia ada, piperacillin tergolong dalam kelas antibiotik beta-laktam yang merencat sintesis dinding sel bakteria.
+Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Piperacillin ialah (terjemahan tidak rasmi): “Perencat protein pengikat penisilin bakteria”. Teks asal bahasa Inggeris: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; diakses 2026-12-01). Berdasarkan maklumat sedia ada, piperacillin tergolong dalam kelas antibiotik beta-laktam yang merencat sintesis dinding sel bakteria.
 
 Penilaian terhadap data yang dikumpulkan menyimpulkan bahawa **tiada hubungan mekanistik yang boleh dipercayai** antara piperacillin dengan rheumatoid arthritis. Piperacillin tidak diketahui mempunyai aktiviti imunomodulasi atau anti-radang yang relevan kepada penyakit ini. Skor TxGNN yang tinggi (0.9994) hanyalah ramalan model dan bukan bukti klinikal.
 
@@ -142,11 +142,12 @@ Nota tambahan: piperacillin memerlukan pelarasan dos pada gangguan buah pinggang
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "produk juga tidak berdaftar di Malaysia" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
 
 <!-- review:end log -->
 

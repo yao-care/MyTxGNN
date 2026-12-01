@@ -61,7 +61,7 @@ tetapi buat masa ini terdapat **0 percubaan klinikal** dan **0 penerbitan** yang
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data mekanisme tindakan (MOA) tidak tersedia dalam data yang dihimpunkan untuk laporan ini. Berdasarkan farmakologi antasid secara umum, magnesium trisilikat meneutralkan asid gastrik dan membentuk lapisan gel silika pelindung di atas mukosa. Maklumat ini adalah inferens am dan tidak disokong oleh data yang dibekalkan.
+Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Magnesium Trisilicate ialah (terjemahan tidak rasmi): “Meneutralkan asid”. Teks asal bahasa Inggeris: "Neutralises acid" ([ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633), CC BY-SA 3.0; diakses 2026-12-01). Berdasarkan farmakologi antasid secara umum, magnesium trisilikat meneutralkan asid gastrik dan membentuk lapisan gel silika pelindung di atas mukosa. Maklumat ini adalah inferens am dan tidak disokong oleh data yang dibekalkan.
 
 Gastroduodenitis ialah keradangan mukosa gaster dan duodenum. Skor ramalan ini datang daripada model TxGNN (pembelajaran mendalam) dan mungkin mencerminkan persamaan yang dipelajari model antara penyakit berkaitan (ulser peptik, GERD, esofagitis, dispepsia), bukan bukti biologi, jadi mekanisme peneutralan asid dan perlindungan mukosa mungkin relevan. Oleh sebab itu, ramalan ini lebih tepat dianggap sebagai lanjutan penggunaan semasa dalam saluran gastrousus atas berbanding pengalihan guna (repurposing) yang sebenar.
 
@@ -133,11 +133,12 @@ Ramalan ini hanya berasaskan model (L5) tanpa sebarang percubaan klinikal atau p
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Semua 15 pendaftaran ialah produk kombinasi dan berstatus sah.“ → Pendaftaran yang direkodkan ialah produk kombinasi; bilangan dan status pendaftaran semasa… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633) |
 
 <!-- review:end log -->
 

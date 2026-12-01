@@ -60,7 +60,7 @@ Model TxGNN meramalkan ubat ini mungkin berkesan untuk **Gout (gout)**, tetapi *
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci tentang mekanisme tindakan tidak tersedia dalam data yang dikumpulkan untuk laporan ini. Articaine diketahui sebagai anestetik tempatan jenis amida yang menyekat saluran natrium bergerbang voltan.
+Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Articaine Hydrochloride ialah (terjemahan tidak rasmi): “Penyekat subunit alfa saluran natrium”. Teks asal bahasa Inggeris: "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0; diakses 2026-12-01). Articaine diketahui sebagai anestetik tempatan jenis amida yang menyekat saluran natrium bergerbang voltan.
 
 Gout disebabkan oleh pemendapan kristal monosodium urat dan keradangan yang didorong oleh inflamasom NLRP3. Proses ini tidak berkaitan dengan penyekatan saluran natrium, jadi **tiada kaitan mekanistik yang kukuh** dapat ditunjukkan. Skor yang tinggi (0,9958) hanyalah hasil ramalan model dan tidak disokong oleh sebarang kajian. Skor ini tidak boleh ditafsirkan sebagai bukti keberkesanan.
 
@@ -125,11 +125,12 @@ Ramalan ini hanya berasaskan model, tanpa ujian klinikal atau literatur yang men
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Ketiga-tiga lesen yang sah ialah produk gabungan (articaine bersama adrenalin/epinefrin), …“ → Lesen yang direkodkan ialah produk gabungan (articaine bersama adrenalin/epinefrin), dan t… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819) |
 
 <!-- review:end log -->
 

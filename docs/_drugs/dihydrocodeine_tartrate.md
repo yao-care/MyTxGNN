@@ -61,7 +61,7 @@ tetapi **tiada percubaan klinikal** dan **tiada penerbitan** yang mengkaji penya
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci tentang mekanisme tindakan dihydrocodeine tidak tersedia dalam data yang dikompilasi untuk laporan ini. Secara umum, dihydrocodeine ialah agonis opioid dengan kesan antitusif dan analgesik. Kaitan dengan penyakit rongga hidung hanya boleh dihuraikan secara spekulatif, misalnya melalui kelegaan gejala seperti batuk atau hingus.
+Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Dihydrocodeine Tartrate ialah (terjemahan tidak rasmi): “Agonis reseptor opioid mu”. Teks asal bahasa Inggeris: "Mu opioid receptor agonist" ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0; diakses 2026-12-01). Secara umum, dihydrocodeine ialah agonis opioid dengan kesan antitusif dan analgesik. Kaitan dengan penyakit rongga hidung hanya boleh dihuraikan secara spekulatif, misalnya melalui kelegaan gejala seperti batuk atau hingus.
 
 Skor TxGNN yang tinggi (0,9999) ialah ramalan berasaskan model sahaja. Tiada data klinikal atau literatur yang mengesahkan hubungan ini, dan kesamaan dengan indikasi asal masih belum dinilai. Ramalan ini tidak boleh disahkan buat masa ini.
 
@@ -124,11 +124,12 @@ Ramalan untuk penyakit rongga hidung hanya bersandarkan skor model; tiada percub
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Ketiga-tiga lesen ialah produk bahan tunggal dan masih sah.“ → Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran te… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
 
 <!-- review:end log -->
 

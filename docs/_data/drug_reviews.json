@@ -27541,6 +27541,318 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-alfentanil_hydrochloride-1",
+   "drug": "alfentanil_hydrochloride",
+   "file": "alfentanil_hydrochloride.md",
+   "action": "mechanism",
+   "claim": "Data terperinci tentang mekanisme tindakan alfentanil tidak tersedia dalam data yang dikumpulkan untuk laporan ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Alfentanil Hydrochloride ialah (terjemahan tidak rasmi): “Agonis reseptor opioid mu”. Teks asal bahasa Inggeris: \"Mu opioid receptor agonist\" ([ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531",
+     "accessed": "2026-12-01",
+     "excerpt": "Mu opioid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200531",
+     "note": "ChEMBL records this mechanism under the salt form (alfentanil hydrochloride) of the same active substance",
+     "translation": "Agonis reseptor opioid mu",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-amodiaquine-1",
+   "drug": "amodiaquine",
+   "file": "amodiaquine.md",
+   "action": "mechanism",
+   "claim": "Data mekanisme tindakan (MOA) terperinci tidak tersedia pada masa ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Amodiaquine ialah (terjemahan tidak rasmi): “Perencat feriprotoporfirin IX”. Teks asal bahasa Inggeris: \"Ferriprotoporphyrin IX inhibitor\" ([ChEMBL CHEMBL1357648 (amodiaquine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1357648), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1357648 (amodiaquine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1357648",
+     "accessed": "2026-12-01",
+     "excerpt": "Ferriprotoporphyrin IX inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1357648",
+     "note": "ChEMBL records this mechanism under the salt form (amodiaquine hydrochloride) of the same active substance",
+     "translation": "Perencat feriprotoporfirin IX",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-antazoline_hydrochloride-1",
+   "drug": "antazoline_hydrochloride",
+   "file": "antazoline_hydrochloride.md",
+   "action": "mechanism",
+   "claim": "Data mekanisme tindakan (MOA) terperinci tidak tersedia dalam data yang dikumpulkan untuk laporan ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Antazoline Hydrochloride ialah (terjemahan tidak rasmi): “Antagonis reseptor histamin H1”. Teks asal bahasa Inggeris: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1200550 (antazoline phosphate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200550), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200550 (antazoline phosphate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200550",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200550",
+     "note": "ChEMBL records this mechanism under the salt form (antazoline phosphate) of the same active substance",
+     "translation": "Antagonis reseptor histamin H1",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-articaine_hydrochloride-1",
+   "drug": "articaine_hydrochloride",
+   "file": "articaine_hydrochloride.md",
+   "action": "mechanism",
+   "claim": "Data terperinci tentang mekanisme tindakan tidak tersedia dalam data yang dikumpulkan untuk laporan ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Articaine Hydrochloride ialah (terjemahan tidak rasmi): “Penyekat subunit alfa saluran natrium”. Teks asal bahasa Inggeris: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200819",
+     "note": "ChEMBL records this mechanism under the salt form (articaine hydrochloride) of the same active substance",
+     "translation": "Penyekat subunit alfa saluran natrium",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-avibactam_sodium-1",
+   "drug": "avibactam_sodium",
+   "file": "avibactam_sodium.md",
+   "action": "mechanism",
+   "claim": "Data mekanisme tindakan terperinci tidak tersedia dalam data yang dikumpulkan untuk laporan ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Avibactam Sodium ialah (terjemahan tidak rasmi): “Perencat beta-laktamase TEM bakteria”. Teks asal bahasa Inggeris: \"Bacterial beta-lactamase TEM inhibitor\" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial beta-lactamase TEM inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2107817",
+     "note": "ChEMBL records this mechanism under the salt form (avibactam sodium) of the same active substance",
+     "translation": "Perencat beta-laktamase TEM bakteria",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-cefoperazone-1",
+   "drug": "cefoperazone",
+   "file": "cefoperazone.md",
+   "action": "mechanism",
+   "claim": "Data terperinci mengenai mekanisme tindakan cefoperazone tidak tersedia pada masa ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Cefoperazone ialah (terjemahan tidak rasmi): “Perencat protein pengikat penisilin bakteria”. Teks asal bahasa Inggeris: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200482",
+     "note": "ChEMBL records this mechanism under the salt form (cefoperazone sodium) of the same active substance",
+     "translation": "Perencat protein pengikat penisilin bakteria",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-choline_salicylate-1",
+   "drug": "choline_salicylate",
+   "file": "choline_salicylate.md",
+   "action": "mechanism",
+   "claim": "Data terperinci mengenai mekanisme tindakan (MOA) tidak tersedia pada masa ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Choline Salicylate ialah (terjemahan tidak rasmi): “Agen diagnostik”. Teks asal bahasa Inggeris: \"Diagnostic agent\" ([ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2095207 (choline c-11): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207",
+     "accessed": "2026-12-01",
+     "excerpt": "Diagnostic agent",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2095207",
+     "note": "ChEMBL records this mechanism under the salt form (choline c-11) of the same active substance",
+     "translation": "Agen diagnostik",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-clavulanic_acid-1",
+   "drug": "clavulanic_acid",
+   "file": "clavulanic_acid.md",
+   "action": "mechanism",
+   "claim": "Data terperinci mengenai mekanisme tindakan tidak tersedia buat masa ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Clavulanic Acid ialah (terjemahan tidak rasmi): “Perencat beta-laktamase TEM bakteria”. Teks asal bahasa Inggeris: \"Bacterial beta-lactamase TEM inhibitor\" ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial beta-lactamase TEM inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1003",
+     "note": "ChEMBL records this mechanism under the salt form (clavulanate potassium) of the same active substance",
+     "translation": "Perencat beta-laktamase TEM bakteria",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-dihydrocodeine_tartrate-1",
+   "drug": "dihydrocodeine_tartrate",
+   "file": "dihydrocodeine_tartrate.md",
+   "action": "mechanism",
+   "claim": "Data terperinci tentang mekanisme tindakan dihydrocodeine tidak tersedia dalam data yang dikompilasi untuk laporan ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Dihydrocodeine Tartrate ialah (terjemahan tidak rasmi): “Agonis reseptor opioid mu”. Teks asal bahasa Inggeris: \"Mu opioid receptor agonist\" ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266",
+     "accessed": "2026-12-01",
+     "excerpt": "Mu opioid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2062266",
+     "note": "ChEMBL records this mechanism under the salt form (dihydrocodeine bitartrate) of the same active substance",
+     "translation": "Agonis reseptor opioid mu",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-magnesium_trisilicate-1",
+   "drug": "magnesium_trisilicate",
+   "file": "magnesium_trisilicate.md",
+   "action": "mechanism",
+   "claim": "Data mekanisme tindakan (MOA) tidak tersedia dalam data yang dihimpunkan untuk laporan ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Magnesium Trisilicate ialah (terjemahan tidak rasmi): “Meneutralkan asid”. Teks asal bahasa Inggeris: \"Neutralises acid\" ([ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633",
+     "accessed": "2026-12-01",
+     "excerpt": "Neutralises acid",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2096633",
+     "note": "ChEMBL records this mechanism under the salt form (magnesium trisilicate) of the same active substance",
+     "translation": "Meneutralkan asid",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-piperacillin-1",
+   "drug": "piperacillin",
+   "file": "piperacillin.md",
+   "action": "mechanism",
+   "claim": "Data terperinci tentang mekanisme tindakan (MOA) pada masa ini tidak tersedia daripada data yang dikumpulkan untuk laporan ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Piperacillin ialah (terjemahan tidak rasmi): “Perencat protein pengikat penisilin bakteria”. Teks asal bahasa Inggeris: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200820",
+     "note": "ChEMBL records this mechanism under the salt form (piperacillin sodium) of the same active substance",
+     "translation": "Perencat protein pengikat penisilin bakteria",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "my-moa-20261201-streptomycin-1",
+   "drug": "streptomycin",
+   "file": "streptomycin.md",
+   "action": "mechanism",
+   "claim": "Data terperinci tentang mekanisme tindakan (MOA) tidak tersedia dalam data yang dihimpunkan untuk laporan ini.",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Streptomycin ialah (terjemahan tidak rasmi): “Perencat ribosom bakteria 70S”. Teks asal bahasa Inggeris: \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3184791",
+     "note": "ChEMBL records this mechanism under the salt form (streptomycin sulfate) of the same active substance",
+     "translation": "Perencat ribosom bakteria 70S",
+     "translation_lang": "ms",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

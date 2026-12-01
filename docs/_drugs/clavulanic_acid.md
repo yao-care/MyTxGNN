@@ -56,7 +56,7 @@ tetapi setakat ini **tiada ujian klinikal** dan hanya **4 penerbitan** yang tida
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci mengenai mekanisme tindakan tidak tersedia buat masa ini. Asid klavulanik diketahui sebagai perencat beta-laktamase yang memulihkan aktiviti antibiotik beta-laktam terhadap bakteria penghasil enzim tersebut.
+Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Clavulanic Acid ialah (terjemahan tidak rasmi): “Perencat beta-laktamase TEM bakteria”. Teks asal bahasa Inggeris: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; diakses 2026-12-01). Asid klavulanik diketahui sebagai perencat beta-laktamase yang memulihkan aktiviti antibiotik beta-laktam terhadap bakteria penghasil enzim tersebut.
 
 Namun, hubungan mekanistik dengan Ureaplasma sukar dipertahankan. Ureaplasma tidak mempunyai dinding sel, justeru secara semula jadi rintang terhadap antibiotik beta-laktam, dan asid klavulanik sendiri tidak mempunyai aktiviti terhadapnya. Skor yang tinggi berkemungkinan mencerminkan kedekatan rangkaian dengan indikasi uretritis dan jangkitan urogenital yang lain, bukan kesesuaian mekanistik sebenar. Tiada hubungan yang munasabah secara biologi dikenal pasti.
 
@@ -122,11 +122,12 @@ Tiada kajian yang mengkaji penyakit ini secara langsung, dan Ureaplasma secara s
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Kesemua 20 lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan a…“ → Lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan asid klavula… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003) |
 
 <!-- review:end log -->
 

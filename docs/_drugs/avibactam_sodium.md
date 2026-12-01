@@ -55,7 +55,7 @@ Avibactam sodium ialah perencat beta-laktamase bukan beta-laktam yang digunakan 
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data mekanisme tindakan terperinci tidak tersedia dalam data yang dikumpulkan untuk laporan ini. Berdasarkan maklumat yang diketahui, avibactam ialah perencat beta-laktamase kelas diazabisiklooktana yang memulihkan aktiviti antibiotik beta-laktam pasangan terhadap enzim Ambler kelas A, C dan sebahagian kelas D.
+Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Avibactam Sodium ialah (terjemahan tidak rasmi): “Perencat beta-laktamase TEM bakteria”. Teks asal bahasa Inggeris: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; diakses 2026-12-01). Berdasarkan maklumat yang diketahui, avibactam ialah perencat beta-laktamase kelas diazabisiklooktana yang memulihkan aktiviti antibiotik beta-laktam pasangan terhadap enzim Ambler kelas A, C dan sebahagian kelas D.
 
 *Mycobacterium tuberculosis* menghasilkan beta-laktamase kelas A berkod kromosom (BlaC). Kajian in vitro menunjukkan avibactam boleh merencat BlaC, justeru terdapat rasional antibakteria secara teori. Namun, ini belum disokong oleh sebarang kajian klinikal untuk penyakit ini. Avibactam dipasarkan hanya dalam bentuk kombinasi, dan penggunaannya dalam tuberkulosis bergantung pada pasangan beta-laktam serta bukan regimen yang mantap. Skor model (0,9911) ialah ramalan sahaja dan tidak boleh dianggap sebagai bukti keberkesanan.
 
@@ -107,11 +107,12 @@ Ramalan ini hanya berasaskan model tanpa sebarang ujian klinikal atau literatur 
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Kedua-dua produk ialah produk kombinasi dan berstatus sah.“ → Produk dalam jadual di atas ialah produk kombinasi. Status semasa setiap pendaftaran terda… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
 
 <!-- review:end log -->
 

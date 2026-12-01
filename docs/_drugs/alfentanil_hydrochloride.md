@@ -57,7 +57,7 @@ tetapi pada masa ini **tiada ujian klinikal** dan **tiada penerbitan** yang meny
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci tentang mekanisme tindakan alfentanil tidak tersedia dalam data yang dikumpulkan untuk laporan ini. Secara umumnya, alfentanil ialah agonis reseptor mu-opioid bertindak singkat.
+Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Alfentanil Hydrochloride ialah (terjemahan tidak rasmi): “Agonis reseptor opioid mu”. Teks asal bahasa Inggeris: "Mu opioid receptor agonist" ([ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531), CC BY-SA 3.0; diakses 2026-12-01). Secara umumnya, alfentanil ialah agonis reseptor mu-opioid bertindak singkat.
 
 Sindrom antidiuresis tidak wajar nefrogenik disebabkan oleh mutasi peningkatan fungsi pada reseptor vasopresin V2 (AVPR2) atau, dalam sesetengah kes, perubahan isyarat berkaitan GNAS. Ini menyebabkan penyerapan semula air oleh buah pinggang secara berterusan dan hiponatremia, dengan vasopresin arginina (AVP) yang tertekan.
 
@@ -97,6 +97,19 @@ Ramalan ini hanya berasaskan model (L5) tanpa sebarang ujian klinikal, literatur
 - Amaran dan kontraindikasi daripada sisipan pakej NPRA
 - Bukti praklinikal atau klinikal yang secara langsung mengkaji alfentanil dalam sindrom antidiuresis tidak wajar nefrogenik
 - Penilaian semula kaitan mekanisme dengan laluan reseptor vasopresin V2
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

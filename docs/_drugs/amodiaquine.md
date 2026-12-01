@@ -58,7 +58,7 @@ Amodiaquine ialah ubat antimalaria daripada kumpulan 4-aminokuinolin. Model TxGN
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data mekanisme tindakan (MOA) terperinci tidak tersedia pada masa ini. Amodiaquine ialah antimalaria kumpulan 4-aminokuinolin, tetapi data yang dikumpulkan untuk laporan ini tidak menunjukkan sebarang laluan mekanistik yang menghubungkannya dengan pembentukan semula vaskular paru-paru atau vasokonstriksi.
+Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Amodiaquine ialah (terjemahan tidak rasmi): “Perencat feriprotoporfirin IX”. Teks asal bahasa Inggeris: "Ferriprotoporphyrin IX inhibitor" ([ChEMBL CHEMBL1357648 (amodiaquine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1357648), CC BY-SA 3.0; diakses 2026-12-01). Amodiaquine ialah antimalaria kumpulan 4-aminokuinolin, tetapi data yang dikumpulkan untuk laporan ini tidak menunjukkan sebarang laluan mekanistik yang menghubungkannya dengan pembentukan semula vaskular paru-paru atau vasokonstriksi.
 
 Skor TxGNN yang tinggi (0,9925) ialah ramalan pengiraan sahaja. Skor ini tidak membuktikan keberkesanan klinikal dan perlu disahkan secara bebas melalui kajian praklinikal dan klinikal sebelum sebarang pertimbangan lanjut.
 
@@ -128,12 +128,13 @@ Ramalan hipertensi pulmonari hanya disokong oleh skor model (Tahap L5), tanpa uj
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Dipadam: "Butiran lesen (nombor kelulusan, bentuk dos) tidak disenaraikan dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | „Status pasaran: dipasarkan. Terdapat 1 lesen, dan kesemuanya sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jad… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL1357648 (amodiaquine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1357648) |
 
 <!-- review:end log -->
 

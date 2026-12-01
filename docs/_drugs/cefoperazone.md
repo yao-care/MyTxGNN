@@ -56,7 +56,7 @@ tetapi setakat ini **tiada ujian klinikal** dan **tiada penerbitan** yang mengka
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci mengenai mekanisme tindakan cefoperazone tidak tersedia pada masa ini. Cefoperazone ialah antibiotik sefalosporin yang dikumuhkan melalui hempedu dan mencapai kepekatan tinggi dalam hempedu. Secara teori, ini mungkin membantu dalam kolangitis akibat jangkitan bakteria.
+Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Cefoperazone ialah (terjemahan tidak rasmi): “Perencat protein pengikat penisilin bakteria”. Teks asal bahasa Inggeris: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482), CC BY-SA 3.0; diakses 2026-12-01). Cefoperazone ialah antibiotik sefalosporin yang dikumuhkan melalui hempedu dan mencapai kepekatan tinggi dalam hempedu. Secara teori, ini mungkin membantu dalam kolangitis akibat jangkitan bakteria.
 
 Namun, kolangitis sklerosis primer ialah penyakit fibrosis yang dimediasi oleh imuniti, dan bukan penyakit jangkitan semata-mata. Tiada mekanisme yang diketahui bahawa cefoperazone dapat mengubah perjalanan penyakit ini. Skor model yang tinggi tidak disokong oleh bukti klinikal atau mekanistik, jadi ramalan ini harus dianggap sebagai hipotesis awal sahaja.
 
@@ -124,12 +124,13 @@ Ramalan ini tidak disokong oleh sebarang ujian klinikal atau penerbitan, dan tia
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-17 | Bilangan pendaftaran: “dengan 8 lesen yang sah dan tiada yang dibatalkan” → “dengan lesen yang sah (bilangan semasa dalam Gambaran Ringkas); 1 nomb” | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products); [NPRA cancelled pharmaceutical products (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products_cancelled) |
 | 2026-11-24 | Dipadam: "Butiran lesen individu tidak tersedia dalam data ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482) |
 
 <!-- review:end log -->
 

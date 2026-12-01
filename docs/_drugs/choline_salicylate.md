@@ -54,7 +54,7 @@ Kolin salisilat ialah sejenis salisilat bukan asetil yang mempunyai kesan perenc
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci mengenai mekanisme tindakan (MOA) tidak tersedia pada masa ini. Kolin salisilat tergolong dalam kelas salisilat bukan asetil dengan aktiviti perencatan COX dan anti-radang.
+Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Choline Salicylate ialah (terjemahan tidak rasmi): “Agen diagnostik”. Teks asal bahasa Inggeris: "Diagnostic agent" ([ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207), CC BY-SA 3.0; diakses 2026-12-01). Kolin salisilat tergolong dalam kelas salisilat bukan asetil dengan aktiviti perencatan COX dan anti-radang.
 
 Angina Prinzmetal berpunca daripada spasma vaskular koronari. Salisilat bukan asetil tidak mempunyai mekanisme vasodilatasi atau antispasma yang mantap. Perencatan COX malah secara teori boleh memburukkan vasospasme dalam sesetengah keadaan kerana pengurangan prostasiklin. Oleh itu, ramalan ini tidak disokong oleh bukti klinikal mahupun mekanisme yang jelas, dan skor tinggi model semata-mata tidak mencukupi untuk membuat kesimpulan.
 
@@ -120,12 +120,13 @@ Ramalan Angina Prinzmetal hanya bergantung pada skor model, tanpa percubaan klin
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Dipadam: "Butiran setiap lesen tidak tersedia dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | „Data tempatan menunjukkan status pasaran **dipasarkan**, dengan 5 lesen, semuanya sah dan …“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL2095207 (choline c-11): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2095207) |
 
 <!-- review:end log -->
 

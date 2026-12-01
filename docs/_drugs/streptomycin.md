@@ -60,7 +60,7 @@ tetapi setakat ini **tiada ujian klinikal** berdaftar dan hanya **20 penerbitan*
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Data terperinci tentang mekanisme tindakan (MOA) tidak tersedia dalam data yang dihimpunkan untuk laporan ini. Berdasarkan maklumat sedia ada, streptomisin ialah antibiotik aminoglikosida bakterisid yang diketahui menghalang subunit ribosom 30S bakteria. Keberkesanannya dalam tuberkulosis dan jangkitan bakteria tertentu telah mapan, dan secara mekanisme ia mungkin terpakai kepada konjunktivitis yang disebabkan oleh bakteria sensitif.
+Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Streptomycin ialah (terjemahan tidak rasmi): “Perencat ribosom bakteria 70S”. Teks asal bahasa Inggeris: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791), CC BY-SA 3.0; diakses 2026-12-01). Berdasarkan maklumat sedia ada, streptomisin ialah antibiotik aminoglikosida bakterisid yang diketahui menghalang subunit ribosom 30S bakteria. Keberkesanannya dalam tuberkulosis dan jangkitan bakteria tertentu telah mapan, dan secara mekanisme ia mungkin terpakai kepada konjunktivitis yang disebabkan oleh bakteria sensitif.
 
 Kaitan antara indikasi asal dengan indikasi baharu bersifat tidak langsung. Literatur mengaitkan streptomisin dengan konjunktivitis terutamanya melalui tularemia (sindrom okuloglandular Parinaud) dan keratokonjunktivitis Brucella, kedua-duanya disebabkan patogen yang termasuk dalam indikasi asal. Terdapat juga laporan lama tentang konjunktivitis tuberkulosis yang dirawat dengan streptomisin (1950).
 
@@ -137,6 +137,19 @@ Sembilan ramalan lain turut dinilai dan semuanya disyorkan **Hold**:
 - **Vaskulitis pasca-jangkitan, gangguan pasca-bakteria, sindrom pasca-jangkitan, kardiomiopati Chagas, sindrom uremik hemolitik berkaitan jangkitan** (L5): tiada ujian klinikal atau literatur; tiada mekanisme yang menyokong. Antibiotik umumnya dielakkan dalam HUS akibat STEC, dan aminoglikosida berisiko nefrotoksik, justeru ramalan ini berpotensi membahayakan.
 - **Penyempitan uretra berjangkit, otitis externa, penyakit Lyme** (L4): bukti lama, deskriptif atau bukan klinikal; penyakit Lyme terutamanya melibatkan kajian rintangan streptomisin.
 - **Otitis interna berjangkit** (L5): bertentangan dengan profil keselamatan kerana streptomisin merosakkan telinga dalam.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL3184791 (streptomycin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3184791) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.
