@@ -55,7 +55,8 @@ jobs:
         run: python3 scripts/merge_duplicate_bundles.py
 
       - name: Exclude salt-part records   # 本藥只是另一個藥的鹽類／共晶／溶劑合物部分的登記（perindopril arginine 等）移出證據包（2026-11-24 第三輪，附依據）
-        run: python3 scripts/exclude_salt_part_records.py
+        run: |   # 2026-12-02：這支會 import requests（rebuild_licenses_by_ingredient），系統 python3 沒裝，改用 uv 環境
+          "$GITHUB_WORKSPACE/.venv/bin/python" scripts/exclude_salt_part_records.py
 
       - name: Refresh licenses
         id: refresh
