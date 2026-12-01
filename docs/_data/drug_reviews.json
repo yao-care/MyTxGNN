@@ -9735,26 +9735,55 @@
    "file": "abacavir_sulfate.md",
    "action": "mechanism",
    "claim": "Data terperinci mengenai mekanisme tindakan (MOA) tidak tersedia dalam data yang disusun untuk laporan ini.",
-   "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi abacavir and lamivudine (ubat gabungan yang mengandungi Abacavir Sulfate) (terjemahan tidak rasmi): “Abakavir dan lamivudin ialah agen antiretrovirus dengan aktiviti terhadap HIV-1.” Teks asal bahasa Inggeris: \"Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.\" ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c), versi 2026-09-18; diakses 2026-11-19).",
-   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Abacavir Sulfate ialah (terjemahan tidak rasmi): “Perencat transkriptase berbalik virus kekurangan daya tahan manusia jenis 1”. Teks asal bahasa Inggeris: \"Human immunodeficiency virus type 1 reverse transcriptase inhibitor\" ([ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c",
-     "accessed": "2026-11-19",
-     "excerpt": "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.",
-     "label_version": "2026-09-18",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "d12e80eb-906c-4932-bb03-b4060ba1d31c",
-     "translation": "Abakavir dan lamivudin ialah agen antiretrovirus dengan aktiviti terhadap HIV-1.",
+     "title": "ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288",
+     "accessed": "2026-12-01",
+     "excerpt": "Human immunodeficiency virus type 1 reverse transcriptase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL4303288",
+     "translation": "Perencat transkriptase berbalik virus kekurangan daya tahan manusia jenis 1",
      "translation_lang": "ms",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "my-moa-20261119-abacavir_sulfate-1",
+     "drug": "abacavir_sulfate",
+     "file": "abacavir_sulfate.md",
+     "action": "mechanism",
+     "claim": "Data terperinci mengenai mekanisme tindakan (MOA) tidak tersedia dalam data yang disusun untuk laporan ini.",
+     "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi abacavir and lamivudine (ubat gabungan yang mengandungi Abacavir Sulfate) (terjemahan tidak rasmi): “Abakavir dan lamivudin ialah agen antiretrovirus dengan aktiviti terhadap HIV-1.” Teks asal bahasa Inggeris: \"Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.\" ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c), versi 2026-09-18; diakses 2026-11-19).",
+     "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c",
+       "accessed": "2026-11-19",
+       "excerpt": "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.",
+       "label_version": "2026-09-18",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "d12e80eb-906c-4932-bb03-b4060ba1d31c",
+       "translation": "Abakavir dan lamivudin ialah agen antiretrovirus dengan aktiviti terhadap HIV-1.",
+       "translation_lang": "ms",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "my-moa-20261119-acarbose-1",
@@ -9897,26 +9926,55 @@
    "file": "acitretin.md",
    "action": "mechanism",
    "claim": "Data terperinci tentang mekanisme tindakan tidak tersedia buat masa ini.",
-   "replacement": "Menurut bahagian “Clinical Pharmacology” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Acitretin (terjemahan tidak rasmi): “Mekanisme tindakan acitretin tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism of action of acitretin is unknown.\" ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910), versi 2026-10-20; diakses 2026-11-19).",
-   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Acitretin ialah (terjemahan tidak rasmi): “Agonis reseptor retinoid”. Teks asal bahasa Inggeris: \"Retinoid receptor agonist\" ([ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: acitretin prescribing information, AvKARE",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of acitretin is unknown.",
-     "label_version": "2026-10-20",
-     "section": "Clinical Pharmacology",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "6af396c2-af3e-436d-ba9a-583637495910",
-     "translation": "Mekanisme tindakan acitretin tidak diketahui.",
+     "title": "ChEMBL CHEMBL1131 (acitretin): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131",
+     "accessed": "2026-12-01",
+     "excerpt": "Retinoid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1131",
+     "translation": "Agonis reseptor retinoid",
      "translation_lang": "ms",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "my-moa-20261119-acitretin-1",
+     "drug": "acitretin",
+     "file": "acitretin.md",
+     "action": "mechanism",
+     "claim": "Data terperinci tentang mekanisme tindakan tidak tersedia buat masa ini.",
+     "replacement": "Menurut bahagian “Clinical Pharmacology” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Acitretin (terjemahan tidak rasmi): “Mekanisme tindakan acitretin tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism of action of acitretin is unknown.\" ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910), versi 2026-10-20; diakses 2026-11-19).",
+     "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: acitretin prescribing information, AvKARE",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of acitretin is unknown.",
+       "label_version": "2026-10-20",
+       "section": "Clinical Pharmacology",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "6af396c2-af3e-436d-ba9a-583637495910",
+       "translation": "Mekanisme tindakan acitretin tidak diketahui.",
+       "translation_lang": "ms",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "my-moa-20261119-acyclovir-1",
@@ -13627,26 +13685,55 @@
    "file": "desonide.md",
    "action": "mechanism",
    "claim": "Data mekanisme tindakan (MOA) terperinci tidak tersedia pada masa ini.",
-   "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Desonide (terjemahan tidak rasmi): “Mekanisme tindakan desonide tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism of action of desonide is unknown.\" ([DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96), versi 2020-07-31; diakses 2026-11-19).",
-   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Desonide ialah (terjemahan tidak rasmi): “Agonis reseptor glukokortikoid”. Teks asal bahasa Inggeris: \"Glucocorticoid receptor agonist\" ([ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: desonide prescribing information, Cintex Services, LLC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of desonide is unknown.",
-     "label_version": "2020-07-31",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "a6192416-09b4-47fa-e053-2a95a90add96",
-     "translation": "Mekanisme tindakan desonide tidak diketahui.",
+     "title": "ChEMBL CHEMBL1201109 (desonide): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109",
+     "accessed": "2026-12-01",
+     "excerpt": "Glucocorticoid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201109",
+     "translation": "Agonis reseptor glukokortikoid",
      "translation_lang": "ms",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "my-moa-20261119-desonide-1",
+     "drug": "desonide",
+     "file": "desonide.md",
+     "action": "mechanism",
+     "claim": "Data mekanisme tindakan (MOA) terperinci tidak tersedia pada masa ini.",
+     "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Desonide (terjemahan tidak rasmi): “Mekanisme tindakan desonide tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism of action of desonide is unknown.\" ([DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96), versi 2020-07-31; diakses 2026-11-19).",
+     "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: desonide prescribing information, Cintex Services, LLC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of desonide is unknown.",
+       "label_version": "2020-07-31",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "a6192416-09b4-47fa-e053-2a95a90add96",
+       "translation": "Mekanisme tindakan desonide tidak diketahui.",
+       "translation_lang": "ms",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "my-moa-20261119-desvenlafaxine-1",
@@ -14381,26 +14468,55 @@
    "file": "elvitegravir.md",
    "action": "mechanism",
    "claim": "Data terperinci tentang mekanisme tindakan asal tidak tersedia pada masa ini.",
-   "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate (ubat gabungan yang mengandungi Elvitegravir) (terjemahan tidak rasmi): “STRIBILD ialah kombinasi dos tetap ubat antiretrovirus elvitegravir (dirangsang oleh perencat CYP3A cobicistat), emtricitabine dan TDF.” Teks asal bahasa Inggeris: \"STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.\" ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee), versi 2025-02-04; diakses 2026-11-19).",
-   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Elvitegravir ialah (terjemahan tidak rasmi): “Perencat integrase virus kekurangan daya tahan manusia jenis 1”. Teks asal bahasa Inggeris: \"Human immunodeficiency virus type 1 integrase inhibitor\" ([ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee",
-     "accessed": "2026-11-19",
-     "excerpt": "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.",
-     "label_version": "2025-02-04",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "74ae2a93-b267-444c-8f0f-a2a6522260ee",
-     "translation": "STRIBILD ialah kombinasi dos tetap ubat antiretrovirus elvitegravir (dirangsang oleh perencat CYP3A cobicistat), emtricitabine dan TDF.",
+     "title": "ChEMBL CHEMBL204656 (elvitegravir): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656",
+     "accessed": "2026-12-01",
+     "excerpt": "Human immunodeficiency virus type 1 integrase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL204656",
+     "translation": "Perencat integrase virus kekurangan daya tahan manusia jenis 1",
      "translation_lang": "ms",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "my-moa-20261119-elvitegravir-1",
+     "drug": "elvitegravir",
+     "file": "elvitegravir.md",
+     "action": "mechanism",
+     "claim": "Data terperinci tentang mekanisme tindakan asal tidak tersedia pada masa ini.",
+     "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate (ubat gabungan yang mengandungi Elvitegravir) (terjemahan tidak rasmi): “STRIBILD ialah kombinasi dos tetap ubat antiretrovirus elvitegravir (dirangsang oleh perencat CYP3A cobicistat), emtricitabine dan TDF.” Teks asal bahasa Inggeris: \"STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.\" ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee), versi 2025-02-04; diakses 2026-11-19).",
+     "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee",
+       "accessed": "2026-11-19",
+       "excerpt": "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.",
+       "label_version": "2025-02-04",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "74ae2a93-b267-444c-8f0f-a2a6522260ee",
+       "translation": "STRIBILD ialah kombinasi dos tetap ubat antiretrovirus elvitegravir (dirangsang oleh perencat CYP3A cobicistat), emtricitabine dan TDF.",
+       "translation_lang": "ms",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "my-moa-20261119-emicizumab-1",
@@ -17183,26 +17299,55 @@
    "file": "lithium_carbonate.md",
    "action": "mechanism",
    "claim": "Data terperinci mengenai mekanisme tindakan litium karbonat tidak tersedia dalam data yang disusun untuk laporan ini.",
-   "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Lithium Carbonate (terjemahan tidak rasmi): “Mekanisme tindakan litium sebagai agen penstabil mood tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544), versi 2022-11-03; diakses 2026-11-19).",
-   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Lithium Carbonate ialah (terjemahan tidak rasmi): “Perencat inositol-1(atau 4)-monofosfatase 1; perencat kinase sintase glikogen-3”. Teks asal bahasa Inggeris: \"Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor\" ([ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
-     "label_version": "2022-11-03",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "4ca2b977-b94c-4232-9b7e-835db97c9544",
-     "translation": "Mekanisme tindakan litium sebagai agen penstabil mood tidak diketahui.",
+     "title": "ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826",
+     "accessed": "2026-12-01",
+     "excerpt": "Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200826",
+     "translation": "Perencat inositol-1(atau 4)-monofosfatase 1; perencat kinase sintase glikogen-3",
      "translation_lang": "ms",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "my-moa-20261119-lithium_carbonate-1",
+     "drug": "lithium_carbonate",
+     "file": "lithium_carbonate.md",
+     "action": "mechanism",
+     "claim": "Data terperinci mengenai mekanisme tindakan litium karbonat tidak tersedia dalam data yang disusun untuk laporan ini.",
+     "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Lithium Carbonate (terjemahan tidak rasmi): “Mekanisme tindakan litium sebagai agen penstabil mood tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544), versi 2022-11-03; diakses 2026-11-19).",
+     "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
+       "label_version": "2022-11-03",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "4ca2b977-b94c-4232-9b7e-835db97c9544",
+       "translation": "Mekanisme tindakan litium sebagai agen penstabil mood tidak diketahui.",
+       "translation_lang": "ms",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "my-moa-20261119-lonoctocog_alfa-1",
@@ -19974,26 +20119,55 @@
    "file": "riluzole.md",
    "action": "mechanism",
    "claim": "Butiran lanjut tentang mekanisme tindakan tidak terdapat dalam data yang dikumpulkan untuk laporan ini.",
-   "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Riluzole (terjemahan tidak rasmi): “Mekanisme yang melaluinya riluzol memberikan kesan terapeutiknya pada pesakit ALS tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.\" ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), versi 2026-07-27; diakses 2026-11-19).",
-   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Riluzole ialah (terjemahan tidak rasmi): “Penyekat subunit alfa saluran natrium”. Teks asal bahasa Inggeris: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
-     "label_version": "2026-07-27",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "75d68f19-4208-109e-e053-2991aa0ac857",
-     "translation": "Mekanisme yang melaluinya riluzol memberikan kesan terapeutiknya pada pesakit ALS tidak diketahui.",
+     "title": "ChEMBL CHEMBL744 (riluzole): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL744",
+     "translation": "Penyekat subunit alfa saluran natrium",
      "translation_lang": "ms",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "my-moa-20261119-riluzole-1",
+     "drug": "riluzole",
+     "file": "riluzole.md",
+     "action": "mechanism",
+     "claim": "Butiran lanjut tentang mekanisme tindakan tidak terdapat dalam data yang dikumpulkan untuk laporan ini.",
+     "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Riluzole (terjemahan tidak rasmi): “Mekanisme yang melaluinya riluzol memberikan kesan terapeutiknya pada pesakit ALS tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.\" ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), versi 2026-07-27; diakses 2026-11-19).",
+     "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown.",
+       "label_version": "2026-07-27",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "75d68f19-4208-109e-e053-2991aa0ac857",
+       "translation": "Mekanisme yang melaluinya riluzol memberikan kesan terapeutiknya pada pesakit ALS tidak diketahui.",
+       "translation_lang": "ms",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "my-moa-20261119-rimegepant-1",
@@ -22075,26 +22249,55 @@
    "file": "zinc_oxide.md",
    "action": "mechanism",
    "claim": "Data terperinci mengenai mekanisme tindakan zinc oxide tidak tersedia buat masa ini.",
-   "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi miconazole nitrate, zinc oxide, white petrolatum (ubat gabungan yang mengandungi Zinc Oxide) (terjemahan tidak rasmi): “Mekanisme tindakan petrolatum putih dan zink oksida untuk rawatan tambahan dermatitis lampin tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.\" ([DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c), versi 2018-08-15; diakses 2026-11-19).",
-   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Zinc Oxide ialah (terjemahan tidak rasmi): “Pelindung matahari/pelindung kulit”. Teks asal bahasa Inggeris: \"Sunscreen/skin protectant\" ([ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.",
-     "label_version": "2018-08-15",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "b44b452d-3630-4cb5-8ed1-1f8edac4690c",
-     "translation": "Mekanisme tindakan petrolatum putih dan zink oksida untuk rawatan tambahan dermatitis lampin tidak diketahui.",
+     "title": "ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900",
+     "accessed": "2026-12-01",
+     "excerpt": "Sunscreen/skin protectant",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3988900",
+     "translation": "Pelindung matahari/pelindung kulit",
      "translation_lang": "ms",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "my-moa-20261119-zinc_oxide-1",
+     "drug": "zinc_oxide",
+     "file": "zinc_oxide.md",
+     "action": "mechanism",
+     "claim": "Data terperinci mengenai mekanisme tindakan zinc oxide tidak tersedia buat masa ini.",
+     "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi miconazole nitrate, zinc oxide, white petrolatum (ubat gabungan yang mengandungi Zinc Oxide) (terjemahan tidak rasmi): “Mekanisme tindakan petrolatum putih dan zink oksida untuk rawatan tambahan dermatitis lampin tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.\" ([DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c), versi 2018-08-15; diakses 2026-11-19).",
+     "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.",
+       "label_version": "2018-08-15",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "b44b452d-3630-4cb5-8ed1-1f8edac4690c",
+       "translation": "Mekanisme tindakan petrolatum putih dan zink oksida untuk rawatan tambahan dermatitis lampin tidak diketahui.",
+       "translation_lang": "ms",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "my-moa-20261119-zonisamide-1",
@@ -22241,26 +22444,55 @@
    "file": "imiquimod.md",
    "action": "mechanism",
    "claim": "Data mekanisme terperinci daripada pangkalan data ubat tidak tersedia.",
-   "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Imiquimod (terjemahan tidak rasmi): “Mekanisme tindakan ZYCLARA dalam rawatan AK dan EGW tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.\" ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), versi 2025-05-23; diakses 2026-11-20).",
-   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Imiquimod ialah (terjemahan tidak rasmi): “Agonis reseptor seperti Toll 7”. Teks asal bahasa Inggeris: \"Toll-like receptor 7 agonist\" ([ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282), CC BY-SA 3.0; diakses 2026-12-01).",
+   "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
-     "accessed": "2026-11-20",
-     "excerpt": "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.",
-     "label_version": "2025-05-23",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
-     "translation": "Mekanisme tindakan ZYCLARA dalam rawatan AK dan EGW tidak diketahui.",
+     "title": "ChEMBL CHEMBL1282 (imiquimod): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282",
+     "accessed": "2026-12-01",
+     "excerpt": "Toll-like receptor 7 agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1282",
+     "translation": "Agonis reseptor seperti Toll 7",
      "translation_lang": "ms",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-20",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "my-moa-20261120-imiquimod-1",
+     "drug": "imiquimod",
+     "file": "imiquimod.md",
+     "action": "mechanism",
+     "claim": "Data mekanisme terperinci daripada pangkalan data ubat tidak tersedia.",
+     "replacement": "Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Imiquimod (terjemahan tidak rasmi): “Mekanisme tindakan ZYCLARA dalam rawatan AK dan EGW tidak diketahui.” Teks asal bahasa Inggeris: \"The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.\" ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d), versi 2025-05-23; diakses 2026-11-20).",
+     "summary": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
+       "accessed": "2026-11-20",
+       "excerpt": "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.",
+       "label_version": "2025-05-23",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
+       "translation": "Mekanisme tindakan ZYCLARA dalam rawatan AK dan EGW tidak diketahui.",
+       "translation_lang": "ms",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-20",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "my-moa-20261120-lidocaine-1",

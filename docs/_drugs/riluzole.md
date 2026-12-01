@@ -54,7 +54,7 @@ Riluzole ialah ubat yang bertindak mengubah suai penghantaran glutamat dalam sis
 
 ## Mengapa Ramalan Ini Munasabah?
 
-Riluzole mengurangkan pembebasan glutamat, meningkatkan pengambilan semula glutamat dan menyekat saluran natrium bergantung voltan. Menurut bahagian “Mechanism of Action” maklumat preskripsi yang diluluskan oleh FDA Amerika Syarikat (Prescribing Information) bagi Riluzole (terjemahan tidak rasmi): “Mekanisme yang melaluinya riluzol memberikan kesan terapeutiknya pada pesakit ALS tidak diketahui.” Teks asal bahasa Inggeris: "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown." ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), versi 2026-07-27; diakses 2026-11-19).
+Riluzole mengurangkan pembebasan glutamat, meningkatkan pengambilan semula glutamat dan menyekat saluran natrium bergantung voltan. Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Riluzole ialah (terjemahan tidak rasmi): “Penyekat subunit alfa saluran natrium”. Teks asal bahasa Inggeris: "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744), CC BY-SA 3.0; diakses 2026-12-01).
 
 Polimikrogiria ialah kecacatan perkembangan korteks otak yang sering disertai ciri epileptogenik dan eksitotoksik. Maka, rasional pengubahsuaian glutamat boleh dibayangkan. Namun, ia bersifat **spekulatif**: kecacatan struktur perkembangan saraf tidak dijangka akan bertindak balas terhadap agen neuroprotektif yang digunakan untuk orang dewasa. Skor TxGNN hanyalah ramalan berasaskan model, tanpa sokongan kajian sebenar.
 
@@ -117,11 +117,11 @@ Ramalan ini hanya berasaskan model (tahap bukti L5) tanpa sebarang ujian klinika
 
 ## Rekod Semakan
 
-Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
-| 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857) |
+| 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-12-01; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
 | 2026-12-01 | „Namun, ia bersifat **spekulatif**: kecacatan struktur perkembangan saraf tidak dijangka ak…“ → Namun, ia bersifat **spekulatif**: kecacatan struktur perkembangan saraf tidak dijangka ak… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->

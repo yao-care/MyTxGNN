@@ -59,8 +59,8 @@ DISCLAIMER_RE = C.DISCLAIMER_RE
 
 # 作用機轉紀錄（mechanism，2026-11-19）的查核紀錄表字樣
 MOA_ACTION = 'Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber'
-MOA_INTRO_ONLY = 'Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.'
-MOA_INTRO_ADD = ' Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).'
+MOA_INTRO_ONLY = 'Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.'
+MOA_INTRO_ADD = ' Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).'
 ACTION_EN = dict(ACTION_EN, mechanism=MOA_ACTION)
 
 
