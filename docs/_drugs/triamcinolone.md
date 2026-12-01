@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "Triamcinolone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo"]
-last_modified_at: 2026-11-24
-description: "Triamcinolone: indikasi baharu diramal Alopecia mucinosa (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 47 (sah: 45)"
+last_modified_at: 2026-12-02
+description: "Triamcinolone: indikasi baharu diramal Alopecia mucinosa (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 47 (sah: 43)"
 ---
 
 # Triamcinolone
@@ -48,8 +48,8 @@ Triamcinolone ialah kortikosteroid yang hubungan indikasi asalnya direkodkan dal
 | Indikasi Baharu yang Diramalkan | Alopecia mucinosa |
 | Skor Ramalan TxGNN | 0.9999 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 45 daripada 47) |
-| Bilangan Pendaftaran | 47 (sah: 45) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 43 daripada 47) |
+| Bilangan Pendaftaran | 47 (sah: 43) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?
@@ -71,7 +71,7 @@ Pada masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 
 ## Maklumat Pasaran di Malaysia
 
-Terdapat 45 pendaftaran aktif (22 bahan tunggal, 23 kombinasi). Teks indikasi yang diluluskan dan bentuk dos tidak tersedia dalam rekod. Di bawah ialah lima produk bahan tunggal sebagai contoh (senarai lengkap tidak diulang di sini).
+Terdapat 43 pendaftaran aktif (20 bahan tunggal, 23 kombinasi). Teks indikasi yang diluluskan dan bentuk dos tidak tersedia dalam rekod. Di bawah ialah lima produk bahan tunggal sebagai contoh (senarai lengkap tidak diulang di sini).
 
 <!-- licenses:begin -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Insulin Glargine"
 predicted_indications: ["autoimmune oophoritis", "thiamine-responsive dysfunction syndrome", "focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 description: "Insulin Glargine: indikasi baharu diramal Autoimmune oophoritis (tahap bukti L5). Indikasi asal: Diabetes mellitus jenis 2, diabetes mellitus jenis 1…"
 ---
 
@@ -87,7 +87,7 @@ Teks indikasi lulus dan bentuk dosej tidak tersedia dalam data yang dikumpulkan.
 |------|------|------|------|------|
 | MAL16065057AZ | BASALOG Insulin Glargine Injection (rDNA Origin) 100 IU/mL | Bahan tunggal | BIOCON SDN BHD | Sah |
 | MAL16075050AZ | Toujeo 300 units/ml Solution for Injection in Pre-Filled Pen | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah |
-| MAL20081742AZ | LANTUS SOLOSTAR 100IU/ML SOLUTION FOR INJECTION IN A PRE-FILLED PEN | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah |
+| MAL20081742AZ | LANTUS SOLOSTAR 100IU/ML SOLUTION FOR INJECTION IN A PRE-FILLED PEN | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah (kini disenaraikan sebagai MAL20081742ARZ) |
 | MAL25016118AZ | Basalin ElasPen 100 Units/mL Solution for Injection | Bahan tunggal | PHARMANIAGA LIFESCIENCE SDN. BHD. | Sah |
 | MAL25016119ACZ | EZELIN 100 IU/mL SOLUTION FOR INJECTION IN PRE-FILLED PEN | Bahan tunggal | KALBE MALAYSIA SDN BHD | Sah (pendaftaran bersyarat) |
 

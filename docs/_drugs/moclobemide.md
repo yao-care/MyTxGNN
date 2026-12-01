@@ -5,10 +5,10 @@ parent: High Evidence (L1-L2)
 nav_order: 510
 evidence_level: L2
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-02
 monitor_inn: "MOCLOBEMIDE"
 predicted_indications: ["agoraphobia", "benign paroxysmal torticollis of infancy"]
-description: "Moclobemide: indikasi baharu diramal Agorafobia (agoraphobia) (tahap bukti L2). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)"
+description: "Moclobemide: indikasi baharu diramal Agorafobia (agoraphobia) (tahap bukti L2). Di Malaysia, pendaftaran NPRA: 1 (sah: 0)"
 ---
 
 # Moclobemide
@@ -52,8 +52,8 @@ Setakat ini terdapat **0 ujian klinikal berdaftar** dan **10 penerbitan** yang m
 | Indikasi Baharu Diramalkan | Agorafobia (agoraphobia) |
 | Skor Ramalan TxGNN | 0.9943 |
 | Tahap Bukti | L2 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
-| Bilangan Pendaftaran | 1 (sah: 1) |
+| Status Pasaran di Malaysia | Status tidak dapat disahkan (pendaftaran: 1; sah: 0; dibatalkan atau tamat tempoh: 0; status tidak dapat disahkan: 1) |
+| Bilangan Pendaftaran | 1 (sah: 0; status tidak dapat disahkan: 1) |
 | Keputusan Disyorkan | Proceed with Guardrails (Teruskan dengan Langkah Kawalan) |
 
 ---
@@ -93,7 +93,7 @@ Pada masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 
 | No. Pendaftaran | Nama Produk (NPRA, bahasa asal) | Jenis | Pemegang Pendaftaran | Status |
 |------|------|------|------|------|
-| MAL13035054ACZ | Aurorix Film Coated Tablet 150mg | Bahan tunggal | MYLAN HEALTHCARE SDN. BHD. | Sah |
+| MAL13035054ACZ | Aurorix Film Coated Tablet 150mg | Bahan tunggal | MYLAN HEALTHCARE SDN. BHD. | Status tidak dapat disahkan |
 
 <!-- licenses:end -->
 
