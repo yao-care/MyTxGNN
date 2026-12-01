@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T11:03:12.773103",
+  "fetched": "2026-12-01T01:02:51.043019",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 14,
+  "total_items": 12,
   "items": [
     {
       "title": "Senator Wants Food Amendment Bill Pulled From Dewan Negara Tabling",
@@ -113,43 +113,21 @@
       ]
     },
     {
-      "title": "Health Ministry to decide on Sarawak flying doctor service after final safety audit on Dec 7",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/health-ministry-to-decide-on-sarawak-flying-doctor-service-after-final-safety-audit-on-dec-7/245378",
+      "title": "Malaysia to cut medical specialist registration approval period from 180 days to 60–90 days",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/01/malaysia-to-cut-medical-specialist-registration-approval-period-from-180-days-to-6090-days/245428",
       "source": "Malay Mail",
-      "published": "2026-11-30T08:43:00",
-      "summary": "BELAGA, Nov 30 — The Health Ministry will decide on the operations of the Flying Doctor Service (FDS), which was tempora...",
+      "published": "2026-12-01T00:47:00",
+      "summary": "KUALA LUMPUR, Dec 1 — The approval period for medical specialist registration will be shortened from 180 days to between...",
       "keywords_matched": [
-        "health",
-        "doctor"
-      ]
-    },
-    {
-      "title": "Court hears RM8m transfer at centre of Fashion Valet CBT case did not follow agreed procedure",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/court-hears-rm8m-transfer-at-centre-of-fashion-valet-cbt-case-did-not-follow-agreed-procedure/245376",
-      "source": "Malay Mail",
-      "published": "2026-11-30T08:42:00",
-      "summary": "KUALA LUMPUR, Nov 30 — An RM8 million transfer at the centre of the Fashion Valet criminal breach of trust (CBT) trial w...",
-      "keywords_matched": [
-        "trial"
-      ]
-    },
-    {
-      "title": "Health Ministry opens 750 voluntary medical officer posts in Sabah, Sarawak to tackle staff shortages",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/health-ministry-opens-750-voluntary-medical-officer-posts-in-sabah-sarawak-to-tackle-staff-shortages/245372",
-      "source": "Malay Mail",
-      "published": "2026-11-30T08:33:00",
-      "summary": "BELAGA, Nov 30 — The Ministry of Health (MOH) is offering 750 medical officer vacancies for placement in Sabah and Saraw...",
-      "keywords_matched": [
-        "health",
         "medical"
       ]
     },
     {
-      "title": "Six arrested as KL police dismantle party drug ring in Cheras, Brickfields and Teluk Panglima Garang",
-      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/six-arrested-as-kl-police-dismantle-party-drug-ring-in-cheras-brickfields-and-teluk-panglima-garang/245363",
+      "title": "In Dewan Rakyat today: Economic growth, drug smuggling involving RMAF assets on agenda",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/01/in-dewan-rakyat-today-economic-growth-drug-smuggling-involving-rmaf-assets-on-agenda/245424",
       "source": "Malay Mail",
-      "published": "2026-11-30T07:48:00",
-      "summary": "KUALA LUMPUR, Nov 30 — Police have dismantled two syndicate networks operating across the Klang Valley, arresting six su...",
+      "published": "2026-12-01T00:36:00",
+      "summary": "KUALA LUMPUR, Dec 1 — Lawmakers are expected to raise questions on Malaysia’s economic growth and Gross Domestic Product...",
       "keywords_matched": [
         "drug"
       ]
