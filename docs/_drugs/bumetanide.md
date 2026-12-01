@@ -78,7 +78,13 @@ Pada masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 
 ## Maklumat Pasaran Malaysia
 
-Bumetanide berstatus dipasarkan di Malaysia, dengan 3 lesen sah dan tiada yang dibatalkan.
+Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-bumetanide-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Bumetanide berstatus dipasarkan di Malaysia, dengan 3 lesen sah dan tiada yang dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-bumetanide-1 -->
 
 <!-- licenses:begin -->
 
@@ -110,6 +116,19 @@ Tiada ujian klinikal atau kajian yang secara langsung mengkaji penyakit jantung 
 - Data mekanisme tindakan terperinci (MOA)
 - Amaran dan kontraindikasi daripada sisipan pembungkusan NPRA
 - Pelan pemantauan keselamatan (elektrolit, fungsi buah pinggang, pendengaran) dan penilaian hemodinamik untuk pesakit kegagalan ventrikel kanan
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Bumetanide berstatus dipasarkan di Malaysia, dengan 3 lesen sah dan tiada yang dibatalkan.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

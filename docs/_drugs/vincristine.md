@@ -90,7 +90,13 @@ Pada masa ini tiada literatur berkaitan.
 
 <!-- licenses:end -->
 
-Ketiga-tiga pendaftaran ialah produk satu bahan aktif dan semuanya sah. Teks indikasi yang diluluskan tidak tersedia, jadi indikasi berlesen di Malaysia tidak dapat disahkan daripada data yang dikumpulkan.
+Pendaftaran dalam jadual di atas ialah produk satu bahan aktif. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas. Teks indikasi yang diluluskan tidak tersedia, jadi indikasi berlesen di Malaysia tidak dapat disahkan daripada data yang dikumpulkan.
+
+<!-- review:begin my-lic-20261201s-vincristine-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Ketiga-tiga pendaftaran ialah produk satu bahan aktif dan semuanya sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-vincristine-1 -->
 
 ---
 
@@ -140,6 +146,19 @@ Untuk amaran utama dan kontraindikasi daripada label, sila rujuk sisipan pek.
 - Penilaian pakar tentang keperluan klinikal dan nisbah manfaat-risiko
 
 **Nota tambahan:** Ramalan kedua, **neoplasma retroperitoneum** (skor 0.9923), mempunyai literatur yang lebih banyak. Kebanyakannya laporan kes dan siri kes tentang tumor tertentu seperti rabdomiosarkoma, tumor neuroektodermal dan paraganglioma, yang vincristine digunakan sebagai sebahagian daripada regimen gabungan. Istilah ini ialah pengelompokan anatomi untuk pelbagai histologi, jadi bukti hanya menyokong penilaian mengikut histologi dan bukan indikasi menyeluruh. Ini ialah soalan penyelidikan dan bukan keputusan untuk diteruskan.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Ketiga-tiga pendaftaran ialah produk satu bahan aktif dan semuanya sah.“ → Pendaftaran dalam jadual di atas ialah produk satu bahan aktif. Status semasa setiap penda… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

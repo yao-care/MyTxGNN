@@ -87,7 +87,13 @@ Kedua-dua kertas tidak mengkaji famotidine sebagai rawatan untuk halangan duoden
 
 ## Maklumat Pasaran Malaysia
 
-Teks indikasi yang diluluskan tidak tersedia dalam data lesen. Berikut ialah 5 daripada 15 lesen sah (semua produk bahan tunggal):
+Teks indikasi yang diluluskan tidak tersedia dalam data lesen. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Berikut ialah sebahagian daripada lesen yang direkodkan (semua produk bahan tunggal):
+
+<!-- review:begin my-lic-20261201s-famotidine-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Berikut ialah 5 daripada 15 lesen sah (semua produk bahan tunggal):" Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-famotidine-1 -->
 
 <!-- licenses:begin -->
 
@@ -133,11 +139,12 @@ Tiada percubaan klinikal dan hanya dua laporan kes yang tidak mengkaji famotidin
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Pepcid (famotidine) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a06502d9-7903-4f37-833e-e5763d502def) |
+| 2026-12-01 | „Berikut ialah 5 daripada 15 lesen sah (semua produk bahan tunggal):“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

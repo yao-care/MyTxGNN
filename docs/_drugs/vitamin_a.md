@@ -96,7 +96,19 @@ Namun, "penyakit perinatal" ialah kategori yang sangat luas. Bukti yang ada meny
 
 ## Maklumat Pasaran Malaysia
 
-Data yang dikumpulkan menunjukkan sekurang-kurangnya 166 pendaftaran sah, **kesemuanya produk gabungan** (multivitamin, minyak hati ikan kod, dll.). Tiada pendaftaran produk vitamin A bahan tunggal. Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan direkodkan.
+Data yang dikumpulkan menunjukkan pendaftaran vitamin A ialah **produk gabungan** (multivitamin, minyak hati ikan kod, dll.). Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Tiada pendaftaran produk vitamin A bahan tunggal. Senarai di bawah ialah contoh sahaja, dan tiada teks indikasi diluluskan direkodkan.
+
+<!-- review:begin my-lic-20261201s-vitamin_a-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Data yang dikumpulkan menunjukkan sekurang-kurangnya 166 pendaftaran sah, **kesemuanya produk gabungan** (multivitamin, minyak hati ikan kod, dll.)." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-vitamin_a-1 -->
+
+<!-- review:begin my-lic-20261201s-vitamin_a-2 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan direkodkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-vitamin_a-2 -->
 
 <!-- licenses:begin -->
 
@@ -137,6 +149,20 @@ Untuk amaran utama dan kontraindikasi, sila rujuk sisipan pembungkusan.
 - Data mekanisme tindakan (MOA) dan amaran/kontraindikasi daripada sisipan pembungkusan NPRA
 - Penilaian formulasi, laluan pemberian dan dos yang sesuai (terutamanya kebolehlaksanaan suntikan intramuskular)
 - Pelan pemantauan keselamatan untuk populasi neonatal dan kehamilan, termasuk risiko ketoksikan dan teratogenisiti
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Data yang dikumpulkan menunjukkan sekurang-kurangnya 166 pendaftaran sah, **kesemuanya pro…“ → Data yang dikumpulkan menunjukkan pendaftaran vitamin A ialah **produk gabungan** (multivi… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di bawah ialah contoh sahaja, dan tiada teks indikasi diluluskan direkodkan. | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

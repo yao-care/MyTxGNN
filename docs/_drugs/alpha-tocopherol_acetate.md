@@ -105,7 +105,13 @@ Tiada literatur berkaitan tersedia untuk osteoporosis teraruh ubat. Sebagai ruju
 
 ## Maklumat Pasaran Malaysia
 
-Kelima-lima pendaftaran ialah produk gabungan dan sah. Status pasaran produk gabungan tidak boleh digunakan untuk menggambarkan bagaimana bahan tunggal ini diluluskan atau dipasarkan. Teks indikasi yang diluluskan tidak tersedia dalam data yang dikumpulkan.
+Pendaftaran dalam jadual di bawah ialah produk gabungan; status semasa setiap pendaftaran terdapat dalam jadual tersebut dan Gambaran Ringkas. Status pasaran produk gabungan tidak boleh digunakan untuk menggambarkan bagaimana bahan tunggal ini diluluskan atau dipasarkan. Teks indikasi yang diluluskan tidak tersedia dalam data yang dikumpulkan.
+
+<!-- review:begin my-lic-20261201s-alpha-tocopherol_acetate-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Kelima-lima pendaftaran ialah produk gabungan dan sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-alpha-tocopherol_acetate-1 -->
 
 <!-- licenses:begin -->
 
@@ -145,6 +151,19 @@ Ramalan utama (osteoporosis teraruh ubat) hanya berasaskan model tanpa sebarang 
 - Kajian klinikal atau semakan sistematik tentang vitamin E dan osteoporosis teraruh ubat
 - Pengesahan sama ada kesan antioksidan dalam kajian praklinikal retina boleh dikaitkan secara khusus dengan alpha-tocopherol acetate
 - Analisis keserasian laluan pentadbiran dan penilaian kesan dos tinggi terhadap tulang
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Kelima-lima pendaftaran ialah produk gabungan dan sah.“ → Pendaftaran dalam jadual di bawah ialah produk gabungan; status semasa setiap pendaftaran … | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

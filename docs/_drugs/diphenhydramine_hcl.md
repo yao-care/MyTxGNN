@@ -70,7 +70,13 @@ Pada masa ini tiada literatur berkaitan tersedia.
 
 ## Maklumat Pasaran di Malaysia
 
-Berdasarkan data yang dikumpulkan, terdapat 36 lesen, iaitu 1 produk bahan tunggal dan 35 produk kombinasi, semuanya sah. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Lesen produk kombinasi tidak menggambarkan status kelulusan diphenhydramine sebagai bahan tunggal.
+Berdasarkan data yang dikumpulkan, lesen yang direkodkan merangkumi produk bahan tunggal dan produk kombinasi; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jadual pendaftaran di bawah. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Lesen produk kombinasi tidak menggambarkan status kelulusan diphenhydramine sebagai bahan tunggal.
+
+<!-- review:begin my-lic-20261201s-diphenhydramine_hcl-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Berdasarkan data yang dikumpulkan, terdapat 36 lesen, iaitu 1 produk bahan tunggal dan 35 produk kombinasi, semuanya sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-diphenhydramine_hcl-1 -->
 
 <!-- licenses:begin -->
 
@@ -122,6 +128,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: diphenhydramine hydrochloride prescribing information, Henry Schein, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af972e71-62ab-40c6-925a-cbcb4d6720a4) |
 | 2026-11-24 | Bilangan pendaftaran: “Senarai di atas ialah 5 daripada 21 lesen.” → “Senarai di atas ialah sebahagian daripada lesen yang direkodkan.” | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Berdasarkan data yang dikumpulkan, terdapat 36 lesen, iaitu 1 produk bahan tunggal dan 35 …“ → Berdasarkan data yang dikumpulkan, lesen yang direkodkan merangkumi produk bahan tunggal d… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

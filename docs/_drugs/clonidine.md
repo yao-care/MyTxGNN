@@ -77,7 +77,13 @@ Buat masa ini tiada literatur berkaitan.
 
 <!-- licenses:end -->
 
-Pengilang: Y.S.P. Industries (M) Sdn. Bhd. Lesen ini berstatus sah dan merupakan produk bahan tunggal.
+Pengilang: Y.S.P. Industries (M) Sdn. Bhd. Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.
+
+<!-- review:begin my-lic-20261201s-clonidine-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Lesen ini berstatus sah dan merupakan produk bahan tunggal." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-clonidine-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -107,11 +113,12 @@ Ramalan ini hanya berasaskan skor model tanpa sebarang ujian klinikal, literatur
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Qlonilik (clonidine hydrochloride) prescribing information, CMP Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=826de1dc-378e-4c90-86d1-e33f7a4248cd) |
+| 2026-12-01 | „Lesen ini berstatus sah dan merupakan produk bahan tunggal.“ → Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran te… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

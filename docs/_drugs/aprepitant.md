@@ -68,7 +68,13 @@ Pada masa ini tiada literatur berkaitan tersedia.
 
 ## Maklumat Pasaran Malaysia
 
-Status pasaran: dipasarkan. Terdapat 6 lesen yang sah menurut data tempatan, dan tiada yang dibatalkan.
+Status pasaran: dipasarkan. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-aprepitant-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Terdapat 6 lesen yang sah menurut data tempatan, dan tiada yang dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-aprepitant-1 -->
 
 <!-- licenses:begin -->
 
@@ -122,6 +128,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Cinvanti (aprepitant) prescribing information, Heron Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c218d3a-a508-4abc-9ed8-a6e8e191d1b4) |
 | 2026-11-24 | Dipadam: "Butiran lesen individu tidak disenaraikan dalam data yang dihimpunkan." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Terdapat 6 lesen yang sah menurut data tempatan, dan tiada yang dibatalkan.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

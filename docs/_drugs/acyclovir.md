@@ -81,7 +81,13 @@ Pada masa ini tiada ujian klinikal berkaitan didaftarkan.
 
 ## Maklumat Pasaran di Malaysia
 
-Status pasaran: **Dipasarkan**. Terdapat 44 lesen sah, semuanya produk ingredien tunggal, tanpa lesen yang dibatalkan. Jadual di bawah menyenaraikan 5 lesen utama; teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+Status pasaran: **Dipasarkan**. Lesen yang direkodkan ialah produk ingredien tunggal; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah. Jadual di bawah menyenaraikan 5 lesen utama; teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+
+<!-- review:begin my-lic-20261201s-acyclovir-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Terdapat 44 lesen sah, semuanya produk ingredien tunggal, tanpa lesen yang dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-acyclovir-1 -->
 
 <!-- licenses:begin -->
 
@@ -124,11 +130,12 @@ Tiada ujian klinikal dan tiada kajian yang meneliti penyakit ini secara langsung
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: acyclovir prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=499c6a98-0614-4ded-8526-909942bae8a4) |
+| 2026-12-01 | „Terdapat 44 lesen sah, semuanya produk ingredien tunggal, tanpa lesen yang dibatalkan.“ → Lesen yang direkodkan ialah produk ingredien tunggal; bilangan dan status pendaftaran sema… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

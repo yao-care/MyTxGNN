@@ -9,7 +9,7 @@
   "with_current": 39,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 34,
+  "with_reviews": 38,
   "rows": [
    {
     "t": "Acetylcysteine",
@@ -29,8 +29,8 @@
     "i": "Limfoma sel mantel",
     "lt": 10,
     "lv": 10,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Semua lesen tempatan bagi bendamustine hydrochloride berstatus sah dan merupakan produk ba…“ → Lesen…",
     "x": 0
    },
    {
@@ -51,8 +51,8 @@
     "i": "Sindrom mielodisplastik",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Dibetulkan: \"Butiran setiap lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data…",
+    "r": 3,
+    "rs": "„Data yang disusun menunjukkan status pasaran Dipasarkan, dengan 2 lesen sah dan tiada …“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -62,8 +62,8 @@
     "i": "leukemia mieloid",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang…",
+    "r": 3,
+    "rs": "„Data tempatan merekodkan 1 lesen yang sah dan status pasaran \"Dipasarkan\".“ → Bilangan dan status…",
     "x": 0
    },
    {
@@ -73,8 +73,8 @@
     "i": "Gangguan kecemasan",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Kedua-dua lesen berstatus sah dan merupakan produk bahan tunggal.“ → Pendaftaran dalam jadual di atas ialah…",
     "x": 0
    },
    {
@@ -183,8 +183,8 @@
     "i": "Insomnia",
     "lt": 8,
     "lv": 8,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Data tempatan merekodkan 8 lesen yang semuanya sah dan semuanya produk bahan tunggal. Lima…“ → Lesen yang…",
     "x": 0
    },
    {
@@ -194,8 +194,8 @@
     "i": "Sarkoma Ewing",
     "lt": 10,
     "lv": 10,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Terdapat 10 pendaftaran sah kesemuanya (semua ubat satu bahan);“ → Pendaftaran yang direkodkan ialah produk…",
     "x": 0
    },
    {
@@ -205,8 +205,8 @@
     "i": "liposarcoma",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Terdapat 8 pendaftaran kesemuanya (sah, bahan tunggal);“ → Pendaftaran yang direkodkan ialah produk bahan…",
     "x": 0
    },
    {
@@ -238,8 +238,8 @@
     "i": "Alopesia areata",
     "lt": 34,
     "lv": 34,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Produk hydrocortisone acetate dipasarkan di Malaysia, dan semua lesen yang direkodkan bers…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -337,8 +337,8 @@
     "i": "follicular lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Lesen ini ialah produk tunggal yang sah, dikeluarkan kepada Novartis Corporation (Malaysia…“ → Lesen ini…",
     "x": 0
    },
    {
@@ -392,8 +392,8 @@
     "i": "dermatitis",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Keempat-empat pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah…",
     "x": 0
    },
    {
@@ -460,7 +460,7 @@
   "with_current": 48,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 37,
+  "with_reviews": 38,
   "rows": [
    {
     "t": "Acitretin",
@@ -480,8 +480,8 @@
     "i": "Insomnia",
     "lt": 14,
     "lv": 14,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Data yang dikumpulkan untuk laporan ini mencatatkan 14 lesen yang sah dan tiada lesen yang…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -491,8 +491,8 @@
     "i": "Keratosis seboroik",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Dipadam: \"Butiran setiap lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang…",
+    "r": 2,
+    "rs": "„Data tempatan menunjukkan status dipasarkan, dengan 6 lesen sah dan tiada lesen yang d…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -634,8 +634,8 @@
     "i": "Takikardia ventrikel polimorfik katekolaminergik",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Semua pendaftaran tempatan produk amiodarone adalah sah dan berasaskan bahan tunggal.“ → Pendaftaran…",
     "x": 0
    },
    {
@@ -656,8 +656,8 @@
     "i": "Liposarkoma",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dikumpulkan.\"",
+    "r": 3,
+    "rs": "„Data tempatan menunjukkan status pasaran dipasarkan, dengan 2 lesen yang sah dan tiada…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -887,8 +887,8 @@
     "i": "renal tubular acidosis",
     "lt": 98,
     "lv": 98,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Semuanya berstatus sah dan tiada yang dibatalkan.“ → Status semasa setiap pendaftaran terdapat dalam…",
     "x": 0
    },
    {
@@ -975,8 +975,8 @@
     "i": "Rabdomiosarkoma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang…",
+    "r": 3,
+    "rs": "„Menurut data tempatan, status pasaran ialah dipasarkan dan terdapat 1 lesen yang sah.“ → Bilangan dan status…",
     "x": 0
    },
    {
@@ -1009,7 +1009,7 @@
   "with_current": 520,
   "none_current": 3,
   "without_data": 0,
-  "with_reviews": 448,
+  "with_reviews": 463,
   "rows": [
    {
     "t": "Ascorbic Acid",
@@ -1106,8 +1106,8 @@
     "i": "congenital prothrombin deficiency",
     "lt": 176,
     "lv": 166,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di…",
     "x": 0
    },
    {
@@ -1403,8 +1403,8 @@
     "i": "Keratokonjunktivitis epitelium punktat",
     "lt": 44,
     "lv": 44,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Terdapat 44 lesen sah, semuanya produk ingredien tunggal, tanpa lesen yang dibatalkan.“ → Lesen yang…",
     "x": 0
    },
    {
@@ -1502,8 +1502,8 @@
     "i": "Sindrom hiperkelikatan poliklonal",
     "lt": 39,
     "lv": 39,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Cefuroxime mempunyai 39 pendaftaran yang sah di Malaysia (suntikan, tablet, kapsul dan ser…“ → Nama produk…",
     "x": 0
    },
    {
@@ -1535,8 +1535,8 @@
     "i": "Penyakit rongga hidung",
     "lt": 37,
     "lv": 37,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Data yang dikumpulkan menunjukkan 37 lesen, kesemuanya sah. Daripada jumlah ini, 2 ialah p…“ → Kebanyakan…",
     "x": 0
    },
    {
@@ -1557,8 +1557,8 @@
     "i": "Konjunktivitis rosasea",
     "lt": 36,
     "lv": 36,
-    "r": 2,
-    "rs": "Bilangan pendaftaran: “Senarai di atas ialah 5 daripada 21 lesen.” → “Senarai di atas ialah sebahagian…",
+    "r": 3,
+    "rs": "„Berdasarkan data yang dikumpulkan, terdapat 36 lesen, iaitu 1 produk bahan tunggal dan 35 …“ → Berdasarkan…",
     "x": 0
    },
    {
@@ -1755,8 +1755,8 @@
     "i": "Zink plasma meningkat",
     "lt": 28,
     "lv": 28,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Kesemua 28 lesen yang aktif ialah produk gabungan (etinilestradiol bersama progestogen);“ → Lesen yang…",
     "x": 0
    },
    {
@@ -2074,8 +2074,8 @@
     "i": "Sindrom cauda equina",
     "lt": 20,
     "lv": 20,
-    "r": 1,
-    "rs": "Dipadam: \"Butiran lesen individu tidak disenaraikan dalam data yang ada.\"",
+    "r": 2,
+    "rs": "„Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran \"Dipasarkan\", dengan 20…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -2085,8 +2085,8 @@
     "i": "benign prostatic hyperplasia (disease)",
     "lt": 20,
     "lv": 20,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„; kesemuanya berstatus sah.“ → . Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan…",
     "x": 0
    },
    {
@@ -2096,8 +2096,8 @@
     "i": "Uretritis Ureaplasma",
     "lt": 20,
     "lv": 20,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Kesemua 20 lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan a…“ → Lesen yang…",
     "x": 0
    },
    {
@@ -2118,8 +2118,8 @@
     "i": "Sindrom hiperkelikatan poliklonal",
     "lt": 20,
     "lv": 20,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Lesen yang direkodkan dalam data yang dikumpulkan untuk laporan ini: 20 lesen, kesemuanya …“ → Lesen yang…",
     "x": 0
    },
    {
@@ -2195,8 +2195,8 @@
     "i": "Laringitis",
     "lt": 18,
     "lv": 18,
-    "r": 2,
-    "rs": "Dipadam: \"Senarai lesen terperinci tidak disertakan dalam data yang dikumpulkan untuk laporan ini.\"",
+    "r": 3,
+    "rs": "„Data tempatan merekodkan 18 lesen yang sah dan tiada lesen dibatalkan.“ → Bilangan dan status pendaftaran…",
     "x": 0
    },
    {
@@ -2228,8 +2228,8 @@
     "i": "Malformasi pernafasan",
     "lt": 18,
     "lv": 18,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dikumpulkan.\"",
+    "r": 3,
+    "rs": "„Menurut data yang dikumpulkan untuk laporan ini, status pasaran salmeterol di Malaysia ial…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -2294,8 +2294,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 17,
     "lv": 17,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Senarai di bawah menunjukkan sebahagian daripada 17 pendaftaran (semuanya sah).“ → Senarai di bawah…",
     "x": 0
    },
    {
@@ -2404,8 +2404,8 @@
     "i": "duodenal obstruction",
     "lt": 15,
     "lv": 15,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Berikut ialah 5 daripada 15 lesen sah (semua produk bahan tunggal):“ → Bilangan dan status pendaftaran…",
     "x": 0
    },
    {
@@ -2426,8 +2426,8 @@
     "i": "gastroduodenitis",
     "lt": 15,
     "lv": 15,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Semua 15 pendaftaran ialah produk kombinasi dan berstatus sah.“ → Pendaftaran yang direkodkan ialah produk…",
     "x": 0
    },
    {
@@ -2448,8 +2448,8 @@
     "i": "Malformasi pernafasan",
     "lt": 15,
     "lv": 15,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Terbutaline berstatus dipasarkan di Malaysia dengan 15 lesen sah dan tiada lesen dibatalka…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -2459,8 +2459,8 @@
     "i": "Penyakit buah pinggang hipertensi malignan",
     "lt": 14,
     "lv": 14,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Menurut data tempatan, status pasaran ialah dipasarkan, dengan 14 lesen sah dan tiada lese…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -2602,8 +2602,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 13,
     "lv": 13,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Jumlah pendaftaran ialah 12, semuanya sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran…",
     "x": 0
    },
    {
@@ -2657,8 +2657,8 @@
     "i": "Penyakit kawasan orbit",
     "lt": 12,
     "lv": 12,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dikumpulkan.\"",
+    "r": 3,
+    "rs": "„Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran dipasarkan, dengan …“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -2712,8 +2712,8 @@
     "i": "Porfiria hepatik",
     "lt": 11,
     "lv": 11,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dihimpunkan.\"",
+    "r": 3,
+    "rs": "„Data yang dihimpunkan merekodkan 11 lesen yang sah dan tiada yang dibatalkan.“ → Bilangan dan status…",
     "x": 0
    },
    {
@@ -2723,8 +2723,8 @@
     "i": "Hiperamilasemia",
     "lt": 11,
     "lv": 11,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kesemua 11 lesen yang direkodkan masih sah: 10 untuk produk satu bahan aktif dan 1 untuk p…“ → Lesen yang…",
     "x": 0
    },
    {
@@ -2855,8 +2855,8 @@
     "i": "Demam paratifoid",
     "lt": 9,
     "lv": 9,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dikumpulkan untuk laporan ini.\"",
+    "r": 3,
+    "rs": "„Data tempatan merekodkan status Dipasarkan, dengan 9 lesen sah dan 0 dibatalkan.“ → Bilangan dan status…",
     "x": 0
    },
    {
@@ -2866,8 +2866,8 @@
     "i": "Keratosis folikel songsang vulva",
     "lt": 9,
     "lv": 9,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran setiap lesen tidak tersedia dalam data yang dikumpulkan untuk laporan ini.\"",
+    "r": 3,
+    "rs": "„Menurut data tempatan, status pasaran ialah dipasarkan, dengan 9 lesen sah dan 0 lesen dib…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -2877,8 +2877,8 @@
     "i": "Neoplasma epiglotis",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Terdapat 9 lesen, semuanya sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran…",
     "x": 0
    },
    {
@@ -2899,8 +2899,8 @@
     "i": "Hipodisplasia/aplasia renal",
     "lt": 9,
     "lv": 9,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Semua lesen levothyroxine sodium yang direkodkan di NPRA berstatus sah.“ → Status semasa lesen levothyroxine…",
     "x": 0
    },
    {
@@ -2921,8 +2921,8 @@
     "i": "esotropia",
     "lt": 8,
     "lv": 8,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak disenaraikan dalam data yang dikumpulkan untuk laporan ini.\"",
+    "r": 3,
+    "rs": "„Aflibercept berstatus dipasarkan di Malaysia dengan 8 lesen sah dan tiada lesen dibatalkan…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -2932,8 +2932,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Terdapat 8 pendaftaran sah kesemuanya (semua bahan tunggal);“ → Pendaftaran yang direkodkan ialah produk…",
     "x": 0
    },
    {
@@ -3042,8 +3042,8 @@
     "i": "pulmonary hypertension owing to lung disease and/or hypoxia",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Jumlah pendaftaran ialah 8 (semuanya produk tunggal dan sah).“ → Pendaftaran yang direkodkan ialah produk…",
     "x": 0
    },
    {
@@ -3053,8 +3053,8 @@
     "i": "thrombotic disease",
     "lt": 8,
     "lv": 8,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Semua 8 pendaftaran ialah produk tunggal-bahan dan berstatus sah.“ → Pendaftaran yang direkodkan ialah…",
     "x": 0
    },
    {
@@ -3064,8 +3064,8 @@
     "i": "Gangguan pasca-bakteria",
     "lt": 7,
     "lv": 7,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak disenaraikan dalam data tersebut.\"",
+    "r": 3,
+    "rs": "„Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran \"Dipasarkan\" dengan 7 l…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -3174,8 +3174,8 @@
     "i": "Karsinoma puting",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Letrozole dipasarkan di Malaysia dengan 7 pendaftaran yang sah dan tiada yang dibatalkan.“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -3185,8 +3185,8 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kesemua 7 lesen yang sah ialah produk gabungan lopinavir dan ritonavir, dan tidak menggamb…“ → Lesen yang…",
     "x": 0
    },
    {
@@ -3196,8 +3196,8 @@
     "i": "Penyakit fibrosistik payudara",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Tujuh lesen sah telah direkodkan; lima yang utama disenaraikan di atas.“ → Sebahagian daripada lesen yang…",
     "x": 0
    },
    {
@@ -3218,8 +3218,8 @@
     "i": "Alopesia musinosa",
     "lt": 7,
     "lv": 7,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Terdapat 7 kebenaran sah kesemuanya; lima yang utama disenaraikan di atas.“ → Sebahagian daripada kebenaran…",
     "x": 0
    },
    {
@@ -3273,8 +3273,8 @@
     "i": "drug-induced osteoporosis",
     "lt": 7,
     "lv": 6,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Kelima-lima pendaftaran ialah produk gabungan dan sah.“ → Pendaftaran dalam jadual di bawah ialah produk…",
     "x": 0
    },
    {
@@ -3284,8 +3284,8 @@
     "i": "Sindrom antidiuresis tidak wajar nefrogenik",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak disenaraikan dalam data yang dihimpunkan.\"",
+    "r": 3,
+    "rs": "„Terdapat 6 lesen yang sah menurut data tempatan, dan tiada yang dibatalkan.“ → Bilangan dan status…",
     "x": 0
    },
    {
@@ -3317,8 +3317,8 @@
     "i": "Asidosis tubul renal",
     "lt": 6,
     "lv": 6,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu (nombor kelulusan, nama produk, bentuk dos) tidak tersedia dalam data yang…",
+    "r": 3,
+    "rs": "„Data tempatan menunjukkan status pasaran dipasarkan, dengan 6 lesen yang semuanya sah …“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -3405,8 +3405,8 @@
     "i": "schizoid personality disorder",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kesemua enam lesen ialah produk bahan tunggal dan berstatus sah.“ → Lesen dalam jadual di atas ialah produk…",
     "x": 0
    },
    {
@@ -3460,8 +3460,8 @@
     "i": "Sindrom Kesakitan Miofasial",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Tiada lesen dibatalkan.“ → Status semasa setiap lesen terdapat dalam jadual di bawah dan Gambaran…",
     "x": 0
    },
    {
@@ -3515,8 +3515,8 @@
     "i": "serous conjunctivitis except viral",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Nota: Semua 6 lesen sah.“ → Nota: Status semasa setiap pendaftaran terdapat dalam jadual di atas dan…",
     "x": 0
    },
    {
@@ -3559,8 +3559,8 @@
     "i": "renal-hepatic-pancreatic dysplasia",
     "lt": 6,
     "lv": 6,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Lesen yang dikumpulkan ialah 6 pendaftaran produk tunggal yang sah, semuanya oleh Otsuka P…“ → Pendaftaran…",
     "x": 0
    },
    {
@@ -3570,8 +3570,8 @@
     "i": "focal stiff limb syndrome",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kesemua 5 pendaftaran adalah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah produk…",
     "x": 0
    },
    {
@@ -3592,8 +3592,8 @@
     "i": "Angina Prinzmetal",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Dipadam: \"Butiran setiap lesen tidak tersedia dalam data yang dikumpulkan untuk laporan ini.\"",
+    "r": 2,
+    "rs": "„Data tempatan menunjukkan status pasaran dipasarkan, dengan 5 lesen, semuanya sah dan …“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -3603,8 +3603,8 @@
     "i": "Ekzema atopik",
     "lt": 5,
     "lv": 5,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran setiap lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang…",
+    "r": 3,
+    "rs": "„Menurut data tempatan, status pasaran ialah dipasarkan, dengan 5 lesen yang sah dan ti…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -3636,8 +3636,8 @@
     "i": "uterine inflammatory disease",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kesemua lima pendaftaran berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas…",
     "x": 0
    },
    {
@@ -3735,8 +3735,8 @@
     "i": "polyclonal hyperviscosity syndrome",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Semua lima pendaftaran berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan…",
     "x": 0
    },
    {
@@ -3746,8 +3746,8 @@
     "i": "trigeminal nerve neoplasm",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kesemua 5 lesen ialah produk bahan tunggal dengan status sah.“ → Lesen dalam jadual di atas ialah produk…",
     "x": 0
    },
    {
@@ -3757,8 +3757,8 @@
     "i": "kekurangan protein pemindahan ester kolesterol",
     "lt": 5,
     "lv": 5,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Ketiga-tiga pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah…",
     "x": 0
    },
    {
@@ -3856,8 +3856,8 @@
     "i": "Penyakit von Willebrand palsu",
     "lt": 4,
     "lv": 4,
-    "r": 2,
-    "rs": "Dibetulkan: \"dijana oleh program tapak dan tidak disenaraikan di sini.\" → \"dijana oleh program tapak.\"",
+    "r": 3,
+    "rs": "„Status pasaran di Malaysia ialah dipasarkan, dan kesemua 4 lesen yang direkodkan masih sah…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -3867,8 +3867,8 @@
     "i": "neuroblastoma",
     "lt": 4,
     "lv": 4,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak disenaraikan di sini.\"",
+    "r": 3,
+    "rs": "„Menurut data yang dikumpulkan untuk laporan ini, status pasaran ialah dipasarkan, dengan 4…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -3933,8 +3933,8 @@
     "i": "Pneumosistosis",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Ubat ini dipasarkan di Malaysia dan semua 4 lesen yang direkodkan masih sah.“ → Bilangan dan status…",
     "x": 0
    },
    {
@@ -3955,8 +3955,8 @@
     "i": "Sindrom cauda equina",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Daripada keempat-empat lesen yang sah, satu ialah produk ingredien tunggal dan tiga ialah …“ → Lesen dalam…",
     "x": 0
    },
    {
@@ -4131,8 +4131,8 @@
     "i": "Penyakit von Willebrand palsu",
     "lt": 4,
     "lv": 4,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kesemua pendaftaran adalah produk satu bahan aktif, berstatus sah, dan dipasarkan oleh Pha…“ → Pendaftaran…",
     "x": 0
    },
    {
@@ -4197,8 +4197,8 @@
     "i": "demam panas malignan akibat senaman",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dikumpulkan untuk laporan ini.\"",
+    "r": 3,
+    "rs": "„Data tempatan merekodkan 3 lesen yang sah dan tiada yang dibatalkan.“ → Bilangan dan status pendaftaran…",
     "x": 0
    },
    {
@@ -4219,8 +4219,8 @@
     "i": "Malformasi arteriovenus pulmonari",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dikumpulkan untuk laporan ini.\"",
+    "r": 3,
+    "rs": "„Data tempatan menunjukkan status pasaran dipasarkan, dengan 3 lesen yang sah dan tiada…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -4230,8 +4230,8 @@
     "i": "Penyakit renal hipertensi malignan",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Data yang dikumpulkan untuk laporan ini menunjukkan semua lesen yang sah di Malaysia (3 le…“ → Data yang…",
     "x": 0
    },
    {
@@ -4252,8 +4252,8 @@
     "i": "gout",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Ketiga-tiga lesen yang sah ialah produk gabungan (articaine bersama adrenalin/epinefrin), …“ → Lesen yang…",
     "x": 0
    },
    {
@@ -4296,8 +4296,8 @@
     "i": "Penyakit jantung pulmonari akut",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Bumetanide berstatus dipasarkan di Malaysia, dengan 3 lesen sah dan tiada yang dibatalkan.“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -4307,8 +4307,8 @@
     "i": "liposarcoma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Ketiga-tiga lesen dikeluarkan kepada Zuellig Pharma Sdn. Bhd. dan semuanya sah.“ → Lesen dalam jadual di…",
     "x": 0
    },
    {
@@ -4318,8 +4318,8 @@
     "i": "Adenokarsinoma mukinus rektum",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Ketiga-tiga pendaftaran adalah produk bahan tunggal dan semuanya sah.“ → Pendaftaran dalam jadual di atas…",
     "x": 0
    },
    {
@@ -4417,8 +4417,8 @@
     "i": "Penyakit rongga hidung",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Ketiga-tiga lesen ialah produk bahan tunggal dan masih sah.“ → Lesen dalam jadual di atas ialah produk bahan…",
     "x": 0
    },
    {
@@ -4450,8 +4450,8 @@
     "i": "congenital disorder of glycosylation with defective fucosylation",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Ketiga-tiga pendaftaran ialah produk bahan aktif tunggal dan semuanya sah.“ → Pendaftaran dalam jadual di…",
     "x": 0
    },
    {
@@ -4472,8 +4472,8 @@
     "i": "brachydactyly-syndactyly syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Ketiga-tiga produk ialah bahan tunggal dan berstatus sah.“ → Produk dalam jadual di atas ialah bahan…",
     "x": 0
    },
    {
@@ -4505,8 +4505,8 @@
     "i": "alopecia",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Ketiga-tiga lesen ialah produk bahan tunggal dan berstatus sah.“ → Lesen yang direkodkan ialah produk bahan…",
     "x": 0
    },
    {
@@ -4516,8 +4516,8 @@
     "i": "hereditary breast ovarian cancer syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Ketiga-tiga produk ialah ubat berbahan tunggal dan berstatus sah.“ → Produk dalam jadual di atas ialah ubat…",
     "x": 0
    },
    {
@@ -4549,8 +4549,8 @@
     "i": "ectomesenchymoma",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Semua lesen berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran…",
     "x": 0
    },
    {
@@ -4593,8 +4593,8 @@
     "i": "Artritis bakteria",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Ketiga-tiga lesen berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan…",
     "x": 0
    },
    {
@@ -4648,8 +4648,8 @@
     "i": "Adenoma vilus sekum",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Ketiga-tiga lesen yang sah ialah produk gabungan; tiada lesen produk bahan tunggal.“ → Lesen dalam jadual di…",
     "x": 0
    },
    {
@@ -4670,8 +4670,8 @@
     "i": "Keratitis pendedahan",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Semua lesen berstatus sah dan dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd. Dua …“ → Lesen dalam…",
     "x": 0
    },
    {
@@ -4736,8 +4736,8 @@
     "i": "vertebral anomalies and variable endocrine and T-cell dysfunction",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Ketiga-tiga pendaftaran ialah produk satu bahan aktif dan semuanya sah.“ → Pendaftaran dalam jadual di atas…",
     "x": 0
    },
    {
@@ -4769,8 +4769,8 @@
     "i": "Malformasi aorta",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kedua-dua kebenaran ialah produk ingredien tunggal yang sah, dikeluarkan oleh Pfizer (Mala…“ → Pendaftaran…",
     "x": 0
    },
    {
@@ -4780,8 +4780,8 @@
     "i": "Gangguan distimik",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Semua rekod pendaftaran yang sah dalam data tempatan ialah produk kombinasi, dan teks indi…“ → Rekod…",
     "x": 0
    },
    {
@@ -4802,8 +4802,8 @@
     "i": "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kedua-duanya berstatus sah dan merupakan produk bahan tunggal.“ → Kedua-duanya merupakan produk bahan…",
     "x": 0
    },
    {
@@ -4813,8 +4813,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kedua-dua pendaftaran ialah produk satu bahan aktif dan berstatus sah.“ → Pendaftaran dalam jadual di atas…",
     "x": 0
    },
    {
@@ -4824,8 +4824,8 @@
     "i": "Glaukoma keturunan primer",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dikumpulkan untuk laporan ini.\"",
+    "r": 3,
+    "rs": "„Data tempatan menunjukkan status pasaran Dipasarkan, dengan 2 lesen yang sah dan tiada…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -4835,8 +4835,8 @@
     "i": "Tuberkulosis ureter",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Kedua-dua produk ialah produk kombinasi dan berstatus sah.“ → Produk dalam jadual di atas ialah produk…",
     "x": 0
    },
    {
@@ -4901,8 +4901,8 @@
     "i": "Artritis reumatoid",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen tidak disenaraikan dalam data yang dikumpulkan untuk laporan ini.\"",
+    "r": 3,
+    "rs": "„Rekod pendaftaran tempatan menunjukkan status pasaran Dipasarkan, dengan 2 lesen sah d…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -4923,8 +4923,8 @@
     "i": "Sindrom seperti isotretinoin",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen individu (nombor kelulusan, produk, bentuk dos) tidak tersedia dalam data yang…",
+    "r": 3,
+    "rs": "„Data yang dikumpulkan menunjukkan carbetocin berstatus dipasarkan di Malaysia, dengan 2 le…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -4967,8 +4967,8 @@
     "i": "Fibromatosis gingiva",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Berdasarkan data tempatan, status pasaran ialah dipasarkan, dengan 2 lesen yang sah da…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -5055,8 +5055,8 @@
     "i": "pulmonary hypertension owing to lung disease and/or hypoxia",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kedua-dua produk dikeluarkan oleh Viatris Sdn. Bhd. dan berstatus sah.“ → Produk dalam jadual di atas…",
     "x": 0
    },
    {
@@ -5077,8 +5077,8 @@
     "i": "well-differentiated fetal adenocarcinoma of the lung",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kedua-dua pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah produk…",
     "x": 0
    },
    {
@@ -5198,8 +5198,8 @@
     "i": "nasal cavity disease",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Kedua-dua pendaftaran ialah produk kombinasi yang sah.“ → Pendaftaran dalam jadual di atas ialah produk…",
     "x": 0
    },
    {
@@ -5231,8 +5231,8 @@
     "i": "osteoarthritis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kedua-dua pendaftaran ialah produk ramuan tunggal yang sah, dikeluarkan oleh Bayer Co. (Ma…“ → Pendaftaran…",
     "x": 0
    },
    {
@@ -5286,8 +5286,8 @@
     "i": "female breast carcinoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kedua-dua produk dikeluarkan oleh Aspen Medical Products Malaysia Sdn Bhd dan berstatus sa…“ → Produk dalam…",
     "x": 0
    },
    {
@@ -5363,8 +5363,8 @@
     "i": "Adenoma vilus sekum",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Dipadam: \"Butiran lesen individu (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data ini.\"",
+    "r": 2,
+    "rs": "„Menurut data yang dikumpulkan untuk laporan ini, status pasaran ubat ini di Malaysia ialah…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -5462,8 +5462,8 @@
     "i": "familial generalized lentiginosis",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kedua-dua pendaftaran adalah sah dan untuk produk bahan tunggal.“ → Pendaftaran dalam jadual di atas ialah…",
     "x": 0
    },
    {
@@ -5594,8 +5594,8 @@
     "i": "benign paroxysmal torticollis of infancy",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Status: sah (produk bahan tunggal).“ → Produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam…",
     "x": 0
    },
    {
@@ -5638,8 +5638,8 @@
     "i": "Hipertensi pulmonari",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Dipadam: \"Butiran lesen (nombor kelulusan, bentuk dos) tidak disenaraikan dalam data yang dikumpulkan untuk…",
+    "r": 2,
+    "rs": "„Status pasaran: dipasarkan. Terdapat 1 lesen, dan kesemuanya sah.“ → Bilangan dan status pendaftaran semasa…",
     "x": 0
    },
    {
@@ -5660,8 +5660,8 @@
     "i": "Sindrom mielodisplastik tidak terklasifikasi",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Dibetulkan: \"ditambah oleh program dan tidak disenaraikan di sini.\" → \"ditambah oleh program.\"",
+    "r": 3,
+    "rs": "„Data yang dikumpulkan menunjukkan status pasaran \"Dipasarkan\" dengan 1 lesen sah.“ → Bilangan dan status…",
     "x": 0
    },
    {
@@ -5671,8 +5671,8 @@
     "i": "Sindrom kekurangan imun diperoleh kucing",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Status lesen: sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
     "x": 0
    },
    {
@@ -5682,8 +5682,8 @@
     "i": "Tumor berkaitan virus herpes manusia 8",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Dipadam: \", tetapi butiran lesen individu tidak disenaraikan dalam data yang dikumpulkan untuk laporan ini.\"",
+    "r": 3,
+    "rs": "„Status pasaran: dipasarkan. Terdapat sekurang-kurangnya satu lesen sah dalam rekod tempata…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -5693,8 +5693,8 @@
     "i": "Kandidiasis vulvovaginal",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Status keseluruhan: dipasarkan. Terdapat 1 pendaftaran yang sah (produk tunggal), tiada ya…“ → Pendaftaran…",
     "x": 0
    },
    {
@@ -5726,8 +5726,8 @@
     "i": "Hipourisemia renal",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak disenaraikan dalam laporan ini.\"",
+    "r": 3,
+    "rs": "„Menurut data tempatan, status pasaran ialah dipasarkan, dengan sekurang-kurangnya satu…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -5792,8 +5792,8 @@
     "i": "ALK-positive large B-cell lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Lesen ini berstatus sah dan merupakan produk bahan tunggal.“ → Lesen dalam jadual di atas ialah produk bahan…",
     "x": 0
    },
    {
@@ -5814,8 +5814,8 @@
     "i": "Gangguan migrain",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data ini.\"",
+    "r": 3,
+    "rs": "„Data yang dikumpulkan menunjukkan status pasaran \"Dipasarkan\" dengan 1 lesen sah.“ → Bilangan dan status…",
     "x": 0
    },
    {
@@ -5836,8 +5836,8 @@
     "i": "Sindrom faciodigitogenital",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Lesen ini berstatus sah dan merupakan produk bahan tunggal.“ → Lesen dalam jadual di atas ialah produk bahan…",
     "x": 0
    },
    {
@@ -5847,8 +5847,8 @@
     "i": "Anomali vertebra dan disfungsi endokrin serta sel T yang berubah-ubah",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Dibetulkan: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos dan teks indikasi) tidak tersedia dalam…",
+    "r": 3,
+    "rs": "„Cyclophosphamide berstatus dipasarkan di Malaysia, dan data menunjukkan 1 lesen yang s…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -5891,8 +5891,8 @@
     "i": "polyp of vocal cord",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Dipadam: \"Banyak nama produk dalam senarai ini menunjukkan bahan aktif lain (contohnya produk berjenama…",
+    "r": 3,
+    "rs": "„Rekod pendaftaran tempatan menunjukkan 1 pendaftaran yang sah.“ → Bilangan dan status pendaftaran semasa…",
     "x": 0
    },
    {
@@ -5979,8 +5979,8 @@
     "i": "tetanic cataract",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Status: sah, produk bahan tunggal.“ → Produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam…",
     "x": 0
    },
    {
@@ -6023,8 +6023,8 @@
     "i": "postinfectious vasculitis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Status: sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
     "x": 0
    },
    {
@@ -6100,8 +6100,8 @@
     "i": "Karsinoma payudara wanita",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Kedua-dua lesen ialah produk bahan tunggal dan masih sah.“ → Pendaftaran dalam jadual di atas ialah produk…",
     "x": 0
    },
    {
@@ -6188,8 +6188,8 @@
     "i": "Sindrom Sanfilippo",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Status pasaran: dipasarkan. Data tempatan merekodkan 1 lesen yang sah dan tiada lesen diba…“ → Bilangan dan…",
     "x": 0
    },
    {
@@ -6232,8 +6232,8 @@
     "i": "Karsinoma pseudopapilari pepejal pankreas",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Dipadam: \"; butiran produk tidak tersedia dalam data yang dikumpulkan untuk laporan ini.\"",
+    "r": 3,
+    "rs": "„Status pasaran: dipasarkan. Terdapat 1 lesen yang sah dalam data tempatan“ → Bilangan dan status pendaftaran…",
     "x": 0
    },
    {
@@ -6254,8 +6254,8 @@
     "i": "epiglottis neoplasm",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Dipadam: \"Niraparib juga tidak didaftarkan di Malaysia\"",
+    "r": 3,
+    "rs": "„, kerana ubat ini belum dipasarkan“ → (dipadam)",
     "x": 0
    },
    {
@@ -6276,8 +6276,8 @@
     "i": "malformation syndrome with odontal and/or periodontal component",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Lesen ini ialah produk bahan tunggal yang sah.“ → Lesen ini ialah produk bahan tunggal. Status semasa setiap…",
     "x": 0
    },
    {
@@ -6331,8 +6331,8 @@
     "i": "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Satu pendaftaran produk tunggal yang sah ditemui.“ → Pendaftaran dalam jadual di atas ialah produk tunggal.…",
     "x": 0
    },
    {
@@ -6342,8 +6342,8 @@
     "i": "Fibromatosis gingiva",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„, kerana ubat ini belum dipasarkan“ → (dipadam)",
     "x": 0
    },
    {
@@ -6419,8 +6419,8 @@
     "i": "tetanic cataract",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Status: sah, produk tunggal.“ → Produk tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di…",
     "x": 0
    },
    {
@@ -6474,8 +6474,8 @@
     "i": "Polimikrogiria parieto-oksipital parasagital bilateral",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Namun, ia bersifat spekulatif: kecacatan struktur perkembangan saraf tidak dijangka ak…“ → Namun, ia…",
     "x": 0
    },
    {
@@ -6584,8 +6584,8 @@
     "i": "Liposarkoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Sirolimus ialah perencat mTOR yang sudah dipasarkan di Malaysia.“ → Sirolimus ialah perencat mTOR; status…",
     "x": 0
    },
    {
@@ -6606,8 +6606,8 @@
     "i": "Prinzmetal angina",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "r": 2,
+    "rs": "„Status: sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pa…",
     "x": 0
    },
    {
@@ -6705,8 +6705,8 @@
     "i": "psychogenic movement disorders",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Dipadam: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang…",
+    "r": 3,
+    "rs": "„Menurut data tempatan, valbenazine berstatus dipasarkan dengan 1 lesen sah dan tiada lesen…“ → Bilangan dan…",
     "x": 0
    },
    {

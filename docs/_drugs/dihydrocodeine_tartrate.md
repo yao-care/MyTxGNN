@@ -91,7 +91,13 @@ Pada masa ini tiada literatur berkaitan yang tersedia untuk penyakit rongga hidu
 
 <!-- licenses:end -->
 
-Ketiga-tiga lesen ialah produk bahan tunggal dan masih sah.
+Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan.
+
+<!-- review:begin my-lic-20261201s-dihydrocodeine_tartrate-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Ketiga-tiga lesen ialah produk bahan tunggal dan masih sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-dihydrocodeine_tartrate-1 -->
 
 ---
 
@@ -113,6 +119,19 @@ Ramalan untuk penyakit rongga hidung hanya bersandarkan skor model; tiada percub
 - Data mekanisme tindakan (MOA) yang terperinci
 - Kajian praklinikal atau klinikal yang menilai dihydrocodeine secara langsung dalam penyakit rongga hidung
 - Penilaian kebolehlaksanaan laluan pentadbiran, kerana ubat ini berbentuk tablet oral
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Ketiga-tiga lesen ialah produk bahan tunggal dan masih sah.“ → Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran te… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

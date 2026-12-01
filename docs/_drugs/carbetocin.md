@@ -62,7 +62,13 @@ Skor yang tinggi (0,9915) kemungkinan besar mencerminkan kedekatan rangkaian dat
 
 ## Maklumat Pasaran di Malaysia
 
-Data yang dikumpulkan menunjukkan carbetocin berstatus dipasarkan di Malaysia, dengan 2 lesen yang sah dan tiada lesen dibatalkan.
+Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-carbetocin-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Data yang dikumpulkan menunjukkan carbetocin berstatus dipasarkan di Malaysia, dengan 2 lesen yang sah dan tiada lesen dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-carbetocin-1 -->
 
 <!-- licenses:begin -->
 
@@ -108,6 +114,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-11-20; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL3301668 (carbetocin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3301668) |
 | 2026-11-24 | Dipadam: "Butiran lesen individu (nombor kelulusan, produk, bentuk dos) tidak tersedia dalam data yang dikumpulkan, jadi tiada jadual dipaparkan." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Data yang dikumpulkan menunjukkan carbetocin berstatus dipasarkan di Malaysia, dengan 2 le…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

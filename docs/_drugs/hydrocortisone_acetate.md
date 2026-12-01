@@ -77,7 +77,13 @@ Ujian ini menunjukkan bahawa hydrocortisone pernah dikaji secara langsung dalam 
 
 ## Maklumat Pasaran di Malaysia
 
-Produk hydrocortisone acetate dipasarkan di Malaysia, dan semua lesen yang direkodkan berstatus sah. Berikut ialah lima produk bahan tunggal yang dipilih:
+Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Berikut ialah lima produk bahan tunggal yang dipilih:
+
+<!-- review:begin my-lic-20261201s-hydrocortisone_acetate-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Produk hydrocortisone acetate dipasarkan di Malaysia, dan semua lesen yang direkodkan berstatus sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-hydrocortisone_acetate-1 -->
 
 <!-- licenses:begin -->
 
@@ -116,11 +122,12 @@ Sila rujuk sisipan pek untuk maklumat keselamatan.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
+| 2026-12-01 | „Produk hydrocortisone acetate dipasarkan di Malaysia, dan semua lesen yang direkodkan bers…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

@@ -83,7 +83,13 @@ Buat masa ini tiada literatur berkaitan tersedia.
 
 ## Maklumat Pasaran di Malaysia
 
-Semua 15 pendaftaran ialah produk kombinasi dan berstatus sah. Teks indikasi yang diluluskan tidak tersedia dalam data yang dihimpunkan. Lesen produk kombinasi tidak boleh digunakan untuk menggambarkan status kelulusan bahan tunggal magnesium trisilikat. Senarai di bawah menunjukkan 5 yang pertama sahaja.
+Pendaftaran yang direkodkan ialah produk kombinasi; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Teks indikasi yang diluluskan tidak tersedia dalam data yang dihimpunkan. Lesen produk kombinasi tidak boleh digunakan untuk menggambarkan status kelulusan bahan tunggal magnesium trisilikat. Senarai di bawah menunjukkan 5 yang pertama sahaja.
+
+<!-- review:begin my-lic-20261201s-magnesium_trisilicate-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Semua 15 pendaftaran ialah produk kombinasi dan berstatus sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-magnesium_trisilicate-1 -->
 
 <!-- licenses:begin -->
 
@@ -122,6 +128,19 @@ Ramalan ini hanya berasaskan model (L5) tanpa sebarang percubaan klinikal atau p
 - Carian literatur dan percubaan klinikal khusus untuk gastroduodenitis
 - Teks indikasi berlesen bagi produk-produk berdaftar untuk menentukan sama ada penggunaan ini sudah dilitupi label
 - Penilaian keselamatan bagi pesakit buah pinggang dan jantung berdasarkan kontraindikasi dalam graf pengetahuan
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Semua 15 pendaftaran ialah produk kombinasi dan berstatus sah.“ → Pendaftaran yang direkodkan ialah produk kombinasi; bilangan dan status pendaftaran semasa… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

@@ -90,7 +90,13 @@ Tiada penerbitan yang mengkaji kesan theophylline terhadap penyakit trombotik se
 
 ## Maklumat Pasaran di Malaysia
 
-Teks indikasi diluluskan tidak tersedia dalam data lesen. Semua 8 pendaftaran ialah produk tunggal-bahan dan berstatus sah.
+Teks indikasi diluluskan tidak tersedia dalam data lesen. Pendaftaran yang direkodkan ialah produk tunggal-bahan; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-theophylline-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Semua 8 pendaftaran ialah produk tunggal-bahan dan berstatus sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-theophylline-1 -->
 
 <!-- licenses:begin -->
 
@@ -143,11 +149,12 @@ Ramalan peringkat lebih rendah turut dikaji. Penyakit rongga hidung (rinitis ale
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Theo-24 (theophylline anhydrous) prescribing information, ENDO USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7a108fa0-c230-475f-be93-6f864b98a410) |
+| 2026-12-01 | „Semua 8 pendaftaran ialah produk tunggal-bahan dan berstatus sah.“ → Pendaftaran yang direkodkan ialah produk tunggal-bahan; bilangan dan status pendaftaran se… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

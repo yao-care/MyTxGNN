@@ -105,7 +105,13 @@ Berikut ialah percubaan terpilih yang paling relevan (kebanyakannya menguji busu
 
 ## Maklumat Pasaran di Malaysia
 
-Data yang disusun menunjukkan status pasaran **Dipasarkan**, dengan 2 lesen sah dan tiada lesen dibatalkan. Teks indikasi yang diluluskan tidak direkodkan.
+Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah. Teks indikasi yang diluluskan tidak direkodkan.
+
+<!-- review:begin my-lic-20261201s-busulfan-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Data yang disusun menunjukkan status pasaran **Dipasarkan**, dengan 2 lesen sah dan tiada lesen dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-busulfan-1 -->
 
 <!-- licenses:begin -->
 
@@ -171,6 +177,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
 | 2026-11-24 | Dibetulkan: "Butiran setiap lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data tempatan, dan teks indikasi" → "Teks indikasi" | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Data yang disusun menunjukkan status pasaran **Dipasarkan**, dengan 2 lesen sah dan tiada …“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

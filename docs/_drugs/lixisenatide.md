@@ -42,7 +42,13 @@ Tahap bukti: **L5** | Indikasi diramal: **0**
 
 Lixisenatide (DB09265) adalah agonis reseptor GLP-1 yang paling umum diindikasikan untuk pengurusan diabetes mellitus jenis 2, digunakan bersama insulin basal atau antidiabetik oral.
 Pakej bukti ini **tidak mengandungi hasil ramalan model TxGNN** — larik `predicted_indications` adalah kosong — oleh itu, tiada indikasi kegunaan semula baru yang dapat dinilai secara formal pada masa ini.
-Rekod Malaysia NPRA mengesahkan ubat ini sedang dipasarkan di bawah 2 pendaftaran, tetapi butiran lesen dan data keselamatan tetap tidak tersedia dalam versi pakej ini.
+Rekod NPRA Malaysia menyenaraikan pendaftaran bagi ubat ini (produk kombinasi; status semasa dalam Ikhtisar Pantas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia), tetapi data keselamatan tetap tidak tersedia dalam versi pakej ini.
+
+<!-- review:begin my-lic-20261201s-lixisenatide-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Rekod Malaysia NPRA mengesahkan ubat ini sedang dipasarkan di bawah 2 pendaftaran, tetapi butiran lesen dan data keselamatan tetap tidak tersedia dalam versi pakej ini." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-lixisenatide-1 -->
 
 ---
 
@@ -139,6 +145,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Dipadam: "Walau bagaimanapun, butiran lesen individu — seperti nama produk, bentuk dos, pengeluar, dan teks indikasi yang diluluskan — tidak dikembalikan dalam pakej bukti ini (kesemua medan adalah rentetan kosong)." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Rekod Malaysia NPRA mengesahkan ubat ini sedang dipasarkan di bawah 2 pendaftaran, tetapi …“ → Rekod NPRA Malaysia menyenaraikan pendaftaran bagi ubat ini (produk kombinasi; status sema… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

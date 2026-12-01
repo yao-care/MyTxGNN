@@ -81,7 +81,13 @@ Pada masa ini tiada literatur berkaitan yang mengkaji gangguan distimik secara l
 
 ## Maklumat Pasaran di Malaysia
 
-Status pasaran di Malaysia: **dipasarkan**. Semua rekod pendaftaran yang sah dalam data tempatan ialah produk kombinasi, dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Pendaftaran produk kombinasi ini tidak boleh digunakan untuk menggambarkan status kelulusan alverine citrate sebagai bahan tunggal.
+Status pasaran di Malaysia: **dipasarkan**. Rekod pendaftaran dalam data tempatan ialah produk kombinasi, dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Pendaftaran produk kombinasi ini tidak boleh digunakan untuk menggambarkan status kelulusan alverine citrate sebagai bahan tunggal.
+
+<!-- review:begin my-lic-20261201s-alverine_citrate-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Semua rekod pendaftaran yang sah dalam data tempatan ialah produk kombinasi, dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-alverine_citrate-1 -->
 
 <!-- licenses:begin -->
 
@@ -112,6 +118,19 @@ Sila rujuk risalah maklumat produk untuk maklumat keselamatan.
 - Data mekanisme tindakan (MOA) yang lengkap.
 - Kajian praklinikal atau klinikal yang menilai alverine secara langsung dalam gangguan distimik atau gangguan mood yang berkaitan.
 - Penilaian keserasian laluan pentadbiran dan dos bagi indikasi baharu ini.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Semua rekod pendaftaran yang sah dalam data tempatan ialah produk kombinasi, dan teks indi…“ → Rekod pendaftaran dalam data tempatan ialah produk kombinasi, dan teks indikasi yang dilul… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

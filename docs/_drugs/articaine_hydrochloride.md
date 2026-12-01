@@ -80,7 +80,13 @@ Setakat ini tiada literatur berkaitan.
 
 ## Maklumat Pasaran di Malaysia
 
-Ubat ini dipasarkan di Malaysia. Ketiga-tiga lesen yang sah ialah produk gabungan (articaine bersama adrenalin/epinefrin), dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+Ubat ini dipasarkan di Malaysia. Lesen yang direkodkan ialah produk gabungan (articaine bersama adrenalin/epinefrin), dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+
+<!-- review:begin my-lic-20261201s-articaine_hydrochloride-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Ketiga-tiga lesen yang sah ialah produk gabungan (articaine bersama adrenalin/epinefrin), dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-articaine_hydrochloride-1 -->
 
 <!-- licenses:begin -->
 
@@ -114,6 +120,19 @@ Ramalan ini hanya berasaskan model, tanpa ujian klinikal atau literatur yang men
 - Amaran dan kontraindikasi daripada sisipan pembungkusan NPRA
 - Bukti praklinikal atau klinikal yang mengkaji articaine secara langsung dalam gout
 - Penilaian kesesuaian laluan pentadbiran (suntikan anestetik pergigian berbanding keperluan rawatan gout)
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Ketiga-tiga lesen yang sah ialah produk gabungan (articaine bersama adrenalin/epinefrin), …“ → Lesen yang direkodkan ialah produk gabungan (articaine bersama adrenalin/epinefrin), dan t… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

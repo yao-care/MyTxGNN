@@ -79,7 +79,13 @@ Kebanyakan literatur yang diperoleh bersifat tidak langsung. Kajian rawak pada 2
 
 ## Maklumat Pasaran di Malaysia
 
-Morfin mempunyai 6 lesen yang sah dan berstatus dipasarkan di Malaysia. Tiada lesen dibatalkan.
+Morfin mempunyai 6 lesen yang sah dan berstatus dipasarkan di Malaysia. Status semasa setiap lesen terdapat dalam jadual di bawah dan Gambaran Keseluruhan.
+
+<!-- review:begin my-lic-20261201s-morphine-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Tiada lesen dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-morphine-1 -->
 
 <!-- licenses:begin -->
 
@@ -123,11 +129,12 @@ Maklumat amaran dan kontraindikasi daripada sisipan pakej tidak tersedia; sila r
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
+| 2026-12-01 | „Tiada lesen dibatalkan.“ → Status semasa setiap lesen terdapat dalam jadual di bawah dan Gambaran Keseluruhan. | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

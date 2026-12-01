@@ -108,7 +108,13 @@ Literatur terpilih untuk ramalan lain:
 
 <!-- licenses:end -->
 
-Nota: Semua 6 lesen sah. Lesen kombinasi (Surolan dan Chanear) tidak boleh digunakan untuk menggambarkan kelulusan bahan tunggal.
+Nota: Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas. Lesen kombinasi (Surolan dan Chanear) tidak boleh digunakan untuk menggambarkan kelulusan bahan tunggal.
+
+<!-- review:begin my-lic-20261201s-prednisolone_acetate-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Nota: Semua 6 lesen sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-prednisolone_acetate-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -134,11 +140,12 @@ Ramalan teratas (serous conjunctivitis kecuali viral) hanya berasaskan model (L5
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-01 | „Nota: Semua 6 lesen sah.“ → Nota: Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluru… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

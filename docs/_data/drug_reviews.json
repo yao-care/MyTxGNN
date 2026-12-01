@@ -24238,10 +24238,10 @@
    "file": "progesterone.md",
    "action": "correct",
    "claim": "Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan).",
-   "replacement": "Semua lesen yang direkodkan adalah sah; kebanyakannya produk bahan tunggal, termasuk produk gabungan dengan estradiol benzoat (bilangan semasa terdapat dalam Gambaran Ringkas).",
+   "replacement": "Kebanyakan lesen yang direkodkan ialah produk bahan tunggal, dan terdapat juga produk gabungan dengan estradiol benzoat (bilangan dan status semasa terdapat dalam Gambaran Ringkas).",
    "summary": "Dibetulkan: \"Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan).\"",
-   "note": "Pendaftaran medroxyprogesterone dan hydroxyprogesterone (nama mengandungi rentetan \"progesterone\") tidak lagi dikira sebagai pendaftaran progesterone.",
-   "finding": "證據包排除名稱含本藥字串的其他藥登記後，正文跟新事實矛盾",
+   "note": "Pendaftaran medroxyprogesterone dan hydroxyprogesterone (nama mengandungi rentetan \"progesterone\") tidak lagi dikira sebagai pendaftaran progesterone. Dikemas kini 2026-12-01: bilangan atau status lesen yang ditulis secara tetap dibuang; keadaan semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran.",
+   "finding": "證據包排除名稱含本藥字串的其他藥登記後，正文跟新事實矛盾；2026-12-01 寫死狀態句改寫：\"semua lesen yang direkodkan adalah sah\" dalam teks pembetulan rekod lama",
    "sources": [
     {
      "title": "NPRA pharmaceutical product registrations (data.gov.my)",
@@ -24249,8 +24249,32 @@
      "accessed": "2026-11-24"
     }
    ],
-   "checked": "2026-11-24",
-   "method": "2026-11-24 第三輪續做（用戶決定「逐站修對照並重算」）：scripts/exclude_salt_part_records.py 的 OTHER 表把本藥名稱只是另一個藥名一部分的登記移出證據包後，逐句對照證據包 npra.records 與程式表"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "my-lic-20261124c-progesterone-1",
+     "drug": "progesterone",
+     "file": "progesterone.md",
+     "action": "correct",
+     "claim": "Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan).",
+     "replacement": "Semua lesen yang direkodkan adalah sah; kebanyakannya produk bahan tunggal, termasuk produk gabungan dengan estradiol benzoat (bilangan semasa terdapat dalam Gambaran Ringkas).",
+     "summary": "Dibetulkan: \"Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan).\"",
+     "note": "Pendaftaran medroxyprogesterone dan hydroxyprogesterone (nama mengandungi rentetan \"progesterone\") tidak lagi dikira sebagai pendaftaran progesterone.",
+     "finding": "證據包排除名稱含本藥字串的其他藥登記後，正文跟新事實矛盾",
+     "sources": [
+      {
+       "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+       "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+       "accessed": "2026-11-24"
+      }
+     ],
+     "checked": "2026-11-24",
+     "method": "2026-11-24 第三輪續做（用戶決定「逐站修對照並重算」）：scripts/exclude_salt_part_records.py 的 OTHER 表把本藥名稱只是另一個藥名一部分的登記移出證據包後，逐句對照證據包 npra.records 與程式表",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "my-lic-20261124c-methionine-1",
@@ -24271,6 +24295,2748 @@
    ],
    "checked": "2026-11-24",
    "method": "2026-11-24 第三輪續做（用戶決定「逐站修對照並重算」）：scripts/exclude_salt_part_records.py 的 OTHER 表把本藥名稱只是另一個藥名一部分的登記移出證據包後，逐句對照證據包 npra.records 與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-acetazolamide-1",
+   "drug": "acetazolamide",
+   "file": "acetazolamide.md",
+   "action": "correct",
+   "claim": "Data tempatan merekodkan 3 lesen yang sah dan tiada yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Data tempatan merekodkan 3 lesen yang sah dan tiada yang dibatalkan.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-acetic_acid-1",
+   "drug": "acetic_acid",
+   "file": "acetic_acid.md",
+   "action": "correct",
+   "claim": "Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran \"Dipasarkan\" dengan 7 lesen yang sah dan tiada lesen yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran \"Dipasarkan\" dengan 7 l…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-aflibercept-1",
+   "drug": "aflibercept",
+   "file": "aflibercept.md",
+   "action": "correct",
+   "claim": "Aflibercept berstatus dipasarkan di Malaysia dengan 8 lesen sah dan tiada lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Aflibercept berstatus dipasarkan di Malaysia dengan 8 lesen sah dan tiada lesen dibatalkan…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-albutrepenonacog_alfa-1",
+   "drug": "albutrepenonacog_alfa",
+   "file": "albutrepenonacog_alfa.md",
+   "action": "correct",
+   "claim": "Status pasaran di Malaysia ialah dipasarkan, dan kesemua 4 lesen yang direkodkan masih sah.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Status pasaran di Malaysia ialah dipasarkan, dan kesemua 4 lesen yang direkodkan masih sah…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-allopurinol-1",
+   "drug": "allopurinol",
+   "file": "allopurinol.md",
+   "action": "correct",
+   "claim": "Data yang dihimpunkan merekodkan 11 lesen yang sah dan tiada yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Data yang dihimpunkan merekodkan 11 lesen yang sah dan tiada yang dibatalkan.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-alprazolam-1",
+   "drug": "alprazolam",
+   "file": "alprazolam.md",
+   "action": "correct",
+   "claim": "Data yang dikumpulkan untuk laporan ini mencatatkan 14 lesen yang sah dan tiada lesen yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Data yang dikumpulkan untuk laporan ini mencatatkan 14 lesen yang sah dan tiada lesen yang…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-ambrisentan-1",
+   "drug": "ambrisentan",
+   "file": "ambrisentan.md",
+   "action": "correct",
+   "claim": "Data tempatan menunjukkan status pasaran **dipasarkan**, dengan 3 lesen yang sah dan tiada lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Data tempatan menunjukkan status pasaran **dipasarkan**, dengan 3 lesen yang sah dan tiada…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-amikacin-1",
+   "drug": "amikacin",
+   "file": "amikacin.md",
+   "action": "correct",
+   "claim": "Data tempatan merekodkan status **Dipasarkan**, dengan 9 lesen sah dan 0 dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Data tempatan merekodkan status **Dipasarkan**, dengan 9 lesen sah dan 0 dibatalkan.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-ampicillin-1",
+   "drug": "ampicillin",
+   "file": "ampicillin.md",
+   "action": "correct",
+   "claim": "Data tempatan merekodkan 18 lesen yang sah dan tiada lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Data tempatan merekodkan 18 lesen yang sah dan tiada lesen dibatalkan.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-amylmetacresol-1",
+   "drug": "amylmetacresol",
+   "file": "amylmetacresol.md",
+   "action": "correct",
+   "claim": "Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran \"Dipasarkan\", dengan 20 lesen sah dan tiada lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran \"Dipasarkan\", dengan 20…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-anastrozole-1",
+   "drug": "anastrozole",
+   "file": "anastrozole.md",
+   "action": "correct",
+   "claim": "Menurut data yang dikumpulkan untuk laporan ini, status pasaran ialah dipasarkan, dengan 4 lesen sah dan tiada lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Menurut data yang dikumpulkan untuk laporan ini, status pasaran ialah dipasarkan, dengan 4…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jad…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-aprepitant-1",
+   "drug": "aprepitant",
+   "file": "aprepitant.md",
+   "action": "correct",
+   "claim": "Terdapat 6 lesen yang sah menurut data tempatan, dan tiada yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Terdapat 6 lesen yang sah menurut data tempatan, dan tiada yang dibatalkan.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-arsenic_trioxide-1",
+   "drug": "arsenic_trioxide",
+   "file": "arsenic_trioxide.md",
+   "action": "correct",
+   "claim": "Data yang dikumpulkan menunjukkan status pasaran \"Dipasarkan\" dengan 1 lesen sah.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Data yang dikumpulkan menunjukkan status pasaran \"Dipasarkan\" dengan 1 lesen sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-atosiban-1",
+   "drug": "atosiban",
+   "file": "atosiban.md",
+   "action": "correct",
+   "claim": "Data tempatan menunjukkan status pasaran **Dipasarkan**, dengan 2 lesen yang sah dan tiada lesen yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Data tempatan menunjukkan status pasaran **Dipasarkan**, dengan 2 lesen yang sah dan tiada…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-axitinib-1",
+   "drug": "axitinib",
+   "file": "axitinib.md",
+   "action": "correct",
+   "claim": "Data tempatan menunjukkan status pasaran **dipasarkan**, dengan 2 lesen yang sah dan tiada yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Data tempatan menunjukkan status pasaran **dipasarkan**, dengan 2 lesen yang sah dan tiada…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-benzbromarone-1",
+   "drug": "benzbromarone",
+   "file": "benzbromarone.md",
+   "action": "correct",
+   "claim": "Menurut data tempatan, status pasaran ialah **dipasarkan**, dengan sekurang-kurangnya satu lesen yang sah.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Menurut data tempatan, status pasaran ialah **dipasarkan**, dengan sekurang-kurangnya satu…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-benzoyl_peroxide-1",
+   "drug": "benzoyl_peroxide",
+   "file": "benzoyl_peroxide.md",
+   "action": "correct",
+   "claim": "Menurut data tempatan, status pasaran ialah dipasarkan, dengan 9 lesen sah dan 0 lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Menurut data tempatan, status pasaran ialah dipasarkan, dengan 9 lesen sah dan 0 lesen dib…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-bevacizumab-1",
+   "drug": "bevacizumab",
+   "file": "bevacizumab.md",
+   "action": "correct",
+   "claim": "Terdapat 9 lesen, semuanya sah.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Terdapat 9 lesen, semuanya sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jad…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-bumetanide-1",
+   "drug": "bumetanide",
+   "file": "bumetanide.md",
+   "action": "correct",
+   "claim": "Bumetanide berstatus dipasarkan di Malaysia, dengan 3 lesen sah dan tiada yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Bumetanide berstatus dipasarkan di Malaysia, dengan 3 lesen sah dan tiada yang dibatalkan.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-busulfan-1",
+   "drug": "busulfan",
+   "file": "busulfan.md",
+   "action": "correct",
+   "claim": "Data yang disusun menunjukkan status pasaran **Dipasarkan**, dengan 2 lesen sah dan tiada lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Data yang disusun menunjukkan status pasaran **Dipasarkan**, dengan 2 lesen sah dan tiada …“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-cabotegravir-1",
+   "drug": "cabotegravir",
+   "file": "cabotegravir.md",
+   "action": "correct",
+   "claim": "Rekod pendaftaran tempatan menunjukkan status pasaran **Dipasarkan**, dengan 2 lesen sah dan tiada lesen yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Rekod pendaftaran tempatan menunjukkan status pasaran **Dipasarkan**, dengan 2 lesen sah d…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jad…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-calcifediol-1",
+   "drug": "calcifediol",
+   "file": "calcifediol.md",
+   "action": "correct",
+   "claim": "Data tempatan menunjukkan status pasaran **dipasarkan**, dengan 6 lesen yang semuanya sah dan tiada yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Data tempatan menunjukkan status pasaran **dipasarkan**, dengan 6 lesen yang semuanya sah …“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-calcipotriol-1",
+   "drug": "calcipotriol",
+   "file": "calcipotriol.md",
+   "action": "correct",
+   "claim": "Data tempatan menunjukkan status **dipasarkan**, dengan 6 lesen sah dan tiada lesen yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Data tempatan menunjukkan status **dipasarkan**, dengan 6 lesen sah dan tiada lesen yang d…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-carbetocin-1",
+   "drug": "carbetocin",
+   "file": "carbetocin.md",
+   "action": "correct",
+   "claim": "Data yang dikumpulkan menunjukkan carbetocin berstatus dipasarkan di Malaysia, dengan 2 lesen yang sah dan tiada lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Data yang dikumpulkan menunjukkan carbetocin berstatus dipasarkan di Malaysia, dengan 2 le…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-carvedilol-1",
+   "drug": "carvedilol",
+   "file": "carvedilol.md",
+   "action": "correct",
+   "claim": "Menurut data tempatan, status pasaran ialah dipasarkan, dengan 14 lesen sah dan tiada lesen yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Menurut data tempatan, status pasaran ialah dipasarkan, dengan 14 lesen sah dan tiada lese…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-chlorzoxazone-1",
+   "drug": "chlorzoxazone",
+   "file": "chlorzoxazone.md",
+   "action": "correct",
+   "claim": "Data yang dikumpulkan menunjukkan status pasaran \"Dipasarkan\" dengan 1 lesen sah.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Data yang dikumpulkan menunjukkan status pasaran \"Dipasarkan\" dengan 1 lesen sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-choline_salicylate-1",
+   "drug": "choline_salicylate",
+   "file": "choline_salicylate.md",
+   "action": "correct",
+   "claim": "Data tempatan menunjukkan status pasaran **dipasarkan**, dengan 5 lesen, semuanya sah dan tiada yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Data tempatan menunjukkan status pasaran **dipasarkan**, dengan 5 lesen, semuanya sah dan …“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-ciclesonide-1",
+   "drug": "ciclesonide",
+   "file": "ciclesonide.md",
+   "action": "correct",
+   "claim": "Menurut data tempatan, status pasaran ialah **dipasarkan**, dengan 5 lesen yang sah dan tiada lesen yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Menurut data tempatan, status pasaran ialah **dipasarkan**, dengan 5 lesen yang sah dan ti…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-clofarabine-1",
+   "drug": "clofarabine",
+   "file": "clofarabine.md",
+   "action": "correct",
+   "claim": "Data tempatan merekodkan 1 lesen yang sah dan status pasaran \"Dipasarkan\".",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Data tempatan merekodkan 1 lesen yang sah dan status pasaran \"Dipasarkan\".“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-clofazimine-1",
+   "drug": "clofazimine",
+   "file": "clofazimine.md",
+   "action": "correct",
+   "claim": "Ubat ini dipasarkan di Malaysia dan semua 4 lesen yang direkodkan masih sah.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Ubat ini dipasarkan di Malaysia dan semua 4 lesen yang direkodkan masih sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-crizotinib-1",
+   "drug": "crizotinib",
+   "file": "crizotinib.md",
+   "action": "correct",
+   "claim": "Berdasarkan data tempatan, status pasaran ialah **dipasarkan**, dengan 2 lesen yang sah dan tiada lesen yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Berdasarkan data tempatan, status pasaran ialah **dipasarkan**, dengan 2 lesen yang sah da…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-cyclophosphamide-1",
+   "drug": "cyclophosphamide",
+   "file": "cyclophosphamide.md",
+   "action": "correct",
+   "claim": "Cyclophosphamide berstatus **dipasarkan** di Malaysia, dan data menunjukkan 1 lesen yang sah serta tiada lesen yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Cyclophosphamide berstatus **dipasarkan** di Malaysia, dan data menunjukkan 1 lesen yang s…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-desonide-1",
+   "drug": "desonide",
+   "file": "desonide.md",
+   "action": "correct",
+   "claim": "Rekod pendaftaran tempatan menunjukkan 1 pendaftaran yang sah.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Rekod pendaftaran tempatan menunjukkan 1 pendaftaran yang sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-hydrocortisone_acetate-1",
+   "drug": "hydrocortisone_acetate",
+   "file": "hydrocortisone_acetate.md",
+   "action": "correct",
+   "claim": "Produk hydrocortisone acetate dipasarkan di Malaysia, dan semua lesen yang direkodkan berstatus sah.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Produk hydrocortisone acetate dipasarkan di Malaysia, dan semua lesen yang direkodkan bers…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-letrozole-1",
+   "drug": "letrozole",
+   "file": "letrozole.md",
+   "action": "correct",
+   "claim": "Letrozole dipasarkan di Malaysia dengan 7 pendaftaran yang sah dan tiada yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Letrozole dipasarkan di Malaysia dengan 7 pendaftaran yang sah dan tiada yang dibatalkan.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-nystatin-1",
+   "drug": "nystatin",
+   "file": "nystatin.md",
+   "action": "correct",
+   "claim": "Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran **dipasarkan**, dengan 12 lesen yang sah dan tiada lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran **dipasarkan**, dengan …“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-oteracil-1",
+   "drug": "oteracil",
+   "file": "oteracil.md",
+   "action": "correct",
+   "claim": "Menurut data yang dikumpulkan untuk laporan ini, status pasaran ubat ini di Malaysia ialah **dipasarkan**, dengan 2 lesen yang sah dan tiada lesen yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Menurut data yang dikumpulkan untuk laporan ini, status pasaran ubat ini di Malaysia ialah…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-salmeterol-1",
+   "drug": "salmeterol",
+   "file": "salmeterol.md",
+   "action": "correct",
+   "claim": "Menurut data yang dikumpulkan untuk laporan ini, status pasaran salmeterol di Malaysia ialah **dipasarkan**, dengan 18 lesen yang sah dan tiada yang dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Menurut data yang dikumpulkan untuk laporan ini, status pasaran salmeterol di Malaysia ial…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-terbutaline-1",
+   "drug": "terbutaline",
+   "file": "terbutaline.md",
+   "action": "correct",
+   "claim": "Terbutaline berstatus dipasarkan di Malaysia dengan 15 lesen sah dan tiada lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Terbutaline berstatus dipasarkan di Malaysia dengan 15 lesen sah dan tiada lesen dibatalka…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-valbenazine-1",
+   "drug": "valbenazine",
+   "file": "valbenazine.md",
+   "action": "correct",
+   "claim": "Menurut data tempatan, valbenazine berstatus dipasarkan dengan 1 lesen sah dan tiada lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Menurut data tempatan, valbenazine berstatus dipasarkan dengan 1 lesen sah dan tiada lesen…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-vinblastine-1",
+   "drug": "vinblastine",
+   "file": "vinblastine.md",
+   "action": "correct",
+   "claim": "Menurut data tempatan, status pasaran ialah **dipasarkan** dan terdapat 1 lesen yang sah.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Menurut data tempatan, status pasaran ialah **dipasarkan** dan terdapat 1 lesen yang sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap (seluruh ayat); diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-fosfomycin-1",
+   "drug": "fosfomycin",
+   "file": "fosfomycin.md",
+   "action": "correct",
+   "claim": "Kesemua lima pendaftaran berstatus sah.",
+   "replacement": "Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kesemua lima pendaftaran berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status lesen ditulis tetap selepas jadual; diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-norfloxacin-1",
+   "drug": "norfloxacin",
+   "file": "norfloxacin.md",
+   "action": "correct",
+   "claim": "Semua lima pendaftaran berstatus sah.",
+   "replacement": "Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Semua lima pendaftaran berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status lesen ditulis tetap selepas jadual; diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-pertuzumab-1",
+   "drug": "pertuzumab",
+   "file": "pertuzumab.md",
+   "action": "correct",
+   "claim": "Semua lesen berstatus sah.",
+   "replacement": "Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Semua lesen berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pa…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status lesen ditulis tetap selepas jadual; diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-procaine_benzylpenicillin-1",
+   "drug": "procaine_benzylpenicillin",
+   "file": "procaine_benzylpenicillin.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga lesen berstatus sah.",
+   "replacement": "Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Ketiga-tiga lesen berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pa…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status lesen ditulis tetap selepas jadual; diganti dengan rujukan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-prednisolone_acetate-1",
+   "drug": "prednisolone_acetate",
+   "file": "prednisolone_acetate.md",
+   "action": "correct",
+   "claim": "Nota: Semua 6 lesen sah.",
+   "replacement": "Nota: Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Nota: Semua 6 lesen sah.“ → Nota: Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluru…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan lesen ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-potassium_chloride-1",
+   "drug": "potassium_chloride",
+   "file": "potassium_chloride.md",
+   "action": "correct",
+   "claim": "Semuanya berstatus sah dan tiada yang dibatalkan.",
+   "replacement": "Status semasa setiap pendaftaran terdapat dalam Gambaran Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Semuanya berstatus sah dan tiada yang dibatalkan.“ → Status semasa setiap pendaftaran terdapat dalam Gambaran Pantas dan jadual pendaftaran di …",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status lesen ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-morphine-1",
+   "drug": "morphine",
+   "file": "morphine.md",
+   "action": "correct",
+   "claim": "Tiada lesen dibatalkan.",
+   "replacement": "Status semasa setiap lesen terdapat dalam jadual di bawah dan Gambaran Keseluruhan.",
+   "summary": "„Tiada lesen dibatalkan.“ → Status semasa setiap lesen terdapat dalam jadual di bawah dan Gambaran Keseluruhan.",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"tiada dibatalkan\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-amodiaquine-1",
+   "drug": "amodiaquine",
+   "file": "amodiaquine.md",
+   "action": "correct",
+   "claim": "Status pasaran: dipasarkan. Terdapat 1 lesen, dan kesemuanya sah.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Status pasaran: dipasarkan. Terdapat 1 lesen, dan kesemuanya sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jad…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "dua ayat bersebelahan menulis status pasaran dan bilangan/status lesen secara tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-bedaquiline-1",
+   "drug": "bedaquiline",
+   "file": "bedaquiline.md",
+   "action": "correct",
+   "claim": "Status keseluruhan: dipasarkan. Terdapat 1 pendaftaran yang sah (produk tunggal), tiada yang dibatalkan.",
+   "replacement": "Pendaftaran bedaquiline dalam jadual di bawah ialah produk tunggal. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Status keseluruhan: dipasarkan. Terdapat 1 pendaftaran yang sah (produk tunggal), tiada ya…“ → Pendaftaran bedaquiline dalam jadual di bawah ialah produk tunggal. Bilangan dan status pe…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "dua ayat bersebelahan menulis status pasaran dan bilangan/status lesen secara tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-laronidase-1",
+   "drug": "laronidase",
+   "file": "laronidase.md",
+   "action": "correct",
+   "claim": "Status pasaran: dipasarkan. Data tempatan merekodkan 1 lesen yang sah dan tiada lesen dibatalkan.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Status pasaran: dipasarkan. Data tempatan merekodkan 1 lesen yang sah dan tiada lesen diba…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "dua ayat bersebelahan menulis status pasaran dan bilangan/status lesen secara tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-avelumab-1",
+   "drug": "avelumab",
+   "file": "avelumab.md",
+   "action": "correct",
+   "claim": "Status pasaran: dipasarkan. Terdapat sekurang-kurangnya satu lesen sah dalam rekod tempatan",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jadual pendaftaran di bawah",
+   "summary": "„Status pasaran: dipasarkan. Terdapat sekurang-kurangnya satu lesen sah dalam rekod tempata…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jad…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status pasaran dan bilangan/status lesen ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-mitomycin-1",
+   "drug": "mitomycin",
+   "file": "mitomycin.md",
+   "action": "correct",
+   "claim": "Status pasaran: dipasarkan. Terdapat 1 lesen yang sah dalam data tempatan",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah",
+   "summary": "„Status pasaran: dipasarkan. Terdapat 1 lesen yang sah dalam data tempatan“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status pasaran dan bilangan/status lesen ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-atovaquone-1",
+   "drug": "atovaquone",
+   "file": "atovaquone.md",
+   "action": "correct",
+   "claim": "Pertanyaan NPRA mengembalikan 1 pendaftaran Dipasarkan",
+   "replacement": "Status semasa pendaftaran atovaquone terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah",
+   "summary": "„Pertanyaan NPRA mengembalikan 1 pendaftaran Dipasarkan“ → Status semasa pendaftaran atovaquone terdapat dalam Gambaran Ringkas dan jadual pendaftara…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "hasil pertanyaan NPRA ditulis tetap (1 pendaftaran Dipasarkan)",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-alemtuzumab-1",
+   "drug": "alemtuzumab",
+   "file": "alemtuzumab.md",
+   "action": "correct",
+   "claim": "Alemtuzumab (DrugBank ID: DB00087) disahkan sebagai produk yang dipasarkan di Malaysia dengan sekurang-kurangnya satu pendaftaran produk aktif.",
+   "replacement": "Alemtuzumab (DrugBank ID: DB00087) mempunyai rekod pendaftaran produk NPRA; status pendaftarannya di Malaysia terdapat dalam Gambaran Keseluruhan Cepat dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "summary": "„Alemtuzumab (DrugBank ID: DB00087) disahkan sebagai produk yang dipasarkan di Malaysia den…“ → Alemtuzumab (DrugBank ID: DB00087) mempunyai rekod pendaftaran produk NPRA; status pendaft…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "ringkasan menulis status dipasarkan/aktif secara tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-betahistine_mesylate-1",
+   "drug": "betahistine_mesylate",
+   "file": "betahistine_mesylate.md",
+   "action": "correct",
+   "claim": "Betahistine mesylate ialah analog histamin yang biasa digunakan untuk rawatan pening dan penyakit Ménière, pada masa kini dipasarkan di Malaysia dengan 1 pendaftaran.",
+   "replacement": "Betahistine mesylate ialah analog histamin yang biasa digunakan untuk rawatan pening dan penyakit Ménière; status pendaftarannya di Malaysia terdapat dalam Tinjauan Pantas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "summary": "„Betahistine mesylate ialah analog histamin yang biasa digunakan untuk rawatan pening dan p…“ → Betahistine mesylate ialah analog histamin yang biasa digunakan untuk rawatan pening dan p…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "ringkasan menulis dipasarkan + bilangan secara tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-bismuth_subgallate-1",
+   "drug": "bismuth_subgallate",
+   "file": "bismuth_subgallate.md",
+   "action": "correct",
+   "claim": "Bismuth Subgallate (DrugBank: DB13909) adalah sebatian bismut yang sedang dipasarkan di Malaysia dengan 1 produk berdaftar.",
+   "replacement": "Bismuth Subgallate (DrugBank: DB13909) adalah sebatian bismut; status pendaftarannya di Malaysia terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "summary": "„Bismuth Subgallate (DrugBank: DB13909) adalah sebatian bismut yang sedang dipasarkan di Ma…“ → Bismuth Subgallate (DrugBank: DB13909) adalah sebatian bismut; status pendaftarannya di Ma…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "ringkasan menulis dipasarkan + bilangan secara tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-sirolimus-1",
+   "drug": "sirolimus",
+   "file": "sirolimus.md",
+   "action": "correct",
+   "claim": "Sirolimus ialah perencat mTOR yang sudah dipasarkan di Malaysia.",
+   "replacement": "Sirolimus ialah perencat mTOR; status pendaftarannya di Malaysia terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "summary": "„Sirolimus ialah perencat mTOR yang sudah dipasarkan di Malaysia.“ → Sirolimus ialah perencat mTOR; status pendaftarannya di Malaysia terdapat dalam Gambaran R…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "ringkasan menulis dipasarkan secara tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-alemtuzumab-2",
+   "drug": "alemtuzumab",
+   "file": "alemtuzumab.md",
+   "action": "correct",
+   "claim": "> **Nota:** Pertanyaan NPRA (Query Log ID 1, dilaksanakan 2026-03-27) mengesahkan 1 lesen aktif dan `market_status: Marketed` (Dipasarkan).",
+   "replacement": "> **Nota:** Hasil pertanyaan NPRA semasa laporan ditulis (Query Log ID 1, dilaksanakan 2026-03-27) kini digantikan oleh jadual pendaftaran dalam bahagian ini; status semasa terdapat dalam jadual tersebut dan Gambaran Keseluruhan Cepat.",
+   "summary": "„> **Nota:** Pertanyaan NPRA (Query Log ID 1, dilaksanakan 2026-03-27) mengesahkan 1 lesen …“ → > **Nota:** Hasil pertanyaan NPRA semasa laporan ditulis (Query Log ID 1, dilaksanakan 202…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "nota menulis 1 lesen aktif dan Marketed secara tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-riluzole-1",
+   "drug": "riluzole",
+   "file": "riluzole.md",
+   "action": "correct",
+   "claim": "Namun, ia bersifat **spekulatif**: kecacatan struktur perkembangan saraf tidak dijangka akan bertindak balas terhadap agen neuroprotektif yang dipasarkan untuk orang dewasa.",
+   "replacement": "Namun, ia bersifat **spekulatif**: kecacatan struktur perkembangan saraf tidak dijangka akan bertindak balas terhadap agen neuroprotektif yang digunakan untuk orang dewasa.",
+   "summary": "„Namun, ia bersifat **spekulatif**: kecacatan struktur perkembangan saraf tidak dijangka ak…“ → Namun, ia bersifat **spekulatif**: kecacatan struktur perkembangan saraf tidak dijangka ak…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "perkataan \"dipasarkan\" dibaca oleh checker sebagai dakwaan pasaran apabila satu-satunya lesen berubah; maksud farmakologi dikekalkan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-niraparib-1",
+   "drug": "niraparib",
+   "file": "niraparib.md",
+   "action": "correct",
+   "claim": ", kerana ubat ini belum dipasarkan",
+   "replacement": "",
+   "anchor": "Status pendaftaran dan laluan kawal selia di Malaysia",
+   "summary": "„, kerana ubat ini belum dipasarkan“ → (dipadam)",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "premis tugasan \"ubat ini belum dipasarkan\" tidak sepadan dengan data NPRA (ada pendaftaran sah); cadangan dikekalkan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-pembrolizumab-1",
+   "drug": "pembrolizumab",
+   "file": "pembrolizumab.md",
+   "action": "correct",
+   "claim": ", kerana ubat ini belum dipasarkan",
+   "replacement": "",
+   "anchor": "Pendaftaran produk di Malaysia",
+   "summary": "„, kerana ubat ini belum dipasarkan“ → (dipadam)",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "premis tugasan \"ubat ini belum dipasarkan\" tidak sepadan dengan data NPRA (ada pendaftaran sah); cadangan dikekalkan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-alverine_citrate-1",
+   "drug": "alverine_citrate",
+   "file": "alverine_citrate.md",
+   "action": "correct",
+   "claim": "Semua rekod pendaftaran yang sah dalam data tempatan ialah produk kombinasi, dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.",
+   "replacement": "Rekod pendaftaran dalam data tempatan ialah produk kombinasi, dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.",
+   "summary": "„Semua rekod pendaftaran yang sah dalam data tempatan ialah produk kombinasi, dan teks indi…“ → Rekod pendaftaran dalam data tempatan ialah produk kombinasi, dan teks indikasi yang dilul…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"semua rekod yang sah\" ditulis tetap; fakta kombinasi dikekalkan",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-amiloride_hydrochloride-1",
+   "drug": "amiloride_hydrochloride",
+   "file": "amiloride_hydrochloride.md",
+   "action": "correct",
+   "claim": "Data yang dikumpulkan untuk laporan ini menunjukkan semua lesen yang sah di Malaysia (3 lesen) ialah produk kombinasi.",
+   "replacement": "Data yang dikumpulkan untuk laporan ini menunjukkan lesen amiloride di Malaysia ialah produk kombinasi.",
+   "summary": "„Data yang dikumpulkan untuk laporan ini menunjukkan semua lesen yang sah di Malaysia (3 le…“ → Data yang dikumpulkan untuk laporan ini menunjukkan lesen amiloride di Malaysia ialah prod…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"semua lesen yang sah (3 lesen)\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-amiodarone_hydrochloride-1",
+   "drug": "amiodarone_hydrochloride",
+   "file": "amiodarone_hydrochloride.md",
+   "action": "correct",
+   "claim": "Semua pendaftaran tempatan produk amiodarone adalah sah dan berasaskan bahan tunggal.",
+   "replacement": "Pendaftaran tempatan produk amiodarone ialah produk bahan tunggal; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Semua pendaftaran tempatan produk amiodarone adalah sah dan berasaskan bahan tunggal.“ → Pendaftaran tempatan produk amiodarone ialah produk bahan tunggal; bilangan dan status pen…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"semua adalah sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-articaine_hydrochloride-1",
+   "drug": "articaine_hydrochloride",
+   "file": "articaine_hydrochloride.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga lesen yang sah ialah produk gabungan (articaine bersama adrenalin/epinefrin), dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.",
+   "replacement": "Lesen yang direkodkan ialah produk gabungan (articaine bersama adrenalin/epinefrin), dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.",
+   "summary": "„Ketiga-tiga lesen yang sah ialah produk gabungan (articaine bersama adrenalin/epinefrin), …“ → Lesen yang direkodkan ialah produk gabungan (articaine bersama adrenalin/epinefrin), dan t…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"ketiga-tiga lesen yang sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-ammonium_chloride-1",
+   "drug": "ammonium_chloride",
+   "file": "ammonium_chloride.md",
+   "action": "correct",
+   "claim": "Data yang dikumpulkan menunjukkan 37 lesen, kesemuanya sah. Daripada jumlah ini, 2 ialah produk bahan tunggal dan 35 ialah produk gabungan.",
+   "replacement": "Kebanyakan lesen yang direkodkan ialah produk gabungan, dan sebilangan kecil ialah produk bahan tunggal. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Data yang dikumpulkan menunjukkan 37 lesen, kesemuanya sah. Daripada jumlah ini, 2 ialah p…“ → Kebanyakan lesen yang direkodkan ialah produk gabungan, dan sebilangan kecil ialah produk …",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"37 lesen, kesemuanya sah\" ditulis tetap; ayat berikutnya bergantung pada jumlah itu",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-ceftazidime-1",
+   "drug": "ceftazidime",
+   "file": "ceftazidime.md",
+   "action": "correct",
+   "claim": "Kesemua 11 lesen yang direkodkan masih sah: 10 untuk produk satu bahan aktif dan 1 untuk produk gabungan.",
+   "replacement": "Lesen yang direkodkan merangkumi produk satu bahan aktif dan produk gabungan; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Kesemua 11 lesen yang direkodkan masih sah: 10 untuk produk satu bahan aktif dan 1 untuk p…“ → Lesen yang direkodkan merangkumi produk satu bahan aktif dan produk gabungan; bilangan dan…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kesemua 11 lesen masih sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-cefuroxime-1",
+   "drug": "cefuroxime",
+   "file": "cefuroxime.md",
+   "action": "correct",
+   "claim": "Cefuroxime mempunyai 39 pendaftaran yang sah di Malaysia (suntikan, tablet, kapsul dan serbuk suspensi oral).",
+   "replacement": "Nama produk dalam jadual di bawah menunjukkan bentuk suntikan, tablet dan serbuk suspensi oral. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Cefuroxime mempunyai 39 pendaftaran yang sah di Malaysia (suntikan, tablet, kapsul dan ser…“ → Nama produk dalam jadual di bawah menunjukkan bentuk suntikan, tablet dan serbuk suspensi …",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"39 pendaftaran yang sah\" ditulis tetap; bentuk dos hanya yang ditunjukkan dalam jadual program (kapsul tidak ditunjukkan)",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-chlorambucil-1",
+   "drug": "chlorambucil",
+   "file": "chlorambucil.md",
+   "action": "correct",
+   "claim": "Lesen ini berstatus sah dan merupakan produk bahan tunggal.",
+   "replacement": "Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Lesen ini berstatus sah dan merupakan produk bahan tunggal.“ → Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran te…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"lesen ini berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-clonidine-1",
+   "drug": "clonidine",
+   "file": "clonidine.md",
+   "action": "correct",
+   "claim": "Lesen ini berstatus sah dan merupakan produk bahan tunggal.",
+   "replacement": "Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Lesen ini berstatus sah dan merupakan produk bahan tunggal.“ → Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran te…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"lesen ini berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-clomipramine-1",
+   "drug": "clomipramine",
+   "file": "clomipramine.md",
+   "action": "correct",
+   "claim": "Kedua-dua lesen berstatus sah dan merupakan produk bahan tunggal.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kedua-dua lesen berstatus sah dan merupakan produk bahan tunggal.“ → Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kedua-dua sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-selumetinib-1",
+   "drug": "selumetinib",
+   "file": "selumetinib.md",
+   "action": "correct",
+   "claim": "Kedua-dua pendaftaran adalah sah dan untuk produk bahan tunggal.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kedua-dua pendaftaran adalah sah dan untuk produk bahan tunggal.“ → Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kedua-dua sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-diazepam-1",
+   "drug": "diazepam",
+   "file": "diazepam.md",
+   "action": "correct",
+   "claim": "Data tempatan merekodkan 8 lesen yang semuanya sah dan semuanya produk bahan tunggal. Lima daripadanya disenaraikan di bawah.",
+   "replacement": "Lesen yang direkodkan dalam data tempatan ialah produk bahan tunggal; sebahagian daripadanya disenaraikan di bawah. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Data tempatan merekodkan 8 lesen yang semuanya sah dan semuanya produk bahan tunggal. Lima…“ → Lesen yang direkodkan dalam data tempatan ialah produk bahan tunggal; sebahagian daripadan…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"8 lesen yang semuanya sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-dicyclomine_hydrochloride-1",
+   "drug": "dicyclomine_hydrochloride",
+   "file": "dicyclomine_hydrochloride.md",
+   "action": "correct",
+   "claim": "Daripada keempat-empat lesen yang sah, satu ialah produk ingredien tunggal dan tiga ialah produk kombinasi.",
+   "replacement": "Lesen dalam jadual di atas merangkumi produk ingredien tunggal dan produk kombinasi. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Daripada keempat-empat lesen yang sah, satu ialah produk ingredien tunggal dan tiga ialah …“ → Lesen dalam jadual di atas merangkumi produk ingredien tunggal dan produk kombinasi. Statu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"keempat-empat lesen yang sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-hydroxyurea-1",
+   "drug": "hydroxyurea",
+   "file": "hydroxyurea.md",
+   "action": "correct",
+   "claim": "Kedua-dua lesen ialah produk bahan tunggal dan masih sah.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kedua-dua lesen ialah produk bahan tunggal dan masih sah.“ → Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kedua-dua masih sah\" sudah tidak tepat (satu tidak lagi tersenarai)",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-lincomycin_hydrochloride-1",
+   "drug": "lincomycin_hydrochloride",
+   "file": "lincomycin_hydrochloride.md",
+   "action": "correct",
+   "claim": "Lesen yang direkodkan dalam data yang dikumpulkan untuk laporan ini: 20 lesen, kesemuanya sah (11 produk bahan tunggal dan 9 produk gabungan).",
+   "replacement": "Lesen yang direkodkan dalam data yang dikumpulkan untuk laporan ini merangkumi produk bahan tunggal dan produk gabungan. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Lesen yang direkodkan dalam data yang dikumpulkan untuk laporan ini: 20 lesen, kesemuanya …“ → Lesen yang direkodkan dalam data yang dikumpulkan untuk laporan ini merangkumi produk baha…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"20 lesen, kesemuanya sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-lopinavir-1",
+   "drug": "lopinavir",
+   "file": "lopinavir.md",
+   "action": "correct",
+   "claim": "Kesemua 7 lesen yang sah ialah produk gabungan lopinavir dan ritonavir, dan tidak menggambarkan status kelulusan lopinavir sebagai bahan tunggal.",
+   "replacement": "Lesen yang direkodkan ialah produk gabungan lopinavir dan ritonavir, dan tidak menggambarkan status kelulusan lopinavir sebagai bahan tunggal.",
+   "summary": "„Kesemua 7 lesen yang sah ialah produk gabungan lopinavir dan ritonavir, dan tidak menggamb…“ → Lesen yang direkodkan ialah produk gabungan lopinavir dan ritonavir, dan tidak menggambark…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kesemua 7 lesen yang sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-medroxyprogesterone_acetate-1",
+   "drug": "medroxyprogesterone_acetate",
+   "file": "medroxyprogesterone_acetate.md",
+   "action": "correct",
+   "claim": "Tujuh lesen sah telah direkodkan; lima yang utama disenaraikan di atas.",
+   "replacement": "Sebahagian daripada lesen yang direkodkan disenaraikan di atas; bilangan dan status semasa terdapat dalam Gambaran Keseluruhan dan jadual tersebut.",
+   "summary": "„Tujuh lesen sah telah direkodkan; lima yang utama disenaraikan di atas.“ → Sebahagian daripada lesen yang direkodkan disenaraikan di atas; bilangan dan status semasa…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"tujuh lesen sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-pegaspargase-1",
+   "drug": "pegaspargase",
+   "file": "pegaspargase.md",
+   "action": "correct",
+   "claim": "Satu pendaftaran produk tunggal yang sah ditemui.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Satu pendaftaran produk tunggal yang sah ditemui.“ → Pendaftaran dalam jadual di atas ialah produk tunggal. Status semasa setiap pendaftaran te…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"satu pendaftaran yang sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-tegafur-1",
+   "drug": "tegafur",
+   "file": "tegafur.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga lesen yang sah ialah produk gabungan; tiada lesen produk bahan tunggal.",
+   "replacement": "Lesen dalam jadual di atas ialah produk gabungan; tiada lesen produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan.",
+   "summary": "„Ketiga-tiga lesen yang sah ialah produk gabungan; tiada lesen produk bahan tunggal.“ → Lesen dalam jadual di atas ialah produk gabungan; tiada lesen produk bahan tunggal. Status…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"ketiga-tiga lesen yang sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-tobramycin-1",
+   "drug": "tobramycin",
+   "file": "tobramycin.md",
+   "action": "correct",
+   "claim": "Semua lesen berstatus sah dan dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd. Dua daripadanya ialah produk kombinasi, maka lesen tersebut",
+   "replacement": "Lesen dalam jadual di atas dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd., dan sebahagiannya ialah produk kombinasi; lesen kombinasi",
+   "summary": "„Semua lesen berstatus sah dan dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd. Dua …“ → Lesen dalam jadual di atas dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd., dan se…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"semua lesen berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-tolvaptan-1",
+   "drug": "tolvaptan",
+   "file": "tolvaptan.md",
+   "action": "correct",
+   "claim": "Lesen yang dikumpulkan ialah 6 pendaftaran produk tunggal yang sah, semuanya oleh Otsuka Pharmaceuticals (Malaysia) Sdn. Bhd.",
+   "replacement": "Pendaftaran tolvaptan yang direkodkan ialah produk tunggal yang dipegang oleh Otsuka Pharmaceuticals (Malaysia) Sdn. Bhd. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Lesen yang dikumpulkan ialah 6 pendaftaran produk tunggal yang sah, semuanya oleh Otsuka P…“ → Pendaftaran tolvaptan yang direkodkan ialah produk tunggal yang dipegang oleh Otsuka Pharm…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"6 pendaftaran ... yang sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-vitamin_a-1",
+   "drug": "vitamin_a",
+   "file": "vitamin_a.md",
+   "action": "correct",
+   "claim": "Data yang dikumpulkan menunjukkan sekurang-kurangnya 166 pendaftaran sah, **kesemuanya produk gabungan** (multivitamin, minyak hati ikan kod, dll.).",
+   "replacement": "Data yang dikumpulkan menunjukkan pendaftaran vitamin A ialah **produk gabungan** (multivitamin, minyak hati ikan kod, dll.). Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Data yang dikumpulkan menunjukkan sekurang-kurangnya 166 pendaftaran sah, **kesemuanya pro…“ → Data yang dikumpulkan menunjukkan pendaftaran vitamin A ialah **produk gabungan** (multivi…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"sekurang-kurangnya 166 pendaftaran sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-acarbose-1",
+   "drug": "acarbose",
+   "file": "acarbose.md",
+   "action": "correct",
+   "claim": "Kesemua 5 pendaftaran adalah produk bahan tunggal yang sah.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kesemua 5 pendaftaran adalah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kesemua 5 ... yang sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-acyclovir-1",
+   "drug": "acyclovir",
+   "file": "acyclovir.md",
+   "action": "correct",
+   "claim": "Terdapat 44 lesen sah, semuanya produk ingredien tunggal, tanpa lesen yang dibatalkan.",
+   "replacement": "Lesen yang direkodkan ialah produk ingredien tunggal; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Terdapat 44 lesen sah, semuanya produk ingredien tunggal, tanpa lesen yang dibatalkan.“ → Lesen yang direkodkan ialah produk ingredien tunggal; bilangan dan status pendaftaran sema…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"44 lesen sah, tanpa dibatalkan\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-alpha-tocopherol_acetate-1",
+   "drug": "alpha-tocopherol_acetate",
+   "file": "alpha-tocopherol_acetate.md",
+   "action": "correct",
+   "claim": "Kelima-lima pendaftaran ialah produk gabungan dan sah.",
+   "replacement": "Pendaftaran dalam jadual di bawah ialah produk gabungan; status semasa setiap pendaftaran terdapat dalam jadual tersebut dan Gambaran Ringkas.",
+   "summary": "„Kelima-lima pendaftaran ialah produk gabungan dan sah.“ → Pendaftaran dalam jadual di bawah ialah produk gabungan; status semasa setiap pendaftaran …",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kelima-lima ... sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-alprostadil-1",
+   "drug": "alprostadil",
+   "file": "alprostadil.md",
+   "action": "correct",
+   "claim": "Kedua-dua kebenaran ialah produk ingredien tunggal yang sah, dikeluarkan oleh Pfizer (Malaysia) Sdn. Bhd.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk ingredien tunggal yang dikeluarkan oleh Pfizer (Malaysia) Sdn. Bhd. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Kedua-dua kebenaran ialah produk ingredien tunggal yang sah, dikeluarkan oleh Pfizer (Mala…“ → Pendaftaran dalam jadual di atas ialah produk ingredien tunggal yang dikeluarkan oleh Pfiz…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kedua-dua ... yang sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-iopromide-1",
+   "drug": "iopromide",
+   "file": "iopromide.md",
+   "action": "correct",
+   "claim": "Kedua-dua pendaftaran ialah produk ramuan tunggal yang sah, dikeluarkan oleh Bayer Co. (Malaysia) Sdn. Bhd.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk ramuan tunggal yang dikeluarkan oleh Bayer Co. (Malaysia) Sdn. Bhd. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kedua-dua pendaftaran ialah produk ramuan tunggal yang sah, dikeluarkan oleh Bayer Co. (Ma…“ → Pendaftaran dalam jadual di atas ialah produk ramuan tunggal yang dikeluarkan oleh Bayer C…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kedua-dua ... yang sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-asfotase_alfa-1",
+   "drug": "asfotase_alfa",
+   "file": "asfotase_alfa.md",
+   "action": "correct",
+   "claim": "Kedua-duanya berstatus sah dan merupakan produk bahan tunggal.",
+   "replacement": "Kedua-duanya merupakan produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kedua-duanya berstatus sah dan merupakan produk bahan tunggal.“ → Kedua-duanya merupakan produk bahan tunggal. Status semasa setiap pendaftaran terdapat dal…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kedua-duanya berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-atezolizumab-1",
+   "drug": "atezolizumab",
+   "file": "atezolizumab.md",
+   "action": "correct",
+   "claim": "Kedua-dua pendaftaran ialah produk satu bahan aktif dan berstatus sah.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk satu bahan aktif. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kedua-dua pendaftaran ialah produk satu bahan aktif dan berstatus sah.“ → Pendaftaran dalam jadual di atas ialah produk satu bahan aktif. Status semasa setiap penda…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kedua-dua ... berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-avibactam_sodium-1",
+   "drug": "avibactam_sodium",
+   "file": "avibactam_sodium.md",
+   "action": "correct",
+   "claim": "Kedua-dua produk ialah produk kombinasi dan berstatus sah.",
+   "replacement": "Produk dalam jadual di atas ialah produk kombinasi. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan.",
+   "summary": "„Kedua-dua produk ialah produk kombinasi dan berstatus sah.“ → Produk dalam jadual di atas ialah produk kombinasi. Status semasa setiap pendaftaran terda…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kedua-dua ... berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-bendamustine_hydrochloride-1",
+   "drug": "bendamustine_hydrochloride",
+   "file": "bendamustine_hydrochloride.md",
+   "action": "correct",
+   "claim": "Semua lesen tempatan bagi bendamustine hydrochloride berstatus sah dan merupakan produk bahan tunggal.",
+   "replacement": "Lesen tempatan bagi bendamustine hydrochloride ialah produk bahan tunggal; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Semua lesen tempatan bagi bendamustine hydrochloride berstatus sah dan merupakan produk ba…“ → Lesen tempatan bagi bendamustine hydrochloride ialah produk bahan tunggal; bilangan dan st…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"semua lesen ... berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-benzydamine_hydrochloride-1",
+   "drug": "benzydamine_hydrochloride",
+   "file": "benzydamine_hydrochloride.md",
+   "action": "correct",
+   "claim": "; kesemuanya berstatus sah.",
+   "replacement": ". Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„; kesemuanya berstatus sah.“ → . Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaf…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kesemuanya berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-cabozantinib-1",
+   "drug": "cabozantinib",
+   "file": "cabozantinib.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga lesen dikeluarkan kepada Zuellig Pharma Sdn. Bhd. dan semuanya sah.",
+   "replacement": "Lesen dalam jadual di atas dikeluarkan kepada Zuellig Pharma Sdn. Bhd. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Ketiga-tiga lesen dikeluarkan kepada Zuellig Pharma Sdn. Bhd. dan semuanya sah.“ → Lesen dalam jadual di atas dikeluarkan kepada Zuellig Pharma Sdn. Bhd. Status semasa setia…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"ketiga-tiga ... semuanya sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-carbamazepine-1",
+   "drug": "carbamazepine",
+   "file": "carbamazepine.md",
+   "action": "correct",
+   "claim": "Terdapat 8 pendaftaran sah kesemuanya (semua bahan tunggal);",
+   "replacement": "Pendaftaran yang direkodkan ialah produk bahan tunggal;",
+   "summary": "„Terdapat 8 pendaftaran sah kesemuanya (semua bahan tunggal);“ → Pendaftaran yang direkodkan ialah produk bahan tunggal;",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"N pendaftaran sah kesemuanya\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-docetaxel-1",
+   "drug": "docetaxel",
+   "file": "docetaxel.md",
+   "action": "correct",
+   "claim": "Terdapat 10 pendaftaran sah kesemuanya (semua ubat satu bahan);",
+   "replacement": "Pendaftaran yang direkodkan ialah produk bahan tunggal;",
+   "summary": "„Terdapat 10 pendaftaran sah kesemuanya (semua ubat satu bahan);“ → Pendaftaran yang direkodkan ialah produk bahan tunggal;",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"N pendaftaran sah kesemuanya\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-everolimus-1",
+   "drug": "everolimus",
+   "file": "everolimus.md",
+   "action": "correct",
+   "claim": "Terdapat 8 pendaftaran kesemuanya (sah, bahan tunggal);",
+   "replacement": "Pendaftaran yang direkodkan ialah produk bahan tunggal;",
+   "summary": "„Terdapat 8 pendaftaran kesemuanya (sah, bahan tunggal);“ → Pendaftaran yang direkodkan ialah produk bahan tunggal;",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"8 pendaftaran (sah)\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-methylprednisolone-1",
+   "drug": "methylprednisolone",
+   "file": "methylprednisolone.md",
+   "action": "correct",
+   "claim": "Terdapat 7 kebenaran sah kesemuanya; lima yang utama disenaraikan di atas.",
+   "replacement": "Sebahagian daripada kebenaran yang direkodkan disenaraikan di atas; status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan.",
+   "summary": "„Terdapat 7 kebenaran sah kesemuanya; lima yang utama disenaraikan di atas.“ → Sebahagian daripada kebenaran yang direkodkan disenaraikan di atas; status semasa setiap p…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"7 kebenaran sah kesemuanya\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-carboplatin-1",
+   "drug": "carboplatin",
+   "file": "carboplatin.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga pendaftaran adalah produk bahan tunggal dan semuanya sah.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Ketiga-tiga pendaftaran adalah produk bahan tunggal dan semuanya sah.“ → Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"ketiga-tiga ... semuanya sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-clavulanic_acid-1",
+   "drug": "clavulanic_acid",
+   "file": "clavulanic_acid.md",
+   "action": "correct",
+   "claim": "Kesemua 20 lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan asid klavulanik) dan semuanya sah.",
+   "replacement": "Lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan asid klavulanik); bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Kesemua 20 lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan a…“ → Lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan asid klavula…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"semuanya sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-diphenhydramine_hcl-1",
+   "drug": "diphenhydramine_hcl",
+   "file": "diphenhydramine_hcl.md",
+   "action": "correct",
+   "claim": "Berdasarkan data yang dikumpulkan, terdapat 36 lesen, iaitu 1 produk bahan tunggal dan 35 produk kombinasi, semuanya sah.",
+   "replacement": "Berdasarkan data yang dikumpulkan, lesen yang direkodkan merangkumi produk bahan tunggal dan produk kombinasi; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Berdasarkan data yang dikumpulkan, terdapat 36 lesen, iaitu 1 produk bahan tunggal dan 35 …“ → Berdasarkan data yang dikumpulkan, lesen yang direkodkan merangkumi produk bahan tunggal d…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"36 lesen ... semuanya sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-dihydrocodeine_tartrate-1",
+   "drug": "dihydrocodeine_tartrate",
+   "file": "dihydrocodeine_tartrate.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga lesen ialah produk bahan tunggal dan masih sah.",
+   "replacement": "Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan.",
+   "summary": "„Ketiga-tiga lesen ialah produk bahan tunggal dan masih sah.“ → Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran te…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-etoposide-1",
+   "drug": "etoposide",
+   "file": "etoposide.md",
+   "action": "correct",
+   "claim": "Kedua-dua pendaftaran ialah produk bahan tunggal yang sah.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kedua-dua pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-fluvoxamine-1",
+   "drug": "fluvoxamine",
+   "file": "fluvoxamine.md",
+   "action": "correct",
+   "claim": "Kesemua enam lesen ialah produk bahan tunggal dan berstatus sah.",
+   "replacement": "Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan.",
+   "summary": "„Kesemua enam lesen ialah produk bahan tunggal dan berstatus sah.“ → Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran te…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-guaiacol-1",
+   "drug": "guaiacol",
+   "file": "guaiacol.md",
+   "action": "correct",
+   "claim": "Kedua-dua pendaftaran ialah produk kombinasi yang sah.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk kombinasi. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kedua-dua pendaftaran ialah produk kombinasi yang sah.“ → Pendaftaran dalam jadual di atas ialah produk kombinasi. Status semasa setiap pendaftaran …",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-haloperidol-1",
+   "drug": "haloperidol",
+   "file": "haloperidol.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga pendaftaran ialah produk bahan aktif tunggal dan semuanya sah.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk bahan aktif tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Ketiga-tiga pendaftaran ialah produk bahan aktif tunggal dan semuanya sah.“ → Pendaftaran dalam jadual di atas ialah produk bahan aktif tunggal. Status semasa setiap pe…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-indomethacin-1",
+   "drug": "indomethacin",
+   "file": "indomethacin.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga produk ialah bahan tunggal dan berstatus sah.",
+   "replacement": "Produk dalam jadual di atas ialah bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Ketiga-tiga produk ialah bahan tunggal dan berstatus sah.“ → Produk dalam jadual di atas ialah bahan tunggal. Status semasa setiap pendaftaran terdapat…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-isosorbide_dinitrate-1",
+   "drug": "isosorbide_dinitrate",
+   "file": "isosorbide_dinitrate.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga lesen ialah produk bahan tunggal dan berstatus sah.",
+   "replacement": "Lesen yang direkodkan ialah produk bahan tunggal. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Ketiga-tiga lesen ialah produk bahan tunggal dan berstatus sah.“ → Lesen yang direkodkan ialah produk bahan tunggal. Bilangan dan status pendaftaran semasa t…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-megestrol_acetate-1",
+   "drug": "megestrol_acetate",
+   "file": "megestrol_acetate.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga produk ialah ubat berbahan tunggal dan berstatus sah.",
+   "replacement": "Produk dalam jadual di atas ialah ubat berbahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Ketiga-tiga produk ialah ubat berbahan tunggal dan berstatus sah.“ → Produk dalam jadual di atas ialah ubat berbahan tunggal. Status semasa setiap pendaftaran …",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-phenytoin-1",
+   "drug": "phenytoin",
+   "file": "phenytoin.md",
+   "action": "correct",
+   "claim": "Kesemua 5 lesen ialah produk bahan tunggal dengan status sah.",
+   "replacement": "Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kesemua 5 lesen ialah produk bahan tunggal dengan status sah.“ → Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran te…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-pitavastatin-1",
+   "drug": "pitavastatin",
+   "file": "pitavastatin.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga pendaftaran ialah produk bahan tunggal yang sah.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan.",
+   "summary": "„Ketiga-tiga pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-risankizumab-1",
+   "drug": "risankizumab",
+   "file": "risankizumab.md",
+   "action": "correct",
+   "claim": "Keempat-empat pendaftaran ialah produk bahan tunggal yang sah.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan.",
+   "summary": "„Keempat-empat pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-vincristine-1",
+   "drug": "vincristine",
+   "file": "vincristine.md",
+   "action": "correct",
+   "claim": "Ketiga-tiga pendaftaran ialah produk satu bahan aktif dan semuanya sah.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk satu bahan aktif. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Ketiga-tiga pendaftaran ialah produk satu bahan aktif dan semuanya sah.“ → Pendaftaran dalam jadual di atas ialah produk satu bahan aktif. Status semasa setiap penda…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "status/bilangan ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-eplerenone-1",
+   "drug": "eplerenone",
+   "file": "eplerenone.md",
+   "action": "correct",
+   "claim": "Kedua-dua produk dikeluarkan oleh Viatris Sdn. Bhd. dan berstatus sah.",
+   "replacement": "Produk dalam jadual di atas dikeluarkan oleh Viatris Sdn. Bhd. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Kedua-dua produk dikeluarkan oleh Viatris Sdn. Bhd. dan berstatus sah.“ → Produk dalam jadual di atas dikeluarkan oleh Viatris Sdn. Bhd. Status semasa setiap pendaf…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-melphalan-1",
+   "drug": "melphalan",
+   "file": "melphalan.md",
+   "action": "correct",
+   "claim": "Kedua-dua produk dikeluarkan oleh Aspen Medical Products Malaysia Sdn Bhd dan berstatus sah.",
+   "replacement": "Produk dalam jadual di atas dikeluarkan oleh Aspen Medical Products Malaysia Sdn Bhd. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Kedua-dua produk dikeluarkan oleh Aspen Medical Products Malaysia Sdn Bhd dan berstatus sa…“ → Produk dalam jadual di atas dikeluarkan oleh Aspen Medical Products Malaysia Sdn Bhd. Stat…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-ethinylestradiol-1",
+   "drug": "ethinylestradiol",
+   "file": "ethinylestradiol.md",
+   "action": "correct",
+   "claim": "Kesemua 28 lesen yang aktif ialah produk gabungan (etinilestradiol bersama progestogen);",
+   "replacement": "Lesen yang direkodkan ialah produk gabungan (etinilestradiol bersama progestogen);",
+   "summary": "„Kesemua 28 lesen yang aktif ialah produk gabungan (etinilestradiol bersama progestogen);“ → Lesen yang direkodkan ialah produk gabungan (etinilestradiol bersama progestogen);",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kesemua 28 lesen yang aktif\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-famotidine-1",
+   "drug": "famotidine",
+   "file": "famotidine.md",
+   "action": "correct",
+   "claim": "Berikut ialah 5 daripada 15 lesen sah (semua produk bahan tunggal):",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Berikut ialah sebahagian daripada lesen yang direkodkan (semua produk bahan tunggal):",
+   "summary": "„Berikut ialah 5 daripada 15 lesen sah (semua produk bahan tunggal):“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"15 lesen sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-levothyroxine_sodium-1",
+   "drug": "levothyroxine_sodium",
+   "file": "levothyroxine_sodium.md",
+   "action": "correct",
+   "claim": "Semua lesen levothyroxine sodium yang direkodkan di NPRA berstatus sah.",
+   "replacement": "Status semasa lesen levothyroxine sodium yang direkodkan di NPRA terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah.",
+   "summary": "„Semua lesen levothyroxine sodium yang direkodkan di NPRA berstatus sah.“ → Status semasa lesen levothyroxine sodium yang direkodkan di NPRA terdapat dalam Gambaran K…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"semua lesen ... berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-lixisenatide-1",
+   "drug": "lixisenatide",
+   "file": "lixisenatide.md",
+   "action": "correct",
+   "claim": "Rekod Malaysia NPRA mengesahkan ubat ini sedang dipasarkan di bawah 2 pendaftaran, tetapi butiran lesen dan data keselamatan tetap tidak tersedia dalam versi pakej ini.",
+   "replacement": "Rekod NPRA Malaysia menyenaraikan pendaftaran bagi ubat ini (produk kombinasi; status semasa dalam Ikhtisar Pantas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia), tetapi data keselamatan tetap tidak tersedia dalam versi pakej ini.",
+   "summary": "„Rekod Malaysia NPRA mengesahkan ubat ini sedang dipasarkan di bawah 2 pendaftaran, tetapi …“ → Rekod NPRA Malaysia menyenaraikan pendaftaran bagi ubat ini (produk kombinasi; status sema…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"sedang dipasarkan di bawah 2 pendaftaran\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-magnesium_trisilicate-1",
+   "drug": "magnesium_trisilicate",
+   "file": "magnesium_trisilicate.md",
+   "action": "correct",
+   "claim": "Semua 15 pendaftaran ialah produk kombinasi dan berstatus sah.",
+   "replacement": "Pendaftaran yang direkodkan ialah produk kombinasi; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Semua 15 pendaftaran ialah produk kombinasi dan berstatus sah.“ → Pendaftaran yang direkodkan ialah produk kombinasi; bilangan dan status pendaftaran semasa…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"semua 15 ... berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-naproxen-1",
+   "drug": "naproxen",
+   "file": "naproxen.md",
+   "action": "correct",
+   "claim": "Senarai di bawah menunjukkan sebahagian daripada 17 pendaftaran (semuanya sah).",
+   "replacement": "Senarai di bawah menunjukkan sebahagian daripada pendaftaran yang direkodkan; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Senarai di bawah menunjukkan sebahagian daripada 17 pendaftaran (semuanya sah).“ → Senarai di bawah menunjukkan sebahagian daripada pendaftaran yang direkodkan; bilangan dan…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"17 pendaftaran (semuanya sah)\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-ramipril-1",
+   "drug": "ramipril",
+   "file": "ramipril.md",
+   "action": "correct",
+   "claim": "Jumlah pendaftaran ialah 8 (semuanya produk tunggal dan sah).",
+   "replacement": "Pendaftaran yang direkodkan ialah produk tunggal; status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Jumlah pendaftaran ialah 8 (semuanya produk tunggal dan sah).“ → Pendaftaran yang direkodkan ialah produk tunggal; status semasa setiap pendaftaran terdapa…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"8 (semuanya ... sah)\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-ritonavir-1",
+   "drug": "ritonavir",
+   "file": "ritonavir.md",
+   "action": "correct",
+   "claim": "Jumlah pendaftaran ialah 12, semuanya sah.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Jumlah pendaftaran ialah 12, semuanya sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"12, semuanya sah\" ditulis tetap (sudah tidak tepat: 13)",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-simoctocog_alfa-1",
+   "drug": "simoctocog_alfa",
+   "file": "simoctocog_alfa.md",
+   "action": "correct",
+   "claim": "Kesemua pendaftaran adalah produk satu bahan aktif, berstatus sah, dan dipasarkan oleh Pharmaniaga Marketing Sdn Bhd.",
+   "replacement": "Pendaftaran dalam jadual di atas ialah produk satu bahan aktif yang dipegang oleh Pharmaniaga Marketing Sdn Bhd. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Kesemua pendaftaran adalah produk satu bahan aktif, berstatus sah, dan dipasarkan oleh Pha…“ → Pendaftaran dalam jadual di atas ialah produk satu bahan aktif yang dipegang oleh Pharmani…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"kesemua ... berstatus sah\" ditulis tetap; pemegang pendaftaran ikut lajur jadual",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-theophylline-1",
+   "drug": "theophylline",
+   "file": "theophylline.md",
+   "action": "correct",
+   "claim": "Semua 8 pendaftaran ialah produk tunggal-bahan dan berstatus sah.",
+   "replacement": "Pendaftaran yang direkodkan ialah produk tunggal-bahan; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.",
+   "summary": "„Semua 8 pendaftaran ialah produk tunggal-bahan dan berstatus sah.“ → Pendaftaran yang direkodkan ialah produk tunggal-bahan; bilangan dan status pendaftaran se…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"semua 8 ... berstatus sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-vitamin_a-2",
+   "drug": "vitamin_a",
+   "file": "vitamin_a.md",
+   "action": "correct",
+   "claim": "Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan direkodkan.",
+   "replacement": "Senarai di bawah ialah contoh sahaja, dan tiada teks indikasi diluluskan direkodkan.",
+   "summary": "„Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di bawah ialah contoh sahaja, dan tiada teks indikasi diluluskan direkodkan.",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"5 daripada 166\" (bilangan sah) ditulis tetap dan sudah tidak sepadan dengan jadual (176)",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-agomelatine-1",
+   "drug": "agomelatine",
+   "file": "agomelatine.md",
+   "action": "correct",
+   "claim": "Status: sah (produk bahan tunggal).",
+   "replacement": "Produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan.",
+   "summary": "„Status: sah (produk bahan tunggal).“ → Produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan G…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"Status: sah\" ditulis tetap (1 lesen)",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-ethyl_chloride-1",
+   "drug": "ethyl_chloride",
+   "file": "ethyl_chloride.md",
+   "action": "correct",
+   "claim": "Status: sah, produk bahan tunggal.",
+   "replacement": "Produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Status: sah, produk bahan tunggal.“ → Produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan G…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"Status: sah\" ditulis tetap (1 lesen)",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-ranibizumab-1",
+   "drug": "ranibizumab",
+   "file": "ranibizumab.md",
+   "action": "correct",
+   "claim": "Status: sah, produk tunggal.",
+   "replacement": "Produk tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Status: sah, produk tunggal.“ → Produk tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambara…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"Status: sah\" ditulis tetap (1 lesen)",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-atazanavir_sulfate-1",
+   "drug": "atazanavir_sulfate",
+   "file": "atazanavir_sulfate.md",
+   "action": "correct",
+   "claim": "Status lesen: sah.",
+   "replacement": "Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Status lesen: sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"Status: sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-fluorometholone-1",
+   "drug": "fluorometholone",
+   "file": "fluorometholone.md",
+   "action": "correct",
+   "claim": "Status: sah.",
+   "replacement": "Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Status: sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"Status: sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-streptokinase-1",
+   "drug": "streptokinase",
+   "file": "streptokinase.md",
+   "action": "correct",
+   "claim": "Status: sah.",
+   "replacement": "Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.",
+   "summary": "„Status: sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pa…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"Status: sah\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-nitric_oxide-1",
+   "drug": "nitric_oxide",
+   "file": "nitric_oxide.md",
+   "action": "correct",
+   "claim": "Lesen ini ialah produk bahan tunggal yang sah.",
+   "replacement": "Lesen ini ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan.",
+   "summary": "„Lesen ini ialah produk bahan tunggal yang sah.“ → Lesen ini ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadu…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"lesen ... yang sah\" ditulis tetap (1 lesen)",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-ofatumumab-1",
+   "drug": "ofatumumab",
+   "file": "ofatumumab.md",
+   "action": "correct",
+   "claim": "Lesen ini ialah produk tunggal yang sah, dikeluarkan kepada Novartis Corporation (Malaysia) Sdn. Bhd.",
+   "replacement": "Lesen ini ialah produk tunggal yang dikeluarkan kepada Novartis Corporation (Malaysia) Sdn. Bhd. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.",
+   "summary": "„Lesen ini ialah produk tunggal yang sah, dikeluarkan kepada Novartis Corporation (Malaysia…“ → Lesen ini ialah produk tunggal yang dikeluarkan kepada Novartis Corporation (Malaysia) Sdn…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"produk tunggal yang sah\" ditulis tetap (1 lesen)",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-artesunate-1",
+   "drug": "artesunate",
+   "file": "artesunate.md",
+   "action": "correct",
+   "claim": "Artesunate (DrugBank: DB09274) ialah ejen antimalaria terbitan artemisinin yang sudah mantap, kini memegang satu kebenaran pasaran aktif di Malaysia.",
+   "replacement": "Artesunate (DrugBank: DB09274) ialah ejen antimalaria terbitan artemisinin yang sudah mantap; status pendaftarannya di Malaysia terdapat dalam Gambaran Pantas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "summary": "„Artesunate (DrugBank: DB09274) ialah ejen antimalaria terbitan artemisinin yang sudah mant…“ → Artesunate (DrugBank: DB09274) ialah ejen antimalaria terbitan artemisinin yang sudah mant…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "ringkasan menulis \"satu kebenaran pasaran aktif\" secara tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "my-lic-20261201s-artesunate-2",
+   "drug": "artesunate",
+   "file": "artesunate.md",
+   "action": "correct",
+   "claim": "Pakej Bukti mengesahkan **1 kebenaran pasaran aktif** di Malaysia.",
+   "replacement": "Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Pantas dan jadual pendaftaran di bawah.",
+   "summary": "„Pakej Bukti mengesahkan **1 kebenaran pasaran aktif** di Malaysia.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Pantas dan jadual pendaftar…",
+   "note": "Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.",
+   "finding": "\"1 kebenaran pasaran aktif\" ditulis tetap",
+   "sources": [
+    {
+     "title": "NPRA pharmaceutical product registrations (data.gov.my)",
+     "url": "https://data.gov.my/data-catalogue/pharmaceutical_products",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

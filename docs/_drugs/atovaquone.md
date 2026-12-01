@@ -62,7 +62,13 @@ Disyorkan untuk melengkapkan data dan melaksanakan semula proses ramalan, kemudi
 
 ## Maklumat Pasaran Malaysia
 
-Pertanyaan NPRA mengembalikan 1 pendaftaran Dipasarkan.
+Status semasa pendaftaran atovaquone terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-atovaquone-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Pertanyaan NPRA mengembalikan 1 pendaftaran Dipasarkan" Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-atovaquone-1 -->
 
 <!-- licenses:begin -->
 
@@ -125,6 +131,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-24 | Dipadam: ", tetapi Evidence Pack ini belum mendapatkan medan pendaftaran terperinci (nama produk, bentuk dos, indikasi yang diluluskan, dll.)." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-24 | Dipadam: "dan isikan jadual di atas." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Pertanyaan NPRA mengembalikan 1 pendaftaran Dipasarkan“ → Status semasa pendaftaran atovaquone terdapat dalam Gambaran Ringkas dan jadual pendaftara… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

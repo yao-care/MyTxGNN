@@ -102,7 +102,13 @@ Jadual di atas menyenaraikan 5 daripada 8 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
-Terdapat 8 pendaftaran kesemuanya (sah, bahan tunggal); lima yang utama disenaraikan di atas. Teks indikasi dan bentuk dos tidak tersedia dalam data yang dikumpulkan.
+Pendaftaran yang direkodkan ialah produk bahan tunggal; lima yang utama disenaraikan di atas. Teks indikasi dan bentuk dos tidak tersedia dalam data yang dikumpulkan.
+
+<!-- review:begin my-lic-20261201s-everolimus-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Terdapat 8 pendaftaran kesemuanya (sah, bahan tunggal);" Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-everolimus-1 -->
 
 ---
 
@@ -145,11 +151,12 @@ Teks amaran dan kontraindikasi daripada sisipan pek tidak tersedia. Sila rujuk s
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
+| 2026-12-01 | „Terdapat 8 pendaftaran kesemuanya (sah, bahan tunggal);“ → Pendaftaran yang direkodkan ialah produk bahan tunggal; | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

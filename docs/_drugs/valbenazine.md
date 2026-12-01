@@ -83,7 +83,13 @@ Pada masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 
 ## Maklumat Pasaran Malaysia
 
-Menurut data tempatan, valbenazine berstatus dipasarkan dengan 1 lesen sah dan tiada lesen dibatalkan.
+Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-valbenazine-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Menurut data tempatan, valbenazine berstatus dipasarkan dengan 1 lesen sah dan tiada lesen dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-valbenazine-1 -->
 
 <!-- licenses:begin -->
 
@@ -131,6 +137,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Ingrezza (valbenazine) prescribing information, Neurocrine Biosciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4c970164-cafb-421f-9eb5-c226ef0a3417) |
 | 2026-11-24 | Dipadam: "Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang dikumpulkan." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Menurut data tempatan, valbenazine berstatus dipasarkan dengan 1 lesen sah dan tiada lesen…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

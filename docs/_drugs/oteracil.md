@@ -78,7 +78,13 @@ Pada masa ini tiada literatur berkaitan.
 
 ## Maklumat Pasaran Malaysia
 
-Menurut data yang dikumpulkan untuk laporan ini, status pasaran ubat ini di Malaysia ialah **dipasarkan**, dengan 2 lesen yang sah dan tiada lesen yang dibatalkan.
+Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-oteracil-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Menurut data yang dikumpulkan untuk laporan ini, status pasaran ubat ini di Malaysia ialah **dipasarkan**, dengan 2 lesen yang sah dan tiada lesen yang dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-oteracil-1 -->
 
 <!-- licenses:begin -->
 
@@ -137,6 +143,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Dipadam: "Butiran lesen individu (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Menurut data yang dikumpulkan untuk laporan ini, status pasaran ubat ini di Malaysia ialah…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

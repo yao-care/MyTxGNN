@@ -102,7 +102,13 @@ Tiada literatur yang mengkaji artritis bakteria secara langsung. Satu-satunya ru
 
 <!-- licenses:end -->
 
-Ketiga-tiga lesen berstatus sah. Lesen produk kombinasi tidak boleh digunakan untuk menggambarkan kelulusan bahan tunggal ini.
+Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas. Lesen produk kombinasi tidak boleh digunakan untuk menggambarkan kelulusan bahan tunggal ini.
+
+<!-- review:begin my-lic-20261201s-procaine_benzylpenicillin-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Ketiga-tiga lesen berstatus sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-procaine_benzylpenicillin-1 -->
 
 ---
 
@@ -130,11 +136,12 @@ Ramalan ini hanya berdasarkan model (tahap bukti L5) tanpa sebarang percubaan kl
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Bicillin C-R 900/300 (penicillin g benzathine and penicillin g procaine) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ba7b9199-4710-4189-a85d-77ed75befe4d) |
+| 2026-12-01 | „Ketiga-tiga lesen berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pa… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

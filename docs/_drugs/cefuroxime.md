@@ -79,7 +79,13 @@ Buat masa ini tiada literatur berkaitan untuk indikasi ini.
 
 ## Maklumat Pasaran Malaysia
 
-Cefuroxime mempunyai 39 pendaftaran yang sah di Malaysia (suntikan, tablet, kapsul dan serbuk suspensi oral). Teks indikasi yang diluluskan dan bentuk dos tidak terdapat dalam rekod yang dikumpulkan. Senarai di bawah ialah lima pendaftaran contoh dan bukan senarai penuh.
+Nama produk dalam jadual di bawah menunjukkan bentuk suntikan, tablet dan serbuk suspensi oral. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Teks indikasi yang diluluskan dan bentuk dos tidak terdapat dalam rekod yang dikumpulkan. Senarai di bawah ialah lima pendaftaran contoh dan bukan senarai penuh.
+
+<!-- review:begin my-lic-20261201s-cefuroxime-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Cefuroxime mempunyai 39 pendaftaran yang sah di Malaysia (suntikan, tablet, kapsul dan serbuk suspensi oral)." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-cefuroxime-1 -->
 
 <!-- licenses:begin -->
 
@@ -128,11 +134,12 @@ Namun, ia hanyalah hubungan yang direkodkan dalam graf pengetahuan dan bukan ind
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: cefuroxime sodium prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a145288-733a-4966-b7ae-dc96eb103d8c) |
+| 2026-12-01 | „Cefuroxime mempunyai 39 pendaftaran yang sah di Malaysia (suntikan, tablet, kapsul dan ser…“ → Nama produk dalam jadual di bawah menunjukkan bentuk suntikan, tablet dan serbuk suspensi … | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

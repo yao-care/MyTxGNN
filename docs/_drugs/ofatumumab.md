@@ -113,7 +113,13 @@ Satu-satunya ujian fasa 3 (NCT01077518) telah ditamatkan, maka tiada ujian fasa 
 
 <!-- licenses:end -->
 
-Lesen ini ialah produk tunggal yang sah, dikeluarkan kepada Novartis Corporation (Malaysia) Sdn. Bhd. Senarai ini lengkap (1 daripada 1 lesen).
+Lesen ini ialah produk tunggal yang dikeluarkan kepada Novartis Corporation (Malaysia) Sdn. Bhd. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas. Senarai ini lengkap (1 daripada 1 lesen).
+
+<!-- review:begin my-lic-20261201s-ofatumumab-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Lesen ini ialah produk tunggal yang sah, dikeluarkan kepada Novartis Corporation (Malaysia) Sdn. Bhd." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-ofatumumab-1 -->
 
 ---
 
@@ -166,11 +172,12 @@ Bagi neoplasma metastatik, hanya satu kajian perintis fasa 2 kecil (n=10) dalam 
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Kesimpta (ofatumumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6a8a3f53-2062-48ff-9dbe-b939df133ca3) |
+| 2026-12-01 | „Lesen ini ialah produk tunggal yang sah, dikeluarkan kepada Novartis Corporation (Malaysia…“ → Lesen ini ialah produk tunggal yang dikeluarkan kepada Novartis Corporation (Malaysia) Sdn… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

@@ -89,7 +89,13 @@ Buat masa ini tiada literatur berkaitan yang tersedia.
 
 ## Maklumat Pasaran Malaysia
 
-Teks indikasi yang diluluskan dan bentuk dos tidak tersedia dalam data yang dikumpulkan. Senarai di bawah menunjukkan sebahagian daripada 17 pendaftaran (semuanya sah).
+Teks indikasi yang diluluskan dan bentuk dos tidak tersedia dalam data yang dikumpulkan. Senarai di bawah menunjukkan sebahagian daripada pendaftaran yang direkodkan; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-naproxen-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Senarai di bawah menunjukkan sebahagian daripada 17 pendaftaran (semuanya sah)." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-naproxen-1 -->
 
 <!-- licenses:begin -->
 
@@ -136,11 +142,12 @@ Ramalan ini hanya berasaskan model (L5) tanpa sebarang ujian klinikal atau pener
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Naprelan (naproxen sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b8a51c9a-488e-4377-a041-436f6a2f8893) |
+| 2026-12-01 | „Senarai di bawah menunjukkan sebahagian daripada 17 pendaftaran (semuanya sah).“ → Senarai di bawah menunjukkan sebahagian daripada pendaftaran yang direkodkan; bilangan dan… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

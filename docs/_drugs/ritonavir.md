@@ -83,7 +83,13 @@ Buat masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 
 ## Maklumat Pasaran di Malaysia
 
-Teks indikasi lulus tidak tersedia dalam data lesen. Jumlah pendaftaran ialah 12, semuanya sah. Lesen produk kombinasi tidak boleh digunakan untuk menggambarkan kelulusan ritonavir tunggal; hanya dua produk tunggal disenaraikan sebagai ritonavir.
+Teks indikasi lulus tidak tersedia dalam data lesen. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Lesen produk kombinasi tidak boleh digunakan untuk menggambarkan kelulusan ritonavir tunggal; hanya dua produk tunggal disenaraikan sebagai ritonavir.
+
+<!-- review:begin my-lic-20261201s-ritonavir-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Jumlah pendaftaran ialah 12, semuanya sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-ritonavir-1 -->
 
 <!-- licenses:begin -->
 
@@ -127,11 +133,12 @@ Tiada ujian klinikal, dan bukti hanya terdiri daripada kajian in vitro dan prima
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Norvir (ritonavir) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2849298e-de6e-47bb-8194-56e075b33fc3) |
+| 2026-12-01 | „Jumlah pendaftaran ialah 12, semuanya sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

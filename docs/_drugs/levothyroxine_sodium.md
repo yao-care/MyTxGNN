@@ -79,7 +79,13 @@ Pada masa ini tiada literatur berkaitan yang tersedia.
 
 ## Maklumat Pasaran di Malaysia
 
-Semua lesen levothyroxine sodium yang direkodkan di NPRA berstatus sah. Semuanya produk bahan tunggal daripada beberapa pemegang lesen, termasuk Aspen Medical Products Malaysia, Idaman Pharma, Merck dan Unimed. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+Status semasa lesen levothyroxine sodium yang direkodkan di NPRA terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah. Semuanya produk bahan tunggal daripada beberapa pemegang lesen, termasuk Aspen Medical Products Malaysia, Idaman Pharma, Merck dan Unimed. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+
+<!-- review:begin my-lic-20261201s-levothyroxine_sodium-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Semua lesen levothyroxine sodium yang direkodkan di NPRA berstatus sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-levothyroxine_sodium-1 -->
 
 <!-- licenses:begin -->
 
@@ -121,11 +127,12 @@ Sila rujuk sisipan pek untuk maklumat keselamatan.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Levoxyl (levothyroxine sodium) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=758588c3-c63e-491b-0aa2-4f50d80cb174) |
+| 2026-12-01 | „Semua lesen levothyroxine sodium yang direkodkan di NPRA berstatus sah.“ → Status semasa lesen levothyroxine sodium yang direkodkan di NPRA terdapat dalam Gambaran K… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

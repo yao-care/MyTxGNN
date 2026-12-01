@@ -105,7 +105,13 @@ Berikut ialah sepuluh ujian paling relevan untuk limfoma sel mantel.
 
 ## Maklumat Pasaran di Malaysia
 
-Semua lesen tempatan bagi bendamustine hydrochloride berstatus sah dan merupakan produk bahan tunggal. Produk ini dikeluarkan oleh beberapa pengilang, antaranya Fresenius Kabi, Dr. Reddy's, Medispec, Perniagaan Normahas, Johnson & Johnson dan Unimed. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+Lesen tempatan bagi bendamustine hydrochloride ialah produk bahan tunggal; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Produk ini dikeluarkan oleh beberapa pengilang, antaranya Fresenius Kabi, Dr. Reddy's, Medispec, Perniagaan Normahas, Johnson & Johnson dan Unimed. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+
+<!-- review:begin my-lic-20261201s-bendamustine_hydrochloride-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Semua lesen tempatan bagi bendamustine hydrochloride berstatus sah dan merupakan produk bahan tunggal." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-bendamustine_hydrochloride-1 -->
 
 <!-- licenses:begin -->
 
@@ -156,6 +162,19 @@ Maklumat tambahan daripada literatur: bendamustine boleh menyebabkan limfopenia 
 - Pengesahan status label limfoma sel mantel bagi produk tempatan.
 - Data mekanisme tindakan terperinci daripada DrugBank.
 - Pelan pemantauan keselamatan (kiraan darah, jangkitan, keganasan kedua) dan penyelarasan dengan garis panduan klinikal tempatan.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Semua lesen tempatan bagi bendamustine hydrochloride berstatus sah dan merupakan produk ba…“ → Lesen tempatan bagi bendamustine hydrochloride ialah produk bahan tunggal; bilangan dan st… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

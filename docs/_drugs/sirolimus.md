@@ -38,7 +38,13 @@ Tahap bukti: **L5** | Indikasi diramal: **6**
 
 ## Ringkasan Satu Ayat
 
-Sirolimus ialah perencat mTOR yang sudah dipasarkan di Malaysia. Model TxGNN meramalkan ia mungkin berkesan untuk **liposarkoma (liposarcoma)**. Setakat ini terdapat **1 ujian klinikal** (fasa 2, lengan tunggal, tanpa keputusan diterbitkan) dan tiada kajian terbitan yang menguji sirolimus secara langsung dalam liposarkoma, jadi tahap buktinya ialah **L5**.
+Sirolimus ialah perencat mTOR; status pendaftarannya di Malaysia terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Model TxGNN meramalkan ia mungkin berkesan untuk **liposarkoma (liposarcoma)**. Setakat ini terdapat **1 ujian klinikal** (fasa 2, lengan tunggal, tanpa keputusan diterbitkan) dan tiada kajian terbitan yang menguji sirolimus secara langsung dalam liposarkoma, jadi tahap buktinya ialah **L5**.
+
+<!-- review:begin my-lic-20261201s-sirolimus-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Sirolimus ialah perencat mTOR yang sudah dipasarkan di Malaysia." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-sirolimus-1 -->
 
 ---
 
@@ -117,11 +123,12 @@ Maklumat amaran utama dan kontraindikasi tidak tersedia. Sila rujuk sisipan pemb
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Fyarro (sirolimus) prescribing information, Aadi Bioscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9bb784-53e2-46f9-a65d-1c6c2a230eaf) |
+| 2026-12-01 | „Sirolimus ialah perencat mTOR yang sudah dipasarkan di Malaysia.“ → Sirolimus ialah perencat mTOR; status pendaftarannya di Malaysia terdapat dalam Gambaran R… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

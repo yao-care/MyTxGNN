@@ -91,7 +91,13 @@ Pada masa ini tiada literatur berkaitan tersedia.
 
 <!-- licenses:end -->
 
-Semua lima pendaftaran berstatus sah. Teks indikasi diluluskan tidak tersedia dalam data yang disusun. Pendaftaran produk kombinasi (MAL20162622HAE) tidak boleh digunakan untuk menggambarkan status kelulusan norfloxacin bahan tunggal.
+Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas. Teks indikasi diluluskan tidak tersedia dalam data yang disusun. Pendaftaran produk kombinasi (MAL20162622HAE) tidak boleh digunakan untuk menggambarkan status kelulusan norfloxacin bahan tunggal.
+
+<!-- review:begin my-lic-20261201s-norfloxacin-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Semua lima pendaftaran berstatus sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-norfloxacin-1 -->
 
 ---
 
@@ -141,11 +147,12 @@ Sembilan ramalan seterusnya turut tidak mempunyai asas yang kukuh dan semuanya b
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-11-20; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL9 (norfloxacin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL9) |
+| 2026-12-01 | „Semua lima pendaftaran berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas. | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

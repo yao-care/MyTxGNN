@@ -69,7 +69,13 @@ Pada masa ini tiada literatur berkaitan tersedia.
 
 ## Maklumat Pasaran Malaysia
 
-Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran "Dipasarkan", dengan 20 lesen sah dan tiada lesen dibatalkan.
+Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-amylmetacresol-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran "Dipasarkan", dengan 20 lesen sah dan tiada lesen dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-amylmetacresol-1 -->
 
 <!-- licenses:begin -->
 
@@ -117,6 +123,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Dipadam: "Butiran lesen individu tidak disenaraikan dalam data yang ada." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran "Dipasarkan", dengan 20…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

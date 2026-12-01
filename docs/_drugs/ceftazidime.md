@@ -80,7 +80,13 @@ Pada masa ini tiada literatur yang berkaitan.
 
 ## Maklumat Pasaran Malaysia
 
-Ceftazidime berstatus **dipasarkan** di Malaysia. Kesemua 11 lesen yang direkodkan masih sah: 10 untuk produk satu bahan aktif dan 1 untuk produk gabungan. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Jadual lesen terperinci dijana secara berasingan oleh sistem laman web.
+Ceftazidime berstatus **dipasarkan** di Malaysia. Lesen yang direkodkan merangkumi produk satu bahan aktif dan produk gabungan; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Jadual lesen terperinci dijana secara berasingan oleh sistem laman web.
+
+<!-- review:begin my-lic-20261201s-ceftazidime-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Kesemua 11 lesen yang direkodkan masih sah: 10 untuk produk satu bahan aktif dan 1 untuk produk gabungan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-ceftazidime-1 -->
 
 <!-- licenses:begin -->
 
@@ -128,11 +134,12 @@ Untuk amaran utama dan kontraindikasi, sila rujuk sisipan pakej produk.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: ceftazidime prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=112c5457-8d71-49f5-b531-9761d7d38c93) |
+| 2026-12-01 | „Kesemua 11 lesen yang direkodkan masih sah: 10 untuk produk satu bahan aktif dan 1 untuk p…“ → Lesen yang direkodkan merangkumi produk satu bahan aktif dan produk gabungan; bilangan dan… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

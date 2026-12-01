@@ -38,9 +38,15 @@ Tahap bukti: **L5** | Indikasi diramal: **0**
 
 ## Ringkasan Satu Ayat
 
-Artesunate (DrugBank: DB09274) ialah ejen antimalaria terbitan artemisinin yang sudah mantap, kini memegang satu kebenaran pasaran aktif di Malaysia.
+Artesunate (DrugBank: DB09274) ialah ejen antimalaria terbitan artemisinin yang sudah mantap; status pendaftarannya di Malaysia terdapat dalam Gambaran Pantas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.
 Walau bagaimanapun, Pakej Bukti ini mengandungi jurang data yang kritikal — **tiada ramalan TxGNN dikembalikan**, dan mekanisme kerja, teks indikasi kawal selia, serta data keselamatan semuanya tidak ada — bermakna penilaian tujuan semula ubat yang lengkap **tidak dapat diselesaikan pada peringkat ini**.
 Pemulihan data segera diperlukan sebelum meneruskan ke sintesis bukti.
+
+<!-- review:begin my-lic-20261201s-artesunate-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Artesunate (DrugBank: DB09274) ialah ejen antimalaria terbitan artemisinin yang sudah mantap, kini memegang satu kebenaran pasaran aktif di Malaysia." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-artesunate-1 -->
 
 ---
 
@@ -86,7 +92,13 @@ Sebaik sahaja indikasi sasaran dikenal pasti, penerbitan yang relevan harus diam
 
 ## Maklumat Pasaran Malaysia
 
-Pakej Bukti mengesahkan **1 kebenaran pasaran aktif** di Malaysia.
+Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Pantas dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-artesunate-2 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Pakej Bukti mengesahkan **1 kebenaran pasaran aktif** di Malaysia." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-artesunate-2 -->
 
 <!-- licenses:begin -->
 
@@ -143,6 +155,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-24 | Dipadam: "; walau bagaimanapun, semua medan terperinci pendaftaran kini kosong." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-24 | Dipadam: "Untuk mengisi jadual ini, rekod pendaftaran NPRA lengkap untuk Artesunate mesti diambil semula dan dianalisis." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Artesunate (DrugBank: DB09274) ialah ejen antimalaria terbitan artemisinin yang sudah mant…“ → Artesunate (DrugBank: DB09274) ialah ejen antimalaria terbitan artemisinin yang sudah mant… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Pakej Bukti mengesahkan **1 kebenaran pasaran aktif** di Malaysia.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Pantas dan jadual pendaftar… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

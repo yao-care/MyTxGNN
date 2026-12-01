@@ -92,7 +92,13 @@ Pada masa ini tiada literatur berkaitan yang tersedia.
 
 <!-- licenses:end -->
 
-Kedua-dua pendaftaran ialah produk ramuan tunggal yang sah, dikeluarkan oleh Bayer Co. (Malaysia) Sdn. Bhd.
+Pendaftaran dalam jadual di atas ialah produk ramuan tunggal yang dikeluarkan oleh Bayer Co. (Malaysia) Sdn. Bhd. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas.
+
+<!-- review:begin my-lic-20261201s-iopromide-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Kedua-dua pendaftaran ialah produk ramuan tunggal yang sah, dikeluarkan oleh Bayer Co. (Malaysia) Sdn. Bhd." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-iopromide-1 -->
 
 ---
 
@@ -121,11 +127,12 @@ Untuk amaran utama dan kontraindikasi, sila rujuk risalah pek (package insert).
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Ultravist (iopromide) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df917c3a-59a2-4ed1-8470-8a5394c73325) |
+| 2026-12-01 | „Kedua-dua pendaftaran ialah produk ramuan tunggal yang sah, dikeluarkan oleh Bayer Co. (Ma…“ → Pendaftaran dalam jadual di atas ialah produk ramuan tunggal yang dikeluarkan oleh Bayer C… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

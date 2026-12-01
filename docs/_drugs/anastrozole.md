@@ -68,7 +68,13 @@ Buat masa ini tiada literatur berkaitan yang tersedia untuk neuroblastoma.
 
 ## Maklumat Pasaran Malaysia
 
-Menurut data yang dikumpulkan untuk laporan ini, status pasaran ialah dipasarkan, dengan 4 lesen sah dan tiada lesen dibatalkan.
+Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-anastrozole-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Menurut data yang dikumpulkan untuk laporan ini, status pasaran ialah dipasarkan, dengan 4 lesen sah dan tiada lesen dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-anastrozole-1 -->
 
 <!-- licenses:begin -->
 
@@ -126,6 +132,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Arimidex (anastrozole) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acbfaaa9-503c-4691-9828-76a7146ed6de) |
 | 2026-11-24 | Dipadam: "Butiran lesen individu tidak disenaraikan di sini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Menurut data yang dikumpulkan untuk laporan ini, status pasaran ialah dipasarkan, dengan 4…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jad… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

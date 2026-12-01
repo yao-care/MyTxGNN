@@ -108,7 +108,13 @@ Jadual di atas menyenaraikan 5 daripada 10 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
-Terdapat 10 pendaftaran sah kesemuanya (semua ubat satu bahan); lima yang utama disenaraikan di atas.
+Pendaftaran yang direkodkan ialah produk bahan tunggal; lima yang utama disenaraikan di atas.
+
+<!-- review:begin my-lic-20261201s-docetaxel-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Terdapat 10 pendaftaran sah kesemuanya (semua ubat satu bahan);" Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-docetaxel-1 -->
 
 ## Sitotoksisiti
 
@@ -150,6 +156,19 @@ Beberapa kajian fasa 2 dan siri kohort menunjukkan aktiviti docetaxel (kebanyaka
 - Rhabdomyosarcoma: L2, kajian fasa 2 pediatrik campuran; bukti khusus jarang. Perlu kajian lanjut.
 - Limfoma paru-paru primer dan blastoma paru-paru: bukti tidak menyokong secara langsung; Hold.
 - Subjenis rhabdomyosarcoma yang sangat jarang (vagina, saluran hempedu ekstrahepatik, parameningeal): hanya ramalan model, tiada kajian; L5, Hold.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Terdapat 10 pendaftaran sah kesemuanya (semua ubat satu bahan);“ → Pendaftaran yang direkodkan ialah produk bahan tunggal; | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

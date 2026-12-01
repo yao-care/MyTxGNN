@@ -68,7 +68,13 @@ Pada masa ini tiada literatur berkaitan tersedia untuk indikasi ini.
 
 ## Maklumat Pasaran Malaysia
 
-Berdasarkan data tempatan, status pasaran ialah **dipasarkan**, dengan 2 lesen yang sah dan tiada lesen yang dibatalkan. Butiran setiap lesen disediakan oleh program tapak.
+Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah. Butiran setiap lesen disediakan oleh program tapak.
+
+<!-- review:begin my-lic-20261201s-crizotinib-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Berdasarkan data tempatan, status pasaran ialah **dipasarkan**, dengan 2 lesen yang sah dan tiada lesen yang dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-crizotinib-1 -->
 
 <!-- licenses:begin -->
 
@@ -115,11 +121,12 @@ Ramalan ini hanya berasaskan model (L5) tanpa percubaan klinikal, literatur atau
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
+| 2026-12-01 | „Berdasarkan data tempatan, status pasaran ialah **dipasarkan**, dengan 2 lesen yang sah da…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

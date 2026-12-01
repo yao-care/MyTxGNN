@@ -70,7 +70,13 @@ Pada masa ini tiada literatur berkaitan yang tersedia.
 
 ## Maklumat Pasaran Malaysia
 
-Status pasaran: dipasarkan. Data yang dikumpulkan menunjukkan 37 lesen, kesemuanya sah. Daripada jumlah ini, 2 ialah produk bahan tunggal dan 35 ialah produk gabungan. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+Status pasaran: dipasarkan. Kebanyakan lesen yang direkodkan ialah produk gabungan, dan sebilangan kecil ialah produk bahan tunggal. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+
+<!-- review:begin my-lic-20261201s-ammonium_chloride-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Data yang dikumpulkan menunjukkan 37 lesen, kesemuanya sah. Daripada jumlah ini, 2 ialah produk bahan tunggal dan 35 ialah produk gabungan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-ammonium_chloride-1 -->
 
 <!-- licenses:begin -->
 
@@ -106,6 +112,19 @@ Maklumat amaran utama dan kontraindikasi daripada sisipan pakej tidak tersedia. 
 - Kajian praklinikal atau klinikal yang menyasarkan penyakit rongga hidung, termasuk penentuan subjenis penyakit yang khusus.
 - Penilaian kesesuaian laluan pentadbiran dan bentuk dos untuk kegunaan pada rongga hidung.
 - Penilaian keselamatan bagi interaksi ubat yang telah dikenal pasti.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Data yang dikumpulkan menunjukkan 37 lesen, kesemuanya sah. Daripada jumlah ini, 2 ialah p…“ → Kebanyakan lesen yang direkodkan ialah produk gabungan, dan sebilangan kecil ialah produk … | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

@@ -100,7 +100,13 @@ Pada masa ini tiada percubaan klinikal berkaitan yang didaftarkan untuk keratiti
 
 <!-- licenses:end -->
 
-Semua lesen berstatus sah dan dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd. Dua daripadanya ialah produk kombinasi, maka lesen tersebut tidak boleh digunakan untuk menerangkan kelulusan tobramycin sebagai bahan tunggal.
+Lesen dalam jadual di atas dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd., dan sebahagiannya ialah produk kombinasi; lesen kombinasi tidak boleh digunakan untuk menerangkan kelulusan tobramycin sebagai bahan tunggal.
+
+<!-- review:begin my-lic-20261201s-tobramycin-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Semua lesen berstatus sah dan dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd. Dua daripadanya ialah produk kombinasi, maka lesen tersebut" Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-tobramycin-1 -->
 
 ---
 
@@ -133,11 +139,12 @@ Sila rujuk sisipan pembungkusan untuk maklumat amaran dan kontraindikasi yang le
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
+| 2026-12-01 | „Semua lesen berstatus sah dan dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd. Dua …“ → Lesen dalam jadual di atas dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd., dan se… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

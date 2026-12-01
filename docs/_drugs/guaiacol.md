@@ -78,7 +78,13 @@ Pada masa ini tiada literatur berkaitan tersedia.
 
 <!-- licenses:end -->
 
-Kedua-dua pendaftaran ialah produk kombinasi yang sah. Lesen kombinasi ini tidak menggambarkan status kelulusan guaiacol sebagai bahan tunggal.
+Pendaftaran dalam jadual di atas ialah produk kombinasi. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas. Lesen kombinasi ini tidak menggambarkan status kelulusan guaiacol sebagai bahan tunggal.
+
+<!-- review:begin my-lic-20261201s-guaiacol-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Kedua-dua pendaftaran ialah produk kombinasi yang sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-guaiacol-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -99,6 +105,19 @@ Ramalan ini hanya berasaskan model (L5) tanpa sebarang ujian klinikal atau pener
 - Teks indikasi diluluskan dan bentuk dos bagi kedua-dua produk kombinasi
 - Kajian praklinikal atau klinikal yang menilai guaiacol secara langsung untuk penyakit rongga hidung
 - Pengesahan keserasian laluan pentadbiran
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Kedua-dua pendaftaran ialah produk kombinasi yang sah.“ → Pendaftaran dalam jadual di atas ialah produk kombinasi. Status semasa setiap pendaftaran … | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

@@ -123,11 +123,30 @@ Untuk amaran utama dan kontraindikasi, sila rujuk sisipan pek kerana data label 
 - Data mekanisme tindakan (MOA) daripada DrugBank
 - Amaran dan kontraindikasi daripada sisipan pek NPRA (kini menjadi halangan untuk saringan keselamatan)
 - Rasional biologi yang menghubungkan laluan PD-1 dengan patologi fibromatosis gingiva, serta data praklinikal atau literatur khusus
-- Pendaftaran produk di Malaysia, kerana ubat ini belum dipasarkan
+- Pendaftaran produk di Malaysia
+
+<!-- review:begin my-lic-20261201s-pembrolizumab-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: ", kerana ubat ini belum dipasarkan" Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-pembrolizumab-1 -->
 
 ---
 
 *Catatan: Calon lain dalam senarai ramalan (contohnya karsinoma hilum paru-paru dan tumor sulkus pulmonari) mempunyai rasional mekanistik yang lebih munasabah kerana kaitannya dengan indikasi kanser paru-paru yang telah diluluskan. Walau bagaimanapun, bukti yang ada setakat ini ialah laporan kes dan bersifat tidak langsung, dan penilaian mendalam memerlukan laporan berasingan.*
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „, kerana ubat ini belum dipasarkan“ → (dipadam) | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

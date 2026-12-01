@@ -85,7 +85,13 @@ Kedua-dua penerbitan ini tidak mengkaji penyakit yang diramalkan itu sendiri.
 
 <!-- licenses:end -->
 
-Kesemua 5 lesen ialah produk bahan tunggal dengan status sah. Teks indikasi yang diluluskan tidak tersedia dalam rekod lesen.
+Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas. Teks indikasi yang diluluskan tidak tersedia dalam rekod lesen.
+
+<!-- review:begin my-lic-20261201s-phenytoin-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Kesemua 5 lesen ialah produk bahan tunggal dengan status sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-phenytoin-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -119,11 +125,12 @@ Maklumat amaran utama dan kontraindikasi daripada sisipan pek tidak tersedia. Si
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=363cd347-d25e-42b9-9ce7-30642f3cb353) |
+| 2026-12-01 | „Kesemua 5 lesen ialah produk bahan tunggal dengan status sah.“ → Lesen dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendaftaran te… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

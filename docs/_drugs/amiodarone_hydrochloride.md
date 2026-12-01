@@ -93,7 +93,13 @@ Pada masa ini tiada ujian klinikal berkaitan didaftarkan.
 
 ## Maklumat Pasaran di Malaysia
 
-Semua pendaftaran tempatan produk amiodarone adalah sah dan berasaskan bahan tunggal. Nama produk menunjukkan terdapat bentuk tablet dan suntikan. Teks indikasi diluluskan tidak direkodkan dalam data tempatan.
+Pendaftaran tempatan produk amiodarone ialah produk bahan tunggal; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah. Nama produk menunjukkan terdapat bentuk tablet dan suntikan. Teks indikasi diluluskan tidak direkodkan dalam data tempatan.
+
+<!-- review:begin my-lic-20261201s-amiodarone_hydrochloride-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Semua pendaftaran tempatan produk amiodarone adalah sah dan berasaskan bahan tunggal." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-amiodarone_hydrochloride-1 -->
 
 <!-- licenses:begin -->
 
@@ -135,11 +141,12 @@ Sila rujuk risalah pakej untuk maklumat keselamatan.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Pacerone (amiodarone hydrochloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcadce9c-d0a0-4235-8ff8-dd93c09e03b3) |
+| 2026-12-01 | „Semua pendaftaran tempatan produk amiodarone adalah sah dan berasaskan bahan tunggal.“ → Pendaftaran tempatan produk amiodarone ialah produk bahan tunggal; bilangan dan status pen… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

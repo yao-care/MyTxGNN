@@ -73,7 +73,13 @@ Pada masa ini tiada literatur berkaitan.
 
 ## Maklumat Pasaran Malaysia
 
-Berdasarkan data yang dikumpulkan, terdapat 20 lesen, dengan 13 produk bahan tunggal dan 7 produk kombinasi; kesemuanya berstatus sah. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Hanya produk bahan tunggal disenaraikan di bawah (sehingga 5 yang utama).
+Berdasarkan data yang dikumpulkan, terdapat 20 lesen, dengan 13 produk bahan tunggal dan 7 produk kombinasi. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Hanya produk bahan tunggal disenaraikan di bawah (sehingga 5 yang utama).
+
+<!-- review:begin my-lic-20261201s-benzydamine_hydrochloride-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "; kesemuanya berstatus sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-benzydamine_hydrochloride-1 -->
 
 <!-- licenses:begin -->
 
@@ -111,11 +117,12 @@ Ramalan ini hanya disokong oleh model TxGNN (tahap bukti L5) tanpa sebarang ujia
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-11-20; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL12610 (benzydamine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12610) |
+| 2026-12-01 | „; kesemuanya berstatus sah.“ → . Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaf… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

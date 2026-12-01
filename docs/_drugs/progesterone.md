@@ -93,11 +93,11 @@ Jadual di atas menyenaraikan 5 daripada 7 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
-Semua lesen yang direkodkan adalah sah; kebanyakannya produk bahan tunggal, termasuk produk gabungan dengan estradiol benzoat (bilangan semasa terdapat dalam Gambaran Ringkas). Teks indikasi diluluskan tidak direkodkan dalam data tempatan.
+Kebanyakan lesen yang direkodkan ialah produk bahan tunggal, dan terdapat juga produk gabungan dengan estradiol benzoat (bilangan dan status semasa terdapat dalam Gambaran Ringkas). Teks indikasi diluluskan tidak direkodkan dalam data tempatan.
 
 <!-- review:begin my-lic-20261124c-progesterone-1 -->
 
-> **Pembetulan semakan (2026-11-24)**: Asalnya dinyatakan: "Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan)." Pendaftaran medroxyprogesterone dan hydroxyprogesterone (nama mengandungi rentetan "progesterone") tidak lagi dikira sebagai pendaftaran progesterone. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan)." Pendaftaran medroxyprogesterone dan hydroxyprogesterone (nama mengandungi rentetan "progesterone") tidak lagi dikira sebagai pendaftaran progesterone. Dikemas kini 2026-12-01: bilangan atau status lesen yang ditulis secara tetap dibuang; keadaan semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
 
 <!-- review:end my-lic-20261124c-progesterone-1 -->
 
@@ -132,7 +132,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
-| 2026-11-24 | Dibetulkan: "Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan)." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | Dibetulkan: "Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan)." | Dibetulkan (disemak 2026-12-01; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

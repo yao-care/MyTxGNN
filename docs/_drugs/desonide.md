@@ -81,7 +81,13 @@ Pada masa ini tiada literatur berkaitan tersedia.
 
 ## Maklumat Pasaran di Malaysia
 
-Rekod pendaftaran tempatan menunjukkan 1 pendaftaran yang sah. Teks indikasi diluluskan dan bentuk dos tidak dinyatakan dalam data yang dikumpulkan. Hanya rekod komponen tunggal disenaraikan di bawah.
+Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Teks indikasi diluluskan dan bentuk dos tidak dinyatakan dalam data yang dikumpulkan. Hanya rekod komponen tunggal disenaraikan di bawah.
+
+<!-- review:begin my-lic-20261201s-desonide-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Rekod pendaftaran tempatan menunjukkan 1 pendaftaran yang sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-desonide-1 -->
 
 <!-- licenses:begin -->
 
@@ -129,6 +135,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96) |
 | 2026-11-24 | Dipadam: "Banyak nama produk dalam senarai ini menunjukkan bahan aktif lain (contohnya produk berjenama budesonide), jadi padanan dengan desonide perlu disahkan semula sebelum digunakan." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Rekod pendaftaran tempatan menunjukkan 1 pendaftaran yang sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

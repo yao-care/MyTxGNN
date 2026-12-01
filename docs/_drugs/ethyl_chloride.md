@@ -95,7 +95,13 @@ Pada masa ini tiada literatur berkaitan tersedia.
 
 <!-- licenses:end -->
 
-Pemegang produk: DCH Auriga (Malaysia) Sdn. Bhd. Status: sah, produk bahan tunggal.
+Pemegang produk: DCH Auriga (Malaysia) Sdn. Bhd. Produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.
+
+<!-- review:begin my-lic-20261201s-ethyl_chloride-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Status: sah, produk bahan tunggal." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-ethyl_chloride-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -114,6 +120,19 @@ Ramalan ini hanya berdasarkan skor model TxGNN. Tiada ujian klinikal, tiada lite
 - Teks indikasi diluluskan dan bentuk dos bagi produk yang berdaftar
 - Bukti praklinikal atau klinikal yang mengkaji secara langsung penyakit yang diramalkan, dan penilaian kesesuaian laluan pentadbiran (laluan topikal tidak sesuai untuk penyakit lensa mata)
 - Jika ingin diteruskan, jerawat wajar dinilai dahulu sebagai calon yang paling munasabah secara biologi
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Status: sah, produk bahan tunggal.“ → Produk bahan tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan G… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

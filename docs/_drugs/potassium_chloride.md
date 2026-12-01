@@ -93,7 +93,13 @@ Tiada ujian terkawal rawak dalam senarai ini. Penerbitan yang ada kebanyakannya 
 
 ## Maklumat Pasaran Malaysia
 
-Data yang dikumpul menunjukkan 98 pendaftaran, iaitu 12 produk bahan tunggal dan 86 produk kombinasi. Semuanya berstatus sah dan tiada yang dibatalkan. Teks indikasi lulus bagi setiap pendaftaran tiada dalam data, jadi indikasi yang diluluskan tidak dapat dinyatakan. Di bawah ialah lima produk kalium klorida bahan tunggal.
+Data yang dikumpul menunjukkan 98 pendaftaran, iaitu 12 produk bahan tunggal dan 86 produk kombinasi. Status semasa setiap pendaftaran terdapat dalam Gambaran Pantas dan jadual pendaftaran di bawah. Teks indikasi lulus bagi setiap pendaftaran tiada dalam data, jadi indikasi yang diluluskan tidak dapat dinyatakan. Di bawah ialah lima produk kalium klorida bahan tunggal.
+
+<!-- review:begin my-lic-20261201s-potassium_chloride-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Semuanya berstatus sah dan tiada yang dibatalkan." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-potassium_chloride-1 -->
 
 <!-- licenses:begin -->
 
@@ -137,6 +143,19 @@ Amaran utama dan kontraindikasi daripada label tidak tersedia dalam data. Sila r
 - Data mekanisme tindakan (MOA) terperinci daripada DrugBank.
 - Kajian berstruktur atau ujian klinikal yang menilai kalium klorida pada pesakit RTA, berbanding kalium sitrat atau terapi alkali.
 - Pelan pemantauan kalium serum dan fungsi buah pinggang, terutamanya bagi pesakit yang mengambil ubat berinteraksi.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Semuanya berstatus sah dan tiada yang dibatalkan.“ → Status semasa setiap pendaftaran terdapat dalam Gambaran Pantas dan jadual pendaftaran di … | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

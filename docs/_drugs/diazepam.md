@@ -87,7 +87,13 @@ Pada masa ini tiada ujian klinikal berkaitan didaftarkan.
 
 ## Maklumat Pasaran di Malaysia
 
-Data tempatan merekodkan 8 lesen yang semuanya sah dan semuanya produk bahan tunggal. Lima daripadanya disenaraikan di bawah.
+Lesen yang direkodkan dalam data tempatan ialah produk bahan tunggal; sebahagian daripadanya disenaraikan di bawah. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.
+
+<!-- review:begin my-lic-20261201s-diazepam-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Data tempatan merekodkan 8 lesen yang semuanya sah dan semuanya produk bahan tunggal. Lima daripadanya disenaraikan di bawah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-diazepam-1 -->
 
 <!-- licenses:begin -->
 
@@ -134,6 +140,18 @@ Sila rujuk sisipan pakej untuk amaran dan kontraindikasi rasmi, kerana maklumat 
 - Data mekanisme tindakan terperinci daripada sumber rujukan ubat.
 - Ujian terkawal plasebo moden bagi diazepam dalam insomnia, termasuk dos, tempoh dan hasil keselamatan.
 - Pelan keselamatan untuk populasi berisiko (warga emas, pengguna morfin atau ubat penekan sistem saraf pusat lain) dan rancangan mengehadkan tempoh rawatan serta pengurangan dos secara beransur-ansur.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Data tempatan merekodkan 8 lesen yang semuanya sah dan semuanya produk bahan tunggal. Lima…“ → Lesen yang direkodkan dalam data tempatan ialah produk bahan tunggal; sebahagian daripadan… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
 
 ## Penafian
 

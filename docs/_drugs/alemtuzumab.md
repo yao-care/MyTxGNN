@@ -40,9 +40,15 @@ Tahap bukti: **L5** | Indikasi diramal: **0**
 
 ## Ringkasan Satu Ayat
 
-Alemtuzumab (DrugBank ID: DB00087) disahkan sebagai produk yang dipasarkan di Malaysia dengan sekurang-kurangnya satu pendaftaran produk aktif.
+Alemtuzumab (DrugBank ID: DB00087) mempunyai rekod pendaftaran produk NPRA; status pendaftarannya di Malaysia terdapat dalam Gambaran Keseluruhan Cepat dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia.
 Bagaimanapun, penilaian ini **tidak dapat diselesaikan** kerana Evidence Pack tidak mengandungi calon penggunaan semula yang diramalkan oleh TxGNN, dan dua jurang data yang kritikal — mekanisme tindakan yang hilang (DG002) dan amaran keselamatan/kontraindikasi yang hilang (DG001, Blocking severity) — tetap belum diselesaikan.
 Tiada keputusan penggunaan semula boleh diberikan sehingga jurang-jurang ini diisi.
+
+<!-- review:begin my-lic-20261201s-alemtuzumab-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Alemtuzumab (DrugBank ID: DB00087) disahkan sebagai produk yang dipasarkan di Malaysia dengan sekurang-kurangnya satu pendaftaran produk aktif." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-alemtuzumab-1 -->
 
 ---
 
@@ -101,7 +107,13 @@ Pada masa ini tiada kesusasteraan berkaitan tersedia — tiada indikasi yang dir
 
 <!-- review:end my-lic-20261124b-alemtuzumab-1 -->
 
-> **Nota:** Pertanyaan NPRA (Query Log ID 1, dilaksanakan 2026-03-27) mengesahkan 1 lesen aktif dan `market_status: Marketed` (Dipasarkan). Butiran lesen lengkap harus diambil terus daripada pangkalan data pendaftaran produk NPRA.
+> **Nota:** Hasil pertanyaan NPRA semasa laporan ditulis (Query Log ID 1, dilaksanakan 2026-03-27) kini digantikan oleh jadual pendaftaran dalam bahagian ini; status semasa terdapat dalam jadual tersebut dan Gambaran Keseluruhan Cepat. Butiran lesen lengkap harus diambil terus daripada pangkalan data pendaftaran produk NPRA.
+
+<!-- review:begin my-lic-20261201s-alemtuzumab-2 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "**Nota:** Pertanyaan NPRA (Query Log ID 1, dilaksanakan 2026-03-27) mengesahkan 1 lesen aktif dan `market_status: Marketed` (Dipasarkan)." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-alemtuzumab-2 -->
 
 ---
 
@@ -155,6 +167,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Dipadam: "Bagaimanapun, semua medan butiran lesen — nombor kebenaran, nama produk, bentuk dos, dan teks indikasi yang diluluskan — adalah kosong dalam Evidence Pack semasa." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Alemtuzumab (DrugBank ID: DB00087) disahkan sebagai produk yang dipasarkan di Malaysia den…“ → Alemtuzumab (DrugBank ID: DB00087) mempunyai rekod pendaftaran produk NPRA; status pendaft… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „> **Nota:** Pertanyaan NPRA (Query Log ID 1, dilaksanakan 2026-03-27) mengesahkan 1 lesen …“ → > **Nota:** Hasil pertanyaan NPRA semasa laporan ditulis (Query Log ID 1, dilaksanakan 202… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

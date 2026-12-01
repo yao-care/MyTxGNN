@@ -38,7 +38,13 @@ Tahap bukti: **L5** | Indikasi diramal: **0**
 
 ## Ringkasan Satu Ayat
 
-Bismuth Subgallate (DrugBank: DB13909) adalah sebatian bismut yang sedang dipasarkan di Malaysia dengan 1 produk berdaftar. Tiada petunjuk kegunaan baru yang telah dijangka oleh model TxGNN pada masa ini, dan jurang data kritikal — termasuk mekanisme tindakan, teks petunjuk kegunaan yang diluluskan, dan maklumat keselamatan — menghalang penilaian penambahan kegunaan yang bermakna.
+Bismuth Subgallate (DrugBank: DB13909) adalah sebatian bismut; status pendaftarannya di Malaysia terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Tiada petunjuk kegunaan baru yang telah dijangka oleh model TxGNN pada masa ini, dan jurang data kritikal — termasuk mekanisme tindakan, teks petunjuk kegunaan yang diluluskan, dan maklumat keselamatan — menghalang penilaian penambahan kegunaan yang bermakna.
+
+<!-- review:begin my-lic-20261201s-bismuth_subgallate-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Bismuth Subgallate (DrugBank: DB13909) adalah sebatian bismut yang sedang dipasarkan di Malaysia dengan 1 produk berdaftar." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-bismuth_subgallate-1 -->
 
 ---
 
@@ -132,6 +138,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Dipadam: "**Nota:** Satu lesen dicatat dalam pangkalan data NPRA, tetapi semua medan perincian (nombor lesen, nama produk, bentuk dos, petunjuk kegunaan yang diluluskan) adalah kosong dalam pakej bukti semasa. Ini perlu diambil daripada portal NPRA." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-01 | „Bismuth Subgallate (DrugBank: DB13909) adalah sebatian bismut yang sedang dipasarkan di Ma…“ → Bismuth Subgallate (DrugBank: DB13909) adalah sebatian bismut; status pendaftarannya di Ma… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

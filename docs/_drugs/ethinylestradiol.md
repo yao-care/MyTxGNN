@@ -71,7 +71,13 @@ Pada masa ini tiada literatur berkaitan tersedia.
 
 ## Maklumat Pasaran Malaysia
 
-Kesemua 28 lesen yang aktif ialah produk gabungan (etinilestradiol bersama progestogen); tiada lesen bahan tunggal. Lesen gabungan tidak boleh digunakan untuk menggambarkan status kelulusan etinilestradiol sebagai bahan tunggal. Teks indikasi diluluskan tidak tersedia dalam rekod. Lima lesen utama disenaraikan di bawah:
+Lesen yang direkodkan ialah produk gabungan (etinilestradiol bersama progestogen); tiada lesen bahan tunggal. Lesen gabungan tidak boleh digunakan untuk menggambarkan status kelulusan etinilestradiol sebagai bahan tunggal. Teks indikasi diluluskan tidak tersedia dalam rekod. Lima lesen utama disenaraikan di bawah:
+
+<!-- review:begin my-lic-20261201s-ethinylestradiol-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Kesemua 28 lesen yang aktif ialah produk gabungan (etinilestradiol bersama progestogen);" Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-ethinylestradiol-1 -->
 
 <!-- licenses:begin -->
 
@@ -106,6 +112,19 @@ Ramalan ini tidak mempunyai sebarang percubaan klinikal atau penerbitan (tahap b
 - Data mekanisme tindakan (MOA) daripada DrugBank
 - Bukti klinikal atau praklinikal yang secara langsung mengkaji kesan etinilestradiol ke atas zink plasma yang meningkat
 - Pengesahan sama ada keadaan ini mempunyai keperluan klinikal yang sebenar sebagai sasaran terapeutik
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Kesemua 28 lesen yang aktif ialah produk gabungan (etinilestradiol bersama progestogen);“ → Lesen yang direkodkan ialah produk gabungan (etinilestradiol bersama progestogen); | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

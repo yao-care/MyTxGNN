@@ -38,7 +38,13 @@ Tahap bukti: **L5** | Indikasi diramal: **0**
 
 ## Ringkasan Satu Ayat
 
-Betahistine mesylate ialah analog histamin yang biasa digunakan untuk rawatan pening dan penyakit Ménière, pada masa kini dipasarkan di Malaysia dengan 1 pendaftaran. Model TxGNN telah **tidak menghasilkan sebarang indikasi guna semula yang diramalkan** untuk ubat ini, dan jurang data yang kritikal (mekanisme tindakan, profil keselamatan) tetap tidak terselesaikan, menghalang penilaian lanjutan pada masa ini.
+Betahistine mesylate ialah analog histamin yang biasa digunakan untuk rawatan pening dan penyakit Ménière; status pendaftarannya di Malaysia terdapat dalam Tinjauan Pantas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Model TxGNN telah **tidak menghasilkan sebarang indikasi guna semula yang diramalkan** untuk ubat ini, dan jurang data yang kritikal (mekanisme tindakan, profil keselamatan) tetap tidak terselesaikan, menghalang penilaian lanjutan pada masa ini.
+
+<!-- review:begin my-lic-20261201s-betahistine_mesylate-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Betahistine mesylate ialah analog histamin yang biasa digunakan untuk rawatan pening dan penyakit Ménière, pada masa kini dipasarkan di Malaysia dengan 1 pendaftaran." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-betahistine_mesylate-1 -->
 
 ## Tinjauan Pantas
 
@@ -114,6 +120,18 @@ TxGNN tidak menghasilkan sebarang ramalan ubat guna semula untuk Betahistine Mes
 ---
 
 *Penafian: Laporan ini adalah untuk tujuan penyelidikan sahaja dan tidak merupakan nasihat perubatan. Sebarang calon ubat guna semula memerlukan pengesahan klinis sebelum aplikasi.*
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Betahistine mesylate ialah analog histamin yang biasa digunakan untuk rawatan pening dan p…“ → Betahistine mesylate ialah analog histamin yang biasa digunakan untuk rawatan pening dan p… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
 
 ## Penafian
 

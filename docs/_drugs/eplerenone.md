@@ -90,7 +90,13 @@ Pada masa ini tiada percubaan klinikal berkaitan yang didaftarkan.
 
 <!-- licenses:end -->
 
-Kedua-dua produk dikeluarkan oleh Viatris Sdn. Bhd. dan berstatus sah.
+Produk dalam jadual di atas dikeluarkan oleh Viatris Sdn. Bhd. Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pantas.
+
+<!-- review:begin my-lic-20261201s-eplerenone-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Kedua-dua produk dikeluarkan oleh Viatris Sdn. Bhd. dan berstatus sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-eplerenone-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -118,11 +124,12 @@ Walaupun skor ramalan tinggi (0.9950), tiada kajian yang diberikan mengkaji peny
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Inspra (eplerenone) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a52bedc-8e2c-4116-a296-a87770676b4a) |
+| 2026-12-01 | „Kedua-dua produk dikeluarkan oleh Viatris Sdn. Bhd. dan berstatus sah.“ → Produk dalam jadual di atas dikeluarkan oleh Viatris Sdn. Bhd. Status semasa setiap pendaf… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 
 <!-- review:end log -->
 

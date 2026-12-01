@@ -21,11 +21,11 @@
   "items_current": 12510
  },
  "reviews": {
-  "records": 756,
-  "pages": 542,
-  "public_pages_with_records": 523,
+  "records": 893,
+  "pages": 563,
+  "public_pages_with_records": 543,
   "by_action": {
-   "correct": 304,
+   "correct": 441,
    "mechanism": 452
   }
  },
@@ -157,40 +157,40 @@
    "i": "manic bipolar affective disorder"
   },
   {
-   "t": "Apixaban",
-   "u": "/drugs/apixaban/",
+   "t": "Acetazolamide",
+   "u": "/drugs/acetazolamide/",
    "l": "L5",
-   "lt": 32,
-   "lv": 30,
+   "lt": 3,
+   "lv": 3,
    "r": 3,
-   "i": "Migrain"
+   "i": "demam panas malignan akibat senaman"
   },
   {
-   "t": "Dexlansoprazole",
-   "u": "/drugs/dexlansoprazole/",
+   "t": "Acetic Acid",
+   "u": "/drugs/acetic-acid/",
    "l": "L5",
-   "lt": 2,
-   "lv": 2,
+   "lt": 7,
+   "lv": 7,
    "r": 3,
-   "i": "gastroduodenitis"
+   "i": "Gangguan pasca-bakteria"
   },
   {
-   "t": "Dexmedetomidine Hydrochloride",
-   "u": "/drugs/dexmedetomidine-hydrochloride/",
+   "t": "Aflibercept",
+   "u": "/drugs/aflibercept/",
    "l": "L5",
-   "lt": 10,
-   "lv": 9,
+   "lt": 8,
+   "lv": 8,
    "r": 3,
-   "i": "Sindrom antidiuresis tidak wajar nefrogenik"
+   "i": "esotropia"
   },
   {
-   "t": "Duloxetine",
-   "u": "/drugs/duloxetine/",
+   "t": "Albutrepenonacog Alfa",
+   "u": "/drugs/albutrepenonacog-alfa/",
    "l": "L5",
-   "lt": 18,
-   "lv": 16,
+   "lt": 4,
+   "lv": 4,
    "r": 3,
-   "i": "benign paroxysmal torticollis of infancy"
+   "i": "Penyakit von Willebrand palsu"
   }
  ],
  "example": {
@@ -204,198 +204,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Propylene Glycol",
-   "u": "/drugs/propylene-glycol/",
-   "s": "Dibetulkan: \"Tiga pendaftaran ditemui.\"",
-   "d": "2026-11-24"
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "„Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Progesterone",
-   "u": "/drugs/progesterone/",
-   "s": "Dibetulkan: \"Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan).\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Ofloxacin",
-   "u": "/drugs/ofloxacin/",
-   "s": "Dipadam: \"Senarai penuh pendaftaran juga mengandungi produk fluoroquinolone lain dan produk veterinar, jadi…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Methionine",
-   "u": "/drugs/methionine/",
-   "s": "Dibetulkan: \"Senarai produk bahan tunggal (SAM-e dan selenium; perhatian: bahan aktif tepat perlu disahkan):\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Mannitol",
-   "u": "/drugs/mannitol/",
-   "s": "Dipadam: \"dua lagi pendaftaran (Dapamac 5 dan Dapamac 10, mengandungi dapagliflozin) turut dipadankan dalam…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Desonide",
-   "u": "/drugs/desonide/",
-   "s": "Dipadam: \"Banyak nama produk dalam senarai ini menunjukkan bahan aktif lain (contohnya produk berjenama…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Zonisamide",
-   "u": "/drugs/zonisamide/",
-   "s": "Dipadam: \"Status ini perlu disahkan semula kerana ia mungkin tidak mencerminkan kelulusan serantau.\"",
-   "d": "2026-11-24"
+   "t": "Vincristine",
+   "u": "/drugs/vincristine/",
+   "s": "„Ketiga-tiga pendaftaran ialah produk satu bahan aktif dan semuanya sah.“ → Pendaftaran dalam jadual di atas…",
+   "d": "2026-12-01"
   },
   {
    "t": "Vinblastine",
    "u": "/drugs/vinblastine/",
-   "s": "Dipadam: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang…",
-   "d": "2026-11-24"
+   "s": "„Menurut data tempatan, status pasaran ialah dipasarkan dan terdapat 1 lesen yang sah.“ → Bilangan dan status…",
+   "d": "2026-12-01"
   },
   {
    "t": "Valbenazine",
    "u": "/drugs/valbenazine/",
-   "s": "Dipadam: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang…",
-   "d": "2026-11-24"
+   "s": "„Menurut data tempatan, valbenazine berstatus dipasarkan dengan 1 lesen sah dan tiada lesen…“ → Bilangan dan…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Sorafenib",
-   "u": "/drugs/sorafenib/",
-   "s": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dikumpulkan untuk laporan ini.\"",
-   "d": "2026-11-24"
+   "t": "Tolvaptan",
+   "u": "/drugs/tolvaptan/",
+   "s": "„Lesen yang dikumpulkan ialah 6 pendaftaran produk tunggal yang sah, semuanya oleh Otsuka P…“ → Pendaftaran…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tobramycin",
+   "u": "/drugs/tobramycin/",
+   "s": "„Semua lesen berstatus sah dan dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd. Dua …“ → Lesen dalam…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Theophylline",
+   "u": "/drugs/theophylline/",
+   "s": "„Semua 8 pendaftaran ialah produk tunggal-bahan dan berstatus sah.“ → Pendaftaran yang direkodkan ialah…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Terbutaline",
+   "u": "/drugs/terbutaline/",
+   "s": "„Terbutaline berstatus dipasarkan di Malaysia dengan 15 lesen sah dan tiada lesen dibatalka…“ → Bilangan dan…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tegafur",
+   "u": "/drugs/tegafur/",
+   "s": "„Ketiga-tiga lesen yang sah ialah produk gabungan; tiada lesen produk bahan tunggal.“ → Lesen dalam jadual di…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Streptokinase",
+   "u": "/drugs/streptokinase/",
+   "s": "„Status: sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pa…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Sirolimus",
+   "u": "/drugs/sirolimus/",
+   "s": "„Sirolimus ialah perencat mTOR yang sudah dipasarkan di Malaysia.“ → Sirolimus ialah perencat mTOR; status…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Simoctocog Alfa",
+   "u": "/drugs/simoctocog-alfa/",
+   "s": "„Kesemua pendaftaran adalah produk satu bahan aktif, berstatus sah, dan dipasarkan oleh Pha…“ → Pendaftaran…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Selumetinib",
+   "u": "/drugs/selumetinib/",
+   "s": "„Kedua-dua pendaftaran adalah sah dan untuk produk bahan tunggal.“ → Pendaftaran dalam jadual di atas ialah…",
+   "d": "2026-12-01"
   },
   {
    "t": "Salmeterol",
    "u": "/drugs/salmeterol/",
-   "s": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dikumpulkan.\"",
-   "d": "2026-11-24"
+   "s": "„Menurut data yang dikumpulkan untuk laporan ini, status pasaran salmeterol di Malaysia ial…“ → Bilangan dan…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Oxcarbazepine",
-   "u": "/drugs/oxcarbazepine/",
-   "s": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dikumpulkan untuk laporan ini.\"",
-   "d": "2026-11-24"
+   "t": "Ritonavir",
+   "u": "/drugs/ritonavir/",
+   "s": "„Jumlah pendaftaran ialah 12, semuanya sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Oteracil",
-   "u": "/drugs/oteracil/",
-   "s": "Dipadam: \"Butiran lesen individu (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data ini.\"",
-   "d": "2026-11-24"
+   "t": "Risankizumab",
+   "u": "/drugs/risankizumab/",
+   "s": "„Keempat-empat pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Nystatin",
-   "u": "/drugs/nystatin/",
-   "s": "Dipadam: \"Butiran lesen individu tidak tersedia dalam data yang dikumpulkan.\"",
-   "d": "2026-11-24"
+   "t": "Riluzole",
+   "u": "/drugs/riluzole/",
+   "s": "„Namun, ia bersifat spekulatif: kecacatan struktur perkembangan saraf tidak dijangka ak…“ → Namun, ia…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Mitomycin",
-   "u": "/drugs/mitomycin/",
-   "s": "Dipadam: \"; butiran produk tidak tersedia dalam data yang dikumpulkan untuk laporan ini.\"",
-   "d": "2026-11-24"
+   "t": "Ranibizumab",
+   "u": "/drugs/ranibizumab/",
+   "s": "„Status: sah, produk tunggal.“ → Produk tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Insulin Detemir",
-   "u": "/drugs/insulin-detemir/",
-   "s": "Dipadam: \"Oleh itu, jadual pendaftaran tidak dipaparkan.\"",
-   "d": "2026-11-24"
+   "t": "Ramipril",
+   "u": "/drugs/ramipril/",
+   "s": "„Jumlah pendaftaran ialah 8 (semuanya produk tunggal dan sah).“ → Pendaftaran yang direkodkan ialah produk…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Dexmedetomidine Hydrochloride",
-   "u": "/drugs/dexmedetomidine-hydrochloride/",
-   "s": "Dibetulkan: \"dijana oleh program tapak dan tidak diulang di sini.\" → \"dijana oleh program tapak.\"",
-   "d": "2026-11-24"
+   "t": "Procaine Benzylpenicillin",
+   "u": "/drugs/procaine-benzylpenicillin/",
+   "s": "„Ketiga-tiga lesen berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Cyclophosphamide",
-   "u": "/drugs/cyclophosphamide/",
-   "s": "Dibetulkan: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos dan teks indikasi) tidak tersedia dalam…",
-   "d": "2026-11-24"
+   "t": "Prednisolone Acetate",
+   "u": "/drugs/prednisolone-acetate/",
+   "s": "„Nota: Semua 6 lesen sah.“ → Nota: Status semasa setiap pendaftaran terdapat dalam jadual di atas dan…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Colchicine",
-   "u": "/drugs/colchicine/",
-   "s": "Dipadam: \"Maklumat ini bercanggah dengan penggunaan klinikal colchicine yang meluas, maka ia perlu disemak…",
-   "d": "2026-11-24"
+   "t": "Potassium Chloride",
+   "u": "/drugs/potassium-chloride/",
+   "s": "„Semuanya berstatus sah dan tiada yang dibatalkan.“ → Status semasa setiap pendaftaran terdapat dalam…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Clozapine",
-   "u": "/drugs/clozapine/",
-   "s": "Dipadam: \"Butiran lesen individu (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang…",
-   "d": "2026-11-24"
+   "t": "Pitavastatin",
+   "u": "/drugs/pitavastatin/",
+   "s": "„Ketiga-tiga pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Clofarabine",
-   "u": "/drugs/clofarabine/",
-   "s": "Dipadam: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Ciclesonide",
-   "u": "/drugs/ciclesonide/",
-   "s": "Dipadam: \"Butiran setiap lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Choline Salicylate",
-   "u": "/drugs/choline-salicylate/",
-   "s": "Dipadam: \"Butiran setiap lesen tidak tersedia dalam data yang dikumpulkan untuk laporan ini.\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Chlorzoxazone",
-   "u": "/drugs/chlorzoxazone/",
-   "s": "Dipadam: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data ini.\"",
-   "d": "2026-11-24"
+   "t": "Phenytoin",
+   "u": "/drugs/phenytoin/",
+   "s": "„Kesemua 5 lesen ialah produk bahan tunggal dengan status sah.“ → Lesen dalam jadual di atas ialah produk…",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Propylene Glycol",
-   "u": "/drugs/propylene-glycol/",
-   "s": "Dibetulkan: \"Tiga pendaftaran ditemui.\"",
-   "d": "2026-11-24"
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "„Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Progesterone",
-   "u": "/drugs/progesterone/",
-   "s": "Dibetulkan: \"Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan).\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Ofloxacin",
-   "u": "/drugs/ofloxacin/",
-   "s": "Dipadam: \"Senarai penuh pendaftaran juga mengandungi produk fluoroquinolone lain dan produk veterinar, jadi…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Methionine",
-   "u": "/drugs/methionine/",
-   "s": "Dibetulkan: \"Senarai produk bahan tunggal (SAM-e dan selenium; perhatian: bahan aktif tepat perlu disahkan):\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Mannitol",
-   "u": "/drugs/mannitol/",
-   "s": "Dipadam: \"dua lagi pendaftaran (Dapamac 5 dan Dapamac 10, mengandungi dapagliflozin) turut dipadankan dalam…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Desonide",
-   "u": "/drugs/desonide/",
-   "s": "Dipadam: \"Banyak nama produk dalam senarai ini menunjukkan bahan aktif lain (contohnya produk berjenama…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Zonisamide",
-   "u": "/drugs/zonisamide/",
-   "s": "Dipadam: \"Status ini perlu disahkan semula kerana ia mungkin tidak mencerminkan kelulusan serantau.\"",
-   "d": "2026-11-24"
+   "t": "Vincristine",
+   "u": "/drugs/vincristine/",
+   "s": "„Ketiga-tiga pendaftaran ialah produk satu bahan aktif dan semuanya sah.“ → Pendaftaran dalam jadual di atas…",
+   "d": "2026-12-01"
   },
   {
    "t": "Vinblastine",
    "u": "/drugs/vinblastine/",
-   "s": "Dipadam: \"Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang…",
-   "d": "2026-11-24"
+   "s": "„Menurut data tempatan, status pasaran ialah dipasarkan dan terdapat 1 lesen yang sah.“ → Bilangan dan status…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Valbenazine",
+   "u": "/drugs/valbenazine/",
+   "s": "„Menurut data tempatan, valbenazine berstatus dipasarkan dengan 1 lesen sah dan tiada lesen…“ → Bilangan dan…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tolvaptan",
+   "u": "/drugs/tolvaptan/",
+   "s": "„Lesen yang dikumpulkan ialah 6 pendaftaran produk tunggal yang sah, semuanya oleh Otsuka P…“ → Pendaftaran…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tobramycin",
+   "u": "/drugs/tobramycin/",
+   "s": "„Semua lesen berstatus sah dan dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd. Dua …“ → Lesen dalam…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Theophylline",
+   "u": "/drugs/theophylline/",
+   "s": "„Semua 8 pendaftaran ialah produk tunggal-bahan dan berstatus sah.“ → Pendaftaran yang direkodkan ialah…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Terbutaline",
+   "u": "/drugs/terbutaline/",
+   "s": "„Terbutaline berstatus dipasarkan di Malaysia dengan 15 lesen sah dan tiada lesen dibatalka…“ → Bilangan dan…",
+   "d": "2026-12-01"
   }
  ],
  "files": {

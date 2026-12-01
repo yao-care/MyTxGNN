@@ -77,7 +77,13 @@ Tiada satu pun kajian di atas mengkaji asid klavulanik untuk uretritis Ureaplasm
 
 ## Maklumat Pasaran Malaysia
 
-Kesemua 20 lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan asid klavulanik) dan semuanya sah. Lesen gabungan tidak menggambarkan status kelulusan bahan tunggal. Senarai lesen dijana oleh program.
+Lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan asid klavulanik); bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Lesen gabungan tidak menggambarkan status kelulusan bahan tunggal. Senarai lesen dijana oleh program.
+
+<!-- review:begin my-lic-20261201s-clavulanic_acid-1 -->
+
+> **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Kesemua 20 lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan asid klavulanik) dan semuanya sah." Bilangan atau status lesen yang ditulis secara tetap dibuang (semakan 2026-12-01) kerana ia berubah mengikut kemas kini mingguan data pendaftaran produk NPRA; bilangan dan status semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah Maklumat Pasaran Malaysia. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
+
+<!-- review:end my-lic-20261201s-clavulanic_acid-1 -->
 
 <!-- licenses:begin -->
 
@@ -111,6 +117,19 @@ Tiada kajian yang mengkaji penyakit ini secara langsung, dan Ureaplasma secara s
 - Data mekanisme tindakan terperinci
 - Amaran dan kontraindikasi daripada sisipan pek NPRA
 - Pertimbangan terhadap ubat sedia ada yang aktif terhadap Ureaplasma (cth. tetrasiklin atau makrolid) sebagai perbandingan
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-01 | „Kesemua 20 lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan a…“ → Lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan asid klavula… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.
