@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01T18:36:57.630944",
+  "fetched": "2026-12-02T15:25:45.833859",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,42 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 14,
   "items": [
+    {
+      "title": "Why Seven Years Of Claims Contestability Is The Wrong Cure For Malaysia’s Medical Insurance Ills",
+      "url": "https://codeblue.galencentre.org/2026/12/why-seven-years-of-claims-contestability-is-the-wrong-cure-for-malaysias-medical-insurance-ills/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-02T08:46:24",
+      "summary": "The US, for all its insurance market’s flaws, generally limits the incontestability window to 2 years for individual health policies outside ACA-compliant markets. If 2 years is sufficient for the world’s largest insurance market, why does Malaysia need 7? The post Why Seven Years Of Claims Contestability Is The Wrong Cure For Malaysia’s Medical Insurance Ills appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "medical"
+      ]
+    },
+    {
+      "title": "Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services",
+      "url": "https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-02T03:30:00",
+      "summary": "Assunta Hospital and Curie Oncology aim to deliver cancer care across the full continuum, from prevention, screening, and diagnosis to treatment, rehabilitation, survivorship support, and palliative care. The post Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services appeared first on CodeBlue .",
+      "keywords_matched": [
+        "treatment",
+        "cancer",
+        "hospital",
+        "hospital"
+      ]
+    },
+    {
+      "title": "BNM Proposes ‘Sustainability Charge’ On ITOs To Keep MediAsas Sustainable",
+      "url": "https://codeblue.galencentre.org/2026/12/bnm-proposes-sustainability-charge-on-itos-to-keep-mediasas-sustainable/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-02T02:00:00",
+      "summary": "BNM moots a yearly “sustainability charge” on ITOs offering MediAsas to keep it sustainable, whichever higher: RM100k or 2% of total gross premium charges attributable to individual medical insurance policies (excluding MediAsas) incepted from Jan 1, 2027. The post BNM Proposes ‘Sustainability Charge’ On ITOs To Keep MediAsas Sustainable appeared first on CodeBlue .",
+      "keywords_matched": [
+        "medical"
+      ]
+    },
     {
       "title": "Advancing Sarcoma Care In Malaysia: The Imperative Of Multidisciplinary Team Management — Assoc Prof Dr Aminudin Rahman Mohd Mydin",
       "url": "https://codeblue.galencentre.org/2026/12/advancing-sarcoma-care-in-malaysia-the-imperative-of-multidisciplinary-team-management-assoc-prof-dr-aminudin-rahman-mohd-mydin/",
@@ -80,46 +114,43 @@
       ]
     },
     {
-      "title": "Review Travel Safety For Health Care Workers — MMA",
-      "url": "https://codeblue.galencentre.org/2026/11/review-travel-safety-for-health-care-workers-mma/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-11-30T02:11:38",
-      "summary": "Those who dedicate their lives to caring for the nation deserve the assurance that the nation will care for their families should they lose their lives in the line of service. The post Review Travel Safety For Health Care Workers — MMA appeared first on CodeBlue .",
-      "keywords_matched": [
-        "health"
-      ]
-    },
-    {
-      "title": "BNM Suggests Seven-Year Claims Contestability Period For All New And Existing Medical Insurance Policies",
-      "url": "https://codeblue.galencentre.org/2026/11/bnm-suggests-seven-year-claims-contestability-period-for-all-new-and-existing-medical-insurance-policies/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-11-30T02:00:00",
-      "summary": "BNM moots a 7-year claims contestability period for all new and existing medical insurance policies/takaful certs, after which ITOs can't probe claims for non-disclosure (\"no-look-back\"). This is longer than the current but unwritten 2-year contestability. The post BNM Suggests Seven-Year Claims Contestability Period For All New And Existing Medical Insurance Policies appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medical"
-      ]
-    },
-    {
-      "title": "The Difference Between Originators And Generics Or Biosimilars",
-      "url": "https://codeblue.galencentre.org/2026/11/the-difference-between-originators-and-generics-or-biosimilars/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-11-27T02:00:00",
-      "summary": "Doctors and pharmacists highlight differences between original drugs and generic/biosimilar versions, such as  inactive ingredients and manufacturing processes. Caution is needed for high-risk patients in high-risk situations, or narrow-range medicines. The post The Difference Between Originators And Generics Or Biosimilars appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medicine",
-        "drug",
-        "doctor",
-        "patient"
-      ]
-    },
-    {
-      "title": "Anwar defends announcing TUDM drug bust, says smuggling and graft have gone on for decades",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/01/anwar-defends-announcing-tudm-drug-bust-says-smuggling-and-graft-have-gone-on-for-decades/245518",
+      "title": "Malaysian Armed Forces launch internal clean-up, tighten base security after RM4.83m drug bust",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/02/malaysian-armed-forces-launch-internal-clean-up-tighten-base-security-after-rm483m-drug-bust/245688",
       "source": "Malay Mail",
-      "published": "2026-12-01T07:09:00",
-      "summary": "KUALA LUMPUR, Dec 1 — Prime Minister Datuk Seri Anwar Ibrahim today defended the authorities’ operation against a drug-s...",
+      "published": "2026-12-02T12:03:00",
+      "summary": "SUBANG, Dec 2 — The Malaysian Armed Forces (MAF) will undertake a comprehensive internal ‘clean-up’ and tighten standard...",
       "keywords_matched": [
         "drug"
+      ]
+    },
+    {
+      "title": "MACC probes possible corruption, abuse of power in RM4.83m RMAF drug smuggling case",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/02/macc-probes-possible-corruption-abuse-of-power-in-rm483m-rmaf-drug-smuggling-case/245690",
+      "source": "Malay Mail",
+      "published": "2026-12-02T12:03:00",
+      "summary": "PUTRAJAYA, Dec 2 — The Malaysian Anti-Corruption Commission (MACC) has opened an investigation into a drug smuggling cas...",
+      "keywords_matched": [
+        "drug"
+      ]
+    },
+    {
+      "title": "RMAF sets up internal probe into RM4.83m drug smuggling case, officers face military court if guilty",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/02/rmaf-sets-up-internal-probe-into-rm483m-drug-smuggling-case-officers-face-military-court-if-guilty/245689",
+      "source": "Malay Mail",
+      "published": "2026-12-02T12:03:00",
+      "summary": "SUBANG, Dec 2 — The Royal Malaysian Air Force (RMAF) has set up an internal investigation board to probe a drug-smugglin...",
+      "keywords_matched": [
+        "drug"
+      ]
+    },
+    {
+      "title": "MediAsas to complement, not replace, existing medical insurance, says Bank Negara",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/02/mediasas-to-complement-not-replace-existing-medical-insurance-says-bank-negara/245673",
+      "source": "Malay Mail",
+      "published": "2026-12-02T10:32:00",
+      "summary": "KUALA LUMPUR, Dec 2 — Bank Negara Malaysia (BNM) has clarified that the introduction of MediAsas in January 2027 will no...",
+      "keywords_matched": [
+        "medical"
       ]
     }
   ]
