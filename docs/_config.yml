@@ -42,9 +42,19 @@ collections:
   drugs:
     output: true
     permalink: /drugs/:name/
+  # 2026-12-02：新聞頁（scripts/process_news.py 產生）
+  news:
+    output: true
+    permalink: /news/:name/
 
 # Default values
 defaults:
+  - scope:
+      path: "_news"
+      type: "news"
+    values:
+      layout: "default"
+      nav_exclude: true
   # 2026-10-16：演示頁不進 sitemap
   - scope:
       path: "cds-hooks/demo.html"
