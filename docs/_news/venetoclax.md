@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/venetoclax/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/venetoclax/">
+<meta http-equiv="refresh" content="0; url=/drugs/venetoclax/">
+<script>location="/drugs/venetoclax/"</script>
+<a href="/drugs/venetoclax/">/drugs/venetoclax/</a>
+</html>

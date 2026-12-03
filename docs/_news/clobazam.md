@@ -1,0 +1,101 @@
+---
+layout: default
+title: "Berita berkaitan Clobazam"
+parent: Berita Kesihatan
+nav_exclude: true
+description: "Berita kesihatan berkaitan Clobazam. 10 indikasi diramal."
+permalink: /news/clobazam/
+last_modified_at: 2026-12-03
+---
+
+# Berita berkaitan Clobazam
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Clobazam?">
+<strong>Clobazam</strong> kini mempunyai <strong>1 berita</strong> dan 10 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Clobazam dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L5</li>
+<li><strong>Indikasi diramal (10)</strong>:<ul>
+<li>Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)</li>
+<li>perioral myoclonia with absences</li>
+<li>atypical childhood epilepsy with centrotemporal spikes</li>
+<li>photosensitive occipital lobe epilepsy</li>
+<li>cryptogenic late-onset epileptic spasms</li>
+<li>childhood onset epileptic encephalopathy</li>
+<li>benign occipital epilepsy</li>
+<li>early-onset epileptic encephalopathy and intellectual disability due to GRIN2A mutation</li>
+<li>Sindrom Kaki Resah (restless legs syndrome)</li>
+<li>polymicrogyria with optic nerve hypoplasia</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/clobazam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (1)
+
+### [Fires destroy orang utan habitat in West Kalimantan - Borneo Bulletin](https://news.google.com/rss/articles/CBMiigFBVV95cUxNamxNYTZFVzJiVDl0aTVGY1hENlFaelhzNWluRHNxQ1hwTDFOU3pJcFNYNDF5Smt3d2dIejE1ZGdGOGVSM0RLVUt0NlA0czZHdzg5WE1lRkZDOGkxaDhqU2NXUHdpN0Rtc0F0aGNZaWY4bWZGbzhGeUNKTlFXV3YzZmg3THZ6bXBDYUE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Kaitan: “FIRES” → indikasi ramalan “Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)” (L5)</span>
+
+Sumber: [Borneo Bulletin](https://news.google.com/rss/articles/CBMiigFBVV95cUxNamxNYTZFVzJiVDl0aTVGY1hENlFaelhzNWluRHNxQ1hwTDFOU3pJcFNYNDF5Smt3d2dIejE1ZGdGOGVSM0RLVUt0NlA0czZHdzg5WE1lRkZDOGkxaDhqU2NXUHdpN0Rtc0F0aGNZaWY4bWZGbzhGeUNKTlFXV3YzZmg3THZ6bXBDYUE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

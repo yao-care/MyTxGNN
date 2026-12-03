@@ -1,0 +1,67 @@
+---
+layout: default
+title: "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)"
+parent: Berita Kesihatan
+nav_exclude: true
+description: "Berita kesihatan tentang ADHD (attention deficit-hyperactivity disorder). 2 berita, 8 ubat berkaitan."
+permalink: /news/attention-deficit-hyperactivity-disorder/
+last_modified_at: 2026-12-03
+---
+
+# Berita berkaitan ADHD (attention deficit-hyperactivity disorder)
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan ADHD (attention deficit-hyperactivity disorder)?">
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> kini mempunyai <strong>2 berita</strong> dan 8 ubat berkaitan.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menghimpunkan berita kesihatan terkini tentang “ADHD” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+</div>
+
+<div class="related-drugs-card">
+<strong>Ubat dengan indikasi ramalan yang berkaitan</strong>
+<p>Indikasi ramalan AI bagi ubat berikut merangkumi penyakit ini. Ramalan belum disahkan secara klinikal:</p>
+<ul>
+<li><a href="{{ '/drugs/baclofen/' | relative_url }}">Baclofen</a></li>
+<li><a href="{{ '/drugs/bupropion/' | relative_url }}">Bupropion</a></li>
+<li><a href="{{ '/drugs/clomipramine/' | relative_url }}">Clomipramine</a></li>
+<li><a href="{{ '/drugs/clozapine/' | relative_url }}">Clozapine</a></li>
+<li><a href="{{ '/drugs/diazepam/' | relative_url }}">Diazepam</a></li>
+<li><a href="{{ '/drugs/ropinirole/' | relative_url }}">Ropinirole</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>Ubat yang indikasi asalnya menyebut penyakit ini</strong>
+<p>Teks indikasi asal bagi ubat berikut menyebut penyakit ini. Ini ialah kegunaan sedia ada, bukan ramalan:</p>
+<ul>
+<li><a href="{{ '/drugs/methylphenidate/' | relative_url }}">Methylphenidate</a></li>
+</ul>
+</div>
+
+## Berita berkaitan (2)
+
+### [- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5)
+
+2026-12-03
+
+Sumber: [Bernama](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5)
+
+---
+
+### [Bila ada ADHD, saya mudah rasa kecewa, selalu salahkan diri sendiri-Diana Danielle - Utusan Malaysia](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXFzUDV5YWxPNjgwelNXNm1DMDdXZTdFazJlX05PVzlDSmlkZjE5OUdMWkVaRzFFVG5rUlFlQ3F2Qkh1QjF6YXpSZS14RTV0ejU0TkY3aXRCV0w0dXNyRHFlYXhoT1p4UmhNa3ZrdHBoWkthMUFJN1BMX3ZzMkFyby1NT2w1ZmFNa1N4T2hCUTFrb3pFNW5xbmNvTzdVb0VLeGR2YXpvWmYzdU55Ry1HeTU3Y0J4d2ttbWNtOUUtNjZQLXFWWHkw?oc=5)
+
+2026-11-27
+
+Sumber: [Utusan Malaysia](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXFzUDV5YWxPNjgwelNXNm1DMDdXZTdFazJlX05PVzlDSmlkZjE5OUdMWkVaRzFFVG5rUlFlQ3F2Qkh1QjF6YXpSZS14RTV0ejU0TkY3aXRCV0w0dXNyRHFlYXhoT1p4UmhNa3ZrdHBoWkthMUFJN1BMX3ZzMkFyby1NT2w1ZmFNa1N4T2hCUTFrb3pFNW5xbmNvTzdVb0VLeGR2YXpvWmYzdU55Ry1HeTU3Y0J4d2ttbWNtOUUtNjZQLXFWWHkw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>

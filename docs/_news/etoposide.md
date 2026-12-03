@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/etoposide/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/etoposide/">
+<meta http-equiv="refresh" content="0; url=/drugs/etoposide/">
+<script>location="/drugs/etoposide/"</script>
+<a href="/drugs/etoposide/">/drugs/etoposide/</a>
+</html>

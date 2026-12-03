@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/ceritinib/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/ceritinib/">
+<meta http-equiv="refresh" content="0; url=/drugs/ceritinib/">
+<script>location="/drugs/ceritinib/"</script>
+<a href="/drugs/ceritinib/">/drugs/ceritinib/</a>
+</html>

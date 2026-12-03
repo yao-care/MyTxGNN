@@ -1,0 +1,111 @@
+---
+layout: default
+title: "Berita berkaitan Vinblastine"
+parent: Berita Kesihatan
+nav_exclude: true
+description: "Berita kesihatan berkaitan Vinblastine. 10 indikasi diramal."
+permalink: /news/vinblastine/
+last_modified_at: 2026-12-03
+---
+
+# Berita berkaitan Vinblastine
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Vinblastine?">
+<strong>Vinblastine</strong> kini mempunyai <strong>2 berita</strong> dan 10 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Vinblastine dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L4</li>
+<li><strong>Indikasi diramal (10)</strong>:<ul>
+<li>Rabdomiosarkoma (rhabdomyosarcoma (disease))</li>
+<li>Rabdomiosarkoma embrionil jenis botrioid pada faraj (botryoid-type embryonal rhabdomyosarcoma of the vagina)</li>
+<li>rabdomiosarkoma embrionik parameningeal (parameningeal embryonal rhabdomyosarcoma)</li>
+<li>embryonal extrahepatic bile duct rhabdomyosarcoma</li>
+<li>prostate embryonal rhabdomyosarcoma</li>
+<li>extrahepatic bile duct rhabdomyosarcoma</li>
+<li>liver sarcoma</li>
+<li>monocytic leukemia</li>
+<li>Bukti Fasa 1 pada tumor lain didorong ALK (neuroblastoma)</li>
+<li>ganglioneuroblastoma (disease)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/vinblastine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (2)
+
+### [Patients Can Get Their Life Back With Innovative Medicines: PhAMA](https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Kaitan: “cancer” → indikasi ramalan “Rabdomiosarkoma (rhabdomyosarcoma (disease))” (L4)</span>
+
+Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/)
+
+---
+
+### [Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services](https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Kaitan: “cancer” → indikasi ramalan “Rabdomiosarkoma (rhabdomyosarcoma (disease))” (L4)</span>
+
+Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

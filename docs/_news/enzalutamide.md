@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/enzalutamide/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/enzalutamide/">
+<meta http-equiv="refresh" content="0; url=/drugs/enzalutamide/">
+<script>location="/drugs/enzalutamide/"</script>
+<a href="/drugs/enzalutamide/">/drugs/enzalutamide/</a>
+</html>

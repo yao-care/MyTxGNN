@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/tadalafil/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/tadalafil/">
+<meta http-equiv="refresh" content="0; url=/drugs/tadalafil/">
+<script>location="/drugs/tadalafil/"</script>
+<a href="/drugs/tadalafil/">/drugs/tadalafil/</a>
+</html>

@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/crizotinib/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/crizotinib/">
+<meta http-equiv="refresh" content="0; url=/drugs/crizotinib/">
+<script>location="/drugs/crizotinib/"</script>
+<a href="/drugs/crizotinib/">/drugs/crizotinib/</a>
+</html>

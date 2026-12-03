@@ -1,0 +1,111 @@
+---
+layout: default
+title: "Berita berkaitan Diazepam"
+parent: Berita Kesihatan
+nav_exclude: true
+description: "Berita kesihatan berkaitan Diazepam. 10 indikasi diramal."
+permalink: /news/diazepam/
+last_modified_at: 2026-12-03
+---
+
+# Berita berkaitan Diazepam
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Diazepam?">
+<strong>Diazepam</strong> kini mempunyai <strong>2 berita</strong> dan 10 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Diazepam dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L2</li>
+<li><strong>Indikasi diramal (10)</strong>:<ul>
+<li>Insomnia (insomnia (disease))</li>
+<li>Sindrom cauda equina (cauda equina syndrome)</li>
+<li>Gangguan tidur, memulakan dan mengekalkan tidur (sleep disorder, initiating and maintaining sleep)</li>
+<li>ADHD jenis kurang perhatian (attention deficit hyperactivity disorder, inattentive type)</li>
+<li>hallucinogen abuse</li>
+<li>barbiturate abuse</li>
+<li>antidepressant type abuse</li>
+<li>specific developmental disorder</li>
+<li>Gangguan Hiperaktiviti Kurang Perhatian (attention deficit-hyperactivity disorder)</li>
+<li>obsolete neurogenic bladder (disease)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/diazepam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (2)
+
+### [- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Kaitan: “ADHD” → indikasi ramalan “Gangguan Hiperaktiviti Kurang Perhatian (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Sumber: [Bernama](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5)
+
+---
+
+### [Bila ada ADHD, saya mudah rasa kecewa, selalu salahkan diri sendiri-Diana Danielle - Utusan Malaysia](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXFzUDV5YWxPNjgwelNXNm1DMDdXZTdFazJlX05PVzlDSmlkZjE5OUdMWkVaRzFFVG5rUlFlQ3F2Qkh1QjF6YXpSZS14RTV0ejU0TkY3aXRCV0w0dXNyRHFlYXhoT1p4UmhNa3ZrdHBoWkthMUFJN1BMX3ZzMkFyby1NT2w1ZmFNa1N4T2hCUTFrb3pFNW5xbmNvTzdVb0VLeGR2YXpvWmYzdU55Ry1HeTU3Y0J4d2ttbWNtOUUtNjZQLXFWWHkw?oc=5)
+
+2026-11-27 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Kaitan: “ADHD” → indikasi ramalan “Gangguan Hiperaktiviti Kurang Perhatian (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Sumber: [Utusan Malaysia](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXFzUDV5YWxPNjgwelNXNm1DMDdXZTdFazJlX05PVzlDSmlkZjE5OUdMWkVaRzFFVG5rUlFlQ3F2Qkh1QjF6YXpSZS14RTV0ejU0TkY3aXRCV0w0dXNyRHFlYXhoT1p4UmhNa3ZrdHBoWkthMUFJN1BMX3ZzMkFyby1NT2w1ZmFNa1N4T2hCUTFrb3pFNW5xbmNvTzdVb0VLeGR2YXpvWmYzdU55Ry1HeTU3Y0J4d2ttbWNtOUUtNjZQLXFWWHkw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

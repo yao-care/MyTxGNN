@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/ciprofloxacin/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/ciprofloxacin/">
+<meta http-equiv="refresh" content="0; url=/drugs/ciprofloxacin/">
+<script>location="/drugs/ciprofloxacin/"</script>
+<a href="/drugs/ciprofloxacin/">/drugs/ciprofloxacin/</a>
+</html>

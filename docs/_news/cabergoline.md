@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/cabergoline/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/cabergoline/">
+<meta http-equiv="refresh" content="0; url=/drugs/cabergoline/">
+<script>location="/drugs/cabergoline/"</script>
+<a href="/drugs/cabergoline/">/drugs/cabergoline/</a>
+</html>

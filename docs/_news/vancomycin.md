@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/vancomycin/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/vancomycin/">
+<meta http-equiv="refresh" content="0; url=/drugs/vancomycin/">
+<script>location="/drugs/vancomycin/"</script>
+<a href="/drugs/vancomycin/">/drugs/vancomycin/</a>
+</html>

@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/golimumab/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/golimumab/">
+<meta http-equiv="refresh" content="0; url=/drugs/golimumab/">
+<script>location="/drugs/golimumab/"</script>
+<a href="/drugs/golimumab/">/drugs/golimumab/</a>
+</html>

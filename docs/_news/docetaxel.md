@@ -1,0 +1,108 @@
+---
+layout: default
+title: "Berita berkaitan Docetaxel"
+parent: Berita Kesihatan
+nav_exclude: true
+description: "Berita kesihatan berkaitan Docetaxel. 7 indikasi diramal."
+permalink: /news/docetaxel/
+last_modified_at: 2026-12-03
+---
+
+# Berita berkaitan Docetaxel
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Docetaxel?">
+<strong>Docetaxel</strong> kini mempunyai <strong>2 berita</strong> dan 7 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Docetaxel dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L2</li>
+<li><strong>Indikasi diramal (7)</strong>:<ul>
+<li>Sarkoma Ewing (Ewing sarcoma)</li>
+<li>primary pulmonary lymphoma</li>
+<li>Rabdomiosarkoma embrionil jenis botrioid pada faraj (botryoid-type embryonal rhabdomyosarcoma of the vagina)</li>
+<li>pulmonary blastoma</li>
+<li>Rhabdomyosarcoma (rhabdomyosarcoma (disease))</li>
+<li>embryonal extrahepatic bile duct rhabdomyosarcoma</li>
+<li>rabdomiosarkoma embrionik parameningeal (parameningeal embryonal rhabdomyosarcoma)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/docetaxel/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (2)
+
+### [Patients Can Get Their Life Back With Innovative Medicines: PhAMA](https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Kaitan: “cancer” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/)
+
+---
+
+### [Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services](https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Kaitan: “cancer” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

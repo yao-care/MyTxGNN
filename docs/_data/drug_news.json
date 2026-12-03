@@ -1,1 +1,290 @@
-{}
+{
+  "/drugs/axitinib/": [
+    {
+      "url": "/news/axitinib/",
+      "title": "Berita berkaitan Axitinib",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/baclofen/": [
+    {
+      "url": "/news/baclofen/",
+      "title": "Berita berkaitan Baclofen",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/bupropion/": [
+    {
+      "url": "/news/bupropion/",
+      "title": "Berita berkaitan Bupropion",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/clobazam/": [
+    {
+      "url": "/news/clobazam/",
+      "title": "Berita berkaitan Clobazam",
+      "count": 1
+    },
+    {
+      "url": "/news/febrile-infection-related-epilepsy-syndrome/",
+      "title": "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/clofarabine/": [
+    {
+      "url": "/news/clofarabine/",
+      "title": "Berita berkaitan Clofarabine",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/clomipramine/": [
+    {
+      "url": "/news/clomipramine/",
+      "title": "Berita berkaitan Clomipramine",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/clozapine/": [
+    {
+      "url": "/news/clozapine/",
+      "title": "Berita berkaitan Clozapine",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/cytarabine/": [
+    {
+      "url": "/news/cytarabine/",
+      "title": "Berita berkaitan Cytarabine",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/dasatinib/": [
+    {
+      "url": "/news/dasatinib/",
+      "title": "Berita berkaitan Dasatinib",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/diazepam/": [
+    {
+      "url": "/news/diazepam/",
+      "title": "Berita berkaitan Diazepam",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/docetaxel/": [
+    {
+      "url": "/news/docetaxel/",
+      "title": "Berita berkaitan Docetaxel",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/doxorubicin/": [
+    {
+      "url": "/news/doxorubicin/",
+      "title": "Berita berkaitan Doxorubicin",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/everolimus/": [
+    {
+      "url": "/news/everolimus/",
+      "title": "Berita berkaitan Everolimus",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/fludarabine/": [
+    {
+      "url": "/news/fludarabine/",
+      "title": "Berita berkaitan Fludarabine",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/imiquimod/": [
+    {
+      "url": "/news/imiquimod/",
+      "title": "Berita berkaitan Imiquimod",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/lenalidomide/": [
+    {
+      "url": "/news/lenalidomide/",
+      "title": "Berita berkaitan Lenalidomide",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/mercaptopurine/": [
+    {
+      "url": "/news/mercaptopurine/",
+      "title": "Berita berkaitan Mercaptopurine",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/methylphenidate/": [
+    {
+      "url": "/news/methylphenidate/",
+      "title": "Berita berkaitan Methylphenidate",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/ofatumumab/": [
+    {
+      "url": "/news/ofatumumab/",
+      "title": "Berita berkaitan Ofatumumab",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/oxaliplatin/": [
+    {
+      "url": "/news/oxaliplatin/",
+      "title": "Berita berkaitan Oxaliplatin",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/ropinirole/": [
+    {
+      "url": "/news/ropinirole/",
+      "title": "Berita berkaitan Ropinirole",
+      "count": 2
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/sunitinib/": [
+    {
+      "url": "/news/sunitinib/",
+      "title": "Berita berkaitan Sunitinib",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/vinblastine/": [
+    {
+      "url": "/news/vinblastine/",
+      "title": "Berita berkaitan Vinblastine",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ],
+  "/drugs/vinorelbine/": [
+    {
+      "url": "/news/vinorelbine/",
+      "title": "Berita berkaitan Vinorelbine",
+      "count": 2
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Berita berkaitan cancer",
+      "count": 2
+    }
+  ]
+}

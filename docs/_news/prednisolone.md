@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/prednisolone/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/prednisolone/">
+<meta http-equiv="refresh" content="0; url=/drugs/prednisolone/">
+<script>location="/drugs/prednisolone/"</script>
+<a href="/drugs/prednisolone/">/drugs/prednisolone/</a>
+</html>

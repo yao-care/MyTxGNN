@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/latanoprost/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/latanoprost/">
+<meta http-equiv="refresh" content="0; url=/drugs/latanoprost/">
+<script>location="/drugs/latanoprost/"</script>
+<a href="/drugs/latanoprost/">/drugs/latanoprost/</a>
+</html>

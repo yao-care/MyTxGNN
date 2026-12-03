@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/etanercept/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/etanercept/">
+<meta http-equiv="refresh" content="0; url=/drugs/etanercept/">
+<script>location="/drugs/etanercept/"</script>
+<a href="/drugs/etanercept/">/drugs/etanercept/</a>
+</html>

@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/gliclazide/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/gliclazide/">
+<meta http-equiv="refresh" content="0; url=/drugs/gliclazide/">
+<script>location="/drugs/gliclazide/"</script>
+<a href="/drugs/gliclazide/">/drugs/gliclazide/</a>
+</html>
