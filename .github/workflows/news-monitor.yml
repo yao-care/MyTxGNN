@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '0 * * * *'  # Every hour
   workflow_dispatch:      # Manual trigger
+  push:                    # 2026-12-04：雲端 session 不能手動觸發 workflow，改 .github/news-request 推到 main 就跑一次
+    branches: [main]
+    paths: ['.github/news-request']
 
 permissions:
   contents: write
