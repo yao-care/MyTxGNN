@@ -1,137 +1,198 @@
 {
-  "generated": "2026-12-04T13:45:11.745518+00:00",
-  "count": 19,
+  "generated": "2026-12-04T21:41:22.470967+00:00",
+  "count": 27,
   "news": [
     {
-      "id": "bb27b882eb80",
-      "title": "Apa yang bermula sebagai selesema biasa bertukar menjadi serangan jantung pada hari kelima, dengan jantung hampir berhenti mengepam darah.",
-      "published": "2026-12-04T05:46:20+00:00",
+      "id": "04bb32a5052f",
+      "title": "Kemas kini berita kesihatan 4 Disember: Beban diabetes yang semakin meningkat, pencegahan awal adalah penting.",
+      "published": "2026-12-04T05:24:06+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS3JSQlR1b2wzek5ONktybTZuTl9nQ1Ayay1mSnR4Xzgxbm5PVXp6NWpEaU5XZ1VuR2pVb01PSzFiODBlOHUwRks4MEJQY2U2bzNtMGpDc1R5YUpHOGI0Rm9PTUY5RmhoWmwwc09XRkV3REwzZEtZWl9NSTNIVWlfSUU0dmNNbUE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc1Z5dHlpY0JIQ21OTmNMbklEZHFUNlpIZGhYNFlaZExSWGJoSDkyYV9faUdOYllRVWk0QV8tbzcyYTY2YkMxQXlncWpxUEoxSHU1dWt4eWF4LXMtOG9QNmJIZVlnWGZtZkFlb0tYbGpRNEhJdjJlY3ROdDBIVzBtcXZzWHN1NjhvMW5DYjhCNF9kM1g3Z0FpUXpKbjE1MnpUOTVFNVR4T1Z0S1JO?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
           "related_drugs": []
         }
       ]
     },
     {
-      "id": "f83dcc5e134d",
-      "title": "Vaksin selesema percuma untuk warga emas.",
-      "published": "2026-12-04T05:46:20+00:00",
+      "id": "7a5963a0e443",
+      "title": "Fosun's Global Anti-Malaria Efforts Selected for United Nations Global Compact's 2026 Representative Cases of Chinese Enterprises' Sustainable Overseas Expansion - Kosmo Online",
+      "published": "2026-12-03T22:15:00+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KVUF5bHdxSTdvcllxSGZyTDlkd0tjQ3p6LVQ4YVJCZlhwckk2YVZkSUJEblRJVUYtTFZsblRKQjJ2UndBamxfSWZmb01nRlZMYzNTdDVTOXhNZWI1Tmd6aWcybjZnSGNfd1NxZU93R29mSTRlWEpBMFh3?oc=5"
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMXNjbTdnWjg5TTFWaGVZUi1VajA5VTMyanBYSklZdU94dDJzT3BSV3dXbWRUd2NsWFFidXZpWFdWRDhranM2VFhobjhtVnNNUm5rWmJBU3l6d0ZBclVIcGRQOVh3ZENaSVNleTdmNFdFaEFaVkpGcFEwUmxINXpXSXc3RzRibDRLclkyYUxzcG1sUFBRVVAwejlKUnN2akZIYURWNTROODFOcGZWQWFZb19YeDdNU1FFOVdTNDhoc2d0cjV2WXpRRmpzS1RJWmI3Skg2UTlqc3lqS3k2Tmt3ZkVmajBJMTlvTlBLSTdxLW5GS1p4SUtCLVRoNlM0dGl1ZTR5Zzd4NXJhV0w5eWNuOXpfRVlOMVk0WXJHUmlBci0?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "8406819a5cf8",
-      "title": "Selesema semakin mendapat momentum di Macedonia: 287 orang dijangkiti dalam masa seminggu, bilangan kes meningkat sebanyak 52,7 peratus - Sloboden Pechat - Слободен печат",
-      "published": "2026-12-03T14:21:33+00:00",
-      "sources": [
-        {
-          "name": "Слободен печат",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZjRrQnlIMmhwdUppNGJZMjNoNUEzS2REVzlMNDh4QVBtWXJ5aG9jQU9CUF8wbjJTSnJVV2VnNHEyMDV0UTRzMnlJd254aUtvaGlHQTVsTGwwUUs5bVBEV0hrMUIyX1FEX25CUXFDMElIWWQxVWxSZ1dsZzdodGpCNGdNWHVMdldqTjJTcHBhU2tLTGM5SGQ2WWpmbVVwOEZBY1NXVW1sMXlFT2s2SU1GTDlhTjJNNHRTUmJ6OU9ha2dkRzhTaW9pVkFva3o?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f794227d128a",
-      "title": "Memperluas program vaksinasi selesema percuma untuk warga emas.",
+      "id": "2db165d41fe1",
+      "title": "Amaran tentang kes malaria teruk selepas pulang dari Afrika.",
       "published": "2026-12-03T13:38:44+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVQtbHpKWXczTjk1OTRfeXRIYW04djZQcVJLaTE4SXZERGZJTzlZWHNUOXdfOEpqSEtqY0hrNUw5T09sNC1URFBPLUtPVnJaSmFXY2J2UHpQcXNPUnd0UnhXbVBQZmg1UHFFQ3h1RnNibnRfVlRjeXh4OUF3cVgweWxjWDNUYnFkazdoRWpYeklvdDY2RGc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3RmN0VjMEVFNW5DVGltd3FyTWZlR0liQWhLNll4ajVuaXFzQmVWM1JDUjF2Z2lyVlktY0FpdkZSdmhvdm9VdTAtdlFtNmdEeDZhX0FlWHhHak1TV2ZlRmlSUzZWOWZWd1VCcHVOem5qTC1jOTFXZmUwakljMFpnV0lGck53a1h2QzZGT2pnbC1URC04RlZ4ODZOYnNYc0tZZUZB?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "78dc20051606",
-      "title": "Hampir 15,000 dos vaksin selesema percuma telah diagihkan kepada warga emas.",
+      "id": "ffe13962064f",
+      "title": "Tiga orang dijangkiti malaria selepas pulang dari Afrika, satu kes menjadi teruk.",
       "published": "2026-12-03T13:38:42+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa18teEVDSFRLcGtfMkt2di1DV3NrVjNWTFFmaEdtNnlPRngySnJEUEFSejV0SmtJYTlqS1ZyUTlWRGlSMGgySjc4N250QmlHdl96dnp0RmUwWXpTaEp4ZE56N002YmFIOUM5QjhyTjVQN0RfU1F0dnNiZWlveFh0SUxrY2VWaDkybEZvb2tR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHkzNlNKR0Y1d3QySnplWjdSYlRTZS1TRTh6cVdGUlpxY3g4N29zQ0ozU1JiMU9wTzNiRUxRaXl3aWxLNm1GN2dSWV9xZUxHTU93YTdOMnVKamlqaTVNNW0xY1piRDV5V1F1Z240LWpIUThSUHgtX3ROQjRBZEhOdnRLWEwzWmVpZ3drMk5mQVJjcnlDbGc?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "0f067e2f4516",
-      "title": "VNVC sedang memberikan hampir 15,000 vaksin selesema percuma kepada warga emas.",
-      "published": "2026-12-03T13:38:42+00:00",
+      "id": "baa81a6ff5bc",
+      "title": "Tiga orang yang pulang dari Afrika telah dijangkiti malaria; berwaspada kerana penyakit ini boleh membawa maut dengan cepat.",
+      "published": "2026-12-03T12:52:29+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUUza3J0eVFPYVVHaXRlQXlRVFJhVzVpUURwLWZ4WlNqV015dkFBa3hLNXVCRWFuZWpZb2dBZWdfMGZDcW91dktuYlNULTkwR1IzTDB2cUd4dGxlVVZKeWZzVUVaS0xlRTE5Wnc0aXpzRFRWbmtkai1sTDNpNWIxVUp2UVZIUEpHQTAtWmt4VGtnOXNzSlE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2FGdzE2bXBXMU5mQ3hrdURnaF9fc000NWZrQWRvWFdXblNKaTVvN25faUlGNGRPOG5neXFXakIxS2JSU2FqZ05UbjNuOXh6d0tqZ3lxeG80QWlYeUZtUzFhTEkwazlDMkZYY2NmemhLdUp0TERxbkFJZWd0VDFHZFVLMEtPQjc0QW9SYWRjdzJ6Z2RNX2Y2RlJDSjlCeDl1YzY4OWNEVm1SYjhZVWc?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "6c41d27776c4",
-      "title": "Bilangan kes selesema dan COVID-19 semakin meningkat di Amerika Syarikat.",
-      "published": "2026-12-03T07:44:00+00:00",
+      "id": "b9e27c85ef13",
+      "title": "Tiga orang yang pulang dari Tanzania dijangkiti malaria, dan satu kes telah berkembang menjadi bentuk malignan.",
+      "published": "2026-12-03T12:52:21+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OQjNuUl9jbWpLR3pHd3FOWjZMdjVXaWdURmxNZkJvTm11WDRnYnJPVkFxdm9JZ2ZkSG1WZV9YdGpOamRhdnpNSnk4UXRNYkE0SUtVXzlPSUNnaEhXRERTXzNOcTU3a0pZVWtXRjduVWlSUmpSQWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORUoxaURoZ1NSeGtqZHVtYUh6Q3VOd3hYRzN3WW83Z2Vjb1ByNkNkZ0xSVW9UalZOVDczejctMDk1aTYzcGtLNVlRVmdLd043MEY1VHlBaURoQTUyd0pzaGlWRE56SVRMd1FucGpIcXRWY0xTYWJZM3FLQlN1NGY3cVNnTHFEWHlvSmxXVzdic2ZfRkktb3l3T1BJaUpJN08y?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b8bee034c75",
+      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
+      "published": "2026-12-03T12:30:34+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "penyakit vaskular",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "84d701d7af1e",
+      "title": "Can Tho melancarkan fasa kedua kempen suplemen vitamin A dos tinggi pada tahun 2026.",
+      "published": "2026-12-03T02:25:09+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR1pTWkxVWC1EdFRlRHZ4a1FtRTdsVTFOXzFfRDNsalJLa09FY2xUQnZrMUVseHY5SEdUQnVYb3R1UW1XNDJLT25YMUxDN3d3NjFGRENfWXh4enlsc2MtblAyaDdvampCakNLTTNoVUU2LVBSYVdZMDNXbEZ5aVhFQjM3OHRHYnlpT1U5SXVZTDZ5TXpn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vitamin a",
+          "name": "Vitamin A",
+          "slug": "vitamin-a",
+          "url": "/drugs/vitamin-a/"
         }
       ]
     },
@@ -336,6 +397,199 @@
       ]
     },
     {
+      "id": "fcde9f76e9b0",
+      "title": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-11-29T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "masalah jantung",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47fd4b9a8f18",
+      "title": "Ha Tinh memperkukuh pemantauan risiko malaria.",
+      "published": "2026-11-29T05:29:54+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMUhBNjQwY1B2WWN3TW9LX0dUWG5JTUt2ZjZMRVZRS3E0NDhzMGs2ZEM2bnhPNzV5NkJFSzRvSEgwWGRrbHA3OXRteVI1MDkwdFV1dE1DZTJsZm9pYWZQQUpleGFBb1B2RlZqcmRNT0pFc3ozcmR3eDRER1lVeGpIQUQxcFI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb27b882eb80",
+      "title": "Apa yang bermula sebagai selesema biasa bertukar menjadi serangan jantung pada hari kelima, dengan jantung hampir berhenti mengepam darah.",
+      "published": "2026-12-04T05:46:20+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS3JSQlR1b2wzek5ONktybTZuTl9nQ1Ayay1mSnR4Xzgxbm5PVXp6NWpEaU5XZ1VuR2pVb01PSzFiODBlOHUwRks4MEJQY2U2bzNtMGpDc1R5YUpHOGI0Rm9PTUY5RmhoWmwwc09XRkV3REwzZEtZWl9NSTNIVWlfSUU0dmNNbUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f83dcc5e134d",
+      "title": "Vaksin selesema percuma untuk warga emas.",
+      "published": "2026-12-04T05:46:20+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KVUF5bHdxSTdvcllxSGZyTDlkd0tjQ3p6LVQ4YVJCZlhwckk2YVZkSUJEblRJVUYtTFZsblRKQjJ2UndBamxfSWZmb01nRlZMYzNTdDVTOXhNZWI1Tmd6aWcybjZnSGNfd1NxZU93R29mSTRlWEpBMFh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8406819a5cf8",
+      "title": "Selesema semakin mendapat momentum di Macedonia: 287 orang dijangkiti dalam masa seminggu, bilangan kes meningkat sebanyak 52,7 peratus - Sloboden Pechat - Слободен печат",
+      "published": "2026-12-03T14:21:33+00:00",
+      "sources": [
+        {
+          "name": "Слободен печат",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZjRrQnlIMmhwdUppNGJZMjNoNUEzS2REVzlMNDh4QVBtWXJ5aG9jQU9CUF8wbjJTSnJVV2VnNHEyMDV0UTRzMnlJd254aUtvaGlHQTVsTGwwUUs5bVBEV0hrMUIyX1FEX25CUXFDMElIWWQxVWxSZ1dsZzdodGpCNGdNWHVMdldqTjJTcHBhU2tLTGM5SGQ2WWpmbVVwOEZBY1NXVW1sMXlFT2s2SU1GTDlhTjJNNHRTUmJ6OU9ha2dkRzhTaW9pVkFva3o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f794227d128a",
+      "title": "Memperluas program vaksinasi selesema percuma untuk warga emas.",
+      "published": "2026-12-03T13:38:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVQtbHpKWXczTjk1OTRfeXRIYW04djZQcVJLaTE4SXZERGZJTzlZWHNUOXdfOEpqSEtqY0hrNUw5T09sNC1URFBPLUtPVnJaSmFXY2J2UHpQcXNPUnd0UnhXbVBQZmg1UHFFQ3h1RnNibnRfVlRjeXh4OUF3cVgweWxjWDNUYnFkazdoRWpYeklvdDY2RGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "78dc20051606",
+      "title": "Hampir 15,000 dos vaksin selesema percuma telah diagihkan kepada warga emas.",
+      "published": "2026-12-03T13:38:42+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa18teEVDSFRLcGtfMkt2di1DV3NrVjNWTFFmaEdtNnlPRngySnJEUEFSejV0SmtJYTlqS1ZyUTlWRGlSMGgySjc4N250QmlHdl96dnp0RmUwWXpTaEp4ZE56N002YmFIOUM5QjhyTjVQN0RfU1F0dnNiZWlveFh0SUxrY2VWaDkybEZvb2tR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0f067e2f4516",
+      "title": "VNVC sedang memberikan hampir 15,000 vaksin selesema percuma kepada warga emas.",
+      "published": "2026-12-03T13:38:42+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUUza3J0eVFPYVVHaXRlQXlRVFJhVzVpUURwLWZ4WlNqV015dkFBa3hLNXVCRWFuZWpZb2dBZWdfMGZDcW91dktuYlNULTkwR1IzTDB2cUd4dGxlVVZKeWZzVUVaS0xlRTE5Wnc0aXpzRFRWbmtkai1sTDNpNWIxVUp2UVZIUEpHQTAtWmt4VGtnOXNzSlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6c41d27776c4",
+      "title": "Bilangan kes selesema dan COVID-19 semakin meningkat di Amerika Syarikat.",
+      "published": "2026-12-03T07:44:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OQjNuUl9jbWpLR3pHd3FOWjZMdjVXaWdURmxNZkJvTm11WDRnYnJPVkFxdm9JZ2ZkSG1WZV9YdGpOamRhdnpNSnk4UXRNYkE0SUtVXzlPSUNnaEhXRERTXzNOcTU3a0pZVWtXRjduVWlSUmpSQWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
       "id": "b556de2cad95",
       "title": "Risiko serangan jantung akibat menghentikan rawatan diabetes.",
       "published": "2026-12-01T04:08:43+00:00",
@@ -404,36 +658,6 @@
       ]
     },
     {
-      "id": "0b8bee034c75",
-      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
-      "published": "2026-12-03T12:30:34+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vascular disease",
-          "keyword": "penyakit vaskular",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "dc7de27fc74b",
       "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
       "published": "2026-12-02T13:31:46+00:00",
@@ -478,41 +702,6 @@
               "slug": "alprostadil",
               "name": "Alprostadil",
               "url": "/drugs/alprostadil/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fcde9f76e9b0",
-      "title": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-11-29T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "masalah jantung",
-          "related_drugs": [
-            {
-              "slug": "doxofylline",
-              "name": "Doxofylline",
-              "url": "/drugs/doxofylline/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "lisinopril",
-              "name": "Lisinopril",
-              "url": "/drugs/lisinopril/"
             }
           ]
         }

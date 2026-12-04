@@ -3,12 +3,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Berita berkaitan Acarbose",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Berita berkaitan diabetes (diabetes mellitus)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/alprostadil/": [
@@ -93,6 +93,18 @@
       "url": "/news/cancer/",
       "title": "Berita berkaitan cancer",
       "count": 2
+    }
+  ],
+  "/drugs/clofazimine/": [
+    {
+      "url": "/news/clofazimine/",
+      "title": "Berita berkaitan Clofazimine",
+      "count": 6
+    },
+    {
+      "url": "/news/malaria/",
+      "title": "Berita berkaitan malaria",
+      "count": 6
     }
   ],
   "/drugs/clomipramine/": [
