@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/acarbose/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Berita berkaitan Acarbose"
+parent: Berita Kesihatan
 nav_exclude: true
+description: "Berita kesihatan berkaitan Acarbose. 9 indikasi diramal."
+permalink: /news/acarbose/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/acarbose/">
-<meta http-equiv="refresh" content="0; url=/drugs/acarbose/">
-<script>location="/drugs/acarbose/"</script>
-<a href="/drugs/acarbose/">/drugs/acarbose/</a>
-</html>
+
+# Berita berkaitan Acarbose
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Acarbose?">
+<strong>Acarbose</strong> kini mempunyai <strong>1 berita</strong> dan 9 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Acarbose dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L5</li>
+<li><strong>Indikasi diramal (9)</strong>:<ul>
+<li>Sindrom anggota kaku fokal (focal stiff limb syndrome)</li>
+<li>sindrom orang kaku klasik (classic stiff person syndrome)</li>
+<li>thiamine-responsive dysfunction syndrome</li>
+<li>opsismodysplasia</li>
+<li>drug-induced localized lipodystrophy</li>
+<li>centrifugal lipodystrophy</li>
+<li>pressure-induced localized lipoatrophy</li>
+<li>idiopathic localized lipodystrophy</li>
+<li>pancreatic agenesis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/acarbose/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (1)
+
+### [Risiko serangan jantung akibat menghentikan rawatan diabetes.](https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmlzREN5ZVFHbW90M0F1cGNLTXkxR19reHNzQTJ5dHZ0N1JIc0dRQnBxMFkyZXRzZmtVd2FqdHRxMDJLVENPY19vc000SnRoNTRiWVp5VGdKVHh0aS1zMmRJZUVlMFFoZmh0ZWtHanJzV0YzbVZzRmFLNjFIa1d3NA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Kaitan: “diabetes” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmlzREN5ZVFHbW90M0F1cGNLTXkxR19reHNzQTJ5dHZ0N1JIc0dRQnBxMFkyZXRzZmtVd2FqdHRxMDJLVENPY19vc000SnRoNTRiWVp5VGdKVHh0aS1zMmRJZUVlMFFoZmh0ZWtHanJzV0YzbVZzRmFLNjFIa1d3NA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

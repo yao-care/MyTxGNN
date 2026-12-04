@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T01:24:38.427797",
+  "fetched": "2026-12-04T13:44:07.958089",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -9,6 +9,54 @@
   ],
   "total_items": 11,
   "items": [
+    {
+      "title": "Breaking News: People With Health Insurance Are Using It — Dr Vekneswaraj Arumugam",
+      "url": "https://codeblue.galencentre.org/2026/12/breaking-news-people-with-health-insurance-are-using-it-dr-vekneswaraj-arumugam/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-04T09:20:05",
+      "summary": "One wonders what constitutes responsible health care usage. Health care isn't a supermarket. Patients don't ordinarily walk into a hospital and order MRI, CT scan, 3 days of admission, and an assortment of blood investigations for their personal enjoyment. The post Breaking News: People With Health Insurance Are Using It — Dr Vekneswaraj Arumugam appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "hospital",
+        "patient",
+        "hospital"
+      ]
+    },
+    {
+      "title": "‘Can You Motivate My Father?’ — Logavenosh Ragawan",
+      "url": "https://codeblue.galencentre.org/2026/12/can-you-motivate-my-father-logavenosh-ragawan/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-04T06:00:00",
+      "summary": "What a hospital psychology officer listens for when a family asks for encouragement. The post ‘Can You Motivate My Father?’ — Logavenosh Ragawan appeared first on CodeBlue .",
+      "keywords_matched": [
+        "hospital",
+        "hospital"
+      ]
+    },
+    {
+      "title": "BNM Governor Blames Insured Patients, Private Hospitals For Medical Inflation",
+      "url": "https://codeblue.galencentre.org/2026/12/bnm-governor-blames-insured-patients-private-hospitals-for-medical-inflation/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-04T03:30:00",
+      "summary": "BNM governor Rasheed blames medical inflation on insured patients and private hospitals seeking to \"maximise\" policy benefits and treatment/tests. BNM's Jessica Chew defends MediAsas' RM100k limit, says highest ever claim seen was ~RM3m, an \"extreme case\". The post BNM Governor Blames Insured Patients, Private Hospitals For Medical Inflation appeared first on CodeBlue .",
+      "keywords_matched": [
+        "medical",
+        "treatment",
+        "hospital",
+        "patient",
+        "hospital"
+      ]
+    },
+    {
+      "title": "Bank Negara Moots Minimum Copayments For All Existing Individual Medical Insurance Products",
+      "url": "https://codeblue.galencentre.org/2026/12/bank-negara-moots-minimum-copayments-for-all-existing-individual-medical-insurance-products/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-04T02:00:00",
+      "summary": "BNM suggests minimum copayment features for all existing individual medical insurance/takaful products (including riders) from July 1, 2027: 5% coinsurance or cotakaful and/or RM500 deductible, besides setting RM500k-RM3m policy/takaful annual limit. The post Bank Negara Moots Minimum Copayments For All Existing Individual Medical Insurance Products appeared first on CodeBlue .",
+      "keywords_matched": [
+        "medical"
+      ]
+    },
     {
       "title": "Carers Are Professionals, And It’s Time We Treated Them As Such — Greg King",
       "url": "https://codeblue.galencentre.org/2026/12/carers-are-professionals-and-its-time-we-treated-them-as-such-greg-king/",
@@ -73,51 +121,14 @@
       ]
     },
     {
-      "title": "BNM Proposes ‘Sustainability Charge’ On ITOs To Keep MediAsas Sustainable",
-      "url": "https://codeblue.galencentre.org/2026/12/bnm-proposes-sustainability-charge-on-itos-to-keep-mediasas-sustainable/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-02T02:00:00",
-      "summary": "BNM moots a yearly “sustainability charge” on ITOs offering MediAsas to keep it sustainable, whichever higher: RM100k or 2% of total gross premium charges attributable to individual medical insurance policies (excluding MediAsas) incepted from Jan 1, 2027. The post BNM Proposes ‘Sustainability Charge’ On ITOs To Keep MediAsas Sustainable appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medical"
-      ]
-    },
-    {
-      "title": "Advancing Sarcoma Care In Malaysia: The Imperative Of Multidisciplinary Team Management — Assoc Prof Dr Aminudin Rahman Mohd Mydin",
-      "url": "https://codeblue.galencentre.org/2026/12/advancing-sarcoma-care-in-malaysia-the-imperative-of-multidisciplinary-team-management-assoc-prof-dr-aminudin-rahman-mohd-mydin/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-01T07:30:00",
-      "summary": "Transforming sarcoma survival in Malaysia requires bridging the gap between early community recognition and high-level tertiary care. The post Advancing Sarcoma Care In Malaysia: The Imperative Of Multidisciplinary Team Management — Assoc Prof Dr Aminudin Rahman Mohd Mydin appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "Preventing Falls Begins Before The First Fall — Assoc Prof Dr Mohd Shahezwan Abd Wahab",
-      "url": "https://codeblue.galencentre.org/2026/12/preventing-falls-begins-before-the-first-fall-assoc-prof-dr-mohd-shahezwan-abd-wahab/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-01T06:00:00",
-      "summary": "Preventing falls is not merely about avoiding injuries. It is about preserving independence, dignity and quality of life. The post Preventing Falls Begins Before The First Fall — Assoc Prof Dr Mohd Shahezwan Abd Wahab appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "MOH Worsened Target Nursing, Hospital Bed Ratios For 2027: Senator",
-      "url": "https://codeblue.galencentre.org/2026/12/moh-worsened-target-nursing-hospital-bed-ratios-for-2027-senator/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-01T05:47:36",
-      "summary": "Senator Lingesh says MOH projects worse nurse to population and hospital bed to population ratios next year. For nurses: from 1:237 in 2026 to 1:265 in 2027. For beds: from 1:473 in 2025 to 1:480 in 2027. Target doctor to population ratio static at 1:400. The post MOH Worsened Target Nursing, Hospital Bed Ratios For 2027: Senator appeared first on CodeBlue .",
-      "keywords_matched": [
-        "hospital",
-        "doctor",
-        "hospital"
-      ]
-    },
-    {
-      "title": "Bukit Aman: Hunt continues for suspected mastermind of RM156m RMAF-linked drug syndicate as arrests hit 24",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/04/bukit-aman-hunt-continues-for-suspected-mastermind-of-rm156m-rmaf-linked-drug-syndicate-as-arrests-hit-24/245828",
+      "title": "Jobless duo claim trial to burgling Sentul doctor’s home over RM10,000 haul",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/04/jobless-duo-claim-trial-to-burgling-sentul-doctors-home-over-rm10000-haul/245948",
       "source": "Malay Mail",
-      "published": "2026-12-04T00:53:00",
-      "summary": "KUALA LUMPUR, Dec 4 — Malaysian police are still hunting the suspected mastermind of a drug smuggling syndicate believed...",
+      "published": "2026-12-04T08:19:00",
+      "summary": "KUALA LUMPUR, Dec 4 — Two unemployed men pleaded not guilty in the Sessions Court here today to charges of housebreaking...",
       "keywords_matched": [
-        "drug"
+        "doctor",
+        "trial"
       ]
     }
   ]

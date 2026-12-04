@@ -1,16 +1,96 @@
 ---
-layout: id_redirect
-permalink: /news/pretomanid/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Berita berkaitan Pretomanid"
+parent: Berita Kesihatan
 nav_exclude: true
+description: "Berita kesihatan berkaitan Pretomanid. 5 indikasi diramal."
+permalink: /news/pretomanid/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/pretomanid/">
-<meta http-equiv="refresh" content="0; url=/drugs/pretomanid/">
-<script>location="/drugs/pretomanid/"</script>
-<a href="/drugs/pretomanid/">/drugs/pretomanid/</a>
-</html>
+
+# Berita berkaitan Pretomanid
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Pretomanid?">
+<strong>Pretomanid</strong> kini mempunyai <strong>1 berita</strong> dan 5 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Pretomanid dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L5</li>
+<li><strong>Indikasi diramal (5)</strong>:<ul>
+<li>kandidiasis (candidiasis)</li>
+<li>Kusta (leprosy)</li>
+<li>Penyakit arteri koronari (coronary artery disease)</li>
+<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 iskemia miokardium</span></li>
+<li>anomalous left coronary artery from the pulmonary artery</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/pretomanid/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (1)
+
+### [Dua serangan jantung akibat fibrilasi ventrikel, risiko iskemia miokardium yang meluas tertangguh.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRNbjdaQWc2cloxVVZZOUZwVjBwd20tdUlXbFdHb3ZCWGtsWkJtajBIdU5Oc2k3ZnJ6SldJcmNSM09oSk9EQlhxU181TDRpbEFvRG5qbkNNZDhYNjQyOFZvR1pDTVlvR0VVRHdXQmlSdkUwcEZQQ0hIRm5CUkhoblFjai1mZVd4TjFiczhrRGdVcFZkZHgxOGg0VzN2UzlLdkE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">iskemia miokardium</span>
+
+<span class="news-basis">Kaitan: “iskemia miokardium” → indikasi ramalan “myocardial ischemia” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRNbjdaQWc2cloxVVZZOUZwVjBwd20tdUlXbFdHb3ZCWGtsWkJtajBIdU5Oc2k3ZnJ6SldJcmNSM09oSk9EQlhxU181TDRpbEFvRG5qbkNNZDhYNjQyOFZvR1pDTVlvR0VVRHdXQmlSdkUwcEZQQ0hIRm5CUkhoblFjai1mZVd4TjFiczhrRGdVcFZkZHgxOGg0VzN2UzlLdkE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

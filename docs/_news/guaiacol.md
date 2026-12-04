@@ -1,16 +1,162 @@
 ---
-layout: id_redirect
-permalink: /news/guaiacol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Berita berkaitan Guaiacol"
+parent: Berita Kesihatan
 nav_exclude: true
+description: "Berita kesihatan berkaitan Guaiacol. 1 indikasi diramal."
+permalink: /news/guaiacol/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/guaiacol/">
-<meta http-equiv="refresh" content="0; url=/drugs/guaiacol/">
-<script>location="/drugs/guaiacol/"</script>
-<a href="/drugs/guaiacol/">/drugs/guaiacol/</a>
-</html>
+
+# Berita berkaitan Guaiacol
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Guaiacol?">
+<strong>Guaiacol</strong> kini mempunyai <strong>8 berita</strong> dan 1 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Guaiacol dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L5</li>
+<li><strong>Indikasi diramal (1)</strong>:<ul>
+<li>penyakit rongga hidung (nasal cavity disease)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/guaiacol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (8)
+
+### [Apa yang bermula sebagai selesema biasa bertukar menjadi serangan jantung pada hari kelima, dengan jantung hampir berhenti mengepam darah.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQS3JSQlR1b2wzek5ONktybTZuTl9nQ1Ayay1mSnR4Xzgxbm5PVXp6NWpEaU5XZ1VuR2pVb01PSzFiODBlOHUwRks4MEJQY2U2bzNtMGpDc1R5YUpHOGI0Rm9PTUY5RmhoWmwwc09XRkV3REwzZEtZWl9NSTNIVWlfSUU0dmNNbUE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQS3JSQlR1b2wzek5ONktybTZuTl9nQ1Ayay1mSnR4Xzgxbm5PVXp6NWpEaU5XZ1VuR2pVb01PSzFiODBlOHUwRks4MEJQY2U2bzNtMGpDc1R5YUpHOGI0Rm9PTUY5RmhoWmwwc09XRkV3REwzZEtZWl9NSTNIVWlfSUU0dmNNbUE?oc=5)
+
+---
+
+### [Vaksin selesema percuma untuk warga emas.](https://news.google.com/rss/articles/CBMiekFVX3lxTE5KVUF5bHdxSTdvcllxSGZyTDlkd0tjQ3p6LVQ4YVJCZlhwckk2YVZkSUJEblRJVUYtTFZsblRKQjJ2UndBamxfSWZmb01nRlZMYzNTdDVTOXhNZWI1Tmd6aWcybjZnSGNfd1NxZU93R29mSTRlWEpBMFh3?oc=5)
+
+2026-12-04 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE5KVUF5bHdxSTdvcllxSGZyTDlkd0tjQ3p6LVQ4YVJCZlhwckk2YVZkSUJEblRJVUYtTFZsblRKQjJ2UndBamxfSWZmb01nRlZMYzNTdDVTOXhNZWI1Tmd6aWcybjZnSGNfd1NxZU93R29mSTRlWEpBMFh3?oc=5)
+
+---
+
+### [Selesema semakin mendapat momentum di Macedonia: 287 orang dijangkiti dalam masa seminggu, bilangan kes meningkat sebanyak 52,7 peratus - Sloboden Pechat - Слободен печат](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZjRrQnlIMmhwdUppNGJZMjNoNUEzS2REVzlMNDh4QVBtWXJ5aG9jQU9CUF8wbjJTSnJVV2VnNHEyMDV0UTRzMnlJd254aUtvaGlHQTVsTGwwUUs5bVBEV0hrMUIyX1FEX25CUXFDMElIWWQxVWxSZ1dsZzdodGpCNGdNWHVMdldqTjJTcHBhU2tLTGM5SGQ2WWpmbVVwOEZBY1NXVW1sMXlFT2s2SU1GTDlhTjJNNHRTUmJ6OU9ha2dkRzhTaW9pVkFva3o?oc=5)
+
+2026-12-03 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Слободен печат](https://news.google.com/rss/articles/CBMizAFBVV95cUxQZjRrQnlIMmhwdUppNGJZMjNoNUEzS2REVzlMNDh4QVBtWXJ5aG9jQU9CUF8wbjJTSnJVV2VnNHEyMDV0UTRzMnlJd254aUtvaGlHQTVsTGwwUUs5bVBEV0hrMUIyX1FEX25CUXFDMElIWWQxVWxSZ1dsZzdodGpCNGdNWHVMdldqTjJTcHBhU2tLTGM5SGQ2WWpmbVVwOEZBY1NXVW1sMXlFT2s2SU1GTDlhTjJNNHRTUmJ6OU9ha2dkRzhTaW9pVkFva3o?oc=5)
+
+---
+
+### [Memperluas program vaksinasi selesema percuma untuk warga emas.](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVQtbHpKWXczTjk1OTRfeXRIYW04djZQcVJLaTE4SXZERGZJTzlZWHNUOXdfOEpqSEtqY0hrNUw5T09sNC1URFBPLUtPVnJaSmFXY2J2UHpQcXNPUnd0UnhXbVBQZmg1UHFFQ3h1RnNibnRfVlRjeXh4OUF3cVgweWxjWDNUYnFkazdoRWpYeklvdDY2RGc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVQtbHpKWXczTjk1OTRfeXRIYW04djZQcVJLaTE4SXZERGZJTzlZWHNUOXdfOEpqSEtqY0hrNUw5T09sNC1URFBPLUtPVnJaSmFXY2J2UHpQcXNPUnd0UnhXbVBQZmg1UHFFQ3h1RnNibnRfVlRjeXh4OUF3cVgweWxjWDNUYnFkazdoRWpYeklvdDY2RGc?oc=5)
+
+---
+
+### [Hampir 15,000 dos vaksin selesema percuma telah diagihkan kepada warga emas.](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa18teEVDSFRLcGtfMkt2di1DV3NrVjNWTFFmaEdtNnlPRngySnJEUEFSejV0SmtJYTlqS1ZyUTlWRGlSMGgySjc4N250QmlHdl96dnp0RmUwWXpTaEp4ZE56N002YmFIOUM5QjhyTjVQN0RfU1F0dnNiZWlveFh0SUxrY2VWaDkybEZvb2tR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa18teEVDSFRLcGtfMkt2di1DV3NrVjNWTFFmaEdtNnlPRngySnJEUEFSejV0SmtJYTlqS1ZyUTlWRGlSMGgySjc4N250QmlHdl96dnp0RmUwWXpTaEp4ZE56N002YmFIOUM5QjhyTjVQN0RfU1F0dnNiZWlveFh0SUxrY2VWaDkybEZvb2tR?oc=5)
+
+---
+
+### [VNVC sedang memberikan hampir 15,000 vaksin selesema percuma kepada warga emas.](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUUza3J0eVFPYVVHaXRlQXlRVFJhVzVpUURwLWZ4WlNqV015dkFBa3hLNXVCRWFuZWpZb2dBZWdfMGZDcW91dktuYlNULTkwR1IzTDB2cUd4dGxlVVZKeWZzVUVaS0xlRTE5Wnc0aXpzRFRWbmtkai1sTDNpNWIxVUp2UVZIUEpHQTAtWmt4VGtnOXNzSlE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUUza3J0eVFPYVVHaXRlQXlRVFJhVzVpUURwLWZ4WlNqV015dkFBa3hLNXVCRWFuZWpZb2dBZWdfMGZDcW91dktuYlNULTkwR1IzTDB2cUd4dGxlVVZKeWZzVUVaS0xlRTE5Wnc0aXpzRFRWbmtkai1sTDNpNWIxVUp2UVZIUEpHQTAtWmt4VGtnOXNzSlE?oc=5)
+
+---
+
+### [Bilangan kes selesema dan COVID-19 semakin meningkat di Amerika Syarikat.](https://news.google.com/rss/articles/CBMidkFVX3lxTE9OQjNuUl9jbWpLR3pHd3FOWjZMdjVXaWdURmxNZkJvTm11WDRnYnJPVkFxdm9JZ2ZkSG1WZV9YdGpOamRhdnpNSnk4UXRNYkE0SUtVXzlPSUNnaEhXRERTXzNOcTU3a0pZVWtXRjduVWlSUmpSQWc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE9OQjNuUl9jbWpLR3pHd3FOWjZMdjVXaWdURmxNZkJvTm11WDRnYnJPVkFxdm9JZ2ZkSG1WZV9YdGpOamRhdnpNSnk4UXRNYkE0SUtVXzlPSUNnaEhXRERTXzNOcTU3a0pZVWtXRjduVWlSUmpSQWc?oc=5)
+
+---
+
+### [Wabak selesema telah berlaku di Jepun, menjejaskan lebih 1,700 sekolah.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHdvSWVEZ1JYVHRsNXl2eUI4VllIYmUzMjdNcDZYbHBqNFRqSGVpQU9fR3NJeUlGZmxJM3BFd2NSNkFaSzVjV0ZuLS11QndOX0dkdFFlSEU5VWlKMTVNZTFUSlJVQmR5OUw3TDhJZEtZN0lad2xzSlZ3aG1sS3B6RVM0cnAzY0ZrUl8tMEtkVEQySHZHOWc?oc=5)
+
+2026-11-28 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHdvSWVEZ1JYVHRsNXl2eUI4VllIYmUzMjdNcDZYbHBqNFRqSGVpQU9fR3NJeUlGZmxJM3BFd2NSNkFaSzVjV0ZuLS11QndOX0dkdFFlSEU5VWlKMTVNZTFUSlJVQmR5OUw3TDhJZEtZN0lad2xzSlZ3aG1sS3B6RVM0cnAzY0ZrUl8tMEtkVEQySHZHOWc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

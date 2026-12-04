@@ -1,34 +1,137 @@
 {
-  "generated": "2026-12-04T01:25:29.588247+00:00",
-  "count": 9,
+  "generated": "2026-12-04T13:45:11.745518+00:00",
+  "count": 19,
   "news": [
     {
-      "id": "0b8bee034c75",
-      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
-      "published": "2026-12-03T12:30:34+00:00",
+      "id": "bb27b882eb80",
+      "title": "Apa yang bermula sebagai selesema biasa bertukar menjadi serangan jantung pada hari kelima, dengan jantung hampir berhenti mengepam darah.",
+      "published": "2026-12-04T05:46:20+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS3JSQlR1b2wzek5ONktybTZuTl9nQ1Ayay1mSnR4Xzgxbm5PVXp6NWpEaU5XZ1VuR2pVb01PSzFiODBlOHUwRks4MEJQY2U2bzNtMGpDc1R5YUpHOGI0Rm9PTUY5RmhoWmwwc09XRkV3REwzZEtZWl9NSTNIVWlfSUU0dmNNbUE?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "vascular disease",
-          "keyword": "penyakit vaskular",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f83dcc5e134d",
+      "title": "Vaksin selesema percuma untuk warga emas.",
+      "published": "2026-12-04T05:46:20+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KVUF5bHdxSTdvcllxSGZyTDlkd0tjQ3p6LVQ4YVJCZlhwckk2YVZkSUJEblRJVUYtTFZsblRKQjJ2UndBamxfSWZmb01nRlZMYzNTdDVTOXhNZWI1Tmd6aWcybjZnSGNfd1NxZU93R29mSTRlWEpBMFh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8406819a5cf8",
+      "title": "Selesema semakin mendapat momentum di Macedonia: 287 orang dijangkiti dalam masa seminggu, bilangan kes meningkat sebanyak 52,7 peratus - Sloboden Pechat - Слободен печат",
+      "published": "2026-12-03T14:21:33+00:00",
+      "sources": [
+        {
+          "name": "Слободен печат",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZjRrQnlIMmhwdUppNGJZMjNoNUEzS2REVzlMNDh4QVBtWXJ5aG9jQU9CUF8wbjJTSnJVV2VnNHEyMDV0UTRzMnlJd254aUtvaGlHQTVsTGwwUUs5bVBEV0hrMUIyX1FEX25CUXFDMElIWWQxVWxSZ1dsZzdodGpCNGdNWHVMdldqTjJTcHBhU2tLTGM5SGQ2WWpmbVVwOEZBY1NXVW1sMXlFT2s2SU1GTDlhTjJNNHRTUmJ6OU9ha2dkRzhTaW9pVkFva3o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f794227d128a",
+      "title": "Memperluas program vaksinasi selesema percuma untuk warga emas.",
+      "published": "2026-12-03T13:38:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVQtbHpKWXczTjk1OTRfeXRIYW04djZQcVJLaTE4SXZERGZJTzlZWHNUOXdfOEpqSEtqY0hrNUw5T09sNC1URFBPLUtPVnJaSmFXY2J2UHpQcXNPUnd0UnhXbVBQZmg1UHFFQ3h1RnNibnRfVlRjeXh4OUF3cVgweWxjWDNUYnFkazdoRWpYeklvdDY2RGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "78dc20051606",
+      "title": "Hampir 15,000 dos vaksin selesema percuma telah diagihkan kepada warga emas.",
+      "published": "2026-12-03T13:38:42+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa18teEVDSFRLcGtfMkt2di1DV3NrVjNWTFFmaEdtNnlPRngySnJEUEFSejV0SmtJYTlqS1ZyUTlWRGlSMGgySjc4N250QmlHdl96dnp0RmUwWXpTaEp4ZE56N002YmFIOUM5QjhyTjVQN0RfU1F0dnNiZWlveFh0SUxrY2VWaDkybEZvb2tR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0f067e2f4516",
+      "title": "VNVC sedang memberikan hampir 15,000 vaksin selesema percuma kepada warga emas.",
+      "published": "2026-12-03T13:38:42+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUUza3J0eVFPYVVHaXRlQXlRVFJhVzVpUURwLWZ4WlNqV015dkFBa3hLNXVCRWFuZWpZb2dBZWdfMGZDcW91dktuYlNULTkwR1IzTDB2cUd4dGxlVVZKeWZzVUVaS0xlRTE5Wnc0aXpzRFRWbmtkai1sTDNpNWIxVUp2UVZIUEpHQTAtWmt4VGtnOXNzSlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6c41d27776c4",
+      "title": "Bilangan kes selesema dan COVID-19 semakin meningkat di Amerika Syarikat.",
+      "published": "2026-12-03T07:44:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OQjNuUl9jbWpLR3pHd3FOWjZMdjVXaWdURmxNZkJvTm11WDRnYnJPVkFxdm9JZ2ZkSG1WZV9YdGpOamRhdnpNSnk4UXRNYkE0SUtVXzlPSUNnaEhXRERTXzNOcTU3a0pZVWtXRjduVWlSUmpSQWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
         }
       ]
     },
@@ -133,31 +236,6 @@
       ]
     },
     {
-      "id": "dc7de27fc74b",
-      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
-      "published": "2026-12-02T13:31:46+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "Kebimbangan",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "80bb73793761",
       "title": "Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services",
       "published": "2026-12-02T03:30:00+00:00",
@@ -252,6 +330,129 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b556de2cad95",
+      "title": "Risiko serangan jantung akibat menghentikan rawatan diabetes.",
+      "published": "2026-12-01T04:08:43+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmlzREN5ZVFHbW90M0F1cGNLTXkxR19reHNzQTJ5dHZ0N1JIc0dRQnBxMFkyZXRzZmtVd2FqdHRxMDJLVENPY19vc000SnRoNTRiWVp5VGdKVHh0aS1zMmRJZUVlMFFoZmh0ZWtHanJzV0YzbVZzRmFLNjFIa1d3NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7938cc7e66e6",
+      "title": "Dua serangan jantung akibat fibrilasi ventrikel, risiko iskemia miokardium yang meluas tertangguh.",
+      "published": "2026-11-30T12:22:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRNbjdaQWc2cloxVVZZOUZwVjBwd20tdUlXbFdHb3ZCWGtsWkJtajBIdU5Oc2k3ZnJ6SldJcmNSM09oSk9EQlhxU181TDRpbEFvRG5qbkNNZDhYNjQyOFZvR1pDTVlvR0VVRHdXQmlSdkUwcEZQQ0hIRm5CUkhoblFjai1mZVd4TjFiczhrRGdVcFZkZHgxOGg0VzN2UzlLdkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial ischemia",
+          "keyword": "iskemia miokardium",
+          "related_drugs": [
+            {
+              "slug": "ebastine",
+              "name": "Ebastine",
+              "url": "/drugs/ebastine/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "709aca85da33",
+      "title": "Wabak selesema telah berlaku di Jepun, menjejaskan lebih 1,700 sekolah.",
+      "published": "2026-11-28T11:21:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHdvSWVEZ1JYVHRsNXl2eUI4VllIYmUzMjdNcDZYbHBqNFRqSGVpQU9fR3NJeUlGZmxJM3BFd2NSNkFaSzVjV0ZuLS11QndOX0dkdFFlSEU5VWlKMTVNZTFUSlJVQmR5OUw3TDhJZEtZN0lad2xzSlZ3aG1sS3B6RVM0cnAzY0ZrUl8tMEtkVEQySHZHOWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0b8bee034c75",
+      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
+      "published": "2026-12-03T12:30:34+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "penyakit vaskular",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc7de27fc74b",
+      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
+      "published": "2026-12-02T13:31:46+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "Kebimbangan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
             }
           ]
         }

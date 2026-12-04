@@ -1,4 +1,16 @@
 {
+  "/drugs/acarbose/": [
+    {
+      "url": "/news/acarbose/",
+      "title": "Berita berkaitan Acarbose",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Berita berkaitan diabetes (diabetes mellitus)",
+      "count": 1
+    }
+  ],
   "/drugs/alprostadil/": [
     {
       "url": "/news/alprostadil/",
@@ -179,6 +191,18 @@
       "count": 2
     }
   ],
+  "/drugs/ebastine/": [
+    {
+      "url": "/news/ebastine/",
+      "title": "Berita berkaitan Ebastine",
+      "count": 1
+    },
+    {
+      "url": "/news/myocardial-ischemia/",
+      "title": "Berita berkaitan iskemia miokardium (myocardial ischemia)",
+      "count": 1
+    }
+  ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
@@ -213,6 +237,18 @@
       "url": "/news/cancer/",
       "title": "Berita berkaitan cancer",
       "count": 2
+    }
+  ],
+  "/drugs/guaiacol/": [
+    {
+      "url": "/news/guaiacol/",
+      "title": "Berita berkaitan Guaiacol",
+      "count": 8
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "Berita berkaitan selesema (common cold)",
+      "count": 8
     }
   ],
   "/drugs/imiquimod/": [
@@ -323,6 +359,18 @@
       "count": 1
     }
   ],
+  "/drugs/pretomanid/": [
+    {
+      "url": "/news/pretomanid/",
+      "title": "Berita berkaitan Pretomanid",
+      "count": 1
+    },
+    {
+      "url": "/news/myocardial-ischemia/",
+      "title": "Berita berkaitan iskemia miokardium (myocardial ischemia)",
+      "count": 1
+    }
+  ],
   "/drugs/ropinirole/": [
     {
       "url": "/news/ropinirole/",
@@ -333,6 +381,13 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
       "count": 2
+    }
+  ],
+  "/drugs/salbutamol/": [
+    {
+      "url": "/news/common-cold/",
+      "title": "Berita berkaitan selesema (common cold)",
+      "count": 8
     }
   ],
   "/drugs/sunitinib/": [
