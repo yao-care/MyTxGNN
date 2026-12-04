@@ -1,52 +1,32 @@
 {
-  "generated": "2026-12-03T17:49:56.244272+00:00",
-  "count": 5,
+  "generated": "2026-12-04T01:25:29.588247+00:00",
+  "count": 9,
   "news": [
     {
-      "id": "fde7ffad3e3a",
-      "title": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar",
-      "published": "2026-12-03T05:17:05+00:00",
+      "id": "0b8bee034c75",
+      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
+      "published": "2026-12-03T12:30:34+00:00",
       "sources": [
         {
-          "name": "Bernama",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
+          "name": "vascular disease",
+          "keyword": "penyakit vaskular",
           "related_drugs": [
             {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
             },
             {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
             }
           ]
         }
@@ -153,25 +133,25 @@
       ]
     },
     {
-      "id": "157939276747",
-      "title": "Fires destroy orang utan habitat in West Kalimantan - Borneo Bulletin",
-      "published": "2026-12-02T04:45:52+00:00",
+      "id": "dc7de27fc74b",
+      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
+      "published": "2026-12-02T13:31:46+00:00",
       "sources": [
         {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamxNYTZFVzJiVDl0aTVGY1hENlFaelhzNWluRHNxQ1hwTDFOU3pJcFNYNDF5Smt3d2dIejE1ZGdGOGVSM0RLVUt0NlA0czZHdzg5WE1lRkZDOGkxaDhqU2NXUHdpN0Rtc0F0aGNZaWY4bWZGbzhGeUNKTlFXV3YzZmg3THZ6bXBDYUE?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
+          "name": "anxiety",
+          "keyword": "Kebimbangan",
           "related_drugs": [
             {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
             }
           ]
         }
@@ -272,6 +252,141 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "223a96356977",
+      "title": "Nur Azizah perlukan RM80,000 untuk pembedahan jantung berlubang | Sinar Harian - Sinar Harian",
+      "published": "2026-12-01T01:59:00+00:00",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRjdwV2VEdE9RTWM1VTM2RnEwQ0xKSE4xcUg0MktPZ3RoOGlEWUVnM1EwNXBCSFNWaGpodzh0dnZucnI1bmxkUUVkdWhVZXlGRDdJNzFWYVNtdUZTZUg4X0d4MWc0ZGctaTItSWI1WVZpdU1UM211VGFZWWpSb1FrVlFxWjVBeGhaWlF5ejVlQnZDaFc3c0lOU0JQVUlCRmxZTTRfbFdGdWVhNUFtVThpRThPY0RGNUdoN29nZNIBXEFVX3lxTE1adUQwdlh4R3dkdVJHSDV2Y1ZRTlRTUXFsTFlKMVY5SHdzV0h5WTd1TlFVS0gtZWlCVHhMakRoTS1IeWNDZHV5U25MOFM3Z29LaTFWaWpRaGtmc1Jk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart septal defect",
+          "keyword": "jantung berlubang",
+          "related_drugs": [
+            {
+              "slug": "alprostadil",
+              "name": "Alprostadil",
+              "url": "/drugs/alprostadil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fcde9f76e9b0",
+      "title": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-11-29T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "masalah jantung",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fde7ffad3e3a",
+      "title": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar",
+      "published": "2026-12-03T05:17:05+00:00",
+      "sources": [
+        {
+          "name": "Bernama",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "157939276747",
+      "title": "Fires destroy orang utan habitat in West Kalimantan - Borneo Bulletin",
+      "published": "2026-12-02T04:45:52+00:00",
+      "sources": [
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamxNYTZFVzJiVDl0aTVGY1hENlFaelhzNWluRHNxQ1hwTDFOU3pJcFNYNDF5Smt3d2dIejE1ZGdGOGVSM0RLVUt0NlA0czZHdzg5WE1lRkZDOGkxaDhqU2NXUHdpN0Rtc0F0aGNZaWY4bWZGbzhGeUNKTlFXV3YzZmg3THZ6bXBDYUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
             }
           ]
         }

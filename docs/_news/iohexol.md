@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/iohexol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Berita berkaitan Iohexol"
+parent: Berita Kesihatan
 nav_exclude: true
+description: "Berita kesihatan berkaitan Iohexol. 2 indikasi diramal."
+permalink: /news/iohexol/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/iohexol/">
-<meta http-equiv="refresh" content="0; url=/drugs/iohexol/">
-<script>location="/drugs/iohexol/"</script>
-<a href="/drugs/iohexol/">/drugs/iohexol/</a>
-</html>
+
+# Berita berkaitan Iohexol
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Iohexol?">
+<strong>Iohexol</strong> kini mempunyai <strong>1 berita</strong> dan 2 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Iohexol dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L5</li>
+<li><strong>Indikasi diramal (2)</strong>:<ul>
+<li>Insomnia (insomnia (disease))</li>
+<li>Kebimbangan (anxiety)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/iohexol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (1)
+
+### [Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5)
+
+2026-12-02 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

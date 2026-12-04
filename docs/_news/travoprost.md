@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/travoprost/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Berita berkaitan Travoprost"
+parent: Berita Kesihatan
 nav_exclude: true
+description: "Berita kesihatan berkaitan Travoprost. 10 indikasi diramal."
+permalink: /news/travoprost/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/travoprost/">
-<meta http-equiv="refresh" content="0; url=/drugs/travoprost/">
-<script>location="/drugs/travoprost/"</script>
-<a href="/drugs/travoprost/">/drugs/travoprost/</a>
-</html>
+
+# Berita berkaitan Travoprost
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Travoprost?">
+<strong>Travoprost</strong> kini mempunyai <strong>1 berita</strong> dan 10 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Travoprost dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L5</li>
+<li><strong>Indikasi diramal (10)</strong>:<ul>
+<li>visceral calciphylaxis</li>
+<li>arterial thoracic outlet syndrome</li>
+<li>venous thoracic outlet syndrome</li>
+<li>neurogenic thoracic outlet syndrome</li>
+<li class="indication-matched">vascular disease<span class="indication-tag">📰 penyakit vaskular</span></li>
+<li>angiodysplasia of stomach</li>
+<li>blue toe syndrome</li>
+<li>idiopathic spontaneous coronary artery dissection</li>
+<li>lymphangiectasis</li>
+<li>hemangioendothelioma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/travoprost/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (1)
+
+### [Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5)
+
+2026-12-03 <span class="news-indication-tag">penyakit vaskular</span>
+
+<span class="news-basis">Kaitan: “penyakit vaskular” → indikasi ramalan “vascular disease” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

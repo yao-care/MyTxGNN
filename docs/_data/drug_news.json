@@ -1,4 +1,28 @@
 {
+  "/drugs/alprostadil/": [
+    {
+      "url": "/news/alprostadil/",
+      "title": "Berita berkaitan Alprostadil",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-septal-defect/",
+      "title": "Berita berkaitan jantung berlubang (heart septal defect)",
+      "count": 1
+    }
+  ],
+  "/drugs/atosiban/": [
+    {
+      "url": "/news/atosiban/",
+      "title": "Berita berkaitan Atosiban",
+      "count": 1
+    },
+    {
+      "url": "/news/vascular-disease/",
+      "title": "Berita berkaitan penyakit vaskular (vascular disease)",
+      "count": 1
+    }
+  ],
   "/drugs/axitinib/": [
     {
       "url": "/news/axitinib/",
@@ -131,6 +155,18 @@
       "count": 2
     }
   ],
+  "/drugs/doxofylline/": [
+    {
+      "url": "/news/doxofylline/",
+      "title": "Berita berkaitan Doxofylline",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "Berita berkaitan masalah jantung (heart disease)",
+      "count": 1
+    }
+  ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
@@ -153,6 +189,18 @@
       "url": "/news/cancer/",
       "title": "Berita berkaitan cancer",
       "count": 2
+    }
+  ],
+  "/drugs/felodipine/": [
+    {
+      "url": "/news/felodipine/",
+      "title": "Berita berkaitan Felodipine",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "Berita berkaitan masalah jantung (heart disease)",
+      "count": 1
     }
   ],
   "/drugs/fludarabine/": [
@@ -179,6 +227,18 @@
       "count": 2
     }
   ],
+  "/drugs/iohexol/": [
+    {
+      "url": "/news/iohexol/",
+      "title": "Berita berkaitan Iohexol",
+      "count": 1
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "Berita berkaitan Kebimbangan (anxiety)",
+      "count": 1
+    }
+  ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
@@ -189,6 +249,18 @@
       "url": "/news/cancer/",
       "title": "Berita berkaitan cancer",
       "count": 2
+    }
+  ],
+  "/drugs/lisinopril/": [
+    {
+      "url": "/news/lisinopril/",
+      "title": "Berita berkaitan Lisinopril",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "Berita berkaitan masalah jantung (heart disease)",
+      "count": 1
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -239,6 +311,18 @@
       "count": 2
     }
   ],
+  "/drugs/pregabalin/": [
+    {
+      "url": "/news/pregabalin/",
+      "title": "Berita berkaitan Pregabalin",
+      "count": 1
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "Berita berkaitan Kebimbangan (anxiety)",
+      "count": 1
+    }
+  ],
   "/drugs/ropinirole/": [
     {
       "url": "/news/ropinirole/",
@@ -261,6 +345,18 @@
       "url": "/news/cancer/",
       "title": "Berita berkaitan cancer",
       "count": 2
+    }
+  ],
+  "/drugs/travoprost/": [
+    {
+      "url": "/news/travoprost/",
+      "title": "Berita berkaitan Travoprost",
+      "count": 1
+    },
+    {
+      "url": "/news/vascular-disease/",
+      "title": "Berita berkaitan penyakit vaskular (vascular disease)",
+      "count": 1
     }
   ],
   "/drugs/vinblastine/": [
