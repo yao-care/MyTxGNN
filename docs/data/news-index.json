@@ -1,7 +1,347 @@
 {
-  "generated": "2026-12-05T12:37:56.204024+00:00",
-  "count": 32,
+  "generated": "2026-12-05T20:54:11.179903+00:00",
+  "count": 33,
   "news": [
+    {
+      "id": "af3da8028e41",
+      "title": "Beratus-ratus orang terpaksa mengambil antibiotik profilaktik untuk mencegah penyakit meningokokal, sekali gus menimbulkan kebimbangan tentang risiko jangkitan.",
+      "published": "2026-12-05T13:53:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "Kebimbangan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b8bee034c75",
+      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
+      "published": "2026-12-03T12:30:34+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "penyakit vaskular",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6bdac7d4e735",
+      "title": "Patients Can Get Their Life Back With Innovative Medicines: PhAMA",
+      "published": "2026-12-03T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc7de27fc74b",
+      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
+      "published": "2026-12-02T13:31:46+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "Kebimbangan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "80bb73793761",
+      "title": "Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services",
+      "published": "2026-12-02T03:30:00+00:00",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "223a96356977",
+      "title": "Nur Azizah perlukan RM80,000 untuk pembedahan jantung berlubang | Sinar Harian - Sinar Harian",
+      "published": "2026-12-01T01:59:00+00:00",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRjdwV2VEdE9RTWM1VTM2RnEwQ0xKSE4xcUg0MktPZ3RoOGlEWUVnM1EwNXBCSFNWaGpodzh0dnZucnI1bmxkUUVkdWhVZXlGRDdJNzFWYVNtdUZTZUg4X0d4MWc0ZGctaTItSWI1WVZpdU1UM211VGFZWWpSb1FrVlFxWjVBeGhaWlF5ejVlQnZDaFc3c0lOU0JQVUlCRmxZTTRfbFdGdWVhNUFtVThpRThPY0RGNUdoN29nZNIBXEFVX3lxTE1adUQwdlh4R3dkdVJHSDV2Y1ZRTlRTUXFsTFlKMVY5SHdzV0h5WTd1TlFVS0gtZWlCVHhMakRoTS1IeWNDZHV5U25MOFM3Z29LaTFWaWpRaGtmc1Jk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart septal defect",
+          "keyword": "jantung berlubang",
+          "related_drugs": [
+            {
+              "slug": "alprostadil",
+              "name": "Alprostadil",
+              "url": "/drugs/alprostadil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fcde9f76e9b0",
+      "title": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-11-29T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "masalah jantung",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "327e94a544ba",
       "title": "‘The people want us to be dominant, so what?’: Abang Johari fires back over GPS’s 29-seat walkover",
@@ -203,106 +543,6 @@
       ]
     },
     {
-      "id": "6bdac7d4e735",
-      "title": "Patients Can Get Their Life Back With Innovative Medicines: PhAMA",
-      "published": "2026-12-03T02:00:00+00:00",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "157939276747",
       "title": "Fires destroy orang utan habitat in West Kalimantan - Borneo Bulletin",
       "published": "2026-12-02T04:45:52+00:00",
@@ -322,106 +562,6 @@
               "slug": "clobazam",
               "name": "Clobazam",
               "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "80bb73793761",
-      "title": "Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services",
-      "published": "2026-12-02T03:30:00+00:00",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -566,66 +706,6 @@
       ]
     },
     {
-      "id": "dc7de27fc74b",
-      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
-      "published": "2026-12-02T13:31:46+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "Kebimbangan",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fcde9f76e9b0",
-      "title": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-11-29T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "masalah jantung",
-          "related_drugs": [
-            {
-              "slug": "doxofylline",
-              "name": "Doxofylline",
-              "url": "/drugs/doxofylline/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "lisinopril",
-              "name": "Lisinopril",
-              "url": "/drugs/lisinopril/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7a5963a0e443",
       "title": "Fosun's Global Anti-Malaria Efforts Selected for United Nations Global Compact's 2026 Representative Cases of Chinese Enterprises' Sustainable Overseas Expansion - Kosmo Online",
       "published": "2026-12-03T22:15:00+00:00",
@@ -670,36 +750,6 @@
               "slug": "clofazimine",
               "name": "Clofazimine",
               "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0b8bee034c75",
-      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
-      "published": "2026-12-03T12:30:34+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vascular disease",
-          "keyword": "penyakit vaskular",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
             }
           ]
         }
@@ -948,31 +998,6 @@
           "name": "common cold",
           "keyword": "selesema",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "223a96356977",
-      "title": "Nur Azizah perlukan RM80,000 untuk pembedahan jantung berlubang | Sinar Harian - Sinar Harian",
-      "published": "2026-12-01T01:59:00+00:00",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRjdwV2VEdE9RTWM1VTM2RnEwQ0xKSE4xcUg0MktPZ3RoOGlEWUVnM1EwNXBCSFNWaGpodzh0dnZucnI1bmxkUUVkdWhVZXlGRDdJNzFWYVNtdUZTZUg4X0d4MWc0ZGctaTItSWI1WVZpdU1UM211VGFZWWpSb1FrVlFxWjVBeGhaWlF5ejVlQnZDaFc3c0lOU0JQVUlCRmxZTTRfbFdGdWVhNUFtVThpRThPY0RGNUdoN29nZNIBXEFVX3lxTE1adUQwdlh4R3dkdVJHSDV2Y1ZRTlRTUXFsTFlKMVY5SHdzV0h5WTd1TlFVS0gtZWlCVHhMakRoTS1IeWNDZHV5U25MOFM3Z29LaTFWaWpRaGtmc1Jk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart septal defect",
-          "keyword": "jantung berlubang",
-          "related_drugs": [
-            {
-              "slug": "alprostadil",
-              "name": "Alprostadil",
-              "url": "/drugs/alprostadil/"
-            }
-          ]
         }
       ]
     },

@@ -1,187 +1,278 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-05T12:36:58.571740+00:00",
-  "count": 9,
+  "fetched_at": "2026-12-05T20:53:15.450294+00:00",
+  "count": 16,
   "queries": [
-    "tumor Pancoast",
-    "tumor berkaitan virus herpes manusia 8",
-    "tumor kelenjar air liur",
-    "tumor malignan",
-    "tumor payudara luminal A atau B",
-    "tumor rabdoid",
-    "ulser esofagus",
-    "ulser peptik",
-    "ulser peptik berlubang",
-    "ulser vulva",
-    "urtikaria alergik",
-    "urtikaria papular",
-    "urtikaria sejuk",
-    "usus tersumbat",
-    "vaginitis atrofik",
-    "varis esofagus berdarah",
-    "virus imunodefisiensi simian",
-    "vulvar melanoma",
-    "wabak septisemik",
-    "ADHD",
-    "ADHD jenis kurang perhatian",
-    "AIDS felin",
-    "AIDS kucing",
-    "ALCAPA",
-    "Adenokarsinoma mukinus rektum",
-    "Adenokarsinoma sel jernih ovari",
-    "Agorafobia",
-    "Alopesia",
-    "Alopesia areata",
-    "Amenorea",
-    "Anemia pramatang",
-    "Aneurisma septum interventrikular",
-    "Angina Prinzmetal",
-    "Arteriosklerosis intrakranial",
-    "Artritis bakteria",
-    "Artritis reumatoid",
-    "Atrofoderma vermikulata",
-    "Benign prostatic hyperplasia",
-    "Blok berkas cabang",
-    "COVID jangka panjang",
-    "Demam Mediterranean familial resesif autosom",
-    "Demam paratifoid",
-    "Dermatitis atopik yang degil",
-    "Dispepsia",
-    "Empiema pleura",
-    "Epiglotitis",
-    "Eritroderma iktiosiform kongenital",
-    "FIRES",
-    "Fibromatosis gingiva",
-    "Gangguan Hiperaktiviti Kurang Perhatian",
-    "Gangguan afektif bipolar manik",
-    "Gangguan afektif major",
-    "Gangguan distimik",
-    "Gangguan hipertensi",
-    "Gangguan kecemasan",
-    "Gangguan migrain",
-    "Gangguan obsesif-kompulsif",
-    "Gangguan pasca-bakteria",
-    "Gangguan pelepasan primer platelet",
-    "Hamartoma kondroid"
+    "pendarahan dalam otak",
+    "pendarahan intraserebrum",
+    "pendarahan varis esofagus",
+    "penyakit Addison",
+    "penyakit Dupuytren",
+    "penyakit Hansen",
+    "penyakit Kummell",
+    "penyakit Ledderhose",
+    "penyakit Lyme",
+    "penyakit Paget tulang",
+    "penyakit Raynaud",
+    "penyakit arteri periferi",
+    "penyakit buah pinggang diabetik",
+    "penyakit gout",
+    "penyakit hemolitik bayi baru lahir",
+    "penyakit hidatid",
+    "penyakit hutan Kyasanur",
+    "penyakit iatrogenik",
+    "penyakit jantung",
+    "penyakit jantung koronari",
+    "penyakit kawasan orbit",
+    "penyakit meningokokus",
+    "penyakit paru-paru obstruktif",
+    "penyakit pendarahan bayi baru lahir",
+    "penyakit perut",
+    "penyakit rongga hidung",
+    "penyakit salur darah",
+    "penyakit tulang belakang",
+    "penyakit ulser peptik",
+    "penyakit urat vena",
+    "penyakit vaskular",
+    "penyakit vaskular periferi",
+    "penyakit vena",
+    "penyakit veno-oklusif hati",
+    "penyakit von Willebrand jenis platelet",
+    "penyakit von Willebrand palsu",
+    "penyalahgunaan barbiturat",
+    "penyalahgunaan halusinogen",
+    "penyempitan arteri koronari",
+    "perforasi ulser peptik",
+    "pergantungan nikotin",
+    "perikoronitis",
+    "pielitis",
+    "pielonefritis",
+    "pielonefritis xantogranulomatosa",
+    "pilorospasma",
+    "plag septisemik",
+    "pneumonia streptokokus",
+    "polimikrogiria parieto-oksipital parasagital bilateral",
+    "polip dubur",
+    "polip endometrium",
+    "polip pita suara",
+    "polip rahim",
+    "porfiria intermiten akut",
+    "pra-eklampsia",
+    "pre-eklampsia teruk",
+    "preeklampsia ringan",
+    "priapisme",
+    "proktitis",
+    "pseudoakondroplasia"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "485c9ac13eeb",
-      "title": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun. - Vietnam.vn",
-      "published": "2026-12-04T01:16:43+00:00",
-      "summary": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.&nbsp;&nbsp;Vietnam.vn",
+      "id": "82c853fd905a",
+      "title": "Warga emas hilang selepas keluar ke kebun di Long Loyang - Utusan Borneo",
+      "published": "2026-12-02T01:30:34+00:00",
+      "summary": "Warga emas hilang selepas keluar ke kebun di Long Loyang&nbsp;&nbsp;Utusan Borneo",
+      "sources": [
+        {
+          "name": "Utusan Borneo",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdHNmTkdxNUNVbW1mSmNNdlhqdDFFTmZhRldyVnhHMjAyeVlGMUZWSUwxblpNV3hDQkEtYXV1RElRVEs2bGJiQ0RzME9NbmdFZXFJUzVwTmVBemR4a3N6TVpmTFJ2VUVPV3BaYjJUTDBDYndmWUk5RGpNcDBFay0xdGxYRk1sVlp1VVZrWVF3OWlOdWlTbnY1bWR2OHk4dk1E?oc=5"
+        }
+      ],
+      "query": "penyakit gout"
+    },
+    {
+      "id": "5d36fd345443",
+      "title": "Khai mạc chương trình khám sàng lọc bệnh tim miễn phí cho trẻ em tại Nghệ An - Vietnam.vn",
+      "published": "2026-12-05T05:17:29+00:00",
+      "summary": "Khai mạc chương trình khám sàng lọc bệnh tim miễn phí cho trẻ em tại Nghệ An&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGphZ25HNVFsZy1hblFDcFptWDFGLVBwUFV5WV9yM2JuLUdoZy1lbWZhbjV4dUxMdzFnV0RYVS0xRS1lUlMwd05QOWJLQkE1MDNqV2Z2QUNOd3M1TmhlS182RzBuLWZFb2I5bVE1UFJHSTM4Z0JMNG5paFMwbjQxY3FqWVpoRW0tZXdQaHRJTHNWR1d6eWJUcEdkTHFGQWZNSDF2SQ?oc=5"
         }
       ],
-      "query": "tumor malignan"
+      "query": "penyakit jantung"
     },
     {
-      "id": "fde7ffad3e3a",
-      "title": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar - Bernama",
-      "published": "2026-12-03T05:17:05+00:00",
-      "summary": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar&nbsp;&nbsp;Bernama",
+      "id": "f530d39d16f1",
+      "title": "Adik Azizah rayu RM80,000 kos bedah jantung - Kosmo Online",
+      "published": "2026-12-05T00:50:00+00:00",
+      "summary": "Adik Azizah rayu RM80,000 kos bedah jantung&nbsp;&nbsp;Kosmo Online",
       "sources": [
         {
-          "name": "Bernama",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5"
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkpxaUdpNnF0MGwzR2pzS0U3WmtoZ2pCUGIxMmh2U0xkcnl1ZGY3cXJxNl8tOUhtelJaSkJTcm1mVUFHcElKbnE0MHl1Ynp5eDBDdWNDWXJJckwxNldBXzJ6eTB1ZGVuWUF3TXRuTEhYc1FRRm9ydUtGLUxWYjJ2aGNqeC1Pdw?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "penyakit jantung"
     },
     {
-      "id": "75737ed7b5b9",
-      "title": "Serai lebih daripada sekadar rempah ratus: 4 manfaat kesihatan yang mengejutkan. - Vietnam.vn",
-      "published": "2026-11-29T11:25:33+00:00",
-      "summary": "Serai lebih daripada sekadar rempah ratus: 4 manfaat kesihatan yang mengejutkan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7e30153d9330",
+      "title": "Memperkukuh kerjasama dalam melaksanakan pembedahan jantung pediatrik di Delta Mekong. - Vietnam.vn",
+      "published": "2026-12-04T05:46:20+00:00",
+      "summary": "Memperkukuh kerjasama dalam melaksanakan pembedahan jantung pediatrik di Delta Mekong.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ2s4R3hwNXNCZS10dXU0S3BrZ3QwZHRHQmxSc3l2NzVvY1ROQVpGUTZLcWxfSnllOXFjQUM2aVd1OUVtaHdjcndBR3Flbmx0N1dIMjdwZ2JfdGZFR2RLdExYZDl4SVdoU2h4T29kVEQ3aURMSEc0U3VZWml1a1BnaC1UdWdJQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTIzTVMyM3FQTmNfd3B3N3BReHdFUXdoeWdBaC1ndHJXcFotNW9GMEVzTzlKM1JMOGFkM040VTRfSlE1SmN1dnYxanZYdUcyZkJoZl9pWUNlZFpJUzdCTk9CM0VJN1RqNldQVkVzbjNLMUlxQi04cW01dXRPNlFsU3FMX01iQml6MmhucVlB?oc=5"
         }
       ],
-      "query": "Artritis reumatoid"
+      "query": "penyakit jantung"
     },
     {
-      "id": "327e94a544ba",
-      "title": "‘The people want us to be dominant, so what?’: Abang Johari fires back over GPS’s 29-seat walkover - DayakDaily",
-      "published": "2026-12-05T06:16:38+00:00",
-      "summary": "‘The people want us to be dominant, so what?’: Abang Johari fires back over GPS’s 29-seat walkover&nbsp;&nbsp;DayakDaily",
+      "id": "2cc5ad017eb6",
+      "title": "Profesor Alain Carpentier, pengasas bersama Institut Jantung Bandar Raya Ho Chi Minh, telah meninggal dunia pada usia 93 tahun. - Vietnam.vn",
+      "published": "2026-12-02T16:49:51+00:00",
+      "summary": "Profesor Alain Carpentier, pengasas bersama Institut Jantung Bandar Raya Ho Chi Minh, telah meninggal dunia pada usia 93 tahun.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "DayakDaily",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3NrZmpPNm1OclpwQXUyQTVJMlAxbWdLS1ZnZWRRRm1odmNGdTV3cUM0dXJoVWJJRGJiSGRxRnNhLUxLRXRJT0prbm0xUmJLcnZVaWtGYlNhdm5sdmh2YWhQRXE5MlNTWHZCN3dHTGF2OXpEdF9uQlZNM3EzN2JIRUV2bHI5VUxnMkVOUFVkZnZZTnp6TDlRRHhNOHpZNnBwOURIb3d3cGFwTmlOZjZSMlhoTFdGQ0U?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZkJiQWxWbTFnMGtPV0FkRndKVC1fWF9yTUdVUUV2cEwwY3FHMW5ZczZQa09xOXlUVHJ1SXRhRGJYRERjd2x5bTBDMHJxYjEzYThrbFhXTENRbVJ3Vlh5MTdaTGpXZFJESHRvUjBFRU9wd0lRUjBIMmV3WGN5Q0hsX3I0bUY2X2NEVjQ2R3pQX1QxSVBtbkhibjlZVXU4U2psMk9HUEpMOA?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "penyakit jantung"
     },
     {
-      "id": "33a7695ddce8",
-      "title": "Adam Emir double fires SMK Seri Kota to historic U-14 league title - NST Online",
-      "published": "2026-12-04T10:26:09+00:00",
-      "summary": "Adam Emir double fires SMK Seri Kota to historic U-14 league title&nbsp;&nbsp;NST Online",
+      "id": "ea305373da76",
+      "title": "Profesor Alain Carpentier, pengasas Institut Jantung Bandar Raya Ho Chi Minh, telah meninggal dunia. - Vietnam.vn",
+      "published": "2026-12-02T16:35:03+00:00",
+      "summary": "Profesor Alain Carpentier, pengasas Institut Jantung Bandar Raya Ho Chi Minh, telah meninggal dunia.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "NST Online",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHZZQmp2bk55eVZ4UW9UZXpsLTE4Sjl0Z292MmQyWHVYY3o4ZVJQbWdPQi13elMwdlE0aDZYLXU5NnN1RDJUV1A0Z05aUmVoX1otZ2Q5bUFER0w5WTVlRWFKSUhCSnY2SFd6akgzOWV3cjhHMmRTNjh2QUZRSGxRbFg2OEFHTHF2b2RQc3h6Rmh5bHl3cXNMLXNXVnlxQ2RYVGpfR2pwT2JaTGRPb2haTlRUZ1E1NVJJcFHSAb8BQVVfeXFMTjBGVGZUUVJuamdfV3JHQTdDdlU4UHl0ODBLaE5OdWVmRjJoUDBIMWUycUZuUWViWFFXMHhLMEVUTVBUQ1FXeUFjWTQ2dkdGSTJ1SkVjVVFuM2hQUXZSVkI5SXhJVUV6UzRhdXZfTEcxZ2l5SXZLd081Y3JqY3ZINzktMnBnQS0tZ0ZjVTU2R0x2Rk1ZRlhwcnZpcWRRZFZUVDh6SnppRnUyYTNtS3NiSlF3ZFJ6TW1tZHZ5TDd6Q28?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaWZPdlNXV3ZxQVdScVBMaWdVT2JjeXVaSUViMkpwRy1JMGZpWHExbWl5NGpqLXhRZ01meTFBQUp5M2k3WGlwN1ROSDJpREFweHh5V3VLYy1mLUJuMXpXRHlxVzc2MXR1bGVpUndrR2NObWZhWUxzOFlOTUhRa2Y1eHBERlM1bk1BMnRDOFNfRldoLWlQaUVET3VzdFg?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "penyakit jantung"
     },
     {
-      "id": "1f715cc8d099",
-      "title": "Drone-hit Ukraine opera cancels shows after musician killed - Free Malaysia Today",
-      "published": "2026-12-03T05:27:00+00:00",
-      "summary": "Drone-hit Ukraine opera cancels shows after musician killed&nbsp;&nbsp;Free Malaysia Today",
+      "id": "dc7de27fc74b",
+      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka. - Vietnam.vn",
+      "published": "2026-12-02T13:31:46+00:00",
+      "summary": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Free Malaysia Today",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVRmcUFqbWt6cXhKT1JmUXo4amgxLW5ZLUN1bTgxU1U5Zk53ZkFWSmcxY3l1RE5XQmxPbk9aMHNBZ3F5Z2E5dFUzRkJZSXpCb0VSQmQ0dlJmUnJIV0lJQ21sMkpyZGppTUhIbk13dHNkdVlPUTNJZ2otVlRZOEJic0pELTFkanN3TkltTU9GeUZnVWhKYzhBTktZbzIzOC12b3R4aVY5SE1ENVRiQ2xfUW15a1JBN3c?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "penyakit jantung"
     },
     {
-      "id": "3dc37aab0fa7",
-      "title": "Two Texas mosques damaged in suspected arson attacks - Sinar Daily",
-      "published": "2026-12-02T09:52:00+00:00",
-      "summary": "Two Texas mosques damaged in suspected arson attacks&nbsp;&nbsp;Sinar Daily",
+      "id": "57de1c64cb0f",
+      "title": "Buat pertama kalinya di Vietnam, penggantian injap aorta transkateter telah dilakukan pada pesakit dengan regurgitasi aorta terpencil yang teruk. - Vietnam.vn",
+      "published": "2026-12-02T13:31:45+00:00",
+      "summary": "Buat pertama kalinya di Vietnam, penggantian injap aorta transkateter telah dilakukan pada pesakit dengan regurgitasi aorta terpencil yang teruk.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Sinar Daily",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3I5SUR1RElscVZ2MTY2Qml0cnBwTjY4SnRkdFBIQ3dwa0l5QmRtOXVlRURmUkRuWkREWWpvcWhnRHpZZDNoU3dQMTdWY1dxanhjSWV4Y2VKTWQxbEViZE02RzRydkFXczIwOE9VR2dqWlFNazd2aDJjV3FhOTNQZk5qbFYwdUZ4ZzZXRlp1SXZTTXR0eDBoeFd1dll2SUlBOWNZMzRtZkg?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcDRsSWpZSVpWcnJ5eWtJc2NtM1o5MnBmYkJlQ3BhVS1CRmlOY2ZfdGJoRXU1RjNUdExaNzg1SEVCY3JrQktFS0JzT2VXV0ZPM2c1R3BjSkJmUHMtZEtaZEhqLTl1ci1zN01IbTJHYUkwUmc1NU9VRDdYYzBMMEN3el9objhsTkY3UEV2a3pMWmZpZXRFOWlYSWx4N05US29KT290em1xSGw5M0lmeko1UUV0ci1manVwZ3BLcXRkMEZRdw?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "penyakit jantung"
     },
     {
-      "id": "204e384426fc",
-      "title": "2 masjid terbakar di Texas; ganjaran AS$10,000 bagi maklumat buru dalang - BERITA Mediacorp",
-      "published": "2026-12-02T06:03:13+00:00",
-      "summary": "2 masjid terbakar di Texas; ganjaran AS$10,000 bagi maklumat buru dalang&nbsp;&nbsp;BERITA Mediacorp",
+      "id": "223a96356977",
+      "title": "Nur Azizah perlukan RM80,000 untuk pembedahan jantung berlubang | Sinar Harian - Sinar Harian",
+      "published": "2026-12-01T01:59:00+00:00",
+      "summary": "Nur Azizah perlukan RM80,000 untuk pembedahan jantung berlubang | Sinar Harian&nbsp;&nbsp;Sinar Harian",
       "sources": [
         {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWZYeXJmWHhKTEw4bzZNbU1hRVZJbHZwSzlNSEdncmw5eUNVQXlzcURRNkIwS05tSWVPMERzRkE5bEhLZktQRktJN21uMjN3ZzNLeEpxR280NkROd0d5S1hSU1hKT29uNUUyemh3M1lmc0hmejJJbGxpSUFRTUpQclJlMVZWa2ZQY0lqUjlCSzFnclRxekx3VXBkZEpERlFHYmtOTWlRcXYtMTJMRkFybw?oc=5"
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRjdwV2VEdE9RTWM1VTM2RnEwQ0xKSE4xcUg0MktPZ3RoOGlEWUVnM1EwNXBCSFNWaGpodzh0dnZucnI1bmxkUUVkdWhVZXlGRDdJNzFWYVNtdUZTZUg4X0d4MWc0ZGctaTItSWI1WVZpdU1UM211VGFZWWpSb1FrVlFxWjVBeGhaWlF5ejVlQnZDaFc3c0lOU0JQVUlCRmxZTTRfbFdGdWVhNUFtVThpRThPY0RGNUdoN29nZNIBXEFVX3lxTE1adUQwdlh4R3dkdVJHSDV2Y1ZRTlRTUXFsTFlKMVY5SHdzV0h5WTd1TlFVS0gtZWlCVHhMakRoTS1IeWNDZHV5U25MOFM3Z29LaTFWaWpRaGtmc1Jk?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "penyakit jantung"
     },
     {
-      "id": "157939276747",
-      "title": "Fires destroy orang utan habitat in West Kalimantan - Borneo Bulletin",
-      "published": "2026-12-02T04:45:52+00:00",
-      "summary": "Fires destroy orang utan habitat in West Kalimantan&nbsp;&nbsp;Borneo Bulletin",
+      "id": "fcde9f76e9b0",
+      "title": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-11-29T08:00:00+00:00",
+      "summary": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamxNYTZFVzJiVDl0aTVGY1hENlFaelhzNWluRHNxQ1hwTDFOU3pJcFNYNDF5Smt3d2dIejE1ZGdGOGVSM0RLVUt0NlA0czZHdzg5WE1lRkZDOGkxaDhqU2NXUHdpN0Rtc0F0aGNZaWY4bWZGbzhGeUNKTlFXV3YzZmg3THZ6bXBDYUE?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "penyakit jantung"
+    },
+    {
+      "id": "6cefd858feeb",
+      "title": "Buah ini, yang dianggap sebagai antara \"terbaik di dunia\", hanya berharga 25,000 VND/kg di Vietnam. - Vietnam.vn",
+      "published": "2026-12-05T03:41:07+00:00",
+      "summary": "Buah ini, yang dianggap sebagai antara \"terbaik di dunia\", hanya berharga 25,000 VND/kg di Vietnam.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMlpFQ3dtaFlnX0xpd1ZRUnh3WWc0M3BKbEhIS2VCRzI2czJ3RndkZG45bzduOFg0Q2s4eDZ5RU1lSzh1aGd2b3VjVVpQVldxdURIZEN6MmJKVkNIODZiMTZTSVhPYUMwdUd4NkhxUmd6ckRYOGc4UnhZcU9pMjdEV21aN2Rvd2d6bXlHWEdGR3hDUDJqdXhCNWpndEs?oc=5"
+        }
+      ],
+      "query": "penyakit jantung koronari"
+    },
+    {
+      "id": "c26f323fab79",
+      "title": "Serangan jantung bukan semestinya sakit dada | Sinar Harian - Sinar Harian",
+      "published": "2026-11-30T03:02:00+00:00",
+      "summary": "Serangan jantung bukan semestinya sakit dada | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcWo4WDZ4QWc0NzJxWUJ1a1JqUzZWSG9CcTdnTmpiV2IwQVNZelhzVTktNDVnQzVCMFk3MUd5azZBUnRXRzZONThpN24wRUNuWFpwZlJCd3NqSGEyRDJtTmdCblhRcEUwR01yb29Id1ZyT2FLRU44R0tmeUFxQ2VlN1drUDROSGNNckg4SWdIVmlfcGYzUTVnbEFYc1F0UTJQa09YZEdJNNIBXEFVX3lxTE50OVo4QTFmbTBiTTBlT0xpb0xnNWhTeU9IVW5sdktQVHE3VHRPQURBWnFJX2J3dEVsd0NTNW9ZbFh3QUk4dGZ6bnVORDd6V1hlcjdNS2NjekZFcmxY?oc=5"
+        }
+      ],
+      "query": "penyakit jantung koronari"
+    },
+    {
+      "id": "41d7c3d85255",
+      "title": "Adakah satu vaksin melindungi daripada semua strain meningokokus? - Vietnam.vn",
+      "published": "2026-12-05T13:53:44+00:00",
+      "summary": "Adakah satu vaksin melindungi daripada semua strain meningokokus?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVZoYUJwSEY2OXJBbk84QjBWdzZwd3BPYjBFTEJsTm1nRFdRNFdFbDdEZGNkNGRvMGVZNDk3T2xMY18zSVc5S3NLQ3VBOEZTTGhScDFXbDdSUWU2RnlfME0yMkhsTHdWY0t2b2lCWEMtbWw1QktfZEdHc0JmcHh5cEVZRUY?oc=5"
+        }
+      ],
+      "query": "penyakit meningokokus"
+    },
+    {
+      "id": "af3da8028e41",
+      "title": "Beratus-ratus orang terpaksa mengambil antibiotik profilaktik untuk mencegah penyakit meningokokal, sekali gus menimbulkan kebimbangan tentang risiko jangkitan. - Vietnam.vn",
+      "published": "2026-12-05T13:53:44+00:00",
+      "summary": "Beratus-ratus orang terpaksa mengambil antibiotik profilaktik untuk mencegah penyakit meningokokal, sekali gus menimbulkan kebimbangan tentang risiko jangkitan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5"
+        }
+      ],
+      "query": "penyakit meningokokus"
+    },
+    {
+      "id": "a8d0b3ba7d27",
+      "title": "Selepas terlepas tangkapan pickleball, lelaki itu mendapati dia hampir buta semasa pemeriksaan perubatan. - Vietnam.vn",
+      "published": "2026-12-05T04:05:09+00:00",
+      "summary": "Selepas terlepas tangkapan pickleball, lelaki itu mendapati dia hampir buta semasa pemeriksaan perubatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYXkzakxORm1pTVVxcjNicjI2dklnTVNmb1NPN1RUMkxZcEtTWXFiWDhrbzZ6UGxJVUZEbWphU05CZGV1MjZxY2tuV3NYOHZqQTVGeVJ1Ty1XQzljZUZOX2hpUVVaUkRUYnNuSl9jcHRBZWJia0ljcUVyckF0OFNsMUI5RVJSYThsV1RpakY4SjVqV0RCQTBEbmoyWnhNRnNaNWxKSUpSMA?oc=5"
+        }
+      ],
+      "query": "penyakit vaskular"
+    },
+    {
+      "id": "0b8bee034c75",
+      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan. - Vietnam.vn",
+      "published": "2026-12-03T12:30:34+00:00",
+      "summary": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
+        }
+      ],
+      "query": "penyakit vaskular"
     }
   ]
 }

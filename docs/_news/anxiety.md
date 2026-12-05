@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan Kebimbangan (anxiety)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang Kebimbangan (anxiety). 1 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang Kebimbangan (anxiety). 2 berita, 2 ubat berkaitan."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Berita berkaitan Kebimbangan (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Kebimbangan (anxiety)?">
-<strong>Kebimbangan (anxiety)</strong> kini mempunyai <strong>1 berita</strong> dan 2 ubat berkaitan.
+<strong>Kebimbangan (anxiety)</strong> kini mempunyai <strong>2 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “Kebimbangan” dan
 </ul>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Beratus-ratus orang terpaksa mengambil antibiotik profilaktik untuk mencegah penyakit meningokokal, sekali gus menimbulkan kebimbangan tentang risiko jangkitan.](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5)
+
+2026-12-05
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5)
+
+---
 
 ### [Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5)
 
