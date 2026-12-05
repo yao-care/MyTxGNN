@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Dasatinib. 9 indikasi diramal."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Berita berkaitan Dasatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Dasatinib?">
-<strong>Dasatinib</strong> kini mempunyai <strong>2 berita</strong> dan 9 indikasi diramal.
+<strong>Dasatinib</strong> kini mempunyai <strong>3 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Dasatinib dengan berita kesih
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5)
+
+---
 
 ### [Patients Can Get Their Life Back With Innovative Medicines: PhAMA](https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/)
 

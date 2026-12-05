@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan cancer"
+title: "Berita berkaitan kanser (cancer)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang cancer. 2 berita, 17 ubat berkaitan."
+description: "Berita kesihatan tentang kanser (cancer). 3 berita, 17 ubat berkaitan."
 permalink: /news/cancer/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
-# Berita berkaitan cancer
+# Berita berkaitan kanser (cancer)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan cancer?">
-<strong>cancer</strong> kini mempunyai <strong>2 berita</strong> dan 17 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan kanser (cancer)?">
+<strong>kanser (cancer)</strong> kini mempunyai <strong>3 berita</strong> dan 17 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “cancer” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “kanser” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “cancer” dan meny
 </ul>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5)
+
+2026-12-04
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5)
+
+---
 
 ### [Patients Can Get Their Life Back With Innovative Medicines: PhAMA](https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/)
 

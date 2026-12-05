@@ -1,408 +1,187 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-05T03:05:43.359095+00:00",
-  "count": 26,
+  "fetched_at": "2026-12-05T12:36:58.571740+00:00",
+  "count": 9,
   "queries": [
-    "Liposarkoma",
-    "Malaria Plasmodium falciparum",
-    "Malformasi aorta",
-    "Malformasi arteriovenus pulmonari",
-    "Malformasi esofagus bukan sindromik",
-    "Mania gangguan afektif bipolar",
-    "Mastositoma ekstrakutaneus",
-    "Mesotelioma pleura malignan",
-    "Miasis",
-    "Mieloma sel plasma",
-    "Migrain dengan aura batang otak",
-    "Miopati visera familial",
-    "Neoplasma cauda equina",
-    "Neoplasma epiglotis",
-    "Neoplasma kolon",
-    "Neoplasma mieloproliferatif",
-    "Neoplasma pra-malignan",
-    "Neoplasma saluran aerodigestif atas",
-    "Neoplasma saraf trigeminal",
-    "Neoplasma sel B",
-    "Opsismodisplasia",
-    "Osteoartritis",
-    "Osteoporosis aruhan ubat",
-    "Osteoporosis pascamenopaus",
-    "Otitis media berjangkit",
-    "POTS",
-    "PRES",
-    "Pankreatitis",
-    "Pelekatan vitreus",
-    "Penyakit Paget payudara",
-    "Penyakit arteri koronari",
-    "Penyakit buah pinggang hipertensif malignan",
-    "Penyakit esofagus",
-    "Penyakit fibrosistik payudara",
-    "Penyakit jantung pulmonari akut",
-    "Penyakit kardiovaskular",
-    "Penyakit kuning obstruktif",
-    "Penyakit mata",
-    "Penyakit paru obstruktif",
-    "Penyakit renal hipertensi malignan",
-    "Penyakit renal hipertensif malignan",
-    "Penyakit simpanan lisosom dengan penglibatan rangka",
-    "Penyakit trombotik",
-    "Pneumosistosis",
-    "Polio bulbar",
-    "Porfiria hepatik",
-    "Preeklampsia",
-    "Rabdomiosarkoma",
-    "Rabdomiosarkoma embrionil jenis botrioid pada faraj",
-    "Radang paru-paru streptokokus",
-    "Refluks duodenogastrik",
-    "Retinopati diabetes non-proliferatif teruk",
-    "Sarkoma Ewing",
-    "Sindrom Hurler",
-    "Sindrom Laubry-Pezzi",
-    "Sindrom Ohdo dan variannya",
-    "Sindrom Plummer-Vinson",
-    "Sindrom Richter",
-    "Sindrom Sanfilippo",
-    "Sindrom Scheie"
+    "tumor Pancoast",
+    "tumor berkaitan virus herpes manusia 8",
+    "tumor kelenjar air liur",
+    "tumor malignan",
+    "tumor payudara luminal A atau B",
+    "tumor rabdoid",
+    "ulser esofagus",
+    "ulser peptik",
+    "ulser peptik berlubang",
+    "ulser vulva",
+    "urtikaria alergik",
+    "urtikaria papular",
+    "urtikaria sejuk",
+    "usus tersumbat",
+    "vaginitis atrofik",
+    "varis esofagus berdarah",
+    "virus imunodefisiensi simian",
+    "vulvar melanoma",
+    "wabak septisemik",
+    "ADHD",
+    "ADHD jenis kurang perhatian",
+    "AIDS felin",
+    "AIDS kucing",
+    "ALCAPA",
+    "Adenokarsinoma mukinus rektum",
+    "Adenokarsinoma sel jernih ovari",
+    "Agorafobia",
+    "Alopesia",
+    "Alopesia areata",
+    "Amenorea",
+    "Anemia pramatang",
+    "Aneurisma septum interventrikular",
+    "Angina Prinzmetal",
+    "Arteriosklerosis intrakranial",
+    "Artritis bakteria",
+    "Artritis reumatoid",
+    "Atrofoderma vermikulata",
+    "Benign prostatic hyperplasia",
+    "Blok berkas cabang",
+    "COVID jangka panjang",
+    "Demam Mediterranean familial resesif autosom",
+    "Demam paratifoid",
+    "Dermatitis atopik yang degil",
+    "Dispepsia",
+    "Empiema pleura",
+    "Epiglotitis",
+    "Eritroderma iktiosiform kongenital",
+    "FIRES",
+    "Fibromatosis gingiva",
+    "Gangguan Hiperaktiviti Kurang Perhatian",
+    "Gangguan afektif bipolar manik",
+    "Gangguan afektif major",
+    "Gangguan distimik",
+    "Gangguan hipertensi",
+    "Gangguan kecemasan",
+    "Gangguan migrain",
+    "Gangguan obsesif-kompulsif",
+    "Gangguan pasca-bakteria",
+    "Gangguan pelepasan primer platelet",
+    "Hamartoma kondroid"
   ],
-  "failed": 3,
+  "failed": 1,
   "news": [
     {
-      "id": "04bb32a5052f",
-      "title": "Kemas kini berita kesihatan 4 Disember: Beban diabetes yang semakin meningkat, pencegahan awal adalah penting. - Vietnam.vn",
-      "published": "2026-12-04T05:24:06+00:00",
-      "summary": "Kemas kini berita kesihatan 4 Disember: Beban diabetes yang semakin meningkat, pencegahan awal adalah penting.&nbsp;&nbsp;Vietnam.vn",
+      "id": "485c9ac13eeb",
+      "title": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun. - Vietnam.vn",
+      "published": "2026-12-04T01:16:43+00:00",
+      "summary": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc1Z5dHlpY0JIQ21OTmNMbklEZHFUNlpIZGhYNFlaZExSWGJoSDkyYV9faUdOYllRVWk0QV8tbzcyYTY2YkMxQXlncWpxUEoxSHU1dWt4eWF4LXMtOG9QNmJIZVlnWGZtZkFlb0tYbGpRNEhJdjJlY3ROdDBIVzBtcXZzWHN1NjhvMW5DYjhCNF9kM1g3Z0FpUXpKbjE1MnpUOTVFNVR4T1Z0S1JO?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5"
         }
       ],
-      "query": "Malaria Plasmodium falciparum"
+      "query": "tumor malignan"
     },
     {
-      "id": "2db165d41fe1",
-      "title": "Amaran tentang kes malaria teruk selepas pulang dari Afrika. - Vietnam.vn",
-      "published": "2026-12-03T13:38:44+00:00",
-      "summary": "Amaran tentang kes malaria teruk selepas pulang dari Afrika.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fde7ffad3e3a",
+      "title": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar - Bernama",
+      "published": "2026-12-03T05:17:05+00:00",
+      "summary": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar&nbsp;&nbsp;Bernama",
+      "sources": [
+        {
+          "name": "Bernama",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "75737ed7b5b9",
+      "title": "Serai lebih daripada sekadar rempah ratus: 4 manfaat kesihatan yang mengejutkan. - Vietnam.vn",
+      "published": "2026-11-29T11:25:33+00:00",
+      "summary": "Serai lebih daripada sekadar rempah ratus: 4 manfaat kesihatan yang mengejutkan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3RmN0VjMEVFNW5DVGltd3FyTWZlR0liQWhLNll4ajVuaXFzQmVWM1JDUjF2Z2lyVlktY0FpdkZSdmhvdm9VdTAtdlFtNmdEeDZhX0FlWHhHak1TV2ZlRmlSUzZWOWZWd1VCcHVOem5qTC1jOTFXZmUwakljMFpnV0lGck53a1h2QzZGT2pnbC1URC04RlZ4ODZOYnNYc0tZZUZB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ2s4R3hwNXNCZS10dXU0S3BrZ3QwZHRHQmxSc3l2NzVvY1ROQVpGUTZLcWxfSnllOXFjQUM2aVd1OUVtaHdjcndBR3Flbmx0N1dIMjdwZ2JfdGZFR2RLdExYZDl4SVdoU2h4T29kVEQ3aURMSEc0U3VZWml1a1BnaC1UdWdJQQ?oc=5"
         }
       ],
-      "query": "Malaria Plasmodium falciparum"
+      "query": "Artritis reumatoid"
     },
     {
-      "id": "ffe13962064f",
-      "title": "Tiga orang dijangkiti malaria selepas pulang dari Afrika, satu kes menjadi teruk. - Vietnam.vn",
-      "published": "2026-12-03T13:38:42+00:00",
-      "summary": "Tiga orang dijangkiti malaria selepas pulang dari Afrika, satu kes menjadi teruk.&nbsp;&nbsp;Vietnam.vn",
+      "id": "327e94a544ba",
+      "title": "‘The people want us to be dominant, so what?’: Abang Johari fires back over GPS’s 29-seat walkover - DayakDaily",
+      "published": "2026-12-05T06:16:38+00:00",
+      "summary": "‘The people want us to be dominant, so what?’: Abang Johari fires back over GPS’s 29-seat walkover&nbsp;&nbsp;DayakDaily",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHkzNlNKR0Y1d3QySnplWjdSYlRTZS1TRTh6cVdGUlpxY3g4N29zQ0ozU1JiMU9wTzNiRUxRaXl3aWxLNm1GN2dSWV9xZUxHTU93YTdOMnVKamlqaTVNNW0xY1piRDV5V1F1Z240LWpIUThSUHgtX3ROQjRBZEhOdnRLWEwzWmVpZ3drMk5mQVJjcnlDbGc?oc=5"
+          "name": "DayakDaily",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3NrZmpPNm1OclpwQXUyQTVJMlAxbWdLS1ZnZWRRRm1odmNGdTV3cUM0dXJoVWJJRGJiSGRxRnNhLUxLRXRJT0prbm0xUmJLcnZVaWtGYlNhdm5sdmh2YWhQRXE5MlNTWHZCN3dHTGF2OXpEdF9uQlZNM3EzN2JIRUV2bHI5VUxnMkVOUFVkZnZZTnp6TDlRRHhNOHpZNnBwOURIb3d3cGFwTmlOZjZSMlhoTFdGQ0U?oc=5"
         }
       ],
-      "query": "Malaria Plasmodium falciparum"
+      "query": "FIRES"
     },
     {
-      "id": "b9e27c85ef13",
-      "title": "Tiga orang yang pulang dari Tanzania dijangkiti malaria, dan satu kes telah berkembang menjadi bentuk malignan. - Vietnam.vn",
-      "published": "2026-12-03T12:52:21+00:00",
-      "summary": "Tiga orang yang pulang dari Tanzania dijangkiti malaria, dan satu kes telah berkembang menjadi bentuk malignan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "33a7695ddce8",
+      "title": "Adam Emir double fires SMK Seri Kota to historic U-14 league title - NST Online",
+      "published": "2026-12-04T10:26:09+00:00",
+      "summary": "Adam Emir double fires SMK Seri Kota to historic U-14 league title&nbsp;&nbsp;NST Online",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORUoxaURoZ1NSeGtqZHVtYUh6Q3VOd3hYRzN3WW83Z2Vjb1ByNkNkZ0xSVW9UalZOVDczejctMDk1aTYzcGtLNVlRVmdLd043MEY1VHlBaURoQTUyd0pzaGlWRE56SVRMd1FucGpIcXRWY0xTYWJZM3FLQlN1NGY3cVNnTHFEWHlvSmxXVzdic2ZfRkktb3l3T1BJaUpJN08y?oc=5"
+          "name": "NST Online",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHZZQmp2bk55eVZ4UW9UZXpsLTE4Sjl0Z292MmQyWHVYY3o4ZVJQbWdPQi13elMwdlE0aDZYLXU5NnN1RDJUV1A0Z05aUmVoX1otZ2Q5bUFER0w5WTVlRWFKSUhCSnY2SFd6akgzOWV3cjhHMmRTNjh2QUZRSGxRbFg2OEFHTHF2b2RQc3h6Rmh5bHl3cXNMLXNXVnlxQ2RYVGpfR2pwT2JaTGRPb2haTlRUZ1E1NVJJcFHSAb8BQVVfeXFMTjBGVGZUUVJuamdfV3JHQTdDdlU4UHl0ODBLaE5OdWVmRjJoUDBIMWUycUZuUWViWFFXMHhLMEVUTVBUQ1FXeUFjWTQ2dkdGSTJ1SkVjVVFuM2hQUXZSVkI5SXhJVUV6UzRhdXZfTEcxZ2l5SXZLd081Y3JqY3ZINzktMnBnQS0tZ0ZjVTU2R0x2Rk1ZRlhwcnZpcWRRZFZUVDh6SnppRnUyYTNtS3NiSlF3ZFJ6TW1tZHZ5TDd6Q28?oc=5"
         }
       ],
-      "query": "Malaria Plasmodium falciparum"
+      "query": "FIRES"
     },
     {
-      "id": "5655cbee6789",
-      "title": "Saya tidak membeli satu pun produk baharu tahun ini, tetapi saya masih memberi Apple lebih €550 - Letem světem Applem",
-      "published": "2026-12-03T19:03:38+00:00",
-      "summary": "Saya tidak membeli satu pun produk baharu tahun ini, tetapi saya masih memberi Apple lebih €550&nbsp;&nbsp;Letem světem Applem",
+      "id": "1f715cc8d099",
+      "title": "Drone-hit Ukraine opera cancels shows after musician killed - Free Malaysia Today",
+      "published": "2026-12-03T05:27:00+00:00",
+      "summary": "Drone-hit Ukraine opera cancels shows after musician killed&nbsp;&nbsp;Free Malaysia Today",
       "sources": [
         {
-          "name": "Letem světem Applem",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTHNyWlRpb0NGeGROUDY4b2JNd1B0Wk1QLXF5c1pza0xPc0RwdjI0ak4zczY5RURlMzJLazMyb3NRWjEwSk1SZEZVMld5T0hfcjZyMFZxT3ZCYWljMVg0TDM2RV92ZGtKRUlHcTl5ZTlTSU5hUnhURHFnVDh0Mm1MOTNUdWFNSVE1OHhrTEFCQzAtQ1dLSl9Mbl9YeUUxck45MFotRzdTYS1jd1VuNXpMcm1CQmk5dldjcFducDJHVQ?oc=5"
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVRmcUFqbWt6cXhKT1JmUXo4amgxLW5ZLUN1bTgxU1U5Zk53ZkFWSmcxY3l1RE5XQmxPbk9aMHNBZ3F5Z2E5dFUzRkJZSXpCb0VSQmQ0dlJmUnJIV0lJQ21sMkpyZGppTUhIbk13dHNkdVlPUTNJZ2otVlRZOEJic0pELTFkanN3TkltTU9GeUZnVWhKYzhBTktZbzIzOC12b3R4aVY5SE1ENVRiQ2xfUW15a1JBN3c?oc=5"
         }
       ],
-      "query": "PRES"
+      "query": "FIRES"
     },
     {
-      "id": "348d760383ec",
-      "title": "Bác sĩ giành lại sự sống cho người mẹ trẻ suy đa tạng - Vietnam.vn",
-      "published": "2026-11-29T13:29:23+00:00",
-      "summary": "Bác sĩ giành lại sự sống cho người mẹ trẻ suy đa tạng&nbsp;&nbsp;Vietnam.vn",
+      "id": "3dc37aab0fa7",
+      "title": "Two Texas mosques damaged in suspected arson attacks - Sinar Daily",
+      "published": "2026-12-02T09:52:00+00:00",
+      "summary": "Two Texas mosques damaged in suspected arson attacks&nbsp;&nbsp;Sinar Daily",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHVybS1WNVZtaW9iRzZwbjM4Yk9CUVpxZkJzV202V1VxYlZMU3BRVXl0ZjR1S1M0Vng5S1RESWhsS2lnZ0h3Qm80M1c4QXFRS09pNU1RZUxzX2ZaN1lzR3ZCUUtlOUIyOUZCdl82cmN5M1YyblNyaXFMZ3F3VEFEbzdGeWxhZw?oc=5"
+          "name": "Sinar Daily",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3I5SUR1RElscVZ2MTY2Qml0cnBwTjY4SnRkdFBIQ3dwa0l5QmRtOXVlRURmUkRuWkREWWpvcWhnRHpZZDNoU3dQMTdWY1dxanhjSWV4Y2VKTWQxbEViZE02RzRydkFXczIwOE9VR2dqWlFNazd2aDJjV3FhOTNQZk5qbFYwdUZ4ZzZXRlp1SXZTTXR0eDBoeFd1dll2SUlBOWNZMzRtZkg?oc=5"
         }
       ],
-      "query": "Pankreatitis"
+      "query": "FIRES"
     },
     {
-      "id": "20754482273e",
-      "title": "Berapa lama masa yang diperlukan untuk melihat keputusan pemeriksaan arteri koronari? - Vietnam.vn",
-      "published": "2026-12-04T10:45:29+00:00",
-      "summary": "Berapa lama masa yang diperlukan untuk melihat keputusan pemeriksaan arteri koronari?&nbsp;&nbsp;Vietnam.vn",
+      "id": "204e384426fc",
+      "title": "2 masjid terbakar di Texas; ganjaran AS$10,000 bagi maklumat buru dalang - BERITA Mediacorp",
+      "published": "2026-12-02T06:03:13+00:00",
+      "summary": "2 masjid terbakar di Texas; ganjaran AS$10,000 bagi maklumat buru dalang&nbsp;&nbsp;BERITA Mediacorp",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkx6Ul9ORHRqdHYycDVOV2QxR2JabW5Cd3RfMU9fNHY2SmZzMmhQdnJlZ1UzcWtCaFV0eGxVYjBERVlWVEVHUi04SEVyTXJNckhNRGlGWF9ERU1ZSkxpb1RVSk9KUjI0ejNBWDZxeGFiek5qUV9QaWpQbm9CbG9NZDIzS2Q?oc=5"
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWZYeXJmWHhKTEw4bzZNbU1hRVZJbHZwSzlNSEdncmw5eUNVQXlzcURRNkIwS05tSWVPMERzRkE5bEhLZktQRktJN21uMjN3ZzNLeEpxR280NkROd0d5S1hSU1hKT29uNUUyemh3M1lmc0hmejJJbGxpSUFRTUpQclJlMVZWa2ZQY0lqUjlCSzFnclRxekx3VXBkZEpERlFHYmtOTWlRcXYtMTJMRkFybw?oc=5"
         }
       ],
-      "query": "Penyakit arteri koronari"
+      "query": "FIRES"
     },
     {
-      "id": "0d8a2313d91e",
-      "title": "Membangunkan sistem teleperubatan di Hanoi: - Vietnam.vn",
-      "published": "2026-12-04T00:08:07+00:00",
-      "summary": "Membangunkan sistem teleperubatan di Hanoi:&nbsp;&nbsp;Vietnam.vn",
+      "id": "157939276747",
+      "title": "Fires destroy orang utan habitat in West Kalimantan - Borneo Bulletin",
+      "published": "2026-12-02T04:45:52+00:00",
+      "summary": "Fires destroy orang utan habitat in West Kalimantan&nbsp;&nbsp;Borneo Bulletin",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRkdMdHdwWGdwcWJXLVhBUE14dWJJNGhOTjlUQUxPWTNUaDRuWi0zSHZiNHdaNVlKVF9tN0ItOER3ZndyeHR1OXBheTlHRmZJLWFZSVl0cGx6d2E4NTIzcmQtVjJHMmcwYURLV2ptV09BNmNBOVgxR0ZEdHh6MXFFQg?oc=5"
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamxNYTZFVzJiVDl0aTVGY1hENlFaelhzNWluRHNxQ1hwTDFOU3pJcFNYNDF5Smt3d2dIejE1ZGdGOGVSM0RLVUt0NlA0czZHdzg5WE1lRkZDOGkxaDhqU2NXUHdpN0Rtc0F0aGNZaWY4bWZGbzhGeUNKTlFXV3YzZmg3THZ6bXBDYUE?oc=5"
         }
       ],
-      "query": "Penyakit arteri koronari"
-    },
-    {
-      "id": "57de1c64cb0f",
-      "title": "Buat pertama kalinya di Vietnam, penggantian injap aorta transkateter telah dilakukan pada pesakit dengan regurgitasi aorta terpencil yang teruk. - Vietnam.vn",
-      "published": "2026-12-02T13:31:45+00:00",
-      "summary": "Buat pertama kalinya di Vietnam, penggantian injap aorta transkateter telah dilakukan pada pesakit dengan regurgitasi aorta terpencil yang teruk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcDRsSWpZSVpWcnJ5eWtJc2NtM1o5MnBmYkJlQ3BhVS1CRmlOY2ZfdGJoRXU1RjNUdExaNzg1SEVCY3JrQktFS0JzT2VXV0ZPM2c1R3BjSkJmUHMtZEtaZEhqLTl1ci1zN01IbTJHYUkwUmc1NU9VRDdYYzBMMEN3el9objhsTkY3UEV2a3pMWmZpZXRFOWlYSWx4N05US29KT290em1xSGw5M0lmeko1UUV0ci1manVwZ3BLcXRkMEZRdw?oc=5"
-        }
-      ],
-      "query": "Penyakit arteri koronari"
-    },
-    {
-      "id": "3b882a7eea43",
-      "title": "Doktor anda: Lindungi kesihatan anda secara proaktif dalam menghadapi pencemaran udara. - Vietnam.vn",
-      "published": "2026-12-02T13:31:45+00:00",
-      "summary": "Doktor anda: Lindungi kesihatan anda secara proaktif dalam menghadapi pencemaran udara.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM3liSXVOajNSSVJqTGhvcklSb21Vb3FKSEp0YlpOUlNRRUh0d0txM0NPd0NWVEV5SjZtdVJRNEZkSDdwdDJiRTZibm1MZjlMN0x5SHJUOFBLUjlId1JUTGtOaXg0UTBUa0NRajY5aHdIVkhXOEktZ2xjNjRvbkNUYXgxazdnQkJqTDFYeHZ0NjBpX3NCY3d2andDa1JrdjhpS3c?oc=5"
-        }
-      ],
-      "query": "Penyakit arteri koronari"
-    },
-    {
-      "id": "11d28b15d413",
-      "title": "Hanoi diselubungi debu halus PM2.5, zarah 30 kali lebih kecil daripada sehelai rambut manusia, menembusi jauh ke dalam paru-paru dan mengancam jantung dan otak. - Vietnam.vn",
-      "published": "2026-12-02T04:15:08+00:00",
-      "summary": "Hanoi diselubungi debu halus PM2.5, zarah 30 kali lebih kecil daripada sehelai rambut manusia, menembusi jauh ke dalam paru-paru dan mengancam jantung dan otak.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY2I0eHNXVm53eVA2UWFXQWsxYW9aYmJ2b2FaSEx5VDVzaTZEZFJHREVNaXBaUjF4Nmc5UXJfX1ZaazhMaFp4NFpaNll0YUEwUUFWbnhvT0o5c1dETDJlclF2dURYR0pBRHFRWDEtRDhtdkpoOTRUZ1R3RFZLREd4NHFFbjN5YzlGek1UVjAyRHpCMEVZSEJRQm5mR19vRUtKLWVOdkdGeXprMU5FMWJNR2VrdTc0MFM5S2c?oc=5"
-        }
-      ],
-      "query": "Penyakit arteri koronari"
-    },
-    {
-      "id": "fcde9f76e9b0",
-      "title": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-11-29T08:00:00+00:00",
-      "summary": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5"
-        }
-      ],
-      "query": "Penyakit arteri koronari"
-    },
-    {
-      "id": "1c5a42627abd",
-      "title": "Pengesanan penyakit awal dan peningkatan kapasiti penjagaan kesihatan primer. - Vietnam.vn",
-      "published": "2026-12-03T12:20:23+00:00",
-      "summary": "Pengesanan penyakit awal dan peningkatan kapasiti penjagaan kesihatan primer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mNms3a0dsRkE3bEZsQXNJMVN1XzhJYXh1ZFoyTXlmeU1sWV83OFl2bHZKRmV0Ml8wUHhjV2dnYlVvdTNhQlp2MEFWcW9nU0hyOWsyVEpwQTNPQkhQd2NKRklham9iSUM2a1BPeEFxUGxNMWFRVXRpRXF6S3VwQQ?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "c5a515b914d3",
-      "title": "Wilayah An Giang menjalankan latihan untuk mencegah penyakit kardiovaskular dalam kalangan penuaan. - Vietnam.vn",
-      "published": "2026-12-03T10:20:53+00:00",
-      "summary": "Wilayah An Giang menjalankan latihan untuk mencegah penyakit kardiovaskular dalam kalangan penuaan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS19WOXVqVm9qcjdSV1pzVEJKeVpOZlhPZjdvLW1ZZTZrT3BfOE1vRXhKVjE4ME05WTJOYnFVd1poUmZnRHh1aS02Sk1BMnc0Sm5HVlk4V2tFa3pwSnlVU24zTEJBQ015blpDNnJuemtLODZKR2JTTS1JT0xsZEZhcEpVdF9hLTlOOXlzdXRMOFo0UQ?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "6680e5b59f06",
-      "title": "Diabetes meningkatkan beban: Berhati-hati dengan risiko menghidap penyakit ini sejak remaja. - Vietnam.vn",
-      "published": "2026-12-03T04:16:00+00:00",
-      "summary": "Diabetes meningkatkan beban: Berhati-hati dengan risiko menghidap penyakit ini sejak remaja.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWxGdTJ4VWJNWmYwMmVjOFhTeW9nRWdkVlo1X0Q5UEJxQ28wNU01SW1FU0F4djJWX0JXYTFpcGNMYnZKcm01dWYtbXBxcjYxVFd1bnJVblptWnlyOGJlNGVqTFI4TWRpUHRreUxtSWp0MktTd0VJM25sZFpyWFE3RWpBRGtETFQ2OTc5WVlEbjVFUEt1VEtMak5XaGR1OXA0c05ncVliOGE?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "dc7de27fc74b",
-      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka. - Vietnam.vn",
-      "published": "2026-12-02T13:31:46+00:00",
-      "summary": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "02a220f88382",
-      "title": "Alasan biasa peminum tegar telah disangkal oleh sains. - Vietnam.vn",
-      "published": "2026-12-01T18:02:19+00:00",
-      "summary": "Alasan biasa peminum tegar telah disangkal oleh sains.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbXVHOTdvWVVsaldRdHkxQ1RfUC04UjA2NUUwQnNlQXh3YkMxRFhQQm1JMU1tMDJNUVFWV3NMSXZpUnQ5QlUxTEkxU09paVlONDZiY29ESzNvZE1oVkNtbjRPZmh0cG9meGZDdi0xUGZHYU1TenoxU1l3SFVEQVBBQVNsV18wOTQ?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "afda2d646abc",
-      "title": "Kos manfaat perubatan Malaysia dijangka naik tahun depan - Harian Metro",
-      "published": "2026-11-30T09:55:01+00:00",
-      "summary": "Kos manfaat perubatan Malaysia dijangka naik tahun depan&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTzdFc0psT1c4b3dCWkx4U3JzNl8yTHZnNnYwenRoNXIxcTlOOE4wUllReHJyd2hQNHM2NVBzQWFnV3NOOEhSODNpTjFYS2xyZ3JJMWR2WllILWdsYVlBd185MnQ0bzhpcWloYnZGOWlIaG9uZWJNdWVrQ2FKNTlwYXpXTkF0cUFOTlFSOWNOMjkxSlZWTUNyeDZpcnY0SkRxaFFKZGNhX3bSAa4BQVVfeXFMUExxOEh3R1NCMXdhUHZKS0I3azA4VkN1Q2JpUW9QWXR5cm12MW94UkFLYkU2OFFoSzNiM09mRzNNaXBZN1lnR0x4bG1DZUtzMTVwSG40ZTgzekc1dnNWZHV4Z1ZKcGExa1JQbW9kX21TcGVVLVVzOEJjczFiUmxRdkVuMU5wTFBSWVRQSW85NlRaRWtTNi1qOWRObzI4VnZ2Z3NxLUJLaE5kaDhSRFdB?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "2a452acc5661",
-      "title": "Hanoi sedang meningkatkan saringan dan pengurusan penyakit tidak berjangkit dalam komuniti. - Vietnam.vn",
-      "published": "2026-11-29T13:29:22+00:00",
-      "summary": "Hanoi sedang meningkatkan saringan dan pengurusan penyakit tidak berjangkit dalam komuniti.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZEl3LThmOFpHcU12WUxVYUNobEZUYU4zRld0d0dWYUJqaW10NjZIR3YzUDNia1M3bXNnaWFSQnRNRnQtVnpPdTIzSmFreFBJU0hhdThXYnBodDlzZndseTVQdkNQXzZxd2M0Z29JVGFzMG1XeHVmR21pQzJONTNPYTBySmFueUxHSW5MYjJuOVlWM0g4cEtnMVR5M051Rzg?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "6839ab8ecaa8",
-      "title": "900 warga emas di komune My Thuan menerima pemeriksaan perubatan dan ubat-ubatan percuma. - Vietnam.vn",
-      "published": "2026-12-04T10:45:29+00:00",
-      "summary": "900 warga emas di komune My Thuan menerima pemeriksaan perubatan dan ubat-ubatan percuma.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWtuWFJqMHFlSXBnQ2JhOEduTHRseDQweWxOOE1PMnp1VVlqRHJvUFpYQzQ3bmpkTFVsQ3l6Z19iLURyTk1kZlJkdkdibEZTZkVPNXZFWUpIU08zSlJKekY2ekE5MXFmcFlLUE5MN0k3MGs2YU9BT2Vva2wyZkM0OVl6cTNzMi02TWRjTk5SQXpycXJneE9RSzJKRQ?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "51d8e6280c1d",
-      "title": "Hospital Besar Ba Ria akan mempunyai mesin MRI sebelum 30 April 2027. - Vietnam.vn",
-      "published": "2026-12-04T01:59:18+00:00",
-      "summary": "Hospital Besar Ba Ria akan mempunyai mesin MRI sebelum 30 April 2027.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2tRMlRXLVQ5SnFIU1dNX2dIajktN05rQzFFcFJ2Q1Z5MHpjWmlJN285LWdJRFdHa2NtQWduN3NMX2YxODVsWkUyWU92UlZvVEVueV9FV2NrejctQUcxWmtxanlhZzVTS0hHSFVhSG5QM3p5anI0c1ktRDA5QklOSmI0R2l6MzNqUDJaNi1n?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "73951f602b7a",
-      "title": "Semasa dimasukkan ke hospital kerana sakit belakang, seorang lelaki berusia 21 tahun secara tidak dijangka didapati mempunyai tumor yang jarang berlaku di usus kecilnya. - Vietnam.vn",
-      "published": "2026-12-04T01:57:19+00:00",
-      "summary": "Semasa dimasukkan ke hospital kerana sakit belakang, seorang lelaki berusia 21 tahun secara tidak dijangka didapati mempunyai tumor yang jarang berlaku di usus kecilnya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONnVzaTdmTVctNVhRS29ObmdaZnJWZ1pSY3lrclUxM3RhMWstcTg0bnJqdEwyQUktSTVhYlliWFJGNDJKX3VLSE5ES3NYaDFvV1RHc2p6RjdmZlBOSzk3dVkyQmpWVzJRcnM5T2p5YkZHTHZMS3NHZTBzSGtQYWhvNkxQRUM2bnpub0lJZTB0QlgzS05QaWtDOW55RmQ5U3NXTnIyUERPd09WQzRZa0NKY1hDaDZrUGxk?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "95d9dec7cc86",
-      "title": "Pemeriksaan mata percuma dan konsultasi penjagaan untuk 50 orang cacat penglihatan. - Vietnam.vn",
-      "published": "2026-12-03T21:39:43+00:00",
-      "summary": "Pemeriksaan mata percuma dan konsultasi penjagaan untuk 50 orang cacat penglihatan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNVFCaHN4YlVaUTFwWWVJR29tcmM0ZGExQXZKV05MZUJKRjNCNFlfYzVvbjVjbmhmeW1MWlBvUVd3bEljdXRvOXdqMTF4Q0lSOGJHam1GZlhxQ0VqVzY3ZXdHVUdySEhTVzRCYXRxeE1TNVBxcTFMUlA1UldubFlrZXE3c19HbXU4aGc?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "d7d385ada7a6",
-      "title": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan - TRDI.my",
-      "published": "2026-12-02T07:25:17+00:00",
-      "summary": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0FBLWZ0Zy15bkdjS09rN2xqOWxOREk4cXJyX01IOXBwcTdJaTVQWUpSZ0M3V1FiUUEwci1HSldubnQtd0ZEOVcwNTJQQlczb1FYR01ZZllvTTJmQVBodFowclA0U0otejZOeHVsSFcxaUM1VEhEb0hKXzNsLUhyRDhOeURlZ1NqWWlWcGx3WnFSZDU2RWtDTS1tdGxkYjZUVUJXaEdB?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "210e4c0b9150",
-      "title": "“Kali terakhir jumpa anak awal Oktober!” – Haqiem Stopa tunggu kes mahkamah selesai… Akan bongkar cerita sebenar - mStar",
-      "published": "2026-12-02T06:01:00+00:00",
-      "summary": "“Kali terakhir jumpa anak awal Oktober!” – Haqiem Stopa tunggu kes mahkamah selesai… Akan bongkar cerita sebenar&nbsp;&nbsp;mStar",
-      "sources": [
-        {
-          "name": "mStar",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaG1ZeENYbGlxRmNNQWlwS0o4SEJkQTBBOUctQjl3Z3RpZDBDQ1B6aDJkajRWQkVsNWJEZTktOWZybUxLMWNZazdLWjhjdnp2cVhPRVo0Q0dEZDJ5U0VCYndQQmlqaWNpU3VPTlFoVW5LR1Q5ZEtsYk1DQkZXaEFIcHdCc2xFSmFsY0RlSEZVNmZ3UWpfcGd3RlFRNGltaGZ5SlZoYlNBWHZTclNBZ0cxdElwSE9nWVBtaW9WcEI1MktWNXB1akFnRzk5T21vNzl1V29Ta1lnUEN1N05fTzdFY2lUdw?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "3c4e619890bd",
-      "title": "Lao Cai: Pemeriksaan mata percuma dan hadiah bernilai 100 juta VND diberikan kepada penduduk di kawasan sempadan Trinh Tuong. - Vietnam.vn",
-      "published": "2026-11-28T15:02:34+00:00",
-      "summary": "Lao Cai: Pemeriksaan mata percuma dan hadiah bernilai 100 juta VND diberikan kepada penduduk di kawasan sempadan Trinh Tuong.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmdxSGoyakRYTWNPbllJUWFxNnNGcHpVbmpJVGZ5T2gyTV9BNnpDTU9Na0QtaEN4bkREcWVoQ2h3WlZCNTl6VV9mdVJTQ2JKWm1vcTJGOTVrZ0xreGU0cUVBNzBoTWVTNzM1MWYyQUNIOExKR2RTOUFIUGlXcU0xNUZrWTctbDdLSVB5LU55aHM2M3hsZGVtdnJ4dGNqN1FJTXdOVnJicFlTVnJrMUVxbFlRSERVU2I5QW13?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
+      "query": "FIRES"
     }
   ]
 }
