@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-04T21:41:22.310760+00:00",
-  "total_count": 52,
-  "matched_count": 27,
+  "last_updated": "2026-12-05T03:06:32.356770+00:00",
+  "total_count": 56,
+  "matched_count": 29,
   "news": [
+    {
+      "id": "c8299bad56e0",
+      "title": "BNM: MediAsas part of broader push to tackle rising healthcare costs",
+      "published": "2026-12-05T00:47:00+00:00",
+      "summary": "KUALA LUMPUR, Dec 5 — MediAsas is being introduced as an additional medical insurance and takaful option designed to bal...",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/05/bnm-mediasas-part-of-broader-push-to-tackle-rising-healthcare-costs/246000"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "20754482273e",
+      "title": "Berapa lama masa yang diperlukan untuk melihat keputusan pemeriksaan arteri koronari?",
+      "published": "2026-12-04T10:45:29+00:00",
+      "summary": "Berapa lama masa yang diperlukan untuk melihat keputusan pemeriksaan arteri koronari?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUkx6Ul9ORHRqdHYycDVOV2QxR2JabW5Cd3RfMU9fNHY2SmZzMmhQdnJlZ1UzcWtCaFV0eGxVYjBERVlWVEVHUi04SEVyTXJNckhNRGlGWF9ERU1ZSkxpb1RVSk9KUjI0ejNBWDZxeGFiek5qUV9QaWpQbm9CbG9NZDIzS2Q?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6839ab8ecaa8",
+      "title": "900 warga emas di komune My Thuan menerima pemeriksaan perubatan dan ubat-ubatan percuma.",
+      "published": "2026-12-04T10:45:29+00:00",
+      "summary": "900 warga emas di komune My Thuan menerima pemeriksaan perubatan dan ubat-ubatan percuma.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWtuWFJqMHFlSXBnQ2JhOEduTHRseDQweWxOOE1PMnp1VVlqRHJvUFpYQzQ3bmpkTFVsQ3l6Z19iLURyTk1kZlJkdkdibEZTZkVPNXZFWUpIU08zSlJKekY2ekE5MXFmcFlLUE5MN0k3MGs2YU9BT2Vva2wyZkM0OVl6cTNzMi02TWRjTk5SQXpycXJneE9RSzJKRQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "e0951e1bbe1d",
       "title": "Breaking News: People With Health Insurance Are Using It — Dr Vekneswaraj Arumugam",
@@ -12,32 +51,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/breaking-news-people-with-health-insurance-are-using-it-dr-vekneswaraj-arumugam/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d6586c49a993",
-      "title": "Jobless duo claim trial to burgling Sentul doctor’s home over RM10,000 haul",
-      "published": "2026-12-04T08:19:00+00:00",
-      "summary": "KUALA LUMPUR, Dec 4 — Two unemployed men pleaded not guilty in the Sessions Court here today to charges of housebreaking...",
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/04/jobless-duo-claim-trial-to-burgling-sentul-doctors-home-over-rm10000-haul/245948"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "77f7b2f89e2a",
-      "title": "Terima kasih doa untuk syurga saya - Azhan Rani kongsi keadaan jantung, paru-paru ibu lemah, kini berehat di rumah | SinarPlus",
-      "published": "2026-12-04T07:02:00+00:00",
-      "summary": "Terima kasih doa untuk syurga saya - Azhan Rani kongsi keadaan jantung, paru-paru ibu lemah, kini berehat di rumah | SinarPlus&nbsp;&nbsp;SinarPlus",
-      "sources": [
-        {
-          "name": "SinarPlus",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSm9KQU1ZTTZSZGRKeEo2VVFoZUF6UXNCRU5rc1VMQXJMRW13U01Td3h1azRRaHNsTlhwNTVfMVpTdEQtMHNLUmw3NjlrMkZqXzAxSUdRU1Bhdl8tRDdJMFdva3FDY1MwWUoxOW1SdGo4QlJ5eTVLb3BRUnBsTWg2S3k3bE9rTElrNE9kakp2Ul9Wc1BqMVFlYVJRZlNES2hMWmtHam43bERrSGp4cTYwakJLTWpFNV9lUmNCWXRnVWlEcUNKN1czMlhldWpRamxTSWJLTkVNUmpJSjhuQUh6VDJfS3E3cjNUNmNYSHlhMFNEbjlBd1JRbm12WWYtVkJNMGttblJpQ1AydmVXTjk1V1o4Z08wUXhrMjM1a9IBZEFVX3lxTFBDODk5T05GLUtjLU5acjhkWUpHQUdMRmcwTlhMWHVXZnMyWml0dEU1VnpycWlFd1lxQUQ3VTNBS2treGtwWHgzSzdkMVJzcjY2end4Tks3TUg5bFQwZkdfc2V4Ukw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -101,33 +114,66 @@
       "matched_keywords": []
     },
     {
-      "id": "7a5963a0e443",
-      "title": "Fosun's Global Anti-Malaria Efforts Selected for United Nations Global Compact's 2026 Representative Cases of Chinese Enterprises' Sustainable Overseas Expansion - Kosmo Online",
-      "published": "2026-12-03T22:15:00+00:00",
-      "summary": "Fosun's Global Anti-Malaria Efforts Selected for United Nations Global Compact's 2026 Representative Cases of Chinese Enterprises' Sustainable Overseas Expansion&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMXNjbTdnWjg5TTFWaGVZUi1VajA5VTMyanBYSklZdU94dDJzT3BSV3dXbWRUd2NsWFFidXZpWFdWRDhranM2VFhobjhtVnNNUm5rWmJBU3l6d0ZBclVIcGRQOVh3ZENaSVNleTdmNFdFaEFaVkpGcFEwUmxINXpXSXc3RzRibDRLclkyYUxzcG1sUFBRVVAwejlKUnN2akZIYURWNTROODFOcGZWQWFZb19YeDdNU1FFOVdTNDhoc2d0cjV2WXpRRmpzS1RJWmI3Skg2UTlqc3lqS3k2Tmt3ZkVmajBJMTlvTlBLSTdxLW5GS1p4SUtCLVRoNlM0dGl1ZTR5Zzd4NXJhV0w5eWNuOXpfRVlOMVk0WXJHUmlBci0?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria"
-        }
-      ]
-    },
-    {
-      "id": "eabf2e86fc14",
-      "title": "Apa yang terjadi kepada lelaki yang kau selamatkan dari kereta api?",
-      "published": "2026-12-03T17:37:43+00:00",
-      "summary": "Apa yang terjadi kepada lelaki yang kau selamatkan dari kereta api?&nbsp;&nbsp;Vietnam.vn",
+      "id": "51d8e6280c1d",
+      "title": "Hospital Besar Ba Ria akan mempunyai mesin MRI sebelum 30 April 2027.",
+      "published": "2026-12-04T01:59:18+00:00",
+      "summary": "Hospital Besar Ba Ria akan mempunyai mesin MRI sebelum 30 April 2027.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbkVUMEhDVUYwN0dOMzgtWkJpaDU0Snp3THRjZktUZGtYMkRtMDY5RU5XYjBTOGRDdlEwUmxmLWs3REZ4X25zdlBmWGhpcWV4Y205QXRxd1FhU0QxcXUydnBqUEJLdnFMTk5WLUI1WFh3TEFDWFdQcnpKcHpiZ0RhNXVyWGljMF8tWEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2tRMlRXLVQ5SnFIU1dNX2dIajktN05rQzFFcFJ2Q1Z5MHpjWmlJN285LWdJRFdHa2NtQWduN3NMX2YxODVsWkUyWU92UlZvVEVueV9FV2NrejctQUcxWmtxanlhZzVTS0hHSFVhSG5QM3p5anI0c1ktRDA5QklOSmI0R2l6MzNqUDJaNi1n?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "73951f602b7a",
+      "title": "Semasa dimasukkan ke hospital kerana sakit belakang, seorang lelaki berusia 21 tahun secara tidak dijangka didapati mempunyai tumor yang jarang berlaku di usus kecilnya.",
+      "published": "2026-12-04T01:57:19+00:00",
+      "summary": "Semasa dimasukkan ke hospital kerana sakit belakang, seorang lelaki berusia 21 tahun secara tidak dijangka didapati mempunyai tumor yang jarang berlaku di usus kecilnya.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONnVzaTdmTVctNVhRS29ObmdaZnJWZ1pSY3lrclUxM3RhMWstcTg0bnJqdEwyQUktSTVhYlliWFJGNDJKX3VLSE5ES3NYaDFvV1RHc2p6RjdmZlBOSzk3dVkyQmpWVzJRcnM5T2p5YkZHTHZMS3NHZTBzSGtQYWhvNkxQRUM2bnpub0lJZTB0QlgzS05QaWtDOW55RmQ5U3NXTnIyUERPd09WQzRZa0NKY1hDaDZrUGxk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0d8a2313d91e",
+      "title": "Membangunkan sistem teleperubatan di Hanoi:",
+      "published": "2026-12-04T00:08:07+00:00",
+      "summary": "Membangunkan sistem teleperubatan di Hanoi:&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRkdMdHdwWGdwcWJXLVhBUE14dWJJNGhOTjlUQUxPWTNUaDRuWi0zSHZiNHdaNVlKVF9tN0ItOER3ZndyeHR1OXBheTlHRmZJLWFZSVl0cGx6d2E4NTIzcmQtVjJHMmcwYURLV2ptV09BNmNBOVgxR0ZEdHh6MXFFQg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "95d9dec7cc86",
+      "title": "Pemeriksaan mata percuma dan konsultasi penjagaan untuk 50 orang cacat penglihatan.",
+      "published": "2026-12-03T21:39:43+00:00",
+      "summary": "Pemeriksaan mata percuma dan konsultasi penjagaan untuk 50 orang cacat penglihatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNVFCaHN4YlVaUTFwWWVJR29tcmM0ZGExQXZKV05MZUJKRjNCNFlfYzVvbjVjbmhmeW1MWlBvUVd3bEljdXRvOXdqMTF4Q0lSOGJHam1GZlhxQ0VqVzY3ZXdHVUdySEhTVzRCYXRxeE1TNVBxcTFMUlA1UldubFlrZXE3c19HbXU4aGc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5655cbee6789",
+      "title": "Saya tidak membeli satu pun produk baharu tahun ini, tetapi saya masih memberi Apple lebih €550 - Letem světem Applem",
+      "published": "2026-12-03T19:03:38+00:00",
+      "summary": "Saya tidak membeli satu pun produk baharu tahun ini, tetapi saya masih memberi Apple lebih €550&nbsp;&nbsp;Letem světem Applem",
+      "sources": [
+        {
+          "name": "Letem světem Applem",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTHNyWlRpb0NGeGROUDY4b2JNd1B0Wk1QLXF5c1pza0xPc0RwdjI0ak4zczY5RURlMzJLazMyb3NRWjEwSk1SZEZVMld5T0hfcjZyMFZxT3ZCYWljMVg0TDM2RV92ZGtKRUlHcTl5ZTlTSU5hUnhURHFnVDh0Mm1MOTNUdWFNSVE1OHhrTEFCQzAtQ1dLSl9Mbl9YeUUxck45MFotRzdTYS1jd1VuNXpMcm1CQmk5dldjcFducDJHVQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -171,14 +217,14 @@
       ]
     },
     {
-      "id": "baa81a6ff5bc",
-      "title": "Tiga orang yang pulang dari Afrika telah dijangkiti malaria; berwaspada kerana penyakit ini boleh membawa maut dengan cepat.",
-      "published": "2026-12-03T12:52:29+00:00",
-      "summary": "Tiga orang yang pulang dari Afrika telah dijangkiti malaria; berwaspada kerana penyakit ini boleh membawa maut dengan cepat.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b9e27c85ef13",
+      "title": "Tiga orang yang pulang dari Tanzania dijangkiti malaria, dan satu kes telah berkembang menjadi bentuk malignan.",
+      "published": "2026-12-03T12:52:21+00:00",
+      "summary": "Tiga orang yang pulang dari Tanzania dijangkiti malaria, dan satu kes telah berkembang menjadi bentuk malignan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2FGdzE2bXBXMU5mQ3hrdURnaF9fc000NWZrQWRvWFdXblNKaTVvN25faUlGNGRPOG5neXFXakIxS2JSU2FqZ05UbjNuOXh6d0tqZ3lxeG80QWlYeUZtUzFhTEkwazlDMkZYY2NmemhLdUp0TERxbkFJZWd0VDFHZFVLMEtPQjc0QW9SYWRjdzJ6Z2RNX2Y2RlJDSjlCeDl1YzY4OWNEVm1SYjhZVWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORUoxaURoZ1NSeGtqZHVtYUh6Q3VOd3hYRzN3WW83Z2Vjb1ByNkNkZ0xSVW9UalZOVDczejctMDk1aTYzcGtLNVlRVmdLd043MEY1VHlBaURoQTUyd0pzaGlWRE56SVRMd1FucGpIcXRWY0xTYWJZM3FLQlN1NGY3cVNnTHFEWHlvSmxXVzdic2ZfRkktb3l3T1BJaUpJN08y?oc=5"
         }
       ],
       "matched_keywords": [
@@ -190,14 +236,342 @@
       ]
     },
     {
-      "id": "b9e27c85ef13",
-      "title": "Tiga orang yang pulang dari Tanzania dijangkiti malaria, dan satu kes telah berkembang menjadi bentuk malignan.",
-      "published": "2026-12-03T12:52:21+00:00",
-      "summary": "Tiga orang yang pulang dari Tanzania dijangkiti malaria, dan satu kes telah berkembang menjadi bentuk malignan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1c5a42627abd",
+      "title": "Pengesanan penyakit awal dan peningkatan kapasiti penjagaan kesihatan primer.",
+      "published": "2026-12-03T12:20:23+00:00",
+      "summary": "Pengesanan penyakit awal dan peningkatan kapasiti penjagaan kesihatan primer.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORUoxaURoZ1NSeGtqZHVtYUh6Q3VOd3hYRzN3WW83Z2Vjb1ByNkNkZ0xSVW9UalZOVDczejctMDk1aTYzcGtLNVlRVmdLd043MEY1VHlBaURoQTUyd0pzaGlWRE56SVRMd1FucGpIcXRWY0xTYWJZM3FLQlN1NGY3cVNnTHFEWHlvSmxXVzdic2ZfRkktb3l3T1BJaUpJN08y?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mNms3a0dsRkE3bEZsQXNJMVN1XzhJYXh1ZFoyTXlmeU1sWV83OFl2bHZKRmV0Ml8wUHhjV2dnYlVvdTNhQlp2MEFWcW9nU0hyOWsyVEpwQTNPQkhQd2NKRklham9iSUM2a1BPeEFxUGxNMWFRVXRpRXF6S3VwQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c5a515b914d3",
+      "title": "Wilayah An Giang menjalankan latihan untuk mencegah penyakit kardiovaskular dalam kalangan penuaan.",
+      "published": "2026-12-03T10:20:53+00:00",
+      "summary": "Wilayah An Giang menjalankan latihan untuk mencegah penyakit kardiovaskular dalam kalangan penuaan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS19WOXVqVm9qcjdSV1pzVEJKeVpOZlhPZjdvLW1ZZTZrT3BfOE1vRXhKVjE4ME05WTJOYnFVd1poUmZnRHh1aS02Sk1BMnc0Sm5HVlk4V2tFa3pwSnlVU24zTEJBQ015blpDNnJuemtLODZKR2JTTS1JT0xsZEZhcEpVdF9hLTlOOXlzdXRMOFo0UQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular"
+        }
+      ]
+    },
+    {
+      "id": "10c7665fbc6f",
+      "title": "Carers Are Professionals, And It’s Time We Treated Them As Such — Greg King",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Carers are not just staff, and they are not 3D workers. It is time we treated them as the professionals they are. The post Carers Are Professionals, And It’s Time We Treated Them As Such — Greg King appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/carers-are-professionals-and-its-time-we-treated-them-as-such-greg-king/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6198717932b4",
+      "title": "Getting Home Does Not Always Mean Getting Back To Normal",
+      "published": "2026-12-03T06:00:00+00:00",
+      "summary": "For older adults and people living with chronic conditions, the effects of serious respiratory infections such as influenza, RSV, and pneumococcal pneumonia can reach the heart, place extra demands on other organs, and continue after discharge. The post Getting Home Does Not Always Mean Getting Back To Normal appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/getting-home-does-not-always-mean-getting-back-to-normal/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6680e5b59f06",
+      "title": "Diabetes meningkatkan beban: Berhati-hati dengan risiko menghidap penyakit ini sejak remaja.",
+      "published": "2026-12-03T04:16:00+00:00",
+      "summary": "Diabetes meningkatkan beban: Berhati-hati dengan risiko menghidap penyakit ini sejak remaja.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWxGdTJ4VWJNWmYwMmVjOFhTeW9nRWdkVlo1X0Q5UEJxQ28wNU01SW1FU0F4djJWX0JXYTFpcGNMYnZKcm01dWYtbXBxcjYxVFd1bnJVblptWnlyOGJlNGVqTFI4TWRpUHRreUxtSWp0MktTd0VJM25sZFpyWFE3RWpBRGtETFQ2OTc5WVlEbjVFUEt1VEtMak5XaGR1OXA0c05ncVliOGE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        }
+      ]
+    },
+    {
+      "id": "4d4bd1e89c3c",
+      "title": "BNM Says Contestability Period And No-Look-Back Are ‘Two Different Concepts’",
+      "published": "2026-12-03T03:40:00+00:00",
+      "summary": "BNM says a proposed 7-year no-look-back period doesn't alter the existing 2-year contestability period and that both \"work together\", even though 2-year contestability is only legally mandated for life insurance/family takaful, not medical, under FSA/IFSA. The post BNM Says Contestability Period And No-Look-Back Are ‘Two Different Concepts’ appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/bnm-says-contestability-period-and-no-look-back-are-two-different-concepts/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6bdac7d4e735",
+      "title": "Patients Can Get Their Life Back With Innovative Medicines: PhAMA",
+      "published": "2026-12-03T02:00:00+00:00",
+      "summary": "PhAMA says Malaysia must look beyond drug prices to assess the value of innovative medicines, like 5-year survival for advanced lung cancer or enabling patients to return to work. New medicines are launched in Malaysia 4 to 5 years after US/Europe launch. The post Patients Can Get Their Life Back With Innovative Medicines: PhAMA appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "dc7de27fc74b",
+      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
+      "published": "2026-12-02T13:31:46+00:00",
+      "summary": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "Kebimbangan"
+        }
+      ]
+    },
+    {
+      "id": "57de1c64cb0f",
+      "title": "Buat pertama kalinya di Vietnam, penggantian injap aorta transkateter telah dilakukan pada pesakit dengan regurgitasi aorta terpencil yang teruk.",
+      "published": "2026-12-02T13:31:45+00:00",
+      "summary": "Buat pertama kalinya di Vietnam, penggantian injap aorta transkateter telah dilakukan pada pesakit dengan regurgitasi aorta terpencil yang teruk.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcDRsSWpZSVpWcnJ5eWtJc2NtM1o5MnBmYkJlQ3BhVS1CRmlOY2ZfdGJoRXU1RjNUdExaNzg1SEVCY3JrQktFS0JzT2VXV0ZPM2c1R3BjSkJmUHMtZEtaZEhqLTl1ci1zN01IbTJHYUkwUmc1NU9VRDdYYzBMMEN3el9objhsTkY3UEV2a3pMWmZpZXRFOWlYSWx4N05US29KT290em1xSGw5M0lmeko1UUV0ci1manVwZ3BLcXRkMEZRdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3b882a7eea43",
+      "title": "Doktor anda: Lindungi kesihatan anda secara proaktif dalam menghadapi pencemaran udara.",
+      "published": "2026-12-02T13:31:45+00:00",
+      "summary": "Doktor anda: Lindungi kesihatan anda secara proaktif dalam menghadapi pencemaran udara.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM3liSXVOajNSSVJqTGhvcklSb21Vb3FKSEp0YlpOUlNRRUh0d0txM0NPd0NWVEV5SjZtdVJRNEZkSDdwdDJiRTZibm1MZjlMN0x5SHJUOFBLUjlId1JUTGtOaXg0UTBUa0NRajY5aHdIVkhXOEktZ2xjNjRvbkNUYXgxazdnQkJqTDFYeHZ0NjBpX3NCY3d2andDa1JrdjhpS3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "423448f89b51",
+      "title": "Why Seven Years Of Claims Contestability Is The Wrong Cure For Malaysia’s Medical Insurance Ills",
+      "published": "2026-12-02T08:46:24+00:00",
+      "summary": "The US, for all its insurance market’s flaws, generally limits the incontestability window to 2 years for individual health policies outside ACA-compliant markets. If 2 years is sufficient for the world’s largest insurance market, why does Malaysia need 7? The post Why Seven Years Of Claims Contestability Is The Wrong Cure For Malaysia’s Medical Insurance Ills appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/why-seven-years-of-claims-contestability-is-the-wrong-cure-for-malaysias-medical-insurance-ills/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d7d385ada7a6",
+      "title": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan",
+      "published": "2026-12-02T07:25:17+00:00",
+      "summary": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0FBLWZ0Zy15bkdjS09rN2xqOWxOREk4cXJyX01IOXBwcTdJaTVQWUpSZ0M3V1FiUUEwci1HSldubnQtd0ZEOVcwNTJQQlczb1FYR01ZZllvTTJmQVBodFowclA0U0otejZOeHVsSFcxaUM1VEhEb0hKXzNsLUhyRDhOeURlZ1NqWWlWcGx3WnFSZDU2RWtDTS1tdGxkYjZUVUJXaEdB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "210e4c0b9150",
+      "title": "“Kali terakhir jumpa anak awal Oktober!” – Haqiem Stopa tunggu kes mahkamah selesai… Akan bongkar cerita sebenar",
+      "published": "2026-12-02T06:01:00+00:00",
+      "summary": "“Kali terakhir jumpa anak awal Oktober!” – Haqiem Stopa tunggu kes mahkamah selesai… Akan bongkar cerita sebenar&nbsp;&nbsp;mStar",
+      "sources": [
+        {
+          "name": "mStar",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaG1ZeENYbGlxRmNNQWlwS0o4SEJkQTBBOUctQjl3Z3RpZDBDQ1B6aDJkajRWQkVsNWJEZTktOWZybUxLMWNZazdLWjhjdnp2cVhPRVo0Q0dEZDJ5U0VCYndQQmlqaWNpU3VPTlFoVW5LR1Q5ZEtsYk1DQkZXaEFIcHdCc2xFSmFsY0RlSEZVNmZ3UWpfcGd3RlFRNGltaGZ5SlZoYlNBWHZTclNBZ0cxdElwSE9nWVBtaW9WcEI1MktWNXB1akFnRzk5T21vNzl1V29Ta1lnUEN1N05fTzdFY2lUdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "11d28b15d413",
+      "title": "Hanoi diselubungi debu halus PM2.5, zarah 30 kali lebih kecil daripada sehelai rambut manusia, menembusi jauh ke dalam paru-paru dan mengancam jantung dan otak.",
+      "published": "2026-12-02T04:15:08+00:00",
+      "summary": "Hanoi diselubungi debu halus PM2.5, zarah 30 kali lebih kecil daripada sehelai rambut manusia, menembusi jauh ke dalam paru-paru dan mengancam jantung dan otak.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY2I0eHNXVm53eVA2UWFXQWsxYW9aYmJ2b2FaSEx5VDVzaTZEZFJHREVNaXBaUjF4Nmc5UXJfX1ZaazhMaFp4NFpaNll0YUEwUUFWbnhvT0o5c1dETDJlclF2dURYR0pBRHFRWDEtRDhtdkpoOTRUZ1R3RFZLREd4NHFFbjN5YzlGek1UVjAyRHpCMEVZSEJRQm5mR19vRUtKLWVOdkdGeXprMU5FMWJNR2VrdTc0MFM5S2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "80bb73793761",
+      "title": "Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services",
+      "published": "2026-12-02T03:30:00+00:00",
+      "summary": "Assunta Hospital and Curie Oncology aim to deliver cancer care across the full continuum, from prevention, screening, and diagnosis to treatment, rehabilitation, survivorship support, and palliative care. The post Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "02a220f88382",
+      "title": "Alasan biasa peminum tegar telah disangkal oleh sains.",
+      "published": "2026-12-01T18:02:19+00:00",
+      "summary": "Alasan biasa peminum tegar telah disangkal oleh sains.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbXVHOTdvWVVsaldRdHkxQ1RfUC04UjA2NUUwQnNlQXh3YkMxRFhQQm1JMU1tMDJNUVFWV3NMSXZpUnQ5QlUxTEkxU09paVlONDZiY29ESzNvZE1oVkNtbjRPZmh0cG9meGZDdi0xUGZHYU1TenoxU1l3SFVEQVBBQVNsV18wOTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "afda2d646abc",
+      "title": "Kos manfaat perubatan Malaysia dijangka naik tahun depan - Harian Metro",
+      "published": "2026-11-30T09:55:01+00:00",
+      "summary": "Kos manfaat perubatan Malaysia dijangka naik tahun depan&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTzdFc0psT1c4b3dCWkx4U3JzNl8yTHZnNnYwenRoNXIxcTlOOE4wUllReHJyd2hQNHM2NVBzQWFnV3NOOEhSODNpTjFYS2xyZ3JJMWR2WllILWdsYVlBd185MnQ0bzhpcWloYnZGOWlIaG9uZWJNdWVrQ2FKNTlwYXpXTkF0cUFOTlFSOWNOMjkxSlZWTUNyeDZpcnY0SkRxaFFKZGNhX3bSAa4BQVVfeXFMUExxOEh3R1NCMXdhUHZKS0I3azA4VkN1Q2JpUW9QWXR5cm12MW94UkFLYkU2OFFoSzNiM09mRzNNaXBZN1lnR0x4bG1DZUtzMTVwSG40ZTgzekc1dnNWZHV4Z1ZKcGExa1JQbW9kX21TcGVVLVVzOEJjczFiUmxRdkVuMU5wTFBSWVRQSW85NlRaRWtTNi1qOWRObzI4VnZ2Z3NxLUJLaE5kaDhSRFdB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "348d760383ec",
+      "title": "Bác sĩ giành lại sự sống cho người mẹ trẻ suy đa tạng",
+      "published": "2026-11-29T13:29:23+00:00",
+      "summary": "Bác sĩ giành lại sự sống cho người mẹ trẻ suy đa tạng&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWHVybS1WNVZtaW9iRzZwbjM4Yk9CUVpxZkJzV202V1VxYlZMU3BRVXl0ZjR1S1M0Vng5S1RESWhsS2lnZ0h3Qm80M1c4QXFRS09pNU1RZUxzX2ZaN1lzR3ZCUUtlOUIyOUZCdl82cmN5M1YyblNyaXFMZ3F3VEFEbzdGeWxhZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2a452acc5661",
+      "title": "Hanoi sedang meningkatkan saringan dan pengurusan penyakit tidak berjangkit dalam komuniti.",
+      "published": "2026-11-29T13:29:22+00:00",
+      "summary": "Hanoi sedang meningkatkan saringan dan pengurusan penyakit tidak berjangkit dalam komuniti.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZEl3LThmOFpHcU12WUxVYUNobEZUYU4zRld0d0dWYUJqaW10NjZIR3YzUDNia1M3bXNnaWFSQnRNRnQtVnpPdTIzSmFreFBJU0hhdThXYnBodDlzZndseTVQdkNQXzZxd2M0Z29JVGFzMG1XeHVmR21pQzJONTNPYTBySmFueUxHSW5MYjJuOVlWM0g4cEtnMVR5M051Rzg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fcde9f76e9b0",
+      "title": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-11-29T08:00:00+00:00",
+      "summary": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "masalah jantung"
+        }
+      ]
+    },
+    {
+      "id": "3c4e619890bd",
+      "title": "Lao Cai: Pemeriksaan mata percuma dan hadiah bernilai 100 juta VND diberikan kepada penduduk di kawasan sempadan Trinh Tuong.",
+      "published": "2026-11-28T15:02:34+00:00",
+      "summary": "Lao Cai: Pemeriksaan mata percuma dan hadiah bernilai 100 juta VND diberikan kepada penduduk di kawasan sempadan Trinh Tuong.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmdxSGoyakRYTWNPbllJUWFxNnNGcHpVbmpJVGZ5T2gyTV9BNnpDTU9Na0QtaEN4bkREcWVoQ2h3WlZCNTl6VV9mdVJTQ2JKWm1vcTJGOTVrZ0xreGU0cUVBNzBoTWVTNzM1MWYyQUNIOExKR2RTOUFIUGlXcU0xNUZrWTctbDdLSVB5LU55aHM2M3hsZGVtdnJ4dGNqN1FJTXdOVnJicFlTVnJrMUVxbFlRSERVU2I5QW13?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7a5963a0e443",
+      "title": "Fosun's Global Anti-Malaria Efforts Selected for United Nations Global Compact's 2026 Representative Cases of Chinese Enterprises' Sustainable Overseas Expansion - Kosmo Online",
+      "published": "2026-12-03T22:15:00+00:00",
+      "summary": "Fosun's Global Anti-Malaria Efforts Selected for United Nations Global Compact's 2026 Representative Cases of Chinese Enterprises' Sustainable Overseas Expansion&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMXNjbTdnWjg5TTFWaGVZUi1VajA5VTMyanBYSklZdU94dDJzT3BSV3dXbWRUd2NsWFFidXZpWFdWRDhranM2VFhobjhtVnNNUm5rWmJBU3l6d0ZBclVIcGRQOVh3ZENaSVNleTdmNFdFaEFaVkpGcFEwUmxINXpXSXc3RzRibDRLclkyYUxzcG1sUFBRVVAwejlKUnN2akZIYURWNTROODFOcGZWQWFZb19YeDdNU1FFOVdTNDhoc2d0cjV2WXpRRmpzS1RJWmI3Skg2UTlqc3lqS3k2Tmt3ZkVmajBJMTlvTlBLSTdxLW5GS1p4SUtCLVRoNlM0dGl1ZTR5Zzd4NXJhV0w5eWNuOXpfRVlOMVk0WXJHUmlBci0?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria"
+        }
+      ]
+    },
+    {
+      "id": "baa81a6ff5bc",
+      "title": "Tiga orang yang pulang dari Afrika telah dijangkiti malaria; berwaspada kerana penyakit ini boleh membawa maut dengan cepat.",
+      "published": "2026-12-03T12:52:29+00:00",
+      "summary": "Tiga orang yang pulang dari Afrika telah dijangkiti malaria; berwaspada kerana penyakit ini boleh membawa maut dengan cepat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2FGdzE2bXBXMU5mQ3hrdURnaF9fc000NWZrQWRvWFdXblNKaTVvN25faUlGNGRPOG5neXFXakIxS2JSU2FqZ05UbjNuOXh6d0tqZ3lxeG80QWlYeUZtUzFhTEkwazlDMkZYY2NmemhLdUp0TERxbkFJZWd0VDFHZFVLMEtPQjc0QW9SYWRjdzJ6Z2RNX2Y2RlJDSjlCeDl1YzY4OWNEVm1SYjhZVWc?oc=5"
         }
       ],
       "matched_keywords": [
@@ -228,58 +602,6 @@
       ]
     },
     {
-      "id": "5fd366cac0db",
-      "title": "'Ayah baru meninggal, saya cuma nak kerja bantu ibu' - Calon SPM terkilan terpaksa duduki semula peperiksaan - Harian Metro",
-      "published": "2026-12-03T09:09:43+00:00",
-      "summary": "'Ayah baru meninggal, saya cuma nak kerja bantu ibu' - Calon SPM terkilan terpaksa duduki semula peperiksaan&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVEh2MndEMldSTEloSGRLWllLYXMwaHc5dGZxWk1SOVdGR2M2TTBLQlRWQTZDRDZ4YmZYbFMtakhvaHU1akxNZFZMa0VFUVNJVXI2WTN6OXNoQ2pWWUt4RERETjRBbV93WWVLcW9DUmxFSEQ3bFBzejF2cjJmNTlxTTFpaUdHcDZpZTY0a04wM01pbTNNXzRJbG1vU2kzZmJWSS1zNFJrNDZWOTlobDBSMDRYUGwySnZvOW40REFnclbSAcABQVVfeXFMTlRIdjJ3RDJXUkxJaEhkS1pZS2FzMGh3OXRmcVpNUjlXRkdjNk0wS0JUVkE2Q0Q2eGJmWGxTLWpIb2h1NWpMTWRWTGtFRVFTSVVyNlkzejlzaENqVllLeERERE40QW1fd1llS3FvQ1JsRUhEN2xQc3oxdnIyZjU5cU0xaWlHR3A2aWU2NGtOMDNNaW0zTV80SWxtb1NpM2ZiVkktczRSazQ2Vjk5aGwwUjA0WFBsMkp2bzluNERBZ3JW?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "10c7665fbc6f",
-      "title": "Carers Are Professionals, And It’s Time We Treated Them As Such — Greg King",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Carers are not just staff, and they are not 3D workers. It is time we treated them as the professionals they are. The post Carers Are Professionals, And It’s Time We Treated Them As Such — Greg King appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/carers-are-professionals-and-its-time-we-treated-them-as-such-greg-king/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6198717932b4",
-      "title": "Getting Home Does Not Always Mean Getting Back To Normal",
-      "published": "2026-12-03T06:00:00+00:00",
-      "summary": "For older adults and people living with chronic conditions, the effects of serious respiratory infections such as influenza, RSV, and pneumococcal pneumonia can reach the heart, place extra demands on other organs, and continue after discharge. The post Getting Home Does Not Always Mean Getting Back To Normal appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/getting-home-does-not-always-mean-getting-back-to-normal/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4d4bd1e89c3c",
-      "title": "BNM Says Contestability Period And No-Look-Back Are ‘Two Different Concepts’",
-      "published": "2026-12-03T03:40:00+00:00",
-      "summary": "BNM says a proposed 7-year no-look-back period doesn't alter the existing 2-year contestability period and that both \"work together\", even though 2-year contestability is only legally mandated for life insurance/family takaful, not medical, under FSA/IFSA. The post BNM Says Contestability Period And No-Look-Back Are ‘Two Different Concepts’ appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/bnm-says-contestability-period-and-no-look-back-are-two-different-concepts/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "84d701d7af1e",
       "title": "Can Tho melancarkan fasa kedua kempen suplemen vitamin A dos tinggi pada tahun 2026.",
       "published": "2026-12-03T02:25:09+00:00",
@@ -301,219 +623,6 @@
       ]
     },
     {
-      "id": "6bdac7d4e735",
-      "title": "Patients Can Get Their Life Back With Innovative Medicines: PhAMA",
-      "published": "2026-12-03T02:00:00+00:00",
-      "summary": "PhAMA says Malaysia must look beyond drug prices to assess the value of innovative medicines, like 5-year survival for advanced lung cancer or enabling patients to return to work. New medicines are launched in Malaysia 4 to 5 years after US/Europe launch. The post Patients Can Get Their Life Back With Innovative Medicines: PhAMA appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer"
-        }
-      ]
-    },
-    {
-      "id": "563a65cca28f",
-      "title": "Tujuh bulan menanti jantung penderma, remaja dari Sandakan kini jalani rehabilitasi | Sinar Harian - Sinar Harian",
-      "published": "2026-12-02T13:48:00+00:00",
-      "summary": "Tujuh bulan menanti jantung penderma, remaja dari Sandakan kini jalani rehabilitasi | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOV9MSjh5aTVMOEhCeFZDd3ByVE9Sa2Y1YzluSFdCLU9QQU9kNkFpVGVKMkRNSlR4eVcxX0MxS2xnRmFFV1c1NjRzQ3Fwd2NfRGZxeGV5ZnVJR192S3JhSnR5SFdJMk1CQlFkbndJc010OFg1S0FyOFJmWmJWVVhnNC0wcFdZSHR3Y0JISzNWM3FpdWdxSkJTRUZFUUwyOTFtdXFBOUp4c1ZxOVh2WldLcnNiSEl2QWNMUjkxbHNKaEpvRWdDVFU4aGxUOWlMOXVMRkNDNmFKSGw3elFm0gFcQVVfeXFMTWpHWDJ4YnlRQllRNUg3N3Y2YVNRNEhMZGZXY1UySTZpdEJkVDd0cWN2a1FqdlhJOEY1VEF3M0EtOHVSeFBOZ2RNR3JHYUQ2alRmOW15TjRoR1VQTXE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9ba5a73aaeb7",
-      "title": "JCI Intan sumbang RM10,000 kepada SOSHF - Daily Express Malaysia",
-      "published": "2026-12-02T08:46:47+00:00",
-      "summary": "JCI Intan sumbang RM10,000 kepada SOSHF&nbsp;&nbsp;Daily Express Malaysia",
-      "sources": [
-        {
-          "name": "Daily Express Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZzk2S3kyVnd2R2o3SDZ6Ni0ybWVhZ2dlVTV0X0Q5Ny1lak5iRG9MSFdITm55YjBaSU1tSTRDZUlyd253cGh2alJKaFJoeVVHNVo2ekhsanlhTzk0U25JamlJSW5CQndoWHBHbU80bXd4OW9JUERPOFdDVkNRMVk3aVBhdHdBMmcyRmpNRQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "423448f89b51",
-      "title": "Why Seven Years Of Claims Contestability Is The Wrong Cure For Malaysia’s Medical Insurance Ills",
-      "published": "2026-12-02T08:46:24+00:00",
-      "summary": "The US, for all its insurance market’s flaws, generally limits the incontestability window to 2 years for individual health policies outside ACA-compliant markets. If 2 years is sufficient for the world’s largest insurance market, why does Malaysia need 7? The post Why Seven Years Of Claims Contestability Is The Wrong Cure For Malaysia’s Medical Insurance Ills appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/why-seven-years-of-claims-contestability-is-the-wrong-cure-for-malaysias-medical-insurance-ills/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "22ec78dec14f",
-      "title": "‘Paras oksigen ibu menurun, jantungnya tidak lagi kuat’ - Kosmo Online",
-      "published": "2026-12-02T03:45:00+00:00",
-      "summary": "‘Paras oksigen ibu menurun, jantungnya tidak lagi kuat’&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFdmNHlScjFIMHpTVmJ0ODRMSjBoZFJ4aEtvRUkwSDFVOUZ6aGpia2hRVTZqcGkxNTRQcnRRSUNObGZ5UG5uMWtLTEUzWHVmdEVBeWp6UzBicTIzZGozTlBfSzMwMk5xbGNHTU5pNHZHQy1yeUJCcEUycjZ5RlZPR21kRlB5NW9sdU1RbzdQdjZQUTg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "80bb73793761",
-      "title": "Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services",
-      "published": "2026-12-02T03:30:00+00:00",
-      "summary": "Assunta Hospital and Curie Oncology aim to deliver cancer care across the full continuum, from prevention, screening, and diagnosis to treatment, rehabilitation, survivorship support, and palliative care. The post Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer"
-        }
-      ]
-    },
-    {
-      "id": "01897e2d6383",
-      "title": "Berhabis lebih RM100,000 demi anak - Kosmo Online",
-      "published": "2026-12-02T00:45:00+00:00",
-      "summary": "Berhabis lebih RM100,000 demi anak&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SXzlhM1h0OFp2Y3A1UjllQ1BZUGFtZjVQXzZLbVVXMEUwOTc1NXEwejhfcmlGeHppRkJmMzdBTEkxdGJzMl9LYUx5dGZPVW1yWHN0djR5UGJsWnhPZ2dGckJPdzVCa25RdG8xMEJ4TkhXYkxVSnNJQ1VR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8d4a76a3f0bc",
-      "title": "Azhan Rani sebak kesihatan ibu kian merosot, rela batal pendakian Gunung Kinabalu - Suria FM",
-      "published": "2026-12-01T10:25:59+00:00",
-      "summary": "Azhan Rani sebak kesihatan ibu kian merosot, rela batal pendakian Gunung Kinabalu&nbsp;&nbsp;Suria FM",
-      "sources": [
-        {
-          "name": "Suria FM",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMW5GWHVsek5UUFVJck1rc3g5bmtsZnE3Vm85ZkhhVU5IWXJBNEVLYnR3bWVmT0ZBT3E5T1k4b1haNGVfSnQ2NU4tZW9aNEI3czJWeHJZUFI2RlQxNUIwOGRERkR6WDdWNEZMUk1JRE9tMGpuU2xFVHhYNTYxc2NWWXBsYWktSHNzc0wxMnNoMm5xbnlYYmY4Wm9ScEwza3FteDBWOW1HTGxfZWp4S1J2Rzh2d1M?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "07728b14f36b",
-      "title": "Enam tahun heret kaki 20kg - Kosmo Online",
-      "published": "2026-12-01T00:20:00+00:00",
-      "summary": "Enam tahun heret kaki 20kg&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02NlE3Z1N5MTA1eWtrM1BCYnBWcFY2VHlSTC1GZ2VaanZFNzgyQU80Wm9pX2dhUlk2SjFLdDZyUTNsYlNJS1llcjh6MmJxS0dyVFRDV1c2czVqTFMyX25BRWtnbUhGN0E5MHdGekRDZ2w?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7e0700d529ed",
-      "title": "Serangan Jantung Tak Semestinya Sakit Dada, Kenali Gejalanya",
-      "published": "2026-11-30T05:07:52+00:00",
-      "summary": "Serangan Jantung Tak Semestinya Sakit Dada, Kenali Gejalanya&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM1dyaHdnSDM4T0ZhYkU1dzl3RkpTUWotTUtZeWVwckxBN09rUW4wWjZjak5pNXZ4b3RDd0VUOWJpdVZaOUJiX2FHNzF2WmpMcjFrQUtMN2h3a1hRZUlVQlpaWmtzVUhiTHBvRUZsM0gzSkhKVlJtSXFsN19obkVRQXRDMFBHemRyTnlWVVNhV0NsNzJlN2NZRndRVWdyNlppeFE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c55576a4d6b0",
-      "title": "Serangan jantung bukan semestinya sakit dada | Sinar Harian - Sinar Harian",
-      "published": "2026-11-30T03:02:00+00:00",
-      "summary": "Serangan jantung bukan semestinya sakit dada | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSEtkSkt6aXZ4dFk5TmlfTXl3aTFET3NBVFdud0p3dXd1ZVQ2T0ZPOXEwa0FmLUtaRy1NZWwwbUE0eDI3SFZDaFktaVJFT1ZVMU9CTGp4S2hiTnN5N0JUVlNLVldQVzgwZ2VKTWQ3OUoyNFBnTFZzVFFLTG0zeUpIRGlyNllCZVh4Ym8xcDN5QnBOdWRidDY0NkR2RFJTTUw5TDNadDZLUm7SAVxBVV95cUxOdDlaOEExZm0wYk0wZU9MaW9MZzVoU3lPSFVubHZLUFRxN1R0T0FEQVpxSV9id3RFbHdDUzVvWWxYd0FJOHRmem51TkQ3eldYZXI3TUtjY3pGRXJsWA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8a04f2f2ec87",
-      "title": "Enam tahun tanggung sakit demi PhD - Kosmo Online",
-      "published": "2026-11-30T01:19:00+00:00",
-      "summary": "Enam tahun tanggung sakit demi PhD&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05d1ltNTVsblhsRENYU21sVGNIRWJ1bldKQm12czlWck9mdGJ3QnNQaG1Oek51bGRSdWFVLS1zaE80eVE2NS0ya2x1R28waXk5eU16Y09MazlBcms4eHRUTVUzSzVUSzdreVhrQlFGaVNnamllWmF3ODJZMA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "46276a89408a",
-      "title": "Malam dan pagi yang sejuk: Berhati-hati dengan asimetri muka atau mulut yang senget semasa bangun tidur.",
-      "published": "2026-11-29T13:29:22+00:00",
-      "summary": "Malam dan pagi yang sejuk: Berhati-hati dengan asimetri muka atau mulut yang senget semasa bangun tidur.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcU1HcnBWd0tsSFhCQ01JWjlLdFVsVWF0OG1ZN1dEUE5CWlcwdzMyU0hLem1Eald4MURqTVk5TmlKWUNYU05CdHdkYjdDSkszWkJ5SFpmTzlwS19ZcUV1SS04Z293NkcxT25JUVRsT0hsYTB6UGpWY2RqY2lMbzdYSGo5OGExZTZHREJYdnpJSHZtM2FocTU4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "79d8d5c765a8",
-      "title": "Enam kali terfikir untuk berhenti, Jeffry genggam PhD walaupun hidap neuroma akustik - Harian Metro",
-      "published": "2026-11-29T10:25:32+00:00",
-      "summary": "Enam kali terfikir untuk berhenti, Jeffry genggam PhD walaupun hidap neuroma akustik&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWkExRGJ6b3NOSklYOVktbS05TmI2cDZuUnphMDhLUENrOVQyYmZUNFBHcnJpWDYxakl2eDRBWWUtOFAxSFBHYXlVeldKSjJSX09FZy1HNWV6ak1hcElBUnBINXRwWGlnYUJrRXJaRlp1cjMyeVFtMHVjRTV5QV9DUEthN0EzeWx3QVhGRkFrdUlkZ3NwMzBXbGl4ZjdTUVVjbjlWbXkxbnlDRnZHbmMyRDhVRUZwZDBWUEhDSTFDMW90VXBoRW9JMG5rdUlnU0p0M1RYQ1VyZ9IBygFBVV95cUxQeTRBVGdrWXBjbTYyd3FHX1laR1NmazE3MFlhSTNSODJOMF9adW9IQnJEYWp3eXNzZ21qelBxaGdkbkZzMmNSUE9ISG5PUzRwckJDcHZ2cV9Uc19GaGNWMkozOWxIUEdVRXJZUGdUWXJUZHA1SkJmSDFXN3NXQ3ZPcU9ZelpIaExoSkUwdWMzcVRpU1p2MHNyM1VId1BfMGxoenBLbXpwZ3pzeXpIMXNYejFkZHVIN3ZqSi1rdTVSYmw4VG1xdVoxVUpB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fcde9f76e9b0",
-      "title": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-11-29T08:00:00+00:00",
-      "summary": "Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "masalah jantung"
-        }
-      ]
-    },
-    {
       "id": "47fd4b9a8f18",
       "title": "Ha Tinh memperkukuh pemantauan risiko malaria.",
       "published": "2026-11-29T05:29:54+00:00",
@@ -531,32 +640,6 @@
           "keyword": "malaria"
         }
       ]
-    },
-    {
-      "id": "b01addedd4ce",
-      "title": "Aan Ways akui gementar hadapi pembedahan usus kali kedua - Harian Metro",
-      "published": "2026-11-28T04:15:36+00:00",
-      "summary": "Aan Ways akui gementar hadapi pembedahan usus kali kedua&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUhFaTh1ZzFuQlp0WEhMMFNYRHh4QklLNGMxenl3dTJYNVRVRWc3WEZIZjZESzR4MjZVNHZxM0VITjhFSG9hc3M1Y2JMNjljZUNzRDRXUlllWGxiOV93cHpTemFwOWFMTDNaVmhYbElFNGNoOHJPR25lRDRUT1F0c1F4Y1hSOVppQjRZWWhIRldIRzNOUHNHV05RRWtxSHpSUDFEeHM4RXFBVTkzNmdxdC1RWTRvN0lxYXJpVFlMbjhrSW_SAbYBQVVfeXFMT3pwOG1HYUlMYU0yd0xXN3VzSHpPNlJZTEhJZnBuYWFuUmp3V1l2alhTWVRuLTZzRnJoTVJTajBnUTBkMG5jbUFNak9OTlNkMUxncE42R0dQNzdPVXZSSWVvY3VDNXViZXI0ZC10eEtBdHRtbnJtQTdBQmVZdUNjbWg5QnNSeUJHck92RVlXcElhQXBjUi04NGhQSVFBeDI2aE1iYklDZUg1Sl9qd1NXRW1PR3BIS2c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dbb44e00024b",
-      "title": "Vokalis Versi, Awang meninggal dunia pada usia 59 tahun - Malaysia Tribune",
-      "published": "2026-11-27T22:21:28+00:00",
-      "summary": "Vokalis Versi, Awang meninggal dunia pada usia 59 tahun&nbsp;&nbsp;Malaysia Tribune",
-      "sources": [
-        {
-          "name": "Malaysia Tribune",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk40LXk5WE5LdFllX1l6c2xZS19pdGxOTTltWHYyemNpZVVHTXc5OWt6WUVXaWRFcUU3bVdvQ0ZHUE4wWkp3YzVOYmVxNmtWZF9YSzEzVTlRMTg5bW9zYXBmSlNlTkY3NEJZNXFYR0FDeDlHNDYwTXZadXdoVVBkbmxIZDZuQzF3YVF4ag?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "bb27b882eb80",
@@ -745,25 +828,6 @@
           "type": "indication",
           "name": "common cold",
           "keyword": "selesema"
-        }
-      ]
-    },
-    {
-      "id": "dc7de27fc74b",
-      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
-      "published": "2026-12-02T13:31:46+00:00",
-      "summary": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "Kebimbangan"
         }
       ]
     },

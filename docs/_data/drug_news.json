@@ -3,12 +3,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Berita berkaitan Acarbose",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Berita berkaitan diabetes (diabetes mellitus)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/alprostadil/": [
@@ -400,6 +400,18 @@
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
       "count": 8
+    }
+  ],
+  "/drugs/streptokinase/": [
+    {
+      "url": "/news/streptokinase/",
+      "title": "Berita berkaitan Streptokinase",
+      "count": 1
+    },
+    {
+      "url": "/news/cardiovascular-disease/",
+      "title": "Berita berkaitan Penyakit kardiovaskular (cardiovascular disease)",
+      "count": 1
     }
   ],
   "/drugs/sunitinib/": [
