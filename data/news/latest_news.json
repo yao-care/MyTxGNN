@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T02:44:40.873766",
+  "fetched": "2026-12-06T12:36:40.668263",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 10,
   "items": [
     {
       "title": "Breaking News: People With Health Insurance Are Using It — Dr Vekneswaraj Arumugam",
@@ -118,16 +118,6 @@
         "cancer",
         "hospital",
         "hospital"
-      ]
-    },
-    {
-      "title": "Home minister: Malaysia sees 8pc drop in youth drug abuse through September 2026, but synthetic drugs still dominate",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/06/home-minister-malaysia-sees-8pc-drop-in-youth-drug-abuse-through-september-2026-but-synthetic-drugs-still-dominate/246145",
-      "source": "Malay Mail",
-      "published": "2026-12-06T01:47:00",
-      "summary": "SUNGAI PETANI, Dec 6 — The number of drug addicts and abusers in Malaysia decreased by 3.1 per cent to 151,407 individua...",
-      "keywords_matched": [
-        "drug"
       ]
     }
   ]

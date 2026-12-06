@@ -1,136 +1,26 @@
 {
-  "last_updated": "2026-12-06T02:45:39.859757+00:00",
-  "total_count": 67,
-  "matched_count": 41,
+  "last_updated": "2026-12-06T12:37:41.779575+00:00",
+  "total_count": 50,
+  "matched_count": 42,
   "news": [
     {
-      "id": "eac78fa16c4f",
-      "title": "Home minister: Malaysia sees 8pc drop in youth drug abuse through September 2026, but synthetic drugs still dominate",
-      "published": "2026-12-06T01:47:00+00:00",
-      "summary": "SUNGAI PETANI, Dec 6 — The number of drug addicts and abusers in Malaysia decreased by 3.1 per cent to 151,407 individua...",
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/06/home-minister-malaysia-sees-8pc-drop-in-youth-drug-abuse-through-september-2026-but-synthetic-drugs-still-dominate/246145"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "16c6b16250ff",
-      "title": "Influenza: Lapan kluster Direkodkan, Kadar Jangkitan Menurun Di Terengganu",
-      "published": "2026-12-06T01:07:43+00:00",
-      "summary": "Influenza: Lapan kluster Direkodkan, Kadar Jangkitan Menurun Di Terengganu&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZExOSjkzQXo2OVVCcWFpLWtCQW1mV05tVUJ4MnJ3WkVNYXo0TWNENlI2Zk1Zdy1ScXd3dVI0MlFhY2RSbmNudUxnUEZrQ2lkMnVLTlAxZFpKeGJTMkltUGhRTktyMmF2SUJFZnNreVhmM2dsTlAtcjBDMzN2N3pvTVBKNXU3UkxVQnJwb3BjNXJVUGdDSVU4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0375a4d1f1eb",
-      "title": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp",
-      "published": "2026-12-05T22:57:00+00:00",
-      "summary": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu&nbsp;&nbsp;BERITA Mediacorp",
-      "sources": [
-        {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema"
-        }
-      ]
-    },
-    {
-      "id": "5caf03ef2082",
-      "title": "Imbasan 2026: Kisah masyarakat dan cabaran menjelang 2027",
-      "published": "2026-12-05T21:30:00+00:00",
-      "summary": "Imbasan 2026: Kisah masyarakat dan cabaran menjelang 2027&nbsp;&nbsp;beritaharian.sg",
-      "sources": [
-        {
-          "name": "beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zZlBFdUstOGNhT052VnkwZkE1MHVfTXd3TDJMY0ZNa1BzQVBLREJ6Y3hXM3hxNUhoejY4cm1nSWJVV1NzVmp3VVVpRDA5Z1NTdmtQbWtFMFU3MHBZNzBqeDNiR1VsUkE2YzFvRDVYd000VUFqVXgwSHdOS05nUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b4f3f2cdd6c2",
-      "title": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun",
-      "published": "2026-12-05T16:53:03+00:00",
-      "summary": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXE1YllMTHg2VE1ESzdwQzJVcG9IRDhSOWRDWk5uNG55Z3VnVXlGSHJ2b0ZES0NDRVlta3lYYld1QkZBUVhyOXhoNUdFUGdYeWd5Zkh0UzFGNGpmRHpWbFQyaUt2T2IycXhYNzdyT1laOWJxX1EwR0hiUzR2TG5LZzNnLTRKck16?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "70112dcc0dca",
-      "title": "Kecederaan Levski Sofia: siapa yang cedera dan jangkaan tarikh kembali | All Football",
-      "published": "2026-12-05T10:25:02+00:00",
-      "summary": "Kecederaan Levski Sofia: siapa yang cedera dan jangkaan tarikh kembali | All Football&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ac05ldDhXU3JNZXk3WTR5QkJacU51NHlFV0pSbnpXcWJMUTQ2OWVoWmU0bU0tSWsxN21HdmxDOU5LeGtwaURBZEpEWHFCaElVWkhDeTZYQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "81f8b8e4405b",
-      "title": "Pakar berharap ubat biologi untuk asma yang teruk akan dilindungi oleh insurans kesihatan.",
-      "published": "2026-12-05T05:51:36+00:00",
-      "summary": "Pakar berharap ubat biologi untuk asma yang teruk akan dilindungi oleh insurans kesihatan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d5c9f4e3e763",
+      "title": "Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran.",
+      "published": "2026-12-06T03:16:22+00:00",
+      "summary": "Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZE45Nlp4OXFwWTdpbGRVd2FtNzZublNxeG8wWU4xdTFMbl9Cb3dza1p3VDJhU1VWQlZMeGdZSldZbTBWUFV1cjdZSHNHWU5hU1VtaHFiWmZmNkJJVWVMRFR6VjR3a0tseFI1eUNOcm1GanJScHgwLUEzTjVDWWtnVThYQ09Pam41cjJIY3ozQU9LWE1NYmRZSnpDVXFpN2MwblFJeA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzRMN2RNaVlqeDJ5bWl0QVluLXpEaW5Ec0FJdnBqUjgteE5FTHI1MDZidm4xalRTaVFQSG53dVBZbHBNWU94ek9aNWJVUlVNWEVkZkIxVngzMGNqaXlHa0w2ZWxDUm1vYXNkSDNWNVp1RUduX2ZqZVF0RENwV2VYN2hrQUMwMmtIc3pzbDgyN21sZw?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "asthma",
-          "keyword": "asma"
+          "name": "cancer",
+          "keyword": "kanser"
         }
       ]
-    },
-    {
-      "id": "091383b6220a",
-      "title": "Awas dengan pengkhianat berhati syaitan dan iblis | Sinar Harian - Sinar Harian",
-      "published": "2026-12-04T23:30:00+00:00",
-      "summary": "Awas dengan pengkhianat berhati syaitan dan iblis | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaDBLS2ZqZzZycXpvb2tjOVZTTHk4Y2VWSUZkNnU3ZklpNUYtd0hTS2FfV2I0OUh1T3FCOWctOGFnREZ5a3hZb2pDMDJsSHRhWXRVZG96Mm1XWWc1ekcybGZKZno5LWNNWXRiaGlqSUNSNEVKTXVUODJPZFV2X2d5anpYdmZxYWY4OTlKN1B2bWpjQjFfS0VFLWlOU2poMHl3ZHdhOGlTZWFKVndCbGhrR1dKUGdUVjVMRUVOZXlmZVjSAVxBVV95cUxPNUZoaFdkdjNXQ2dBd20yRlE5TDNXOWZWNGNHZlhSZWVuSTdGODdEN3VIQ2s1M0N5eG54RUNmVmJVRmVzbnFkd2N4RWtDekE0UlNZZlY0UVlKLU9KUA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c31699dc17a1",
-      "title": "SG tingkat perlindungan terhadap penularan virus H5N1 - BERITA Mediacorp",
-      "published": "2026-12-04T13:33:55+00:00",
-      "summary": "SG tingkat perlindungan terhadap penularan virus H5N1&nbsp;&nbsp;BERITA Mediacorp",
-      "sources": [
-        {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkd0MFJMdUNreWU3c1FMU21yVTBsMmY4STI0dEZ5Nmt0VUlXY1JiZDhxdEdlTnFGU19rd1ZlNEJKdmFxdUwySGpQWk1mM2hBUXFOTk81al9PNE0tV3QtcFRhbXFXMU0tTWpVOHlzMkoxRWZGWEpzakxuWG5IU2JpMkJnSUtCbWQ2eFlFRUkwNTZNM2hBajNVazd2MVJMNjYy?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "e0951e1bbe1d",
@@ -141,51 +31,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/breaking-news-people-with-health-insurance-are-using-it-dr-vekneswaraj-arumugam/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "32757f3d04c3",
-      "title": "Ayah Hidap Barah Usus, Anak Pula Dibuang Kerja, Duit Tinggal Bawah RM10 - Kisah Dunia",
-      "published": "2026-12-04T09:06:19+00:00",
-      "summary": "Ayah Hidap Barah Usus, Anak Pula Dibuang Kerja, Duit Tinggal Bawah RM10&nbsp;&nbsp;Kisah Dunia",
-      "sources": [
-        {
-          "name": "Kisah Dunia",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3Z5NkdCdDRGd1hBZWlMdFRBVnhwQ2I1NjRQSGd5OGRFX1R0YWxJQWdIOTM4RWpKNDRuX2ZLdFZYZ2R4LS1RSTBlUTVVXzVIU0N4aVQ5TE0zdDM3X1Q1THhZXzYyckdmSlFxM0Q0Mno1TnVjTFhnMm1xX28xX3RRaVVnUDNYZmtmcU5tRnNBWXp2bWZyeThWQg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "barah"
-        }
-      ]
-    },
-    {
-      "id": "748135985485",
-      "title": "“Cucu tak diiktiraf ke?” - Wanita ‘left’ grup WhatsApp terguris anak dipinggirkan, siap beri ‘pengajaran’ pada ibu mentua - Suria FM",
-      "published": "2026-12-04T06:48:36+00:00",
-      "summary": "“Cucu tak diiktiraf ke?” - Wanita ‘left’ grup WhatsApp terguris anak dipinggirkan, siap beri ‘pengajaran’ pada ibu mentua&nbsp;&nbsp;Suria FM",
-      "sources": [
-        {
-          "name": "Suria FM",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZ3BvUFgycVcwM2l6VjJ0RnZhVHRnN251YjZ6VEdVVjBRaDduSXN2ZUdTejV2LW1WMVZ2dWxJN3VIX0NTNVpENVlSMzZZQ1BMa0VPWUI3SE9rQ2RvU3BwSDBkVDNYNzZkeDBVN3ZIMTVJbXdvejU1U2EwSDlvblp5UzRkTDBLNjh4bWxabHpzajAxb2piSi1Vc1dkMUw0N1lHNHlOSTNwaTdYNFBBVHcybjB3YktGMkJBYXNKd0dNNDBUX0VNNjB6emw2c0prSENackd6clhVMEpVX3c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fa2d1b1a8284",
-      "title": "Main golf di Tropicana serendah RM222 dengan Swing Pass",
-      "published": "2026-12-04T06:35:54+00:00",
-      "summary": "Main golf di Tropicana serendah RM222 dengan Swing Pass&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbjdWR1E0cFJ2bWFPZlY5cXlldUVHNWhjME8xY2NpLWNQTF92eTI0bDM1bnRtNmpqUEh4c04tWE12TnVMd2FyR2gwWXFOYWNCZmFzdkNUWEwxWnptTnNWYmN5Y2QwOHFjeTFkeE5ITmJYUzFYa1RfYk5GRlk4NzhiRVBUWW9rOG1mVi1LdUNmMlF0cTFOREhoQU0wWjI?oc=5"
         }
       ],
       "matched_keywords": []
@@ -202,25 +47,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "c82a98899cd2",
-      "title": "Seorang lelaki yang mengalami ruam selama dua tahun telah didiagnosis menghidap kusta selepas berjumpa ramai doktor.",
-      "published": "2026-12-04T05:46:20+00:00",
-      "summary": "Seorang lelaki yang mengalami ruam selama dua tahun telah didiagnosis menghidap kusta selepas berjumpa ramai doktor.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTg0TVFYT3JrazRzVmVIdlgxam5ZdmhkVlRvekwxQjhPbHNQeUJhNUtJczA0YjN5VjR6OGJGa1d0SVZWTFBUNWtEMEJoUXBJWVNjMHNpbExMcERxUzNpa0piU2JfY21HNHc0blFzV0NSYzV4NG5jeGJORjhGVjhuaE1vYjNDc0pXVzRWVWJRWjZhTE1PZGJTVTFjcFJpT1Vr?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Kusta"
-        }
-      ]
     },
     {
       "id": "aebcfd12c448",
@@ -249,42 +75,6 @@
       "matched_keywords": []
     },
     {
-      "id": "b59e420d6f28",
-      "title": "Kinabalu saksi kebangkitan Adam - Harian Metro",
-      "published": "2026-12-03T23:00:33+00:00",
-      "summary": "Kinabalu saksi kebangkitan Adam&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNkg0NEVUTUVCZnBObU1GVzJWajQxLVdkN19acmJqTU9acDhRaERNY3REcV82TkNHWndkTS1yaVpnajV4bGNaSjFLOFFsWGs2NWpEUVRyb0tIdzd2b1NTTWhBMWh6SjBfUnRLTlIxdlZHbHduWkJWLUtpSVU0eWJybkZB0gGHAUFVX3lxTFBvanFpa2l1YjFYbHNtT2laMTA3SWVPVDVqc2xfSTZIODlpdjdPZF9QaldUTHZ2NEJwYW91eVA1MlprcVFkTVI4YTBlMjEwM296QVBmQVFtVU5LSVFXbXJENTBmZFBMT0NKR244aUU5Y09DUHFXb0hUTDFFeDl4dnR0OE9BQ1FPaw?oc=5"
-        },
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mTzVHNlJGX2c3SUJfaHI5RGJUaXZUb1pHZ01hYXZ3SlA1X0VZZUNLVnlPUWtwOFdjMF9TSkc3Y2lOM1NCSjJQZ0pvUGRfME42NFVTU19LZks5RDVqSVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3c870f03f8ff",
-      "title": "Pembedahan kecemasan dilakukan selepas seminggu rawatan tertangguh untuk batu karang.",
-      "published": "2026-12-03T13:38:42+00:00",
-      "summary": "Pembedahan kecemasan dilakukan selepas seminggu rawatan tertangguh untuk batu karang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb3AxTWV0TlJHRk1FNmQ2cUxCelFHRmljUzdaaFVoRVlzNlRRT0ZsTkYtRTB4Tkg1UXBiZ2hHNHY3RHZ0dWFKS0pqNi12SlFNWUhYczlZeHVFcC1mLW43TjNPZV9mMFotNEpYa2FYTm9uR1NTY2FRSWkxWmlTVkR3UF9Ybw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "batu karang"
-        }
-      ]
-    },
-    {
       "id": "10c7665fbc6f",
       "title": "Carers Are Professionals, And It’s Time We Treated Them As Such — Greg King",
       "published": "2026-12-03T08:00:00+00:00",
@@ -293,19 +83,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/carers-are-professionals-and-its-time-we-treated-them-as-such-greg-king/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "75e284b3469a",
-      "title": "Imej 'Sweetheart Amerika' Tercalar - Bekas Pembantu Saman Meg Ryan Atas Diskriminasi & Dendam",
-      "published": "2026-12-03T06:32:29+00:00",
-      "summary": "Imej 'Sweetheart Amerika' Tercalar - Bekas Pembantu Saman Meg Ryan Atas Diskriminasi & Dendam&nbsp;&nbsp;联合日报",
-      "sources": [
-        {
-          "name": "联合日报",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zdlNCUHRzVzB2TG1ZUXF1amFIdkdkVWJYWGJ0MXNrQUk5eUI1MWJfWlBLeE8zaExxakt0YkhlOXNtanBuRVVhQ3VPdWptVkVTak1aSUFXdXdqdjZkODE4VnhqR0FpOVF6TU1kdF96Yw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -322,51 +99,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "5a30e8c082dd",
-      "title": "Berwaspada terhadap penyakit kulit dan cirit-birit semasa musim banjir.",
-      "published": "2026-12-03T05:34:13+00:00",
-      "summary": "Berwaspada terhadap penyakit kulit dan cirit-birit semasa musim banjir.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZzJmTDF1YlI2UHFvQ010ZUhLaDdfT21Yd3puX210ZjBDaDZsT1RFQ0V5eVplS1pMaFFMbS1PcXRjdm9sX0s1NXJ3TktOUmJQZHByX0ZlV0tHYUp2b2RyZm5mLU9KQU9SRUVrS1h4am4xM19VZldsTzg1LW9pcE5zNDk2VEJaQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "03c0df07fb95",
-      "title": "Soalan bocor SPM: Keringat pelajar jujur dikhianati, di mana integriti peperiksaan kita? - Suzan Ahmad",
-      "published": "2026-12-03T04:15:20+00:00",
-      "summary": "Soalan bocor SPM: Keringat pelajar jujur dikhianati, di mana integriti peperiksaan kita? - Suzan Ahmad&nbsp;&nbsp;Scoop.my",
-      "sources": [
-        {
-          "name": "Scoop.my",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ2Y0V2UyYTQyVWNPejRkNUx1WHhlLWtnWjVpNXpuTkMyNE00Y0RPVm9xM1Y2Z1RJdGR6cXRNTFloNWRiTktqQ0lqUHZhS1Z2Mi1HOEoyNHpqZEVsSzZLQkZpX0dzTGdvMEtSdFVZMnIyR1A0c2pqbC1UQktHMzVNTWlVSUUwcERJelFPNmNtWTdYTUtnWHlWcFduUy1CUVNXT0puVHRNck9WWTlCRWMtVHJ6czlidERUX3RnZ0oxUDRtUGwwb1Q3Q2JLcDlJVW5NNVlHVWYzdWRPWTg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b8a235464919",
-      "title": "Tompok-tompok merah yang tidak menyakitkan yang bertahan selama dua tahun ternyata adalah kusta.",
-      "published": "2026-12-03T03:43:39+00:00",
-      "summary": "Tompok-tompok merah yang tidak menyakitkan yang bertahan selama dua tahun ternyata adalah kusta.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2Vac3BkdHI5dlVsNy1JbTJHUVVEclJNSjIxWVRseGlPRzZvT2hodkgtMzBFRWxiYVUtVC1IUU5HSkxYR01Gd2pYa0FlYUc4eHFvRG1EaGtIbVhSRmhNdzVESER0ZWRyRld6Y1lyMXY1MzltQmxIWU94RHM3YXJIbDR4LURGenZqSWFv?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Kusta"
-        }
-      ]
     },
     {
       "id": "4d4bd1e89c3c",
@@ -414,19 +146,6 @@
       "matched_keywords": []
     },
     {
-      "id": "9c4603df046d",
-      "title": "6 tanda utama penyakit dalam cuaca sejuk yang boleh berbahaya jika rawatan kecemasan ditangguhkan.",
-      "published": "2026-12-02T06:55:29+00:00",
-      "summary": "6 tanda utama penyakit dalam cuaca sejuk yang boleh berbahaya jika rawatan kecemasan ditangguhkan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRUlCUHJON2hxdXpKX28zeURsejRHQWpmTi1abHFoTDJhZlNDWnNyR2FtNlVDMmQxRFdDN25VMHdJRDJ5WERnYkZjOXROa2pnZlNaSGtrNEFfa3JQNi1vSVJxWExNczJuYmVzQVZRNHZVVWtLRU5uR2J0MkF5bFVfa2ZvVlpwQkRXeDVZNXRhcjhWend1aERv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "80bb73793761",
       "title": "Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services",
       "published": "2026-12-02T03:30:00+00:00",
@@ -442,6 +161,120 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "0375a4d1f1eb",
+      "title": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp",
+      "published": "2026-12-05T22:57:00+00:00",
+      "summary": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu&nbsp;&nbsp;BERITA Mediacorp",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
+        }
+      ]
+    },
+    {
+      "id": "81f8b8e4405b",
+      "title": "Pakar berharap ubat biologi untuk asma yang teruk akan dilindungi oleh insurans kesihatan.",
+      "published": "2026-12-05T05:51:36+00:00",
+      "summary": "Pakar berharap ubat biologi untuk asma yang teruk akan dilindungi oleh insurans kesihatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZE45Nlp4OXFwWTdpbGRVd2FtNzZublNxeG8wWU4xdTFMbl9Cb3dza1p3VDJhU1VWQlZMeGdZSldZbTBWUFV1cjdZSHNHWU5hU1VtaHFiWmZmNkJJVWVMRFR6VjR3a0tseFI1eUNOcm1GanJScHgwLUEzTjVDWWtnVThYQ09Pam41cjJIY3ozQU9LWE1NYmRZSnpDVXFpN2MwblFJeA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asma"
+        }
+      ]
+    },
+    {
+      "id": "32757f3d04c3",
+      "title": "Ayah Hidap Barah Usus, Anak Pula Dibuang Kerja, Duit Tinggal Bawah RM10 - Kisah Dunia",
+      "published": "2026-12-04T09:06:19+00:00",
+      "summary": "Ayah Hidap Barah Usus, Anak Pula Dibuang Kerja, Duit Tinggal Bawah RM10&nbsp;&nbsp;Kisah Dunia",
+      "sources": [
+        {
+          "name": "Kisah Dunia",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3Z5NkdCdDRGd1hBZWlMdFRBVnhwQ2I1NjRQSGd5OGRFX1R0YWxJQWdIOTM4RWpKNDRuX2ZLdFZYZ2R4LS1RSTBlUTVVXzVIU0N4aVQ5TE0zdDM3X1Q1THhZXzYyckdmSlFxM0Q0Mno1TnVjTFhnMm1xX28xX3RRaVVnUDNYZmtmcU5tRnNBWXp2bWZyeThWQg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah"
+        }
+      ]
+    },
+    {
+      "id": "c82a98899cd2",
+      "title": "Seorang lelaki yang mengalami ruam selama dua tahun telah didiagnosis menghidap kusta selepas berjumpa ramai doktor.",
+      "published": "2026-12-04T05:46:20+00:00",
+      "summary": "Seorang lelaki yang mengalami ruam selama dua tahun telah didiagnosis menghidap kusta selepas berjumpa ramai doktor.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTg0TVFYT3JrazRzVmVIdlgxam5ZdmhkVlRvekwxQjhPbHNQeUJhNUtJczA0YjN5VjR6OGJGa1d0SVZWTFBUNWtEMEJoUXBJWVNjMHNpbExMcERxUzNpa0piU2JfY21HNHc0blFzV0NSYzV4NG5jeGJORjhGVjhuaE1vYjNDc0pXVzRWVWJRWjZhTE1PZGJTVTFjcFJpT1Vr?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Kusta"
+        }
+      ]
+    },
+    {
+      "id": "3c870f03f8ff",
+      "title": "Pembedahan kecemasan dilakukan selepas seminggu rawatan tertangguh untuk batu karang.",
+      "published": "2026-12-03T13:38:42+00:00",
+      "summary": "Pembedahan kecemasan dilakukan selepas seminggu rawatan tertangguh untuk batu karang.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb3AxTWV0TlJHRk1FNmQ2cUxCelFHRmljUzdaaFVoRVlzNlRRT0ZsTkYtRTB4Tkg1UXBiZ2hHNHY3RHZ0dWFKS0pqNi12SlFNWUhYczlZeHVFcC1mLW43TjNPZV9mMFotNEpYa2FYTm9uR1NTY2FRSWkxWmlTVkR3UF9Ybw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang"
+        }
+      ]
+    },
+    {
+      "id": "b8a235464919",
+      "title": "Tompok-tompok merah yang tidak menyakitkan yang bertahan selama dua tahun ternyata adalah kusta.",
+      "published": "2026-12-03T03:43:39+00:00",
+      "summary": "Tompok-tompok merah yang tidak menyakitkan yang bertahan selama dua tahun ternyata adalah kusta.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2Vac3BkdHI5dlVsNy1JbTJHUVVEclJNSjIxWVRseGlPRzZvT2hodkgtMzBFRWxiYVUtVC1IUU5HSkxYR01Gd2pYa0FlYUc4eHFvRG1EaGtIbVhSRmhNdzVESER0ZWRyRld6Y1lyMXY1MzltQmxIWU94RHM3YXJIbDR4LURGenZqSWFv?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Kusta"
         }
       ]
     },
@@ -487,58 +320,6 @@
           "keyword": "hepatitis B"
         }
       ]
-    },
-    {
-      "id": "c574a7e55a88",
-      "title": "Calar kecil selepas meranduk di kolam boleh menyebabkan jangkitan berbahaya.",
-      "published": "2026-12-01T11:55:10+00:00",
-      "summary": "Calar kecil selepas meranduk di kolam boleh menyebabkan jangkitan berbahaya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQejk1dTFERDZnVjNLNV8wUXpYTXdzclEyeTVkN0puV2NTOWpucDZ1V1dmOGhUSWJIa1RvUDBMUk1QNXhtbDlCemVnQW1IOW5GcjRrbU53NGlOVDVyVzVQTEJNal9wSVhSNjVSMVRseXJLZjRFWVdVaTdlcDlUU0Zva2NYbkpCZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cf7700afeaaa",
-      "title": "Nhon My mencatatkan 7 jangkitan HIV baharu dalam tempoh 9 bulan pertama tahun ini.",
-      "published": "2026-12-01T11:31:09+00:00",
-      "summary": "Nhon My mencatatkan 7 jangkitan HIV baharu dalam tempoh 9 bulan pertama tahun ini.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ0U5LUtmMDJQTW93MV9CQVB6eVRYVTZ1NDBIcU55SWc0cTNxT0x4cXJIcUc4bVNoNW94Q3ZzRDdKQnJMbEZEdjk0Z0RGenFHOGQ4SjFCSEhlUWhBd1MxN3ZIOEwzbk5MYjVqSmlYZU1oa25BWUt2QmNvVGpVNklULVFUZk01dFF1ZTNV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6a7671bdd1f7",
-      "title": "Suami pergi, dua anak menyusul, ibu terus kuat demi anak yang masih ada - Harian Metro",
-      "published": "2026-12-01T06:17:21+00:00",
-      "summary": "Suami pergi, dua anak menyusul, ibu terus kuat demi anak yang masih ada&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOVRyRkRGaEFYZ3hSRDhDS0x4dDdPT1AxN0drWEZydHFXV3ZhRWRSRXlKLW5FZURabGpMY2pDVFczMFdrbWhPQkRzOFdFZXNfUTB5alJwVGVTN0RaZjBtNnNFVWptT2tsSXZ6YlhRTWNEU0Z1YkF5MklyZlpqa2JPSld1cEZyN2tTTDlZQ1FGbXZoREozSDFVOU1GQnNfa0N2cVZsUXY4Q2NpVWFibHNsMFBNOFJlYk5ubnVhQW0yLXBWQVRrS0NEQVF2Vi1EVGPSAcIBQVVfeXFMTVNZSXQ2c01FNzZnZTdqaXU3RFpwbkkxYW1SZzlQSkhNdFVDS1hNS3ZzazFwekY1MnBiUTNfOFZPMkpJR05SWmdlcHMzMkdqX0xZN2trSFVHZjdSY3RkWXNwWkhPRGJ3QV9NR1QtNlg1TnhUSVQ5UkMtd25ReXR5bXZBVmRVSk1kZHV4djVrcUNiXzYyQmhYZWczeGVvOGV2dU5sS2xpejB4eVpJOHlxSEo1TGFRLXM3Nm1UT2hWUGtJSUE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1b4e9fbb6c75",
-      "title": "Bagaimanakah tabiat minum kopi setiap hari mempengaruhi kesihatan buah pinggang?",
-      "published": "2026-11-30T10:31:38+00:00",
-      "summary": "Bagaimanakah tabiat minum kopi setiap hari mempengaruhi kesihatan buah pinggang?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMnVSdXFlX1QxcTJXTkR3VE1EeDJDT19HYmVPc2dHRl9aSUhjYTBaUDJxREF6TmRxdG5OaUlfcklreXoxTFRRZkJNb3pJMzhpbU5iYnZ3TUt1STg4bFB3S2p3V28xUl9zem55RWIyMnlRWHlYdTJkYnEzQ3RuT3RwR3FpT19QR3NlQ3k4X3NFem5vY1Bsc0J4MmZDUlQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "af3da8028e41",

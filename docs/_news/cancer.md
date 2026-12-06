@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan barah (cancer)"
+title: "Berita berkaitan kanser (cancer)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang barah (cancer). 5 berita, 17 ubat berkaitan."
+description: "Berita kesihatan tentang kanser (cancer). 6 berita, 17 ubat berkaitan."
 permalink: /news/cancer/
 last_modified_at: 2026-12-06
 ---
 
-# Berita berkaitan barah (cancer)
+# Berita berkaitan kanser (cancer)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan barah (cancer)?">
-<strong>barah (cancer)</strong> kini mempunyai <strong>5 berita</strong> dan 17 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan kanser (cancer)?">
+<strong>kanser (cancer)</strong> kini mempunyai <strong>6 berita</strong> dan 17 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “barah” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “kanser” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “barah” dan menye
 </ul>
 </div>
 
-## Berita berkaitan (5)
+## Berita berkaitan (6)
+
+### [Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzRMN2RNaVlqeDJ5bWl0QVluLXpEaW5Ec0FJdnBqUjgteE5FTHI1MDZidm4xalRTaVFQSG53dVBZbHBNWU94ek9aNWJVUlVNWEVkZkIxVngzMGNqaXlHa0w2ZWxDUm1vYXNkSDNWNVp1RUduX2ZqZVF0RENwV2VYN2hrQUMwMmtIc3pzbDgyN21sZw?oc=5)
+
+2026-12-06
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzRMN2RNaVlqeDJ5bWl0QVluLXpEaW5Ec0FJdnBqUjgteE5FTHI1MDZidm4xalRTaVFQSG53dVBZbHBNWU94ek9aNWJVUlVNWEVkZkIxVngzMGNqaXlHa0w2ZWxDUm1vYXNkSDNWNVp1RUduX2ZqZVF0RENwV2VYN2hrQUMwMmtIc3pzbDgyN21sZw?oc=5)
+
+---
 
 ### [Ayah Hidap Barah Usus, Anak Pula Dibuang Kerja, Duit Tinggal Bawah RM10 - Kisah Dunia](https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3Z5NkdCdDRGd1hBZWlMdFRBVnhwQ2I1NjRQSGd5OGRFX1R0YWxJQWdIOTM4RWpKNDRuX2ZLdFZYZ2R4LS1RSTBlUTVVXzVIU0N4aVQ5TE0zdDM3X1Q1THhZXzYyckdmSlFxM0Q0Mno1TnVjTFhnMm1xX28xX3RRaVVnUDNYZmtmcU5tRnNBWXp2bWZyeThWQg?oc=5)
 
