@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan kanser (cancer)"
+title: "Berita berkaitan barah (cancer)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang kanser (cancer). 3 berita, 17 ubat berkaitan."
+description: "Berita kesihatan tentang barah (cancer). 5 berita, 17 ubat berkaitan."
 permalink: /news/cancer/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
-# Berita berkaitan kanser (cancer)
+# Berita berkaitan barah (cancer)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan kanser (cancer)?">
-<strong>kanser (cancer)</strong> kini mempunyai <strong>3 berita</strong> dan 17 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan barah (cancer)?">
+<strong>barah (cancer)</strong> kini mempunyai <strong>5 berita</strong> dan 17 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “kanser” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “barah” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -45,7 +45,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “kanser” dan meny
 </ul>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (5)
+
+### [Ayah Hidap Barah Usus, Anak Pula Dibuang Kerja, Duit Tinggal Bawah RM10 - Kisah Dunia](https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3Z5NkdCdDRGd1hBZWlMdFRBVnhwQ2I1NjRQSGd5OGRFX1R0YWxJQWdIOTM4RWpKNDRuX2ZLdFZYZ2R4LS1RSTBlUTVVXzVIU0N4aVQ5TE0zdDM3X1Q1THhZXzYyckdmSlFxM0Q0Mno1TnVjTFhnMm1xX28xX3RRaVVnUDNYZmtmcU5tRnNBWXp2bWZyeThWQg?oc=5)
+
+2026-12-04
+
+Sumber: [Kisah Dunia](https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3Z5NkdCdDRGd1hBZWlMdFRBVnhwQ2I1NjRQSGd5OGRFX1R0YWxJQWdIOTM4RWpKNDRuX2ZLdFZYZ2R4LS1RSTBlUTVVXzVIU0N4aVQ5TE0zdDM3X1Q1THhZXzYyckdmSlFxM0Q0Mno1TnVjTFhnMm1xX28xX3RRaVVnUDNYZmtmcU5tRnNBWXp2bWZyeThWQg?oc=5)
+
+---
 
 ### [Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5)
 
@@ -68,6 +76,14 @@ Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/patien
 2026-12-02
 
 Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/)
+
+---
+
+### [Mengabaikan hepatitis B boleh menyebabkan perkembangan kanser hati secara senyap.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5)
+
+2026-12-01
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5)
 
 ---
 

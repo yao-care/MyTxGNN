@@ -1,57 +1,255 @@
 {
-  "generated": "2026-12-05T20:54:11.179903+00:00",
-  "count": 33,
+  "generated": "2026-12-06T02:45:40.002954+00:00",
+  "count": 41,
   "news": [
     {
-      "id": "af3da8028e41",
-      "title": "Beratus-ratus orang terpaksa mengambil antibiotik profilaktik untuk mencegah penyakit meningokokal, sekali gus menimbulkan kebimbangan tentang risiko jangkitan.",
-      "published": "2026-12-05T13:53:44+00:00",
+      "id": "0375a4d1f1eb",
+      "title": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp",
+      "published": "2026-12-05T22:57:00+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5"
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "anxiety",
-          "keyword": "Kebimbangan",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "81f8b8e4405b",
+      "title": "Pakar berharap ubat biologi untuk asma yang teruk akan dilindungi oleh insurans kesihatan.",
+      "published": "2026-12-05T05:51:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZE45Nlp4OXFwWTdpbGRVd2FtNzZublNxeG8wWU4xdTFMbl9Cb3dza1p3VDJhU1VWQlZMeGdZSldZbTBWUFV1cjdZSHNHWU5hU1VtaHFiWmZmNkJJVWVMRFR6VjR3a0tseFI1eUNOcm1GanJScHgwLUEzTjVDWWtnVThYQ09Pam41cjJIY3ozQU9LWE1NYmRZSnpDVXFpN2MwblFJeA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "32757f3d04c3",
+      "title": "Ayah Hidap Barah Usus, Anak Pula Dibuang Kerja, Duit Tinggal Bawah RM10 - Kisah Dunia",
+      "published": "2026-12-04T09:06:19+00:00",
+      "sources": [
+        {
+          "name": "Kisah Dunia",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3Z5NkdCdDRGd1hBZWlMdFRBVnhwQ2I1NjRQSGd5OGRFX1R0YWxJQWdIOTM4RWpKNDRuX2ZLdFZYZ2R4LS1RSTBlUTVVXzVIU0N4aVQ5TE0zdDM3X1Q1THhZXzYyckdmSlFxM0Q0Mno1TnVjTFhnMm1xX28xX3RRaVVnUDNYZmtmcU5tRnNBWXp2bWZyeThWQg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah",
           "related_drugs": [
             {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
             }
           ]
         }
       ]
     },
     {
-      "id": "0b8bee034c75",
-      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
-      "published": "2026-12-03T12:30:34+00:00",
+      "id": "c82a98899cd2",
+      "title": "Seorang lelaki yang mengalami ruam selama dua tahun telah didiagnosis menghidap kusta selepas berjumpa ramai doktor.",
+      "published": "2026-12-04T05:46:20+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTg0TVFYT3JrazRzVmVIdlgxam5ZdmhkVlRvekwxQjhPbHNQeUJhNUtJczA0YjN5VjR6OGJGa1d0SVZWTFBUNWtEMEJoUXBJWVNjMHNpbExMcERxUzNpa0piU2JfY21HNHc0blFzV0NSYzV4NG5jeGJORjhGVjhuaE1vYjNDc0pXVzRWVWJRWjZhTE1PZGJTVTFjcFJpT1Vr?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "vascular disease",
-          "keyword": "penyakit vaskular",
+          "name": "leprosy",
+          "keyword": "Kusta",
           "related_drugs": [
             {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
             },
             {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c870f03f8ff",
+      "title": "Pembedahan kecemasan dilakukan selepas seminggu rawatan tertangguh untuk batu karang.",
+      "published": "2026-12-03T13:38:42+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb3AxTWV0TlJHRk1FNmQ2cUxCelFHRmljUzdaaFVoRVlzNlRRT0ZsTkYtRTB4Tkg1UXBiZ2hHNHY3RHZ0dWFKS0pqNi12SlFNWUhYczlZeHVFcC1mLW43TjNPZV9mMFotNEpYa2FYTm9uR1NTY2FRSWkxWmlTVkR3UF9Ybw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8a235464919",
+      "title": "Tompok-tompok merah yang tidak menyakitkan yang bertahan selama dua tahun ternyata adalah kusta.",
+      "published": "2026-12-03T03:43:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2Vac3BkdHI5dlVsNy1JbTJHUVVEclJNSjIxWVRseGlPRzZvT2hodkgtMzBFRWxiYVUtVC1IUU5HSkxYR01Gd2pYa0FlYUc4eHFvRG1EaGtIbVhSRmhNdzVESER0ZWRyRld6Y1lyMXY1MzltQmxIWU94RHM3YXJIbDR4LURGenZqSWFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Kusta",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
             }
           ]
         }
@@ -158,31 +356,6 @@
       ]
     },
     {
-      "id": "dc7de27fc74b",
-      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
-      "published": "2026-12-02T13:31:46+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "Kebimbangan",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "80bb73793761",
       "title": "Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services",
       "published": "2026-12-02T03:30:00+00:00",
@@ -277,6 +450,233 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48051fff6a88",
+      "title": "Apakah risiko yang diberi amaran oleh doktor jika batu karang tertangguh?",
+      "published": "2026-12-01T21:32:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY281SW1vdm5Yam1CblcyLUNiWW5nYWc2TzR5ZGhsdEh2dUNKc3hnam9qT0x6S3lNUWt1REU0YW53Ylg5X2hVXzctRjIzQmk1clNwdkFNRnhJUG8xRmN6UVJSTndsWDdOQUg5aGtWaDMyNklGcFNkZktlMEh1WVF1VHZtZVFmdG9zaUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "57c514f05ebb",
+      "title": "Mengabaikan hepatitis B boleh menyebabkan perkembangan kanser hati secara senyap.",
+      "published": "2026-12-01T13:15:45+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "af3da8028e41",
+      "title": "Beratus-ratus orang terpaksa mengambil antibiotik profilaktik untuk mencegah penyakit meningokokal, sekali gus menimbulkan kebimbangan tentang risiko jangkitan.",
+      "published": "2026-12-05T13:53:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "Kebimbangan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b8bee034c75",
+      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
+      "published": "2026-12-03T12:30:34+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "penyakit vaskular",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc7de27fc74b",
+      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
+      "published": "2026-12-02T13:31:46+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "Kebimbangan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
             }
           ]
         }

@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan selesema (common cold)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang selesema (common cold). 8 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang selesema (common cold). 9 berita, 2 ubat berkaitan."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Berita berkaitan selesema (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan selesema (common cold)?">
-<strong>selesema (common cold)</strong> kini mempunyai <strong>8 berita</strong> dan 2 ubat berkaitan.
+<strong>selesema (common cold)</strong> kini mempunyai <strong>9 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “selesema” dan me
 </ul>
 </div>
 
-## Berita berkaitan (8)
+## Berita berkaitan (9)
+
+### [Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5)
+
+2026-12-05
+
+Sumber: [BERITA Mediacorp](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5)
+
+---
 
 ### [Apa yang bermula sebagai selesema biasa bertukar menjadi serangan jantung pada hari kelima, dengan jantung hampir berhenti mengepam darah.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQS3JSQlR1b2wzek5ONktybTZuTl9nQ1Ayay1mSnR4Xzgxbm5PVXp6NWpEaU5XZ1VuR2pVb01PSzFiODBlOHUwRks4MEJQY2U2bzNtMGpDc1R5YUpHOGI0Rm9PTUY5RmhoWmwwc09XRkV3REwzZEtZWl9NSTNIVWlfSUU0dmNNbUE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Axitinib. 4 indikasi diramal."
 permalink: /news/axitinib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Berita berkaitan Axitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Axitinib?">
-<strong>Axitinib</strong> kini mempunyai <strong>3 berita</strong> dan 4 indikasi diramal.
+<strong>Axitinib</strong> kini mempunyai <strong>5 berita</strong> dan 4 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Axitinib dengan berita kesiha
 <p><a href="{{ '/drugs/axitinib/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (5)
+
+### [Ayah Hidap Barah Usus, Anak Pula Dibuang Kerja, Duit Tinggal Bawah RM10 - Kisah Dunia](https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3Z5NkdCdDRGd1hBZWlMdFRBVnhwQ2I1NjRQSGd5OGRFX1R0YWxJQWdIOTM4RWpKNDRuX2ZLdFZYZ2R4LS1RSTBlUTVVXzVIU0N4aVQ5TE0zdDM3X1Q1THhZXzYyckdmSlFxM0Q0Mno1TnVjTFhnMm1xX28xX3RRaVVnUDNYZmtmcU5tRnNBWXp2bWZyeThWQg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">barah</span>
+
+<span class="news-basis">Kaitan: “barah” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
+
+Sumber: [Kisah Dunia](https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3Z5NkdCdDRGd1hBZWlMdFRBVnhwQ2I1NjRQSGd5OGRFX1R0YWxJQWdIOTM4RWpKNDRuX2ZLdFZYZ2R4LS1RSTBlUTVVXzVIU0N4aVQ5TE0zdDM3X1Q1THhZXzYyckdmSlFxM0Q0Mno1TnVjTFhnMm1xX28xX3RRaVVnUDNYZmtmcU5tRnNBWXp2bWZyeThWQg?oc=5)
+
+---
 
 ### [Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5)
 
@@ -65,6 +75,16 @@ Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/patien
 <span class="news-basis">Kaitan: “cancer” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
 
 Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/)
+
+---
+
+### [Mengabaikan hepatitis B boleh menyebabkan perkembangan kanser hati secara senyap.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5)
+
+2026-12-01 <span class="news-indication-tag">kanser</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5)
 
 ---
 

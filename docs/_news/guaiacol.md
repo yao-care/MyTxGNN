@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Guaiacol. 1 indikasi diramal."
 permalink: /news/guaiacol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Berita berkaitan Guaiacol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Guaiacol?">
-<strong>Guaiacol</strong> kini mempunyai <strong>8 berita</strong> dan 1 indikasi diramal.
+<strong>Guaiacol</strong> kini mempunyai <strong>9 berita</strong> dan 1 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Guaiacol dengan berita kesiha
 <p><a href="{{ '/drugs/guaiacol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (8)
+## Berita berkaitan (9)
+
+### [Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [BERITA Mediacorp](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5)
+
+---
 
 ### [Apa yang bermula sebagai selesema biasa bertukar menjadi serangan jantung pada hari kelima, dengan jantung hampir berhenti mengepam darah.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQS3JSQlR1b2wzek5ONktybTZuTl9nQ1Ayay1mSnR4Xzgxbm5PVXp6NWpEaU5XZ1VuR2pVb01PSzFiODBlOHUwRks4MEJQY2U2bzNtMGpDc1R5YUpHOGI0Rm9PTUY5RmhoWmwwc09XRkV3REwzZEtZWl9NSTNIVWlfSUU0dmNNbUE?oc=5)
 

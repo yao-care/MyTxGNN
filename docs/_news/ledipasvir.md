@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/ledipasvir/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Berita berkaitan Ledipasvir"
+parent: Berita Kesihatan
 nav_exclude: true
+description: "Berita kesihatan berkaitan Ledipasvir. 10 indikasi diramal."
+permalink: /news/ledipasvir/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ledipasvir/">
-<meta http-equiv="refresh" content="0; url=/drugs/ledipasvir/">
-<script>location="/drugs/ledipasvir/"</script>
-<a href="/drugs/ledipasvir/">/drugs/ledipasvir/</a>
-</html>
+
+# Berita berkaitan Ledipasvir
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Ledipasvir?">
+<strong>Ledipasvir</strong> kini mempunyai <strong>1 berita</strong> dan 10 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Ledipasvir dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L2</li>
+<li><strong>Indikasi diramal (10)</strong>:<ul>
+<li>Jangkitan virus hepatitis B (hepatitis B virus infection)</li>
+<li>hepatitis E virus infection</li>
+<li>hepatitis, viral, animal</li>
+<li>hepatitis A virus infection</li>
+<li>Omsk hemorrhagic fever</li>
+<li>Kyasanur forest disease</li>
+<li>chronic hepatitis B virus infection</li>
+<li>Jangkitan HIV (HIV infectious disease)</li>
+<li>simian immunodeficiency virus infection</li>
+<li>AIDS felin (feline acquired immunodeficiency syndrome)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ledipasvir/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (1)
+
+### [Mengabaikan hepatitis B boleh menyebabkan perkembangan kanser hati secara senyap.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5)
+
+2026-12-01 <span class="news-indication-tag">kanser</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Kaitan: “hepatitis B” → indikasi ramalan “Jangkitan virus hepatitis B (hepatitis B virus infection)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

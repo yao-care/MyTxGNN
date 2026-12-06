@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Pretomanid. 5 indikasi diramal."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Berita berkaitan Pretomanid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Pretomanid?">
-<strong>Pretomanid</strong> kini mempunyai <strong>1 berita</strong> dan 5 indikasi diramal.
+<strong>Pretomanid</strong> kini mempunyai <strong>3 berita</strong> dan 5 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Pretomanid dengan berita kesi
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (3)
+
+### [Seorang lelaki yang mengalami ruam selama dua tahun telah didiagnosis menghidap kusta selepas berjumpa ramai doktor.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTg0TVFYT3JrazRzVmVIdlgxam5ZdmhkVlRvekwxQjhPbHNQeUJhNUtJczA0YjN5VjR6OGJGa1d0SVZWTFBUNWtEMEJoUXBJWVNjMHNpbExMcERxUzNpa0piU2JfY21HNHc0blFzV0NSYzV4NG5jeGJORjhGVjhuaE1vYjNDc0pXVzRWVWJRWjZhTE1PZGJTVTFjcFJpT1Vr?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Kusta</span>
+
+<span class="news-basis">Kaitan: “Kusta” → indikasi ramalan “Kusta (leprosy)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTg0TVFYT3JrazRzVmVIdlgxam5ZdmhkVlRvekwxQjhPbHNQeUJhNUtJczA0YjN5VjR6OGJGa1d0SVZWTFBUNWtEMEJoUXBJWVNjMHNpbExMcERxUzNpa0piU2JfY21HNHc0blFzV0NSYzV4NG5jeGJORjhGVjhuaE1vYjNDc0pXVzRWVWJRWjZhTE1PZGJTVTFjcFJpT1Vr?oc=5)
+
+---
+
+### [Tompok-tompok merah yang tidak menyakitkan yang bertahan selama dua tahun ternyata adalah kusta.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2Vac3BkdHI5dlVsNy1JbTJHUVVEclJNSjIxWVRseGlPRzZvT2hodkgtMzBFRWxiYVUtVC1IUU5HSkxYR01Gd2pYa0FlYUc4eHFvRG1EaGtIbVhSRmhNdzVESER0ZWRyRld6Y1lyMXY1MzltQmxIWU94RHM3YXJIbDR4LURGenZqSWFv?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Kusta</span>
+
+<span class="news-basis">Kaitan: “Kusta” → indikasi ramalan “Kusta (leprosy)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2Vac3BkdHI5dlVsNy1JbTJHUVVEclJNSjIxWVRseGlPRzZvT2hodkgtMzBFRWxiYVUtVC1IUU5HSkxYR01Gd2pYa0FlYUc4eHFvRG1EaGtIbVhSRmhNdzVESER0ZWRyRld6Y1lyMXY1MzltQmxIWU94RHM3YXJIbDR4LURGenZqSWFv?oc=5)
+
+---
 
 ### [Dua serangan jantung akibat fibrilasi ventrikel, risiko iskemia miokardium yang meluas tertangguh.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRNbjdaQWc2cloxVVZZOUZwVjBwd20tdUlXbFdHb3ZCWGtsWkJtajBIdU5Oc2k3ZnJ6SldJcmNSM09oSk9EQlhxU181TDRpbEFvRG5qbkNNZDhYNjQyOFZvR1pDTVlvR0VVRHdXQmlSdkUwcEZQQ0hIRm5CUkhoblFjai1mZVd4TjFiczhrRGdVcFZkZHgxOGg0VzN2UzlLdkE?oc=5)
 
