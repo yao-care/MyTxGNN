@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-06T12:37:41.918042+00:00",
+  "generated": "2026-12-06T20:56:47.303860+00:00",
   "count": 42,
   "news": [
     {
-      "id": "d5c9f4e3e763",
-      "title": "Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran.",
-      "published": "2026-12-06T03:16:22+00:00",
+      "id": "485c9ac13eeb",
+      "title": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.",
+      "published": "2026-12-04T01:16:43+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzRMN2RNaVlqeDJ5bWl0QVluLXpEaW5Ec0FJdnBqUjgteE5FTHI1MDZidm4xalRTaVFQSG53dVBZbHBNWU94ek9aNWJVUlVNWEVkZkIxVngzMGNqaXlHa0w2ZWxDUm1vYXNkSDNWNVp1RUduX2ZqZVF0RENwV2VYN2hrQUMwMmtIc3pzbDgyN21sZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5"
         }
       ],
       "keywords": [
@@ -97,6 +97,56 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fde7ffad3e3a",
+      "title": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar",
+      "published": "2026-12-03T05:17:05+00:00",
+      "sources": [
+        {
+          "name": "Bernama",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
             }
           ]
         }
@@ -217,6 +267,106 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5c9f4e3e763",
+      "title": "Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran.",
+      "published": "2026-12-06T03:16:22+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzRMN2RNaVlqeDJ5bWl0QVluLXpEaW5Ec0FJdnBqUjgteE5FTHI1MDZidm4xalRTaVFQSG53dVBZbHBNWU94ek9aNWJVUlVNWEVkZkIxVngzMGNqaXlHa0w2ZWxDUm1vYXNkSDNWNVp1RUduX2ZqZVF0RENwV2VYN2hrQUMwMmtIc3pzbDgyN21sZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
           "related_drugs": [
             {
               "slug": "axitinib",
@@ -887,156 +1037,6 @@
               "slug": "clobazam",
               "name": "Clobazam",
               "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "485c9ac13eeb",
-      "title": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.",
-      "published": "2026-12-04T01:16:43+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fde7ffad3e3a",
-      "title": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar",
-      "published": "2026-12-03T05:17:05+00:00",
-      "sources": [
-        {
-          "name": "Bernama",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
             }
           ]
         }

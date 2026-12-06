@@ -1,83 +1,161 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-06T12:36:45.240740+00:00",
-  "count": 1,
+  "fetched_at": "2026-12-06T20:55:49.914463+00:00",
+  "count": 7,
   "queries": [
-    "Penyakit renal hipertensi malignan",
-    "Penyakit renal hipertensif malignan",
-    "Penyakit simpanan lisosom dengan penglibatan rangka",
-    "Penyakit trombotik",
-    "Pneumosistosis",
-    "Polio bulbar",
-    "Porfiria hepatik",
-    "Preeklampsia",
-    "Rabdomiosarkoma",
-    "Rabdomiosarkoma embrionil jenis botrioid pada faraj",
-    "Radang paru-paru streptokokus",
-    "Refluks duodenogastrik",
-    "Retinopati diabetes non-proliferatif teruk",
-    "Sarkoma Ewing",
-    "Sindrom Hurler",
-    "Sindrom Laubry-Pezzi",
-    "Sindrom Ohdo dan variannya",
-    "Sindrom Plummer-Vinson",
-    "Sindrom Richter",
-    "Sindrom Sanfilippo",
-    "Sindrom Scheie",
-    "Sindrom Tourette",
-    "Sindrom anggota kaku fokal",
-    "Sindrom antidiuresis tidak wajar nefrogenik",
-    "Sindrom brakiolmia-amelogenesis imperfekta",
-    "Sindrom cauda equina",
-    "Sindrom displasia rizomelik-mikroftalmia kolobomatus",
-    "Sindrom epilepsi berkaitan jangkitan demam",
-    "Sindrom hiperkelikatan poliklonal",
-    "Sindrom kaki resah",
-    "Sindrom kekurangan imun diperoleh kucing",
-    "Sindrom mielodisplastik",
-    "Sindrom sakit miofasial",
-    "Sindrom seperti isotretinoin",
-    "Sindrom usus rengsa",
-    "Takikardia ventrikel polimorfik katekolaminergik",
-    "Tuberkulosis ureter",
-    "Ulser duodenum",
-    "Uretritis Ureaplasma",
-    "Zink plasma meningkat",
-    "abses payudara",
-    "adenokarsinoma gaster dan poliposis proksimal gaster",
-    "adenokarsinoma janin paru-paru berdiferensiasi baik",
-    "adenoma vilus sekum",
-    "adenosis payudara",
-    "aklorhidria",
-    "akne",
-    "alopesia musinosa",
-    "amiloidosis AL",
-    "amiloidosis primer",
-    "amyloidosis",
-    "anafilaksis",
-    "anemia defisiensi folat",
-    "anemia kekurangan asid folik",
-    "aneurisma otak",
-    "aneurisme otak",
-    "angina vasospastik",
-    "angiodisplasia",
-    "angioedema didapati",
-    "angioedema herediter"
+    "takikardia ventrikel",
+    "takikardia ventrikular",
+    "talasemia beta sel sabit",
+    "tekanan darah tinggi paru-paru",
+    "telinga bernanah",
+    "tendinitis kalsifik",
+    "teratoma sista",
+    "tiada lubang dubur",
+    "tifoid",
+    "tiroid berlebihan",
+    "transient ischemic attack",
+    "tremor ortostatik",
+    "tricuspid valve prolapse",
+    "trikotilomania",
+    "trombastenia Glanzmann",
+    "tromboembolisme vena",
+    "trombofilia",
+    "trombofilia warisan",
+    "trombositopenia akibat pemusnahan imun",
+    "tuberkulosis urogenital",
+    "tumor Brenner",
+    "tumor Pancoast",
+    "tumor berkaitan virus herpes manusia 8",
+    "tumor kelenjar air liur",
+    "tumor malignan",
+    "tumor payudara luminal A atau B",
+    "tumor rabdoid",
+    "ulser esofagus",
+    "ulser peptik",
+    "ulser peptik berlubang",
+    "ulser vulva",
+    "urtikaria alergik",
+    "urtikaria papular",
+    "urtikaria sejuk",
+    "usus tersumbat",
+    "vaginitis atrofik",
+    "varis esofagus berdarah",
+    "virus imunodefisiensi simian",
+    "vulvar melanoma",
+    "wabak septisemik",
+    "ADHD",
+    "ADHD jenis kurang perhatian",
+    "AIDS felin",
+    "AIDS kucing",
+    "ALCAPA",
+    "Adenokarsinoma mukinus rektum",
+    "Adenokarsinoma sel jernih ovari",
+    "Agorafobia",
+    "Alopesia",
+    "Alopesia areata",
+    "Amenorea",
+    "Anemia pramatang",
+    "Aneurisma septum interventrikular",
+    "Angina Prinzmetal",
+    "Arteriosklerosis intrakranial",
+    "Artritis bakteria",
+    "Artritis reumatoid",
+    "Atrofoderma vermikulata",
+    "Benign prostatic hyperplasia",
+    "Blok berkas cabang"
   ],
-  "failed": 3,
+  "failed": 0,
   "news": [
     {
-      "id": "d5c9f4e3e763",
-      "title": "Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran. - Vietnam.vn",
-      "published": "2026-12-06T03:16:22+00:00",
-      "summary": "Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran.&nbsp;&nbsp;Vietnam.vn",
+      "id": "337a72c8f3b7",
+      "title": "Satu panggilan yang tidak pernah terputus semasa menaiki ambulans telah menyelamatkan jantung seorang bayi. - Vietnam.vn",
+      "published": "2026-12-06T06:01:18+00:00",
+      "summary": "Satu panggilan yang tidak pernah terputus semasa menaiki ambulans telah menyelamatkan jantung seorang bayi.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzRMN2RNaVlqeDJ5bWl0QVluLXpEaW5Ec0FJdnBqUjgteE5FTHI1MDZidm4xalRTaVFQSG53dVBZbHBNWU94ek9aNWJVUlVNWEVkZkIxVngzMGNqaXlHa0w2ZWxDUm1vYXNkSDNWNVp1RUduX2ZqZVF0RENwV2VYN2hrQUMwMmtIc3pzbDgyN21sZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONG0tM205djJkdFpCWUpFNjhKQ3pHSmN4UzdOT0dsbXg5YzktNHE1dmxaZTFWdVhhcFR4VFNIa0lXWmRHNFhGbmR5bDZZV2EwNElfTllzeGx2cjY1QkxrUVNOZGxRUFA1UkFHdWdtOEdNNk5mV2p5M0wybkpsRVlveXBhX0JuMV8tWjh0RDdwSXRELWlobGVqS3BYSjVCc0stQzI4?oc=5"
         }
       ],
-      "query": "Sindrom usus rengsa"
+      "query": "takikardia ventrikel"
+    },
+    {
+      "id": "acb9968b2609",
+      "title": "Budak lelaki hampir berusia 4 tahun diselamatkan daripada gangguan irama jantung yang kritikal. - Vietnam.vn",
+      "published": "2026-12-05T13:53:44+00:00",
+      "summary": "Budak lelaki hampir berusia 4 tahun diselamatkan daripada gangguan irama jantung yang kritikal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbDZHR1Z3a2pqaGZlbU9Oc3ZZQ2FMR3NESkJfd2p1dFhUdmJKVTBoYnlERnlZRTdISVNuMEhmY2JlRlZWU1FubU9uZVBqN21sa1VYdTJ5cWtmX0lOZVlEUHhNUmJlZFRWZGZwS004VjBfNUd5ZjlFWDhiZzZEdE5lcTlZdjdkRVNwSno0Sw?oc=5"
+        }
+      ],
+      "query": "takikardia ventrikel"
+    },
+    {
+      "id": "485c9ac13eeb",
+      "title": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun. - Vietnam.vn",
+      "published": "2026-12-04T01:16:43+00:00",
+      "summary": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5"
+        }
+      ],
+      "query": "tumor malignan"
+    },
+    {
+      "id": "3a7a6e6ddf82",
+      "title": "Lula jalani pembedahan buang lesi sel basal - Portal Berita RTM",
+      "published": "2026-12-06T05:34:06+00:00",
+      "summary": "Lula jalani pembedahan buang lesi sel basal&nbsp;&nbsp;Portal Berita RTM",
+      "sources": [
+        {
+          "name": "Portal Berita RTM",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXJxRW5FVjdGYmhSd3B4Wk1ORWdyMURlaExTVE53S25waXV3VlhUVmJUUm4tbXU3T0ZObHZVX0tRNTFfeHI3NVVUSXNxeEJhUDhjV05Ya185VkFPOThSSG50blpUbDRTdGVHVjdxbzRkNWNZSW9aVlZlM19UYXJ0ZVBVQVRRR2cxMUJyVGpoXzRVNDhpLUFrRUpEdWNHU0hoeHpLd0FuX2k4bXJTQTYtMEt3bzg2QQ?oc=5"
+        }
+      ],
+      "query": "usus tersumbat"
+    },
+    {
+      "id": "1d940a248af3",
+      "title": "jelasBERITA: Bagaimanakah personaliti mempengaruhi penyakit mental? - BERITA Mediacorp",
+      "published": "2026-12-06T17:50:00+00:00",
+      "summary": "jelasBERITA: Bagaimanakah personaliti mempengaruhi penyakit mental?&nbsp;&nbsp;BERITA Mediacorp",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1Q5ZDdNVk5yMHBCOEhtTDJ5bFUxMm9xb3hiOGdaa1lMRDJlMDRQUjgyY0RQMGtkSDIxWWdEekZLUFdpamlIUjRpNFFuRmpVNHhSVjNkc0REcFpxTVVIQUZESmE0cjdqYzlDc1ZOQU9Pa3l5dkg5enVtSERfUXRNUnY4Ry1DV0l3S0dWVXNiUVVYMFh5aklCQmd0NTZJdk1NZnZhOFAzSmh6MWs?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "fde7ffad3e3a",
+      "title": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar - Bernama",
+      "published": "2026-12-03T05:17:05+00:00",
+      "summary": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar&nbsp;&nbsp;Bernama",
+      "sources": [
+        {
+          "name": "Bernama",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "23bb94242d47",
+      "title": "Apollo Hospitals Kolkata Melancarkan Fellowship dalam Uro-Onkologi Robotik dan Pembedahan Pelvik - Apollo Hospitals",
+      "published": "2026-12-05T20:26:56+00:00",
+      "summary": "Apollo Hospitals Kolkata Melancarkan Fellowship dalam Uro-Onkologi Robotik dan Pembedahan Pelvik&nbsp;&nbsp;Apollo Hospitals",
+      "sources": [
+        {
+          "name": "Apollo Hospitals",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ013Z1E0d1ZsdGdLeGFZaFYxcGREb1FQRW95Xzczb29TQ1RURzBwY0M5U3FqQ04waWdfZjROaElwYXhpSkMzMVJLNUJYVjZQMkVmN0kxbXdKR1liNl9KV0ZXUG1HZ2Nkemg2NjNLYTJSS055cER6Z2tlWV9LNlN1RjVvTGFYRWJrdkROVzJ2YV9oelYxcXN0RzhsdmhXQUIxU1FVeVNKdTA1N1NCYllwY3U5UFp2UDh2SXQzWEsxUHJGQ3hMSmpvcnhlQTdMVndmMnJKV2dCQWU?oc=5"
+        }
+      ],
+      "query": "Artritis reumatoid"
     }
   ]
 }

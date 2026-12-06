@@ -1,26 +1,72 @@
 {
-  "last_updated": "2026-12-06T12:37:41.779575+00:00",
-  "total_count": 50,
+  "last_updated": "2026-12-06T20:56:47.164495+00:00",
+  "total_count": 55,
   "matched_count": 42,
   "news": [
     {
-      "id": "d5c9f4e3e763",
-      "title": "Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran.",
-      "published": "2026-12-06T03:16:22+00:00",
-      "summary": "Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1d940a248af3",
+      "title": "jelasBERITA: Bagaimanakah personaliti mempengaruhi penyakit mental? - BERITA Mediacorp",
+      "published": "2026-12-06T17:50:00+00:00",
+      "summary": "jelasBERITA: Bagaimanakah personaliti mempengaruhi penyakit mental?&nbsp;&nbsp;BERITA Mediacorp",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1Q5ZDdNVk5yMHBCOEhtTDJ5bFUxMm9xb3hiOGdaa1lMRDJlMDRQUjgyY0RQMGtkSDIxWWdEekZLUFdpamlIUjRpNFFuRmpVNHhSVjNkc0REcFpxTVVIQUZESmE0cjdqYzlDc1ZOQU9Pa3l5dkg5enVtSERfUXRNUnY4Ry1DV0l3S0dWVXNiUVVYMFh5aklCQmd0NTZJdk1NZnZhOFAzSmh6MWs?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "337a72c8f3b7",
+      "title": "Satu panggilan yang tidak pernah terputus semasa menaiki ambulans telah menyelamatkan jantung seorang bayi.",
+      "published": "2026-12-06T06:01:18+00:00",
+      "summary": "Satu panggilan yang tidak pernah terputus semasa menaiki ambulans telah menyelamatkan jantung seorang bayi.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzRMN2RNaVlqeDJ5bWl0QVluLXpEaW5Ec0FJdnBqUjgteE5FTHI1MDZidm4xalRTaVFQSG53dVBZbHBNWU94ek9aNWJVUlVNWEVkZkIxVngzMGNqaXlHa0w2ZWxDUm1vYXNkSDNWNVp1RUduX2ZqZVF0RENwV2VYN2hrQUMwMmtIc3pzbDgyN21sZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONG0tM205djJkdFpCWUpFNjhKQ3pHSmN4UzdOT0dsbXg5YzktNHE1dmxaZTFWdVhhcFR4VFNIa0lXWmRHNFhGbmR5bDZZV2EwNElfTllzeGx2cjY1QkxrUVNOZGxRUFA1UkFHdWdtOEdNNk5mV2p5M0wybkpsRVlveXBhX0JuMV8tWjh0RDdwSXRELWlobGVqS3BYSjVCc0stQzI4?oc=5"
         }
       ],
-      "matched_keywords": [
+      "matched_keywords": []
+    },
+    {
+      "id": "3a7a6e6ddf82",
+      "title": "Lula jalani pembedahan buang lesi sel basal - Portal Berita RTM",
+      "published": "2026-12-06T05:34:06+00:00",
+      "summary": "Lula jalani pembedahan buang lesi sel basal&nbsp;&nbsp;Portal Berita RTM",
+      "sources": [
         {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
+          "name": "Portal Berita RTM",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXJxRW5FVjdGYmhSd3B4Wk1ORWdyMURlaExTVE53S25waXV3VlhUVmJUUm4tbXU3T0ZObHZVX0tRNTFfeHI3NVVUSXNxeEJhUDhjV05Ya185VkFPOThSSG50blpUbDRTdGVHVjdxbzRkNWNZSW9aVlZlM19UYXJ0ZVBVQVRRR2cxMUJyVGpoXzRVNDhpLUFrRUpEdWNHU0hoeHpLd0FuX2k4bXJTQTYtMEt3bzg2QQ?oc=5"
         }
-      ]
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "23bb94242d47",
+      "title": "Apollo Hospitals Kolkata Melancarkan Fellowship dalam Uro-Onkologi Robotik dan Pembedahan Pelvik - Apollo Hospitals",
+      "published": "2026-12-05T20:26:56+00:00",
+      "summary": "Apollo Hospitals Kolkata Melancarkan Fellowship dalam Uro-Onkologi Robotik dan Pembedahan Pelvik&nbsp;&nbsp;Apollo Hospitals",
+      "sources": [
+        {
+          "name": "Apollo Hospitals",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ013Z1E0d1ZsdGdLeGFZaFYxcGREb1FQRW95Xzczb29TQ1RURzBwY0M5U3FqQ04waWdfZjROaElwYXhpSkMzMVJLNUJYVjZQMkVmN0kxbXdKR1liNl9KV0ZXUG1HZ2Nkemg2NjNLYTJSS055cER6Z2tlWV9LNlN1RjVvTGFYRWJrdkROVzJ2YV9oelYxcXN0RzhsdmhXQUIxU1FVeVNKdTA1N1NCYllwY3U5UFp2UDh2SXQzWEsxUHJGQ3hMSmpvcnhlQTdMVndmMnJKV2dCQWU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "acb9968b2609",
+      "title": "Budak lelaki hampir berusia 4 tahun diselamatkan daripada gangguan irama jantung yang kritikal.",
+      "published": "2026-12-05T13:53:44+00:00",
+      "summary": "Budak lelaki hampir berusia 4 tahun diselamatkan daripada gangguan irama jantung yang kritikal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbDZHR1Z3a2pqaGZlbU9Oc3ZZQ2FMR3NESkJfd2p1dFhUdmJKVTBoYnlERnlZRTdISVNuMEhmY2JlRlZWU1FubU9uZVBqN21sa1VYdTJ5cWtmX0lOZVlEUHhNUmJlZFRWZGZwS004VjBfNUd5ZjlFWDhiZzZEdE5lcTlZdjdkRVNwSno0Sw?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "e0951e1bbe1d",
@@ -75,6 +121,25 @@
       "matched_keywords": []
     },
     {
+      "id": "485c9ac13eeb",
+      "title": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.",
+      "published": "2026-12-04T01:16:43+00:00",
+      "summary": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
       "id": "10c7665fbc6f",
       "title": "Carers Are Professionals, And It’s Time We Treated Them As Such — Greg King",
       "published": "2026-12-03T08:00:00+00:00",
@@ -99,6 +164,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "fde7ffad3e3a",
+      "title": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar",
+      "published": "2026-12-03T05:17:05+00:00",
+      "summary": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar&nbsp;&nbsp;Bernama",
+      "sources": [
+        {
+          "name": "Bernama",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
     },
     {
       "id": "4d4bd1e89c3c",
@@ -161,6 +245,25 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "d5c9f4e3e763",
+      "title": "Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran.",
+      "published": "2026-12-06T03:16:22+00:00",
+      "summary": "Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzRMN2RNaVlqeDJ5bWl0QVluLXpEaW5Ec0FJdnBqUjgteE5FTHI1MDZidm4xalRTaVFQSG53dVBZbHBNWU94ek9aNWJVUlVNWEVkZkIxVngzMGNqaXlHa0w2ZWxDUm1vYXNkSDNWNVp1RUduX2ZqZVF0RENwV2VYN2hrQUMwMmtIc3pzbDgyN21sZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
         }
       ]
     },
@@ -451,44 +554,6 @@
           "type": "indication",
           "name": "febrile infection-related epilepsy syndrome",
           "keyword": "FIRES"
-        }
-      ]
-    },
-    {
-      "id": "485c9ac13eeb",
-      "title": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.",
-      "published": "2026-12-04T01:16:43+00:00",
-      "summary": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
-        }
-      ]
-    },
-    {
-      "id": "fde7ffad3e3a",
-      "title": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar",
-      "published": "2026-12-03T05:17:05+00:00",
-      "summary": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar&nbsp;&nbsp;Bernama",
-      "sources": [
-        {
-          "name": "Bernama",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
         }
       ]
     },
