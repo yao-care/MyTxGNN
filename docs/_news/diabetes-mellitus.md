@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan diabetes (diabetes mellitus)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang diabetes (diabetes mellitus). 3 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang diabetes (diabetes mellitus). 4 berita, 2 ubat berkaitan."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Berita berkaitan diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>3 berita</strong> dan 2 ubat berkaitan.
+<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>4 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “diabetes” dan me
 </ul>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (4)
+
+### [Why The Prime Minister Is Wrong About Sugar](https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/)
+
+2026-12-07
+
+Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/)
+
+---
 
 ### [Kemas kini berita kesihatan 4 Disember: Beban diabetes yang semakin meningkat, pencegahan awal adalah penting.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPc1Z5dHlpY0JIQ21OTmNMbklEZHFUNlpIZGhYNFlaZExSWGJoSDkyYV9faUdOYllRVWk0QV8tbzcyYTY2YkMxQXlncWpxUEoxSHU1dWt4eWF4LXMtOG9QNmJIZVlnWGZtZkFlb0tYbGpRNEhJdjJlY3ROdDBIVzBtcXZzWHN1NjhvMW5DYjhCNF9kM1g3Z0FpUXpKbjE1MnpUOTVFNVR4T1Z0S1JO?oc=5)
 

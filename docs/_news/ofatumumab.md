@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Ofatumumab?">
-<strong>Ofatumumab</strong> kini mempunyai <strong>16 berita</strong> dan 4 indikasi diramal.
+<strong>Ofatumumab</strong> kini mempunyai <strong>25 berita</strong> dan 4 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,87 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Ofatumumab dengan berita kesi
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (16)
+## Berita berkaitan (25)
+
+### [Lauk Semalam Punca Kanser Hati? Doktor Jelaskan Fakta Sebenar - Oh! Media](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUwtTG53aGh0Xy03VVY1MGpoTTR4cUlvNVVKelVqdlZRa0tEUzU2TEtwd0hDWGI2R2hONWJ2YnhSU1V1cUltSnM0amM3UEtKYVpLWWlISElIaFNMWkh0UlpRWExTbGRidk0tVW9uMWlQMFJ6RFg4S0dFZFFQcFVMTWVFU1VLYlpQdDNCZThFQXlpenM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Limfoma folikular (follicular lymphoma)” (L2)</span>
+
+Sumber: [Oh! Media](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUwtTG53aGh0Xy03VVY1MGpoTTR4cUlvNVVKelVqdlZRa0tEUzU2TEtwd0hDWGI2R2hONWJ2YnhSU1V1cUltSnM0amM3UEtKYVpLWWlISElIaFNMWkh0UlpRWExTbGRidk0tVW9uMWlQMFJ6RFg4S0dFZFFQcFVMTWVFU1VLYlpQdDNCZThFQXlpenM?oc=5)
+
+---
+
+### [Seorang penerima pemindahan buah pinggang menemui kanser daripada bintik ungu kecil di kukunya.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEo4SnBWLUNYT3g0WUFJaVkzUWNiUUN1OTltT2RQTFl4VnlvbFU0MkgtODEwSkV1anlIOHdtLXBvUWhfT0x5OE1MQWsyeWJyNTQxb3B0STZ5Wm1mVm96VTF1NWdDcllwS2djaFVucjhXRWJCLUJ5ZUpFODhMOWgyUUJtdzBpZlZNMkVRcGJ3?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Limfoma folikular (follicular lymphoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEo4SnBWLUNYT3g0WUFJaVkzUWNiUUN1OTltT2RQTFl4VnlvbFU0MkgtODEwSkV1anlIOHdtLXBvUWhfT0x5OE1MQWsyeWJyNTQxb3B0STZ5Wm1mVm96VTF1NWdDcllwS2djaFVucjhXRWJCLUJ5ZUpFODhMOWgyUUJtdzBpZlZNMkVRcGJ3?oc=5)
+
+---
+
+### [Lelaki itu mendapati dia menghidap kanser daripada lesi kecil di sekitar kukunya.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPek9NcGd0UHpJQ2w0bERmZlRqNWhENXlPNlRSNEduMDN2MWM3Z0V0U01MOVo3Z2VhNWV3enRpX0VoNkxmVFU2cGFxRW9DTThrNURTaUdMRzl3S05xWjIzbDhYc21OQWtjcVVPOHJkRE5lOVhpa1NBZ2VFVXJKMGt4aVl0SmpqeVlQQmxJMGpuaUdTdl9H?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Limfoma folikular (follicular lymphoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPek9NcGd0UHpJQ2w0bERmZlRqNWhENXlPNlRSNEduMDN2MWM3Z0V0U01MOVo3Z2VhNWV3enRpX0VoNkxmVFU2cGFxRW9DTThrNURTaUdMRzl3S05xWjIzbDhYc21OQWtjcVVPOHJkRE5lOVhpa1NBZ2VFVXJKMGt4aVl0SmpqeVlQQmxJMGpuaUdTdl9H?oc=5)
+
+---
+
+### [Kemas kini berita perubatan 7 Disember: Kanser kulit dikesan daripada lebam kecil di sekitar kuku.](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3NkdnNTellnSVNjOE5IMGN4SVRYdWN2QjI3X21RalRjSXhBNVNwVzdRTnJpbmkzdUlKR1hlc0pSWHQ5cFNScHJUb3JJZE9SUWNHMmRaQjhlY1phOXpMZVZOcUh5VGRRUnJYR3pIbnRTU1VuTHNsMGF6TjVwQU1RR2M2bU1lNUxtcnZScF9SWHZYY003d2p1amVaZzFWSXRU?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Limfoma folikular (follicular lymphoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3NkdnNTellnSVNjOE5IMGN4SVRYdWN2QjI3X21RalRjSXhBNVNwVzdRTnJpbmkzdUlKR1hlc0pSWHQ5cFNScHJUb3JJZE9SUWNHMmRaQjhlY1phOXpMZVZOcUh5VGRRUnJYR3pIbnRTU1VuTHNsMGF6TjVwQU1RR2M2bU1lNUxtcnZScF9SWHZYY003d2p1amVaZzFWSXRU?oc=5)
+
+---
+
+### [Seorang pemuda di Hanoi mendapati dia menghidap kanser akibat tompok ungu kemerahan di jarinya.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRVdUVGY2S2JTR19kQk9rTVE2VTJrQVBMMzA0M3YzNjhXU1pTOEVkQXhpb3hNRUxiSHBQWnYzVlp2LVRMcjlKSXNhdnNGeWFIMGNTbmJJX1QxSzhvdmVzYTJmdk9lWVJoR3FpZXJNNWxFMzdqaG1BUk5UQlc4NDZwZ1gtTHhoWExsYWgydENpWk4walRV?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Limfoma folikular (follicular lymphoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRVdUVGY2S2JTR19kQk9rTVE2VTJrQVBMMzA0M3YzNjhXU1pTOEVkQXhpb3hNRUxiSHBQWnYzVlp2LVRMcjlKSXNhdnNGeWFIMGNTbmJJX1QxSzhvdmVzYTJmdk9lWVJoR3FpZXJNNWxFMzdqaG1BUk5UQlc4NDZwZ1gtTHhoWExsYWgydENpWk4walRV?oc=5)
+
+---
+
+### [Ramai takut makan lauk semalam, bimbang kena kanser hati... Doktor tegur pihak suka takutkan mak-mak!](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYXZRSEE3SDYzYUhPbVF2WlBidzktaW5XX1VrWWp6ZDhJcUJVdnlqbjhWVWJnMFo0cEFlekhoZ0wtR015bW9jRjZ3TVJNMmhQZlQxUUcyRTJKNU5uU3ZRRTlaZmFWM1k3NzBtR1V1UFN0MXNMSWtIMWVCczJCeGpHR1c1ODVqNm1GeXJqMFRndTdIYnItVFU3LTEzMmpKSzR5NnF0Q2NhUF9yQldSVzdsQ3cyY1FKSGNSRndwUjllUzM2WnBNVDVKbHFtTHFER1V6NTVwbFVtbFJKb2FEd1E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Limfoma folikular (follicular lymphoma)” (L2)</span>
+
+Sumber: [mStar](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYXZRSEE3SDYzYUhPbVF2WlBidzktaW5XX1VrWWp6ZDhJcUJVdnlqbjhWVWJnMFo0cEFlekhoZ0wtR015bW9jRjZ3TVJNMmhQZlQxUUcyRTJKNU5uU3ZRRTlaZmFWM1k3NzBtR1V1UFN0MXNMSWtIMWVCczJCeGpHR1c1ODVqNm1GeXJqMFRndTdIYnItVFU3LTEzMmpKSzR5NnF0Q2NhUF9yQldSVzdsQ3cyY1FKSGNSRndwUjllUzM2WnBNVDVKbHFtTHFER1V6NTVwbFVtbFJKb2FEd1E?oc=5)
+
+---
+
+### [TikToker Vietnam Dan Thy Meninggal Dunia Pada Usia 23 Tahun Selepas Hampir Tujuh Bulan Melawan Kanser Darah](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUUQwYVNnSmJ1aXQ4cmlxQmdPVTBBTVpvUmlXOVQ1NzJkS1BHbk5GZlMyOHI1VlpTUjVBVm9wSUlHTEluSjYwLVhvLTloZE02VTJsQ1pxc3pNa2ZOX3Nac2F3QzkxRjdDTXVYb2VzSjVINWRoQ2JuV0ZfR3laQmFKZUExZWtpU1NyUDZlRGJXS2FaTzJzcG1XNm95R1F0QlBQVUtLUVlMd3hzVzdoSVNpMXAtNldaUQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Limfoma folikular (follicular lymphoma)” (L2)</span>
+
+Sumber: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUUQwYVNnSmJ1aXQ4cmlxQmdPVTBBTVpvUmlXOVQ1NzJkS1BHbk5GZlMyOHI1VlpTUjVBVm9wSUlHTEluSjYwLVhvLTloZE02VTJsQ1pxc3pNa2ZOX3Nac2F3QzkxRjdDTXVYb2VzSjVINWRoQ2JuV0ZfR3laQmFKZUExZWtpU1NyUDZlRGJXS2FaTzJzcG1XNm95R1F0QlBQVUtLUVlMd3hzVzdoSVNpMXAtNldaUQ?oc=5)
+
+---
+
+### [Hampir 2,500 orang menyertai "Larian Berganti-ganti," berganding bahu untuk menyokong pesakit kanser.](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHF6TmdqdFFncnlnY1puY1BDd0wzZDFza19qcE1XbkVjcUhHNk1YX3B6UmFTQzlrM3RjNHZReGJUQ2NkZVpIMk83bkhYTmtsdDNUUWxZM1BGUFhIRW8zODNOYUladU9YTlFScFN1S2VkbHRPUXRJaGhXdEFXaGpXX09FQW5faS16T2tfWDg1bGxkRTU5X0dPTkVKdVdyZ1B3dl9kVVR0Z0JmZXR6dWdweA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Limfoma folikular (follicular lymphoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHF6TmdqdFFncnlnY1puY1BDd0wzZDFza19qcE1XbkVjcUhHNk1YX3B6UmFTQzlrM3RjNHZReGJUQ2NkZVpIMk83bkhYTmtsdDNUUWxZM1BGUFhIRW8zODNOYUladU9YTlFScFN1S2VkbHRPUXRJaGhXdEFXaGpXX09FQW5faS16T2tfWDg1bGxkRTU5X0dPTkVKdVdyZ1B3dl9kVVR0Z0JmZXR6dWdweA?oc=5)
+
+---
 
 ### [Hepatitis B, kanser perut: Kemajuan baharu dalam rawatan.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdWUzRzI4XzJwMEFHSGZmN29HQktDVWl1dEdpSDZ6WVhRRmpEN0ZoWnNfUGc1VGdDajFiUkZ4M2V2S0J5X202NjFrWnlSQmFWcnUyU1BabXVjX1B0TGdwLWFlT20tRUR2Wld0QnNIeHU3bGQ1Z0hMbkx4ZE8xcVFnZVpOM1NfZFdhbzJsbC1UQQ?oc=5)
 
@@ -185,6 +265,16 @@ Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/assunt
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Limfoma folikular (follicular lymphoma)” (L2)</span>
 
 Sumber: [Astro Awani](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMmg0RzVQVXA2VGlyX2xDZ3dXanJ2aV80VWp2U2JGUGFmY01FRUcyaERCaklKNVhCS2VhWlJQMllDdDYyb2YtNTFYWlJIYUZFN1pQSlUzTnlTMkk3NnJiQktsYmpHVVdVaHZaaC1qRGN5bnBhd1ZWVFNPczJfSVFRSDJQZ09mRWJRampvbDZEejVPQmxXV3Nid3JsbjFJVVhERXloaXJTSDNsQmlGWEM4UUN3?oc=5)
+
+---
+
+### [Doktor, saya ingin tahu bagaimana ICG boleh meningkatkan keselamatan dalam pembedahan kanser kolon.](https://news.google.com/rss/articles/CBMioAFBVV95cUxORFJURnpxOWRsdldVU1FWX2Y2ZVI3S0xtTXh5c3Fma3gxV1BXT2dtWFVjSFBkTmtaeHRDRS1DMWFYdlY1VVFtcHZLQlkzRmJDMGpGaGFURXEwcy1TOXUyb2JxbzdWeC1WX281X1RBRGhrSlhzSDZTTV9YUlJPUFpLQUNsSnIxOHpFZllwU2RLa1VEZ3Z6aHFrUWlGeF9RWTlW?oc=5)
+
+2026-12-01 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Limfoma folikular (follicular lymphoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxORFJURnpxOWRsdldVU1FWX2Y2ZVI3S0xtTXh5c3Fma3gxV1BXT2dtWFVjSFBkTmtaeHRDRS1DMWFYdlY1VVFtcHZLQlkzRmJDMGpGaGFURXEwcy1TOXUyb2JxbzdWeC1WX281X1RBRGhrSlhzSDZTTV9YUlJPUFpLQUNsSnIxOHpFZllwU2RLa1VEZ3Z6aHFrUWlGeF9RWTlW?oc=5)
 
 ---
 

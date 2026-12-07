@@ -1,8 +1,55 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-07T02:53:04.821696+00:00",
-  "count": 31,
+  "fetched_at": "2026-12-07T12:07:12.653895+00:00",
+  "count": 28,
   "queries": [
+    "glaukoma neovaskular",
+    "glaukoma sudut terbuka",
+    "glaukoma traumatik",
+    "goiter endemik",
+    "hemangioendotelioma",
+    "hematopoiesis kitaran",
+    "hemofilia",
+    "hemofilia C",
+    "hepatitis A",
+    "hepatitis B",
+    "hepatitis B kronik",
+    "hepatitis C",
+    "hepatitis C kronik",
+    "hepatitis E",
+    "hiatus hernia",
+    "hiperlipidemia gabungan keluarga",
+    "hiperoksaluria primer",
+    "hipertensi arteri pulmonari",
+    "hipertensi pulmonari",
+    "hipertermia malignan akibat senaman",
+    "hipertiroidisme",
+    "hipokalemia",
+    "hipotrikosis simpleks kulit kepala",
+    "histrionic personality disorder",
+    "hydranencephaly",
+    "hyperphosphatemia",
+    "hypertrichosis",
+    "infark batang otak",
+    "infarksi hati",
+    "infarksi serebrum",
+    "iskemia miokardium",
+    "jangkitan CMV",
+    "jangkitan Staphylococcus aureus",
+    "jangkitan buah pinggang",
+    "jangkitan hepatitis B kronik",
+    "jangkitan meningokokus",
+    "jangkitan salmonela",
+    "jangkitan sitomegalovirus",
+    "jangkitan staph",
+    "jangkitan telinga luar",
+    "jangkitan telinga tengah",
+    "jangkitan telinga tengah kronik",
+    "jangkitan virus hepatitis C",
+    "jangkitan yis",
+    "jangkitan yis faraj",
+    "jantung berlubang",
+    "jaundis obstruktif",
     "kandidiasis",
     "kandidiasis esofagus",
     "kandidiasis mulut",
@@ -15,57 +62,49 @@
     "kanser ovarium",
     "kanser paru-paru sel kecil",
     "kanser payudara HER2 positif",
-    "kanser payudara negatif reseptor progesteron",
-    "kanser payudara positif reseptor progesteron",
-    "kanser vulva",
-    "kardiomiopati",
-    "kardiomiopati alkohol",
-    "kardiomiopati hipertrofi",
-    "kardiomiopati hipertrofik",
-    "kardiomiopati sirotik",
-    "karsinoma pseudopapilari pepejal pankreas",
-    "karsinoma puting",
-    "karsinoma sel peralihan",
-    "karsinosarkoma rahim",
-    "karsinosarkoma uterus",
-    "katarak diabetik",
-    "katarak kortikal",
-    "katarak matang",
-    "katarak nuklear",
-    "katarak senil",
-    "katarak warga emas",
-    "kecacatan septum jantung",
-    "kecederaan hati akibat ubat",
-    "kecelaruan bipolar",
-    "kegagalan ovari pramatang",
-    "kejutan anafilaktik",
-    "kekurangan adrenal",
-    "kekurangan faktor XI",
-    "kekurangan kalium",
-    "kekurangan kofaktor heparin 2",
-    "kekurangan piruvat kinase",
-    "kekurangan vitamin",
-    "kekurangan vitamin D",
-    "kekurangan vitamin D lapuk",
-    "kekurangan vitamin K pada bayi",
-    "kelenjar tiroid terlampau aktif",
-    "kemurungan neurotik",
-    "keratokonjunktivitis epidemik",
-    "keratokonjunktivitis epitelium punktat",
-    "keratopati neurotrofik",
-    "keratosis folikel songsang vulva",
-    "keratosis seboreik",
-    "keresahan",
-    "kerosakan hati akibat ubat",
-    "kesan pasca COVID-19",
-    "ketagihan nikotin",
-    "ketidakcukupan pankreas eksokrin",
-    "ketidakserasian kumpulan darah",
-    "ketuat",
-    "ketuat biasa"
+    "kanser payudara negatif reseptor progesteron"
   ],
-  "failed": 3,
+  "failed": 2,
   "news": [
+    {
+      "id": "d8fdabe77ebf",
+      "title": "Daripada barisan vaksinasi BCG hinggalah sesi vaksinasi di pusat kesihatan. - Vietnam.vn",
+      "published": "2026-12-04T17:25:00+00:00",
+      "summary": "Daripada barisan vaksinasi BCG hinggalah sesi vaksinasi di pusat kesihatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYVdNemJHQlpBdmVWdVdiYnYwcUhDc1dKU1NWWTNlSFdEWlRqbk5hNVVzcUZiMHRsNG9mZk5tN0FXSWhmN1JNZTdpQWZ2WjNfQWx6MENxNkNYNDZLQjlSTTJzelhkZmVTUWR3Q0RmcDJ5Rno3dVZkWmlUMV9mWlZoQVFnUQ?oc=5"
+        }
+      ],
+      "query": "hepatitis A"
+    },
+    {
+      "id": "8e4d9895fe28",
+      "title": "Lauk Semalam Punca Kanser Hati? Doktor Jelaskan Fakta Sebenar - Oh! Media",
+      "published": "2026-12-07T11:52:54+00:00",
+      "summary": "Lauk Semalam Punca Kanser Hati? Doktor Jelaskan Fakta Sebenar&nbsp;&nbsp;Oh! Media",
+      "sources": [
+        {
+          "name": "Oh! Media",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUwtTG53aGh0Xy03VVY1MGpoTTR4cUlvNVVKelVqdlZRa0tEUzU2TEtwd0hDWGI2R2hONWJ2YnhSU1V1cUltSnM0amM3UEtKYVpLWWlISElIaFNMWkh0UlpRWExTbGRidk0tVW9uMWlQMFJ6RFg4S0dFZFFQcFVMTWVFU1VLYlpQdDNCZThFQXlpenM?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "091b7f5c58af",
+      "title": "Ramai takut makan lauk semalam, bimbang kena kanser hati... Doktor tegur pihak suka takutkan mak-mak! - mStar",
+      "published": "2026-12-07T03:30:00+00:00",
+      "summary": "Ramai takut makan lauk semalam, bimbang kena kanser hati... Doktor tegur pihak suka takutkan mak-mak!&nbsp;&nbsp;mStar",
+      "sources": [
+        {
+          "name": "mStar",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYXZRSEE3SDYzYUhPbVF2WlBidzktaW5XX1VrWWp6ZDhJcUJVdnlqbjhWVWJnMFo0cEFlekhoZ0wtR015bW9jRjZ3TVJNMmhQZlQxUUcyRTJKNU5uU3ZRRTlaZmFWM1k3NzBtR1V1UFN0MXNMSWtIMWVCczJCeGpHR1c1ODVqNm1GeXJqMFRndTdIYnItVFU3LTEzMmpKSzR5NnF0Q2NhUF9yQldSVzdsQ3cyY1FKSGNSRndwUjllUzM2WnBNVDVKbHFtTHFER1V6NTVwbFVtbFJKb2FEd1E?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
     {
       "id": "1430fe1eefa9",
       "title": "Hepatitis B, kanser perut: Kemajuan baharu dalam rawatan. - Vietnam.vn",
@@ -77,121 +116,290 @@
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdWUzRzI4XzJwMEFHSGZmN29HQktDVWl1dEdpSDZ6WVhRRmpEN0ZoWnNfUGc1VGdDajFiUkZ4M2V2S0J5X202NjFrWnlSQmFWcnUyU1BabXVjX1B0TGdwLWFlT20tRUR2Wld0QnNIeHU3bGQ1Z0hMbkx4ZE8xcVFnZVpOM1NfZFdhbzJsbC1UQQ?oc=5"
         }
       ],
-      "query": "kanser"
+      "query": "hepatitis B"
     },
     {
-      "id": "6ebda4da3a0d",
-      "title": "Kesakitan dan harapan di sebalik penyakit itu menyebabkan kematian Dan Thy pada usia 24 tahun. - Vietnam.vn",
-      "published": "2026-12-06T21:08:02+00:00",
-      "summary": "Kesakitan dan harapan di sebalik penyakit itu menyebabkan kematian Dan Thy pada usia 24 tahun.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWZTXzZkOTZHaWZCTFVvZUJXazY3WW5XMFB0dGprNDczTmxMTHJ3RExQSVVnX0lKNEp6THFLTlJMemhjeHl2aXhsLTFWZ0VJQy1FUXBWR0VzODR0UVAtYjl1Wm1uQlVDYkJFT3o5c05QVXdJUHo5UC1FWUt2bmJmajAyekxCTUkxaWVUazd1enBHUnBZRGxObnNR?oc=5"
-        }
-      ],
-      "query": "kanser"
-    },
-    {
-      "id": "e02120599f2f",
-      "title": "Bandar Raya Ho Chi Minh: Lebih 3,000 orang menerima pemeriksaan kesihatan percuma dan saringan kanser gastrousus. - Vietnam.vn",
-      "published": "2026-12-06T21:08:02+00:00",
-      "summary": "Bandar Raya Ho Chi Minh: Lebih 3,000 orang menerima pemeriksaan kesihatan percuma dan saringan kanser gastrousus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVhlZGowQ0FTYjRiWElXendaTWphRzduaU1nNzAyVUZtSTl4eG1EVmszNGlIX3JfQ0tublNVZ2JIV3B3eUtmbmNZRUVNbUFwcXJRSGItTVdNQ1hYQ2czcnZoUGNGd3dLd0E5UXBVVS1sVUNyVWhWaURtazdNcGwxV19qUndFTEpWcFhROVJadW1kZzhNMXoyUWl1cWVscDRtNl9OMkNXeS1HWnpFcFRLTWtWck0?oc=5"
-        }
-      ],
-      "query": "kanser"
-    },
-    {
-      "id": "c2f00493b502",
-      "title": "Pesakit kanser yang berlari setiap hari dapat menakluki jarak 21km. - Vietnam.vn",
-      "published": "2026-12-06T14:04:16+00:00",
-      "summary": "Pesakit kanser yang berlari setiap hari dapat menakluki jarak 21km.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRk1jM0FNTXZMZ0hrYWR5aUxoMjd2SDVHeXhXUVpIa2NFQmlwb1ctSl83MktnTGNPRmdKVk9WYUJMUXU0UXV5eW5WQlNhMzExMTYzT204SkVDTzZ3VllXUVpIX0xOTGRBSkJzNXVNQ09lM1ROWkxKX3RhU0stU291WkZkLW1hclJoQzlhTlRR?oc=5"
-        }
-      ],
-      "query": "kanser"
-    },
-    {
-      "id": "88ccc4f416d2",
-      "title": "Suami menjemput Hoa Minzy pada tengah malam; Hau Hoang kekal optimis tentang rawatan kanser. - Vietnam.vn",
-      "published": "2026-12-06T12:38:27+00:00",
-      "summary": "Suami menjemput Hoa Minzy pada tengah malam; Hau Hoang kekal optimis tentang rawatan kanser.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3RyUTJrU25CQms1RUc4cmtfajU5QzFfc0FTRFdaR3VDM2R4RWR5bm1KbHFRSG5ZeGkwNndiWjJTR2hOb3gyU2ljNWgzT1ZFOVh5c2RlcUhydjBxdWRlbmUzWnUwWlNDLThWclVCcy1oQkZYUjBxbXloOTJ6ZzItX2xaMHA2S1hiVXhvQ1BNRWRON1VrRnBJ?oc=5"
-        }
-      ],
-      "query": "kanser"
-    },
-    {
-      "id": "5a96d14f9c98",
-      "title": "Gadis seksi Dan Thy, dengan lebih 17 juta pengikut, meninggal dunia pada usia 23 tahun akibat kanser. - Vietnam.vn",
-      "published": "2026-12-06T12:38:20+00:00",
-      "summary": "Gadis seksi Dan Thy, dengan lebih 17 juta pengikut, meninggal dunia pada usia 23 tahun akibat kanser.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbWl2REVjVVlXWGg5MjQ1M0RFNE1GTEpHcENfa0VUZG9scWYyVkJwOUcyWWE0SDBpZnBRdWJtTkxveXN4M2cyX0xBUmU2eXA1SGYzN1dMUm5tOFRMNm1oMHhLTGJLWkJHZnNuQ0RDMU05OWhoMlA2Z2xRV3hPMEI0cGJ4MUtVcWJSLWpfLWZPY1ZkS3VoVlR2U3hJWG9BZmZw?oc=5"
-        }
-      ],
-      "query": "kanser"
-    },
-    {
-      "id": "5dc2f207826c",
-      "title": "Hampir 2,500 atlet menyertai larian pengumpulan dana untuk menyokong pesakit kanser. - Vietnam.vn",
-      "published": "2026-12-06T12:08:01+00:00",
-      "summary": "Hampir 2,500 atlet menyertai larian pengumpulan dana untuk menyokong pesakit kanser.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZDlRMHZWa1kwekRaS2RtRWhrZlYxQjNfdFpnc19aWjNHQUxybUdsM1kzSzBUSnpaUFo1cGdBb0R0YktMUm5wS0ZOQzhkQ3FUNy13LU1tejJ1TWMzamZVVG5kTUJELUlPaEd2YnVaYW8tRmtuUlo0WGJQUEJXZi02NzR0SHNOMFB1TXltckVqX3d2bDZZbkVtdHNHWldabXNIRlhN?oc=5"
-        }
-      ],
-      "query": "kanser"
-    },
-    {
-      "id": "baf24d79c6a2",
-      "title": "CSM lancar kelab khusus santuni pesakit kanser kanak-kanak - Portal Berita RTM",
-      "published": "2026-12-06T10:58:07+00:00",
-      "summary": "CSM lancar kelab khusus santuni pesakit kanser kanak-kanak&nbsp;&nbsp;Portal Berita RTM",
-      "sources": [
-        {
-          "name": "Portal Berita RTM",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ09Hb25KRUhaMWlQdFoxWXgwSGNib3BoVm9QZ3FqZlVVRmotNUF3OFhZaWN5MzFMc0pweERUcmxvMEdxa1pJNW1KejFJUkdYMWJDUnRvbEpHYmtoLUpIUDR0V1o5cG5RZ29oWHdLUXgtQU5XTVNuMjVHeDV6NE1UVGRMX29uemdfdlFSWi1sNDZSQnlYeWo5N1MzZXRkMzRveld4Y1VDRWItQ0ExSFZmNUtyejlsNkZDd1RLa0xUbHBwcnVkZFdBNS1wbVRtVVU?oc=5"
-        }
-      ],
-      "query": "kanser"
-    },
-    {
-      "id": "010f2a44683e",
-      "title": "Hampir 2,500 pelari telah mengumpul 680 juta VND untuk menyokong pesakit kanser. - Vietnam.vn",
+      "id": "a6ec9e251c74",
+      "title": "Vietnam menghadapi beban berganda penyakit pencernaan dan hepatobiliari. - Vietnam.vn",
       "published": "2026-12-06T09:13:29+00:00",
-      "summary": "Hampir 2,500 pelari telah mengumpul 680 juta VND untuk menyokong pesakit kanser.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Vietnam menghadapi beban berganda penyakit pencernaan dan hepatobiliari.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV2ZtY2pmYnY0X0UyaUk4N1hhSE16b1FXM1FCZjU2XzJzWjVDQ3o2TlEtV3l3WTNkaF9fSVR5M0tCM0lLdVVLb3RQdElTcHNsS1BMOURWQ2tWVFJnaHRrUUtNTDR3UFo4dnFLbkhXd001eGhkY2I4b2g1SlBtMGlNUFo4SFRqTkpBd2hobTNTMDhObzJDUzQ2V1gyWnFNX2Rf?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1lET1l6OVhDampTS2dpbHo2bHcwdVl5WXlXNmNIaUl3WTN6NkVwWmg0VTFma195YlNMTmVpUkg2TlYwb1QtbmhqdElQMFpBSy1xQ295NWpOMHBVRmpuaWNob1kzQlF6UlZURXJVc0oxZnk4eFNnNzZweDhmWHlhUkxLTV9lQm1iSkJoeQ?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "2f1be731ee74",
+      "title": "Inovasi kaedah rawatan untuk penyakit pencernaan dan hepatobiliari. - Vietnam.vn",
+      "published": "2026-12-06T09:13:28+00:00",
+      "summary": "Inovasi kaedah rawatan untuk penyakit pencernaan dan hepatobiliari.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR2loU0tuYzZRZjJUQ1dGZnlodXR5TlVmcUZCaHVYT29iT1lzRk1CXzFCRFNja0tLMHRoQTZQYnBaMkt5YU05YzJ4cU82d0xpYjl5VHNhRXdKNEdtVG42T2g0eTI2MmhpbXd0QjR2Y0FPQm5jNHk1U1hHYm5raXE0RGhn?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "760fc2af9b51",
+      "title": "Memantau dan menyokong pencegahan 3 penyakit penularan ibu kepada anak di 29 stesen kesihatan. - Vietnam.vn",
+      "published": "2026-12-04T05:46:20+00:00",
+      "summary": "Memantau dan menyokong pencegahan 3 penyakit penularan ibu kepada anak di 29 stesen kesihatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd3prSFF5NHNqM002bmpqSUQxV1dmdlI1TVJHeWJSY09sQzlMb3d4RDFpZ2hnMUpMN1dOTGZPcmtNaFhEZWJxZVFybXprRjRNcU9xNnp4SUZnYW1mTUVkT1IyM3lJWmFpRks1OEdUc2ZDb1lid2xFMWRLaEJ0SWhxYWpiSzFlT1ZlVTJNd1ROaGc0b2piaGlvSjY2bDFsbTA?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "8c7fc4f06d4f",
+      "title": "Doktor, saya ingin tahu bagaimana ICG boleh meningkatkan keselamatan dalam pembedahan kanser kolon. - Vietnam.vn",
+      "published": "2026-12-01T17:16:42+00:00",
+      "summary": "Doktor, saya ingin tahu bagaimana ICG boleh meningkatkan keselamatan dalam pembedahan kanser kolon.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORFJURnpxOWRsdldVU1FWX2Y2ZVI3S0xtTXh5c3Fma3gxV1BXT2dtWFVjSFBkTmtaeHRDRS1DMWFYdlY1VVFtcHZLQlkzRmJDMGpGaGFURXEwcy1TOXUyb2JxbzdWeC1WX281X1RBRGhrSlhzSDZTTV9YUlJPUFpLQUNsSnIxOHpFZllwU2RLa1VEZ3Z6aHFrUWlGeF9RWTlW?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "66cc922a5ddd",
+      "title": "MELAKA PERKASA KERJASAMA AGENSI, PERLUAS USAHA TANGANI HIV - Melaka Hari Ini",
+      "published": "2026-12-01T10:14:04+00:00",
+      "summary": "MELAKA PERKASA KERJASAMA AGENSI, PERLUAS USAHA TANGANI HIV&nbsp;&nbsp;Melaka Hari Ini",
+      "sources": [
+        {
+          "name": "Melaka Hari Ini",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd3ZnTERtV2ZUM2dUeTNQT3JsNVh0aTBReTdFZzA0Qm1fZm1BX2xkMHllbHBkYUVjaGIxYi1ZRUhkcVplNjFpQW1pQlBjN2F0V0xQZGhLRHRRZVVTTUZaREUyNUFWZHBmWm9HUFNqSlN3dWdyNmN2TmpweXRsN2tkWGFjcXNKMHFGc0Q0RzBiODU?oc=5"
+        }
+      ],
+      "query": "hepatitis C"
+    },
+    {
+      "id": "bcb4edfb9c3e",
+      "title": "Profesor Madya Nguyen Lan Hieu berkongsi pendapatnya tentang pemberian KPI kepada doktor. - Vietnam.vn",
+      "published": "2026-12-03T01:11:04+00:00",
+      "summary": "Profesor Madya Nguyen Lan Hieu berkongsi pendapatnya tentang pemberian KPI kepada doktor.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHNDVUZpT2p0bVNjVV8zRzF6MWNNa0hPQk1WUnUxSjB6OHphVEF0bXJJb2xLMHJsRk9NMGZHV2M5ZWRibGd6WDVxcTRUblNPQm1NRm01NF8wbTJCcmEtLTF4NmZoX0wxVnViMWFaX2pGRHlEM0JyYURCWHR5TFJxcDZ3?oc=5"
+        }
+      ],
+      "query": "hipertensi pulmonari"
+    },
+    {
+      "id": "9e1ad2649b6c",
+      "title": "Cấp cứu, điều trị đột quỵ trong giờ vàng tại Bệnh viện Đa khoa Tâm Minh Đức - Vietnam.vn",
+      "published": "2026-12-05T05:51:36+00:00",
+      "summary": "Cấp cứu, điều trị đột quỵ trong giờ vàng tại Bệnh viện Đa khoa Tâm Minh Đức&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjRkVGNMYXg5WVNUaGFlS3VsUDhJZ0Rpc19jWE8yQTlWSTY2T1I3NkVYeGs3UzJScnZldk8wT2VRVVZCem1HeVBueGZnX0IwaWc5NXVYdHd1RHFnaHRpaHZwTllIc1AwbWdyYVhheDRRY21iekxwREdiSzktR2RyX04yWWszT19ITkwxRWlVeUZvTUtBb0IxaG5MbW0wcmdTS0E?oc=5"
+        }
+      ],
+      "query": "infarksi serebrum"
+    },
+    {
+      "id": "0488427e5048",
+      "title": "Inovasi perubatan yang berpunca daripada cabaran Vietnam yang belum dapat diselesaikan. - Vietnam.vn",
+      "published": "2026-12-03T12:54:28+00:00",
+      "summary": "Inovasi perubatan yang berpunca daripada cabaran Vietnam yang belum dapat diselesaikan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZzJiTVBPZ3hBMzk1U0F1elo2eEJ0UF9pbGRRMUplZDd6TC10RjlaWmNQU1FzZWwzcmhLSmczRU52ZzIyRG1wQUo1eDNPQ3BjTDlhUlpwY3dKR0g1TFV5QnF0QUdwSHFhYWJ1d0J4WXM1WGxWUUc5TVo2OEpwZGtKQnJ5emJTT2pBZ0NTeTF3clM?oc=5"
+        }
+      ],
+      "query": "jangkitan CMV"
+    },
+    {
+      "id": "e0f069f8a00f",
+      "title": "Kehilangan pendengaran secara tiba-tiba dalam kalangan kanak-kanak: Jangan terlepas \"masa keemasan\" iaitu 72 jam. - Vietnam.vn",
+      "published": "2026-12-02T13:31:45+00:00",
+      "summary": "Kehilangan pendengaran secara tiba-tiba dalam kalangan kanak-kanak: Jangan terlepas \"masa keemasan\" iaitu 72 jam.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmZGYUVjVERaanRsalNCVVRpc0NZd0hmOFBHUlZtU0tIazNvTGpSaVo5RXZ5cFdhRzZKYWpsb2VGRm1jR3VkUkRJZjhmTWJrV0k0UWwtM3B1azJ5U1VLZVFGenI2U1hZLVdZY1dJZ0NoZm5pRjFJRmpPSTFrcTVtaWd5WEJpNDE4?oc=5"
+        }
+      ],
+      "query": "jangkitan telinga tengah"
+    },
+    {
+      "id": "896e06c4016c",
+      "title": "Langkah-langkah proaktif untuk melindungi kesihatan warga emas semasa musim sejuk. - Vietnam.vn",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Langkah-langkah proaktif untuk melindungi kesihatan warga emas semasa musim sejuk.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ1RvS0l1WnpUUjc4SW83NUlkNFVSaWppQndiX2hDZWs4d1N3OHN4UjBpWnNITGZhem9LSnJnYzg5eFdoaTVHVTFFX0NZQ2pWTUxtMnV0TDhUMmdBNVNSckQxTFlDaTB0LUxwelNwTW1pcElQWjlBSGtXZDZ1eGNmWmpRMUl4Tlk?oc=5"
+        }
+      ],
+      "query": "jangkitan telinga tengah"
+    },
+    {
+      "id": "f530d39d16f1",
+      "title": "Adik Azizah rayu RM80,000 kos bedah jantung - Kosmo Online",
+      "published": "2026-12-05T00:50:00+00:00",
+      "summary": "Adik Azizah rayu RM80,000 kos bedah jantung&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkpxaUdpNnF0MGwzR2pzS0U3WmtoZ2pCUGIxMmh2U0xkcnl1ZGY3cXJxNl8tOUhtelJaSkJTcm1mVUFHcElKbnE0MHl1Ynp5eDBDdWNDWXJJckwxNldBXzJ6eTB1ZGVuWUF3TXRuTEhYc1FRRm9ydUtGLUxWYjJ2aGNqeC1Pdw?oc=5"
+        }
+      ],
+      "query": "jantung berlubang"
+    },
+    {
+      "id": "5a64b1a8d466",
+      "title": "Tun M kongsi pengalaman keras keras jalani 'housemanship', dapat elaun RM400, tidur pun tak cukup - Berita Harian",
+      "published": "2026-12-03T16:08:52+00:00",
+      "summary": "Tun M kongsi pengalaman keras keras jalani 'housemanship', dapat elaun RM400, tidur pun tak cukup&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZEZZcVpNVnhiUkF0VEZzSFhDWkxpaVZZY2NLWE5CZ1RoZUJZaVF1Uk81SEswcVpGZ1FMUThJNEg2QmVVV29Ob0JacGJHbFZHc1BBTElrMFVYeC1MR3pFZ0hjNjRSY3pNLTlZeWp6ZDFOWGVSWEFOb25HSXozVl8zWVc2cmlsTVhBMmNiZlNvbzRUcEJuMTBDTjFpY2JISHVDRnFZT2dlUzNBMzdaSXJBZ19DZzhZN0c0WDZieHJpdVp0OWVFRUNhS0lR0gHKAUFVX3lxTFBkRllxWk1WeGJSQXRURnNIWENaTGlpVlljY0tYTkJnVGhlQllpUXVSTzVISzBxWkZnUUxROEk0SDZCZVVXb05vQlpwYkdsVkdzUEFMSWswVVh4LUxHekVnSGM2NFJjek0tOVl5anpkMU5YZVJYQU5vbkdJejNWXzNZVzZyaWxNWEEyY2JmU29vNFRwQm4xMENOMWljYkhIdUNGcVlPZ2VTM0EzN1pJckFnX0NnOFk3RzRYNmJ4cml1WnQ5ZUVFQ2FLSVE?oc=5"
+        }
+      ],
+      "query": "jantung berlubang"
+    },
+    {
+      "id": "71b5bc0bd649",
+      "title": "Naungan Kasih Sabah diperluas kepada lapan modul, lebih banyak daerah - Newswav",
+      "published": "2026-12-01T04:03:12+00:00",
+      "summary": "Naungan Kasih Sabah diperluas kepada lapan modul, lebih banyak daerah&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUhsUkhHT3IzeXEwX1JGUk44dnZhbUd1XzNEcFJ3ZFBRLUtYa3Y1eFBQSWVtendVeVM2LUpTcDFMbWVCTlBLX2ZwQWZtVUhSdlpqd0JlVF9zTGF1TlZnZVVTRzg2Z0hJRnlDOEFBbHZRZTJvMHdoUDZxN0hZejkyTnRyVl9aYWMzZDA4UGJjLTRmeFZmUnBoYkJCRkpCTFBrUHNPV2RITFh6dXdkOEE?oc=5"
+        }
+      ],
+      "query": "jantung berlubang"
+    },
+    {
+      "id": "223a96356977",
+      "title": "Nur Azizah perlukan RM80,000 untuk pembedahan jantung berlubang | Sinar Harian - Sinar Harian",
+      "published": "2026-12-01T01:59:00+00:00",
+      "summary": "Nur Azizah perlukan RM80,000 untuk pembedahan jantung berlubang | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRjdwV2VEdE9RTWM1VTM2RnEwQ0xKSE4xcUg0MktPZ3RoOGlEWUVnM1EwNXBCSFNWaGpodzh0dnZucnI1bmxkUUVkdWhVZXlGRDdJNzFWYVNtdUZTZUg4X0d4MWc0ZGctaTItSWI1WVZpdU1UM211VGFZWWpSb1FrVlFxWjVBeGhaWlF5ejVlQnZDaFc3c0lOU0JQVUlCRmxZTTRfbFdGdWVhNUFtVThpRThPY0RGNUdoN29nZNIBXEFVX3lxTE1adUQwdlh4R3dkdVJHSDV2Y1ZRTlRTUXFsTFlKMVY5SHdzV0h5WTd1TlFVS0gtZWlCVHhMakRoTS1IeWNDZHV5U25MOFM3Z29LaTFWaWpRaGtmc1Jk?oc=5"
+        }
+      ],
+      "query": "jantung berlubang"
+    },
+    {
+      "id": "e908c6e206e1",
+      "title": "Seorang penerima pemindahan buah pinggang menemui kanser daripada bintik ungu kecil di kukunya. - Vietnam.vn",
+      "published": "2026-12-07T06:04:32+00:00",
+      "summary": "Seorang penerima pemindahan buah pinggang menemui kanser daripada bintik ungu kecil di kukunya.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEo4SnBWLUNYT3g0WUFJaVkzUWNiUUN1OTltT2RQTFl4VnlvbFU0MkgtODEwSkV1anlIOHdtLXBvUWhfT0x5OE1MQWsyeWJyNTQxb3B0STZ5Wm1mVm96VTF1NWdDcllwS2djaFVucjhXRWJCLUJ5ZUpFODhMOWgyUUJtdzBpZlZNMkVRcGJ3?oc=5"
         }
       ],
       "query": "kanser"
     },
     {
-      "id": "76428327fb9f",
-      "title": "Hampir 680 juta VND disediakan untuk menyokong pesakit kanser yang kurang bernasib baik. - Vietnam.vn",
-      "published": "2026-12-06T09:13:28+00:00",
-      "summary": "Hampir 680 juta VND disediakan untuk menyokong pesakit kanser yang kurang bernasib baik.&nbsp;&nbsp;Vietnam.vn",
+      "id": "20a2ca857694",
+      "title": "Lelaki itu mendapati dia menghidap kanser daripada lesi kecil di sekitar kukunya. - Vietnam.vn",
+      "published": "2026-12-07T06:04:32+00:00",
+      "summary": "Lelaki itu mendapati dia menghidap kanser daripada lesi kecil di sekitar kukunya.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZF93aGEzR3BOZWhzNDgxSnNMdEhhZXlWNmhTQnJrU0tBZUsxNG1GWUJ1d283ODI3c1VQWE5fVUx1d2duVUp4ZThTNW5Fb013c1Y5aURXQ3Y2MThScWl5Q08xM1NOSGx6c2NFTXFibFZ4R3FlcUlxRDQwNWFmQnl2NkhDUVk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPek9NcGd0UHpJQ2w0bERmZlRqNWhENXlPNlRSNEduMDN2MWM3Z0V0U01MOVo3Z2VhNWV3enRpX0VoNkxmVFU2cGFxRW9DTThrNURTaUdMRzl3S05xWjIzbDhYc21OQWtjcVVPOHJkRE5lOVhpa1NBZ2VFVXJKMGt4aVl0SmpqeVlQQmxJMGpuaUdTdl9H?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "08df67338850",
+      "title": "Kemas kini berita perubatan 7 Disember: Kanser kulit dikesan daripada lebam kecil di sekitar kuku. - Vietnam.vn",
+      "published": "2026-12-07T06:04:31+00:00",
+      "summary": "Kemas kini berita perubatan 7 Disember: Kanser kulit dikesan daripada lebam kecil di sekitar kuku.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3NkdnNTellnSVNjOE5IMGN4SVRYdWN2QjI3X21RalRjSXhBNVNwVzdRTnJpbmkzdUlKR1hlc0pSWHQ5cFNScHJUb3JJZE9SUWNHMmRaQjhlY1phOXpMZVZOcUh5VGRRUnJYR3pIbnRTU1VuTHNsMGF6TjVwQU1RR2M2bU1lNUxtcnZScF9SWHZYY003d2p1amVaZzFWSXRU?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "9c0bbcd960d5",
+      "title": "Adakah berjaga terlalu lewat, minum teh buih dan bukannya air, dan mengganggu rutin harian merupakan punca penyakit dalam kalangan orang muda? - Vietnam.vn",
+      "published": "2026-12-07T06:04:31+00:00",
+      "summary": "Adakah berjaga terlalu lewat, minum teh buih dan bukannya air, dan mengganggu rutin harian merupakan punca penyakit dalam kalangan orang muda?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObzI3WWlIbzJTR1A1Z0N6MEpUdFB4NDF3ZEFpT242cTUtY1FuczNRSWhQck5kaUxyVExKRHoyaThwdTFuTUR0czBIRGQzeHhzZ3AwRzc3UFNGSUY1VnpiN09HcGxreFZHTTUybFEzcTZYVWl3U0F1RTZLVGRobGZWLXVVc0I0a2RmWHk0XzBpc3UxUkxsNTZ0bWViMnN6SC1scUV2Q0h6TV9WTW9QQU1QN1dtTk41bHQyYnQ2Y1VR?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "eb8e1ccf0f1d",
+      "title": "Seorang pemuda di Hanoi mendapati dia menghidap kanser akibat tompok ungu kemerahan di jarinya. - Vietnam.vn",
+      "published": "2026-12-07T06:04:30+00:00",
+      "summary": "Seorang pemuda di Hanoi mendapati dia menghidap kanser akibat tompok ungu kemerahan di jarinya.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRVdUVGY2S2JTR19kQk9rTVE2VTJrQVBMMzA0M3YzNjhXU1pTOEVkQXhpb3hNRUxiSHBQWnYzVlp2LVRMcjlKSXNhdnNGeWFIMGNTbmJJX1QxSzhvdmVzYTJmdk9lWVJoR3FpZXJNNWxFMzdqaG1BUk5UQlc4NDZwZ1gtTHhoWExsYWgydENpWk4walRV?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "1acf879ea0c2",
+      "title": "TikToker Dan Thy meninggal dunia pada usia 23 tahun akibat leukemia: Tanda-tanda pada kulit yang mudah diabaikan. - Vietnam.vn",
+      "published": "2026-12-07T03:04:56+00:00",
+      "summary": "TikToker Dan Thy meninggal dunia pada usia 23 tahun akibat leukemia: Tanda-tanda pada kulit yang mudah diabaikan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdHZ4eGExX0pOdDAwVktBdnNUSy0yeUR5aVFlSHkxY0R3Z1RfWkhNVUVRbUlkV2lvWkpmaTAzVU9Fc181TTJSMDVJWUxZa3ZINVlYeTM3TEhDT1UyTkhVYlhVa1FpTjR2eW45Ui12MGp4TlNGejdEcHNYdW55aWVVbzNUWnhkdmdSa3ZFZmJzUzRsd3VzWG9EazVIUDBMdDg?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "8d52f1e9b162",
+      "title": "TikToker Vietnam Dan Thy Meninggal Dunia Pada Usia 23 Tahun Selepas Hampir Tujuh Bulan Melawan Kanser Darah - Newswav",
+      "published": "2026-12-07T02:55:02+00:00",
+      "summary": "TikToker Vietnam Dan Thy Meninggal Dunia Pada Usia 23 Tahun Selepas Hampir Tujuh Bulan Melawan Kanser Darah&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUUQwYVNnSmJ1aXQ4cmlxQmdPVTBBTVpvUmlXOVQ1NzJkS1BHbk5GZlMyOHI1VlpTUjVBVm9wSUlHTEluSjYwLVhvLTloZE02VTJsQ1pxc3pNa2ZOX3Nac2F3QzkxRjdDTXVYb2VzSjVINWRoQ2JuV0ZfR3laQmFKZUExZWtpU1NyUDZlRGJXS2FaTzJzcG1XNm95R1F0QlBQVUtLUVlMd3hzVzdoSVNpMXAtNldaUQ?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "c97fb68a1565",
+      "title": "Hampir 2,500 orang menyertai \"Larian Berganti-ganti,\" berganding bahu untuk menyokong pesakit kanser. - Vietnam.vn",
+      "published": "2026-12-07T01:36:57+00:00",
+      "summary": "Hampir 2,500 orang menyertai \"Larian Berganti-ganti,\" berganding bahu untuk menyokong pesakit kanser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHF6TmdqdFFncnlnY1puY1BDd0wzZDFza19qcE1XbkVjcUhHNk1YX3B6UmFTQzlrM3RjNHZReGJUQ2NkZVpIMk83bkhYTmtsdDNUUWxZM1BGUFhIRW8zODNOYUladU9YTlFScFN1S2VkbHRPUXRJaGhXdEFXaGpXX09FQW5faS16T2tfWDg1bGxkRTU5X0dPTkVKdVdyZ1B3dl9kVVR0Z0JmZXR6dWdweA?oc=5"
         }
       ],
       "query": "kanser"
@@ -221,253 +429,6 @@
         }
       ],
       "query": "kanser ovari"
-    },
-    {
-      "id": "36825a922a0c",
-      "title": "Wilayah Dong Nai akan melaksanakan fasa kedua suplemen vitamin A dos tinggi pada tahun 2026 dari 9 hingga 13 Disember. - Vietnam.vn",
-      "published": "2026-12-06T19:13:49+00:00",
-      "summary": "Wilayah Dong Nai akan melaksanakan fasa kedua suplemen vitamin A dos tinggi pada tahun 2026 dari 9 hingga 13 Disember.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ2JRcmtLTGUzcUQ1cTVEZy01WkpRckZ6akVNYmROY2pNNU9qd2EzWE9LUk80WHFBSU1DUmVKWlNOTm9Xb3FrZ1oyWGtZNF9iMWlMVFVnbEhJbHBGMm43WVNRMUVxbm1iMTY0cmVWM1puSEpfZVlHQXRKTGVxYXBoV284V1hhVDNJWjVhR29OaTBfaFo2OXVrakY1NTY2UnNFSFVTOFRhZTZ1Nk0?oc=5"
-        }
-      ],
-      "query": "kekurangan vitamin"
-    },
-    {
-      "id": "9ba8644eec87",
-      "title": "Selepas makan lemak babi setiap hari selama lebih setahun, seorang wanita berusia 56 tahun menerima keputusan yang mengejutkan. - Vietnam.vn",
-      "published": "2026-12-06T18:03:31+00:00",
-      "summary": "Selepas makan lemak babi setiap hari selama lebih setahun, seorang wanita berusia 56 tahun menerima keputusan yang mengejutkan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1BZYzQ0M0o5bWp1dVJkZHVnbXduam1YcXZ3TXAyMml6TnQzSEc5UmsxSEpnakcydHJZUndyVUhmWjFKcjBieDZUMzZqajNkbk9FU3ZzQmhoSzhZZnQ3dUhFUWh2ZmRGSW1hZUdjMHltTl9MNmM2bXU1c3VIbV9IU0dTbVFoNHhkdUpwN01QLWI2VWdvQTF2eV9PT1VwSzJNRTVr?oc=5"
-        }
-      ],
-      "query": "kekurangan vitamin"
-    },
-    {
-      "id": "1c4c82e7b115",
-      "title": "Mikronutrien penting ini sukar didapati tetapi terdapat dalam telur. - Vietnam.vn",
-      "published": "2026-12-05T03:41:07+00:00",
-      "summary": "Mikronutrien penting ini sukar didapati tetapi terdapat dalam telur.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZktvQU5RQ2YxUFZnZlRFR1dVMVN6bE82MmtwSklTRDRwbVR2bTBGaWFidnZlVXJPV1g0OFhnWDN3MkVRVkQ5RVZQYkdnWHNlWERjNTVUNXptT1hDMmVlczdzdnFkaTljWDZCZmVaNDk0V1hmalM4THVKQkkwcDBCY1d5TDVzejgzaUpVVTkxZmwxNVkz?oc=5"
-        }
-      ],
-      "query": "kekurangan vitamin"
-    },
-    {
-      "id": "9d35afa1da4b",
-      "title": "Lidah saya terasa pedih selama 6 bulan walaupun tiada kecederaan di mulut saya. - Vietnam.vn",
-      "published": "2026-12-03T08:47:36+00:00",
-      "summary": "Lidah saya terasa pedih selama 6 bulan walaupun tiada kecederaan di mulut saya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnQtNE1FQWdJcjlvSmdTMVFQM3ZkUTQzaDBYS1JFWVotTEpkRUxiMFRxQ2ZCTERLZjhueU9vN0VEcEpfZ2ZaR2Fld1lsZmJ2SzNnUnV6TnMybkpzS3J2di1RWElTQ2ZvVEVWdDE0aGFsVEsxZ08yem1tOEdhZHJOSFJ5X0d0M1BpRVFQM2QwalVCdw?oc=5"
-        }
-      ],
-      "query": "kekurangan vitamin"
-    },
-    {
-      "id": "7002f9a9e4b6",
-      "title": "Mengapakah seorang kanak-kanak perempuan berusia 1 tahun masih kekurangan zat makanan walaupun dia makan tiga mangkuk bubur setiap hari? - Vietnam.vn",
-      "published": "2026-12-02T13:31:45+00:00",
-      "summary": "Mengapakah seorang kanak-kanak perempuan berusia 1 tahun masih kekurangan zat makanan walaupun dia makan tiga mangkuk bubur setiap hari?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQl84ZTlrNmNUWUtoSnZmSTFLaXpCV0g3YmdTV09WTlZ1Y2w1RFlMOUZBT05pTGI2N0lGWW9yOGN4aEJsaGFqWWtSNVBHY0o5UmxzeDJPTjdNTzZOeEFLcWtHc25Hcy05Nnd1aklyOWhpOGYxTVRuUzVodnhlSXR5MkxmOWd1cGpLZW40bkxpZXNHSUNZLU5V?oc=5"
-        }
-      ],
-      "query": "kekurangan vitamin"
-    },
-    {
-      "id": "c42772a175c2",
-      "title": "Ujian Darah RDW: Panduan Lengkap tentang RDW-CV, MCV & MCHC (2026) - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "Ujian Darah RDW: Panduan Lengkap tentang RDW-CV, MCV & MCHC (2026)&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZR251ZFZRNmhURXk5b1JFemZPQVMtSlg4WENkaS1rXzZ5SHJCUVFCVUpwVzdxRXUzZER5S0YxVTlvNHNUaVZzRTE4TVZiNU5vR2xnc09EQ0RfX3Blc2ZPY0NPTlBkbWlGUWtjVA?oc=5"
-        }
-      ],
-      "query": "kekurangan vitamin"
-    },
-    {
-      "id": "b8677009c5b8",
-      "title": "Makanan Tidak Hadam dalam Najis: Normal atau Tanda Amaran? - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-11-30T08:00:00+00:00",
-      "summary": "Makanan Tidak Hadam dalam Najis: Normal atau Tanda Amaran?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcHJDSVhvQjA1V2hHckl1Sl9UWmxDd0ZZc0w2aFVObHdRTUlodEdkM2Jqd2lLSE9NNXdfMGI4X1NTRVJXNG80M3pMamctc2JuTDZtWUJoeHA1a0toNUZVVkdyc0ZhWVdIZ1ZLbHVzdF9vWlRadkdNM01TQXZpeUVHMkg4LUJNcXhoNVE?oc=5"
-        }
-      ],
-      "query": "kekurangan vitamin"
-    },
-    {
-      "id": "270b5a1dfa3e",
-      "title": "Fadhlina jawab di Parlimen hari ini | Sinar Harian - Sinar Harian",
-      "published": "2026-12-07T00:00:00+00:00",
-      "summary": "Fadhlina jawab di Parlimen hari ini | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUW1mR3l1MVRvQnJFT0Q4ZkFOanNJYmxUQjl4SlhiM29xT0VIY09Ddjlad1A4elg0SHZxbm5MeXVveWYzSGp1VW0xME45bndWb0o3dGgwT2xkdy05WExMVUlDYkhuU2Q2eHY0RWJLQW1OcFhrbmM3cGdJWDhpWm5CMGIzZURxejRUTkYwMzdNSVQ1amNpbkRfUXpLaHpyd9IBXEFVX3lxTE1QeDlQdjQyRFJZUnV6bWRURUdTZTM4TXVPUkNCaUVnSnE0WXk3Mld4T1hSY3ZzdkRLNk4ydU0xRzhIVXRuVHB0VGtTelRVRS0yOUVfcVRJX19ZRlBy?oc=5"
-        }
-      ],
-      "query": "keresahan"
-    },
-    {
-      "id": "2fbeeab4dc62",
-      "title": "SPM bocor: Tiga hari dipendekkan, memadaikah? | Sinar Harian - Sinar Harian",
-      "published": "2026-12-06T01:20:00+00:00",
-      "summary": "SPM bocor: Tiga hari dipendekkan, memadaikah? | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPODdmU1NKSGZ2bHV4aU95QjJ3U05xekQ5UlRrUzN3TUhzR2F4Q0h4aE5iOUlWYkhaUEd0WmkwNmw0cVZKOVFjdXMzRjQ1Ujc2ZnlsZ3ZpeEcxcU0wMGJrcHpXUnc0Nk8zMzVCaEs5TFFrZTNLZGhCbF96cTItUmphU1NOUjU3YzRfZDd0ejBGUEphaDdXOE5fYmFuRm1UaUJxeFhCTm1EcHQwSGxUTlJrSVlVbW00UdIBXEFVX3lxTE8zVFcybWJQZDVEdXc3MGxmLXRacHBLQkliUzVHTTVtWWUtXzF5Nm5sV1labHRPZTViZWJOcndMUzJXYVo2NEdaeG9CZWtWMXU3QjN1V3BqbWJRcTVp?oc=5"
-        }
-      ],
-      "query": "keresahan"
-    },
-    {
-      "id": "fb7202695eef",
-      "title": "Ahli Parlimen Terengganu Gesa Putrajaya Bertindak Tegas Isu Rohingya, Bawa ke Parlimen - TRDI.my",
-      "published": "2026-12-05T12:24:25+00:00",
-      "summary": "Ahli Parlimen Terengganu Gesa Putrajaya Bertindak Tegas Isu Rohingya, Bawa ke Parlimen&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjMzVzF1aE91ZV9WVWw5a2ZRUkZndU10QTV4S1MxS0pHTWpDSUNrM0VIY3I3emRDU0JHZEd1WDB3YnFyWWs3aDY0Ui1Ib2VNRHJRRnZqWTNNZTRVYVJwZTdQN0k1dFBUa1N2TVZLY1NFU0k1aExWVmM5U2lndnNTcGM1QmpzMHNydUFvaG1oWHd5TEZESEJzMXJ3?oc=5"
-        }
-      ],
-      "query": "keresahan"
-    },
-    {
-      "id": "1d20cb986f15",
-      "title": "Usah pandang ringan isu petisyen bantah peperiksaan ulangan SPM - Harian Metro",
-      "published": "2026-12-05T08:24:44+00:00",
-      "summary": "Usah pandang ringan isu petisyen bantah peperiksaan ulangan SPM&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRUgxSWVrTTZSUHdNdkJhZzZzelBWbExNSzAwUnZHTWdBMDlZVE5OMjIyMUVxY3N5SUZLYmpXa3NhdzlFUzRqOHF6TldWeXNKT1Q3OFJNNkZfSXNFMmdDSU9jZFQ1UkZBZlV5dDlmWEJ4RnJ3ZHdOSWEwd1B3VWhjRDMzaE5WMjlQUTlJTGI0VkRYVDh0czZmc0NYRGN4WGhSNHAyWVg1ekh5MDVqR0NpUFMtNTJHWTNXVVHSAboBQVVfeXFMTUVIMUlla002UlB3TXZCYWc2c3pQVmxMTUswMFJ2R01nQTA5WVROTjIyMjFFcWNzeUlGS2JqV2tzYXc5RVM0ajhxek5XVnlzSk9UNzhSTTZGX0lzRTJnQ0lPY2RUNVJGQWZVeXQ5ZlhCeEZyd2R3TklhMHdQd1VoY0QzM2hOVjI5UFE5SUxiNFZEWFQ4dHM2ZnNDWERjeFhoUjRwMllYNXpIeTA1akdDaVBTLTUyR1kzV1VR?oc=5"
-        }
-      ],
-      "query": "keresahan"
-    },
-    {
-      "id": "a57fe5e08116",
-      "title": "Jangan patah semangat kerana pengkhianatan individu – Fadhlina - MalaysiaGazette",
-      "published": "2026-12-05T05:06:32+00:00",
-      "summary": "Jangan patah semangat kerana pengkhianatan individu – Fadhlina&nbsp;&nbsp;MalaysiaGazette",
-      "sources": [
-        {
-          "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNU9YVTdOSFpKcGtwLUZGMGRXWEpWb1F0UUV4TXpiWHFWbHJGY1BUUm5TeGt3QUxjbml4ZTJ2amEzSkdFekYwZnE0TVkxa2tfTEN4ZFRNM3d0Z3RYcmxkRGhTZU4yeExIS0w5ZDRsU1JsY0t0MzFHNjFCZmZwUTc2Z1dVdHNrN25rQ004ZG9hSmVrSzVYMHBTMC1keXRhQ0RfZ0E?oc=5"
-        }
-      ],
-      "query": "keresahan"
-    },
-    {
-      "id": "44c3ae0cdfdc",
-      "title": "'Jangan biar pengkhianatan seorang individu patahkan semangat anak-anak' - Fadhlina - Harian Metro",
-      "published": "2026-12-05T04:18:27+00:00",
-      "summary": "'Jangan biar pengkhianatan seorang individu patahkan semangat anak-anak' - Fadhlina&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbVNISEVaS0VpU3g0ak9Pbk45YWxRLUZDeS1lZ3ZmTTVDSFhmel96ZjFBQkNSeTFkWDB5YTV2b3YzWVYzZjI2bG5URHE5LVhzV2ZrMWhJNUNiVDYxQVB5SF9hcHhET2NJNlFSeW9GVElQcHNRLW1hdUR0SEJUUkxPU202V01VWW5YY04yLThIaWVVLS1rSlFfQlpiOE4tNGdFNjhHNl80Vy00LW5VdEttY3VmY1ZLazY0clJWTFlPcVRMcWp3UFFVREozb3FYLUlT0gHDAUFVX3lxTFA4SVNoWUNOUzVRYWR4SmR2ZWdqTGstUjM1Q3NoVHlIdU11d1liVUdrdnpmRFROS2c4eHFkVmRKcEFkVXdMVDBuTm43dTI4LVo4RHQ4bEM0V1IxU3RRc2NHWTJoTTVXbThBdVZWdENRb0U1Q0hfdlFXelcyTUdnNlVraUFSdmdrN01IWk8xZWxIWHZNcTBxZ0laUXBTci1uU1g4dXN0STRTdUwyeXUtYVk1YV9yZHktZEFYMkVKaWVmUEhDSQ?oc=5"
-        }
-      ],
-      "query": "keresahan"
-    },
-    {
-      "id": "9038c2bba490",
-      "title": "Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir - TRDI.my",
-      "published": "2026-12-04T15:36:08+00:00",
-      "summary": "Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5"
-        }
-      ],
-      "query": "keresahan"
-    },
-    {
-      "id": "32aaccd6d297",
-      "title": "SPM bocor: Beri pelindungan kepada pelajar pemberi maklumat - MalaysiaGazette",
-      "published": "2026-12-04T09:33:45+00:00",
-      "summary": "SPM bocor: Beri pelindungan kepada pelajar pemberi maklumat&nbsp;&nbsp;MalaysiaGazette",
-      "sources": [
-        {
-          "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbXJ5Qy04QjBSdWVRSHBJTnRiU0VQMzBDRGtZZzRacjVpbDVIV3pnTUZWMldfc1pBVlhXVVh6aTlZZU1WUkZ6QzZBZ0l6Q2dESG1XaTB4bWFRbFdGV3VfWFFhdVo4UkdkQ3BfbnlROE45TnpXRXhhdmZBak9pVHBaS2RTSmNRNWVwUlhUNXJRcHZmYTh0dllTa0drdEZySkU?oc=5"
-        }
-      ],
-      "query": "keresahan"
-    },
-    {
-      "id": "ba6b02fa2f1e",
-      "title": "28,401 lesen perniagaan dibatalkan kerana langgar syarat - Anwar - Harian Metro",
-      "published": "2026-12-04T07:21:42+00:00",
-      "summary": "28,401 lesen perniagaan dibatalkan kerana langgar syarat - Anwar&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNck9UVFFYRVJhRE5vMnhtbkVQSjJaQjBQZ1ExRkN4dngzdnlRNGtDSk1nUVE4bHd0Q3dfRUVTSjFnYldlb1JGUWVYcEhrVFM5OEhQNVU4bTdWbXpsaS15bnVBbVdYRC1SZzBrZlRoVDVja1diTjlmMEdvZ1I2c3Rxb3E0RVZfQ1BOQ0w1bHFadzVzc3ZqWVJqZHVib2oyUjZnR0xYeHZmbHJZV1ZQakl0M3c1VHRQVlnSAbcBQVVfeXFMTXJPVFRRWEVSYURObzJ4bW5FUEoyWkIwUGdRMUZDeHZ4M3Z5UTRrQ0pNZ1FROGx3dEN3X0VFU0oxZ2JXZW9SRlFlWHBIa1RTOThIUDVVOG03Vm16bGkteW51QW1XWEQtUmcwa2ZUaFQ1Y2tXYk45ZjBHb2dSNnN0cW9xNEVWX0NQTkNMNWxxWnc1c3N2allSamR1Ym9qMlI2Z0dMWHh2ZmxyWVdWUGpJdDN3NVR0UFZZ?oc=5"
-        }
-      ],
-      "query": "keresahan"
-    },
-    {
-      "id": "823fdc3052be",
-      "title": "28,401 lesen perniagaan dibatalkan termasuk premis dikendali warga asing - Harian Metro",
-      "published": "2026-12-04T07:21:42+00:00",
-      "summary": "28,401 lesen perniagaan dibatalkan termasuk premis dikendali warga asing&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWU5LYVZLa29hczQtX0xRcmlmTFNoa0RFeDVCbVk3aHplX1h6VVhKLVQzeXdCUkJtR1lqRGZjVHhCcEc5WXdhLTJZSFRPREdPR1l1Wmo2Q1pKVlZEWTZ3YVh2TVNONmFaLVQxbl9yZDM1N281eGRZaFlRVGJNRWNkRTRWVU95c3UyRTNqN29FYy1GV2ZhUXZRMUk4enczUmpvTzBtckJRQjV0aEhONWxaVnVMYkt2ZF9MX3JEWFo0ZDFNMGZr0gHEAUFVX3lxTFBZTkthVktrb2FzNC1fTFFyaWZMU2hrREV4NUJtWTdoemVfWHpVWEotVDN5d0JSQm1HWWpEZmNUeEJwRzlZd2EtMllIVE9ER09HWXVaajZDWkpWVkRZNndhWHZNU042YVotVDFuX3JkMzU3bzV4ZFloWVFUYk1FY2RFNFZVT3lzdTJFM2o3b0VjLUZXZmFRdlExSTh6dzNSam9PMG1yQlFCNXRoSE41bFpWdUxiS3ZkX0xfckRYWjRkMU0wZms?oc=5"
-        }
-      ],
-      "query": "keresahan"
-    },
-    {
-      "id": "b9df4fcf18a4",
-      "title": "Label vape dimanipulasi, produk tak berdaftar masih dijual - Free Malaysia Today",
-      "published": "2026-12-07T01:30:00+00:00",
-      "summary": "Label vape dimanipulasi, produk tak berdaftar masih dijual&nbsp;&nbsp;Free Malaysia Today",
-      "sources": [
-        {
-          "name": "Free Malaysia Today",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzREeEdDMzY0aTBxaE5hZXFqRWhnZ0VNTm5LeG9YVVYtTzYxT3o1aW82UkpfS19PR2FRWlNUcmhJSFN4V1AyWmU5QWluZEQtX0J4VUUxczhWV2ZlMllETGFJdi05a3dmQzF0ZWdQNm1UcXVsVlhrTG9zX0ZIUVZ3cE5mOEg2MTltdExlblBSckhKblVpNlpkendCaVBvc1g3ZHRxallRTnNJVWNPcHNCa29LZnJqOHhyRFhLUE1sRXBrbXJSNWc?oc=5"
-        }
-      ],
-      "query": "ketagihan nikotin"
-    },
-    {
-      "id": "58a3b7dbd036",
-      "title": "KKM digesa perkukuh penguatkuasaan vape, elak kanak-kanak terjebak dadah - Pemadam | Sinar Harian - Sinar Harian",
-      "published": "2026-12-06T04:33:00+00:00",
-      "summary": "KKM digesa perkukuh penguatkuasaan vape, elak kanak-kanak terjebak dadah - Pemadam | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV2xHNVVzMFZGN0FHS1NPOXlHZGo1Z0hkb2dId0JtNXFOU2lJOTlEZF9WdTl4SFNfSWNDYXdheHEtVmU1eEpQdmZiSDlyYkJpcW5RQS1NWE1OWTVjNTRYaXczWUFtMHpsbkJ0WjlQTjhVcXVpSnJiS3J2RUZjbDN3dW10d3c4ekZZZE84dmdUaTVYZHViMUVTWVlHZmZPZHo3SDZsX0JFeHJURTllWFRTZ1I0REJTTE1TSHpVSk5Rc01hZ1lhSzJjWnZMRWcwNjlLX3V2YXIxNDRac0XSAVxBVV95cUxPdjRDbjdQazY2dTlCUjgteVROczlSS0hEY3lDNkNVZDUyRm1GR0lhcUhsczFYa2dIT19QNllOUnRTNjVyeWs5OXJuQ2E2WF9ES2pqYzBhZEozX2VEYg?oc=5"
-        }
-      ],
-      "query": "ketagihan nikotin"
     }
   ]
 }

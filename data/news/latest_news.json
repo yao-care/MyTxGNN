@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T02:52:58.730829",
+  "fetched": "2026-12-07T12:07:08.162178",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,55 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 12,
+  "total_items": 14,
   "items": [
+    {
+      "title": "Timelines And Transparency Required To Implement A 6% Persons With Disabilities Workforce In The Civil Service — Dr Amar-Singh HSS et al",
+      "url": "https://codeblue.galencentre.org/2026/12/timelines-and-transparency-required-to-implement-a-6-persons-with-disabilities-workforce-in-the-civil-service-dr-amar-singh-hss-et-al/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-07T08:00:00",
+      "summary": "We need the government to take concerted action to fulfil decades-old promises, as well as new ones, made to persons with disabilities. The post Timelines And Transparency Required To Implement A 6% Persons With Disabilities Workforce In The Civil Service — Dr Amar-Singh HSS et al appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
+    {
+      "title": "Private Hospitals Support Affordable Quality Health Care — APHM",
+      "url": "https://codeblue.galencentre.org/2026/12/private-hospitals-support-affordable-quality-health-care-aphm/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-07T07:05:58",
+      "summary": "APHM fully supports the government’s efforts in keeping quality health care affordable for every Malaysian, and has worked closely with the government towards this goal. The post Private Hospitals Support Affordable Quality Health Care — APHM appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "hospital",
+        "hospital"
+      ]
+    },
+    {
+      "title": "NCSM Urges More Women To Take Up Free Mammogram Screening Before Year-End",
+      "url": "https://codeblue.galencentre.org/2026/12/ncsm-urges-more-women-to-take-up-free-mammogram-screening-before-year-end/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-07T06:32:32",
+      "summary": "NCSM emphasises that women should not wait for the next awareness campaign to take action, particularly when opportunities for accessible screening are already available. The post NCSM Urges More Women To Take Up Free Mammogram Screening Before Year-End appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
+    {
+      "title": "Malaysia’s HIV Progress Must Not Be Taken For Granted",
+      "url": "https://codeblue.galencentre.org/2026/12/malaysias-hiv-progress-must-not-be-taken-for-granted/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-07T06:00:00",
+      "summary": "MAF calls for forward planning, continued investment, and a shared commitment across sectors to ensure essential services remain accessible, particularly to underserved communities. The post Malaysia’s HIV Progress Must Not Be Taken For Granted appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
+    {
+      "title": "Why The Prime Minister Is Wrong About Sugar",
+      "url": "https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-07T03:40:00",
+      "summary": "Malaysia spends RM504 million on sugar subsidies a year, more than at least RM400 million annually to subsidise human insulin. Lower-income households are already disproportionately affected by NCDs, particularly diabetes and chronic kidney disease. The post Why The Prime Minister Is Wrong About Sugar appeared first on CodeBlue .",
+      "keywords_matched": [
+        "disease",
+        "diabetes"
+      ]
+    },
     {
       "title": "The Buffet Is Closing: Why BNM Governor Is Right About Medical Inflation",
       "url": "https://codeblue.galencentre.org/2026/12/the-buffet-is-closing-why-bnm-governor-is-right-about-medical-inflation/",
@@ -69,76 +116,43 @@
       ]
     },
     {
-      "title": "Carers Are Professionals, And It’s Time We Treated Them As Such — Greg King",
-      "url": "https://codeblue.galencentre.org/2026/12/carers-are-professionals-and-its-time-we-treated-them-as-such-greg-king/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-03T08:00:00",
-      "summary": "Carers are not just staff, and they are not 3D workers. It is time we treated them as the professionals they are. The post Carers Are Professionals, And It’s Time We Treated Them As Such — Greg King appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "Getting Home Does Not Always Mean Getting Back To Normal",
-      "url": "https://codeblue.galencentre.org/2026/12/getting-home-does-not-always-mean-getting-back-to-normal/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-03T06:00:00",
-      "summary": "For older adults and people living with chronic conditions, the effects of serious respiratory infections such as influenza, RSV, and pneumococcal pneumonia can reach the heart, place extra demands on other organs, and continue after discharge. The post Getting Home Does Not Always Mean Getting Back To Normal appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "BNM Says Contestability Period And No-Look-Back Are ‘Two Different Concepts’",
-      "url": "https://codeblue.galencentre.org/2026/12/bnm-says-contestability-period-and-no-look-back-are-two-different-concepts/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-03T03:40:00",
-      "summary": "BNM says a proposed 7-year no-look-back period doesn't alter the existing 2-year contestability period and that both \"work together\", even though 2-year contestability is only legally mandated for life insurance/family takaful, not medical, under FSA/IFSA. The post BNM Says Contestability Period And No-Look-Back Are ‘Two Different Concepts’ appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medical"
-      ]
-    },
-    {
-      "title": "Patients Can Get Their Life Back With Innovative Medicines: PhAMA",
-      "url": "https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-03T02:00:00",
-      "summary": "PhAMA says Malaysia must look beyond drug prices to assess the value of innovative medicines, like 5-year survival for advanced lung cancer or enabling patients to return to work. New medicines are launched in Malaysia 4 to 5 years after US/Europe launch. The post Patients Can Get Their Life Back With Innovative Medicines: PhAMA appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medicine",
-        "drug",
-        "cancer",
-        "patient"
-      ]
-    },
-    {
-      "title": "Why Seven Years Of Claims Contestability Is The Wrong Cure For Malaysia’s Medical Insurance Ills",
-      "url": "https://codeblue.galencentre.org/2026/12/why-seven-years-of-claims-contestability-is-the-wrong-cure-for-malaysias-medical-insurance-ills/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-02T08:46:24",
-      "summary": "The US, for all its insurance market’s flaws, generally limits the incontestability window to 2 years for individual health policies outside ACA-compliant markets. If 2 years is sufficient for the world’s largest insurance market, why does Malaysia need 7? The post Why Seven Years Of Claims Contestability Is The Wrong Cure For Malaysia’s Medical Insurance Ills appeared first on CodeBlue .",
-      "keywords_matched": [
-        "health",
-        "medical"
-      ]
-    },
-    {
-      "title": "Govt cannot allow private hospitals to drive up medical costs with excessive profits, says Anwar",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/govt-cannot-allow-private-hospitals-to-drive-up-medical-costs-with-excessive-profits-says-anwar/246277",
+      "title": "RMAF drug smuggling case: Armed Forces chief confirms dismissal on the cards for arrested personnel",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/rmaf-drug-smuggling-case-armed-forces-chief-confirms-dismissal-on-the-cards-for-arrested-personnel/246363",
       "source": "Malay Mail",
-      "published": "2026-12-07T02:32:00",
-      "summary": "PUTRAJAYA, Dec 7 — Prime Minister Datuk Seri Anwar Ibrahim has instructed the Ministry of Health (MOH) to continue monit...",
+      "published": "2026-12-07T10:43:00",
+      "summary": "SUBANG, Dec 7 — Royal Malaysian Air Force (RMAF) personnel who were recently arrested for alleged involvement in a drug...",
       "keywords_matched": [
-        "health",
-        "medical",
-        "hospital",
-        "hospital"
+        "drug"
       ]
     },
     {
-      "title": "Dzulkefly: Early HIV detection key as many unaware of status until health worsens",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/dzulkefly-early-hiv-detection-key-as-many-unaware-of-status-until-health-worsens/246253",
+      "title": "IGP: Smugglers paid RM5,000 per bag to move drugs on RMAF flights; syndicate active since 2024",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/igp-smugglers-paid-rm5000-per-bag-to-move-drugs-on-rmaf-flights-syndicate-active-since-2024/246351",
       "source": "Malay Mail",
-      "published": "2026-12-07T01:04:00",
-      "summary": "SUBANG JAYA, Dec 7 — Early detection and intervention are crucial in tackling HIV, as many people remain unaware of thei...",
+      "published": "2026-12-07T09:30:00",
+      "summary": "SUBANG, Dec 7 — Drug smugglers were believed to have paid only RM5,000 for each bag of drugs that were smuggled onto Roy...",
       "keywords_matched": [
-        "health"
+        "drug"
+      ]
+    },
+    {
+      "title": "IGP: Drugs worth RM56.8m seized after police bust syndicate that exploited RMAF flights; 26 arrested",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/igp-drugs-worth-rm568m-seized-after-police-bust-syndicate-that-exploited-rmaf-flights-26-arrested/246340",
+      "source": "Malay Mail",
+      "published": "2026-12-07T08:54:00",
+      "summary": "SUBANG, Dec 7 — The police have seized RM56.8 million worth of drugs after busting a nationwide syndicate which had smug...",
+      "keywords_matched": [
+        "drug"
+      ]
+    },
+    {
+      "title": "IGP names Sabah politician among three wanted over RM4.83m drug smuggling ring",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/igp-names-sabah-politician-among-three-wanted-over-rm483m-drug-smuggling-ring/246333",
+      "source": "Malay Mail",
+      "published": "2026-12-07T07:51:00",
+      "summary": "SUBANG, Dec 7 — Sabah politician and businessman Devid Udin is among the three identified masterminds of a drug smugglin...",
+      "keywords_matched": [
+        "drug"
       ]
     }
   ]
