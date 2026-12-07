@@ -1,7 +1,213 @@
 {
-  "generated": "2026-12-07T12:08:04.671138+00:00",
+  "generated": "2026-12-07T14:13:24.718255+00:00",
   "count": 64,
   "news": [
+    {
+      "id": "6a061b97822b",
+      "title": "Why The Prime Minister Is Wrong About Sugar",
+      "published": "2026-12-07T03:40:00+00:00",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "disease",
+          "related_drugs": [
+            {
+              "slug": "vonoprazan",
+              "name": "Vonoprazan",
+              "url": "/drugs/vonoprazan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36825a922a0c",
+      "title": "Wilayah Dong Nai akan melaksanakan fasa kedua suplemen vitamin A dos tinggi pada tahun 2026 dari 9 hingga 13 Disember.",
+      "published": "2026-12-06T19:13:49+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ2JRcmtLTGUzcUQ1cTVEZy01WkpRckZ6akVNYmROY2pNNU9qd2EzWE9LUk80WHFBSU1DUmVKWlNOTm9Xb3FrZ1oyWGtZNF9iMWlMVFVnbEhJbHBGMm43WVNRMUVxbm1iMTY0cmVWM1puSEpfZVlHQXRKTGVxYXBoV284V1hhVDNJWjVhR29OaTBfaFo2OXVrakY1NTY2UnNFSFVTOFRhZTZ1Nk0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vitamin a",
+          "name": "Vitamin A",
+          "slug": "vitamin-a",
+          "url": "/drugs/vitamin-a/"
+        }
+      ]
+    },
+    {
+      "id": "7a5963a0e443",
+      "title": "Fosun's Global Anti-Malaria Efforts Selected for United Nations Global Compact's 2026 Representative Cases of Chinese Enterprises' Sustainable Overseas Expansion - Kosmo Online",
+      "published": "2026-12-03T22:15:00+00:00",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMXNjbTdnWjg5TTFWaGVZUi1VajA5VTMyanBYSklZdU94dDJzT3BSV3dXbWRUd2NsWFFidXZpWFdWRDhranM2VFhobjhtVnNNUm5rWmJBU3l6d0ZBclVIcGRQOVh3ZENaSVNleTdmNFdFaEFaVkpGcFEwUmxINXpXSXc3RzRibDRLclkyYUxzcG1sUFBRVVAwejlKUnN2akZIYURWNTROODFOcGZWQWFZb19YeDdNU1FFOVdTNDhoc2d0cjV2WXpRRmpzS1RJWmI3Skg2UTlqc3lqS3k2Tmt3ZkVmajBJMTlvTlBLSTdxLW5GS1p4SUtCLVRoNlM0dGl1ZTR5Zzd4NXJhV0w5eWNuOXpfRVlOMVk0WXJHUmlBci0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2db165d41fe1",
+      "title": "Amaran tentang kes malaria teruk selepas pulang dari Afrika.",
+      "published": "2026-12-03T13:38:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3RmN0VjMEVFNW5DVGltd3FyTWZlR0liQWhLNll4ajVuaXFzQmVWM1JDUjF2Z2lyVlktY0FpdkZSdmhvdm9VdTAtdlFtNmdEeDZhX0FlWHhHak1TV2ZlRmlSUzZWOWZWd1VCcHVOem5qTC1jOTFXZmUwakljMFpnV0lGck53a1h2QzZGT2pnbC1URC04RlZ4ODZOYnNYc0tZZUZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffe13962064f",
+      "title": "Tiga orang dijangkiti malaria selepas pulang dari Afrika, satu kes menjadi teruk.",
+      "published": "2026-12-03T13:38:42+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHkzNlNKR0Y1d3QySnplWjdSYlRTZS1TRTh6cVdGUlpxY3g4N29zQ0ozU1JiMU9wTzNiRUxRaXl3aWxLNm1GN2dSWV9xZUxHTU93YTdOMnVKamlqaTVNNW0xY1piRDV5V1F1Z240LWpIUThSUHgtX3ROQjRBZEhOdnRLWEwzWmVpZ3drMk5mQVJjcnlDbGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baa81a6ff5bc",
+      "title": "Tiga orang yang pulang dari Afrika telah dijangkiti malaria; berwaspada kerana penyakit ini boleh membawa maut dengan cepat.",
+      "published": "2026-12-03T12:52:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2FGdzE2bXBXMU5mQ3hrdURnaF9fc000NWZrQWRvWFdXblNKaTVvN25faUlGNGRPOG5neXFXakIxS2JSU2FqZ05UbjNuOXh6d0tqZ3lxeG80QWlYeUZtUzFhTEkwazlDMkZYY2NmemhLdUp0TERxbkFJZWd0VDFHZFVLMEtPQjc0QW9SYWRjdzJ6Z2RNX2Y2RlJDSjlCeDl1YzY4OWNEVm1SYjhZVWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9e27c85ef13",
+      "title": "Tiga orang yang pulang dari Tanzania dijangkiti malaria, dan satu kes telah berkembang menjadi bentuk malignan.",
+      "published": "2026-12-03T12:52:21+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORUoxaURoZ1NSeGtqZHVtYUh6Q3VOd3hYRzN3WW83Z2Vjb1ByNkNkZ0xSVW9UalZOVDczejctMDk1aTYzcGtLNVlRVmdLd043MEY1VHlBaURoQTUyd0pzaGlWRE56SVRMd1FucGpIcXRWY0xTYWJZM3FLQlN1NGY3cVNnTHFEWHlvSmxXVzdic2ZfRkktb3l3T1BJaUpJN08y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b8bee034c75",
+      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
+      "published": "2026-12-03T12:30:34+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "penyakit vaskular",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8e4d9895fe28",
       "title": "Lauk Semalam Punca Kanser Hati? Doktor Jelaskan Fakta Sebenar - Oh! Media",
@@ -497,37 +703,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6a061b97822b",
-      "title": "Why The Prime Minister Is Wrong About Sugar",
-      "published": "2026-12-07T03:40:00+00:00",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "disease",
-          "keyword": "disease",
-          "related_drugs": [
-            {
-              "slug": "vonoprazan",
-              "name": "Vonoprazan",
-              "url": "/drugs/vonoprazan/"
             }
           ]
         }
@@ -1261,26 +1436,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "36825a922a0c",
-      "title": "Wilayah Dong Nai akan melaksanakan fasa kedua suplemen vitamin A dos tinggi pada tahun 2026 dari 9 hingga 13 Disember.",
-      "published": "2026-12-06T19:13:49+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ2JRcmtLTGUzcUQ1cTVEZy01WkpRckZ6akVNYmROY2pNNU9qd2EzWE9LUk80WHFBSU1DUmVKWlNOTm9Xb3FrZ1oyWGtZNF9iMWlMVFVnbEhJbHBGMm43WVNRMUVxbm1iMTY0cmVWM1puSEpfZVlHQXRKTGVxYXBoV284V1hhVDNJWjVhR29OaTBfaFo2OXVrakY1NTY2UnNFSFVTOFRhZTZ1Nk0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "vitamin a",
-          "name": "Vitamin A",
-          "slug": "vitamin-a",
-          "url": "/drugs/vitamin-a/"
         }
       ]
     },
@@ -2885,36 +3040,6 @@
       ]
     },
     {
-      "id": "0b8bee034c75",
-      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
-      "published": "2026-12-03T12:30:34+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vascular disease",
-          "keyword": "penyakit vaskular",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "dc7de27fc74b",
       "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
       "published": "2026-12-02T13:31:46+00:00",
@@ -3069,81 +3194,6 @@
       ]
     },
     {
-      "id": "2db165d41fe1",
-      "title": "Amaran tentang kes malaria teruk selepas pulang dari Afrika.",
-      "published": "2026-12-03T13:38:44+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3RmN0VjMEVFNW5DVGltd3FyTWZlR0liQWhLNll4ajVuaXFzQmVWM1JDUjF2Z2lyVlktY0FpdkZSdmhvdm9VdTAtdlFtNmdEeDZhX0FlWHhHak1TV2ZlRmlSUzZWOWZWd1VCcHVOem5qTC1jOTFXZmUwakljMFpnV0lGck53a1h2QzZGT2pnbC1URC04RlZ4ODZOYnNYc0tZZUZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ffe13962064f",
-      "title": "Tiga orang dijangkiti malaria selepas pulang dari Afrika, satu kes menjadi teruk.",
-      "published": "2026-12-03T13:38:42+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHkzNlNKR0Y1d3QySnplWjdSYlRTZS1TRTh6cVdGUlpxY3g4N29zQ0ozU1JiMU9wTzNiRUxRaXl3aWxLNm1GN2dSWV9xZUxHTU93YTdOMnVKamlqaTVNNW0xY1piRDV5V1F1Z240LWpIUThSUHgtX3ROQjRBZEhOdnRLWEwzWmVpZ3drMk5mQVJjcnlDbGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b9e27c85ef13",
-      "title": "Tiga orang yang pulang dari Tanzania dijangkiti malaria, dan satu kes telah berkembang menjadi bentuk malignan.",
-      "published": "2026-12-03T12:52:21+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORUoxaURoZ1NSeGtqZHVtYUh6Q3VOd3hYRzN3WW83Z2Vjb1ByNkNkZ0xSVW9UalZOVDczejctMDk1aTYzcGtLNVlRVmdLd043MEY1VHlBaURoQTUyd0pzaGlWRE56SVRMd1FucGpIcXRWY0xTYWJZM3FLQlN1NGY3cVNnTHFEWHlvSmxXVzdic2ZfRkktb3l3T1BJaUpJN08y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c5a515b914d3",
       "title": "Wilayah An Giang menjalankan latihan untuk mencegah penyakit kardiovaskular dalam kalangan penuaan.",
       "published": "2026-12-03T10:20:53+00:00",
@@ -3184,56 +3234,6 @@
           "name": "diabetes mellitus",
           "keyword": "diabetes",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "7a5963a0e443",
-      "title": "Fosun's Global Anti-Malaria Efforts Selected for United Nations Global Compact's 2026 Representative Cases of Chinese Enterprises' Sustainable Overseas Expansion - Kosmo Online",
-      "published": "2026-12-03T22:15:00+00:00",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPMXNjbTdnWjg5TTFWaGVZUi1VajA5VTMyanBYSklZdU94dDJzT3BSV3dXbWRUd2NsWFFidXZpWFdWRDhranM2VFhobjhtVnNNUm5rWmJBU3l6d0ZBclVIcGRQOVh3ZENaSVNleTdmNFdFaEFaVkpGcFEwUmxINXpXSXc3RzRibDRLclkyYUxzcG1sUFBRVVAwejlKUnN2akZIYURWNTROODFOcGZWQWFZb19YeDdNU1FFOVdTNDhoc2d0cjV2WXpRRmpzS1RJWmI3Skg2UTlqc3lqS3k2Tmt3ZkVmajBJMTlvTlBLSTdxLW5GS1p4SUtCLVRoNlM0dGl1ZTR5Zzd4NXJhV0w5eWNuOXpfRVlOMVk0WXJHUmlBci0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "baa81a6ff5bc",
-      "title": "Tiga orang yang pulang dari Afrika telah dijangkiti malaria; berwaspada kerana penyakit ini boleh membawa maut dengan cepat.",
-      "published": "2026-12-03T12:52:29+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2FGdzE2bXBXMU5mQ3hrdURnaF9fc000NWZrQWRvWFdXblNKaTVvN25faUlGNGRPOG5neXFXakIxS2JSU2FqZ05UbjNuOXh6d0tqZ3lxeG80QWlYeUZtUzFhTEkwazlDMkZYY2NmemhLdUp0TERxbkFJZWd0VDFHZFVLMEtPQjc0QW9SYWRjdzJ6Z2RNX2Y2RlJDSjlCeDl1YzY4OWNEVm1SYjhZVWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
         }
       ]
     },

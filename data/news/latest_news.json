@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T12:07:08.162178",
+  "fetched": "2026-12-07T14:12:25.274688",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 14,
+  "total_items": 13,
   "items": [
     {
       "title": "Timelines And Transparency Required To Implement A 6% Persons With Disabilities Workforce In The Civil Service — Dr Amar-Singh HSS et al",
@@ -141,16 +141,6 @@
       "source": "Malay Mail",
       "published": "2026-12-07T08:54:00",
       "summary": "SUBANG, Dec 7 — The police have seized RM56.8 million worth of drugs after busting a nationwide syndicate which had smug...",
-      "keywords_matched": [
-        "drug"
-      ]
-    },
-    {
-      "title": "IGP names Sabah politician among three wanted over RM4.83m drug smuggling ring",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/igp-names-sabah-politician-among-three-wanted-over-rm483m-drug-smuggling-ring/246333",
-      "source": "Malay Mail",
-      "published": "2026-12-07T07:51:00",
-      "summary": "SUBANG, Dec 7 — Sabah politician and businessman Devid Udin is among the three identified masterminds of a drug smugglin...",
       "keywords_matched": [
         "drug"
       ]
