@@ -51,12 +51,12 @@
     {
       "url": "/news/axitinib/",
       "title": "Berita berkaitan Axitinib",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/baclofen/": [
@@ -111,12 +111,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Berita berkaitan Clofarabine",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/clofazimine/": [
@@ -159,24 +159,24 @@
     {
       "url": "/news/cytarabine/",
       "title": "Berita berkaitan Cytarabine",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Berita berkaitan Dasatinib",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/diazepam/": [
@@ -195,12 +195,12 @@
     {
       "url": "/news/docetaxel/",
       "title": "Berita berkaitan Docetaxel",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/doxofylline/": [
@@ -219,12 +219,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Berita berkaitan Doxorubicin",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/ebastine/": [
@@ -255,12 +255,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Berita berkaitan Everolimus",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/felodipine/": [
@@ -279,12 +279,24 @@
     {
       "url": "/news/fludarabine/",
       "title": "Berita berkaitan Fludarabine",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
+    }
+  ],
+  "/drugs/gemcitabine/": [
+    {
+      "url": "/news/gemcitabine/",
+      "title": "Berita berkaitan Gemcitabine",
+      "count": 1
+    },
+    {
+      "url": "/news/ovarian-cancer/",
+      "title": "Berita berkaitan kanser ovari (ovarian cancer)",
+      "count": 1
     }
   ],
   "/drugs/guaiacol/": [
@@ -303,24 +315,24 @@
     {
       "url": "/news/imiquimod/",
       "title": "Berita berkaitan Imiquimod",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/iohexol/": [
     {
       "url": "/news/iohexol/",
       "title": "Berita berkaitan Iohexol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/lactulose/": [
@@ -351,12 +363,12 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Berita berkaitan Lenalidomide",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/lisinopril/": [
@@ -375,12 +387,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Berita berkaitan Mercaptopurine",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/methylphenidate/": [
@@ -399,36 +411,48 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Berita berkaitan Ofatumumab",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/oxaliplatin/": [
     {
       "url": "/news/oxaliplatin/",
       "title": "Berita berkaitan Oxaliplatin",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
+    }
+  ],
+  "/drugs/paclitaxel/": [
+    {
+      "url": "/news/paclitaxel/",
+      "title": "Berita berkaitan Paclitaxel",
+      "count": 1
+    },
+    {
+      "url": "/news/ovarian-cancer/",
+      "title": "Berita berkaitan kanser ovari (ovarian cancer)",
+      "count": 1
     }
   ],
   "/drugs/pregabalin/": [
     {
       "url": "/news/pregabalin/",
       "title": "Berita berkaitan Pregabalin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/pretomanid/": [
@@ -507,12 +531,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Berita berkaitan Sunitinib",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/theophylline/": [
@@ -555,24 +579,24 @@
     {
       "url": "/news/vinblastine/",
       "title": "Berita berkaitan Vinblastine",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/vinorelbine/": [
     {
       "url": "/news/vinorelbine/",
       "title": "Berita berkaitan Vinorelbine",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 6
+      "count": 16
     }
   ]
 }

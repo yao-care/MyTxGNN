@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan Kebimbangan (anxiety)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang Kebimbangan (anxiety). 2 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang Kebimbangan (anxiety). 3 berita, 2 ubat berkaitan."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Berita berkaitan Kebimbangan (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Kebimbangan (anxiety)?">
-<strong>Kebimbangan (anxiety)</strong> kini mempunyai <strong>2 berita</strong> dan 2 ubat berkaitan.
+<strong>Kebimbangan (anxiety)</strong> kini mempunyai <strong>3 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,21 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “Kebimbangan” dan
 </ul>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
 
 ### [Beratus-ratus orang terpaksa mengambil antibiotik profilaktik untuk mencegah penyakit meningokokal, sekali gus menimbulkan kebimbangan tentang risiko jangkitan.](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5)
 
 2026-12-05
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5)
+
+---
+
+### [Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
+
+2026-12-04
+
+Sumber: [TRDI.my](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
 
 ---
 

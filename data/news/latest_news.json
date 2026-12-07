@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T20:55:44.871598",
+  "fetched": "2026-12-07T02:52:58.730829",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,19 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 10,
+  "total_items": 12,
   "items": [
+    {
+      "title": "The Buffet Is Closing: Why BNM Governor Is Right About Medical Inflation",
+      "url": "https://codeblue.galencentre.org/2026/12/the-buffet-is-closing-why-bnm-governor-is-right-about-medical-inflation/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-07T02:00:00",
+      "summary": "Bank Negara governor Abdul Rasheed Ghaffour laid the blame for medical inflation squarely where the evidence points. The buffet is closing, not because BNM wants to starve patients, but because the feast was never sustainable. The post The Buffet Is Closing: Why BNM Governor Is Right About Medical Inflation appeared first on CodeBlue .",
+      "keywords_matched": [
+        "medical",
+        "patient"
+      ]
+    },
     {
       "title": "Breaking News: People With Health Insurance Are Using It — Dr Vekneswaraj Arumugam",
       "url": "https://codeblue.galencentre.org/2026/12/breaking-news-people-with-health-insurance-are-using-it-dr-vekneswaraj-arumugam/",
@@ -108,16 +119,26 @@
       ]
     },
     {
-      "title": "Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services",
-      "url": "https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-02T03:30:00",
-      "summary": "Assunta Hospital and Curie Oncology aim to deliver cancer care across the full continuum, from prevention, screening, and diagnosis to treatment, rehabilitation, survivorship support, and palliative care. The post Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services appeared first on CodeBlue .",
+      "title": "Govt cannot allow private hospitals to drive up medical costs with excessive profits, says Anwar",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/govt-cannot-allow-private-hospitals-to-drive-up-medical-costs-with-excessive-profits-says-anwar/246277",
+      "source": "Malay Mail",
+      "published": "2026-12-07T02:32:00",
+      "summary": "PUTRAJAYA, Dec 7 — Prime Minister Datuk Seri Anwar Ibrahim has instructed the Ministry of Health (MOH) to continue monit...",
       "keywords_matched": [
-        "treatment",
-        "cancer",
+        "health",
+        "medical",
         "hospital",
         "hospital"
+      ]
+    },
+    {
+      "title": "Dzulkefly: Early HIV detection key as many unaware of status until health worsens",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/dzulkefly-early-hiv-detection-key-as-many-unaware-of-status-until-health-worsens/246253",
+      "source": "Malay Mail",
+      "published": "2026-12-07T01:04:00",
+      "summary": "SUBANG JAYA, Dec 7 — Early detection and intervention are crucial in tackling HIV, as many people remain unaware of thei...",
+      "keywords_matched": [
+        "health"
       ]
     }
   ]
