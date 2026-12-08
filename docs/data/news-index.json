@@ -1,7 +1,38 @@
 {
-  "generated": "2026-12-08T13:42:32.992635+00:00",
+  "generated": "2026-12-08T16:03:25.875837+00:00",
   "count": 75,
   "news": [
+    {
+      "id": "6a061b97822b",
+      "title": "Why The Prime Minister Is Wrong About Sugar",
+      "published": "2026-12-07T03:40:00+00:00",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "disease",
+          "related_drugs": [
+            {
+              "slug": "vonoprazan",
+              "name": "Vonoprazan",
+              "url": "/drugs/vonoprazan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "04238fc24183",
       "title": "Ramai kanak-kanak kurang upaya dan penyakit jantung di wilayah Nghe An menerima pemeriksaan dan rawatan perubatan percuma.",
@@ -132,37 +163,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6a061b97822b",
-      "title": "Why The Prime Minister Is Wrong About Sugar",
-      "published": "2026-12-07T03:40:00+00:00",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "disease",
-          "keyword": "disease",
-          "related_drugs": [
-            {
-              "slug": "vonoprazan",
-              "name": "Vonoprazan",
-              "url": "/drugs/vonoprazan/"
             }
           ]
         }

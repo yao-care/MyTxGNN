@@ -1,265 +1,69 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-08T13:41:38.953042+00:00",
-  "count": 15,
+  "fetched_at": "2026-12-08T15:55:52.462440+00:00",
+  "count": 0,
   "queries": [
-    "penyakit jantung",
-    "penyakit jantung koronari",
-    "penyakit kawasan orbit",
-    "penyakit meningokokus",
-    "penyakit paru-paru obstruktif",
-    "penyakit pendarahan bayi baru lahir",
-    "penyakit perut",
-    "penyakit rongga hidung",
-    "penyakit salur darah",
-    "penyakit tulang belakang",
-    "penyakit ulser peptik",
-    "penyakit urat vena",
-    "penyakit vaskular",
-    "penyakit vaskular periferi",
-    "penyakit vena",
-    "penyakit veno-oklusif hati",
-    "penyakit von Willebrand jenis platelet",
-    "penyakit von Willebrand palsu",
-    "penyalahgunaan barbiturat",
-    "penyalahgunaan halusinogen",
-    "penyempitan arteri koronari",
-    "perforasi ulser peptik",
-    "pergantungan nikotin",
-    "perikoronitis",
-    "pielitis",
-    "pielonefritis",
-    "pielonefritis xantogranulomatosa",
-    "pilorospasma",
-    "plag septisemik",
-    "pneumonia streptokokus",
-    "polimikrogiria parieto-oksipital parasagital bilateral",
-    "polip dubur",
-    "polip endometrium",
-    "polip pita suara",
-    "polip rahim",
-    "porfiria intermiten akut",
-    "pra-eklampsia",
-    "pre-eklampsia teruk",
-    "preeklampsia ringan",
-    "priapisme",
-    "proktitis",
-    "pseudoakondroplasia",
-    "psikosis",
-    "purpura trombositopenik",
-    "purpura trombositopenik trombotik",
-    "rabdomiosarkoma embrionik parameningeal",
-    "radang gusi",
-    "radang konjunktiva",
-    "radang larinks",
-    "radang pankreas",
-    "radang paru-paru pneumocystis",
-    "radang sendi reumatoid",
-    "radang tekak",
-    "radang tendon",
-    "renal hypoplasia",
-    "retinopati diabetik",
-    "reumatoid artritis",
-    "riket hipofosfatemia keturunan",
-    "rinitis",
-    "rinosinusitis kronik"
+    "stenosis trakea",
+    "stenosis tulang belakang lumbar",
+    "strok batang otak",
+    "strok iskemia",
+    "subarachnoid hemorrhage",
+    "subjenis karsinoma payudara seakan-normal",
+    "sumbatan usus",
+    "tag kulit",
+    "takikardia ventrikel",
+    "takikardia ventrikular",
+    "talasemia beta sel sabit",
+    "tekanan darah tinggi paru-paru",
+    "telinga bernanah",
+    "tendinitis kalsifik",
+    "teratoma sista",
+    "tiada lubang dubur",
+    "tifoid",
+    "tiroid berlebihan",
+    "transient ischemic attack",
+    "tremor ortostatik",
+    "tricuspid valve prolapse",
+    "trikotilomania",
+    "trombastenia Glanzmann",
+    "tromboembolisme vena",
+    "trombofilia",
+    "trombofilia warisan",
+    "trombositopenia akibat pemusnahan imun",
+    "tuberkulosis urogenital",
+    "tumor Brenner",
+    "tumor Pancoast",
+    "tumor berkaitan virus herpes manusia 8",
+    "tumor kelenjar air liur",
+    "tumor malignan",
+    "tumor payudara luminal A atau B",
+    "tumor rabdoid",
+    "ulser esofagus",
+    "ulser peptik",
+    "ulser peptik berlubang",
+    "ulser vulva",
+    "urtikaria alergik",
+    "urtikaria papular",
+    "urtikaria sejuk",
+    "usus tersumbat",
+    "vaginitis atrofik",
+    "varis esofagus berdarah",
+    "virus imunodefisiensi simian",
+    "vulvar melanoma",
+    "wabak septisemik",
+    "ADHD",
+    "ADHD jenis kurang perhatian",
+    "AIDS felin",
+    "AIDS kucing",
+    "ALCAPA",
+    "Adenokarsinoma mukinus rektum",
+    "Adenokarsinoma sel jernih ovari",
+    "Agorafobia",
+    "Alopesia",
+    "Alopesia areata",
+    "Amenorea",
+    "Anemia pramatang"
   ],
-  "failed": 1,
-  "news": [
-    {
-      "id": "351ab45f37b8",
-      "title": "7 tahun tanggung derita, adik Muhammad Khairul perlu jalani pembedahan segera | Sinar Harian - Sinar Harian",
-      "published": "2026-12-08T07:10:00+00:00",
-      "summary": "7 tahun tanggung derita, adik Muhammad Khairul perlu jalani pembedahan segera | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtenlFWndNemNEaHpJVjJxRmpKcFpIUTZocFczUmM0Y0xQNjVIRldRU1ZJWFhXb1BOVXB4Vm1yaEVRcktQTnlSQXVnLVJ4ak1OVEZlTEQ5RVQ1LTBu0gFcQVVfeXFMUG16eUVad016Y0RoeklWMnFGakpwWkhRNmhwVzNSYzRjTFA2NUhGV1FTVklYWFdvUE5VcHhWbXJoRVFyS1BOeVJBdWctUnhqTU5URmVMRDlFVDUtMG4?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "04238fc24183",
-      "title": "Ramai kanak-kanak kurang upaya dan penyakit jantung di wilayah Nghe An menerima pemeriksaan dan rawatan perubatan percuma. - Vietnam.vn",
-      "published": "2026-12-08T04:33:39+00:00",
-      "summary": "Ramai kanak-kanak kurang upaya dan penyakit jantung di wilayah Nghe An menerima pemeriksaan dan rawatan perubatan percuma.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDNjUXF5S01Bd1ZHaGZTdFU0SHRVMGZ3S0QzSHktbm9aM2x6U1g5M3pocUtOUEhxWWZ3V2FFQTFCNEZOYU56VHJjOG5VUFFuTUQ0LVlpV3dMUGlORV8xNVhCdUcyRjh5OXhDc0EwTDU5RE1YWi1RdFNVd2x6dmxHc3hDcVNnc2JfajZ6d2lQVi1rSFJqcHRPQ0xqRG9rY3pUQTVYU0JZbC1EN1E?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "3609270f1fdc",
-      "title": "Kanak-kanak tujuh tahun perlukan RM100,000 jalani pembedahan jantung - MalaysiaGazette",
-      "published": "2026-12-08T03:57:31+00:00",
-      "summary": "Kanak-kanak tujuh tahun perlukan RM100,000 jalani pembedahan jantung&nbsp;&nbsp;MalaysiaGazette",
-      "sources": [
-        {
-          "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOREZ3dXYwcmpBVlZIRkZ1NzFSeUFwY1ZZMFlDRVU3NENKaWdxZDc0eG5kLTlFMXVSV19jX003dDQ3c1hFSUxteEJhS2ZzYWNDZl9MSlJ0LU9UUTllWXZfeXoxSThicFVqaWc5LU1seWZZRkRWZm1uMXRJTHpBRXlzS1lUbXhOeVg2UW1OMGlfdTI0LVVDRHM2c196RjJMYnpkZC1acXZyQTYzSmc?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "861e35c7d560",
-      "title": "5 perkara yang perlu dielakkan selepas bangun tidur untuk mencegah masalah kardiovaskular. - Vietnam.vn",
-      "published": "2026-12-08T00:37:05+00:00",
-      "summary": "5 perkara yang perlu dielakkan selepas bangun tidur untuk mencegah masalah kardiovaskular.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVTNxSUZYUThDd2Iyay14VFpSLWtvdWZwM2tUMV9PM0Q1cWZjbzg3REozQlZ3ekN0REQxTTNXZVo4bDEtOExsOEM0clZFdm1DNkh3ZG1xdVVzTDg4LVpIcHhZSlJQei1WX29ybmVxWUlTbktteUJSM0JaS2wtaFg1QUVsbGo?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "f947e53ad9bc",
-      "title": "Sibu bakal miliki pusat jantung satelit - Saluran 122",
-      "published": "2026-12-08T00:34:00+00:00",
-      "summary": "Sibu bakal miliki pusat jantung satelit&nbsp;&nbsp;Saluran 122",
-      "sources": [
-        {
-          "name": "Saluran 122",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamRmYWd3MlBCN2VDMGw4ZVFnVE9IdmNvcXNXWVY2NVdNSFJlWU5ybDlsRGFHTlJmTjVvQVZ3RVFFM01kczVQUHVtTmUxazF6ZFpWMFoyaDlISEZ6U2pLTjhaaWl6U1lWNHFqMEFUMFlyNUR0RWlpZXRqVUtQVEhfUmFR?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "18c6ecee9bce",
-      "title": "WhatsApp tidak dibalas, rupanya suami meninggal dunia dalam rumah - Harian Metro",
-      "published": "2026-12-07T13:58:23+00:00",
-      "summary": "WhatsApp tidak dibalas, rupanya suami meninggal dunia dalam rumah&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVFTMy0zeGVpdGpkYncydVN0Nk1palh1OVpMQlBqeXcwd2loVlM4VlJadWtsdWQyT3hGRlhGb2U2QXF1dVpDVjIwUmNoNm5IcHZiNlhEOEh5R1NIT1poVXhlV2IyMWRDc2l4blV1azdDOUZlQVA2N2M5eEpHVWc5Mk85MnpWTGh5UnVWU1ZnM3lBOHM4YU85TTBSMEhyYW1TeTRXcHZWbDNmQnBhbG1XX0hFTHZoT1RwUWZn0gG7AUFVX3lxTE9hUVMzLTN4ZWl0amRidzJ1U3Q2TWlqWHU5WkxCUGp5dzB3aWhWUzhWUlp1a2x1ZDJPeEZGWEZvZTZBcXV1WkNWMjBSY2g2bkhwdmI2WEQ4SHlHU0hPWmhVeGVXYjIxZENzaXhuVXVrN0M5RmVBUDY3Yzl4SkdVZzkyTzkyelZMaHlSdVZTVmczeUE4czhhTzlNMFIwSHJhbVN5NFdwdlZsM2ZCcGFsbVdfSEVMdmhPVHBRZmc?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "08df67338850",
-      "title": "Kemas kini berita perubatan 7 Disember: Kanser kulit dikesan daripada lebam kecil di sekitar kuku. - Vietnam.vn",
-      "published": "2026-12-07T06:04:31+00:00",
-      "summary": "Kemas kini berita perubatan 7 Disember: Kanser kulit dikesan daripada lebam kecil di sekitar kuku.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3NkdnNTellnSVNjOE5IMGN4SVRYdWN2QjI3X21RalRjSXhBNVNwVzdRTnJpbmkzdUlKR1hlc0pSWHQ5cFNScHJUb3JJZE9SUWNHMmRaQjhlY1phOXpMZVZOcUh5VGRRUnJYR3pIbnRTU1VuTHNsMGF6TjVwQU1RR2M2bU1lNUxtcnZScF9SWHZYY003d2p1amVaZzFWSXRU?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "103a826362de",
-      "title": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat. - Vietnam.vn",
-      "published": "2026-12-07T03:04:56+00:00",
-      "summary": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "4623b2b553cd",
-      "title": "Tidur berlebihan berkait rapat dengan masalah kesihatan - www.beritaharian.sg",
-      "published": "2026-12-06T21:30:00+00:00",
-      "summary": "Tidur berlebihan berkait rapat dengan masalah kesihatan&nbsp;&nbsp;www.beritaharian.sg",
-      "sources": [
-        {
-          "name": "www.beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdDR1OGMwbzFNUDJMQmVRTzhpdmRqSk9oeThxZjhnQi1Nc2hWejd3V0ZhTC11SkwwZmJVMXdyb3IwNFV3M0FIamlrTG1sMlZCNm9qYXVidk9ORHd4SVFJY2Q2LXM2ZE5fakRoTEd2SjRCaFFCbjN2cHlGVVg3Vk5pVDV6R2Fta2xwaEszeC1BLUlnVnZJVGU5RVBTRnM?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "09ad094aa87f",
-      "title": "Kerajaan peruntuk RM8 juta perkasa usaha pencegahan HIV - Harian Metro",
-      "published": "2026-12-06T14:34:58+00:00",
-      "summary": "Kerajaan peruntuk RM8 juta perkasa usaha pencegahan HIV&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdzFVanloa0RfRFdjN2EwWVR3dUhYWmpka3NCY2VKOGI3bUFpMGRqeGQtalpfWmhEbkc1VXdRR1lSTEFYLUpZVU9ZeGVOQXpUeVRxWkhXZjFXbE11WWR3OWN2OXFXSjVKdTl0Q2R0Mks0WEltOUJNalFZbTNGUDlIUGpZZGt5aXRfZmhzVDBrcWdPRXFWZW4yVElXVUpJcEw4M2c2cHR30gGrAUFVX3lxTFBxV2VWMGNsVjI5cEZLRTV0eG5LSm50MnZjaTlKRnlBbnRDMDFzWWFrbndCaGxsaHRZTDFySi1jRERMZG9CRHc5RkxZSHdyLTZhdS1VX2I3a18wbjlMTWV0WkE4WUxoeXM1aVpEaVpNamZyZjlrV3ZELVhnTmdObTBNTnJDcVZwcHFfZFU0b3pLb0lfODBCU05peVR6cVVkZFVYdVlZWnBIaHJVcw?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "41d961001822",
-      "title": "Mencegah penyebaran penyakit meningokokal dalam komuniti secara proaktif. - Vietnam.vn",
-      "published": "2026-12-08T04:33:40+00:00",
-      "summary": "Mencegah penyebaran penyakit meningokokal dalam komuniti secara proaktif.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXBLZHN3UFcxMGN1eUEycGk2T0dUZXFFRzd4S3dmNm5hM2pqTGZaZDl0VTFJTUh3ZEtWaVZmMDh4N0Uwc3FFbVM0VjFDVDNoXzZ1ZHZ6UjEtWVNiU2doY1o5NFN0V2NraE1PSmM2YVpRTEg5NzU2VUJiSnNDdmlHbG5USXQyQjYtdnM0T3JsWU1La3VD?oc=5"
-        }
-      ],
-      "query": "penyakit meningokokus"
-    },
-    {
-      "id": "41d7c3d85255",
-      "title": "Adakah satu vaksin melindungi daripada semua strain meningokokus? - Vietnam.vn",
-      "published": "2026-12-05T13:53:44+00:00",
-      "summary": "Adakah satu vaksin melindungi daripada semua strain meningokokus?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVZoYUJwSEY2OXJBbk84QjBWdzZwd3BPYjBFTEJsTm1nRFdRNFdFbDdEZGNkNGRvMGVZNDk3T2xMY18zSVc5S3NLQ3VBOEZTTGhScDFXbDdSUWU2RnlfME0yMkhsTHdWY0t2b2lCWEMtbWw1QktfZEdHc0JmcHh5cEVZRUY?oc=5"
-        }
-      ],
-      "query": "penyakit meningokokus"
-    },
-    {
-      "id": "a8d0b3ba7d27",
-      "title": "Selepas terlepas tangkapan pickleball, lelaki itu mendapati dia hampir buta semasa pemeriksaan perubatan. - Vietnam.vn",
-      "published": "2026-12-05T04:05:09+00:00",
-      "summary": "Selepas terlepas tangkapan pickleball, lelaki itu mendapati dia hampir buta semasa pemeriksaan perubatan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYXkzakxORm1pTVVxcjNicjI2dklnTVNmb1NPN1RUMkxZcEtTWXFiWDhrbzZ6UGxJVUZEbWphU05CZGV1MjZxY2tuV3NYOHZqQTVGeVJ1Ty1XQzljZUZOX2hpUVVaUkRUYnNuSl9jcHRBZWJia0ljcUVyckF0OFNsMUI5RVJSYThsV1RpakY4SjVqV0RCQTBEbmoyWnhNRnNaNWxKSUpSMA?oc=5"
-        }
-      ],
-      "query": "penyakit vaskular"
-    },
-    {
-      "id": "0b8bee034c75",
-      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan. - Vietnam.vn",
-      "published": "2026-12-03T12:30:34+00:00",
-      "summary": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
-        }
-      ],
-      "query": "penyakit vaskular"
-    },
-    {
-      "id": "4d079505f847",
-      "title": "Seorang lelaki berusia 35 tahun mendapati dia menghidap komplikasi diabetes daripada simptom yang ramai orang terlepas pandang. - Vietnam.vn",
-      "published": "2026-12-06T03:16:22+00:00",
-      "summary": "Seorang lelaki berusia 35 tahun mendapati dia menghidap komplikasi diabetes daripada simptom yang ramai orang terlepas pandang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEZkMmVRZGxFemdsVEZScEZ2MFNlZVNTUW5pR3RLNVFnRkxWbUk4Q19VdlR3MnVQclV2bUlPQ3BRVnptdExyMEx5QjA4b3FCOWxQSllRNGdhREdxSTRWSlBZZS1RVGk0cWpFY180Z0ZVWl9JSjhzb1RNLWF3ckt5VTNhOGFKVkw5enhOZXRLLTNSWVlyd2x5TXlySjU1TkhCemtsWFloNmRJcXVHRW1R?oc=5"
-        }
-      ],
-      "query": "retinopati diabetik"
-    }
-  ]
+  "failed": 60,
+  "news": []
 }
