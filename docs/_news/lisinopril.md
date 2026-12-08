@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Lisinopril. 6 indikasi diramal."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Berita berkaitan Lisinopril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Lisinopril?">
-<strong>Lisinopril</strong> kini mempunyai <strong>1 berita</strong> dan 6 indikasi diramal.
+<strong>Lisinopril</strong> kini mempunyai <strong>2 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Lisinopril dengan berita kesi
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">penyakit jantung</span>
+
+<span class="news-basis">Kaitan: “penyakit jantung” → indikasi ramalan “chronic pulmonary heart disease” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5)
+
+---
 
 ### [Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5)
 

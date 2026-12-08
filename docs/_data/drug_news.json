@@ -207,12 +207,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Berita berkaitan Doxofylline",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan masalah jantung (heart disease)",
-      "count": 1
+      "title": "Berita berkaitan penyakit jantung (heart disease)",
+      "count": 2
     }
   ],
   "/drugs/doxorubicin/": [
@@ -267,12 +267,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Berita berkaitan Felodipine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan masalah jantung (heart disease)",
-      "count": 1
+      "title": "Berita berkaitan penyakit jantung (heart disease)",
+      "count": 2
     }
   ],
   "/drugs/fludarabine/": [
@@ -375,12 +375,12 @@
     {
       "url": "/news/lisinopril/",
       "title": "Berita berkaitan Lisinopril",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan masalah jantung (heart disease)",
-      "count": 1
+      "title": "Berita berkaitan penyakit jantung (heart disease)",
+      "count": 2
     }
   ],
   "/drugs/mercaptopurine/": [

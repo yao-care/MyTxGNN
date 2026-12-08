@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T14:12:25.274688",
+  "fetched": "2026-12-08T02:35:14.970897",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,16 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 13,
+  "total_items": 12,
   "items": [
+    {
+      "title": "Raise UD14 Specialist Allowance To RM3,800 Monthly — Specialist",
+      "url": "https://codeblue.galencentre.org/2026/12/raise-ud14-specialist-allowance-to-rm3800-monthly-specialist/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-08T02:00:00",
+      "summary": "I propose increasing the specialist allowance for UD14 from the current RM2,800 to RM3,800 per month. This represents an approximately 36% increase, an indicative adjustment to help restore the purchasing power lost over the past 15 years. The post Raise UD14 Specialist Allowance To RM3,800 Monthly — Specialist appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
     {
       "title": "Timelines And Transparency Required To Implement A 6% Persons With Disabilities Workforce In The Civil Service — Dr Amar-Singh HSS et al",
       "url": "https://codeblue.galencentre.org/2026/12/timelines-and-transparency-required-to-implement-a-6-persons-with-disabilities-workforce-in-the-civil-service-dr-amar-singh-hss-et-al/",
@@ -106,43 +114,24 @@
       ]
     },
     {
-      "title": "Bank Negara Moots Minimum Copayments For All Existing Individual Medical Insurance Products",
-      "url": "https://codeblue.galencentre.org/2026/12/bank-negara-moots-minimum-copayments-for-all-existing-individual-medical-insurance-products/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-04T02:00:00",
-      "summary": "BNM suggests minimum copayment features for all existing individual medical insurance/takaful products (including riders) from July 1, 2027: 5% coinsurance or cotakaful and/or RM500 deductible, besides setting RM500k-RM3m policy/takaful annual limit. The post Bank Negara Moots Minimum Copayments For All Existing Individual Medical Insurance Products appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medical"
-      ]
-    },
-    {
-      "title": "RMAF drug smuggling case: Armed Forces chief confirms dismissal on the cards for arrested personnel",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/rmaf-drug-smuggling-case-armed-forces-chief-confirms-dismissal-on-the-cards-for-arrested-personnel/246363",
+      "title": "‘Especially for you’: Drug haul worth almost RM1m found in car in Taiping, two held",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/08/especially-for-you-drug-haul-worth-almost-rm1m-found-in-car-in-taiping-two-held/246387",
       "source": "Malay Mail",
-      "published": "2026-12-07T10:43:00",
-      "summary": "SUBANG, Dec 7 — Royal Malaysian Air Force (RMAF) personnel who were recently arrested for alleged involvement in a drug...",
+      "published": "2026-12-08T00:44:00",
+      "summary": "IPOH, Dec 8 —  Police seized various drugs worth an estimated RM913,953 and arrested a local man and woman, both ag...",
       "keywords_matched": [
         "drug"
       ]
     },
     {
-      "title": "IGP: Smugglers paid RM5,000 per bag to move drugs on RMAF flights; syndicate active since 2024",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/igp-smugglers-paid-rm5000-per-bag-to-move-drugs-on-rmaf-flights-syndicate-active-since-2024/246351",
+      "title": "‘Jungle doctor’ of Padawan: Bidayuh elder turns forest treks into lessons on traditional medicine",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/08/jungle-doctor-of-padawan-bidayuh-elder-turns-forest-treks-into-lessons-on-traditional-medicine/246296",
       "source": "Malay Mail",
-      "published": "2026-12-07T09:30:00",
-      "summary": "SUBANG, Dec 7 — Drug smugglers were believed to have paid only RM5,000 for each bag of drugs that were smuggled onto Roy...",
+      "published": "2026-12-07T23:00:00",
+      "summary": "KOTA PADAWAN, Dec 8 — To the untrained eye, the dense undergrowth lining the trails of Kampung Sadir is merely a wall of...",
       "keywords_matched": [
-        "drug"
-      ]
-    },
-    {
-      "title": "IGP: Drugs worth RM56.8m seized after police bust syndicate that exploited RMAF flights; 26 arrested",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/07/igp-drugs-worth-rm568m-seized-after-police-bust-syndicate-that-exploited-rmaf-flights-26-arrested/246340",
-      "source": "Malay Mail",
-      "published": "2026-12-07T08:54:00",
-      "summary": "SUBANG, Dec 7 — The police have seized RM56.8 million worth of drugs after busting a nationwide syndicate which had smug...",
-      "keywords_matched": [
-        "drug"
+        "medicine",
+        "doctor"
       ]
     }
   ]
