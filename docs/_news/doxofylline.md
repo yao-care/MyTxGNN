@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Doxofylline?">
-<strong>Doxofylline</strong> kini mempunyai <strong>2 berita</strong> dan 10 indikasi diramal.
+<strong>Doxofylline</strong> kini mempunyai <strong>6 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Doxofylline dengan berita kes
 <p><a href="{{ '/drugs/doxofylline/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (6)
 
 ### [Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5)
 
@@ -51,6 +51,52 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Doxofylline dengan berita kes
 <span class="news-basis">Kaitan: “penyakit jantung” → indikasi ramalan “heart disease” (L4)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5)
+
+---
+
+### [Pemandu Diserang Sakit Jantung, Kereta Masuk Lubang Benam #MGFlash 
+
+Sebuah kenderaan pelbagai guna (MPV) terbabas ke dalam lubang benam di Jalan Belfield berhampiran Stesen Monorel Maharajalela, di ibu negara selepas pemandunya dipercayai mengalami serangan jantung.
+
+Kejadian kira-kira 5 petang semalam, membabitkan mangsa berusia 52 tahun dan seorang kanak-kanak lelaki berusia 12 tahun.
+
+#malaysiagazette #lubangbenam #seranganjantung](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd3lmZERYS2VGLThSNy1GSnNfWU1fTFg0Qm9ndXc5TThpZ3g0dGpRdWZhdG9Uc05mNldiR1U4T2tlV1FzdnBEV0JwRGRXUnByRDJOdDBacjVFZmw2X0hvYm5fNkZybTBib2ZRR1JmOGo3Tzh5Vm5XWjd6dmZYNHoxTndXSlFZMW5ieEo2a0x5OV9XcEpZaG5URFgxR3NUTGlnX05BelZQZ0RXR3c5Y0pSQWZrV0JrQmROWXFpRUpVQjNkT3IwYmVPV1FLaHZTbXdjT0RQMEJaemQtMGlGTUVZ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">sakit jantung</span>
+
+<span class="news-basis">Kaitan: “sakit jantung” → indikasi ramalan “heart disease” (L4)</span>
+
+Sumber: [Facebook](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd3lmZERYS2VGLThSNy1GSnNfWU1fTFg0Qm9ndXc5TThpZ3g0dGpRdWZhdG9Uc05mNldiR1U4T2tlV1FzdnBEV0JwRGRXUnByRDJOdDBacjVFZmw2X0hvYm5fNkZybTBib2ZRR1JmOGo3Tzh5Vm5XWjd6dmZYNHoxTndXSlFZMW5ieEo2a0x5OV9XcEpZaG5URFgxR3NUTGlnX05BelZQZ0RXR3c5Y0pSQWZrV0JrQmROWXFpRUpVQjNkT3IwYmVPV1FLaHZTbXdjT0RQMEJaemQtMGlGTUVZ?oc=5)
+
+---
+
+### [Pemandu Diserang Sakit Jantung, Kereta Masuk Lubang Benam #MGFlash](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMF9kVm5BZEhKWDZla3V5RkMxWmloRTdDTVVDY3J0ZHo1X2JFZ21OSkFIVjFUeXdSOElfR1pCWGRxMHAtYm9Rc1QtLTEyZlJHZmJmQlNtR3A0ZllDbE84WF9ENGhiTktTNWhPWkZieTJ0d2F2czdnT1hvaXBKVXVsczJCZjJoNlMtX0duZk9VZ3hXbjROa2p1dGZlbDZWcThUQjU3NnZWaw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">sakit jantung</span>
+
+<span class="news-basis">Kaitan: “sakit jantung” → indikasi ramalan “heart disease” (L4)</span>
+
+Sumber: [MalaysiaGazette](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMF9kVm5BZEhKWDZla3V5RkMxWmloRTdDTVVDY3J0ZHo1X2JFZ21OSkFIVjFUeXdSOElfR1pCWGRxMHAtYm9Rc1QtLTEyZlJHZmJmQlNtR3A0ZllDbE84WF9ENGhiTktTNWhPWkZieTJ0d2F2czdnT1hvaXBKVXVsczJCZjJoNlMtX0duZk9VZ3hXbjROa2p1dGZlbDZWcThUQjU3NnZWaw?oc=5)
+
+---
+
+### [Pemandu diserang sakit jantung, kereta terjatuh dalam lubang - Free Malaysia Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOWd3TmtJREJnQVZnb1k0cURQRDVfUVY4QWRwRV91Sy1Yc3RkWm1KQUVHNXFVd2FWTHgwUmNTV3lIZEVvUElDY0VURHNmOE5uRDBYR2MtNl8tSTU2QmZyQ2ducElOTWEzWEdfMm14S1FZMTFPRVVDT3Z3VTZlVXVSTXEzT0xjYzE1U1UzbnBtSl9GT284VlVZckxDbHFmaUdIM3YtZ21EZ2QyU1VVODJ2NVdiWnc2dmJ1QzdRTEpCUlpUUEZ0aXlaNg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">sakit jantung</span>
+
+<span class="news-basis">Kaitan: “sakit jantung” → indikasi ramalan “heart disease” (L4)</span>
+
+Sumber: [Free Malaysia Today](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOWd3TmtJREJnQVZnb1k0cURQRDVfUVY4QWRwRV91Sy1Yc3RkWm1KQUVHNXFVd2FWTHgwUmNTV3lIZEVvUElDY0VURHNmOE5uRDBYR2MtNl8tSTU2QmZyQ2ducElOTWEzWEdfMm14S1FZMTFPRVVDT3Z3VTZlVXVSTXEzT0xjYzE1U1UzbnBtSl9GT284VlVZckxDbHFmaUdIM3YtZ21EZ2QyU1VVODJ2NVdiWnc2dmJ1QzdRTEpCUlpUUEZ0aXlaNg?oc=5)
+
+---
+
+### [Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam - Berita Harian](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xTHBENTlXMTUyWnBCRkJPU1lZSDZOSDJweHUtanFuVlByYzloVDVYNmZjTmhmWkFwbEw5MlA3d0k1N3ZLSjlwMmZBZHFxeFh2QWY4UlFEUUcydW1wQ0FN?oc=5)
+
+2026-12-04 <span class="news-indication-tag">sakit jantung</span>
+
+<span class="news-basis">Kaitan: “sakit jantung” → indikasi ramalan “heart disease” (L4)</span>
+
+Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xTHBENTlXMTUyWnBCRkJPU1lZSDZOSDJweHUtanFuVlByYzloVDVYNmZjTmhmWkFwbEw5MlA3d0k1N3ZLSjlwMmZBZHFxeFh2QWY4UlFEUUcydW1wQ0FN?oc=5) · [Berita Harian](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHRsUXVBZktmazJYMHZlYU96M3BXa0haWmhQZ3U3ZDdxclNnQVhCeTE2MTNaaWFDVW9GTVdJQkhIVXpmeUNyeGhrOUlSQy1KS2VrSXlGbmVtbnNmMlJoSy1icEczcVJaZzRJbzlMdHJzUkUtV2xLVjVrbFh0WHg5UkdDRmdINmN2WVBxWTdqbEJVTDJlZDVNTlJLeFlQMm9jN1FkREdXdDFtc2pNeEdwbWhhUXJTcjRhOUNORNIBwgFBVV95cUxPampwNk9LOXRLLTBGNDZSZ0lGWG00d1pRUmdkTFNmX3hfRDgwaHhxeG5GU2dMUjZFOFgzX2dxZUJzay10Yi1FZWpsMFM4S0pjcEo3RENmODZPZ0xiUTV4eHNxa0FuenBqSjVPUGw2VDJwR1RJaTNXbWRjMThyUnpVZ0RZZXVNSUhvbm1DaWRydWRUUHJQNG4zY0RrWkVzV2JKQWYxU1FaQ2FxcHFkSEwxb2w5SWRlODZDcVNrWE9fQ3BLZw?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZkVmZU1qRnhSNmpsbHBfdTREMFR5ZUVkNWtQbFlFZkpNbkZQYnJTakVGejNqWVdURThnRmU3ckxpc3hHOW8zTTJ4MWJsbVgtdE9QRVdYSlZ0ZWdRUVhqM0cwS1ZzekhSV1M4Q3YzYzlGbTNoNnBNN0sxbXFtWnhOZmtGcDVvXzgyWFJnbG1pN0FLZ0kwb1NhVVdKU3ljSE9aOVlGQmdYZ19Ka3JNbUF6amxGbVpIQ3hSNG5BX2VB0gG-AUFVX3lxTE9mRWZlTWpGeFI2amxscF91NEQwVHllRWQ1a1BsWUVmSk1uRlBiclNqRUZ6M2pZV1RFOGdGZTdyTGlzeEc5bzNNMngxYmxtWC10T1BFV1hKVnRlZ1FRWGozRzBLVnN6SFJXUzhDdjNjOUZtM2g2cE03SzFtcW1aeE5ma0ZwNW9fODJYUmdsbWk3QUtnSTBvU2FVV0pTeWNIT1o5WUZCZ1hnX0prck1tQXpqbEZtWkhDeFI0bkFfZUE?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wYWlBaWw0dzl1Vm1FdHVwc200b081akhCUDRYNXpSTEUtempxcm1ZUWlleUI3OGg3MkZka0k2NlFKbGFKX1g5ajNHNUVJdzhaLWI4UDZBbUllY0lhSVE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Guaiacol. 1 indikasi diramal."
 permalink: /news/guaiacol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Berita berkaitan Guaiacol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Guaiacol?">
-<strong>Guaiacol</strong> kini mempunyai <strong>9 berita</strong> dan 1 indikasi diramal.
+<strong>Guaiacol</strong> kini mempunyai <strong>12 berita</strong> dan 1 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Guaiacol dengan berita kesiha
 <p><a href="{{ '/drugs/guaiacol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (9)
+## Berita berkaitan (12)
+
+### [Varian selesema ancam pertarungan mega Fury-Joshua - Harian Metro](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFFsbjh2TkU2UW92bmRYaDNJbGVVWUtqQ3QyRVQ4Y0V0bnlJbTZGSjI2cjE4MUdPQlloMkVYZjlqa2dvallQaG96WWt3TG1XNGhyeG14dlF3bU9wdmdCbGFyTUJGZVd1MmtCNk4xd1psNGxRdTZuSnM2TXdNbXZwWkhCczNoQ0drZ0hRY2U1MDJETEdaTWQzUzlIU21tNExUNEdraHJn0gGrAUFVX3lxTE0zZHo1NHhrbHZOTTBNYUI2ZVRqM1RlUE9mQVNROVJNYWlpT2F4UUVZSS1yM3A1Nm4waUlBMWs4d3A4N0RNWmY0QnB1WkxhOVM1dDRSYlZaLWpqM0JJZXpmOXJ3RVdaOFZ4TWk5MGNmNVFuUVNiaTRoWEhsVG9rbGtaNlBUNUJTLVpQWmRrQVJCdE5WOUNmZXhFTFp0MGMtV3lmN1BXY280NmVqZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFFsbjh2TkU2UW92bmRYaDNJbGVVWUtqQ3QyRVQ4Y0V0bnlJbTZGSjI2cjE4MUdPQlloMkVYZjlqa2dvallQaG96WWt3TG1XNGhyeG14dlF3bU9wdmdCbGFyTUJGZVd1MmtCNk4xd1psNGxRdTZuSnM2TXdNbXZwWkhCczNoQ0drZ0hRY2U1MDJETEdaTWQzUzlIU21tNExUNEdraHJn0gGrAUFVX3lxTE0zZHo1NHhrbHZOTTBNYUI2ZVRqM1RlUE9mQVNROVJNYWlpT2F4UUVZSS1yM3A1Nm4waUlBMWs4d3A4N0RNWmY0QnB1WkxhOVM1dDRSYlZaLWpqM0JJZXpmOXJ3RVdaOFZ4TWk5MGNmNVFuUVNiaTRoWEhsVG9rbGtaNlBUNUJTLVpQWmRrQVJCdE5WOUNmZXhFTFp0MGMtV3lmN1BXY280NmVqZw?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LYmRIa3VSSlFkazZleVdhVksyN0h5dldEQnZHOTN2ckkxakVjQlFVTVVzdmpraFhhNUhrb2VIMUJpUjBkRmJ6d1VLWWdSRWZlREMzN2I0QWZqN25IaVE?oc=5)
+
+---
+
+### [Berhati-hati dengan risiko komplikasi pneumonia apabila anda menghidap selesema bermusim.](https://news.google.com/rss/articles/CBMifEFVX3lxTFA5VE1HTDZfcGZMVC16b1BEQ3dSWEZmYTlwVUJZaElsamF5MHFiSlB3WUlkVzZBSnNTWGFEYmlUOVRDRDBSbllBYURvSG1ka2p3cnR4azctdHVOdFY1eWFhbFNWZHlNREdOVm5xTGxfdTBsWi1WQmhveGowQjI?oc=5)
+
+2026-12-07 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTFA5VE1HTDZfcGZMVC16b1BEQ3dSWEZmYTlwVUJZaElsamF5MHFiSlB3WUlkVzZBSnNTWGFEYmlUOVRDRDBSbllBYURvSG1ka2p3cnR4azctdHVOdFY1eWFhbFNWZHlNREdOVm5xTGxfdTBsWi1WQmhveGowQjI?oc=5)
+
+---
 
 ### [Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5)
 
@@ -42,6 +62,16 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Guaiacol dengan berita kesiha
 <span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
 
 Sumber: [BERITA Mediacorp](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5)
+
+---
+
+### [Jepun sahkan wabak selesema burung pertama di Wilayah Kyushu - Astro Awani](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGpjV1BiaGtoTW40NDNGSUI5WlV0czZrMFZWSHMxQ2FQZ3cwUmlaMVlSNEZkcEdDbEVHLW80U1FSZmZUVWJ3MTJablRxaHgzSlg3S0dBOTZGWHFxWk1LendIZFBGYWh2WFI4eGtQRW5SalJhZHdxZzhBdHpUSDhFSGVTWWRiZEQxSHRhTWVLazBkNDN4a2pFYk8xd3o3MjBnTFE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Astro Awani](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGpjV1BiaGtoTW40NDNGSUI5WlV0czZrMFZWSHMxQ2FQZ3cwUmlaMVlSNEZkcEdDbEVHLW80U1FSZmZUVWJ3MTJablRxaHgzSlg3S0dBOTZGWHFxWk1LendIZFBGYWh2WFI4eGtQRW5SalJhZHdxZzhBdHpUSDhFSGVTWWRiZEQxSHRhTWVLazBkNDN4a2pFYk8xd3o3MjBnTFE?oc=5)
 
 ---
 

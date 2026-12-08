@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan diabetes (diabetes mellitus)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang diabetes (diabetes mellitus). 4 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang diabetes (diabetes mellitus). 5 berita, 2 ubat berkaitan."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Berita berkaitan diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>4 berita</strong> dan 2 ubat berkaitan.
+<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>5 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “diabetes” dan me
 </ul>
 </div>
 
-## Berita berkaitan (4)
+## Berita berkaitan (5)
 
 ### [Why The Prime Minister Is Wrong About Sugar](https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/)
 
 2026-12-07
 
 Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/)
+
+---
+
+### [Seorang lelaki berusia 35 tahun mendapati dia menghidap komplikasi diabetes daripada simptom yang ramai orang terlepas pandang.](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEZkMmVRZGxFemdsVEZScEZ2MFNlZVNTUW5pR3RLNVFnRkxWbUk4Q19VdlR3MnVQclV2bUlPQ3BRVnptdExyMEx5QjA4b3FCOWxQSllRNGdhREdxSTRWSlBZZS1RVGk0cWpFY180Z0ZVWl9JSjhzb1RNLWF3ckt5VTNhOGFKVkw5enhOZXRLLTNSWVlyd2x5TXlySjU1TkhCemtsWFloNmRJcXVHRW1R?oc=5)
+
+2026-12-06
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEZkMmVRZGxFemdsVEZScEZ2MFNlZVNTUW5pR3RLNVFnRkxWbUk4Q19VdlR3MnVQclV2bUlPQ3BRVnptdExyMEx5QjA4b3FCOWxQSllRNGdhREdxSTRWSlBZZS1RVGk0cWpFY180Z0ZVWl9JSjhzb1RNLWF3ckt5VTNhOGFKVkw5enhOZXRLLTNSWVlyd2x5TXlySjU1TkhCemtsWFloNmRJcXVHRW1R?oc=5)
 
 ---
 

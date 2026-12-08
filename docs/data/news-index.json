@@ -1,7 +1,168 @@
 {
-  "generated": "2026-12-08T02:36:24.428627+00:00",
-  "count": 65,
+  "generated": "2026-12-08T03:48:12.667882+00:00",
+  "count": 74,
   "news": [
+    {
+      "id": "40449a8c60c7",
+      "title": "Varian selesema ancam pertarungan mega Fury-Joshua - Harian Metro",
+      "published": "2026-12-08T00:09:04+00:00",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFFsbjh2TkU2UW92bmRYaDNJbGVVWUtqQ3QyRVQ4Y0V0bnlJbTZGSjI2cjE4MUdPQlloMkVYZjlqa2dvallQaG96WWt3TG1XNGhyeG14dlF3bU9wdmdCbGFyTUJGZVd1MmtCNk4xd1psNGxRdTZuSnM2TXdNbXZwWkhCczNoQ0drZ0hRY2U1MDJETEdaTWQzUzlIU21tNExUNEdraHJn0gGrAUFVX3lxTE0zZHo1NHhrbHZOTTBNYUI2ZVRqM1RlUE9mQVNROVJNYWlpT2F4UUVZSS1yM3A1Nm4waUlBMWs4d3A4N0RNWmY0QnB1WkxhOVM1dDRSYlZaLWpqM0JJZXpmOXJ3RVdaOFZ4TWk5MGNmNVFuUVNiaTRoWEhsVG9rbGtaNlBUNUJTLVpQWmRrQVJCdE5WOUNmZXhFTFp0MGMtV3lmN1BXY280NmVqZw?oc=5"
+        },
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LYmRIa3VSSlFkazZleVdhVksyN0h5dldEQnZHOTN2ckkxakVjQlFVTVVzdmpraFhhNUhrb2VIMUJpUjBkRmJ6d1VLWWdSRWZlREMzN2I0QWZqN25IaVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e4b832c927b4",
+      "title": "Berhati-hati dengan risiko komplikasi pneumonia apabila anda menghidap selesema bermusim.",
+      "published": "2026-12-07T14:12:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5VE1HTDZfcGZMVC16b1BEQ3dSWEZmYTlwVUJZaElsamF5MHFiSlB3WUlkVzZBSnNTWGFEYmlUOVRDRDBSbllBYURvSG1ka2p3cnR4azctdHVOdFY1eWFhbFNWZHlNREdOVm5xTGxfdTBsWi1WQmhveGowQjI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "08df67338850",
+      "title": "Kemas kini berita perubatan 7 Disember: Kanser kulit dikesan daripada lebam kecil di sekitar kuku.",
+      "published": "2026-12-07T06:04:31+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3NkdnNTellnSVNjOE5IMGN4SVRYdWN2QjI3X21RalRjSXhBNVNwVzdRTnJpbmkzdUlKR1hlc0pSWHQ5cFNScHJUb3JJZE9SUWNHMmRaQjhlY1phOXpMZVZOcUh5VGRRUnJYR3pIbnRTU1VuTHNsMGF6TjVwQU1RR2M2bU1lNUxtcnZScF9SWHZYY003d2p1amVaZzFWSXRU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f899f371fb1",
+      "title": "Wanita itu mengalami serangan jantung selepas episod hipertensi.",
+      "published": "2026-12-07T06:04:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObHBOOG91SzJfeFQ0NFdhYkRoRFNCN240NjdGcVZZUFdSNnhKNnhGaU9lZkpldmtDdHlDVUsxR3Q3WVpldlNmeEJJVWRXTXdDR3VzaUlCTHpxUWduRlBNc1B1cC0yRURQZEtxQVFYMFdZdkdfbmRTcFh3R3pvRW5fdXNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensi",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "6a061b97822b",
       "title": "Why The Prime Minister Is Wrong About Sugar",
@@ -30,6 +191,234 @@
               "url": "/drugs/vonoprazan/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "4d079505f847",
+      "title": "Seorang lelaki berusia 35 tahun mendapati dia menghidap komplikasi diabetes daripada simptom yang ramai orang terlepas pandang.",
+      "published": "2026-12-06T03:16:22+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEZkMmVRZGxFemdsVEZScEZ2MFNlZVNTUW5pR3RLNVFnRkxWbUk4Q19VdlR3MnVQclV2bUlPQ3BRVnptdExyMEx5QjA4b3FCOWxQSllRNGdhREdxSTRWSlBZZS1RVGk0cWpFY180Z0ZVWl9JSjhzb1RNLWF3ckt5VTNhOGFKVkw5enhOZXRLLTNSWVlyd2x5TXlySjU1TkhCemtsWFloNmRJcXVHRW1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0375a4d1f1eb",
+      "title": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp",
+      "published": "2026-12-05T22:57:00+00:00",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2033c357ac0e",
+      "title": "Jepun sahkan wabak selesema burung pertama di Wilayah Kyushu - Astro Awani",
+      "published": "2026-12-05T15:30:00+00:00",
+      "sources": [
+        {
+          "name": "Astro Awani",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGpjV1BiaGtoTW40NDNGSUI5WlV0czZrMFZWSHMxQ2FQZ3cwUmlaMVlSNEZkcEdDbEVHLW80U1FSZmZUVWJ3MTJablRxaHgzSlg3S0dBOTZGWHFxWk1LendIZFBGYWh2WFI4eGtQRW5SalJhZHdxZzhBdHpUSDhFSGVTWWRiZEQxSHRhTWVLazBkNDN4a2pFYk8xd3o3MjBnTFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "23670fe93212",
+      "title": "Pemandu Diserang Sakit Jantung, Kereta Masuk Lubang Benam #MGFlash \n\nSebuah kenderaan pelbagai guna (MPV) terbabas ke dalam lubang benam di Jalan Belfield berhampiran Stesen Monorel Maharajalela, di ibu negara selepas pemandunya dipercayai mengalami serangan jantung.\n\nKejadian kira-kira 5 petang semalam, membabitkan mangsa berusia 52 tahun dan seorang kanak-kanak lelaki berusia 12 tahun.\n\n#malaysiagazette #lubangbenam #seranganjantung",
+      "published": "2026-12-05T01:59:00+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd3lmZERYS2VGLThSNy1GSnNfWU1fTFg0Qm9ndXc5TThpZ3g0dGpRdWZhdG9Uc05mNldiR1U4T2tlV1FzdnBEV0JwRGRXUnByRDJOdDBacjVFZmw2X0hvYm5fNkZybTBib2ZRR1JmOGo3Tzh5Vm5XWjd6dmZYNHoxTndXSlFZMW5ieEo2a0x5OV9XcEpZaG5URFgxR3NUTGlnX05BelZQZ0RXR3c5Y0pSQWZrV0JrQmROWXFpRUpVQjNkT3IwYmVPV1FLaHZTbXdjT0RQMEJaemQtMGlGTUVZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sakit jantung",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ac8a168d20d",
+      "title": "Pemandu Diserang Sakit Jantung, Kereta Masuk Lubang Benam #MGFlash",
+      "published": "2026-12-05T01:58:55+00:00",
+      "sources": [
+        {
+          "name": "MalaysiaGazette",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMF9kVm5BZEhKWDZla3V5RkMxWmloRTdDTVVDY3J0ZHo1X2JFZ21OSkFIVjFUeXdSOElfR1pCWGRxMHAtYm9Rc1QtLTEyZlJHZmJmQlNtR3A0ZllDbE84WF9ENGhiTktTNWhPWkZieTJ0d2F2czdnT1hvaXBKVXVsczJCZjJoNlMtX0duZk9VZ3hXbjROa2p1dGZlbDZWcThUQjU3NnZWaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sakit jantung",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c41d593202e4",
+      "title": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam - Berita Harian",
+      "published": "2026-12-04T15:30:15+00:00",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xTHBENTlXMTUyWnBCRkJPU1lZSDZOSDJweHUtanFuVlByYzloVDVYNmZjTmhmWkFwbEw5MlA3d0k1N3ZLSjlwMmZBZHFxeFh2QWY4UlFEUUcydW1wQ0FN?oc=5"
+        },
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHRsUXVBZktmazJYMHZlYU96M3BXa0haWmhQZ3U3ZDdxclNnQVhCeTE2MTNaaWFDVW9GTVdJQkhIVXpmeUNyeGhrOUlSQy1KS2VrSXlGbmVtbnNmMlJoSy1icEczcVJaZzRJbzlMdHJzUkUtV2xLVjVrbFh0WHg5UkdDRmdINmN2WVBxWTdqbEJVTDJlZDVNTlJLeFlQMm9jN1FkREdXdDFtc2pNeEdwbWhhUXJTcjRhOUNORNIBwgFBVV95cUxPampwNk9LOXRLLTBGNDZSZ0lGWG00d1pRUmdkTFNmX3hfRDgwaHhxeG5GU2dMUjZFOFgzX2dxZUJzay10Yi1FZWpsMFM4S0pjcEo3RENmODZPZ0xiUTV4eHNxa0FuenBqSjVPUGw2VDJwR1RJaTNXbWRjMThyUnpVZ0RZZXVNSUhvbm1DaWRydWRUUHJQNG4zY0RrWkVzV2JKQWYxU1FaQ2FxcHFkSEwxb2w5SWRlODZDcVNrWE9fQ3BLZw?oc=5"
+        },
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZkVmZU1qRnhSNmpsbHBfdTREMFR5ZUVkNWtQbFlFZkpNbkZQYnJTakVGejNqWVdURThnRmU3ckxpc3hHOW8zTTJ4MWJsbVgtdE9QRVdYSlZ0ZWdRUVhqM0cwS1ZzekhSV1M4Q3YzYzlGbTNoNnBNN0sxbXFtWnhOZmtGcDVvXzgyWFJnbG1pN0FLZ0kwb1NhVVdKU3ljSE9aOVlGQmdYZ19Ka3JNbUF6amxGbVpIQ3hSNG5BX2VB0gG-AUFVX3lxTE9mRWZlTWpGeFI2amxscF91NEQwVHllRWQ1a1BsWUVmSk1uRlBiclNqRUZ6M2pZV1RFOGdGZTdyTGlzeEc5bzNNMngxYmxtWC10T1BFV1hKVnRlZ1FRWGozRzBLVnN6SFJXUzhDdjNjOUZtM2g2cE03SzFtcW1aeE5ma0ZwNW9fODJYUmdsbWk3QUtnSTBvU2FVV0pTeWNIT1o5WUZCZ1hnX0prck1tQXpqbEZtWkhDeFI0bkFfZUE?oc=5"
+        },
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wYWlBaWw0dzl1Vm1FdHVwc200b081akhCUDRYNXpSTEUtempxcm1ZUWlleUI3OGg3MkZka0k2NlFKbGFKX1g5ajNHNUVJdzhaLWI4UDZBbUllY0lhSVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sakit jantung",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c20f68c0a49",
+      "title": "Pemandu diserang sakit jantung, kereta terjatuh dalam lubang - Free Malaysia Today",
+      "published": "2026-12-04T15:55:00+00:00",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOWd3TmtJREJnQVZnb1k0cURQRDVfUVY4QWRwRV91Sy1Yc3RkWm1KQUVHNXFVd2FWTHgwUmNTV3lIZEVvUElDY0VURHNmOE5uRDBYR2MtNl8tSTU2QmZyQ2ducElOTWEzWEdfMm14S1FZMTFPRVVDT3Z3VTZlVXVSTXEzT0xjYzE1U1UzbnBtSl9GT284VlVZckxDbHFmaUdIM3YtZ21EZ2QyU1VVODJ2NVdiWnc2dmJ1QzdRTEpCUlpUUEZ0aXlaNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sakit jantung",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c41d27776c4",
+      "title": "Bilangan kes selesema dan COVID-19 semakin meningkat di Amerika Syarikat.",
+      "published": "2026-12-03T07:44:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OQjNuUl9jbWpLR3pHd3FOWjZMdjVXaWdURmxNZkJvTm11WDRnYnJPVkFxdm9JZ2ZkSG1WZV9YdGpOamRhdnpNSnk4UXRNYkE0SUtVXzlPSUNnaEhXRERTXzNOcTU3a0pZVWtXRjduVWlSUmpSQWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
         }
       ]
     },
@@ -476,106 +865,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPek9NcGd0UHpJQ2w0bERmZlRqNWhENXlPNlRSNEduMDN2MWM3Z0V0U01MOVo3Z2VhNWV3enRpX0VoNkxmVFU2cGFxRW9DTThrNURTaUdMRzl3S05xWjIzbDhYc21OQWtjcVVPOHJkRE5lOVhpa1NBZ2VFVXJKMGt4aVl0SmpqeVlQQmxJMGpuaUdTdl9H?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "08df67338850",
-      "title": "Kemas kini berita perubatan 7 Disember: Kanser kulit dikesan daripada lebam kecil di sekitar kuku.",
-      "published": "2026-12-07T06:04:31+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3NkdnNTellnSVNjOE5IMGN4SVRYdWN2QjI3X21RalRjSXhBNVNwVzdRTnJpbmkzdUlKR1hlc0pSWHQ5cFNScHJUb3JJZE9SUWNHMmRaQjhlY1phOXpMZVZOcUh5VGRRUnJYR3pIbnRTU1VuTHNsMGF6TjVwQU1RR2M2bU1lNUxtcnZScF9SWHZYY003d2p1amVaZzFWSXRU?oc=5"
         }
       ],
       "keywords": [
@@ -2675,25 +2964,6 @@
       ]
     },
     {
-      "id": "0375a4d1f1eb",
-      "title": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp",
-      "published": "2026-12-05T22:57:00+00:00",
-      "sources": [
-        {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "81f8b8e4405b",
       "title": "Pakar berharap ubat biologi untuk asma yang teruk akan dilindungi oleh insurans kesihatan.",
       "published": "2026-12-05T05:51:36+00:00",
@@ -3420,25 +3690,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUUza3J0eVFPYVVHaXRlQXlRVFJhVzVpUURwLWZ4WlNqV015dkFBa3hLNXVCRWFuZWpZb2dBZWdfMGZDcW91dktuYlNULTkwR1IzTDB2cUd4dGxlVVZKeWZzVUVaS0xlRTE5Wnc0aXpzRFRWbmtkai1sTDNpNWIxVUp2UVZIUEpHQTAtWmt4VGtnOXNzSlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "6c41d27776c4",
-      "title": "Bilangan kes selesema dan COVID-19 semakin meningkat di Amerika Syarikat.",
-      "published": "2026-12-03T07:44:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OQjNuUl9jbWpLR3pHd3FOWjZMdjVXaWdURmxNZkJvTm11WDRnYnJPVkFxdm9JZ2ZkSG1WZV9YdGpOamRhdnpNSnk4UXRNYkE0SUtVXzlPSUNnaEhXRERTXzNOcTU3a0pZVWtXRjduVWlSUmpSQWc?oc=5"
         }
       ],
       "keywords": [

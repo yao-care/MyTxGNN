@@ -3,12 +3,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Berita berkaitan Acarbose",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Berita berkaitan diabetes (diabetes mellitus)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/alprostadil/": [
@@ -207,12 +207,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Berita berkaitan Doxofylline",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/heart-disease/",
       "title": "Berita berkaitan penyakit jantung (heart disease)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/doxorubicin/": [
@@ -267,12 +267,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Berita berkaitan Felodipine",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/heart-disease/",
       "title": "Berita berkaitan penyakit jantung (heart disease)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/fludarabine/": [
@@ -303,12 +303,12 @@
     {
       "url": "/news/guaiacol/",
       "title": "Berita berkaitan Guaiacol",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/imiquimod/": [
@@ -375,12 +375,12 @@
     {
       "url": "/news/lisinopril/",
       "title": "Berita berkaitan Lisinopril",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/heart-disease/",
       "title": "Berita berkaitan penyakit jantung (heart disease)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -500,7 +500,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/sofosbuvir/": [
@@ -539,6 +539,18 @@
       "count": 25
     }
   ],
+  "/drugs/telmisartan/": [
+    {
+      "url": "/news/telmisartan/",
+      "title": "Berita berkaitan Telmisartan",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Berita berkaitan hipertensi (hypertension)",
+      "count": 1
+    }
+  ],
   "/drugs/theophylline/": [
     {
       "url": "/news/theophylline/",
@@ -560,6 +572,18 @@
     {
       "url": "/news/vascular-disease/",
       "title": "Berita berkaitan penyakit vaskular (vascular disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/valsartan/": [
+    {
+      "url": "/news/valsartan/",
+      "title": "Berita berkaitan Valsartan",
+      "count": 1
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Berita berkaitan hipertensi (hypertension)",
       "count": 1
     }
   ],

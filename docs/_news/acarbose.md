@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Acarbose. 9 indikasi diramal."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Berita berkaitan Acarbose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Acarbose?">
-<strong>Acarbose</strong> kini mempunyai <strong>4 berita</strong> dan 9 indikasi diramal.
+<strong>Acarbose</strong> kini mempunyai <strong>5 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Acarbose dengan berita kesiha
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (4)
+## Berita berkaitan (5)
 
 ### [Why The Prime Minister Is Wrong About Sugar](https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/)
 
@@ -50,6 +50,16 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Acarbose dengan berita kesiha
 <span class="news-basis">Kaitan: “diabetes” → indikasi asal</span>
 
 Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/)
+
+---
+
+### [Seorang lelaki berusia 35 tahun mendapati dia menghidap komplikasi diabetes daripada simptom yang ramai orang terlepas pandang.](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEZkMmVRZGxFemdsVEZScEZ2MFNlZVNTUW5pR3RLNVFnRkxWbUk4Q19VdlR3MnVQclV2bUlPQ3BRVnptdExyMEx5QjA4b3FCOWxQSllRNGdhREdxSTRWSlBZZS1RVGk0cWpFY180Z0ZVWl9JSjhzb1RNLWF3ckt5VTNhOGFKVkw5enhOZXRLLTNSWVlyd2x5TXlySjU1TkhCemtsWFloNmRJcXVHRW1R?oc=5)
+
+2026-12-06 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Kaitan: “diabetes” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEZkMmVRZGxFemdsVEZScEZ2MFNlZVNTUW5pR3RLNVFnRkxWbUk4Q19VdlR3MnVQclV2bUlPQ3BRVnptdExyMEx5QjA4b3FCOWxQSllRNGdhREdxSTRWSlBZZS1RVGk0cWpFY180Z0ZVWl9JSjhzb1RNLWF3ckt5VTNhOGFKVkw5enhOZXRLLTNSWVlyd2x5TXlySjU1TkhCemtsWFloNmRJcXVHRW1R?oc=5)
 
 ---
 

@@ -1,226 +1,83 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-08T02:35:20.235127+00:00",
-  "count": 14,
+  "fetched_at": "2026-12-08T03:47:15.110521+00:00",
+  "count": 34,
   "queries": [
-    "penyakit Hansen",
-    "penyakit Kummell",
-    "penyakit Ledderhose",
-    "penyakit Lyme",
-    "penyakit Paget tulang",
-    "penyakit Raynaud",
-    "penyakit arteri periferi",
-    "penyakit buah pinggang diabetik",
-    "penyakit gout",
-    "penyakit hemolitik bayi baru lahir",
-    "penyakit hidatid",
-    "penyakit hutan Kyasanur",
-    "penyakit iatrogenik",
-    "penyakit jantung",
-    "penyakit jantung koronari",
-    "penyakit kawasan orbit",
-    "penyakit meningokokus",
-    "penyakit paru-paru obstruktif",
-    "penyakit pendarahan bayi baru lahir",
-    "penyakit perut",
-    "penyakit rongga hidung",
-    "penyakit salur darah",
-    "penyakit tulang belakang",
-    "penyakit ulser peptik",
-    "penyakit urat vena",
-    "penyakit vaskular",
-    "penyakit vaskular periferi",
-    "penyakit vena",
-    "penyakit veno-oklusif hati",
-    "penyakit von Willebrand jenis platelet",
-    "penyakit von Willebrand palsu",
-    "penyalahgunaan barbiturat",
-    "penyalahgunaan halusinogen",
-    "penyempitan arteri koronari",
-    "perforasi ulser peptik",
-    "pergantungan nikotin",
-    "perikoronitis",
-    "pielitis",
-    "pielonefritis",
-    "pielonefritis xantogranulomatosa",
-    "pilorospasma",
-    "plag septisemik",
-    "pneumonia streptokokus",
-    "polimikrogiria parieto-oksipital parasagital bilateral",
-    "polip dubur",
-    "polip endometrium",
-    "polip pita suara",
-    "polip rahim",
-    "porfiria intermiten akut",
-    "pra-eklampsia",
-    "pre-eklampsia teruk",
-    "preeklampsia ringan",
-    "priapisme",
-    "proktitis",
-    "pseudoakondroplasia",
-    "psikosis",
-    "purpura trombositopenik",
-    "purpura trombositopenik trombotik",
-    "rabdomiosarkoma embrionik parameningeal",
-    "radang gusi"
+    "radang konjunktiva",
+    "radang larinks",
+    "radang pankreas",
+    "radang paru-paru pneumocystis",
+    "radang sendi reumatoid",
+    "radang tekak",
+    "radang tendon",
+    "renal hypoplasia",
+    "retinopati diabetik",
+    "reumatoid artritis",
+    "riket hipofosfatemia keturunan",
+    "rinitis",
+    "rinosinusitis kronik",
+    "sakit jantung",
+    "sakit kepala migrain",
+    "sakit tulang ekor",
+    "salmonelosis",
+    "sariawan mulut",
+    "sarkoma Kaposi",
+    "sarkoma hati",
+    "sarkoma vulva",
+    "sciatica",
+    "scleroderma",
+    "sekatan duodenum",
+    "selesema",
+    "selsema biasa",
+    "senak perut",
+    "serangan jantung",
+    "siatika",
+    "sindrom Aarskog",
+    "sindrom Lesch-Nyhan",
+    "sindrom Malan",
+    "sindrom May-Thurner",
+    "sindrom Ohdo",
+    "sindrom PAPA",
+    "sindrom Pendred",
+    "sindrom Phelan-McDermid",
+    "sindrom Potter",
+    "sindrom Sezary",
+    "sindrom Sjogren",
+    "sindrom WHIM",
+    "sindrom Wernicke-Korsakoff",
+    "sindrom faciodigitogenital",
+    "sindrom hepatopulmonari",
+    "sindrom kaki gelisah",
+    "sindrom kalsium-alkali",
+    "sindrom kanser payudara dan ovari keturunan",
+    "sindrom mata kering",
+    "sindrom mielodisplastik tidak terklasifikasi",
+    "sindrom mikrodelesi 16p11.2",
+    "sindrom mikroftalmia kolobomatus-displasia rizomelik",
+    "sindrom nefrotik",
+    "sindrom orang kaku",
+    "sindrom orang kaku klasik",
+    "sindrom progeria-ketinggian pendek-nevus berpigmen",
+    "sindrom susu-alkali",
+    "sindrom takikardia ortostatik postural",
+    "sinusitis kronik",
+    "sirosis hati akibat hepatitis C",
+    "sista dermoid"
   ],
-  "failed": 0,
+  "failed": 3,
   "news": [
     {
-      "id": "f947e53ad9bc",
-      "title": "Sibu bakal miliki pusat jantung satelit - Saluran 122",
-      "published": "2026-12-08T00:34:00+00:00",
-      "summary": "Sibu bakal miliki pusat jantung satelit&nbsp;&nbsp;Saluran 122",
-      "sources": [
-        {
-          "name": "Saluran 122",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamRmYWd3MlBCN2VDMGw4ZVFnVE9IdmNvcXNXWVY2NVdNSFJlWU5ybDlsRGFHTlJmTjVvQVZ3RVFFM01kczVQUHVtTmUxazF6ZFpWMFoyaDlISEZ6U2pLTjhaaWl6U1lWNHFqMEFUMFlyNUR0RWlpZXRqVUtQVEhfUmFR?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "103a826362de",
-      "title": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat. - Vietnam.vn",
-      "published": "2026-12-07T03:04:56+00:00",
-      "summary": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4d079505f847",
+      "title": "Seorang lelaki berusia 35 tahun mendapati dia menghidap komplikasi diabetes daripada simptom yang ramai orang terlepas pandang. - Vietnam.vn",
+      "published": "2026-12-06T03:16:22+00:00",
+      "summary": "Seorang lelaki berusia 35 tahun mendapati dia menghidap komplikasi diabetes daripada simptom yang ramai orang terlepas pandang.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEZkMmVRZGxFemdsVEZScEZ2MFNlZVNTUW5pR3RLNVFnRkxWbUk4Q19VdlR3MnVQclV2bUlPQ3BRVnptdExyMEx5QjA4b3FCOWxQSllRNGdhREdxSTRWSlBZZS1RVGk0cWpFY180Z0ZVWl9JSjhzb1RNLWF3ckt5VTNhOGFKVkw5enhOZXRLLTNSWVlyd2x5TXlySjU1TkhCemtsWFloNmRJcXVHRW1R?oc=5"
         }
       ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "8558992b5a9f",
-      "title": "Nam giới sau 45 tuổi: Đừng chủ quan nếu thấy nặng ngực khi tập luyện - Vietnam.vn",
-      "published": "2026-12-06T06:01:17+00:00",
-      "summary": "Nam giới sau 45 tuổi: Đừng chủ quan nếu thấy nặng ngực khi tập luyện&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZDJuQ1JaRERobWpIRE9kYlplVGRxUGxsaVJUZkVXbk9SczdyZkZMNlFHcDJiOEZLZnRzTUp4cjRPZFZPMGhrR3lOWUdTYkMzTVhKQTVCdkxsQ1FvY3VIVTVrSWF6UmIwN0R2TUJqWDFVNjVWY3V5ZmVtb3FIczhETHo4a0JabHpqM1NFSi12eV9PeEVmcjRHUA?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "f530d39d16f1",
-      "title": "Adik Azizah rayu RM80,000 kos bedah jantung - Kosmo Online",
-      "published": "2026-12-05T00:50:00+00:00",
-      "summary": "Adik Azizah rayu RM80,000 kos bedah jantung&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkpxaUdpNnF0MGwzR2pzS0U3WmtoZ2pCUGIxMmh2U0xkcnl1ZGY3cXJxNl8tOUhtelJaSkJTcm1mVUFHcElKbnE0MHl1Ynp5eDBDdWNDWXJJckwxNldBXzJ6eTB1ZGVuWUF3TXRuTEhYc1FRRm9ydUtGLUxWYjJ2aGNqeC1Pdw?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "7e30153d9330",
-      "title": "Memperkukuh kerjasama dalam melaksanakan pembedahan jantung pediatrik di Delta Mekong. - Vietnam.vn",
-      "published": "2026-12-04T05:46:20+00:00",
-      "summary": "Memperkukuh kerjasama dalam melaksanakan pembedahan jantung pediatrik di Delta Mekong.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTIzTVMyM3FQTmNfd3B3N3BReHdFUXdoeWdBaC1ndHJXcFotNW9GMEVzTzlKM1JMOGFkM040VTRfSlE1SmN1dnYxanZYdUcyZkJoZl9pWUNlZFpJUzdCTk9CM0VJN1RqNldQVkVzbjNLMUlxQi04cW01dXRPNlFsU3FMX01iQml6MmhucVlB?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "bc11393aa14a",
-      "title": "Pengarah Jabatan Kesihatan Bandar Raya Ho Chi Minh: Sumbangan Profesor Alain Carpentier kepada bidang kardiologi amat berharga. - Vietnam.vn",
-      "published": "2026-12-03T16:23:13+00:00",
-      "summary": "Pengarah Jabatan Kesihatan Bandar Raya Ho Chi Minh: Sumbangan Profesor Alain Carpentier kepada bidang kardiologi amat berharga.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcllOOWgtTEVVbjhHVkFXZU1hWmJZSm11cmNPVEp1NE1nZjBUcld4bWNxWF9MWGJVM01KWFUwVDQ2REVZSHBDQkxzRjJjNmQxSldfSldwcnBOMUZqWkRPUzZNQ05PUmhNdFZrS05Oa0loQ0xoWHR4VU1SY0VuYWlpdnpKZGVQZXRHbUx1ZzBNZ2o1ejUyVE90c2VTR1Z0TkJXOUhPN2lzck9BQnZJQzZlUnJFMlZoOWFJQ1BSeGFNczdrbXY0ZThR?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "ff5f62d7d7a0",
-      "title": "Baru 8 hari terima jantung baharu, remaja Sandakan kembali aktif - Kosmo Online",
-      "published": "2026-12-03T09:18:00+00:00",
-      "summary": "Baru 8 hari terima jantung baharu, remaja Sandakan kembali aktif&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUlg0dnBIOUFoVHJrN3ZNbVlYZU1oZC1zTnlmZHVxdF95Yk41Qm16Z01tMTdBSkpiTjhjbEpPbUdyNU5HeUhfZnNSVUdtMEk5T0VSNUIyd2F2Vi12TXB3S1pWb19ocThPLV8xT0V3YVRBUmh6T0NJRWNYeVdRSjFvRC12Q1ZwR0xxeUxOSXZDTXl3YlliSmRKZTZLamZTR3ZWWmc?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "2cc5ad017eb6",
-      "title": "Profesor Alain Carpentier, pengasas bersama Institut Jantung Bandar Raya Ho Chi Minh, telah meninggal dunia pada usia 93 tahun. - Vietnam.vn",
-      "published": "2026-12-02T16:49:51+00:00",
-      "summary": "Profesor Alain Carpentier, pengasas bersama Institut Jantung Bandar Raya Ho Chi Minh, telah meninggal dunia pada usia 93 tahun.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZkJiQWxWbTFnMGtPV0FkRndKVC1fWF9yTUdVUUV2cEwwY3FHMW5ZczZQa09xOXlUVHJ1SXRhRGJYRERjd2x5bTBDMHJxYjEzYThrbFhXTENRbVJ3Vlh5MTdaTGpXZFJESHRvUjBFRU9wd0lRUjBIMmV3WGN5Q0hsX3I0bUY2X2NEVjQ2R3pQX1QxSVBtbkhibjlZVXU4U2psMk9HUEpMOA?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "dc7de27fc74b",
-      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka. - Vietnam.vn",
-      "published": "2026-12-02T13:31:46+00:00",
-      "summary": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "815b70ebbd29",
-      "title": "JCI Intan sumbang RM10,000 kepada SOSHF - Newswav",
-      "published": "2026-12-02T08:44:31+00:00",
-      "summary": "JCI Intan sumbang RM10,000 kepada SOSHF&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaEx6VmFwdkFlOXFELVJfcnAtRnNWRTVVcGRPRXlZV2ZXd1RueG5SRnVIWjBlb1U2T3d5X0NfNkZ4M3JsWnhBdU4xbnhkMGREenRmVXlSQ0RWbk81NUNwTHJuRnNxN2NmYkp5OGVoX01yTGF0SkpLaURsdFd4X3I5amwtaURia3M?oc=5"
-        }
-      ],
-      "query": "penyakit jantung"
-    },
-    {
-      "id": "6cefd858feeb",
-      "title": "Buah ini, yang dianggap sebagai antara \"terbaik di dunia\", hanya berharga 25,000 VND/kg di Vietnam. - Vietnam.vn",
-      "published": "2026-12-05T03:41:07+00:00",
-      "summary": "Buah ini, yang dianggap sebagai antara \"terbaik di dunia\", hanya berharga 25,000 VND/kg di Vietnam.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMlpFQ3dtaFlnX0xpd1ZRUnh3WWc0M3BKbEhIS2VCRzI2czJ3RndkZG45bzduOFg0Q2s4eDZ5RU1lSzh1aGd2b3VjVVpQVldxdURIZEN6MmJKVkNIODZiMTZTSVhPYUMwdUd4NkhxUmd6ckRYOGc4UnhZcU9pMjdEV21aN2Rvd2d6bXlHWEdGR3hDUDJqdXhCNWpndEs?oc=5"
-        }
-      ],
-      "query": "penyakit jantung koronari"
-    },
-    {
-      "id": "41d7c3d85255",
-      "title": "Adakah satu vaksin melindungi daripada semua strain meningokokus? - Vietnam.vn",
-      "published": "2026-12-05T13:53:44+00:00",
-      "summary": "Adakah satu vaksin melindungi daripada semua strain meningokokus?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVZoYUJwSEY2OXJBbk84QjBWdzZwd3BPYjBFTEJsTm1nRFdRNFdFbDdEZGNkNGRvMGVZNDk3T2xMY18zSVc5S3NLQ3VBOEZTTGhScDFXbDdSUWU2RnlfME0yMkhsTHdWY0t2b2lCWEMtbWw1QktfZEdHc0JmcHh5cEVZRUY?oc=5"
-        }
-      ],
-      "query": "penyakit meningokokus"
+      "query": "retinopati diabetik"
     },
     {
       "id": "a8d0b3ba7d27",
@@ -233,20 +90,423 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYXkzakxORm1pTVVxcjNicjI2dklnTVNmb1NPN1RUMkxZcEtTWXFiWDhrbzZ6UGxJVUZEbWphU05CZGV1MjZxY2tuV3NYOHZqQTVGeVJ1Ty1XQzljZUZOX2hpUVVaUkRUYnNuSl9jcHRBZWJia0ljcUVyckF0OFNsMUI5RVJSYThsV1RpakY4SjVqV0RCQTBEbmoyWnhNRnNaNWxKSUpSMA?oc=5"
         }
       ],
-      "query": "penyakit vaskular"
+      "query": "retinopati diabetik"
     },
     {
-      "id": "0b8bee034c75",
-      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan. - Vietnam.vn",
-      "published": "2026-12-03T12:30:34+00:00",
-      "summary": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c574a7e55a88",
+      "title": "Calar kecil selepas meranduk di kolam boleh menyebabkan jangkitan berbahaya. - Vietnam.vn",
+      "published": "2026-12-01T11:55:10+00:00",
+      "summary": "Calar kecil selepas meranduk di kolam boleh menyebabkan jangkitan berbahaya.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQejk1dTFERDZnVjNLNV8wUXpYTXdzclEyeTVkN0puV2NTOWpucDZ1V1dmOGhUSWJIa1RvUDBMUk1QNXhtbDlCemVnQW1IOW5GcjRrbU53NGlOVDVyVzVQTEJNal9wSVhSNjVSMVRseXJLZjRFWVdVaTdlcDlUU0Zva2NYbkpCZw?oc=5"
         }
       ],
-      "query": "penyakit vaskular"
+      "query": "retinopati diabetik"
+    },
+    {
+      "id": "6d913b0a59ef",
+      "title": "1,000 Pakej Bantuan Prihatin PETRONAS untuk mangsa bencana Kelantan - Berita Harian",
+      "published": "2026-12-07T14:01:06+00:00",
+      "summary": "1,000 Pakej Bantuan Prihatin PETRONAS untuk mangsa bencana Kelantan&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMXhycG5ZQW04NVQ3LTFHdGlkSmpBSUZEYUlqX3h5ZUIzS0xBOWJNS29qNWhrVHIyalVPUXdORjh4TTJiSEhDV1RrMTNnNXpxR0lOT0dTVFNpTU9Ub1JlLUlVVFhDeTUxcDJtV1pFMzQzZjRXS3lCdlN1LW1HODNoQXdoVWRaUkQwQ0tJeFlWazAzR0JNN0hpNk9iN1VpR0dtMXBWYnpXV2t6SUVaTEdpTEpSOUFKZW1KRE53UjZoaGM1cF8wSGk1TtIByAFBVV95cUxQMXhycG5ZQW04NVQ3LTFHdGlkSmpBSUZEYUlqX3h5ZUIzS0xBOWJNS29qNWhrVHIyalVPUXdORjh4TTJiSEhDV1RrMTNnNXpxR0lOT0dTVFNpTU9Ub1JlLUlVVFhDeTUxcDJtV1pFMzQzZjRXS3lCdlN1LW1HODNoQXdoVWRaUkQwQ0tJeFlWazAzR0JNN0hpNk9iN1VpR0dtMXBWYnpXV2t6SUVaTEdpTEpSOUFKZW1KRE53UjZoaGM1cF8wSGk1Tg?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "a589501fb6ae",
+      "title": "Dua guru menangis teresak-esak di mahkamah, permohonan jaminan kes bocor kertas SPM ditolak - Harian Metro",
+      "published": "2026-12-07T05:41:05+00:00",
+      "summary": "Dua guru menangis teresak-esak di mahkamah, permohonan jaminan kes bocor kertas SPM ditolak&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZmlNTVNEMXhWTVpqd1M1SzF3SU9DNllqZUlTMktFZnhGbmdZZElOdlM2Z0FyZ1MtaktEai1KUEFValltV3FFZGJxeWZmaDNMZ19lSHVHcDFCOW81UGNoMFpsUXcwQzRncUNKbnBHRXVZZWtfVmNWODZRMDZwNkJvcWZaM2paWDVvbFJnM24xUC1sRjJjT2pfWGxyNE9ZaU5iYUIteUJma3RCNUhDNnZtbXhxaXg1VzFteW1MNFNNd0docFp2OV9FajA4TFZBbDFCaURfMHVaNNIBygFBVV95cUxPNENVYXJHNjNlZHNxWE82NnlIdlozVVgxWUxpeUR3dHpmSGJWcm5Gbm1Bdnkxc0I0QmJ2dm9seXFlMUhDaEdUUkNyS3draXY3a3k2dy0yMjZSYlVfTlVndFdKcVVxVGpXR1F0M1FMbjlKemxPTG5FbkFxY2lmaEEwT2RhN1VLWkhJTGpDOUlZZ0ZoRWFIMXNyT2VuaEExcXdZd21KWG1yclR3M1hYZU5ER2ZEYndaeG1WeDlRSDhGUDNMTTBudVFhWFJ3?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "23670fe93212",
+      "title": "Pemandu Diserang Sakit Jantung, Kereta Masuk Lubang Benam #MGFlash \n\nSebuah kenderaan pelbagai guna (MPV) terbabas ke dalam lubang benam di Jalan Belfield berhampiran Stesen Monorel Maharajalela, di ibu negara selepas pemandunya dipercayai mengalami serangan jantung.\n\nKejadian kira-kira 5 petang semalam, membabitkan mangsa berusia 52 tahun dan seorang kanak-kanak lelaki berusia 12 tahun.\n\n#malaysiagazette #lubangbenam #seranganjantung - Facebook",
+      "published": "2026-12-05T01:59:00+00:00",
+      "summary": "Pemandu Diserang Sakit Jantung, Kereta Masuk Lubang Benam #MGFlash Sebuah kenderaan pelbagai guna (MPV) terbabas ke dalam lubang benam di Jalan Belfield berhampiran Stesen Monorel Maharajalela, di ibu negara selepas pemandunya dipercayai mengalami serangan jantung. Kejadian kira-kira 5 petang semalam, membabitkan mangsa berusia 52 tahun dan seorang kanak-kanak lelaki berusia 12 tahun. #malaysiagazette #lubangbenam #seranganjantung&nbsp;&nbsp;Facebook",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd3lmZERYS2VGLThSNy1GSnNfWU1fTFg0Qm9ndXc5TThpZ3g0dGpRdWZhdG9Uc05mNldiR1U4T2tlV1FzdnBEV0JwRGRXUnByRDJOdDBacjVFZmw2X0hvYm5fNkZybTBib2ZRR1JmOGo3Tzh5Vm5XWjd6dmZYNHoxTndXSlFZMW5ieEo2a0x5OV9XcEpZaG5URFgxR3NUTGlnX05BelZQZ0RXR3c5Y0pSQWZrV0JrQmROWXFpRUpVQjNkT3IwYmVPV1FLaHZTbXdjT0RQMEJaemQtMGlGTUVZ?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "5ac8a168d20d",
+      "title": "Pemandu Diserang Sakit Jantung, Kereta Masuk Lubang Benam #MGFlash - MalaysiaGazette",
+      "published": "2026-12-05T01:58:55+00:00",
+      "summary": "Pemandu Diserang Sakit Jantung, Kereta Masuk Lubang Benam #MGFlash&nbsp;&nbsp;MalaysiaGazette",
+      "sources": [
+        {
+          "name": "MalaysiaGazette",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMF9kVm5BZEhKWDZla3V5RkMxWmloRTdDTVVDY3J0ZHo1X2JFZ21OSkFIVjFUeXdSOElfR1pCWGRxMHAtYm9Rc1QtLTEyZlJHZmJmQlNtR3A0ZllDbE84WF9ENGhiTktTNWhPWkZieTJ0d2F2czdnT1hvaXBKVXVsczJCZjJoNlMtX0duZk9VZ3hXbjROa2p1dGZlbDZWcThUQjU3NnZWaw?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "086359b1267e",
+      "title": "5 jajahan di Kelantan dijangka banjir bermula hari ini - Berita Harian",
+      "published": "2026-12-05T00:36:30+00:00",
+      "summary": "5 jajahan di Kelantan dijangka banjir bermula hari ini&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNel9KVTF3UE1McTV2R3lPbGJCSHc2UkRSTE0zQjBQMHAxYmllckE5cXNDMWVld1QzSHBZQ1BxcW1ibC1hc0FJcW1YQ05ucWZLM2pJdUFXNHVfWlFtYzluNzNKLVM1V2ZVRkphUVR2QlNzNkZZcUV3S0Q5b3g2b3lURllzYlNXb0w5UlpMVVlobTczZ3FaVEYxZkZydkl0UE9xYmQxNTNRUld0U2RMdlUxLUpLN0lna1RD0gG4AUFVX3lxTE16X0pVMXdQTUxxNXZHeU9sYkJIdzZSRFJMTTNCMFAwcDFiaWVyQTlxc0MxZWV3VDNIcFlDUHFxbWJsLWFzQUlxbVhDTm5xZkszakl1QVc0dV9aUW1jOW43M0otUzVXZlVGSmFRVHZCU3M2RllxRXdLRDlveDZveVRGWXNiU1dvTDlSWkxVWWhtNzNncVpURjFmRnJ2SXRQT3FiZDE1M1FSV3RTZEx2VTEtSks3SWdrVEM?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "c41d593202e4",
+      "title": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam - Berita Harian",
+      "published": "2026-12-04T16:40:59+00:00",
+      "summary": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xTHBENTlXMTUyWnBCRkJPU1lZSDZOSDJweHUtanFuVlByYzloVDVYNmZjTmhmWkFwbEw5MlA3d0k1N3ZLSjlwMmZBZHFxeFh2QWY4UlFEUUcydW1wQ0FN?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "1c20f68c0a49",
+      "title": "Pemandu diserang sakit jantung, kereta terjatuh dalam lubang - Free Malaysia Today",
+      "published": "2026-12-04T15:55:00+00:00",
+      "summary": "Pemandu diserang sakit jantung, kereta terjatuh dalam lubang&nbsp;&nbsp;Free Malaysia Today",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOWd3TmtJREJnQVZnb1k0cURQRDVfUVY4QWRwRV91Sy1Yc3RkWm1KQUVHNXFVd2FWTHgwUmNTV3lIZEVvUElDY0VURHNmOE5uRDBYR2MtNl8tSTU2QmZyQ2ducElOTWEzWEdfMm14S1FZMTFPRVVDT3Z3VTZlVXVSTXEzT0xjYzE1U1UzbnBtSl9GT284VlVZckxDbHFmaUdIM3YtZ21EZ2QyU1VVODJ2NVdiWnc2dmJ1QzdRTEpCUlpUUEZ0aXlaNg?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "b4cfef4d543e",
+      "title": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam - Berita Harian",
+      "published": "2026-12-04T15:43:13+00:00",
+      "summary": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHRsUXVBZktmazJYMHZlYU96M3BXa0haWmhQZ3U3ZDdxclNnQVhCeTE2MTNaaWFDVW9GTVdJQkhIVXpmeUNyeGhrOUlSQy1KS2VrSXlGbmVtbnNmMlJoSy1icEczcVJaZzRJbzlMdHJzUkUtV2xLVjVrbFh0WHg5UkdDRmdINmN2WVBxWTdqbEJVTDJlZDVNTlJLeFlQMm9jN1FkREdXdDFtc2pNeEdwbWhhUXJTcjRhOUNORNIBwgFBVV95cUxPampwNk9LOXRLLTBGNDZSZ0lGWG00d1pRUmdkTFNmX3hfRDgwaHhxeG5GU2dMUjZFOFgzX2dxZUJzay10Yi1FZWpsMFM4S0pjcEo3RENmODZPZ0xiUTV4eHNxa0FuenBqSjVPUGw2VDJwR1RJaTNXbWRjMThyUnpVZ0RZZXVNSUhvbm1DaWRydWRUUHJQNG4zY0RrWkVzV2JKQWYxU1FaQ2FxcHFkSEwxb2w5SWRlODZDcVNrWE9fQ3BLZw?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "eda52d4fa6e5",
+      "title": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam - Harian Metro",
+      "published": "2026-12-04T15:30:15+00:00",
+      "summary": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZkVmZU1qRnhSNmpsbHBfdTREMFR5ZUVkNWtQbFlFZkpNbkZQYnJTakVGejNqWVdURThnRmU3ckxpc3hHOW8zTTJ4MWJsbVgtdE9QRVdYSlZ0ZWdRUVhqM0cwS1ZzekhSV1M4Q3YzYzlGbTNoNnBNN0sxbXFtWnhOZmtGcDVvXzgyWFJnbG1pN0FLZ0kwb1NhVVdKU3ljSE9aOVlGQmdYZ19Ka3JNbUF6amxGbVpIQ3hSNG5BX2VB0gG-AUFVX3lxTE9mRWZlTWpGeFI2amxscF91NEQwVHllRWQ1a1BsWUVmSk1uRlBiclNqRUZ6M2pZV1RFOGdGZTdyTGlzeEc5bzNNMngxYmxtWC10T1BFV1hKVnRlZ1FRWGozRzBLVnN6SFJXUzhDdjNjOUZtM2g2cE03SzFtcW1aeE5ma0ZwNW9fODJYUmdsbWk3QUtnSTBvU2FVV0pTeWNIT1o5WUZCZ1hnX0prck1tQXpqbEZtWkhDeFI0bkFfZUE?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "c600ee14df80",
+      "title": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam - Harian Metro",
+      "published": "2026-12-04T15:30:15+00:00",
+      "summary": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wYWlBaWw0dzl1Vm1FdHVwc200b081akhCUDRYNXpSTEUtempxcm1ZUWlleUI3OGg3MkZka0k2NlFKbGFKX1g5ajNHNUVJdzhaLWI4UDZBbUllY0lhSVE?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "9d35afa1da4b",
+      "title": "Lidah saya terasa pedih selama 6 bulan walaupun tiada kecederaan di mulut saya. - Vietnam.vn",
+      "published": "2026-12-03T08:47:36+00:00",
+      "summary": "Lidah saya terasa pedih selama 6 bulan walaupun tiada kecederaan di mulut saya.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnQtNE1FQWdJcjlvSmdTMVFQM3ZkUTQzaDBYS1JFWVotTEpkRUxiMFRxQ2ZCTERLZjhueU9vN0VEcEpfZ2ZaR2Fld1lsZmJ2SzNnUnV6TnMybkpzS3J2di1RWElTQ2ZvVEVWdDE0aGFsVEsxZ08yem1tOEdhZHJOSFJ5X0d0M1BpRVFQM2QwalVCdw?oc=5"
+        }
+      ],
+      "query": "sakit kepala migrain"
+    },
+    {
+      "id": "40449a8c60c7",
+      "title": "Varian selesema ancam pertarungan mega Fury-Joshua - Harian Metro",
+      "published": "2026-12-08T00:09:04+00:00",
+      "summary": "Varian selesema ancam pertarungan mega Fury-Joshua&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFFsbjh2TkU2UW92bmRYaDNJbGVVWUtqQ3QyRVQ4Y0V0bnlJbTZGSjI2cjE4MUdPQlloMkVYZjlqa2dvallQaG96WWt3TG1XNGhyeG14dlF3bU9wdmdCbGFyTUJGZVd1MmtCNk4xd1psNGxRdTZuSnM2TXdNbXZwWkhCczNoQ0drZ0hRY2U1MDJETEdaTWQzUzlIU21tNExUNEdraHJn0gGrAUFVX3lxTE0zZHo1NHhrbHZOTTBNYUI2ZVRqM1RlUE9mQVNROVJNYWlpT2F4UUVZSS1yM3A1Nm4waUlBMWs4d3A4N0RNWmY0QnB1WkxhOVM1dDRSYlZaLWpqM0JJZXpmOXJ3RVdaOFZ4TWk5MGNmNVFuUVNiaTRoWEhsVG9rbGtaNlBUNUJTLVpQWmRrQVJCdE5WOUNmZXhFTFp0MGMtV3lmN1BXY280NmVqZw?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "cf6fdfd0ecce",
+      "title": "Varian selesema ancam pertarungan mega Fury-Joshua - Harian Metro",
+      "published": "2026-12-08T00:09:04+00:00",
+      "summary": "Varian selesema ancam pertarungan mega Fury-Joshua&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LYmRIa3VSSlFkazZleVdhVksyN0h5dldEQnZHOTN2ckkxakVjQlFVTVVzdmpraFhhNUhrb2VIMUJpUjBkRmJ6d1VLWWdSRWZlREMzN2I0QWZqN25IaVE?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "e4b832c927b4",
+      "title": "Berhati-hati dengan risiko komplikasi pneumonia apabila anda menghidap selesema bermusim. - Vietnam.vn",
+      "published": "2026-12-07T14:12:33+00:00",
+      "summary": "Berhati-hati dengan risiko komplikasi pneumonia apabila anda menghidap selesema bermusim.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5VE1HTDZfcGZMVC16b1BEQ3dSWEZmYTlwVUJZaElsamF5MHFiSlB3WUlkVzZBSnNTWGFEYmlUOVRDRDBSbllBYURvSG1ka2p3cnR4azctdHVOdFY1eWFhbFNWZHlNREdOVm5xTGxfdTBsWi1WQmhveGowQjI?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "2eb67aa1c90b",
+      "title": "Varian baharu penyebaran COVID-19 di AS. - Vietnam.vn",
+      "published": "2026-12-07T12:11:36+00:00",
+      "summary": "Varian baharu penyebaran COVID-19 di AS.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MVGdEcUZqMjI5azBMRVpmMDhzcVNVT1lKNFk3cXJ6VDFfMDVpUnhzYTlGVndoMGV2alRVRGxiQXN3Y0RzUHRsYVpwZ3NBOGNTenRuWWdfTFM3aFZybnR6WmhMdmZfMV8tTTBJMTNEbzMzaWoxM0E?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "584f14e56916",
+      "title": "Kecederaan FC Krylia Sovetov Samara: siapa yang cedera dan jangkaan tarikh kembali | All Football - 懂球帝",
+      "published": "2026-12-06T06:00:58+00:00",
+      "summary": "Kecederaan FC Krylia Sovetov Samara: siapa yang cedera dan jangkaan tarikh kembali | All Football&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mVUJxWVRYQUNYdmRvWmJteEExUGg2cDMtZmlWb3BkY1BodXU5c3RPZklCLS12LUNNbWhrYU9hT3dnaVdDNWVWMEhWTDBuUnJGejVWS0dUaw?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "0375a4d1f1eb",
+      "title": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp",
+      "published": "2026-12-05T22:57:00+00:00",
+      "summary": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu&nbsp;&nbsp;BERITA Mediacorp",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "2033c357ac0e",
+      "title": "Jepun sahkan wabak selesema burung pertama di Wilayah Kyushu - Astro Awani",
+      "published": "2026-12-05T15:30:00+00:00",
+      "summary": "Jepun sahkan wabak selesema burung pertama di Wilayah Kyushu&nbsp;&nbsp;Astro Awani",
+      "sources": [
+        {
+          "name": "Astro Awani",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGpjV1BiaGtoTW40NDNGSUI5WlV0czZrMFZWSHMxQ2FQZ3cwUmlaMVlSNEZkcEdDbEVHLW80U1FSZmZUVWJ3MTJablRxaHgzSlg3S0dBOTZGWHFxWk1LendIZFBGYWh2WFI4eGtQRW5SalJhZHdxZzhBdHpUSDhFSGVTWWRiZEQxSHRhTWVLazBkNDN4a2pFYk8xd3o3MjBnTFE?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "ab8b3e439a42",
+      "title": "Memperluas peluang pencegahan influenza untuk warga emas. - Vietnam.vn",
+      "published": "2026-12-05T13:53:44+00:00",
+      "summary": "Memperluas peluang pencegahan influenza untuk warga emas.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OazY2R0tpREdhRmJMT28wUE93R0ZReGNFdFBZM2FtMXR2U2xWLUx6SlpheUdLTjhCcUstY1N4cmpIVmdDQU0xWDluRkpsOWh6V2xwdnM1YTVFRDcyaG1ZZGtnN0g3SkhaQjVZY3dXYlNJcEpzMW9qMWczc0I2TzQ?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "6c41d27776c4",
+      "title": "Bilangan kes selesema dan COVID-19 semakin meningkat di Amerika Syarikat. - Vietnam.vn",
+      "published": "2026-12-03T07:44:00+00:00",
+      "summary": "Bilangan kes selesema dan COVID-19 semakin meningkat di Amerika Syarikat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OQjNuUl9jbWpLR3pHd3FOWjZMdjVXaWdURmxNZkJvTm11WDRnYnJPVkFxdm9JZ2ZkSG1WZV9YdGpOamRhdnpNSnk4UXRNYkE0SUtVXzlPSUNnaEhXRERTXzNOcTU3a0pZVWtXRjduVWlSUmpSQWc?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "861e35c7d560",
+      "title": "5 perkara yang perlu dielakkan selepas bangun tidur untuk mencegah masalah kardiovaskular. - Vietnam.vn",
+      "published": "2026-12-08T00:37:05+00:00",
+      "summary": "5 perkara yang perlu dielakkan selepas bangun tidur untuk mencegah masalah kardiovaskular.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVTNxSUZYUThDd2Iyay14VFpSLWtvdWZwM2tUMV9PM0Q1cWZjbzg3REozQlZ3ekN0REQxTTNXZVo4bDEtOExsOEM0clZFdm1DNkh3ZG1xdVVzTDg4LVpIcHhZSlJQei1WX29ybmVxWUlTbktteUJSM0JaS2wtaFg1QUVsbGo?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "3f899f371fb1",
+      "title": "Wanita itu mengalami serangan jantung selepas episod hipertensi. - Vietnam.vn",
+      "published": "2026-12-07T06:04:30+00:00",
+      "summary": "Wanita itu mengalami serangan jantung selepas episod hipertensi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObHBOOG91SzJfeFQ0NFdhYkRoRFNCN240NjdGcVZZUFdSNnhKNnhGaU9lZkpldmtDdHlDVUsxR3Q3WVpldlNmeEJJVWRXTXdDR3VzaUlCTHpxUWduRlBNc1B1cC0yRURQZEtxQVFYMFdZdkdfbmRTcFh3R3pvRW5fdXNn?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "7d20df2a8318",
+      "title": "Anak dedah Ali XPDC beransur sihat, syukur terima wang zakat tampung kos rawatan jantung - Suria FM",
+      "published": "2026-12-06T11:41:14+00:00",
+      "summary": "Anak dedah Ali XPDC beransur sihat, syukur terima wang zakat tampung kos rawatan jantung&nbsp;&nbsp;Suria FM",
+      "sources": [
+        {
+          "name": "Suria FM",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0E4Z3M4YnRmS0ZkUC01QmFiaEVZRWRPTlQ3aUp4dW5ENE43RzVsbVZ5bWJPdDRqZHRUNy1KUml1d1VzNDRqcUczb3V5d0NUYjdFZEczT0RXalZrMmpzSTMwMnd0UFRLNnRrdURhT3ZvcHdlRFdQVXFUWHVlclF2b3Zid2hZRGtLeFk0aUU3Wi04UVlEZ2pfeHNTZmJrQ05kR2lJOC1QS2Y1R3JyY1F1QS1GZ0o1M2Y3SHVvandB?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "17862bda0035",
+      "title": "Lelaki mengalami serangan jantung secara tiba-tiba semasa berjoging pada waktu pagi: 5 kesilapan senaman biasa yang dilakukan orang ramai. - Vietnam.vn",
+      "published": "2026-12-06T06:01:18+00:00",
+      "summary": "Lelaki mengalami serangan jantung secara tiba-tiba semasa berjoging pada waktu pagi: 5 kesilapan senaman biasa yang dilakukan orang ramai.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWxWb244RHRNbm54eHg2Znl6cXp3TDh1azR6VFRqaVg5VnFSRnd6U0ltNmZMdk9XbUZrQjVqaEdXb29FNUhLTHJ0djJrUVpGRUluYTYwTjF2RTFqMnZvZ3Iya0VUOUlyZl9rMUdUVUlFU2VjSUQwcHd6ek92U2N0LXRXVTE0dUFfY0E5X3pTMWw0VUpkV3VGU0c0OGVyU0FKeVFCc1ltZldhU3kyLVhyY2tWcEVWQVU4YkhtTjdCeFFYUzlId3c?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "337a72c8f3b7",
+      "title": "Satu panggilan yang tidak pernah terputus semasa menaiki ambulans telah menyelamatkan jantung seorang bayi. - Vietnam.vn",
+      "published": "2026-12-06T06:01:18+00:00",
+      "summary": "Satu panggilan yang tidak pernah terputus semasa menaiki ambulans telah menyelamatkan jantung seorang bayi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONG0tM205djJkdFpCWUpFNjhKQ3pHSmN4UzdOT0dsbXg5YzktNHE1dmxaZTFWdVhhcFR4VFNIa0lXWmRHNFhGbmR5bDZZV2EwNElfTllzeGx2cjY1QkxrUVNOZGxRUFA1UkFHdWdtOEdNNk5mV2p5M0wybkpsRVlveXBhX0JuMV8tWjh0RDdwSXRELWlobGVqS3BYSjVCc0stQzI4?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "acb9968b2609",
+      "title": "Budak lelaki hampir berusia 4 tahun diselamatkan daripada gangguan irama jantung yang kritikal. - Vietnam.vn",
+      "published": "2026-12-05T13:53:44+00:00",
+      "summary": "Budak lelaki hampir berusia 4 tahun diselamatkan daripada gangguan irama jantung yang kritikal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbDZHR1Z3a2pqaGZlbU9Oc3ZZQ2FMR3NESkJfd2p1dFhUdmJKVTBoYnlERnlZRTdISVNuMEhmY2JlRlZWU1FubU9uZVBqN21sa1VYdTJ5cWtmX0lOZVlEUHhNUmJlZFRWZGZwS004VjBfNUd5ZjlFWDhiZzZEdE5lcTlZdjdkRVNwSno0Sw?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "f728c83c2570",
+      "title": "Setelah dijangkiti demam denggi, jantung wanita itu hampir kehilangan keupayaannya untuk mengepam darah. - Vietnam.vn",
+      "published": "2026-12-05T13:43:17+00:00",
+      "summary": "Setelah dijangkiti demam denggi, jantung wanita itu hampir kehilangan keupayaannya untuk mengepam darah.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT3Z4WjE5NDhEYWo4a1RtNV9kcGR3OFJTeDBBdWxjOHV4LTZfcFkzeWQzUy1aYnRqRVhDUlBLMTFmTHNPWmNPVlJxVzg0dlJ3OWFudktxMXZ3eEdKSUZsS2JYUUJRN3JBRWNEMUJNOWpsNEUzck9pX0pDN3VBNE8zdlNJTlpJcVFxbzVnMWJNNy1nOFBm?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "e718d459e576",
+      "title": "Ali XPDC dibenarkan keluar IJN, bakal jalani pembedahan pintasan jantung - mStar",
+      "published": "2026-12-05T07:45:00+00:00",
+      "summary": "Ali XPDC dibenarkan keluar IJN, bakal jalani pembedahan pintasan jantung&nbsp;&nbsp;mStar",
+      "sources": [
+        {
+          "name": "mStar",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObUc0Z280and6eXdpZUgwbklNMlZJcVpfNEp1aG9JS1FseHlPSnA3UXhZWjBoWXZCUEdpRXktdEhGeHdNSFFWR2VWRHdUM2M1NzVRam4zUG92R2FpTmNxNXEwMHhTOVg4X2p5dW93ZU11V0RMZXhJa09TSThwenlXcW1ucW1YSi05TmNhbW9uR2pnZFpIaG5zN2wzNkp6Sy1TNDFiR3Y0TWkxRl9JOXlLenFKbl9mbENienMwZm1PQXFUX0E?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "a2aa731062c1",
+      "title": "Pemandu Terkena Serangan Jantung Punca MPV Terjunam Ke Dalam Lubang Benam Di Jalan Belfield - VOCKET",
+      "published": "2026-12-05T06:35:21+00:00",
+      "summary": "Pemandu Terkena Serangan Jantung Punca MPV Terjunam Ke Dalam Lubang Benam Di Jalan Belfield&nbsp;&nbsp;VOCKET",
+      "sources": [
+        {
+          "name": "VOCKET",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SXhXODNNUnFnZEJVbmRlNG53QkVseVVsNmVLaTFYZWNqZEp2eDJoTUUtNTE0Vk4zVHA2WTEtUk5uZ0tzOER3Q0U1bXFwdFp0SEVHcUJ3Rm0wVXMwTFZxd1praW5LQ0xaYWpGSFZ2ZjhMcTJLVklN?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "08df67338850",
+      "title": "Kemas kini berita perubatan 7 Disember: Kanser kulit dikesan daripada lebam kecil di sekitar kuku. - Vietnam.vn",
+      "published": "2026-12-07T06:04:31+00:00",
+      "summary": "Kemas kini berita perubatan 7 Disember: Kanser kulit dikesan daripada lebam kecil di sekitar kuku.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3NkdnNTellnSVNjOE5IMGN4SVRYdWN2QjI3X21RalRjSXhBNVNwVzdRTnJpbmkzdUlKR1hlc0pSWHQ5cFNScHJUb3JJZE9SUWNHMmRaQjhlY1phOXpMZVZOcUh5VGRRUnJYR3pIbnRTU1VuTHNsMGF6TjVwQU1RR2M2bU1lNUxtcnZScF9SWHZYY003d2p1amVaZzFWSXRU?oc=5"
+        }
+      ],
+      "query": "sinusitis kronik"
+    },
+    {
+      "id": "a3c6edb4f195",
+      "title": "Pencemaran udara meningkatkan tekanan ke atas sistem penjagaan kesihatan. - Vietnam.vn",
+      "published": "2026-12-05T18:18:24+00:00",
+      "summary": "Pencemaran udara meningkatkan tekanan ke atas sistem penjagaan kesihatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRGZ0VzVNRGJQRmIzM1hLRkxIRktpVlRVRGZWVGRNc0NyLWxMWWcyTTdXMUEzd1pPT0kteXVCVXZoajhyMDZfalRuNVNjYktGc0FvaWlZZTBaTXJ2Y2MyNXJYcTZFcU91dHlkNXJLS3Z1Y19waFRfR01DVjFQMWMwRlVpOA?oc=5"
+        }
+      ],
+      "query": "sinusitis kronik"
     }
   ]
 }
