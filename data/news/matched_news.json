@@ -1,8 +1,105 @@
 {
-  "last_updated": "2026-12-08T03:48:12.550231+00:00",
-  "total_count": 103,
-  "matched_count": 74,
+  "last_updated": "2026-12-08T13:42:32.845208+00:00",
+  "total_count": 95,
+  "matched_count": 75,
   "news": [
+    {
+      "id": "29b65c5aad12",
+      "title": "Dzulkefly: Health Service Commission Can’t Set Emoluments Or Create Positions",
+      "published": "2026-12-08T08:31:02+00:00",
+      "summary": "Despite Minister in PM's Department Mustapha Sakmud expressing openness in discussing autonomy for a Health Service Commission (SPK) to set emoluments and create positions, Health Minister Dr Dzul says the proposed SPK won't have such powers. The post Dzulkefly: Health Service Commission Can’t Set Emoluments Or Create Positions appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/dzulkefly-health-service-commission-cant-set-emoluments-or-create-positions/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0d18ae4e1dcd",
+      "title": "KLIA drug seizure value nearly quadruples to RM42m following tighter security measures",
+      "published": "2026-12-08T07:54:00+00:00",
+      "summary": "KUALA LUMPUR, Dec 8 — The value of drug seizures at Kuala Lumpur International Airport (KLIA) increased nearly fourfold...",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/08/klia-drug-seizure-value-nearly-quadruples-to-rm42m-following-tighter-security-measures/246457"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "351ab45f37b8",
+      "title": "7 tahun tanggung derita, adik Muhammad Khairul perlu jalani pembedahan segera | Sinar Harian - Sinar Harian",
+      "published": "2026-12-08T07:10:00+00:00",
+      "summary": "7 tahun tanggung derita, adik Muhammad Khairul perlu jalani pembedahan segera | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtenlFWndNemNEaHpJVjJxRmpKcFpIUTZocFczUmM0Y0xQNjVIRldRU1ZJWFhXb1BOVXB4Vm1yaEVRcktQTnlSQXVnLVJ4ak1OVEZlTEQ5RVQ1LTBu0gFcQVVfeXFMUG16eUVad016Y0RoeklWMnFGakpwWkhRNmhwVzNSYzRjTFA2NUhGV1FTVklYWFdvUE5VcHhWbXJoRVFyS1BOeVJBdWctUnhqTU5URmVMRDlFVDUtMG4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dacc3a3c1b0e",
+      "title": "Produce Timeline To End Contract Doctor System",
+      "published": "2026-12-08T05:40:07+00:00",
+      "summary": "Permanent appointments are crucial in providing doctors with job security, career certainty, and stability, all of which are essential to retaining talent in our public health care system and stemming the brain drain. The post Produce Timeline To End Contract Doctor System — MMA appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/produce-timeline-to-end-contract-doctor-system-mma/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "41d961001822",
+      "title": "Mencegah penyebaran penyakit meningokokal dalam komuniti secara proaktif.",
+      "published": "2026-12-08T04:33:40+00:00",
+      "summary": "Mencegah penyebaran penyakit meningokokal dalam komuniti secara proaktif.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXBLZHN3UFcxMGN1eUEycGk2T0dUZXFFRzd4S3dmNm5hM2pqTGZaZDl0VTFJTUh3ZEtWaVZmMDh4N0Uwc3FFbVM0VjFDVDNoXzZ1ZHZ6UjEtWVNiU2doY1o5NFN0V2NraE1PSmM2YVpRTEg5NzU2VUJiSnNDdmlHbG5USXQyQjYtdnM0T3JsWU1La3VD?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "04238fc24183",
+      "title": "Ramai kanak-kanak kurang upaya dan penyakit jantung di wilayah Nghe An menerima pemeriksaan dan rawatan perubatan percuma.",
+      "published": "2026-12-08T04:33:39+00:00",
+      "summary": "Ramai kanak-kanak kurang upaya dan penyakit jantung di wilayah Nghe An menerima pemeriksaan dan rawatan perubatan percuma.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDNjUXF5S01Bd1ZHaGZTdFU0SHRVMGZ3S0QzSHktbm9aM2x6U1g5M3pocUtOUEhxWWZ3V2FFQTFCNEZOYU56VHJjOG5VUFFuTUQ0LVlpV3dMUGlORV8xNVhCdUcyRjh5OXhDc0EwTDU5RE1YWi1RdFNVd2x6dmxHc3hDcVNnc2JfajZ6d2lQVi1rSFJqcHRPQ0xqRG9rY3pUQTVYU0JZbC1EN1E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "penyakit jantung"
+        }
+      ]
+    },
+    {
+      "id": "3609270f1fdc",
+      "title": "Kanak-kanak tujuh tahun perlukan RM100,000 jalani pembedahan jantung",
+      "published": "2026-12-08T03:57:31+00:00",
+      "summary": "Kanak-kanak tujuh tahun perlukan RM100,000 jalani pembedahan jantung&nbsp;&nbsp;MalaysiaGazette",
+      "sources": [
+        {
+          "name": "MalaysiaGazette",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOREZ3dXYwcmpBVlZIRkZ1NzFSeUFwY1ZZMFlDRVU3NENKaWdxZDc0eG5kLTlFMXVSV19jX003dDQ3c1hFSUxteEJhS2ZzYWNDZl9MSlJ0LU9UUTllWXZfeXoxSThicFVqaWc5LU1seWZZRkRWZm1uMXRJTHpBRXlzS1lUbXhOeVg2UW1OMGlfdTI0LVVDRHM2c196RjJMYnpkZC1acXZyQTYzSmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "ef40fa004740",
       "title": "Raise UD14 Specialist Allowance To RM3,800 Monthly",
@@ -12,19 +109,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/raise-ud14-specialist-allowance-to-rm3800-monthly-specialist/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f4c222f9c95d",
-      "title": "‘Especially for you’: Drug haul worth almost RM1m found in car in Taiping, two held",
-      "published": "2026-12-08T00:44:00+00:00",
-      "summary": "IPOH, Dec 8 —  Police seized various drugs worth an estimated RM913,953 and arrested a local man and woman, both ag...",
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/08/especially-for-you-drug-haul-worth-almost-rm1m-found-in-car-in-taiping-two-held/246387"
         }
       ],
       "matched_keywords": []
@@ -43,82 +127,27 @@
       "matched_keywords": []
     },
     {
-      "id": "40449a8c60c7",
-      "title": "Varian selesema ancam pertarungan mega Fury-Joshua - Harian Metro",
-      "published": "2026-12-08T00:09:04+00:00",
-      "summary": "Varian selesema ancam pertarungan mega Fury-Joshua&nbsp;&nbsp;Harian Metro",
+      "id": "f947e53ad9bc",
+      "title": "Sibu bakal miliki pusat jantung satelit - Saluran 122",
+      "published": "2026-12-08T00:34:00+00:00",
+      "summary": "Sibu bakal miliki pusat jantung satelit&nbsp;&nbsp;Saluran 122",
       "sources": [
         {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFFsbjh2TkU2UW92bmRYaDNJbGVVWUtqQ3QyRVQ4Y0V0bnlJbTZGSjI2cjE4MUdPQlloMkVYZjlqa2dvallQaG96WWt3TG1XNGhyeG14dlF3bU9wdmdCbGFyTUJGZVd1MmtCNk4xd1psNGxRdTZuSnM2TXdNbXZwWkhCczNoQ0drZ0hRY2U1MDJETEdaTWQzUzlIU21tNExUNEdraHJn0gGrAUFVX3lxTE0zZHo1NHhrbHZOTTBNYUI2ZVRqM1RlUE9mQVNROVJNYWlpT2F4UUVZSS1yM3A1Nm4waUlBMWs4d3A4N0RNWmY0QnB1WkxhOVM1dDRSYlZaLWpqM0JJZXpmOXJ3RVdaOFZ4TWk5MGNmNVFuUVNiaTRoWEhsVG9rbGtaNlBUNUJTLVpQWmRrQVJCdE5WOUNmZXhFTFp0MGMtV3lmN1BXY280NmVqZw?oc=5"
-        },
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LYmRIa3VSSlFkazZleVdhVksyN0h5dldEQnZHOTN2ckkxakVjQlFVTVVzdmpraFhhNUhrb2VIMUJpUjBkRmJ6d1VLWWdSRWZlREMzN2I0QWZqN25IaVE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema"
-        }
-      ]
-    },
-    {
-      "id": "ab1e2d2f5f9b",
-      "title": "‘Jungle doctor’ of Padawan: Bidayuh elder turns forest treks into lessons on traditional medicine",
-      "published": "2026-12-07T23:00:00+00:00",
-      "summary": "KOTA PADAWAN, Dec 8 — To the untrained eye, the dense undergrowth lining the trails of Kampung Sadir is merely a wall of...",
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/08/jungle-doctor-of-padawan-bidayuh-elder-turns-forest-treks-into-lessons-on-traditional-medicine/246296"
+          "name": "Saluran 122",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamRmYWd3MlBCN2VDMGw4ZVFnVE9IdmNvcXNXWVY2NVdNSFJlWU5ybDlsRGFHTlJmTjVvQVZ3RVFFM01kczVQUHVtTmUxazF6ZFpWMFoyaDlISEZ6U2pLTjhaaWl6U1lWNHFqMEFUMFlyNUR0RWlpZXRqVUtQVEhfUmFR?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e4b832c927b4",
-      "title": "Berhati-hati dengan risiko komplikasi pneumonia apabila anda menghidap selesema bermusim.",
-      "published": "2026-12-07T14:12:33+00:00",
-      "summary": "Berhati-hati dengan risiko komplikasi pneumonia apabila anda menghidap selesema bermusim.&nbsp;&nbsp;Vietnam.vn",
+      "id": "18c6ecee9bce",
+      "title": "WhatsApp tidak dibalas, rupanya suami meninggal dunia dalam rumah - Harian Metro",
+      "published": "2026-12-07T13:58:23+00:00",
+      "summary": "WhatsApp tidak dibalas, rupanya suami meninggal dunia dalam rumah&nbsp;&nbsp;Harian Metro",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5VE1HTDZfcGZMVC16b1BEQ3dSWEZmYTlwVUJZaElsamF5MHFiSlB3WUlkVzZBSnNTWGFEYmlUOVRDRDBSbllBYURvSG1ka2p3cnR4azctdHVOdFY1eWFhbFNWZHlNREdOVm5xTGxfdTBsWi1WQmhveGowQjI?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema"
-        }
-      ]
-    },
-    {
-      "id": "6d913b0a59ef",
-      "title": "1,000 Pakej Bantuan Prihatin PETRONAS untuk mangsa bencana Kelantan - Berita Harian",
-      "published": "2026-12-07T14:01:06+00:00",
-      "summary": "1,000 Pakej Bantuan Prihatin PETRONAS untuk mangsa bencana Kelantan&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMXhycG5ZQW04NVQ3LTFHdGlkSmpBSUZEYUlqX3h5ZUIzS0xBOWJNS29qNWhrVHIyalVPUXdORjh4TTJiSEhDV1RrMTNnNXpxR0lOT0dTVFNpTU9Ub1JlLUlVVFhDeTUxcDJtV1pFMzQzZjRXS3lCdlN1LW1HODNoQXdoVWRaUkQwQ0tJeFlWazAzR0JNN0hpNk9iN1VpR0dtMXBWYnpXV2t6SUVaTEdpTEpSOUFKZW1KRE53UjZoaGM1cF8wSGk1TtIByAFBVV95cUxQMXhycG5ZQW04NVQ3LTFHdGlkSmpBSUZEYUlqX3h5ZUIzS0xBOWJNS29qNWhrVHIyalVPUXdORjh4TTJiSEhDV1RrMTNnNXpxR0lOT0dTVFNpTU9Ub1JlLUlVVFhDeTUxcDJtV1pFMzQzZjRXS3lCdlN1LW1HODNoQXdoVWRaUkQwQ0tJeFlWazAzR0JNN0hpNk9iN1VpR0dtMXBWYnpXV2t6SUVaTEdpTEpSOUFKZW1KRE53UjZoaGM1cF8wSGk1Tg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2eb67aa1c90b",
-      "title": "Varian baharu penyebaran COVID-19 di AS.",
-      "published": "2026-12-07T12:11:36+00:00",
-      "summary": "Varian baharu penyebaran COVID-19 di AS.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MVGdEcUZqMjI5azBMRVpmMDhzcVNVT1lKNFk3cXJ6VDFfMDVpUnhzYTlGVndoMGV2alRVRGxiQXN3Y0RzUHRsYVpwZ3NBOGNTenRuWWdfTFM3aFZybnR6WmhMdmZfMV8tTTBJMTNEbzMzaWoxM0E?oc=5"
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVFTMy0zeGVpdGpkYncydVN0Nk1palh1OVpMQlBqeXcwd2loVlM4VlJadWtsdWQyT3hGRlhGb2U2QXF1dVpDVjIwUmNoNm5IcHZiNlhEOEh5R1NIT1poVXhlV2IyMWRDc2l4blV1azdDOUZlQVA2N2M5eEpHVWc5Mk85MnpWTGh5UnVWU1ZnM3lBOHM4YU85TTBSMEhyYW1TeTRXcHZWbDNmQnBhbG1XX0hFTHZoT1RwUWZn0gG7AUFVX3lxTE9hUVMzLTN4ZWl0amRidzJ1U3Q2TWlqWHU5WkxCUGp5dzB3aWhWUzhWUlp1a2x1ZDJPeEZGWEZvZTZBcXV1WkNWMjBSY2g2bkhwdmI2WEQ4SHlHU0hPWmhVeGVXYjIxZENzaXhuVXVrN0M5RmVBUDY3Yzl4SkdVZzkyTzkyelZMaHlSdVZTVmczeUE4czhhTzlNMFIwSHJhbVN5NFdwdlZsM2ZCcGFsbVdfSEVMdmhPVHBRZmc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -182,25 +211,6 @@
       ]
     },
     {
-      "id": "3f899f371fb1",
-      "title": "Wanita itu mengalami serangan jantung selepas episod hipertensi.",
-      "published": "2026-12-07T06:04:30+00:00",
-      "summary": "Wanita itu mengalami serangan jantung selepas episod hipertensi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObHBOOG91SzJfeFQ0NFdhYkRoRFNCN240NjdGcVZZUFdSNnhKNnhGaU9lZkpldmtDdHlDVUsxR3Q3WVpldlNmeEJJVWRXTXdDR3VzaUlCTHpxUWduRlBNc1B1cC0yRURQZEtxQVFYMFdZdkdfbmRTcFh3R3pvRW5fdXNn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensi"
-        }
-      ]
-    },
-    {
       "id": "0660cfbc5a36",
       "title": "Malaysia’s HIV Progress Must Not Be Taken For Granted",
       "published": "2026-12-07T06:00:00+00:00",
@@ -209,19 +219,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/malaysias-hiv-progress-must-not-be-taken-for-granted/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a589501fb6ae",
-      "title": "Dua guru menangis teresak-esak di mahkamah, permohonan jaminan kes bocor kertas SPM ditolak - Harian Metro",
-      "published": "2026-12-07T05:41:05+00:00",
-      "summary": "Dua guru menangis teresak-esak di mahkamah, permohonan jaminan kes bocor kertas SPM ditolak&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZmlNTVNEMXhWTVpqd1M1SzF3SU9DNllqZUlTMktFZnhGbmdZZElOdlM2Z0FyZ1MtaktEai1KUEFValltV3FFZGJxeWZmaDNMZ19lSHVHcDFCOW81UGNoMFpsUXcwQzRncUNKbnBHRXVZZWtfVmNWODZRMDZwNkJvcWZaM2paWDVvbFJnM24xUC1sRjJjT2pfWGxyNE9ZaU5iYUIteUJma3RCNUhDNnZtbXhxaXg1VzFteW1MNFNNd0docFp2OV9FajA4TFZBbDFCaURfMHVaNNIBygFBVV95cUxPNENVYXJHNjNlZHNxWE82NnlIdlozVVgxWUxpeUR3dHpmSGJWcm5Gbm1Bdnkxc0I0QmJ2dm9seXFlMUhDaEdUUkNyS3draXY3a3k2dy0yMjZSYlVfTlVndFdKcVVxVGpXR1F0M1FMbjlKemxPTG5FbkFxY2lmaEEwT2RhN1VLWkhJTGpDOUlZZ0ZoRWFIMXNyT2VuaEExcXdZd21KWG1yclR3M1hYZU5ER2ZEYndaeG1WeDlRSDhGUDNMTTBudVFhWFJ3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -251,6 +248,25 @@
       ]
     },
     {
+      "id": "103a826362de",
+      "title": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.",
+      "published": "2026-12-07T03:04:56+00:00",
+      "summary": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "penyakit jantung"
+        }
+      ]
+    },
+    {
       "id": "a94b26e3923b",
       "title": "The Buffet Is Closing: Why BNM Governor Is Right About Medical Inflation",
       "published": "2026-12-07T02:00:00+00:00",
@@ -264,53 +280,27 @@
       "matched_keywords": []
     },
     {
-      "id": "7d20df2a8318",
-      "title": "Anak dedah Ali XPDC beransur sihat, syukur terima wang zakat tampung kos rawatan jantung - Suria FM",
-      "published": "2026-12-06T11:41:14+00:00",
-      "summary": "Anak dedah Ali XPDC beransur sihat, syukur terima wang zakat tampung kos rawatan jantung&nbsp;&nbsp;Suria FM",
+      "id": "4623b2b553cd",
+      "title": "Tidur berlebihan berkait rapat dengan masalah kesihatan",
+      "published": "2026-12-06T21:30:00+00:00",
+      "summary": "Tidur berlebihan berkait rapat dengan masalah kesihatan&nbsp;&nbsp;www.beritaharian.sg",
       "sources": [
         {
-          "name": "Suria FM",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0E4Z3M4YnRmS0ZkUC01QmFiaEVZRWRPTlQ3aUp4dW5ENE43RzVsbVZ5bWJPdDRqZHRUNy1KUml1d1VzNDRqcUczb3V5d0NUYjdFZEczT0RXalZrMmpzSTMwMnd0UFRLNnRrdURhT3ZvcHdlRFdQVXFUWHVlclF2b3Zid2hZRGtLeFk0aUU3Wi04UVlEZ2pfeHNTZmJrQ05kR2lJOC1QS2Y1R3JyY1F1QS1GZ0o1M2Y3SHVvandB?oc=5"
+          "name": "www.beritaharian.sg",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdDR1OGMwbzFNUDJMQmVRTzhpdmRqSk9oeThxZjhnQi1Nc2hWejd3V0ZhTC11SkwwZmJVMXdyb3IwNFV3M0FIamlrTG1sMlZCNm9qYXVidk9ORHd4SVFJY2Q2LXM2ZE5fakRoTEd2SjRCaFFCbjN2cHlGVVg3Vk5pVDV6R2Fta2xwaEszeC1BLUlnVnZJVGU5RVBTRnM?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "17862bda0035",
-      "title": "Lelaki mengalami serangan jantung secara tiba-tiba semasa berjoging pada waktu pagi: 5 kesilapan senaman biasa yang dilakukan orang ramai.",
-      "published": "2026-12-06T06:01:18+00:00",
-      "summary": "Lelaki mengalami serangan jantung secara tiba-tiba semasa berjoging pada waktu pagi: 5 kesilapan senaman biasa yang dilakukan orang ramai.&nbsp;&nbsp;Vietnam.vn",
+      "id": "09ad094aa87f",
+      "title": "Kerajaan peruntuk RM8 juta perkasa usaha pencegahan HIV - Harian Metro",
+      "published": "2026-12-06T14:34:58+00:00",
+      "summary": "Kerajaan peruntuk RM8 juta perkasa usaha pencegahan HIV&nbsp;&nbsp;Harian Metro",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWxWb244RHRNbm54eHg2Znl6cXp3TDh1azR6VFRqaVg5VnFSRnd6U0ltNmZMdk9XbUZrQjVqaEdXb29FNUhLTHJ0djJrUVpGRUluYTYwTjF2RTFqMnZvZ3Iya0VUOUlyZl9rMUdUVUlFU2VjSUQwcHd6ek92U2N0LXRXVTE0dUFfY0E5X3pTMWw0VUpkV3VGU0c0OGVyU0FKeVFCc1ltZldhU3kyLVhyY2tWcEVWQVU4YkhtTjdCeFFYUzlId3c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "337a72c8f3b7",
-      "title": "Satu panggilan yang tidak pernah terputus semasa menaiki ambulans telah menyelamatkan jantung seorang bayi.",
-      "published": "2026-12-06T06:01:18+00:00",
-      "summary": "Satu panggilan yang tidak pernah terputus semasa menaiki ambulans telah menyelamatkan jantung seorang bayi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONG0tM205djJkdFpCWUpFNjhKQ3pHSmN4UzdOT0dsbXg5YzktNHE1dmxaZTFWdVhhcFR4VFNIa0lXWmRHNFhGbmR5bDZZV2EwNElfTllzeGx2cjY1QkxrUVNOZGxRUFA1UkFHdWdtOEdNNk5mV2p5M0wybkpsRVlveXBhX0JuMV8tWjh0RDdwSXRELWlobGVqS3BYSjVCc0stQzI4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "584f14e56916",
-      "title": "Kecederaan FC Krylia Sovetov Samara: siapa yang cedera dan jangkaan tarikh kembali | All Football",
-      "published": "2026-12-06T06:00:58+00:00",
-      "summary": "Kecederaan FC Krylia Sovetov Samara: siapa yang cedera dan jangkaan tarikh kembali | All Football&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mVUJxWVRYQUNYdmRvWmJteEExUGg2cDMtZmlWb3BkY1BodXU5c3RPZklCLS12LUNNbWhrYU9hT3dnaVdDNWVWMEhWTDBuUnJGejVWS0dUaw?oc=5"
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdzFVanloa0RfRFdjN2EwWVR3dUhYWmpka3NCY2VKOGI3bUFpMGRqeGQtalpfWmhEbkc1VXdRR1lSTEFYLUpZVU9ZeGVOQXpUeVRxWkhXZjFXbE11WWR3OWN2OXFXSjVKdTl0Q2R0Mks0WEltOUJNalFZbTNGUDlIUGpZZGt5aXRfZmhzVDBrcWdPRXFWZW4yVElXVUpJcEw4M2c2cHR30gGrAUFVX3lxTFBxV2VWMGNsVjI5cEZLRTV0eG5LSm50MnZjaTlKRnlBbnRDMDFzWWFrbndCaGxsaHRZTDFySi1jRERMZG9CRHc5RkxZSHdyLTZhdS1VX2I3a18wbjlMTWV0WkE4WUxoeXM1aVpEaVpNamZyZjlrV3ZELVhnTmdObTBNTnJDcVZwcHFfZFU0b3pLb0lfODBCU05peVR6cVVkZFVYdVlZWnBIaHJVcw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -335,6 +325,125 @@
       ]
     },
     {
+      "id": "41d7c3d85255",
+      "title": "Adakah satu vaksin melindungi daripada semua strain meningokokus?",
+      "published": "2026-12-05T13:53:44+00:00",
+      "summary": "Adakah satu vaksin melindungi daripada semua strain meningokokus?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVZoYUJwSEY2OXJBbk84QjBWdzZwd3BPYjBFTEJsTm1nRFdRNFdFbDdEZGNkNGRvMGVZNDk3T2xMY18zSVc5S3NLQ3VBOEZTTGhScDFXbDdSUWU2RnlfME0yMkhsTHdWY0t2b2lCWEMtbWw1QktfZEdHc0JmcHh5cEVZRUY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a8d0b3ba7d27",
+      "title": "Selepas terlepas tangkapan pickleball, lelaki itu mendapati dia hampir buta semasa pemeriksaan perubatan.",
+      "published": "2026-12-05T04:05:09+00:00",
+      "summary": "Selepas terlepas tangkapan pickleball, lelaki itu mendapati dia hampir buta semasa pemeriksaan perubatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYXkzakxORm1pTVVxcjNicjI2dklnTVNmb1NPN1RUMkxZcEtTWXFiWDhrbzZ6UGxJVUZEbWphU05CZGV1MjZxY2tuV3NYOHZqQTVGeVJ1Ty1XQzljZUZOX2hpUVVaUkRUYnNuSl9jcHRBZWJia0ljcUVyckF0OFNsMUI5RVJSYThsV1RpakY4SjVqV0RCQTBEbmoyWnhNRnNaNWxKSUpSMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e0951e1bbe1d",
+      "title": "Breaking News: People With Health Insurance Are Using It — Dr Vekneswaraj Arumugam",
+      "published": "2026-12-04T09:20:05+00:00",
+      "summary": "One wonders what constitutes responsible health care usage. Health care isn't a supermarket. Patients don't ordinarily walk into a hospital and order MRI, CT scan, 3 days of admission, and an assortment of blood investigations for their personal enjoyment. The post Breaking News: People With Health Insurance Are Using It — Dr Vekneswaraj Arumugam appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/breaking-news-people-with-health-insurance-are-using-it-dr-vekneswaraj-arumugam/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0b8bee034c75",
+      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
+      "published": "2026-12-03T12:30:34+00:00",
+      "summary": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "penyakit vaskular"
+        }
+      ]
+    },
+    {
+      "id": "40449a8c60c7",
+      "title": "Varian selesema ancam pertarungan mega Fury-Joshua - Harian Metro",
+      "published": "2026-12-08T00:09:04+00:00",
+      "summary": "Varian selesema ancam pertarungan mega Fury-Joshua&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFFsbjh2TkU2UW92bmRYaDNJbGVVWUtqQ3QyRVQ4Y0V0bnlJbTZGSjI2cjE4MUdPQlloMkVYZjlqa2dvallQaG96WWt3TG1XNGhyeG14dlF3bU9wdmdCbGFyTUJGZVd1MmtCNk4xd1psNGxRdTZuSnM2TXdNbXZwWkhCczNoQ0drZ0hRY2U1MDJETEdaTWQzUzlIU21tNExUNEdraHJn0gGrAUFVX3lxTE0zZHo1NHhrbHZOTTBNYUI2ZVRqM1RlUE9mQVNROVJNYWlpT2F4UUVZSS1yM3A1Nm4waUlBMWs4d3A4N0RNWmY0QnB1WkxhOVM1dDRSYlZaLWpqM0JJZXpmOXJ3RVdaOFZ4TWk5MGNmNVFuUVNiaTRoWEhsVG9rbGtaNlBUNUJTLVpQWmRrQVJCdE5WOUNmZXhFTFp0MGMtV3lmN1BXY280NmVqZw?oc=5"
+        },
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LYmRIa3VSSlFkazZleVdhVksyN0h5dldEQnZHOTN2ckkxakVjQlFVTVVzdmpraFhhNUhrb2VIMUJpUjBkRmJ6d1VLWWdSRWZlREMzN2I0QWZqN25IaVE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
+        }
+      ]
+    },
+    {
+      "id": "e4b832c927b4",
+      "title": "Berhati-hati dengan risiko komplikasi pneumonia apabila anda menghidap selesema bermusim.",
+      "published": "2026-12-07T14:12:33+00:00",
+      "summary": "Berhati-hati dengan risiko komplikasi pneumonia apabila anda menghidap selesema bermusim.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5VE1HTDZfcGZMVC16b1BEQ3dSWEZmYTlwVUJZaElsamF5MHFiSlB3WUlkVzZBSnNTWGFEYmlUOVRDRDBSbllBYURvSG1ka2p3cnR4azctdHVOdFY1eWFhbFNWZHlNREdOVm5xTGxfdTBsWi1WQmhveGowQjI?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
+        }
+      ]
+    },
+    {
+      "id": "3f899f371fb1",
+      "title": "Wanita itu mengalami serangan jantung selepas episod hipertensi.",
+      "published": "2026-12-07T06:04:30+00:00",
+      "summary": "Wanita itu mengalami serangan jantung selepas episod hipertensi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObHBOOG91SzJfeFQ0NFdhYkRoRFNCN240NjdGcVZZUFdSNnhKNnhGaU9lZkpldmtDdHlDVUsxR3Q3WVpldlNmeEJJVWRXTXdDR3VzaUlCTHpxUWduRlBNc1B1cC0yRURQZEtxQVFYMFdZdkdfbmRTcFh3R3pvRW5fdXNn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensi"
+        }
+      ]
+    },
+    {
       "id": "0375a4d1f1eb",
       "title": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp",
       "published": "2026-12-05T22:57:00+00:00",
@@ -354,19 +463,6 @@
       ]
     },
     {
-      "id": "a3c6edb4f195",
-      "title": "Pencemaran udara meningkatkan tekanan ke atas sistem penjagaan kesihatan.",
-      "published": "2026-12-05T18:18:24+00:00",
-      "summary": "Pencemaran udara meningkatkan tekanan ke atas sistem penjagaan kesihatan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRGZ0VzVNRGJQRmIzM1hLRkxIRktpVlRVRGZWVGRNc0NyLWxMWWcyTTdXMUEzd1pPT0kteXVCVXZoajhyMDZfalRuNVNjYktGc0FvaWlZZTBaTXJ2Y2MyNXJYcTZFcU91dHlkNXJLS3Z1Y19waFRfR01DVjFQMWMwRlVpOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "2033c357ac0e",
       "title": "Jepun sahkan wabak selesema burung pertama di Wilayah Kyushu - Astro Awani",
       "published": "2026-12-05T15:30:00+00:00",
@@ -384,84 +480,6 @@
           "keyword": "selesema"
         }
       ]
-    },
-    {
-      "id": "ab8b3e439a42",
-      "title": "Memperluas peluang pencegahan influenza untuk warga emas.",
-      "published": "2026-12-05T13:53:44+00:00",
-      "summary": "Memperluas peluang pencegahan influenza untuk warga emas.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OazY2R0tpREdhRmJMT28wUE93R0ZReGNFdFBZM2FtMXR2U2xWLUx6SlpheUdLTjhCcUstY1N4cmpIVmdDQU0xWDluRkpsOWh6V2xwdnM1YTVFRDcyaG1ZZGtnN0g3SkhaQjVZY3dXYlNJcEpzMW9qMWczc0I2TzQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "acb9968b2609",
-      "title": "Budak lelaki hampir berusia 4 tahun diselamatkan daripada gangguan irama jantung yang kritikal.",
-      "published": "2026-12-05T13:53:44+00:00",
-      "summary": "Budak lelaki hampir berusia 4 tahun diselamatkan daripada gangguan irama jantung yang kritikal.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbDZHR1Z3a2pqaGZlbU9Oc3ZZQ2FMR3NESkJfd2p1dFhUdmJKVTBoYnlERnlZRTdISVNuMEhmY2JlRlZWU1FubU9uZVBqN21sa1VYdTJ5cWtmX0lOZVlEUHhNUmJlZFRWZGZwS004VjBfNUd5ZjlFWDhiZzZEdE5lcTlZdjdkRVNwSno0Sw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f728c83c2570",
-      "title": "Setelah dijangkiti demam denggi, jantung wanita itu hampir kehilangan keupayaannya untuk mengepam darah.",
-      "published": "2026-12-05T13:43:17+00:00",
-      "summary": "Setelah dijangkiti demam denggi, jantung wanita itu hampir kehilangan keupayaannya untuk mengepam darah.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT3Z4WjE5NDhEYWo4a1RtNV9kcGR3OFJTeDBBdWxjOHV4LTZfcFkzeWQzUy1aYnRqRVhDUlBLMTFmTHNPWmNPVlJxVzg0dlJ3OWFudktxMXZ3eEdKSUZsS2JYUUJRN3JBRWNEMUJNOWpsNEUzck9pX0pDN3VBNE8zdlNJTlpJcVFxbzVnMWJNNy1nOFBm?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e718d459e576",
-      "title": "Ali XPDC dibenarkan keluar IJN, bakal jalani pembedahan pintasan jantung",
-      "published": "2026-12-05T07:45:00+00:00",
-      "summary": "Ali XPDC dibenarkan keluar IJN, bakal jalani pembedahan pintasan jantung&nbsp;&nbsp;mStar",
-      "sources": [
-        {
-          "name": "mStar",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObUc0Z280and6eXdpZUgwbklNMlZJcVpfNEp1aG9JS1FseHlPSnA3UXhZWjBoWXZCUEdpRXktdEhGeHdNSFFWR2VWRHdUM2M1NzVRam4zUG92R2FpTmNxNXEwMHhTOVg4X2p5dW93ZU11V0RMZXhJa09TSThwenlXcW1ucW1YSi05TmNhbW9uR2pnZFpIaG5zN2wzNkp6Sy1TNDFiR3Y0TWkxRl9JOXlLenFKbl9mbENienMwZm1PQXFUX0E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a2aa731062c1",
-      "title": "Pemandu Terkena Serangan Jantung Punca MPV Terjunam Ke Dalam Lubang Benam Di Jalan Belfield",
-      "published": "2026-12-05T06:35:21+00:00",
-      "summary": "Pemandu Terkena Serangan Jantung Punca MPV Terjunam Ke Dalam Lubang Benam Di Jalan Belfield&nbsp;&nbsp;VOCKET",
-      "sources": [
-        {
-          "name": "VOCKET",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SXhXODNNUnFnZEJVbmRlNG53QkVseVVsNmVLaTFYZWNqZEp2eDJoTUUtNTE0Vk4zVHA2WTEtUk5uZ0tzOER3Q0U1bXFwdFp0SEVHcUJ3Rm0wVXMwTFZxd1praW5LQ0xaYWpGSFZ2ZjhMcTJLVklN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a8d0b3ba7d27",
-      "title": "Selepas terlepas tangkapan pickleball, lelaki itu mendapati dia hampir buta semasa pemeriksaan perubatan.",
-      "published": "2026-12-05T04:05:09+00:00",
-      "summary": "Selepas terlepas tangkapan pickleball, lelaki itu mendapati dia hampir buta semasa pemeriksaan perubatan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYXkzakxORm1pTVVxcjNicjI2dklnTVNmb1NPN1RUMkxZcEtTWXFiWDhrbzZ6UGxJVUZEbWphU05CZGV1MjZxY2tuV3NYOHZqQTVGeVJ1Ty1XQzljZUZOX2hpUVVaUkRUYnNuSl9jcHRBZWJia0ljcUVyckF0OFNsMUI5RVJSYThsV1RpakY4SjVqV0RCQTBEbmoyWnhNRnNaNWxKSUpSMA?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "23670fe93212",
@@ -500,19 +518,6 @@
           "keyword": "sakit jantung"
         }
       ]
-    },
-    {
-      "id": "086359b1267e",
-      "title": "5 jajahan di Kelantan dijangka banjir bermula hari ini - Berita Harian",
-      "published": "2026-12-05T00:36:30+00:00",
-      "summary": "5 jajahan di Kelantan dijangka banjir bermula hari ini&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNel9KVTF3UE1McTV2R3lPbGJCSHc2UkRSTE0zQjBQMHAxYmllckE5cXNDMWVld1QzSHBZQ1BxcW1ibC1hc0FJcW1YQ05ucWZLM2pJdUFXNHVfWlFtYzluNzNKLVM1V2ZVRkphUVR2QlNzNkZZcUV3S0Q5b3g2b3lURllzYlNXb0w5UlpMVVlobTczZ3FaVEYxZkZydkl0UE9xYmQxNTNRUld0U2RMdlUxLUpLN0lna1RD0gG4AUFVX3lxTE16X0pVMXdQTUxxNXZHeU9sYkJIdzZSRFJMTTNCMFAwcDFiaWVyQTlxc0MxZWV3VDNIcFlDUHFxbWJsLWFzQUlxbVhDTm5xZkszakl1QVc0dV9aUW1jOW43M0otUzVXZlVGSmFRVHZCU3M2RllxRXdLRDlveDZveVRGWXNiU1dvTDlSWkxVWWhtNzNncVpURjFmRnJ2SXRQT3FiZDE1M1FSV3RTZEx2VTEtSks3SWdrVEM?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "c41d593202e4",
@@ -565,58 +570,6 @@
       ]
     },
     {
-      "id": "e0951e1bbe1d",
-      "title": "Breaking News: People With Health Insurance Are Using It — Dr Vekneswaraj Arumugam",
-      "published": "2026-12-04T09:20:05+00:00",
-      "summary": "One wonders what constitutes responsible health care usage. Health care isn't a supermarket. Patients don't ordinarily walk into a hospital and order MRI, CT scan, 3 days of admission, and an assortment of blood investigations for their personal enjoyment. The post Breaking News: People With Health Insurance Are Using It — Dr Vekneswaraj Arumugam appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/breaking-news-people-with-health-insurance-are-using-it-dr-vekneswaraj-arumugam/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2eb8cbb82792",
-      "title": "‘Can You Motivate My Father?’ — Logavenosh Ragawan",
-      "published": "2026-12-04T06:00:00+00:00",
-      "summary": "What a hospital psychology officer listens for when a family asks for encouragement. The post ‘Can You Motivate My Father?’ — Logavenosh Ragawan appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/can-you-motivate-my-father-logavenosh-ragawan/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "aebcfd12c448",
-      "title": "BNM Governor Blames Insured Patients, Private Hospitals For Medical Inflation",
-      "published": "2026-12-04T03:30:00+00:00",
-      "summary": "BNM governor Rasheed blames medical inflation on insured patients and private hospitals seeking to \"maximise\" policy benefits and treatment/tests. BNM's Jessica Chew defends MediAsas' RM100k limit, says highest ever claim seen was ~RM3m, an \"extreme case\". The post BNM Governor Blames Insured Patients, Private Hospitals For Medical Inflation appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/bnm-governor-blames-insured-patients-private-hospitals-for-medical-inflation/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9d35afa1da4b",
-      "title": "Lidah saya terasa pedih selama 6 bulan walaupun tiada kecederaan di mulut saya.",
-      "published": "2026-12-03T08:47:36+00:00",
-      "summary": "Lidah saya terasa pedih selama 6 bulan walaupun tiada kecederaan di mulut saya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnQtNE1FQWdJcjlvSmdTMVFQM3ZkUTQzaDBYS1JFWVotTEpkRUxiMFRxQ2ZCTERLZjhueU9vN0VEcEpfZ2ZaR2Fld1lsZmJ2SzNnUnV6TnMybkpzS3J2di1RWElTQ2ZvVEVWdDE0aGFsVEsxZ08yem1tOEdhZHJOSFJ5X0d0M1BpRVFQM2QwalVCdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "6c41d27776c4",
       "title": "Bilangan kes selesema dan COVID-19 semakin meningkat di Amerika Syarikat.",
       "published": "2026-12-03T07:44:00+00:00",
@@ -632,57 +585,6 @@
           "type": "indication",
           "name": "common cold",
           "keyword": "selesema"
-        }
-      ]
-    },
-    {
-      "id": "c574a7e55a88",
-      "title": "Calar kecil selepas meranduk di kolam boleh menyebabkan jangkitan berbahaya.",
-      "published": "2026-12-01T11:55:10+00:00",
-      "summary": "Calar kecil selepas meranduk di kolam boleh menyebabkan jangkitan berbahaya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQejk1dTFERDZnVjNLNV8wUXpYTXdzclEyeTVkN0puV2NTOWpucDZ1V1dmOGhUSWJIa1RvUDBMUk1QNXhtbDlCemVnQW1IOW5GcjRrbU53NGlOVDVyVzVQTEJNal9wSVhSNjVSMVRseXJLZjRFWVdVaTdlcDlUU0Zva2NYbkpCZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "103a826362de",
-      "title": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.",
-      "published": "2026-12-07T03:04:56+00:00",
-      "summary": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "penyakit jantung"
-        }
-      ]
-    },
-    {
-      "id": "0b8bee034c75",
-      "title": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.",
-      "published": "2026-12-03T12:30:34+00:00",
-      "summary": "Kesukaran berjalan, disfungsi kencing: Penyakit vaskular saraf tunjang yang berbahaya dikesan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFZQU2lVblM0YjdHeWlaWE9iQ1E3UVpXM3dCdWdZcV9OUVhrb0wyOUVndGRKTUF2WFVVeXFoc2NySGpOSUhQbGFYdUVrLXdTTjdMVzRWa1hDaUtJMWNWZzI4MVFMemtmaTB6SlR6RTM1ZVN4Nk44VTdFLW1YWEpjOWJPUWtCcGRGNlZFSHd4NEcydm80YklidDlTNlg2akNVT09HcnJR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "vascular disease",
-          "keyword": "penyakit vaskular"
         }
       ]
     },

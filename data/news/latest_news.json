@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T03:47:11.824494",
+  "fetched": "2026-12-08T13:41:34.490862",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,29 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 12,
+  "total_items": 11,
   "items": [
+    {
+      "title": "Dzulkefly: Health Service Commission Can’t Set Emoluments Or Create Positions",
+      "url": "https://codeblue.galencentre.org/2026/12/dzulkefly-health-service-commission-cant-set-emoluments-or-create-positions/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-08T08:31:02",
+      "summary": "Despite Minister in PM's Department Mustapha Sakmud expressing openness in discussing autonomy for a Health Service Commission (SPK) to set emoluments and create positions, Health Minister Dr Dzul says the proposed SPK won't have such powers. The post Dzulkefly: Health Service Commission Can’t Set Emoluments Or Create Positions appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health"
+      ]
+    },
+    {
+      "title": "Produce Timeline To End Contract Doctor System — MMA",
+      "url": "https://codeblue.galencentre.org/2026/12/produce-timeline-to-end-contract-doctor-system-mma/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-08T05:40:07",
+      "summary": "Permanent appointments are crucial in providing doctors with job security, career certainty, and stability, all of which are essential to retaining talent in our public health care system and stemming the brain drain. The post Produce Timeline To End Contract Doctor System — MMA appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "doctor"
+      ]
+    },
     {
       "title": "Raise UD14 Specialist Allowance To RM3,800 Monthly — Specialist",
       "url": "https://codeblue.galencentre.org/2026/12/raise-ud14-specialist-allowance-to-rm3800-monthly-specialist/",
@@ -89,49 +110,13 @@
       ]
     },
     {
-      "title": "‘Can You Motivate My Father?’ — Logavenosh Ragawan",
-      "url": "https://codeblue.galencentre.org/2026/12/can-you-motivate-my-father-logavenosh-ragawan/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-04T06:00:00",
-      "summary": "What a hospital psychology officer listens for when a family asks for encouragement. The post ‘Can You Motivate My Father?’ — Logavenosh Ragawan appeared first on CodeBlue .",
-      "keywords_matched": [
-        "hospital",
-        "hospital"
-      ]
-    },
-    {
-      "title": "BNM Governor Blames Insured Patients, Private Hospitals For Medical Inflation",
-      "url": "https://codeblue.galencentre.org/2026/12/bnm-governor-blames-insured-patients-private-hospitals-for-medical-inflation/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-04T03:30:00",
-      "summary": "BNM governor Rasheed blames medical inflation on insured patients and private hospitals seeking to \"maximise\" policy benefits and treatment/tests. BNM's Jessica Chew defends MediAsas' RM100k limit, says highest ever claim seen was ~RM3m, an \"extreme case\". The post BNM Governor Blames Insured Patients, Private Hospitals For Medical Inflation appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medical",
-        "treatment",
-        "hospital",
-        "patient",
-        "hospital"
-      ]
-    },
-    {
-      "title": "‘Especially for you’: Drug haul worth almost RM1m found in car in Taiping, two held",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/08/especially-for-you-drug-haul-worth-almost-rm1m-found-in-car-in-taiping-two-held/246387",
+      "title": "KLIA drug seizure value nearly quadruples to RM42m following tighter security measures",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/08/klia-drug-seizure-value-nearly-quadruples-to-rm42m-following-tighter-security-measures/246457",
       "source": "Malay Mail",
-      "published": "2026-12-08T00:44:00",
-      "summary": "IPOH, Dec 8 —  Police seized various drugs worth an estimated RM913,953 and arrested a local man and woman, both ag...",
+      "published": "2026-12-08T07:54:00",
+      "summary": "KUALA LUMPUR, Dec 8 — The value of drug seizures at Kuala Lumpur International Airport (KLIA) increased nearly fourfold...",
       "keywords_matched": [
         "drug"
-      ]
-    },
-    {
-      "title": "‘Jungle doctor’ of Padawan: Bidayuh elder turns forest treks into lessons on traditional medicine",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/08/jungle-doctor-of-padawan-bidayuh-elder-turns-forest-treks-into-lessons-on-traditional-medicine/246296",
-      "source": "Malay Mail",
-      "published": "2026-12-07T23:00:00",
-      "summary": "KOTA PADAWAN, Dec 8 — To the untrained eye, the dense undergrowth lining the trails of Kampung Sadir is merely a wall of...",
-      "keywords_matched": [
-        "medicine",
-        "doctor"
       ]
     }
   ]

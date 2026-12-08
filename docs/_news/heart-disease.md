@@ -3,7 +3,7 @@ layout: default
 title: "Berita berkaitan penyakit jantung (heart disease)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang penyakit jantung (heart disease). 6 berita, 3 ubat berkaitan."
+description: "Berita kesihatan tentang penyakit jantung (heart disease). 7 berita, 3 ubat berkaitan."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan penyakit jantung (heart disease)?">
-<strong>penyakit jantung (heart disease)</strong> kini mempunyai <strong>6 berita</strong> dan 3 ubat berkaitan.
+<strong>penyakit jantung (heart disease)</strong> kini mempunyai <strong>7 berita</strong> dan 3 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang â€œpenyakit jantungâ€
 </ul>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (7)
+
+### [Ramai kanak-kanak kurang upaya dan penyakit jantung di wilayah Nghe An menerima pemeriksaan dan rawatan perubatan percuma.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDNjUXF5S01Bd1ZHaGZTdFU0SHRVMGZ3S0QzSHktbm9aM2x6U1g5M3pocUtOUEhxWWZ3V2FFQTFCNEZOYU56VHJjOG5VUFFuTUQ0LVlpV3dMUGlORV8xNVhCdUcyRjh5OXhDc0EwTDU5RE1YWi1RdFNVd2x6dmxHc3hDcVNnc2JfajZ6d2lQVi1rSFJqcHRPQ0xqRG9rY3pUQTVYU0JZbC1EN1E?oc=5)
+
+2026-12-08
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDNjUXF5S01Bd1ZHaGZTdFU0SHRVMGZ3S0QzSHktbm9aM2x6U1g5M3pocUtOUEhxWWZ3V2FFQTFCNEZOYU56VHJjOG5VUFFuTUQ0LVlpV3dMUGlORV8xNVhCdUcyRjh5OXhDc0EwTDU5RE1YWi1RdFNVd2x6dmxHc3hDcVNnc2JfajZ6d2lQVi1rSFJqcHRPQ0xqRG9rY3pUQTVYU0JZbC1EN1E?oc=5)
+
+---
 
 ### [Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5)
 
