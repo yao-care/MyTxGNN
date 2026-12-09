@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan Penyakit kardiovaskular (cardiovascular disease)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang Penyakit kardiovaskular (cardiovascular disease). 1 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang Penyakit kardiovaskular (cardiovascular disease). 4 berita, 2 ubat berkaitan."
 permalink: /news/cardiovascular-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Berita berkaitan Penyakit kardiovaskular (cardiovascular disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Penyakit kardiovaskular (cardiovascular disease)?">
-<strong>Penyakit kardiovaskular (cardiovascular disease)</strong> kini mempunyai <strong>1 berita</strong> dan 2 ubat berkaitan.
+<strong>Penyakit kardiovaskular (cardiovascular disease)</strong> kini mempunyai <strong>4 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “Penyakit kardiovas
 </ul>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (4)
+
+### [Menggunakan AI pada gelang pintar untuk saringan awal penyakit kardiovaskular](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGRoNGp3dHZHUlVQZWV4TFdtZi00U1ppQmRIdzVBODNlZmM3aUlZZE90eGlCalhtb0tIZ016aF8wQVkyMFgzN25acVFOalZzS1JGMGxtQ01XWF9taEw3R2VYR29EUVQ3ak5CNkdQYnNmSXlMZm5yRjQ0TTBzZkdPLTJDR1pVQkpva2tJRmI3Y0ZWOVZFdThnZXhENFh5ODA?oc=5)
+
+2026-12-09
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGRoNGp3dHZHUlVQZWV4TFdtZi00U1ppQmRIdzVBODNlZmM3aUlZZE90eGlCalhtb0tIZ016aF8wQVkyMFgzN25acVFOalZzS1JGMGxtQ01XWF9taEw3R2VYR29EUVQ3ak5CNkdQYnNmSXlMZm5yRjQ0TTBzZkdPLTJDR1pVQkpva2tJRmI3Y0ZWOVZFdThnZXhENFh5ODA?oc=5)
+
+---
+
+### [Gia Lai: Lebih 100 doktor menerima latihan lanjutan untuk meningkatkan kemahiran rawatan penyakit kardiovaskular mereka.](https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3FaSENMZTdXcnJVR3pORTFSY0ZpQmhLdTNJVE1OV0tNektjZ2lpZFhfd3VJWG9nOU9RV0FhaDFjNUU5VDBuNWFHeENZRUdUNWpjWDFtOVF5ZXZSbUc1enM2R3RNejdhZDYxZEVSNnN0Nmx2amZlZXk1QjNwYmplV0tKQUVGT0xrSHB6Y0NZVEo5WnBWNHhQMVJTWFNXeGc?oc=5)
+
+2026-12-09
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3FaSENMZTdXcnJVR3pORTFSY0ZpQmhLdTNJVE1OV0tNektjZ2lpZFhfd3VJWG9nOU9RV0FhaDFjNUU5VDBuNWFHeENZRUdUNWpjWDFtOVF5ZXZSbUc1enM2R3RNejdhZDYxZEVSNnN0Nmx2amZlZXk1QjNwYmplV0tKQUVGT0xrSHB6Y0NZVEo5WnBWNHhQMVJTWFNXeGc?oc=5)
+
+---
+
+### [Dua lelaki berusia 42 tahun mengalami serangan jantung berturut-turut: Tanda amaran penyakit kardiovaskular dalam kalangan orang muda.](https://news.google.com/rss/articles/CBMisgFBVV95cUxOY2hsVlBkNGpGNmhjNHVWR1lkTUpSdFBybEJIUnpXNm95Mlp5bFBqc01UU2VCM29OWkltRGhwc0pwajJGM2pMcWpERlBEOW9Td1BPZF9rNWhOeUF0MFEzZmk2OUFMdUswZFdUdUR6djc1enA1aVVvQXA4aGVZN2ZOX01BOHZFTDJrb0pfMzlZaFVESHRxYkRONUhxMWNTbWJORGdCaW5kc2hYeF8tQzNEc0dn?oc=5)
+
+2026-12-09
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxOY2hsVlBkNGpGNmhjNHVWR1lkTUpSdFBybEJIUnpXNm95Mlp5bFBqc01UU2VCM29OWkltRGhwc0pwajJGM2pMcWpERlBEOW9Td1BPZF9rNWhOeUF0MFEzZmk2OUFMdUswZFdUdUR6djc1enA1aVVvQXA4aGVZN2ZOX01BOHZFTDJrb0pfMzlZaFVESHRxYkRONUhxMWNTbWJORGdCaW5kc2hYeF8tQzNEc0dn?oc=5)
+
+---
 
 ### [Wilayah An Giang menjalankan latihan untuk mencegah penyakit kardiovaskular dalam kalangan penuaan.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOS19WOXVqVm9qcjdSV1pzVEJKeVpOZlhPZjdvLW1ZZTZrT3BfOE1vRXhKVjE4ME05WTJOYnFVd1poUmZnRHh1aS02Sk1BMnc0Sm5HVlk4V2tFa3pwSnlVU24zTEJBQ015blpDNnJuemtLODZKR2JTTS1JT0xsZEZhcEpVdF9hLTlOOXlzdXRMOFo0UQ?oc=5)
 

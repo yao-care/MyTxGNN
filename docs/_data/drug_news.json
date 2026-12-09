@@ -3,12 +3,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Berita berkaitan Acarbose",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Berita berkaitan diabetes (diabetes mellitus)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/alprostadil/": [
@@ -519,12 +519,12 @@
     {
       "url": "/news/streptokinase/",
       "title": "Berita berkaitan Streptokinase",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/cardiovascular-disease/",
       "title": "Berita berkaitan Penyakit kardiovaskular (cardiovascular disease)",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/sunitinib/": [
@@ -543,12 +543,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Berita berkaitan Telmisartan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "Berita berkaitan hipertensi (hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/theophylline/": [
@@ -579,12 +579,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Berita berkaitan Valsartan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
       "title": "Berita berkaitan hipertensi (hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/velpatasvir/": [

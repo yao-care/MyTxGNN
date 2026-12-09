@@ -1,109 +1,148 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-09T02:07:39.317845+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-09T15:29:54.283595+00:00",
+  "count": 22,
   "queries": [
-    "tendinitis kalsifik",
-    "teratoma sista",
-    "tiada lubang dubur",
-    "tifoid",
-    "tiroid berlebihan",
-    "transient ischemic attack",
-    "tremor ortostatik",
-    "tricuspid valve prolapse",
-    "trikotilomania",
-    "trombastenia Glanzmann",
-    "tromboembolisme vena",
-    "trombofilia",
-    "trombofilia warisan",
-    "trombositopenia akibat pemusnahan imun",
-    "tuberkulosis urogenital",
-    "tumor Brenner",
-    "tumor Pancoast",
-    "tumor berkaitan virus herpes manusia 8",
-    "tumor kelenjar air liur",
-    "tumor malignan",
-    "tumor payudara luminal A atau B",
-    "tumor rabdoid",
-    "ulser esofagus",
-    "ulser peptik",
-    "ulser peptik berlubang",
-    "ulser vulva",
-    "urtikaria alergik",
-    "urtikaria papular",
-    "urtikaria sejuk",
-    "usus tersumbat",
-    "vaginitis atrofik",
-    "varis esofagus berdarah",
-    "virus imunodefisiensi simian",
-    "vulvar melanoma",
-    "wabak septisemik",
-    "ADHD",
-    "ADHD jenis kurang perhatian",
-    "AIDS felin",
-    "AIDS kucing",
-    "ALCAPA",
-    "Adenokarsinoma mukinus rektum",
-    "Adenokarsinoma sel jernih ovari",
-    "Agorafobia",
-    "Alopesia",
-    "Alopesia areata",
-    "Amenorea",
-    "Anemia pramatang",
-    "Aneurisma septum interventrikular",
-    "Angina Prinzmetal",
-    "Arteriosklerosis intrakranial",
-    "Artritis bakteria",
-    "Artritis reumatoid",
-    "Atrofoderma vermikulata",
-    "Benign prostatic hyperplasia",
-    "Blok berkas cabang",
-    "COVID jangka panjang",
-    "Demam Mediterranean familial resesif autosom",
-    "Demam paratifoid",
-    "Dermatitis atopik yang degil",
-    "Dispepsia"
+    "Migrain dengan aura batang otak",
+    "Miopati visera familial",
+    "Neoplasma cauda equina",
+    "Neoplasma epiglotis",
+    "Neoplasma kolon",
+    "Neoplasma mieloproliferatif",
+    "Neoplasma pra-malignan",
+    "Neoplasma saluran aerodigestif atas",
+    "Neoplasma saraf trigeminal",
+    "Neoplasma sel B",
+    "Opsismodisplasia",
+    "Osteoartritis",
+    "Osteoporosis aruhan ubat",
+    "Osteoporosis pascamenopaus",
+    "Otitis media berjangkit",
+    "POTS",
+    "PRES",
+    "Pankreatitis",
+    "Pelekatan vitreus",
+    "Penyakit Paget payudara",
+    "Penyakit arteri koronari",
+    "Penyakit buah pinggang hipertensif malignan",
+    "Penyakit esofagus",
+    "Penyakit fibrosistik payudara",
+    "Penyakit jantung pulmonari akut",
+    "Penyakit kardiovaskular",
+    "Penyakit kuning obstruktif",
+    "Penyakit mata",
+    "Penyakit paru obstruktif",
+    "Penyakit renal hipertensi malignan",
+    "Penyakit renal hipertensif malignan",
+    "Penyakit simpanan lisosom dengan penglibatan rangka",
+    "Penyakit trombotik",
+    "Pneumosistosis",
+    "Polio bulbar",
+    "Porfiria hepatik",
+    "Preeklampsia",
+    "Rabdomiosarkoma",
+    "Rabdomiosarkoma embrionil jenis botrioid pada faraj",
+    "Radang paru-paru streptokokus",
+    "Refluks duodenogastrik",
+    "Retinopati diabetes non-proliferatif teruk",
+    "Sarkoma Ewing",
+    "Sindrom Hurler",
+    "Sindrom Laubry-Pezzi",
+    "Sindrom Ohdo dan variannya",
+    "Sindrom Plummer-Vinson",
+    "Sindrom Richter",
+    "Sindrom Sanfilippo",
+    "Sindrom Scheie",
+    "Sindrom Tourette",
+    "Sindrom anggota kaku fokal",
+    "Sindrom antidiuresis tidak wajar nefrogenik",
+    "Sindrom brakiolmia-amelogenesis imperfekta",
+    "Sindrom cauda equina",
+    "Sindrom displasia rizomelik-mikroftalmia kolobomatus",
+    "Sindrom epilepsi berkaitan jangkitan demam",
+    "Sindrom hiperkelikatan poliklonal",
+    "Sindrom kaki resah",
+    "Sindrom kekurangan imun diperoleh kucing"
   ],
-  "failed": 4,
+  "failed": 3,
   "news": [
     {
-      "id": "e6952daa5363",
-      "title": "Dia hidup dengan tumor gergasi di kawasan rahangnya selama lebih 10 tahun kerana dia takut menjalani pembedahan. - Vietnam.vn",
-      "published": "2026-12-08T08:30:12+00:00",
-      "summary": "Dia hidup dengan tumor gergasi di kawasan rahangnya selama lebih 10 tahun kerana dia takut menjalani pembedahan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8488316b8bad",
+      "title": "Anda kini boleh log masuk ke Xbox melalui Apple akaun - Letem světem Applem",
+      "published": "2026-12-08T14:05:49+00:00",
+      "summary": "Anda kini boleh log masuk ke Xbox melalui Apple akaun&nbsp;&nbsp;Letem světem Applem",
+      "sources": [
+        {
+          "name": "Letem světem Applem",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0RwTVk0QVJzZUFPaHllYVNseWFaSl9jQ3UzZGNSUENFanBlMS1uNndtQ2YtazFDdzFWeFZacmstRVJIZ2FibVJuLXlHNWpGb0hpYTk3NWZYU3MxNnRvek9FVVV1SzBwVGNjSm5WRE83bGxsV0lVRzZNM193X2xKY0VjSE16b0JLeG50MmU4NzRTTzR0Yndz?oc=5"
+        }
+      ],
+      "query": "PRES"
+    },
+    {
+      "id": "7dbda58e93f2",
+      "title": "Semasa musim pesta akhir tahun, penyakit boleh timbul dengan mudah daripada tabiat pemakanan yang tidak sihat. - Vietnam.vn",
+      "published": "2026-12-09T05:26:12+00:00",
+      "summary": "Semasa musim pesta akhir tahun, penyakit boleh timbul dengan mudah daripada tabiat pemakanan yang tidak sihat.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLVppWU40OXNkaGxRRGJvOEY3bHRwVGdobVBxTW8wdHB5bTBXdVZyOVpTZE5mOTdDTy05SHJMYVVvNllmTnE2SmszektLbG91YXhIYmY5V0lodjZvcUM1RGN3MVA1ZHdCWEVNbDR6V3lUdzZWMEdLUWhSS2RHNGpNSVNGa0kzUVNMajl6SkJjbW4?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZF9tXzk2TThEUEVQSi1qM3NXN0lBZkRNZVVtaWEyX1g2RWJmR2xiSFZ2MmR0WjRlaGJwRld2QjJKaUQtUVlJeU1VMnZ2V255cTZsSzhUTkVfMk5Oc2trVGsyOWh2YldRYkR0WUJUcHFCaW51aGpyNmUzdXpoSjZjWkRtSXplNS1GTVE?oc=5"
         }
       ],
-      "query": "tumor malignan"
+      "query": "Pankreatitis"
     },
     {
-      "id": "1d940a248af3",
-      "title": "jelasBERITA: Bagaimanakah personaliti mempengaruhi penyakit mental? - BERITA Mediacorp",
-      "published": "2026-12-06T17:50:00+00:00",
-      "summary": "jelasBERITA: Bagaimanakah personaliti mempengaruhi penyakit mental?&nbsp;&nbsp;BERITA Mediacorp",
+      "id": "35eb4e10750c",
+      "title": "Seorang wanita berusia 38 tahun mempunyai darah putih susu: Misteri di sebaliknya mengejutkan ramai. - Vietnam.vn",
+      "published": "2026-12-06T22:03:08+00:00",
+      "summary": "Seorang wanita berusia 38 tahun mempunyai darah putih susu: Misteri di sebaliknya mengejutkan ramai.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1Q5ZDdNVk5yMHBCOEhtTDJ5bFUxMm9xb3hiOGdaa1lMRDJlMDRQUjgyY0RQMGtkSDIxWWdEekZLUFdpamlIUjRpNFFuRmpVNHhSVjNkc0REcFpxTVVIQUZESmE0cjdqYzlDc1ZOQU9Pa3l5dkg5enVtSERfUXRNUnY4Ry1DV0l3S0dWVXNiUVVYMFh5aklCQmd0NTZJdk1NZnZhOFAzSmh6MWs?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSEhtb3ZsZ0p3V1BjMGVmUDA1bGxiNk00RExhUVZ6R3dxLUF6ajBWWlkxVHhJZjFVcThDMFVISXFCNzQwWWJGUlBEaEFDWUhRMjJzRzBTOTBna3h4Vy1ld2owd0tHQXpvTFktR0VLeHg3cnRzUVQ3T1Mxek1GcDNTVHFzWGhvaU1fT0hreUJhS3BtajRLdV9zUU84ZllUcTBOdVRYY0J2TTBVSFZvcEg5R0dR?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "Pankreatitis"
     },
     {
-      "id": "fde7ffad3e3a",
-      "title": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar - Bernama",
-      "published": "2026-12-03T05:17:05+00:00",
-      "summary": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar&nbsp;&nbsp;Bernama",
+      "id": "13fac6b2333a",
+      "title": "Dua lelaki berusia 42 tahun mengalami serangan jantung berturut-turut: Tanda amaran penyakit kardiovaskular dalam kalangan orang muda. - Vietnam.vn",
+      "published": "2026-12-09T04:25:32+00:00",
+      "summary": "Dua lelaki berusia 42 tahun mengalami serangan jantung berturut-turut: Tanda amaran penyakit kardiovaskular dalam kalangan orang muda.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Bernama",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY2hsVlBkNGpGNmhjNHVWR1lkTUpSdFBybEJIUnpXNm95Mlp5bFBqc01UU2VCM29OWkltRGhwc0pwajJGM2pMcWpERlBEOW9Td1BPZF9rNWhOeUF0MFEzZmk2OUFMdUswZFdUdUR6djc1enA1aVVvQXA4aGVZN2ZOX01BOHZFTDJrb0pfMzlZaFVESHRxYkRONUhxMWNTbWJORGdCaW5kc2hYeF8tQzNEc0dn?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "Penyakit arteri koronari"
+    },
+    {
+      "id": "24c654844085",
+      "title": "Jangkaan yang tinggi terhadap strategi baharu untuk mengawal hipertensi dan diabetes. - Vietnam.vn",
+      "published": "2026-12-08T04:33:38+00:00",
+      "summary": "Jangkaan yang tinggi terhadap strategi baharu untuk mengawal hipertensi dan diabetes.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSi1HTTlScGRGQXVSNFBXbWh3OEZ6Yy02NGh1ZmZ3UWJYMFlqUlBHV3ZrckRmX2VZZUY1SlFZWWlLaDdOWDdZQm1YeXpwQzR0NlVqZG9weU5Ocm9sTU9rc1pUQjdSY0NXX0dlaFVTM09yU29lbTNrNlFaMVNaTGlPYjhzZC04V3pRcjBPZ3loU3FzRjJ4Q2VhNkpCRzc?oc=5"
+        }
+      ],
+      "query": "Penyakit arteri koronari"
+    },
+    {
+      "id": "c35f1251c3c3",
+      "title": "Kesan-kesan berbahaya daripada ketidaksetiaan - Vietnam.vn",
+      "published": "2026-12-07T17:56:31+00:00",
+      "summary": "Kesan-kesan berbahaya daripada ketidaksetiaan&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ibE96RHhqQlNRRi1XZldnYmZkTUJ2UDVwVjh1M3J5WkR0ZTlqOW0zay12dEtTNXlzTUxfYVNTSE9ieFBrVUhONy1DQlkxdmdQdXM5cFF4aWU4OV9O?oc=5"
+        }
+      ],
+      "query": "Penyakit arteri koronari"
     },
     {
       "id": "23bb94242d47",
@@ -116,7 +155,202 @@
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ013Z1E0d1ZsdGdLeGFZaFYxcGREb1FQRW95Xzczb29TQ1RURzBwY0M5U3FqQ04waWdfZjROaElwYXhpSkMzMVJLNUJYVjZQMkVmN0kxbXdKR1liNl9KV0ZXUG1HZ2Nkemg2NjNLYTJSS055cER6Z2tlWV9LNlN1RjVvTGFYRWJrdkROVzJ2YV9oelYxcXN0RzhsdmhXQUIxU1FVeVNKdTA1N1NCYllwY3U5UFp2UDh2SXQzWEsxUHJGQ3hMSmpvcnhlQTdMVndmMnJKV2dCQWU?oc=5"
         }
       ],
-      "query": "Artritis reumatoid"
+      "query": "Penyakit arteri koronari"
+    },
+    {
+      "id": "4b3412ac0cd8",
+      "title": "Menggunakan AI pada gelang pintar untuk saringan awal penyakit kardiovaskular - Vietnam.vn",
+      "published": "2026-12-09T10:25:38+00:00",
+      "summary": "Menggunakan AI pada gelang pintar untuk saringan awal penyakit kardiovaskular&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGRoNGp3dHZHUlVQZWV4TFdtZi00U1ppQmRIdzVBODNlZmM3aUlZZE90eGlCalhtb0tIZ016aF8wQVkyMFgzN25acVFOalZzS1JGMGxtQ01XWF9taEw3R2VYR29EUVQ3ak5CNkdQYnNmSXlMZm5yRjQ0TTBzZkdPLTJDR1pVQkpva2tJRmI3Y0ZWOVZFdThnZXhENFh5ODA?oc=5"
+        }
+      ],
+      "query": "Penyakit kardiovaskular"
+    },
+    {
+      "id": "e953a6a190c4",
+      "title": "5 nhóm người nên hạn chế ăn thịt bò để bảo vệ sức khỏe - Vietnam.vn",
+      "published": "2026-12-09T08:25:12+00:00",
+      "summary": "5 nhóm người nên hạn chế ăn thịt bò để bảo vệ sức khỏe&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDBndzk3NjNsdXlyQmJGc3J0SjRSbnd2dnp5OHBIZjlpRVVXSVE1dUo2aEVMajY3WlBpbloxVnZNV1gxTm9XQWhZdlczU1hOS2ctTHotXzB5MHNLNG1vQWdtWkFsTWpVT0tDdngtZnhKWkl5N2o2ZmUyUWtqNEwwQmJXeGxzWkE?oc=5"
+        }
+      ],
+      "query": "Penyakit kardiovaskular"
+    },
+    {
+      "id": "0bfadbd1c368",
+      "title": "Gia Lai: Lebih 100 doktor menerima latihan lanjutan untuk meningkatkan kemahiran rawatan penyakit kardiovaskular mereka. - Vietnam.vn",
+      "published": "2026-12-09T07:34:13+00:00",
+      "summary": "Gia Lai: Lebih 100 doktor menerima latihan lanjutan untuk meningkatkan kemahiran rawatan penyakit kardiovaskular mereka.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3FaSENMZTdXcnJVR3pORTFSY0ZpQmhLdTNJVE1OV0tNektjZ2lpZFhfd3VJWG9nOU9RV0FhaDFjNUU5VDBuNWFHeENZRUdUNWpjWDFtOVF5ZXZSbUc1enM2R3RNejdhZDYxZEVSNnN0Nmx2amZlZXk1QjNwYmplV0tKQUVGT0xrSHB6Y0NZVEo5WnBWNHhQMVJTWFNXeGc?oc=5"
+        }
+      ],
+      "query": "Penyakit kardiovaskular"
+    },
+    {
+      "id": "d8533992bd82",
+      "title": "Pelukis komik 'Batman', 'Sin City' meninggal dunia pada usia 69 tahun | Sinar Harian - Sinar Harian",
+      "published": "2026-12-09T05:42:00+00:00",
+      "summary": "Pelukis komik 'Batman', 'Sin City' meninggal dunia pada usia 69 tahun | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVXpVdVRhWEZUSkEwdEJiZ01iWTBoTGViaWFLNHpQazI0ZkhkbnNnTnEyOEUzTDdiZnJYRjZDbW5fX1VIUHZxNVQ2U0RSMjVIaU1hblBfQ2JZTUZOY2VUZTh3R3ptSHduMTZRUVNLclM2OXVlM0ExcmN2TTRoSXF2cF90SlJPMXY1V0JLNi1jRkFYRTNFSnlLX1ROUnZ6WnFsTzJZSjlrbFdXZmQ3Q3V4QWVCMjhMWVJ3a0dncU1HY3pXajjSAVxBVV95cUxNc29GZW1JNVBaRm1hR3dqR0doZmhuRWdacGdaLVJTQmxwZXlGaEN3QlZhOWN2S0lHQjRnbjNkRFlzMEE2NW03NE1sRkcxQUtxY29nbkVLbnpkUncwTg?oc=5"
+        }
+      ],
+      "query": "Penyakit kardiovaskular"
+    },
+    {
+      "id": "d0c03b076688",
+      "title": "Frank Miller, legenda komik Batman dan Daredevil meninggal dunia pada usia 69 tahun - Astro Awani",
+      "published": "2026-12-09T00:10:00+00:00",
+      "summary": "Frank Miller, legenda komik Batman dan Daredevil meninggal dunia pada usia 69 tahun&nbsp;&nbsp;Astro Awani",
+      "sources": [
+        {
+          "name": "Astro Awani",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdEdUbXFuZEVoSVhHZ21SazlDS3N1ODI0X1lqanAwakFpUS1sZlhLREQ4V3JsLW5kdDd1eFVRbDItTm5pRDdTSVNEWmxnQ3RtbzY2WUYtWXZFVHFJSzZVb1BlNHRQOUhobUYtMmszSUQ2emJzaWV5ejZ3cXlNS2lZOUljOWNPdktZN0VWTkt1ellFSk9pcFRaN0NUb1lPa1ZpRU0zdlBldDVoREpSWGlpZGRsT09oejdLQWowNmdSRUc?oc=5"
+        }
+      ],
+      "query": "Penyakit kardiovaskular"
+    },
+    {
+      "id": "d10eab39739f",
+      "title": "Persidangan Nefrologi dan Dialisis ke-11 2026 akan mengemas kini para hadirin tentang banyak kemajuan dalam rawatan penyakit buah pinggang kronik. - Vietnam.vn",
+      "published": "2026-12-08T06:31:56+00:00",
+      "summary": "Persidangan Nefrologi dan Dialisis ke-11 2026 akan mengemas kini para hadirin tentang banyak kemajuan dalam rawatan penyakit buah pinggang kronik.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNazI3TnpGX3ZtcWZnbVVJT2t2cVlkSnJoVXNpVFNWaHVYMkhGbVZoMnBhZzVlRDlmTjh3WW05MHVYeml6MnY2dkJ0Y1pPM05nMVZacmJQM1VhbmxyTVhiSzJrTFdjdWtXUWZHYUJsN1NJQWR2UTNUZ2ZUd0JVSlFaZlN4cm02MnROX0pkZnpEZnZudkd0U2U1VDNWRGdtU3h0aFJURTdjdEotTzNxNWFaekp3LVdEUHQ3b0FB?oc=5"
+        }
+      ],
+      "query": "Penyakit kardiovaskular"
+    },
+    {
+      "id": "fcc09cefc8d9",
+      "title": "Daripada kenangan era subsidi kepada tampalan pemantauan kardiovaskular yang kecil. - Vietnam.vn",
+      "published": "2026-12-07T14:04:16+00:00",
+      "summary": "Daripada kenangan era subsidi kepada tampalan pemantauan kardiovaskular yang kecil.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORks1RFZ6bjdRNW9HSTVadXVBbktTQWJHSzdvdk5yRDJOdzBqOHo1OEZqWFc3MjFHVEhvSDFlM0NQRWpQQ1BtV2NhR1FDTTlpcXlMYm1FVjAtbGswbTRscW9VWGdQRlgzdGF0ZHBSR0wzY2x0VXphdmZJRm1WTjdSMG82X21OTkRPcEgxSmNjbUdLUQ?oc=5"
+        }
+      ],
+      "query": "Penyakit kardiovaskular"
+    },
+    {
+      "id": "103a826362de",
+      "title": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat. - Vietnam.vn",
+      "published": "2026-12-07T03:04:56+00:00",
+      "summary": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5"
+        }
+      ],
+      "query": "Penyakit kardiovaskular"
+    },
+    {
+      "id": "2071dd15344d",
+      "title": "Impian Ke Tanah Suci Tercapai, Budak 46 Zahir Rasa Syukur Ditaja Tunaikan Umrah - Lobak Merah",
+      "published": "2026-12-08T05:23:13+00:00",
+      "summary": "Impian Ke Tanah Suci Tercapai, Budak 46 Zahir Rasa Syukur Ditaja Tunaikan Umrah&nbsp;&nbsp;Lobak Merah",
+      "sources": [
+        {
+          "name": "Lobak Merah",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFFuZTlMdTVGNnppakkzZzZ5VkhGcHBlZzktN1NiWjZQN2N4Q0NrTlhUbU9hRHUwOFdSRFNYbHhDVl9CRmJvSWVGVzhGTTRnRmJfcnlMaDE2c0R0bmZrNDhOazVleV9zMXVZZndVSlpuMGJ0WTRyU3BHUnU3clZZUTFJUmF4ZFNrOHd2MWlKT2M4VGZhWkxDNjBLMHBVc2xyVnZ2Rg?oc=5"
+        }
+      ],
+      "query": "Penyakit mata"
+    },
+    {
+      "id": "d7d385ada7a6",
+      "title": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan - TRDI.my",
+      "published": "2026-12-07T22:41:03+00:00",
+      "summary": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0FBLWZ0Zy15bkdjS09rN2xqOWxOREk4cXJyX01IOXBwcTdJaTVQWUpSZ0M3V1FiUUEwci1HSldubnQtd0ZEOVcwNTJQQlczb1FYR01ZZllvTTJmQVBodFowclA0U0otejZOeHVsSFcxaUM1VEhEb0hKXzNsLUhyRDhOeURlZ1NqWWlWcGx3WnFSZDU2RWtDTS1tdGxkYjZUVUJXaEdB?oc=5"
+        }
+      ],
+      "query": "Penyakit mata"
+    },
+    {
+      "id": "cbadf816a980",
+      "title": "An Giang menyediakan pemeriksaan kesihatan percuma dan hadiah kepada 200 orang cacat penglihatan. - Vietnam.vn",
+      "published": "2026-12-06T16:04:43+00:00",
+      "summary": "An Giang menyediakan pemeriksaan kesihatan percuma dan hadiah kepada 200 orang cacat penglihatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWDlLdlRETW9ISnJ1ancwbjktYjVmLTFBVVBpR0NOU05EYWF4YWJ5bTVnMGxxY1VmTlJhdzJrbHFxRDh2Z0ZnNWdZSWNLM0ZobUhmdnVkSHlBQkVSZ1FRMUFBNUVwWUNjT2tvZE1YY0dfMUZFMl9IeVJxNmhBVnowMXluNW80YkZ5N0lyMGpXSW94OU0?oc=5"
+        }
+      ],
+      "query": "Penyakit mata"
+    },
+    {
+      "id": "6b66a99b6f93",
+      "title": "200 orang cacat penglihatan di An Giang menerima pemeriksaan perubatan, ubat-ubatan dan hadiah. - Vietnam.vn",
+      "published": "2026-12-06T09:23:42+00:00",
+      "summary": "200 orang cacat penglihatan di An Giang menerima pemeriksaan perubatan, ubat-ubatan dan hadiah.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUnVRTWJGbDVPcUg2S0w2ZmNZX3dnSXdsaGl0Y3hQSFpJQnBITGVEOTRZYXA1dVZSMGVkbHJtTWIzdVNEdUVvb0pBdFhuNko0QnFoYXA4Vi1fa3FuWXlScjRJNEJRQ3hqeVFsQjM4TEVoNUZSdTNaMlkwT1N1ekY0N1BBVThGOUVRcV83YkZ1aFZBb0xNdEdRb3lsSHl0Uk0?oc=5"
+        }
+      ],
+      "query": "Penyakit mata"
+    },
+    {
+      "id": "2abb06f993ab",
+      "title": "Pemeriksaan perubatan, konsultasi dan cermin mata percuma disediakan kepada 260 pelajar etnik minoriti. - Vietnam.vn",
+      "published": "2026-12-05T09:36:10+00:00",
+      "summary": "Pemeriksaan perubatan, konsultasi dan cermin mata percuma disediakan kepada 260 pelajar etnik minoriti.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcEVIX2o3YWJ5MVM1LWQzaU1IMXZYWGpqTlBMU1lCR1FubUpmM1VyWDgwVS05a21zakhjOTNqLVhtX2VMcGFLcTBRaDBaa01aWGZBd2NoZDdyZF9WZDNuR1NqUmpEdmhnYXRUQVloM2dhbklPV3BZU2EzejdTQUVHWnNOOXM2Q19mcnhaTWtBNDJtQkdYeVRF?oc=5"
+        }
+      ],
+      "query": "Penyakit mata"
+    },
+    {
+      "id": "95d9dec7cc86",
+      "title": "Pemeriksaan mata percuma dan konsultasi penjagaan untuk 50 orang cacat penglihatan. - Vietnam.vn",
+      "published": "2026-12-03T21:39:43+00:00",
+      "summary": "Pemeriksaan mata percuma dan konsultasi penjagaan untuk 50 orang cacat penglihatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNVFCaHN4YlVaUTFwWWVJR29tcmM0ZGExQXZKV05MZUJKRjNCNFlfYzVvbjVjbmhmeW1MWlBvUVd3bEljdXRvOXdqMTF4Q0lSOGJHam1GZlhxQ0VqVzY3ZXdHVUdySEhTVzRCYXRxeE1TNVBxcTFMUlA1UldubFlrZXE3c19HbXU4aGc?oc=5"
+        }
+      ],
+      "query": "Penyakit mata"
+    },
+    {
+      "id": "e69008f963fd",
+      "title": "Mengapa Ferritin Saya Menurun? Petunjuk Garis Masa Ujian Darah - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-06T08:00:00+00:00",
+      "summary": "Mengapa Ferritin Saya Menurun? Petunjuk Garis Masa Ujian Darah&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSkt0TWdVQkdKdG55YWJrXzlRYTM4YzFEb3VBMEF2cDZIeFFpMm40YTIxMTlLUUxPbFhlNlBhaGh1VDhMOEk0ZFVfTmhlU0R3cFloajlPdVBOdDIyS3JRaEtZeXE1cFB3QjdxTlVsRk5XWUVTYWtjT1g5ZGVzMXZXbmZFdWw2MFRYR1J1dlN6ckE1SUE?oc=5"
+        }
+      ],
+      "query": "Sindrom kaki resah"
     }
   ]
 }

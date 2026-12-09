@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan diabetes (diabetes mellitus)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang diabetes (diabetes mellitus). 5 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang diabetes (diabetes mellitus). 6 berita, 2 ubat berkaitan."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Berita berkaitan diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>5 berita</strong> dan 2 ubat berkaitan.
+<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>6 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “diabetes” dan me
 </ul>
 </div>
 
-## Berita berkaitan (5)
+## Berita berkaitan (6)
+
+### [Jangkaan yang tinggi terhadap strategi baharu untuk mengawal hipertensi dan diabetes.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSi1HTTlScGRGQXVSNFBXbWh3OEZ6Yy02NGh1ZmZ3UWJYMFlqUlBHV3ZrckRmX2VZZUY1SlFZWWlLaDdOWDdZQm1YeXpwQzR0NlVqZG9weU5Ocm9sTU9rc1pUQjdSY0NXX0dlaFVTM09yU29lbTNrNlFaMVNaTGlPYjhzZC04V3pRcjBPZ3loU3FzRjJ4Q2VhNkpCRzc?oc=5)
+
+2026-12-08
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSi1HTTlScGRGQXVSNFBXbWh3OEZ6Yy02NGh1ZmZ3UWJYMFlqUlBHV3ZrckRmX2VZZUY1SlFZWWlLaDdOWDdZQm1YeXpwQzR0NlVqZG9weU5Ocm9sTU9rc1pUQjdSY0NXX0dlaFVTM09yU29lbTNrNlFaMVNaTGlPYjhzZC04V3pRcjBPZ3loU3FzRjJ4Q2VhNkpCRzc?oc=5)
+
+---
 
 ### [Why The Prime Minister Is Wrong About Sugar](https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/)
 

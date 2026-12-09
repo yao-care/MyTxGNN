@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Valsartan. 6 indikasi diramal."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Berita berkaitan Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Valsartan?">
-<strong>Valsartan</strong> kini mempunyai <strong>1 berita</strong> dan 6 indikasi diramal.
+<strong>Valsartan</strong> kini mempunyai <strong>2 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Valsartan dengan berita kesih
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Jangkaan yang tinggi terhadap strategi baharu untuk mengawal hipertensi dan diabetes.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSi1HTTlScGRGQXVSNFBXbWh3OEZ6Yy02NGh1ZmZ3UWJYMFlqUlBHV3ZrckRmX2VZZUY1SlFZWWlLaDdOWDdZQm1YeXpwQzR0NlVqZG9weU5Ocm9sTU9rc1pUQjdSY0NXX0dlaFVTM09yU29lbTNrNlFaMVNaTGlPYjhzZC04V3pRcjBPZ3loU3FzRjJ4Q2VhNkpCRzc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensi</span>
+
+<span class="news-basis">Kaitan: “hipertensi” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSi1HTTlScGRGQXVSNFBXbWh3OEZ6Yy02NGh1ZmZ3UWJYMFlqUlBHV3ZrckRmX2VZZUY1SlFZWWlLaDdOWDdZQm1YeXpwQzR0NlVqZG9weU5Ocm9sTU9rc1pUQjdSY0NXX0dlaFVTM09yU29lbTNrNlFaMVNaTGlPYjhzZC04V3pRcjBPZ3loU3FzRjJ4Q2VhNkpCRzc?oc=5)
+
+---
 
 ### [Wanita itu mengalami serangan jantung selepas episod hipertensi.](https://news.google.com/rss/articles/CBMiggFBVV95cUxObHBOOG91SzJfeFQ0NFdhYkRoRFNCN240NjdGcVZZUFdSNnhKNnhGaU9lZkpldmtDdHlDVUsxR3Q3WVpldlNmeEJJVWRXTXdDR3VzaUlCTHpxUWduRlBNc1B1cC0yRURQZEtxQVFYMFdZdkdfbmRTcFh3R3pvRW5fdXNn?oc=5)
 

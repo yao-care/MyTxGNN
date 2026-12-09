@@ -1,7 +1,142 @@
 {
-  "generated": "2026-12-09T02:08:37.706856+00:00",
-  "count": 78,
+  "generated": "2026-12-09T15:30:58.897185+00:00",
+  "count": 82,
   "news": [
+    {
+      "id": "4b3412ac0cd8",
+      "title": "Menggunakan AI pada gelang pintar untuk saringan awal penyakit kardiovaskular",
+      "published": "2026-12-09T10:25:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGRoNGp3dHZHUlVQZWV4TFdtZi00U1ppQmRIdzVBODNlZmM3aUlZZE90eGlCalhtb0tIZ016aF8wQVkyMFgzN25acVFOalZzS1JGMGxtQ01XWF9taEw3R2VYR29EUVQ3ak5CNkdQYnNmSXlMZm5yRjQ0TTBzZkdPLTJDR1pVQkpva2tJRmI3Y0ZWOVZFdThnZXhENFh5ODA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0bfadbd1c368",
+      "title": "Gia Lai: Lebih 100 doktor menerima latihan lanjutan untuk meningkatkan kemahiran rawatan penyakit kardiovaskular mereka.",
+      "published": "2026-12-09T07:34:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3FaSENMZTdXcnJVR3pORTFSY0ZpQmhLdTNJVE1OV0tNektjZ2lpZFhfd3VJWG9nOU9RV0FhaDFjNUU5VDBuNWFHeENZRUdUNWpjWDFtOVF5ZXZSbUc1enM2R3RNejdhZDYxZEVSNnN0Nmx2amZlZXk1QjNwYmplV0tKQUVGT0xrSHB6Y0NZVEo5WnBWNHhQMVJTWFNXeGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13fac6b2333a",
+      "title": "Dua lelaki berusia 42 tahun mengalami serangan jantung berturut-turut: Tanda amaran penyakit kardiovaskular dalam kalangan orang muda.",
+      "published": "2026-12-09T04:25:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY2hsVlBkNGpGNmhjNHVWR1lkTUpSdFBybEJIUnpXNm95Mlp5bFBqc01UU2VCM29OWkltRGhwc0pwajJGM2pMcWpERlBEOW9Td1BPZF9rNWhOeUF0MFEzZmk2OUFMdUswZFdUdUR6djc1enA1aVVvQXA4aGVZN2ZOX01BOHZFTDJrb0pfMzlZaFVESHRxYkRONUhxMWNTbWJORGdCaW5kc2hYeF8tQzNEc0dn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24c654844085",
+      "title": "Jangkaan yang tinggi terhadap strategi baharu untuk mengawal hipertensi dan diabetes.",
+      "published": "2026-12-08T04:33:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSi1HTTlScGRGQXVSNFBXbWh3OEZ6Yy02NGh1ZmZ3UWJYMFlqUlBHV3ZrckRmX2VZZUY1SlFZWWlLaDdOWDdZQm1YeXpwQzR0NlVqZG9weU5Ocm9sTU9rc1pUQjdSY0NXX0dlaFVTM09yU29lbTNrNlFaMVNaTGlPYjhzZC04V3pRcjBPZ3loU3FzRjJ4Q2VhNkpCRzc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensi",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "103a826362de",
+      "title": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.",
+      "published": "2026-12-07T03:04:56+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "penyakit jantung",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "6a061b97822b",
       "title": "Why The Prime Minister Is Wrong About Sugar",
@@ -417,41 +552,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "103a826362de",
-      "title": "Dengan hanya 1% peluang untuk hidup, ibu yang menghidap penyakit jantung kongenital itu telah melahirkan anaknya dengan selamat.",
-      "published": "2026-12-07T03:04:56+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYm02OVI2TDl3LS12TnduWG1BcU9sNlVQaEF6Mnd3bmJGMlZRdlE0NnZSZklkaF9PTWRDemtKRlplcFRDa0xrQzlYVU1HVG90bzdCVnVDRnlzcjk4Q2VNeG9ieHlYMUx0Rl94enpqUXBOU25wNC1xZDBTenZGVFh5aFZaWGF1XzZHQ2Ytd1ROUDR1WWFTa1BlMXNhZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "penyakit jantung",
-          "related_drugs": [
-            {
-              "slug": "doxofylline",
-              "name": "Doxofylline",
-              "url": "/drugs/doxofylline/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "lisinopril",
-              "name": "Lisinopril",
-              "url": "/drugs/lisinopril/"
             }
           ]
         }
