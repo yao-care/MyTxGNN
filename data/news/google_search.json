@@ -1,69 +1,369 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-08T15:55:52.462440+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-09T00:59:25.426579+00:00",
+  "count": 23,
   "queries": [
-    "stenosis trakea",
-    "stenosis tulang belakang lumbar",
-    "strok batang otak",
-    "strok iskemia",
-    "subarachnoid hemorrhage",
-    "subjenis karsinoma payudara seakan-normal",
-    "sumbatan usus",
-    "tag kulit",
-    "takikardia ventrikel",
-    "takikardia ventrikular",
-    "talasemia beta sel sabit",
-    "tekanan darah tinggi paru-paru",
-    "telinga bernanah",
-    "tendinitis kalsifik",
-    "teratoma sista",
-    "tiada lubang dubur",
-    "tifoid",
-    "tiroid berlebihan",
-    "transient ischemic attack",
-    "tremor ortostatik",
-    "tricuspid valve prolapse",
-    "trikotilomania",
-    "trombastenia Glanzmann",
-    "tromboembolisme vena",
-    "trombofilia",
-    "trombofilia warisan",
-    "trombositopenia akibat pemusnahan imun",
-    "tuberkulosis urogenital",
-    "tumor Brenner",
-    "tumor Pancoast",
-    "tumor berkaitan virus herpes manusia 8",
-    "tumor kelenjar air liur",
-    "tumor malignan",
-    "tumor payudara luminal A atau B",
-    "tumor rabdoid",
-    "ulser esofagus",
-    "ulser peptik",
-    "ulser peptik berlubang",
-    "ulser vulva",
-    "urtikaria alergik",
-    "urtikaria papular",
-    "urtikaria sejuk",
-    "usus tersumbat",
-    "vaginitis atrofik",
-    "varis esofagus berdarah",
-    "virus imunodefisiensi simian",
-    "vulvar melanoma",
-    "wabak septisemik",
-    "ADHD",
-    "ADHD jenis kurang perhatian",
-    "AIDS felin",
-    "AIDS kucing",
-    "ALCAPA",
-    "Adenokarsinoma mukinus rektum",
-    "Adenokarsinoma sel jernih ovari",
-    "Agorafobia",
-    "Alopesia",
-    "Alopesia areata",
-    "Amenorea",
-    "Anemia pramatang"
+    "penyakit vaskular periferi",
+    "penyakit vena",
+    "penyakit veno-oklusif hati",
+    "penyakit von Willebrand jenis platelet",
+    "penyakit von Willebrand palsu",
+    "penyalahgunaan barbiturat",
+    "penyalahgunaan halusinogen",
+    "penyempitan arteri koronari",
+    "perforasi ulser peptik",
+    "pergantungan nikotin",
+    "perikoronitis",
+    "pielitis",
+    "pielonefritis",
+    "pielonefritis xantogranulomatosa",
+    "pilorospasma",
+    "plag septisemik",
+    "pneumonia streptokokus",
+    "polimikrogiria parieto-oksipital parasagital bilateral",
+    "polip dubur",
+    "polip endometrium",
+    "polip pita suara",
+    "polip rahim",
+    "porfiria intermiten akut",
+    "pra-eklampsia",
+    "pre-eklampsia teruk",
+    "preeklampsia ringan",
+    "priapisme",
+    "proktitis",
+    "pseudoakondroplasia",
+    "psikosis",
+    "purpura trombositopenik",
+    "purpura trombositopenik trombotik",
+    "rabdomiosarkoma embrionik parameningeal",
+    "radang gusi",
+    "radang konjunktiva",
+    "radang larinks",
+    "radang pankreas",
+    "radang paru-paru pneumocystis",
+    "radang sendi reumatoid",
+    "radang tekak",
+    "radang tendon",
+    "renal hypoplasia",
+    "retinopati diabetik",
+    "reumatoid artritis",
+    "riket hipofosfatemia keturunan",
+    "rinitis",
+    "rinosinusitis kronik",
+    "sakit jantung",
+    "sakit kepala migrain",
+    "sakit tulang ekor",
+    "salmonelosis",
+    "sariawan mulut",
+    "sarkoma Kaposi",
+    "sarkoma hati",
+    "sarkoma vulva",
+    "sciatica",
+    "scleroderma",
+    "sekatan duodenum",
+    "selesema",
+    "selsema biasa"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 0,
+  "news": [
+    {
+      "id": "4d079505f847",
+      "title": "Seorang lelaki berusia 35 tahun mendapati dia menghidap komplikasi diabetes daripada simptom yang ramai orang terlepas pandang. - Vietnam.vn",
+      "published": "2026-12-06T03:16:22+00:00",
+      "summary": "Seorang lelaki berusia 35 tahun mendapati dia menghidap komplikasi diabetes daripada simptom yang ramai orang terlepas pandang.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEZkMmVRZGxFemdsVEZScEZ2MFNlZVNTUW5pR3RLNVFnRkxWbUk4Q19VdlR3MnVQclV2bUlPQ3BRVnptdExyMEx5QjA4b3FCOWxQSllRNGdhREdxSTRWSlBZZS1RVGk0cWpFY180Z0ZVWl9JSjhzb1RNLWF3ckt5VTNhOGFKVkw5enhOZXRLLTNSWVlyd2x5TXlySjU1TkhCemtsWFloNmRJcXVHRW1R?oc=5"
+        }
+      ],
+      "query": "retinopati diabetik"
+    },
+    {
+      "id": "a8d0b3ba7d27",
+      "title": "Selepas terlepas tangkapan pickleball, lelaki itu mendapati dia hampir buta semasa pemeriksaan perubatan. - Vietnam.vn",
+      "published": "2026-12-05T04:05:09+00:00",
+      "summary": "Selepas terlepas tangkapan pickleball, lelaki itu mendapati dia hampir buta semasa pemeriksaan perubatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYXkzakxORm1pTVVxcjNicjI2dklnTVNmb1NPN1RUMkxZcEtTWXFiWDhrbzZ6UGxJVUZEbWphU05CZGV1MjZxY2tuV3NYOHZqQTVGeVJ1Ty1XQzljZUZOX2hpUVVaUkRUYnNuSl9jcHRBZWJia0ljcUVyckF0OFNsMUI5RVJSYThsV1RpakY4SjVqV0RCQTBEbmoyWnhNRnNaNWxKSUpSMA?oc=5"
+        }
+      ],
+      "query": "retinopati diabetik"
+    },
+    {
+      "id": "28a8f8a6b374",
+      "title": "Ibunda Kris Dayanti dan Yuni Shara Meninggal Dunia, Keluarga Mohon Maaf dan Doa - Akurat.co",
+      "published": "2026-12-08T11:32:36+00:00",
+      "summary": "Ibunda Kris Dayanti dan Yuni Shara Meninggal Dunia, Keluarga Mohon Maaf dan Doa&nbsp;&nbsp;Akurat.co",
+      "sources": [
+        {
+          "name": "Akurat.co",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUZSYTcySVZYamg3SThISDBkMFRkV0JhNjlwMWdpV1ZPaGRIcjdxaDRaTjRUeXpSVnZVUk1JUEdPSW95TUgtZk15YVJDTmpqQVo5ZlNGa1VZU3ZsbHFpWmZ0SUpENWFNSE4zM3k2QlQtT1R2dWNOc0R0SjNLWDZwYnVjcXJhVEV4ZFNDRjVfTzNwX1Q4UlA3ZTN2em1vX3l1eXpoTTdtNURmbHBpdHd6S0F3dnZHVDVN?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "6d913b0a59ef",
+      "title": "1,000 Pakej Bantuan Prihatin PETRONAS untuk mangsa bencana Kelantan - Berita Harian",
+      "published": "2026-12-07T14:01:06+00:00",
+      "summary": "1,000 Pakej Bantuan Prihatin PETRONAS untuk mangsa bencana Kelantan&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMXhycG5ZQW04NVQ3LTFHdGlkSmpBSUZEYUlqX3h5ZUIzS0xBOWJNS29qNWhrVHIyalVPUXdORjh4TTJiSEhDV1RrMTNnNXpxR0lOT0dTVFNpTU9Ub1JlLUlVVFhDeTUxcDJtV1pFMzQzZjRXS3lCdlN1LW1HODNoQXdoVWRaUkQwQ0tJeFlWazAzR0JNN0hpNk9iN1VpR0dtMXBWYnpXV2t6SUVaTEdpTEpSOUFKZW1KRE53UjZoaGM1cF8wSGk1TtIByAFBVV95cUxQMXhycG5ZQW04NVQ3LTFHdGlkSmpBSUZEYUlqX3h5ZUIzS0xBOWJNS29qNWhrVHIyalVPUXdORjh4TTJiSEhDV1RrMTNnNXpxR0lOT0dTVFNpTU9Ub1JlLUlVVFhDeTUxcDJtV1pFMzQzZjRXS3lCdlN1LW1HODNoQXdoVWRaUkQwQ0tJeFlWazAzR0JNN0hpNk9iN1VpR0dtMXBWYnpXV2t6SUVaTEdpTEpSOUFKZW1KRE53UjZoaGM1cF8wSGk1Tg?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "e901f37d8d8d",
+      "title": "Dua guru menangis teresak-esak di mahkamah, permohonan jaminan kes bocor kertas SPM ditolak - Harian Metro",
+      "published": "2026-12-07T05:41:05+00:00",
+      "summary": "Dua guru menangis teresak-esak di mahkamah, permohonan jaminan kes bocor kertas SPM ditolak&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNENVYXJHNjNlZHNxWE82NnlIdlozVVgxWUxpeUR3dHpmSGJWcm5Gbm1Bdnkxc0I0QmJ2dm9seXFlMUhDaEdUUkNyS3draXY3a3k2dy0yMjZSYlVfTlVndFdKcVVxVGpXR1F0M1FMbjlKemxPTG5FbkFxY2lmaEEwT2RhN1VLWkhJTGpDOUlZZ0ZoRWFIMXNyT2VuaEExcXdZd21KWG1yclR3M1hYZU5ER2ZEYndaeG1WeDlRSDhGUDNMTTBudVFhWFJ30gHKAUFVX3lxTE80Q1Vhckc2M2Vkc3FYTzY2eUh2WjNVWDFZTGl5RHd0emZIYlZybkZubUF2eTFzQjRCYnZ2b2x5cWUxSENoR1RSQ3JLd2tpdjdreTZ3LTIyNlJiVV9OVWd0V0pxVXFUaldHUXQzUUxuOUp6bE9MbkVuQXFjaWZoQTBPZGE3VUtaSElMakM5SVlnRmhFYUgxc3JPZW5oQTFxd1l3bUpYbXJyVHczWFhlTkRHZkRid1p4bVZ4OVFIOEZQM0xNMG51UWFYUnc?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "1c20f68c0a49",
+      "title": "Pemandu diserang sakit jantung, kereta terjatuh dalam lubang - Free Malaysia Today",
+      "published": "2026-12-04T15:55:00+00:00",
+      "summary": "Pemandu diserang sakit jantung, kereta terjatuh dalam lubang&nbsp;&nbsp;Free Malaysia Today",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOWd3TmtJREJnQVZnb1k0cURQRDVfUVY4QWRwRV91Sy1Yc3RkWm1KQUVHNXFVd2FWTHgwUmNTV3lIZEVvUElDY0VURHNmOE5uRDBYR2MtNl8tSTU2QmZyQ2ducElOTWEzWEdfMm14S1FZMTFPRVVDT3Z3VTZlVXVSTXEzT0xjYzE1U1UzbnBtSl9GT284VlVZckxDbHFmaUdIM3YtZ21EZ2QyU1VVODJ2NVdiWnc2dmJ1QzdRTEpCUlpUUEZ0aXlaNg?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "b4cfef4d543e",
+      "title": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam - Berita Harian",
+      "published": "2026-12-04T15:43:13+00:00",
+      "summary": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHRsUXVBZktmazJYMHZlYU96M3BXa0haWmhQZ3U3ZDdxclNnQVhCeTE2MTNaaWFDVW9GTVdJQkhIVXpmeUNyeGhrOUlSQy1KS2VrSXlGbmVtbnNmMlJoSy1icEczcVJaZzRJbzlMdHJzUkUtV2xLVjVrbFh0WHg5UkdDRmdINmN2WVBxWTdqbEJVTDJlZDVNTlJLeFlQMm9jN1FkREdXdDFtc2pNeEdwbWhhUXJTcjRhOUNORNIBwgFBVV95cUxPampwNk9LOXRLLTBGNDZSZ0lGWG00d1pRUmdkTFNmX3hfRDgwaHhxeG5GU2dMUjZFOFgzX2dxZUJzay10Yi1FZWpsMFM4S0pjcEo3RENmODZPZ0xiUTV4eHNxa0FuenBqSjVPUGw2VDJwR1RJaTNXbWRjMThyUnpVZ0RZZXVNSUhvbm1DaWRydWRUUHJQNG4zY0RrWkVzV2JKQWYxU1FaQ2FxcHFkSEwxb2w5SWRlODZDcVNrWE9fQ3BLZw?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "7ba719ef96dc",
+      "title": "Pemandu diserang sakit jantung, MPV terjunam ke lubang benam - Buletin TV3",
+      "published": "2026-12-04T15:42:04+00:00",
+      "summary": "Pemandu diserang sakit jantung, MPV terjunam ke lubang benam&nbsp;&nbsp;Buletin TV3",
+      "sources": [
+        {
+          "name": "Buletin TV3",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVhxa2lES0VUU2hLU0ZEcVYxY1prQlh1cnJ5bDNFVndvRmR3aXBaa0hZUWExSG5GQS16SktPem5TWFowT3R3ZTd4RUhKUW5TNGdCdE1lUFFtQTR2UWtHdXUxZUdnRDlsLURNWUpjN2pwemhhSlhlRWRVOWlxVExSR1BKQUZIRzZpN0IycXQ1RnBNSnRrY3l4c0xxVQ?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "bd0f4bfc6c0f",
+      "title": "[VIDEO] Hasrat bantu ibu belum kesampaian | Sinar Harian - Sinar Harian",
+      "published": "2026-12-03T23:50:00+00:00",
+      "summary": "[VIDEO] Hasrat bantu ibu belum kesampaian | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZG9lLU5zYndseXFXZWplaTJDdll5RWxLMUNiTGRqNzRWeEtTZEFYZTZlNmF2c1I0SExmWm1qQ2swek1LSWhRdVBVWmJ3RU5PN1pkX1hOX1JodkkxTUZCbXZYVkRiMU5seUQ4UGwzbXVUYlFQdHBmamlOenhHRERvT0lpYi1iRWZZNDhqMnQ0TjA1emNSbTF4ZTJEelNWNEliX1ZZ0gFcQVVfeXFMUERCcE9xVHJLZXVSV0QyWHdOc0oxbFNLWDZUcDdQNzlnUVpzZWdRU21jN3J3dnlNbGFxRzFkU3FPSFBna1QtQmhqWl9nVEFkcXRLWk4tTng3dzU1aDM?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "e3911ae269f9",
+      "title": "Mangsa banjir di Kuala Terengganu meningkat kepada 151 orang - Berita Harian",
+      "published": "2026-12-03T12:50:53+00:00",
+      "summary": "Mangsa banjir di Kuala Terengganu meningkat kepada 151 orang&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX09pd1ZZZFdVMC1Jclh5RU50c0ZPZmx4c3FTWmNFNUtpNG4tYWRhblZ6TGRZbkpBZGxoRUUxV2FrVlpMa1V5T0Q0STFBUnhtbWZhel9FZXdDZTJYOXd6clpxaGJzanVUZENWdzE3TFR5NXFsYlp0SHN3eVFUMC15clR6QzlycTIx?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "c24ca39e12e0",
+      "title": "'Ayah baru meninggal, saya cuma nak kerja bantu ibu' - Calon SPM terkilan terpaksa duduki semula peperiksaan - Harian Metro",
+      "published": "2026-12-03T09:09:43+00:00",
+      "summary": "'Ayah baru meninggal, saya cuma nak kerja bantu ibu' - Calon SPM terkilan terpaksa duduki semula peperiksaan&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVd5YjdNOWFzU2UtMVROMEQ3RXNxZXBoc044N3hVeEs1SV9DNTFjOUFLUVl6dDRPZzBpYkIxbDFQOFQ4NDFreVhGU2lDVU5uZE1Ic0dWR1J4YmFwdDl2Zml1bi1DSjhTRFNYZWpEUUpUSEU1TVM1UFZJa2JVRWZzczR3dTdGckxjUTZ1Z2I0SnhwV2M1aG81anNPMlh1eVdZYUZ3al9rQUxpTmo1T3gxVlRwakF4b2ZKaHhR0gHAAUFVX3lxTE5USHYyd0QyV1JMSWhIZEtaWUthczBodzl0ZnFaTVI5V0ZHYzZNMEtCVFZBNkNENnhiZlhsUy1qSG9odTVqTE1kVkxrRUVRU0lVcjZZM3o5c2hDalZZS3hERERONEFtX3dZZUtxb0NSbEVIRDdsUHN6MXZyMmY1OXFNMWlpR0dwNmllNjRrTjAzTWltM01fNElsbW9TaTNmYlZJLXM0Ums0NlY5OWhsMFIwNFhQbDJKdm85bjREQWdyVg?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "d03859be7754",
+      "title": "Kertas SPM Bocor: Menteri KDN Dedah Laporan 'Fresh' Ketua Polis Perak \n\n#malaysiagazette #dewanrakyat #kertasSPM2026bocor \n\nVideo: Aqira Azemi - Facebook",
+      "published": "2026-12-03T05:05:33+00:00",
+      "summary": "Kertas SPM Bocor: Menteri KDN Dedah Laporan 'Fresh' Ketua Polis Perak #malaysiagazette #dewanrakyat #kertasSPM2026bocor Video: Aqira Azemi&nbsp;&nbsp;Facebook",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQmNKblcxM0pXZVUyYklpUmh4WHdMRDFlU0xKOW1ZY1lrYklOZ2JXVXR4bjdOYXNaeFdXS2xRbGVWTEdmTkdlTXdjV3FBR3VkQmVZckNvSlRQXzY3ck56MS1TLVd3dkhTeEJ5SnRzYWZnZG5RYkRjUlRKSElpRUw4RGtYMXBDMVdxZUFnNGhmTkRwNFcxc0E2MXJxM2UxQ2tQVExCR09wVkR6dW4yeHBmakhRTmY3MVJJbkJjRnNnVVhqY01VcmRUTHBmZ29CbTN0Mm54ekVCbU1SaXhCM2c?oc=5"
+        }
+      ],
+      "query": "sakit jantung"
+    },
+    {
+      "id": "9d35afa1da4b",
+      "title": "Lidah saya terasa pedih selama 6 bulan walaupun tiada kecederaan di mulut saya. - Vietnam.vn",
+      "published": "2026-12-03T08:47:36+00:00",
+      "summary": "Lidah saya terasa pedih selama 6 bulan walaupun tiada kecederaan di mulut saya.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnQtNE1FQWdJcjlvSmdTMVFQM3ZkUTQzaDBYS1JFWVotTEpkRUxiMFRxQ2ZCTERLZjhueU9vN0VEcEpfZ2ZaR2Fld1lsZmJ2SzNnUnV6TnMybkpzS3J2di1RWElTQ2ZvVEVWdDE0aGFsVEsxZ08yem1tOEdhZHJOSFJ5X0d0M1BpRVFQM2QwalVCdw?oc=5"
+        }
+      ],
+      "query": "sakit kepala migrain"
+    },
+    {
+      "id": "b31b6dcc2cd5",
+      "title": "New Zealand membantu penternak ayam berwaspada terhadap selesema burung - suaramerdeka.com.my",
+      "published": "2026-12-08T11:42:00+00:00",
+      "summary": "New Zealand membantu penternak ayam berwaspada terhadap selesema burung&nbsp;&nbsp;suaramerdeka.com.my",
+      "sources": [
+        {
+          "name": "suaramerdeka.com.my",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQay16VVJjSXI0OW14VGFhbXhJcjFmTG5vUVhiNlg3d1dBNEJ2YW1paVpjTUM0anZCVGg4ZGVMUFRnZnVyS0lNU2xmNDFYcGtSNTh6Ykx3bW9zQ1BuazEtTjNMdUxMMkNyZWdYZ1AySnZwODZublpTUUtWUjJKdU00TXdnWEtVMTY4SDJUZGpOeHM2Z1JnWlBsdDNwbGFSeEt6REE?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "7d571facedcb",
+      "title": "Laporan pemantauan, tatakelola dan antirasuah dibentang kepada Kabinet esok – KSN - Suara Merdeka",
+      "published": "2026-12-08T10:19:52+00:00",
+      "summary": "Laporan pemantauan, tatakelola dan antirasuah dibentang kepada Kabinet esok – KSN&nbsp;&nbsp;Suara Merdeka",
+      "sources": [
+        {
+          "name": "Suara Merdeka",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUNhT2xiMmhibTA1b25jeHI0UjJFUGlUTTdtS09YaVZ2Qk1XdkRlRE1oRnZwUE9XbUVXRWpBUEw3TUZoRHpUZ1Z0bUNia3RmVEhkWW4tNk9LcjhiM1o4U0UtX3FFT084ZUZ3cVRVX3d6d3NoX3JCeHdCLUVrenY1TGVZMV9lVHRXSlVCaF9lVnlhZGl2MUZ5M1oyU255RFU3YjA1MjVMNFVuZUU?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "db628e596d98",
+      "title": "Tersalah anggap sebagai selesema biasa, wanita itu hampir kehilangan nyawanya akibat demam denggi. - Vietnam.vn",
+      "published": "2026-12-08T05:33:50+00:00",
+      "summary": "Tersalah anggap sebagai selesema biasa, wanita itu hampir kehilangan nyawanya akibat demam denggi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTQ0dU16dVdDeHZtYTN5bjFkTG1qMVZyenFTbkdsR2xNdjdsVGtPZGRLc0c4OGVodmpBZ3Q4UWowYXF4c1dQUHY2MXJXVnktZ292U3lPQnpBTGRpRnRTNWc2bEI0THZpaGw1MlFpWGtjLXZQUV9kM0g1RzZhTTlFWVd0T1BxN2FtSERrVUVMVnNhaUplLXhBcHFTS3JVZw?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "40449a8c60c7",
+      "title": "Varian selesema ancam pertarungan mega Fury-Joshua - Harian Metro",
+      "published": "2026-12-08T00:09:04+00:00",
+      "summary": "Varian selesema ancam pertarungan mega Fury-Joshua&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFFsbjh2TkU2UW92bmRYaDNJbGVVWUtqQ3QyRVQ4Y0V0bnlJbTZGSjI2cjE4MUdPQlloMkVYZjlqa2dvallQaG96WWt3TG1XNGhyeG14dlF3bU9wdmdCbGFyTUJGZVd1MmtCNk4xd1psNGxRdTZuSnM2TXdNbXZwWkhCczNoQ0drZ0hRY2U1MDJETEdaTWQzUzlIU21tNExUNEdraHJn0gGrAUFVX3lxTE0zZHo1NHhrbHZOTTBNYUI2ZVRqM1RlUE9mQVNROVJNYWlpT2F4UUVZSS1yM3A1Nm4waUlBMWs4d3A4N0RNWmY0QnB1WkxhOVM1dDRSYlZaLWpqM0JJZXpmOXJ3RVdaOFZ4TWk5MGNmNVFuUVNiaTRoWEhsVG9rbGtaNlBUNUJTLVpQWmRrQVJCdE5WOUNmZXhFTFp0MGMtV3lmN1BXY280NmVqZw?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "cf6fdfd0ecce",
+      "title": "Varian selesema ancam pertarungan mega Fury-Joshua - Harian Metro",
+      "published": "2026-12-08T00:09:04+00:00",
+      "summary": "Varian selesema ancam pertarungan mega Fury-Joshua&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LYmRIa3VSSlFkazZleVdhVksyN0h5dldEQnZHOTN2ckkxakVjQlFVTVVzdmpraFhhNUhrb2VIMUJpUjBkRmJ6d1VLWWdSRWZlREMzN2I0QWZqN25IaVE?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "e4b832c927b4",
+      "title": "Berhati-hati dengan risiko komplikasi pneumonia apabila anda menghidap selesema bermusim. - Vietnam.vn",
+      "published": "2026-12-07T14:12:33+00:00",
+      "summary": "Berhati-hati dengan risiko komplikasi pneumonia apabila anda menghidap selesema bermusim.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5VE1HTDZfcGZMVC16b1BEQ3dSWEZmYTlwVUJZaElsamF5MHFiSlB3WUlkVzZBSnNTWGFEYmlUOVRDRDBSbllBYURvSG1ka2p3cnR4azctdHVOdFY1eWFhbFNWZHlNREdOVm5xTGxfdTBsWi1WQmhveGowQjI?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "2eb67aa1c90b",
+      "title": "Varian baharu penyebaran COVID-19 di AS. - Vietnam.vn",
+      "published": "2026-12-07T12:11:36+00:00",
+      "summary": "Varian baharu penyebaran COVID-19 di AS.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MVGdEcUZqMjI5azBMRVpmMDhzcVNVT1lKNFk3cXJ6VDFfMDVpUnhzYTlGVndoMGV2alRVRGxiQXN3Y0RzUHRsYVpwZ3NBOGNTenRuWWdfTFM3aFZybnR6WmhMdmZfMV8tTTBJMTNEbzMzaWoxM0E?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "e8cb3857cb67",
+      "title": "Kecederaan TSV 1860 München: siapa yang cedera dan jangkaan tarikh kembali | All Football - 懂球帝",
+      "published": "2026-12-06T08:35:24+00:00",
+      "summary": "Kecederaan TSV 1860 München: siapa yang cedera dan jangkaan tarikh kembali | All Football&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54M1A1aTZrbHFSVHRJU1lPT2FHdHJheWFvVkdzU2ZvN3R4eFRqZFp6a3hwNGsyNkkyZFZWWTU4cnNTdjk4bFZXdklyZWM5SHVJNXhtN3NrSQ?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "2af997f4bb02",
+      "title": "Lebih 400 pemain telah bertanding dalam Kejohanan Pingpong VNTTF ke-2 di Tan Trieu Ward, 2026. - Vietnam.vn",
+      "published": "2026-12-06T06:45:54+00:00",
+      "summary": "Lebih 400 pemain telah bertanding dalam Kejohanan Pingpong VNTTF ke-2 di Tan Trieu Ward, 2026.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjFwcUpXWTJCNXZNM0ZUWmRaNjVMQ0dEZW42MFo0R1ZuRUJhd3NFTmtIS2lfdXZGUmNDa1l2Z1FrbWs1NU1BNmd6RndHVzJhd2JYQTEwN1VYZjVCMkJIeFNOSFVwNGxkNWtYZkNTTUdwUDdBa2IwYUFrMm5xd21MNkdTZzVLUjFsVHNncy1TUVBqWUJ2N0w5dE43QlZFMmwzcklOMllCZklINjMxMEhGVw?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "337a72c8f3b7",
+      "title": "Satu panggilan yang tidak pernah terputus semasa menaiki ambulans telah menyelamatkan jantung seorang bayi. - Vietnam.vn",
+      "published": "2026-12-06T06:01:18+00:00",
+      "summary": "Satu panggilan yang tidak pernah terputus semasa menaiki ambulans telah menyelamatkan jantung seorang bayi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONG0tM205djJkdFpCWUpFNjhKQ3pHSmN4UzdOT0dsbXg5YzktNHE1dmxaZTFWdVhhcFR4VFNIa0lXWmRHNFhGbmR5bDZZV2EwNElfTllzeGx2cjY1QkxrUVNOZGxRUFA1UkFHdWdtOEdNNk5mV2p5M0wybkpsRVlveXBhX0JuMV8tWjh0RDdwSXRELWlobGVqS3BYSjVCc0stQzI4?oc=5"
+        }
+      ],
+      "query": "selesema"
+    }
+  ]
 }

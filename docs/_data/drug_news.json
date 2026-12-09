@@ -207,12 +207,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Berita berkaitan Doxofylline",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/heart-disease/",
       "title": "Berita berkaitan penyakit jantung (heart disease)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/doxorubicin/": [
@@ -267,12 +267,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Berita berkaitan Felodipine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/heart-disease/",
       "title": "Berita berkaitan penyakit jantung (heart disease)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/fludarabine/": [
@@ -303,12 +303,12 @@
     {
       "url": "/news/guaiacol/",
       "title": "Berita berkaitan Guaiacol",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/imiquimod/": [
@@ -375,12 +375,12 @@
     {
       "url": "/news/lisinopril/",
       "title": "Berita berkaitan Lisinopril",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/heart-disease/",
       "title": "Berita berkaitan penyakit jantung (heart disease)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -500,7 +500,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/sofosbuvir/": [

@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan penyakit jantung (heart disease)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang penyakit jantung (heart disease). 7 berita, 3 ubat berkaitan."
+description: "Berita kesihatan tentang penyakit jantung (heart disease). 8 berita, 3 ubat berkaitan."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Berita berkaitan penyakit jantung (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan penyakit jantung (heart disease)?">
-<strong>penyakit jantung (heart disease)</strong> kini mempunyai <strong>7 berita</strong> dan 3 ubat berkaitan.
+<strong>penyakit jantung (heart disease)</strong> kini mempunyai <strong>8 berita</strong> dan 3 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “penyakit jantung�
 </ul>
 </div>
 
-## Berita berkaitan (7)
+## Berita berkaitan (8)
 
 ### [Ramai kanak-kanak kurang upaya dan penyakit jantung di wilayah Nghe An menerima pemeriksaan dan rawatan perubatan percuma.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDNjUXF5S01Bd1ZHaGZTdFU0SHRVMGZ3S0QzSHktbm9aM2x6U1g5M3pocUtOUEhxWWZ3V2FFQTFCNEZOYU56VHJjOG5VUFFuTUQ0LVlpV3dMUGlORV8xNVhCdUcyRjh5OXhDc0EwTDU5RE1YWi1RdFNVd2x6dmxHc3hDcVNnc2JfajZ6d2lQVi1rSFJqcHRPQ0xqRG9rY3pUQTVYU0JZbC1EN1E?oc=5)
 
@@ -80,11 +80,19 @@ Sumber: [Free Malaysia Today](https://news.google.com/rss/articles/CBMiyAFBVV95c
 
 ---
 
-### [Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam - Berita Harian](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xTHBENTlXMTUyWnBCRkJPU1lZSDZOSDJweHUtanFuVlByYzloVDVYNmZjTmhmWkFwbEw5MlA3d0k1N3ZLSjlwMmZBZHFxeFh2QWY4UlFEUUcydW1wQ0FN?oc=5)
+### [Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam - Berita Harian](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHRsUXVBZktmazJYMHZlYU96M3BXa0haWmhQZ3U3ZDdxclNnQVhCeTE2MTNaaWFDVW9GTVdJQkhIVXpmeUNyeGhrOUlSQy1KS2VrSXlGbmVtbnNmMlJoSy1icEczcVJaZzRJbzlMdHJzUkUtV2xLVjVrbFh0WHg5UkdDRmdINmN2WVBxWTdqbEJVTDJlZDVNTlJLeFlQMm9jN1FkREdXdDFtc2pNeEdwbWhhUXJTcjRhOUNORNIBwgFBVV95cUxPampwNk9LOXRLLTBGNDZSZ0lGWG00d1pRUmdkTFNmX3hfRDgwaHhxeG5GU2dMUjZFOFgzX2dxZUJzay10Yi1FZWpsMFM4S0pjcEo3RENmODZPZ0xiUTV4eHNxa0FuenBqSjVPUGw2VDJwR1RJaTNXbWRjMThyUnpVZ0RZZXVNSUhvbm1DaWRydWRUUHJQNG4zY0RrWkVzV2JKQWYxU1FaQ2FxcHFkSEwxb2w5SWRlODZDcVNrWE9fQ3BLZw?oc=5)
 
 2026-12-04
 
-Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xTHBENTlXMTUyWnBCRkJPU1lZSDZOSDJweHUtanFuVlByYzloVDVYNmZjTmhmWkFwbEw5MlA3d0k1N3ZLSjlwMmZBZHFxeFh2QWY4UlFEUUcydW1wQ0FN?oc=5) · [Berita Harian](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHRsUXVBZktmazJYMHZlYU96M3BXa0haWmhQZ3U3ZDdxclNnQVhCeTE2MTNaaWFDVW9GTVdJQkhIVXpmeUNyeGhrOUlSQy1KS2VrSXlGbmVtbnNmMlJoSy1icEczcVJaZzRJbzlMdHJzUkUtV2xLVjVrbFh0WHg5UkdDRmdINmN2WVBxWTdqbEJVTDJlZDVNTlJLeFlQMm9jN1FkREdXdDFtc2pNeEdwbWhhUXJTcjRhOUNORNIBwgFBVV95cUxPampwNk9LOXRLLTBGNDZSZ0lGWG00d1pRUmdkTFNmX3hfRDgwaHhxeG5GU2dMUjZFOFgzX2dxZUJzay10Yi1FZWpsMFM4S0pjcEo3RENmODZPZ0xiUTV4eHNxa0FuenBqSjVPUGw2VDJwR1RJaTNXbWRjMThyUnpVZ0RZZXVNSUhvbm1DaWRydWRUUHJQNG4zY0RrWkVzV2JKQWYxU1FaQ2FxcHFkSEwxb2w5SWRlODZDcVNrWE9fQ3BLZw?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMivgFBVV95cUxPZkVmZU1qRnhSNmpsbHBfdTREMFR5ZUVkNWtQbFlFZkpNbkZQYnJTakVGejNqWVdURThnRmU3ckxpc3hHOW8zTTJ4MWJsbVgtdE9QRVdYSlZ0ZWdRUVhqM0cwS1ZzekhSV1M4Q3YzYzlGbTNoNnBNN0sxbXFtWnhOZmtGcDVvXzgyWFJnbG1pN0FLZ0kwb1NhVVdKU3ljSE9aOVlGQmdYZ19Ka3JNbUF6amxGbVpIQ3hSNG5BX2VB0gG-AUFVX3lxTE9mRWZlTWpGeFI2amxscF91NEQwVHllRWQ1a1BsWUVmSk1uRlBiclNqRUZ6M2pZV1RFOGdGZTdyTGlzeEc5bzNNMngxYmxtWC10T1BFV1hKVnRlZ1FRWGozRzBLVnN6SFJXUzhDdjNjOUZtM2g2cE03SzFtcW1aeE5ma0ZwNW9fODJYUmdsbWk3QUtnSTBvU2FVV0pTeWNIT1o5WUZCZ1hnX0prck1tQXpqbEZtWkhDeFI0bkFfZUE?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wYWlBaWw0dzl1Vm1FdHVwc200b081akhCUDRYNXpSTEUtempxcm1ZUWlleUI3OGg3MkZka0k2NlFKbGFKX1g5ajNHNUVJdzhaLWI4UDZBbUllY0lhSVE?oc=5)
+Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHRsUXVBZktmazJYMHZlYU96M3BXa0haWmhQZ3U3ZDdxclNnQVhCeTE2MTNaaWFDVW9GTVdJQkhIVXpmeUNyeGhrOUlSQy1KS2VrSXlGbmVtbnNmMlJoSy1icEczcVJaZzRJbzlMdHJzUkUtV2xLVjVrbFh0WHg5UkdDRmdINmN2WVBxWTdqbEJVTDJlZDVNTlJLeFlQMm9jN1FkREdXdDFtc2pNeEdwbWhhUXJTcjRhOUNORNIBwgFBVV95cUxPampwNk9LOXRLLTBGNDZSZ0lGWG00d1pRUmdkTFNmX3hfRDgwaHhxeG5GU2dMUjZFOFgzX2dxZUJzay10Yi1FZWpsMFM4S0pjcEo3RENmODZPZ0xiUTV4eHNxa0FuenBqSjVPUGw2VDJwR1RJaTNXbWRjMThyUnpVZ0RZZXVNSUhvbm1DaWRydWRUUHJQNG4zY0RrWkVzV2JKQWYxU1FaQ2FxcHFkSEwxb2w5SWRlODZDcVNrWE9fQ3BLZw?oc=5)
+
+---
+
+### [Pemandu diserang sakit jantung, MPV terjunam ke lubang benam - Buletin TV3](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVhxa2lES0VUU2hLU0ZEcVYxY1prQlh1cnJ5bDNFVndvRmR3aXBaa0hZUWExSG5GQS16SktPem5TWFowT3R3ZTd4RUhKUW5TNGdCdE1lUFFtQTR2UWtHdXUxZUdnRDlsLURNWUpjN2pwemhhSlhlRWRVOWlxVExSR1BKQUZIRzZpN0IycXQ1RnBNSnRrY3l4c0xxVQ?oc=5)
+
+2026-12-04
+
+Sumber: [Buletin TV3](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVhxa2lES0VUU2hLU0ZEcVYxY1prQlh1cnJ5bDNFVndvRmR3aXBaa0hZUWExSG5GQS16SktPem5TWFowT3R3ZTd4RUhKUW5TNGdCdE1lUFFtQTR2UWtHdXUxZUdnRDlsLURNWUpjN2pwemhhSlhlRWRVOWlxVExSR1BKQUZIRzZpN0IycXQ1RnBNSnRrY3l4c0xxVQ?oc=5)
 
 ---
 

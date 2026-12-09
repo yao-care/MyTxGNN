@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan selesema (common cold)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang selesema (common cold). 12 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang selesema (common cold). 14 berita, 2 ubat berkaitan."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Berita berkaitan selesema (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan selesema (common cold)?">
-<strong>selesema (common cold)</strong> kini mempunyai <strong>12 berita</strong> dan 2 ubat berkaitan.
+<strong>selesema (common cold)</strong> kini mempunyai <strong>14 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “selesema” dan me
 </ul>
 </div>
 
-## Berita berkaitan (12)
+## Berita berkaitan (14)
+
+### [New Zealand membantu penternak ayam berwaspada terhadap selesema burung](https://news.google.com/rss/articles/CBMiogFBVV95cUxQay16VVJjSXI0OW14VGFhbXhJcjFmTG5vUVhiNlg3d1dBNEJ2YW1paVpjTUM0anZCVGg4ZGVMUFRnZnVyS0lNU2xmNDFYcGtSNTh6Ykx3bW9zQ1BuazEtTjNMdUxMMkNyZWdYZ1AySnZwODZublpTUUtWUjJKdU00TXdnWEtVMTY4SDJUZGpOeHM2Z1JnWlBsdDNwbGFSeEt6REE?oc=5)
+
+2026-12-08
+
+Sumber: [suaramerdeka.com.my](https://news.google.com/rss/articles/CBMiogFBVV95cUxQay16VVJjSXI0OW14VGFhbXhJcjFmTG5vUVhiNlg3d1dBNEJ2YW1paVpjTUM0anZCVGg4ZGVMUFRnZnVyS0lNU2xmNDFYcGtSNTh6Ykx3bW9zQ1BuazEtTjNMdUxMMkNyZWdYZ1AySnZwODZublpTUUtWUjJKdU00TXdnWEtVMTY4SDJUZGpOeHM2Z1JnWlBsdDNwbGFSeEt6REE?oc=5)
+
+---
+
+### [Tersalah anggap sebagai selesema biasa, wanita itu hampir kehilangan nyawanya akibat demam denggi.](https://news.google.com/rss/articles/CBMingFBVV95cUxQcTQ0dU16dVdDeHZtYTN5bjFkTG1qMVZyenFTbkdsR2xNdjdsVGtPZGRLc0c4OGVodmpBZ3Q4UWowYXF4c1dQUHY2MXJXVnktZ292U3lPQnpBTGRpRnRTNWc2bEI0THZpaGw1MlFpWGtjLXZQUV9kM0g1RzZhTTlFWVd0T1BxN2FtSERrVUVMVnNhaUplLXhBcHFTS3JVZw?oc=5)
+
+2026-12-08
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQcTQ0dU16dVdDeHZtYTN5bjFkTG1qMVZyenFTbkdsR2xNdjdsVGtPZGRLc0c4OGVodmpBZ3Q4UWowYXF4c1dQUHY2MXJXVnktZ292U3lPQnpBTGRpRnRTNWc2bEI0THZpaGw1MlFpWGtjLXZQUV9kM0g1RzZhTTlFWVd0T1BxN2FtSERrVUVMVnNhaUplLXhBcHFTS3JVZw?oc=5)
+
+---
 
 ### [Varian selesema ancam pertarungan mega Fury-Joshua - Harian Metro](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFFsbjh2TkU2UW92bmRYaDNJbGVVWUtqQ3QyRVQ4Y0V0bnlJbTZGSjI2cjE4MUdPQlloMkVYZjlqa2dvallQaG96WWt3TG1XNGhyeG14dlF3bU9wdmdCbGFyTUJGZVd1MmtCNk4xd1psNGxRdTZuSnM2TXdNbXZwWkhCczNoQ0drZ0hRY2U1MDJETEdaTWQzUzlIU21tNExUNEdraHJn0gGrAUFVX3lxTE0zZHo1NHhrbHZOTTBNYUI2ZVRqM1RlUE9mQVNROVJNYWlpT2F4UUVZSS1yM3A1Nm4waUlBMWs4d3A4N0RNWmY0QnB1WkxhOVM1dDRSYlZaLWpqM0JJZXpmOXJ3RVdaOFZ4TWk5MGNmNVFuUVNiaTRoWEhsVG9rbGtaNlBUNUJTLVpQWmRrQVJCdE5WOUNmZXhFTFp0MGMtV3lmN1BXY280NmVqZw?oc=5)
 
