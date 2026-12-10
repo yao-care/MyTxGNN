@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan penyakit jantung (heart disease)"
+title: "Berita berkaitan sakit jantung (heart disease)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang penyakit jantung (heart disease). 8 berita, 3 ubat berkaitan."
+description: "Berita kesihatan tentang sakit jantung (heart disease). 9 berita, 3 ubat berkaitan."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
-# Berita berkaitan penyakit jantung (heart disease)
+# Berita berkaitan sakit jantung (heart disease)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan penyakit jantung (heart disease)?">
-<strong>penyakit jantung (heart disease)</strong> kini mempunyai <strong>8 berita</strong> dan 3 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan sakit jantung (heart disease)?">
+<strong>sakit jantung (heart disease)</strong> kini mempunyai <strong>9 berita</strong> dan 3 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “penyakit jantung” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “sakit jantung” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “penyakit jantung�
 </ul>
 </div>
 
-## Berita berkaitan (8)
+## Berita berkaitan (9)
+
+### [Khairul derita sakit jantung, perlu dana RM100,000 - Kosmo Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUZjRENiMzhlUmZVdnBTUVN2OTZVV3NCZDhCbUxzejJhNnk2NTNzTlhyZmlIMHI3cXpUZ2p4YWFiZ095bmljREVhU3ROUklhTW1QTVBUd1N3WkpjMWNhNjV5cU1kd2NHeGwtbk1GaXhnZ0Q2RG9HUlI3SE5IeE5WX1lVcjdpdmVZM3BrWHhB?oc=5)
+
+2026-12-10
+
+Sumber: [Kosmo Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUZjRENiMzhlUmZVdnBTUVN2OTZVV3NCZDhCbUxzejJhNnk2NTNzTlhyZmlIMHI3cXpUZ2p4YWFiZ095bmljREVhU3ROUklhTW1QTVBUd1N3WkpjMWNhNjV5cU1kd2NHeGwtbk1GaXhnZ0Q2RG9HUlI3SE5IeE5WX1lVcjdpdmVZM3BrWHhB?oc=5)
+
+---
 
 ### [Ramai kanak-kanak kurang upaya dan penyakit jantung di wilayah Nghe An menerima pemeriksaan dan rawatan perubatan percuma.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDNjUXF5S01Bd1ZHaGZTdFU0SHRVMGZ3S0QzSHktbm9aM2x6U1g5M3pocUtOUEhxWWZ3V2FFQTFCNEZOYU56VHJjOG5VUFFuTUQ0LVlpV3dMUGlORV8xNVhCdUcyRjh5OXhDc0EwTDU5RE1YWi1RdFNVd2x6dmxHc3hDcVNnc2JfajZ6d2lQVi1rSFJqcHRPQ0xqRG9rY3pUQTVYU0JZbC1EN1E?oc=5)
 

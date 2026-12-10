@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Ledipasvir. 10 indikasi diramal."
 permalink: /news/ledipasvir/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Berita berkaitan Ledipasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Ledipasvir?">
-<strong>Ledipasvir</strong> kini mempunyai <strong>1 berita</strong> dan 10 indikasi diramal.
+<strong>Ledipasvir</strong> kini mempunyai <strong>2 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Ledipasvir dengan berita kesi
 <p><a href="{{ '/drugs/ledipasvir/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Kemas kini berita kesihatan 9 Disember: Amaran tentang risiko kanser hati pada penghidap hepatitis B kronik.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUJZdG9aUFNMbXBRSkl3VkFBeVNnc0pXd3ZDZTNEWjI2RGhfdGZWYy1GcnVObW5YMDlwcm83bVlOSDFqaXp6SElIdUFGYUtlU0RYVlZxM1pTZjNSOHA5eFZxbTVqMEJpSGV0NDFnZ3BaMkQ5Ynk4N3oxRnY0VklSTjRkY3VnenlhZHlKakYyZTFXSTFUekdoVjRFVHpJeHpzcUZzdFViMWhHUDNZVnc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">kanser</span> <span class="news-indication-tag">hepatitis B</span> <span class="news-indication-tag">hepatitis B kronik</span>
+
+<span class="news-basis">Kaitan: “hepatitis B” → indikasi ramalan “Jangkitan virus hepatitis B (hepatitis B virus infection)” (L2); “hepatitis B kronik” → indikasi ramalan “chronic hepatitis B virus infection” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUJZdG9aUFNMbXBRSkl3VkFBeVNnc0pXd3ZDZTNEWjI2RGhfdGZWYy1GcnVObW5YMDlwcm83bVlOSDFqaXp6SElIdUFGYUtlU0RYVlZxM1pTZjNSOHA5eFZxbTVqMEJpSGV0NDFnZ3BaMkQ5Ynk4N3oxRnY0VklSTjRkY3VnenlhZHlKakYyZTFXSTFUekdoVjRFVHpJeHpzcUZzdFViMWhHUDNZVnc?oc=5)
+
+---
 
 ### [Mengabaikan hepatitis B boleh menyebabkan perkembangan kanser hati secara senyap.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5)
 

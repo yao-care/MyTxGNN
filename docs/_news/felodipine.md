@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Felodipine. 5 indikasi diramal."
 permalink: /news/felodipine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Berita berkaitan Felodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Felodipine?">
-<strong>Felodipine</strong> kini mempunyai <strong>8 berita</strong> dan 5 indikasi diramal.
+<strong>Felodipine</strong> kini mempunyai <strong>9 berita</strong> dan 5 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Felodipine dengan berita kesi
 <p><a href="{{ '/drugs/felodipine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (8)
+## Berita berkaitan (9)
+
+### [Khairul derita sakit jantung, perlu dana RM100,000 - Kosmo Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUZjRENiMzhlUmZVdnBTUVN2OTZVV3NCZDhCbUxzejJhNnk2NTNzTlhyZmlIMHI3cXpUZ2p4YWFiZ095bmljREVhU3ROUklhTW1QTVBUd1N3WkpjMWNhNjV5cU1kd2NHeGwtbk1GaXhnZ0Q2RG9HUlI3SE5IeE5WX1lVcjdpdmVZM3BrWHhB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">sakit jantung</span>
+
+<span class="news-basis">Kaitan: “sakit jantung” → indikasi ramalan “chronic pulmonary heart disease” (L4)</span>
+
+Sumber: [Kosmo Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUZjRENiMzhlUmZVdnBTUVN2OTZVV3NCZDhCbUxzejJhNnk2NTNzTlhyZmlIMHI3cXpUZ2p4YWFiZ095bmljREVhU3ROUklhTW1QTVBUd1N3WkpjMWNhNjV5cU1kd2NHeGwtbk1GaXhnZ0Q2RG9HUlI3SE5IeE5WX1lVcjdpdmVZM3BrWHhB?oc=5)
+
+---
 
 ### [Ramai kanak-kanak kurang upaya dan penyakit jantung di wilayah Nghe An menerima pemeriksaan dan rawatan perubatan percuma.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDNjUXF5S01Bd1ZHaGZTdFU0SHRVMGZ3S0QzSHktbm9aM2x6U1g5M3pocUtOUEhxWWZ3V2FFQTFCNEZOYU56VHJjOG5VUFFuTUQ0LVlpV3dMUGlORV8xNVhCdUcyRjh5OXhDc0EwTDU5RE1YWi1RdFNVd2x6dmxHc3hDcVNnc2JfajZ6d2lQVi1rSFJqcHRPQ0xqRG9rY3pUQTVYU0JZbC1EN1E?oc=5)
 

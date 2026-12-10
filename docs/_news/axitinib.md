@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Axitinib. 4 indikasi diramal."
 permalink: /news/axitinib/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # Berita berkaitan Axitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Axitinib?">
-<strong>Axitinib</strong> kini mempunyai <strong>25 berita</strong> dan 4 indikasi diramal.
+<strong>Axitinib</strong> kini mempunyai <strong>34 berita</strong> dan 4 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,97 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Axitinib dengan berita kesiha
 <p><a href="{{ '/drugs/axitinib/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (25)
+## Berita berkaitan (34)
+
+### [Kementerian Kesihatan: Membangunkan rancangan untuk menubuhkan sebuah hospital khusus bagi merawat kanser kanak-kanak.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTFQOVZTcktONkJjZTZBVHEtaDZ1TWdDT0lHNDVQS1lxazhLTjhCSnF0MThnWkhUb3lEbG9xbFk2UGs0RkEwdFNNdWtidE9vSmxGX3pDRGtpV2VHS1NCNWlhT1dtZXZRU0h1blptVnRWcmZueGE2UEFZdGt5WEg0SGp4OExJd2M2Z1RERWw1SkNveTVZMThhbg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTFQOVZTcktONkJjZTZBVHEtaDZ1TWdDT0lHNDVQS1lxazhLTjhCSnF0MThnWkhUb3lEbG9xbFk2UGs0RkEwdFNNdWtidE9vSmxGX3pDRGtpV2VHS1NCNWlhT1dtZXZRU0h1blptVnRWcmZueGE2UEFZdGt5WEg0SGp4OExJd2M2Z1RERWw1SkNveTVZMThhbg?oc=5)
+
+---
+
+### [Dengan sejarah keluarga yang menghidap kanser kolon, lelaki berusia 63 tahun itu menemui kansernya lebih awal hasil daripada amalan ini.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUhxY2gzMnZ2Q05ISW00Y1hicGlYNjhIenEyOW9qNDkyS3BjRlNNVlptRkdoak9WRG9xczkyam80bDJ5cWp3QUI3OEZfRTlkUHFDSzlMTllUaXRvcmF3SV80M2I1VDY2VHZRZEJ0clAtczZpNDhyRzgxY0FhWk9wRno5b2RpWFduVmtYSVpDcjRaWGhYOGl2Wjk1VHBsbHFuZDdNckp3WUNhWlZha3FJQUd0eG01N3BSYTd1TkNjNUh2QQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUhxY2gzMnZ2Q05ISW00Y1hicGlYNjhIenEyOW9qNDkyS3BjRlNNVlptRkdoak9WRG9xczkyam80bDJ5cWp3QUI3OEZfRTlkUHFDSzlMTllUaXRvcmF3SV80M2I1VDY2VHZRZEJ0clAtczZpNDhyRzgxY0FhWk9wRno5b2RpWFduVmtYSVpDcjRaWGhYOGl2Wjk1VHBsbHFuZDdNckp3WUNhWlZha3FJQUd0eG01N3BSYTd1TkNjNUh2QQ?oc=5)
+
+---
+
+### [Pengendali Norwich City disahkan menghidap kanser - Harian Metro](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRExyMU81XzNUejlsWHFLS2lWWEpYWExDNGZESFpZSVRVVjhiRndTWEtUUTlqRXFnbnZ6THh3QmZlRksybmF2aTBuWFNWdGFUVnlXY3JocVR0SUNTNE5JY1ZpSklWcHhPR0wzUkxCNjlFRE0tUnFfeGtiRFY4UVJ0RExVRTZQd0RGN3pHNlVmYUdSTk91aEgwTnlsclVhVGtfWFJIb0VFVFJPVVRYRU1kOWtR0gGyAUFVX3lxTE9ETHIxTzVfM1R6OWxYcUtLaVZYSlhYTEM0ZkRIWllJVFVWOGJGd1NYS1RROWpFcWdudnpMeHdCZmVGSzJuYXZpMG5YU1Z0YVRWeVdjcmhxVHRJQ1M0TkljVmlKSVZweE9HTDNSTEI2OUVETS1ScV94a2JEVjhRUnRETFVFNlB3REY3ekc2VWZhR1JOT3VoSDBOeWxyVWFUa19YUkhvRUVUUk9VVFhFTWQ5a1E?oc=5)
+
+2026-12-09 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRExyMU81XzNUejlsWHFLS2lWWEpYWExDNGZESFpZSVRVVjhiRndTWEtUUTlqRXFnbnZ6THh3QmZlRksybmF2aTBuWFNWdGFUVnlXY3JocVR0SUNTNE5JY1ZpSklWcHhPR0wzUkxCNjlFRE0tUnFfeGtiRFY4UVJ0RExVRTZQd0RGN3pHNlVmYUdSTk91aEgwTnlsclVhVGtfWFJIb0VFVFJPVVRYRU1kOWtR0gGyAUFVX3lxTE9ETHIxTzVfM1R6OWxYcUtLaVZYSlhYTEM0ZkRIWllJVFVWOGJGd1NYS1RROWpFcWdudnpMeHdCZmVGSzJuYXZpMG5YU1Z0YVRWeVdjcmhxVHRJQ1M0TkljVmlKSVZweE9HTDNSTEI2OUVETS1ScV94a2JEVjhRUnRETFVFNlB3REY3ekc2VWZhR1JOT3VoSDBOeWxyVWFUa19YUkhvRUVUUk9VVFhFTWQ5a1E?oc=5)
+
+---
+
+### [Philippe Clement: Saya disahkan menghidap kanser pankreas dan akan menjalani kemoterapi](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzYmtvQ1FfVFFod21qbWZwaFhpR3hxbVVRQVVwSFhZN3F4NXNhYXhxbXotdmthcVgzeTY5MkNfV01MZk9SeE5tTlVvOHJVRUtvVkcxSUNwdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
+
+Sumber: [懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzYmtvQ1FfVFFod21qbWZwaFhpR3hxbVVRQVVwSFhZN3F4NXNhYXhxbXotdmthcVgzeTY5MkNfV01MZk9SeE5tTlVvOHJVRUtvVkcxSUNwdw?oc=5)
+
+---
+
+### [Kementerian dan agensi kerajaan telah mengadakan mesyuarat bagi membincangkan rancangan untuk membina sebuah hospital khusus bagi merawat kanser kanak-kanak.](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVNRVzBsNVExMWNsVTNIdXVrSVRsWFIyYjVNZFBXY3NPd1pFNm9yRUhTRHE3MzhaTFg2QlhLZTJ6Rm0tVEdnbm81ajlrOWx0MU9mN2pidkFZV0ZXVTVOdFM4WFdQVDVTVUY1aGl2dU5qZERFa1lFaDVlZ0g0ekxzaVcwZmVUNllIV3FCRUFscnVCTGFBeEpIdmsyMHlLcS1PSllrWkRHaENrOEhLbm44?oc=5)
+
+2026-12-09 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVNRVzBsNVExMWNsVTNIdXVrSVRsWFIyYjVNZFBXY3NPd1pFNm9yRUhTRHE3MzhaTFg2QlhLZTJ6Rm0tVEdnbm81ajlrOWx0MU9mN2pidkFZV0ZXVTVOdFM4WFdQVDVTVUY1aGl2dU5qZERFa1lFaDVlZ0g0ekxzaVcwZmVUNllIV3FCRUFscnVCTGFBeEpIdmsyMHlLcS1PSllrWkRHaENrOEhLbm44?oc=5)
+
+---
+
+### [Wakil dari Da Nang: Kita tidak sepatutnya menunggu sehingga pesakit kanser mencapai peringkat terminal sebelum memberikan sokongan.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSE53dlZIQVlnMEJLY2J6Q3M2SjJrY0p6Y0pLa0JSTE9sQWl4NWVPeUdQdGg2VnRkMVdkTTlhQ1VmcTI4TTY0U3VXdjJsaHZ5M2RYRXdCUWt1akRZd21LZnJiWVFqRGxOZWFTcXpEbVdEWEJnMkhzV2FRVDZ5WmhNQzRRdUc0bllNR1Bha0huYWtqWU5JWkM3LXgtUVRzRFEwYnc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSE53dlZIQVlnMEJLY2J6Q3M2SjJrY0p6Y0pLa0JSTE9sQWl4NWVPeUdQdGg2VnRkMVdkTTlhQ1VmcTI4TTY0U3VXdjJsaHZ5M2RYRXdCUWt1akRZd21LZnJiWVFqRGxOZWFTcXpEbVdEWEJnMkhzV2FRVDZ5WmhNQzRRdUc0bllNR1Bha0huYWtqWU5JWkM3LXgtUVRzRFEwYnc?oc=5)
+
+---
+
+### [KPJ Healthcare lancar pusat kanser di Johor, perluas rangkaian rawatan khusus - Traders Union](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEpFY3JxeDZiaDFReW5GR0tJYkhZRWZuUlV3VkNYdGFQenRGNnkyN2lMdWVyQXdxeXh2d2NtbURFdGZCUHdfbXhRdkxvWkNRWUpJMVRZVzZiRUZsZTA1UE5FWVVxWTBmVHJLdDhvLUQ5ZndQZ1V5WjFyd2ZINXpNRFNUbENJYU9JT2hheThyUFpTT3Jyb1FYbHFKeGVpSUVlcWc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
+
+Sumber: [Traders Union](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEpFY3JxeDZiaDFReW5GR0tJYkhZRWZuUlV3VkNYdGFQenRGNnkyN2lMdWVyQXdxeXh2d2NtbURFdGZCUHdfbXhRdkxvWkNRWUpJMVRZVzZiRUZsZTA1UE5FWVVxWTBmVHJLdDhvLUQ5ZndQZ1V5WjFyd2ZINXpNRFNUbENJYU9JT2hheThyUFpTT3Jyb1FYbHFKeGVpSUVlcWc?oc=5)
+
+---
+
+### [Kemas kini berita kesihatan 9 Disember: Amaran tentang risiko kanser hati pada penghidap hepatitis B kronik.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUJZdG9aUFNMbXBRSkl3VkFBeVNnc0pXd3ZDZTNEWjI2RGhfdGZWYy1GcnVObW5YMDlwcm83bVlOSDFqaXp6SElIdUFGYUtlU0RYVlZxM1pTZjNSOHA5eFZxbTVqMEJpSGV0NDFnZ3BaMkQ5Ynk4N3oxRnY0VklSTjRkY3VnenlhZHlKakYyZTFXSTFUekdoVjRFVHpJeHpzcUZzdFViMWhHUDNZVnc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">kanser</span> <span class="news-indication-tag">hepatitis B</span> <span class="news-indication-tag">hepatitis B kronik</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUJZdG9aUFNMbXBRSkl3VkFBeVNnc0pXd3ZDZTNEWjI2RGhfdGZWYy1GcnVObW5YMDlwcm83bVlOSDFqaXp6SElIdUFGYUtlU0RYVlZxM1pTZjNSOHA5eFZxbTVqMEJpSGV0NDFnZ3BaMkQ5Ynk4N3oxRnY0VklSTjRkY3VnenlhZHlKakYyZTFXSTFUekdoVjRFVHpJeHpzcUZzdFViMWhHUDNZVnc?oc=5)
+
+---
+
+### [KPJ Healthcare lancar pusat kecemerlangan kanser pertama di JSH](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTk1na2VoclFVSzdQdS1GeGlMZzYxci1OZG9rdmJsdDdRcDY2SXhKU0g2UWdXMzhFV2ZkUHVmWS1WX3RvVk1zTERjTjJTb0pIRDZUZjZTVklpNk4tQThXTUp5LWstaGtYT2hOS3hsQkhXSnczLXl6ZVlCNzY0OEc0cFV5OGdaY08zaTkxOGJKM0txNFVtMW5zT2xIbHN1WXBodVV6d3pB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L4)</span>
+
+Sumber: [MalaysiaGazette](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTk1na2VoclFVSzdQdS1GeGlMZzYxci1OZG9rdmJsdDdRcDY2SXhKU0g2UWdXMzhFV2ZkUHVmWS1WX3RvVk1zTERjTjJTb0pIRDZUZjZTVklpNk4tQThXTUp5LWstaGtYT2hOS3hsQkhXSnczLXl6ZVlCNzY0OEc0cFV5OGdaY08zaTkxOGJKM0txNFVtMW5zT2xIbHN1WXBodVV6d3pB?oc=5) · [Malaysia Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxOalhqZnVMUW1wVnVRcC04NDJoZzJoXzNlN0t0RC1QVURtMDhrQURVYXY2Tm5tXzJ1TmZ5SG95WGIzVDI0cy1hYXpMTmtXcGlmN2laWFBMSkROOVpfOVd5amdZdjVUd2c0QXNtaW94SDRLNXJob0N2ekhUdGV0R0FudlA5T2t3dmtfS2xBZmU1S2FPTFRSUG95Tzh1QQ?oc=5)
+
+---
 
 ### [Lauk Semalam Punca Kanser Hati? Doktor Jelaskan Fakta Sebenar - Oh! Media](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUwtTG53aGh0Xy03VVY1MGpoTTR4cUlvNVVKelVqdlZRa0tEUzU2TEtwd0hDWGI2R2hONWJ2YnhSU1V1cUltSnM0amM3UEtKYVpLWWlISElIaFNMWkh0UlpRWExTbGRidk0tVW9uMWlQMFJ6RFg4S0dFZFFQcFVMTWVFU1VLYlpQdDNCZThFQXlpenM?oc=5)
 

@@ -51,12 +51,12 @@
     {
       "url": "/news/axitinib/",
       "title": "Berita berkaitan Axitinib",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/baclofen/": [
@@ -111,12 +111,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Berita berkaitan Clofarabine",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/clofazimine/": [
@@ -159,24 +159,24 @@
     {
       "url": "/news/cytarabine/",
       "title": "Berita berkaitan Cytarabine",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Berita berkaitan Dasatinib",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/diazepam/": [
@@ -195,36 +195,36 @@
     {
       "url": "/news/docetaxel/",
       "title": "Berita berkaitan Docetaxel",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/doxofylline/": [
     {
       "url": "/news/doxofylline/",
       "title": "Berita berkaitan Doxofylline",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan penyakit jantung (heart disease)",
-      "count": 8
+      "title": "Berita berkaitan sakit jantung (heart disease)",
+      "count": 9
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Berita berkaitan Doxorubicin",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/ebastine/": [
@@ -255,36 +255,36 @@
     {
       "url": "/news/everolimus/",
       "title": "Berita berkaitan Everolimus",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/felodipine/": [
     {
       "url": "/news/felodipine/",
       "title": "Berita berkaitan Felodipine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan penyakit jantung (heart disease)",
-      "count": 8
+      "title": "Berita berkaitan sakit jantung (heart disease)",
+      "count": 9
     }
   ],
   "/drugs/fludarabine/": [
     {
       "url": "/news/fludarabine/",
       "title": "Berita berkaitan Fludarabine",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/gemcitabine/": [
@@ -315,12 +315,12 @@
     {
       "url": "/news/imiquimod/",
       "title": "Berita berkaitan Imiquimod",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/iohexol/": [
@@ -351,11 +351,16 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Berita berkaitan Ledipasvir",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/chronic-hepatitis-b-virus-infection/",
+      "title": "Berita berkaitan hepatitis B kronik (chronic hepatitis b virus infection)",
       "count": 1
     }
   ],
@@ -363,36 +368,36 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Berita berkaitan Lenalidomide",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/lisinopril/": [
     {
       "url": "/news/lisinopril/",
       "title": "Berita berkaitan Lisinopril",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan penyakit jantung (heart disease)",
-      "count": 8
+      "title": "Berita berkaitan sakit jantung (heart disease)",
+      "count": 9
     }
   ],
   "/drugs/mercaptopurine/": [
     {
       "url": "/news/mercaptopurine/",
       "title": "Berita berkaitan Mercaptopurine",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/methylphenidate/": [
@@ -411,24 +416,24 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Berita berkaitan Ofatumumab",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/oxaliplatin/": [
     {
       "url": "/news/oxaliplatin/",
       "title": "Berita berkaitan Oxaliplatin",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/paclitaxel/": [
@@ -507,11 +512,16 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Berita berkaitan Sofosbuvir",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/chronic-hepatitis-b-virus-infection/",
+      "title": "Berita berkaitan hepatitis B kronik (chronic hepatitis b virus infection)",
       "count": 1
     }
   ],
@@ -531,12 +541,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Berita berkaitan Sunitinib",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/telmisartan/": [
@@ -591,36 +601,36 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Berita berkaitan Velpatasvir",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/vinblastine/": [
     {
       "url": "/news/vinblastine/",
       "title": "Berita berkaitan Vinblastine",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/vinorelbine/": [
     {
       "url": "/news/vinorelbine/",
       "title": "Berita berkaitan Vinorelbine",
-      "count": 25
+      "count": 34
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 25
+      "count": 34
     }
   ],
   "/drugs/vonoprazan/": [

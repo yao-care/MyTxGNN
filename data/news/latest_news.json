@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T15:29:48.373320",
+  "fetched": "2026-12-10T05:56:47.050009",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,34 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 12,
   "items": [
+    {
+      "title": "Malaysia’s Beef Self-Sufficiency Ratio Only 18%: Agriculture Ministry",
+      "url": "https://codeblue.galencentre.org/2026/12/malaysias-beef-self-sufficiency-ratio-only-18-agriculture-ministry/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-10T04:43:26",
+      "summary": "KPKM says Malaysia's self-sufficiency ratio (SSR) for beef or buffalo meat only stands at 18.4%, mutton or lamb at 9.3%, and fresh milk at 81.8%, adding that the setting of SSR targets under the 13MP must be \"realistic\" and supported by clear action plans. The post Malaysia’s Beef Self-Sufficiency Ratio Only 18%: Agriculture Ministry appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
+    {
+      "title": "Give Consumers A Choice: MediAsas Without Cost-Sharing — Dr Mohamed Rafick Khan",
+      "url": "https://codeblue.galencentre.org/2026/12/give-consumers-a-choice-mediasas-without-cost-sharing-dr-mohamed-rafick-khan/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-10T04:00:00",
+      "summary": "Regulation should safeguard consumer interests, promote competition, and enable informed decisions. The post Give Consumers A Choice: MediAsas Without Cost-Sharing — Dr Mohamed Rafick Khan appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
+    {
+      "title": "Dzulkefly: ‘Unreasonable’ To Demand RM20b More For Public Health Care",
+      "url": "https://codeblue.galencentre.org/2026/12/dzulkefly-unreasonable-to-demand-rm20b-more-for-public-health-care/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-10T02:00:00",
+      "summary": "Dr Dzul says it's \"unreasonable\" to increase public health care spending by 1% of Malaysia's GDP because this amounts to RM20 billion today and means taking away allocations from other ministries. \"What you give to A, you can't give to B, C, or D.\" The post Dzulkefly: ‘Unreasonable’ To Demand RM20b More For Public Health Care appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health"
+      ]
+    },
     {
       "title": "Moral Hazard: Copayments Risk Penalising Health-Seeking Behaviour — Dr Vekneswaraj Arumugam",
       "url": "https://codeblue.galencentre.org/2026/12/moral-hazard-copayments-risk-penalising-health-seeking-behaviour-dr-vekneswaraj-arumugam/",
@@ -81,41 +107,23 @@
       ]
     },
     {
-      "title": "Raise UD14 Specialist Allowance To RM3,800 Monthly — Specialist",
-      "url": "https://codeblue.galencentre.org/2026/12/raise-ud14-specialist-allowance-to-rm3800-monthly-specialist/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-08T02:00:00",
-      "summary": "I propose increasing the specialist allowance for UD14 from the current RM2,800 to RM3,800 per month. This represents an approximately 36% increase, an indicative adjustment to help restore the purchasing power lost over the past 15 years. The post Raise UD14 Specialist Allowance To RM3,800 Monthly — Specialist appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "Timelines And Transparency Required To Implement A 6% Persons With Disabilities Workforce In The Civil Service — Dr Amar-Singh HSS et al",
-      "url": "https://codeblue.galencentre.org/2026/12/timelines-and-transparency-required-to-implement-a-6-persons-with-disabilities-workforce-in-the-civil-service-dr-amar-singh-hss-et-al/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-07T08:00:00",
-      "summary": "We need the government to take concerted action to fulfil decades-old promises, as well as new ones, made to persons with disabilities. The post Timelines And Transparency Required To Implement A 6% Persons With Disabilities Workforce In The Civil Service — Dr Amar-Singh HSS et al appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "Private Hospitals Support Affordable Quality Health Care — APHM",
-      "url": "https://codeblue.galencentre.org/2026/12/private-hospitals-support-affordable-quality-health-care-aphm/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-07T07:05:58",
-      "summary": "APHM fully supports the government’s efforts in keeping quality health care affordable for every Malaysian, and has worked closely with the government towards this goal. The post Private Hospitals Support Affordable Quality Health Care — APHM appeared first on CodeBlue .",
+      "title": "New Covid-19 subvariant ‘Perijove’ detected in Malaysia, but not dominant, says MOH",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/10/new-covid-19-subvariant-perijove-detected-in-malaysia-but-not-dominant-says-moh/246637",
+      "source": "Malay Mail",
+      "published": "2026-12-10T01:28:00",
+      "summary": "PUTRAJAYA, Dec 10 — The Health Ministry (MOH) has confirmed the detection of a new SARS-CoV-2 subvariant, PJ.2.1, also k...",
       "keywords_matched": [
-        "health",
-        "hospital",
-        "hospital"
+        "health"
       ]
     },
     {
-      "title": "Indonesian police arrest Malaysian among five in Malaysia-Indonesia drug network bust across Batam, Jakarta and Lombok, seize 2.67kg of meth",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/09/indonesian-police-arrest-malaysian-among-five-in-malaysia-indonesia-drug-network-bust-across-batam-jakarta-and-lombok-seize-267kg-of-meth/246617",
+      "title": "Malaysia set to become an aged nation by 2048: What the White Paper means for you",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/10/malaysia-set-to-become-an-aged-nation-by-2048-what-the-white-paper-means-for-you/246498",
       "source": "Malay Mail",
-      "published": "2026-12-09T11:26:00",
-      "summary": "JAKARTA, Dec 9 — Indonesian police have busted a Malaysia-Indonesia drug trafficking network, arresting five suspects, i...",
+      "published": "2026-12-09T23:00:00",
+      "summary": "KUALA LUMPUR, Dec 10 — Malaysia is getting older, and its healthcare system, social protection and economy must be ready...",
       "keywords_matched": [
-        "drug"
+        "health"
       ]
     }
   ]
