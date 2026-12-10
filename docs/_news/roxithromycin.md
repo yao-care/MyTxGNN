@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Roxithromycin. 8 indikasi diramal."
 permalink: /news/roxithromycin/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Berita berkaitan Roxithromycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Roxithromycin?">
-<strong>Roxithromycin</strong> kini mempunyai <strong>2 berita</strong> dan 8 indikasi diramal.
+<strong>Roxithromycin</strong> kini mempunyai <strong>3 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Roxithromycin dengan berita k
 <p><a href="{{ '/drugs/roxithromycin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Katak Pokok Kusta - 'Pakar' Penyamaran di Pergunungan dan Hutan Vietnam](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlR4QUF1ZXVyWk5hbllsdy1GZ3BUY3M2RUwtdmhfX25NRXVJOURFTmR2bmZDTGxKbGp1M2loaTktQ1hyNDRFanp6MUk4TmxCNUZYZUUzTmhNMXJoZmpQS3dtdHFrOHdHTm50aFdULVoyajRFSUUzb2RuUEc1ZGZkTDlRWFo4RlU?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Kusta</span>
+
+<span class="news-basis">Kaitan: “Kusta” → indikasi ramalan “Kusta (leprosy)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlR4QUF1ZXVyWk5hbllsdy1GZ3BUY3M2RUwtdmhfX25NRXVJOURFTmR2bmZDTGxKbGp1M2loaTktQ1hyNDRFanp6MUk4TmxCNUZYZUUzTmhNMXJoZmpQS3dtdHFrOHdHTm50aFdULVoyajRFSUUzb2RuUEc1ZGZkTDlRWFo4RlU?oc=5)
+
+---
 
 ### [Seorang lelaki yang mengalami ruam selama dua tahun telah didiagnosis menghidap kusta selepas berjumpa ramai doktor.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTg0TVFYT3JrazRzVmVIdlgxam5ZdmhkVlRvekwxQjhPbHNQeUJhNUtJczA0YjN5VjR6OGJGa1d0SVZWTFBUNWtEMEJoUXBJWVNjMHNpbExMcERxUzNpa0piU2JfY21HNHc0blFzV0NSYzV4NG5jeGJORjhGVjhuaE1vYjNDc0pXVzRWVWJRWjZhTE1PZGJTVTFjcFJpT1Vr?oc=5)
 

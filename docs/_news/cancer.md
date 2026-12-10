@@ -3,7 +3,7 @@ layout: default
 title: "Berita berkaitan kanser (cancer)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang kanser (cancer). 34 berita, 17 ubat berkaitan."
+description: "Berita kesihatan tentang kanser (cancer). 35 berita, 17 ubat berkaitan."
 permalink: /news/cancer/
 last_modified_at: 2026-12-10
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan kanser (cancer)?">
-<strong>kanser (cancer)</strong> kini mempunyai <strong>34 berita</strong> dan 17 ubat berkaitan.
+<strong>kanser (cancer)</strong> kini mempunyai <strong>35 berita</strong> dan 17 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “kanser” dan meny
 </ul>
 </div>
 
-## Berita berkaitan (34)
+## Berita berkaitan (35)
 
 ### [Kementerian Kesihatan: Membangunkan rancangan untuk menubuhkan sebuah hospital khusus bagi merawat kanser kanak-kanak.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTFQOVZTcktONkJjZTZBVHEtaDZ1TWdDT0lHNDVQS1lxazhLTjhCSnF0MThnWkhUb3lEbG9xbFk2UGs0RkEwdFNNdWtidE9vSmxGX3pDRGtpV2VHS1NCNWlhT1dtZXZRU0h1blptVnRWcmZueGE2UEFZdGt5WEg0SGp4OExJd2M2Z1RERWw1SkNveTVZMThhbg?oc=5)
 
@@ -124,6 +124,14 @@ Sumber: [MalaysiaGazette](https://news.google.com/rss/articles/CBMipgFBVV95cUxOT
 2026-12-07
 
 Sumber: [Oh! Media](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUwtTG53aGh0Xy03VVY1MGpoTTR4cUlvNVVKelVqdlZRa0tEUzU2TEtwd0hDWGI2R2hONWJ2YnhSU1V1cUltSnM0amM3UEtKYVpLWWlISElIaFNMWkh0UlpRWExTbGRidk0tVW9uMWlQMFJ6RFg4S0dFZFFQcFVMTWVFU1VLYlpQdDNCZThFQXlpenM?oc=5)
+
+---
+
+### [Budak lelaki berusia 7 tahun yang menghidap kanser menjadi tangan ibunya dan mata neneknya.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVlLazJ6eUJKTUNSUFBVd1ZfMnF6cjNWeHB5SjZIa3NoMHNIWkRyRFJsZzh0cUZGSFk4WG93aEJqbWdBNmpMQk43aHM4bkFVWEpsTVZZeXZGVDI5X051YTN3eThDRjVpTkc5WlZqUGMtT0JLX1YwZ3U2VkZuQmRPcTZLb3pqOW9CSDRIaGJUQ09Rc28?oc=5)
+
+2026-12-07
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVlLazJ6eUJKTUNSUFBVd1ZfMnF6cjNWeHB5SjZIa3NoMHNIWkRyRFJsZzh0cUZGSFk4WG93aEJqbWdBNmpMQk43aHM4bkFVWEpsTVZZeXZGVDI5X051YTN3eThDRjVpTkc5WlZqUGMtT0JLX1YwZ3U2VkZuQmRPcTZLb3pqOW9CSDRIaGJUQ09Rc28?oc=5)
 
 ---
 

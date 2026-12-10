@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Oxaliplatin?">
-<strong>Oxaliplatin</strong> kini mempunyai <strong>34 berita</strong> dan 4 indikasi diramal.
+<strong>Oxaliplatin</strong> kini mempunyai <strong>35 berita</strong> dan 4 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Oxaliplatin dengan berita kes
 <p><a href="{{ '/drugs/oxaliplatin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (34)
+## Berita berkaitan (35)
 
 ### [Kementerian Kesihatan: Membangunkan rancangan untuk menubuhkan sebuah hospital khusus bagi merawat kanser kanak-kanak.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTFQOVZTcktONkJjZTZBVHEtaDZ1TWdDT0lHNDVQS1lxazhLTjhCSnF0MThnWkhUb3lEbG9xbFk2UGs0RkEwdFNNdWtidE9vSmxGX3pDRGtpV2VHS1NCNWlhT1dtZXZRU0h1blptVnRWcmZueGE2UEFZdGt5WEg0SGp4OExJd2M2Z1RERWw1SkNveTVZMThhbg?oc=5)
 
@@ -135,6 +135,16 @@ Sumber: [MalaysiaGazette](https://news.google.com/rss/articles/CBMipgFBVV95cUxOT
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
 
 Sumber: [Oh! Media](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUwtTG53aGh0Xy03VVY1MGpoTTR4cUlvNVVKelVqdlZRa0tEUzU2TEtwd0hDWGI2R2hONWJ2YnhSU1V1cUltSnM0amM3UEtKYVpLWWlISElIaFNMWkh0UlpRWExTbGRidk0tVW9uMWlQMFJ6RFg4S0dFZFFQcFVMTWVFU1VLYlpQdDNCZThFQXlpenM?oc=5)
+
+---
+
+### [Budak lelaki berusia 7 tahun yang menghidap kanser menjadi tangan ibunya dan mata neneknya.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVlLazJ6eUJKTUNSUFBVd1ZfMnF6cjNWeHB5SjZIa3NoMHNIWkRyRFJsZzh0cUZGSFk4WG93aEJqbWdBNmpMQk43aHM4bkFVWEpsTVZZeXZGVDI5X051YTN3eThDRjVpTkc5WlZqUGMtT0JLX1YwZ3U2VkZuQmRPcTZLb3pqOW9CSDRIaGJUQ09Rc28?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVlLazJ6eUJKTUNSUFBVd1ZfMnF6cjNWeHB5SjZIa3NoMHNIWkRyRFJsZzh0cUZGSFk4WG93aEJqbWdBNmpMQk43aHM4bkFVWEpsTVZZeXZGVDI5X051YTN3eThDRjVpTkc5WlZqUGMtT0JLX1YwZ3U2VkZuQmRPcTZLb3pqOW9CSDRIaGJUQ09Rc28?oc=5)
 
 ---
 

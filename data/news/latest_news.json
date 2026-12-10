@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T05:56:47.050009",
+  "fetched": "2026-12-10T23:32:06.092172",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -9,6 +9,14 @@
   ],
   "total_items": 12,
   "items": [
+    {
+      "title": "Too Old To Work, Too Poor To Retire",
+      "url": "https://codeblue.galencentre.org/2026/12/too-old-to-work-too-poor-to-retire/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-10T06:13:37",
+      "summary": "Without affordable community elder care and formal long-term care financing, Malaysia risks passing financial vulnerability onto the next generation of seniors. The post Too Old To Work, Too Poor To Retire appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
     {
       "title": "Malaysia’s Beef Self-Sufficiency Ratio Only 18%: Agriculture Ministry",
       "url": "https://codeblue.galencentre.org/2026/12/malaysias-beef-self-sufficiency-ratio-only-18-agriculture-ministry/",
@@ -96,34 +104,23 @@
       ]
     },
     {
-      "title": "Produce Timeline To End Contract Doctor System — MMA",
-      "url": "https://codeblue.galencentre.org/2026/12/produce-timeline-to-end-contract-doctor-system-mma/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-08T05:40:07",
-      "summary": "Permanent appointments are crucial in providing doctors with job security, career certainty, and stability, all of which are essential to retaining talent in our public health care system and stemming the brain drain. The post Produce Timeline To End Contract Doctor System — MMA appeared first on CodeBlue .",
+      "title": "Anwar rejects MCA Youth proposal to use trial exam results in place of SPM after paper leaks",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/10/anwar-rejects-mca-youth-proposal-to-use-trial-exam-results-in-place-of-spm-after-paper-leaks/246702",
+      "source": "Malay Mail",
+      "published": "2026-12-10T07:57:00",
+      "summary": "ALOR SETAR، Dec 10 — The government is not in favour of the proposal to use trial examination results as an alternative...",
       "keywords_matched": [
-        "health",
-        "doctor"
+        "trial"
       ]
     },
     {
-      "title": "New Covid-19 subvariant ‘Perijove’ detected in Malaysia, but not dominant, says MOH",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/10/new-covid-19-subvariant-perijove-detected-in-malaysia-but-not-dominant-says-moh/246637",
+      "title": "Suspected mastermind of military-asset drug syndicate arrested in Indonesia",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/10/suspected-mastermind-of-military-asset-drug-syndicate-arrested-in-indonesia/246692",
       "source": "Malay Mail",
-      "published": "2026-12-10T01:28:00",
-      "summary": "PUTRAJAYA, Dec 10 — The Health Ministry (MOH) has confirmed the detection of a new SARS-CoV-2 subvariant, PJ.2.1, also k...",
+      "published": "2026-12-10T07:13:00",
+      "summary": "KUALA LUMPUR, Dec 10 — Indonesian police have arrested a suspected mastermind of a drug-smuggling syndicate accused of u...",
       "keywords_matched": [
-        "health"
-      ]
-    },
-    {
-      "title": "Malaysia set to become an aged nation by 2048: What the White Paper means for you",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/10/malaysia-set-to-become-an-aged-nation-by-2048-what-the-white-paper-means-for-you/246498",
-      "source": "Malay Mail",
-      "published": "2026-12-09T23:00:00",
-      "summary": "KUALA LUMPUR, Dec 10 — Malaysia is getting older, and its healthcare system, social protection and economy must be ready...",
-      "keywords_matched": [
-        "health"
+        "drug"
       ]
     }
   ]

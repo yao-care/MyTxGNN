@@ -27,12 +27,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Berita berkaitan Aprepitant",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/leprosy/",
       "title": "Berita berkaitan Kusta (leprosy)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/atosiban/": [
@@ -51,12 +51,12 @@
     {
       "url": "/news/axitinib/",
       "title": "Berita berkaitan Axitinib",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/baclofen/": [
@@ -75,12 +75,12 @@
     {
       "url": "/news/bicalutamide/",
       "title": "Berita berkaitan Bicalutamide",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/leprosy/",
       "title": "Berita berkaitan Kusta (leprosy)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/bupropion/": [
@@ -111,12 +111,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Berita berkaitan Clofarabine",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/clofazimine/": [
@@ -155,28 +155,40 @@
       "count": 2
     }
   ],
+  "/drugs/cyanocobalamin/": [
+    {
+      "url": "/news/cyanocobalamin/",
+      "title": "Berita berkaitan Cyanocobalamin",
+      "count": 1
+    },
+    {
+      "url": "/news/vitamin-deficiency-disorder/",
+      "title": "Berita berkaitan kekurangan vitamin (vitamin deficiency disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Berita berkaitan Cytarabine",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Berita berkaitan Dasatinib",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/diazepam/": [
@@ -195,12 +207,12 @@
     {
       "url": "/news/docetaxel/",
       "title": "Berita berkaitan Docetaxel",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/doxofylline/": [
@@ -219,12 +231,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Berita berkaitan Doxorubicin",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/ebastine/": [
@@ -243,24 +255,24 @@
     {
       "url": "/news/ergometrine/",
       "title": "Berita berkaitan Ergometrine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/leprosy/",
       "title": "Berita berkaitan Kusta (leprosy)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
       "title": "Berita berkaitan Everolimus",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/felodipine/": [
@@ -279,12 +291,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Berita berkaitan Fludarabine",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/gemcitabine/": [
@@ -315,12 +327,12 @@
     {
       "url": "/news/imiquimod/",
       "title": "Berita berkaitan Imiquimod",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/iohexol/": [
@@ -333,6 +345,18 @@
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
       "count": 3
+    }
+  ],
+  "/drugs/iron/": [
+    {
+      "url": "/news/iron/",
+      "title": "Berita berkaitan Iron",
+      "count": 1
+    },
+    {
+      "url": "/news/vitamin-deficiency-disorder/",
+      "title": "Berita berkaitan kekurangan vitamin (vitamin deficiency disorder)",
+      "count": 1
     }
   ],
   "/drugs/lactulose/": [
@@ -368,12 +392,12 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Berita berkaitan Lenalidomide",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/lisinopril/": [
@@ -392,12 +416,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Berita berkaitan Mercaptopurine",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/methylphenidate/": [
@@ -416,24 +440,24 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Berita berkaitan Ofatumumab",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/oxaliplatin/": [
     {
       "url": "/news/oxaliplatin/",
       "title": "Berita berkaitan Oxaliplatin",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/paclitaxel/": [
@@ -464,12 +488,12 @@
     {
       "url": "/news/pretomanid/",
       "title": "Berita berkaitan Pretomanid",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/leprosy/",
       "title": "Berita berkaitan Kusta (leprosy)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/myocardial-ischemia/",
@@ -493,12 +517,12 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Berita berkaitan Roxithromycin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/leprosy/",
       "title": "Berita berkaitan Kusta (leprosy)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/salbutamol/": [
@@ -541,12 +565,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Berita berkaitan Sunitinib",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/telmisartan/": [
@@ -565,12 +589,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Berita berkaitan Theophylline",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/asthma/",
       "title": "Berita berkaitan asma (asthma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/travoprost/": [
@@ -613,24 +637,24 @@
     {
       "url": "/news/vinblastine/",
       "title": "Berita berkaitan Vinblastine",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/vinorelbine/": [
     {
       "url": "/news/vinorelbine/",
       "title": "Berita berkaitan Vinorelbine",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/vonoprazan/": [

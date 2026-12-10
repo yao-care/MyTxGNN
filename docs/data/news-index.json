@@ -1,7 +1,221 @@
 {
-  "generated": "2026-12-10T05:57:44.317094+00:00",
-  "count": 92,
+  "generated": "2026-12-10T23:33:18.664460+00:00",
+  "count": 96,
   "news": [
+    {
+      "id": "1a014787e0af",
+      "title": "Kekurangan vitamin D dikaitkan dengan tidur yang kurang baik pada orang dewasa yang lebih tua.",
+      "published": "2026-12-09T18:24:10+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR2g1LWFWS251VWt0MXRVVWZDa2NmZjdsT0VvQUhaNkpwdFhNcU5qdDR1Uy10b3Y0c2VHQk5pc1pBRFlSdC01RVp0V3QtOUxEQkR1RE1fV1FSNXNyeC1ta203emVxVWZSbjFCRm9Gek1QSzlhYjRqZk5RWm1BcVJWZ0cwdzZqZTM0Y01MUk5nYm9Hdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "kekurangan vitamin",
+          "related_drugs": [
+            {
+              "slug": "iron",
+              "name": "Iron",
+              "url": "/drugs/iron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "394e1c2a66c1",
+      "title": "Katak Pokok Kusta - 'Pakar' Penyamaran di Pergunungan dan Hutan Vietnam",
+      "published": "2026-12-09T12:32:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlR4QUF1ZXVyWk5hbllsdy1GZ3BUY3M2RUwtdmhfX25NRXVJOURFTmR2bmZDTGxKbGp1M2loaTktQ1hyNDRFanp6MUk4TmxCNUZYZUUzTmhNMXJoZmpQS3dtdHFrOHdHTm50aFdULVoyajRFSUUzb2RuUEc1ZGZkTDlRWFo4RlU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Kusta",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "bicalutamide",
+              "name": "Bicalutamide",
+              "url": "/drugs/bicalutamide/"
+            },
+            {
+              "slug": "ergometrine",
+              "name": "Ergometrine",
+              "url": "/drugs/ergometrine/"
+            },
+            {
+              "slug": "pretomanid",
+              "name": "Pretomanid",
+              "url": "/drugs/pretomanid/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4b3412ac0cd8",
+      "title": "Menggunakan AI pada gelang pintar untuk saringan awal penyakit kardiovaskular",
+      "published": "2026-12-09T10:25:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGRoNGp3dHZHUlVQZWV4TFdtZi00U1ppQmRIdzVBODNlZmM3aUlZZE90eGlCalhtb0tIZ016aF8wQVkyMFgzN25acVFOalZzS1JGMGxtQ01XWF9taEw3R2VYR29EUVQ3ak5CNkdQYnNmSXlMZm5yRjQ0TTBzZkdPLTJDR1pVQkpva2tJRmI3Y0ZWOVZFdThnZXhENFh5ODA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7de3fe10711",
+      "title": "Melaksanakan pencegahan dan pengurusan di \"titik sentuh komuniti\" membantu mengurangkan kadar kematian akibat asma.",
+      "published": "2026-12-09T09:25:34+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1JEMm9pWkFUR2Q2ZXllcmNhZFRuUXVfTVVWRERxUjROd2JLQkJPLXM2RVBXSE8wdzdleTFlLXNvRzdHUG1oUU9uTzloSjFLWERYUGtvLVVJTk81MXJCM0k4dUk4V0NMNzNWQ1oxV0NFcDVSMzFmVnhqMEUtbWxFQi1yaVh0MUJOZmZRVlNWSTFUaGVqTmN0NGh0aGdBTEJJSHdRUWVrcG9adnVFYTdGd2ZFeEIyS0FNYUlzNGs3RFNVdG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2bf759fe92d0",
+      "title": "Budak lelaki berusia 7 tahun yang menghidap kanser menjadi tangan ibunya dan mata neneknya.",
+      "published": "2026-12-07T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVlLazJ6eUJKTUNSUFBVd1ZfMnF6cjNWeHB5SjZIa3NoMHNIWkRyRFJsZzh0cUZGSFk4WG93aEJqbWdBNmpMQk43aHM4bkFVWEpsTVZZeXZGVDI5X051YTN3eThDRjVpTkc5WlZqUGMtT0JLX1YwZ3U2VkZuQmRPcTZLb3pqOW9CSDRIaGJUQ09Rc28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "82fd9e296d47",
       "title": "KPJ Healthcare lancar pusat kecemerlangan kanser pertama di JSH",
@@ -970,31 +1184,6 @@
               "slug": "ledipasvir",
               "name": "Ledipasvir",
               "url": "/drugs/ledipasvir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4b3412ac0cd8",
-      "title": "Menggunakan AI pada gelang pintar untuk saringan awal penyakit kardiovaskular",
-      "published": "2026-12-09T10:25:38+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGRoNGp3dHZHUlVQZWV4TFdtZi00U1ppQmRIdzVBODNlZmM3aUlZZE90eGlCalhtb0tIZ016aF8wQVkyMFgzN25acVFOalZzS1JGMGxtQ01XWF9taEw3R2VYR29EUVQ3ak5CNkdQYnNmSXlMZm5yRjQ0TTBzZkdPLTJDR1pVQkpva2tJRmI3Y0ZWOVZFdThnZXhENFh5ODA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular disease",
-          "keyword": "Penyakit kardiovaskular",
-          "related_drugs": [
-            {
-              "slug": "streptokinase",
-              "name": "Streptokinase",
-              "url": "/drugs/streptokinase/"
             }
           ]
         }

@@ -1,8 +1,47 @@
 {
-  "last_updated": "2026-12-10T05:57:44.204027+00:00",
-  "total_count": 115,
-  "matched_count": 92,
+  "last_updated": "2026-12-10T23:33:18.508295+00:00",
+  "total_count": 124,
+  "matched_count": 96,
   "news": [
+    {
+      "id": "1daa48faf6f8",
+      "title": "Anwar rejects MCA Youth proposal to use trial exam results in place of SPM after paper leaks",
+      "published": "2026-12-10T07:57:00+00:00",
+      "summary": "ALOR SETAR، Dec 10 — The government is not in favour of the proposal to use trial examination results as an alternative...",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/10/anwar-rejects-mca-youth-proposal-to-use-trial-exam-results-in-place-of-spm-after-paper-leaks/246702"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "576b50f46f5f",
+      "title": "Suspected mastermind of military-asset drug syndicate arrested in Indonesia",
+      "published": "2026-12-10T07:13:00+00:00",
+      "summary": "KUALA LUMPUR, Dec 10 — Indonesian police have arrested a suspected mastermind of a drug-smuggling syndicate accused of u...",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/10/suspected-mastermind-of-military-asset-drug-syndicate-arrested-in-indonesia/246692"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "79d2b8028fda",
+      "title": "Too Old To Work, Too Poor To Retire",
+      "published": "2026-12-10T06:13:37+00:00",
+      "summary": "Without affordable community elder care and formal long-term care financing, Malaysia risks passing financial vulnerability onto the next generation of seniors. The post Too Old To Work, Too Poor To Retire appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/too-old-to-work-too-poor-to-retire/"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "fefc49f04c31",
       "title": "Malaysia’s Beef Self-Sufficiency Ratio Only 18%: Agriculture Ministry",
@@ -17,6 +56,32 @@
       "matched_keywords": []
     },
     {
+      "id": "f76dfdfcce25",
+      "title": "Meningkatkan kualiti perkhidmatan refraktif.",
+      "published": "2026-12-10T04:40:09+00:00",
+      "summary": "Meningkatkan kualiti perkhidmatan refraktif.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kTEhwLTUwdVd5TjJIUC1NQmc1TEpfWTVyeVlkWXBPSFlXR3VMc0lnR29GNkx4dllKUWhPZWRpSXRlUmVTN1B3UjJfb29HSFoxR1VBQWdPb2hoV3laVXJxUVVQVnpfN1k5UmtHMC1B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4d43953a8861",
+      "title": "HSOP KKM: Pesakit Hospital Kerajaan Boleh Dapat Rawatan Di Hospital Swasta? - Siakap Keli",
+      "published": "2026-12-10T04:14:41+00:00",
+      "summary": "HSOP KKM: Pesakit Hospital Kerajaan Boleh Dapat Rawatan Di Hospital Swasta?&nbsp;&nbsp;Siakap Keli",
+      "sources": [
+        {
+          "name": "Siakap Keli",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNemZpTVFrbXBjY2JWSVFsRGkwNktpWVd5Yi1xZjNjQmpOY3hreDRBWGd0dExsQ21abWdEMTIwdmt4MDhweEVFMmg1akFqTzlqVXplMEV1amJlVWFXTjl3MmVPRElrTHJXX0pwallaYTFEUEF2LW1aNERpdFdiOGRGZzhuTlp1YkxONmlJZUhkN2VOQklmWllvR3I0WUxieTYxdTg0Znh6VQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "13e47358d605",
       "title": "Give Consumers A Choice: MediAsas Without Cost-Sharing — Dr Mohamed Rafick Khan",
       "published": "2026-12-10T04:00:00+00:00",
@@ -25,6 +90,374 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/give-consumers-a-choice-mediasas-without-cost-sharing-dr-mohamed-rafick-khan/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c6a0eac61cae",
+      "title": "Kita perlu membuat persediaan secara proaktif untuk senario di mana influenza bermusim merebak secara meluas.",
+      "published": "2026-12-10T02:36:53+00:00",
+      "summary": "Kita perlu membuat persediaan secara proaktif untuk senario di mana influenza bermusim merebak secara meluas.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMGJ4SUQtaVgxU3c0d3ZROGVSQy10dlZ6VUFYZ20xYTdWUlYxVzZJcDlnamNiM2xoN1dvNmFWRzAtaC1pOGQwM21MVDJOc3FXQkh4cEJGcE9RMFFrcmFmYm9jOXdBSDVESUJ0TEo4d1FDbUpoNXRmckNQbWtXcGJod253QQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a947433e479a",
+      "title": "Dzulkefly: ‘Unreasonable’ To Demand RM20b More For Public Health Care",
+      "published": "2026-12-10T02:00:00+00:00",
+      "summary": "Dr Dzul says it's \"unreasonable\" to increase public health care spending by 1% of Malaysia's GDP because this amounts to RM20 billion today and means taking away allocations from other ministries. \"What you give to A, you can't give to B, C, or D.\" The post Dzulkefly: ‘Unreasonable’ To Demand RM20b More For Public Health Care appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/dzulkefly-unreasonable-to-demand-rm20b-more-for-public-health-care/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "323bb169518f",
+      "title": "Adakah pengambilan makanan rendah lemak dan rendah gula dianggap sebagai diet yang sihat?",
+      "published": "2026-12-10T01:38:49+00:00",
+      "summary": "Adakah pengambilan makanan rendah lemak dan rendah gula dianggap sebagai diet yang sihat?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1VJMGFfN3R1MWdSQXh0SXltcnRVYmoxZUN2cVpCRTlwUnFpdDZuU1pyRjJZTnk4b2hySlFHNk5iVW5UVDdxa3I3WnhCNE9hYUpTbHI3MnV6cFVSaV9DdjRveEtHV2NYMzhHa2psWXVPOUVJMnlTcWVRbDQ0OFVKUUY1a2M0bDRzendVZXpybllqZzlwLVhvUTBEM1dHVWR4T0hIaA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "925ed47c2fd5",
+      "title": "Encik Pankaj Vishwamitra mengalami kecederaan kaki | Hospital Apollo - Apollo Hospitals",
+      "published": "2026-12-10T00:48:34+00:00",
+      "summary": "Encik Pankaj Vishwamitra mengalami kecederaan kaki | Hospital Apollo&nbsp;&nbsp;Apollo Hospitals",
+      "sources": [
+        {
+          "name": "Apollo Hospitals",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Tb1BqeFJ0VFEzd2o4cElrRmdmX21MdTJqUS1nUUJacjhLMWN2X0hjdnJxSTQ0ZlZiUWF6WExaN1Fub0hzRlp4b21nWERWc2R3YXNRNmdoNDk4NUNoblNWd0VkV1N5enJmbzJRX3EwZjZoVWVyOXc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b3546d5de68c",
+      "title": "Berhati-hati dengan risiko strok apabila suhu menurun secara mendadak.",
+      "published": "2026-12-10T00:38:21+00:00",
+      "summary": "Berhati-hati dengan risiko strok apabila suhu menurun secara mendadak.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94YVdqd1dnUHNFb09EYVhDcVZNdk9EQ093U0U3WVJVM0FGbHBzVEc2V3NYTElRdkZvN1Z3ZE5JR0Zzd21pTnRBUW1pQjVRV0FycjdFVmZWOVNucXQ4QUdLakZCTVdrbGtBY3MyaWs5WmJ0TzhXZTU4MGNjREcxZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "675c1786bbcc",
+      "title": "Nikotin dan kitaran ganas keinginan.",
+      "published": "2026-12-10T00:28:18+00:00",
+      "summary": "Nikotin dan kitaran ganas keinginan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hbnhqV3daU19neFFwWDYtRml1S0NUbWhldk5wZG0waVBEVmhyTWV2VEpwRmU2RWhDX3VVbzczN2YtUVNETUkwcHNqb2FCLWhxd2tfa1B2ZTdoT3Y1dUxaZHhta0hHWGlyemZUc3RfTXRJOE9td29RdTJhOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1a014787e0af",
+      "title": "Kekurangan vitamin D dikaitkan dengan tidur yang kurang baik pada orang dewasa yang lebih tua.",
+      "published": "2026-12-09T18:24:10+00:00",
+      "summary": "Kekurangan vitamin D dikaitkan dengan tidur yang kurang baik pada orang dewasa yang lebih tua.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR2g1LWFWS251VWt0MXRVVWZDa2NmZjdsT0VvQUhaNkpwdFhNcU5qdDR1Uy10b3Y0c2VHQk5pc1pBRFlSdC01RVp0V3QtOUxEQkR1RE1fV1FSNXNyeC1ta203emVxVWZSbjFCRm9Gek1QSzlhYjRqZk5RWm1BcVJWZ0cwdzZqZTM0Y01MUk5nYm9Hdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "kekurangan vitamin"
+        }
+      ]
+    },
+    {
+      "id": "7fe6422ef960",
+      "title": "Membawa teknik intervensi kardiovaskular lebih dekat kepada penduduk di timur wilayah Lam Dong.",
+      "published": "2026-12-09T16:25:12+00:00",
+      "summary": "Membawa teknik intervensi kardiovaskular lebih dekat kepada penduduk di timur wilayah Lam Dong.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUM4V0tITHpBY0Q3V1NuMzdFNzRwcTVXVXBTZ3FLcG5rU3JmMFpTR0tJMU4yTWNqbnZ0ZUVlZzlCT3lqS3V3Q2t5YlNQcHFDYVpsdnNPdnkxcVllZGJpUzBNNC1JVWJDZnNGcExzTUh0Z0hMUGViRnRoRWNudmxfc1JsazM5S2lJUHg4dDd0ZFRHanIwOHYzYg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "394e1c2a66c1",
+      "title": "Katak Pokok Kusta - 'Pakar' Penyamaran di Pergunungan dan Hutan Vietnam",
+      "published": "2026-12-09T12:32:41+00:00",
+      "summary": "Katak Pokok Kusta - 'Pakar' Penyamaran di Pergunungan dan Hutan Vietnam&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlR4QUF1ZXVyWk5hbllsdy1GZ3BUY3M2RUwtdmhfX25NRXVJOURFTmR2bmZDTGxKbGp1M2loaTktQ1hyNDRFanp6MUk4TmxCNUZYZUUzTmhNMXJoZmpQS3dtdHFrOHdHTm50aFdULVoyajRFSUUzb2RuUEc1ZGZkTDlRWFo4RlU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Kusta"
+        }
+      ]
+    },
+    {
+      "id": "4b3412ac0cd8",
+      "title": "Menggunakan AI pada gelang pintar untuk saringan awal penyakit kardiovaskular",
+      "published": "2026-12-09T10:25:38+00:00",
+      "summary": "Menggunakan AI pada gelang pintar untuk saringan awal penyakit kardiovaskular&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGRoNGp3dHZHUlVQZWV4TFdtZi00U1ppQmRIdzVBODNlZmM3aUlZZE90eGlCalhtb0tIZ016aF8wQVkyMFgzN25acVFOalZzS1JGMGxtQ01XWF9taEw3R2VYR29EUVQ3ak5CNkdQYnNmSXlMZm5yRjQ0TTBzZkdPLTJDR1pVQkpva2tJRmI3Y0ZWOVZFdThnZXhENFh5ODA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular"
+        }
+      ]
+    },
+    {
+      "id": "2e13456dc70b",
+      "title": "Memberi penghormatan kepada insan yang meletakkan asas untuk pembedahan jantung moden di Vietnam.",
+      "published": "2026-12-09T09:25:36+00:00",
+      "summary": "Memberi penghormatan kepada insan yang meletakkan asas untuk pembedahan jantung moden di Vietnam.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMXpldmcxY0t2aGRrR1VOajJTWFpRNXEtcXFmekswdm9jMDBPTzZrRG9Fc3N0V2NOdFlDWVA5Y3ZYRVhtUXpYeU1mWEg0U2J6NmwtSXVsTHRYeGtxajJWTzYtVlp1UDlPTVdGWDd1elZoVThKYXZvWWpWenNIS0w2ay1DOUh2N0syNENXSVFFR2xnZTFLZWdN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f7de3fe10711",
+      "title": "Melaksanakan pencegahan dan pengurusan di \"titik sentuh komuniti\" membantu mengurangkan kadar kematian akibat asma.",
+      "published": "2026-12-09T09:25:34+00:00",
+      "summary": "Melaksanakan pencegahan dan pengurusan di \"titik sentuh komuniti\" membantu mengurangkan kadar kematian akibat asma.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1JEMm9pWkFUR2Q2ZXllcmNhZFRuUXVfTVVWRERxUjROd2JLQkJPLXM2RVBXSE8wdzdleTFlLXNvRzdHUG1oUU9uTzloSjFLWERYUGtvLVVJTk81MXJCM0k4dUk4V0NMNzNWQ1oxV0NFcDVSMzFmVnhqMEUtbWxFQi1yaVh0MUJOZmZRVlNWSTFUaGVqTmN0NGh0aGdBTEJJSHdRUWVrcG9adnVFYTdGd2ZFeEIyS0FNYUlzNGs3RFNVdG8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asma"
+        }
+      ]
+    },
+    {
+      "id": "e953a6a190c4",
+      "title": "5 nhóm người nên hạn chế ăn thịt bò để bảo vệ sức khỏe",
+      "published": "2026-12-09T08:25:12+00:00",
+      "summary": "5 nhóm người nên hạn chế ăn thịt bò để bảo vệ sức khỏe&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDBndzk3NjNsdXlyQmJGc3J0SjRSbnd2dnp5OHBIZjlpRVVXSVE1dUo2aEVMajY3WlBpbloxVnZNV1gxTm9XQWhZdlczU1hOS2ctTHotXzB5MHNLNG1vQWdtWkFsTWpVT0tDdngtZnhKWkl5N2o2ZmUyUWtqNEwwQmJXeGxzWkE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8c60a203404b",
+      "title": "Moral Hazard: Copayments Risk Penalising Health-Seeking Behaviour — Dr Vekneswaraj Arumugam",
+      "published": "2026-12-09T07:00:00+00:00",
+      "summary": "A copayment does not inherently reduce the cost of delivering health care. The sustainability of one component of the health care financing system should not be achieved merely by transferring its financial burden to another. The post Moral Hazard: Copayments Risk Penalising Health-Seeking Behaviour — Dr Vekneswaraj Arumugam appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/moral-hazard-copayments-risk-penalising-health-seeking-behaviour-dr-vekneswaraj-arumugam/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c44dbfc53159",
+      "title": "Court Ruling On Liquid Nicotine Triggered ‘Legal Uncertainty’: Health Minister",
+      "published": "2026-12-09T05:40:00+00:00",
+      "summary": "Dr Dzul says the High Court's May ruling, which cancelled the exemption of liquid nicotine from the Poisons List, has created \"legal uncertainty\" and that MOH is working on resolving issues related to Act 366 and Act 852. He maintains wanting to ban vape. The post Court Ruling On Liquid Nicotine Triggered ‘Legal Uncertainty’: Health Minister appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/court-ruling-on-liquid-nicotine-triggered-legal-uncertainty-health-minister/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ec77dce6204b",
+      "title": "MOH Identified Over 9,200 Candidates For Doctors’ Permanent Positions In 2027: Dzulkefly",
+      "published": "2026-12-09T04:00:00+00:00",
+      "summary": "Dr Dzul says in a Nov 25 parliament reply that MOH identified 9,254 candidates for doctors' permanent positions next year, comprising 8,504 from the 2022-2025 cohorts who never applied for permanent appointments and 750 who rejected such offers this year. The post MOH Identified Over 9,200 Candidates For Doctors’ Permanent Positions In 2027: Dzulkefly appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/moh-identified-over-9200-candidates-for-doctors-permanent-positions-in-2027-dzulkefly/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6222169f5c09",
+      "title": "From Fake Paneer To Toxic Spices, India’s Adulterated Food Poses Real Risks",
+      "published": "2026-12-09T02:16:33+00:00",
+      "summary": "Repeated contamination exposes regulatory failures, threatens public health and demands coordinated surveillance, rapid recalls and accountability across India’s food supply chains. The post From Fake Paneer To Toxic Spices, India’s Adulterated Food Poses Real Risks appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/from-fake-paneer-to-toxic-spices-indias-adulterated-food-poses-real-risks/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dbbbcfd992ac",
+      "title": "Dzulkefly: Contractor In Ambulance Procurement Fiasco Appointed By Ismail Sabri’s Caretaker Government",
+      "published": "2026-12-09T02:00:00+00:00",
+      "summary": "Dr Dzul tells the Senate that the contractor, which failed to deliver ambulances, was appointed by Ismail Sabri's caretaker government in 2022. He says as Health Minister Khairy Jamaluddin lacked authority to sign the contract, it was given to MOH sec-gen. The post Dzulkefly: Contractor In Ambulance Procurement Fiasco Appointed By Ismail Sabri’s Caretaker Government appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/dzulkefly-contractor-in-ambulance-procurement-fiasco-appointed-by-ismail-sabris-caretaker-government/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8488316b8bad",
+      "title": "Anda kini boleh log masuk ke Xbox melalui Apple akaun - Letem světem Applem",
+      "published": "2026-12-08T14:05:49+00:00",
+      "summary": "Anda kini boleh log masuk ke Xbox melalui Apple akaun&nbsp;&nbsp;Letem světem Applem",
+      "sources": [
+        {
+          "name": "Letem světem Applem",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0RwTVk0QVJzZUFPaHllYVNseWFaSl9jQ3UzZGNSUENFanBlMS1uNndtQ2YtazFDdzFWeFZacmstRVJIZ2FibVJuLXlHNWpGb0hpYTk3NWZYU3MxNnRvek9FVVV1SzBwVGNjSm5WRE83bGxsV0lVRzZNM193X2xKY0VjSE16b0JLeG50MmU4NzRTTzR0Yndz?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "29b65c5aad12",
+      "title": "Dzulkefly: Health Service Commission Can’t Set Emoluments Or Create Positions",
+      "published": "2026-12-08T08:31:02+00:00",
+      "summary": "Despite Minister in PM's Department Mustapha Sakmud expressing openness in discussing autonomy for a Health Service Commission (SPK) to set emoluments and create positions, Health Minister Dr Dzul says the proposed SPK won't have such powers. The post Dzulkefly: Health Service Commission Can’t Set Emoluments Or Create Positions appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/dzulkefly-health-service-commission-cant-set-emoluments-or-create-positions/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "75e45ab89b2a",
+      "title": "Gia Lai mempunyai 2 projek yang memenangi anugerah di Pertandingan Inovasi Belia dan Kanak-kanak Kebangsaan 2026.",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "Gia Lai mempunyai 2 projek yang memenangi anugerah di Pertandingan Inovasi Belia dan Kanak-kanak Kebangsaan 2026.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEYwNy1MQmhRUHNySWdNZnBjSFFjLXNBcmZHOERlNk1nT1FSVFhDeGpzak5ScW8yaFoxTWU0S2IzTG1pVHk0THZaTlp2YzFIemJINGNLYzZ2d2FkS2xGbkhsQlBac0o1N2RhdW9rSWFfSXdrMjlRTFljeFIwcHptQjNiZHRJRW5QSjFHcFo5eWVsRWFqM2lMcTRUT0pDaW1SUmVYbmpXVWZPNTA1V3BIeHNn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2bf759fe92d0",
+      "title": "Budak lelaki berusia 7 tahun yang menghidap kanser menjadi tangan ibunya dan mata neneknya.",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "Budak lelaki berusia 7 tahun yang menghidap kanser menjadi tangan ibunya dan mata neneknya.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVlLazJ6eUJKTUNSUFBVd1ZfMnF6cjNWeHB5SjZIa3NoMHNIWkRyRFJsZzh0cUZGSFk4WG93aEJqbWdBNmpMQk43aHM4bkFVWEpsTVZZeXZGVDI5X051YTN3eThDRjVpTkc5WlZqUGMtT0JLX1YwZ3U2VkZuQmRPcTZLb3pqOW9CSDRIaGJUQ09Rc28?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "cbadf816a980",
+      "title": "An Giang menyediakan pemeriksaan kesihatan percuma dan hadiah kepada 200 orang cacat penglihatan.",
+      "published": "2026-12-06T16:04:43+00:00",
+      "summary": "An Giang menyediakan pemeriksaan kesihatan percuma dan hadiah kepada 200 orang cacat penglihatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWDlLdlRETW9ISnJ1ancwbjktYjVmLTFBVVBpR0NOU05EYWF4YWJ5bTVnMGxxY1VmTlJhdzJrbHFxRDh2Z0ZnNWdZSWNLM0ZobUhmdnVkSHlBQkVSZ1FRMUFBNUVwWUNjT2tvZE1YY0dfMUZFMl9IeVJxNmhBVnowMXluNW80YkZ5N0lyMGpXSW94OU0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6b66a99b6f93",
+      "title": "200 orang cacat penglihatan di An Giang menerima pemeriksaan perubatan, ubat-ubatan dan hadiah.",
+      "published": "2026-12-06T09:23:42+00:00",
+      "summary": "200 orang cacat penglihatan di An Giang menerima pemeriksaan perubatan, ubat-ubatan dan hadiah.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUnVRTWJGbDVPcUg2S0w2ZmNZX3dnSXdsaGl0Y3hQSFpJQnBITGVEOTRZYXA1dVZSMGVkbHJtTWIzdVNEdUVvb0pBdFhuNko0QnFoYXA4Vi1fa3FuWXlScjRJNEJRQ3hqeVFsQjM4TEVoNUZSdTNaMlkwT1N1ekY0N1BBVThGOUVRcV83YkZ1aFZBb0xNdEdRb3lsSHl0Uk0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "23bb94242d47",
+      "title": "Apollo Hospitals Kolkata Melancarkan Fellowship dalam Uro-Onkologi Robotik dan Pembedahan Pelvik - Apollo Hospitals",
+      "published": "2026-12-05T20:26:56+00:00",
+      "summary": "Apollo Hospitals Kolkata Melancarkan Fellowship dalam Uro-Onkologi Robotik dan Pembedahan Pelvik&nbsp;&nbsp;Apollo Hospitals",
+      "sources": [
+        {
+          "name": "Apollo Hospitals",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ013Z1E0d1ZsdGdLeGFZaFYxcGREb1FQRW95Xzczb29TQ1RURzBwY0M5U3FqQ04waWdfZjROaElwYXhpSkMzMVJLNUJYVjZQMkVmN0kxbXdKR1liNl9KV0ZXUG1HZ2Nkemg2NjNLYTJSS055cER6Z2tlWV9LNlN1RjVvTGFYRWJrdkROVzJ2YV9oelYxcXN0RzhsdmhXQUIxU1FVeVNKdTA1N1NCYllwY3U5UFp2UDh2SXQzWEsxUHJGQ3hMSmpvcnhlQTdMVndmMnJKV2dCQWU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e8aaed551a1a",
+      "title": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan",
+      "published": "2026-12-05T18:31:58+00:00",
+      "summary": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMm15Y2xja2RxXzhBTTdGRldSY0t1eVhtU2cwOVBqN3d2Y19FZ0NnRnpnbEx5Nm91YU1NQTU1cUZlUkNMdmdkNkJsN2ZMU2xpT3Q1eHZQVzJPLWthYWpMTVE3NFFmcUdlUlM5eldRUzBuTVB4RWIxa0dBQ2xXNXFxYWtMWUh2dVNHS201ZHF5bnp4SDFwbEkyeQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -72,32 +505,6 @@
       ]
     },
     {
-      "id": "a947433e479a",
-      "title": "Dzulkefly: ‘Unreasonable’ To Demand RM20b More For Public Health Care",
-      "published": "2026-12-10T02:00:00+00:00",
-      "summary": "Dr Dzul says it's \"unreasonable\" to increase public health care spending by 1% of Malaysia's GDP because this amounts to RM20 billion today and means taking away allocations from other ministries. \"What you give to A, you can't give to B, C, or D.\" The post Dzulkefly: ‘Unreasonable’ To Demand RM20b More For Public Health Care appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/dzulkefly-unreasonable-to-demand-rm20b-more-for-public-health-care/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e3ba3b0513df",
-      "title": "New Covid-19 subvariant ‘Perijove’ detected in Malaysia, but not dominant, says MOH",
-      "published": "2026-12-10T01:28:00+00:00",
-      "summary": "PUTRAJAYA, Dec 10 — The Health Ministry (MOH) has confirmed the detection of a new SARS-CoV-2 subvariant, PJ.2.1, also k...",
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/10/new-covid-19-subvariant-perijove-detected-in-malaysia-but-not-dominant-says-moh/246637"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "673f55bbe600",
       "title": "Dengan sejarah keluarga yang menghidap kanser kolon, lelaki berusia 63 tahun itu menemui kansernya lebih awal hasil daripada amalan ini.",
       "published": "2026-12-10T00:38:16+00:00",
@@ -136,19 +543,6 @@
       ]
     },
     {
-      "id": "3a5a84b8a0de",
-      "title": "Kementerian Kesihatan memberi amaran terhadap pengenaan KPI berasaskan hasil ke atas doktor.",
-      "published": "2026-12-10T00:30:06+00:00",
-      "summary": "Kementerian Kesihatan memberi amaran terhadap pengenaan KPI berasaskan hasil ke atas doktor.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MN3M2ZXB6bE1jd3ZFcDBQRDhDQTY0UkZHQUZxRGxteDNIeFhiRHA5Q3YwdEhyWTBjTXlPR3NLQjZ1VmhWdjl4Zl9Yek9VU2E3VXB1UXZnbWJWbTZvODRTX2g4ZXd1WnRpWHd5OVhWRUZoQThaQmlVdFBR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "7f44cfa24813",
       "title": "Pengendali Norwich City disahkan menghidap kanser - Harian Metro",
       "published": "2026-12-09T23:26:50+00:00",
@@ -166,19 +560,6 @@
           "keyword": "kanser"
         }
       ]
-    },
-    {
-      "id": "d308827c09b6",
-      "title": "Malaysia set to become an aged nation by 2048: What the White Paper means for you",
-      "published": "2026-12-09T23:00:00+00:00",
-      "summary": "KUALA LUMPUR, Dec 10 — Malaysia is getting older, and its healthcare system, social protection and economy must be ready...",
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/10/malaysia-set-to-become-an-aged-nation-by-2048-what-the-white-paper-means-for-you/246498"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "1bdb4e87a278",
@@ -238,71 +619,6 @@
       ]
     },
     {
-      "id": "8c60a203404b",
-      "title": "Moral Hazard: Copayments Risk Penalising Health-Seeking Behaviour — Dr Vekneswaraj Arumugam",
-      "published": "2026-12-09T07:00:00+00:00",
-      "summary": "A copayment does not inherently reduce the cost of delivering health care. The sustainability of one component of the health care financing system should not be achieved merely by transferring its financial burden to another. The post Moral Hazard: Copayments Risk Penalising Health-Seeking Behaviour — Dr Vekneswaraj Arumugam appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/moral-hazard-copayments-risk-penalising-health-seeking-behaviour-dr-vekneswaraj-arumugam/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c44dbfc53159",
-      "title": "Court Ruling On Liquid Nicotine Triggered ‘Legal Uncertainty’: Health Minister",
-      "published": "2026-12-09T05:40:00+00:00",
-      "summary": "Dr Dzul says the High Court's May ruling, which cancelled the exemption of liquid nicotine from the Poisons List, has created \"legal uncertainty\" and that MOH is working on resolving issues related to Act 366 and Act 852. He maintains wanting to ban vape. The post Court Ruling On Liquid Nicotine Triggered ‘Legal Uncertainty’: Health Minister appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/court-ruling-on-liquid-nicotine-triggered-legal-uncertainty-health-minister/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "62019e21cfe6",
-      "title": "Intervensi untuk malformasi vaskular serebrum yang jarang berlaku dalam pesakit berusia 17 bulan.",
-      "published": "2026-12-09T05:26:01+00:00",
-      "summary": "Intervensi untuk malformasi vaskular serebrum yang jarang berlaku dalam pesakit berusia 17 bulan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaUZCUnAtLVRqS1UyZzJrS0RtYnQzYW1zS2VVVllfUDFucGtVeVVRa0tYcmgtdHBTZmhpOTgwVzZLMG9zNDZQLVRnMUdBRjVtNjBfeFhDRUxmZ0lXc1VwV1JYWXRaaUFkeDlpS05zQldKRGdvTFlfb2JSUVpPc0dJQmpXNmVWcHFYOUp1TTFrQ3dpOHlM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "89738cc57b23",
-      "title": "Seorang bayi lelaki berusia 17 bulan telah dilahirkan dengan kecacatan vaskular serebrum yang jarang berlaku.",
-      "published": "2026-12-09T05:25:59+00:00",
-      "summary": "Seorang bayi lelaki berusia 17 bulan telah dilahirkan dengan kecacatan vaskular serebrum yang jarang berlaku.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVJyaThvdU00R1pURk8zYzhPeTJMMkZ3YmpEeE1uUWtkSzhycVAwQmxwSkF0ZDZUNHJxX0xOek44NzFkMXQ2dXJ0alJ6c1Z4SzNyQmY3N1hLWGpvNVFRNUpWdnZuZ1pKRFJLZURPWEppR29Fb1ppeWZNVXFGdWxNMDk5d3VCYVRwT09IVElfZ1dFT2JScmRuN010R2J6RDQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0f43f60e5d94",
-      "title": "18 cerun di dua laluan Bukit Bendera berisiko sangat tinggi - KKR | Sinar Harian - Sinar Harian",
-      "published": "2026-12-09T05:04:00+00:00",
-      "summary": "18 cerun di dua laluan Bukit Bendera berisiko sangat tinggi - KKR | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yODBYd3ZMem1LOWFFeGlSY2VkejN0dVNOblFIbVNIWXYwSVJUdF9VQ21sb3I4d2M2VzhoVEwtMlo5R2M4VjBhRkFMNFQwM1lXSzY2WEJGemxmMWVr0gFcQVVfeXFMT3I4MFh3dkx6bUs5YUV4aVJjZWR6M3R1U05uUUhtU0hZdjBJUlR0X1VDbWxvcjh3YzZXOGhUTC0yWjlHYzhWMGFGQUw0VDAzWVdLNjZYQkZ6bGYxZWs?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "189771dbf6c5",
       "title": "KPJ Healthcare lancar pusat kanser di Johor, perluas rangkaian rawatan khusus - Traders Union",
       "published": "2026-12-09T04:41:36+00:00",
@@ -347,181 +663,6 @@
           "type": "indication",
           "name": "chronic hepatitis b virus infection",
           "keyword": "hepatitis B kronik"
-        }
-      ]
-    },
-    {
-      "id": "ec77dce6204b",
-      "title": "MOH Identified Over 9,200 Candidates For Doctors’ Permanent Positions In 2027: Dzulkefly",
-      "published": "2026-12-09T04:00:00+00:00",
-      "summary": "Dr Dzul says in a Nov 25 parliament reply that MOH identified 9,254 candidates for doctors' permanent positions next year, comprising 8,504 from the 2022-2025 cohorts who never applied for permanent appointments and 750 who rejected such offers this year. The post MOH Identified Over 9,200 Candidates For Doctors’ Permanent Positions In 2027: Dzulkefly appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/moh-identified-over-9200-candidates-for-doctors-permanent-positions-in-2027-dzulkefly/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6222169f5c09",
-      "title": "From Fake Paneer To Toxic Spices, India’s Adulterated Food Poses Real Risks",
-      "published": "2026-12-09T02:16:33+00:00",
-      "summary": "Repeated contamination exposes regulatory failures, threatens public health and demands coordinated surveillance, rapid recalls and accountability across India’s food supply chains. The post From Fake Paneer To Toxic Spices, India’s Adulterated Food Poses Real Risks appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/from-fake-paneer-to-toxic-spices-indias-adulterated-food-poses-real-risks/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dbbbcfd992ac",
-      "title": "Dzulkefly: Contractor In Ambulance Procurement Fiasco Appointed By Ismail Sabri’s Caretaker Government",
-      "published": "2026-12-09T02:00:00+00:00",
-      "summary": "Dr Dzul tells the Senate that the contractor, which failed to deliver ambulances, was appointed by Ismail Sabri's caretaker government in 2022. He says as Health Minister Khairy Jamaluddin lacked authority to sign the contract, it was given to MOH sec-gen. The post Dzulkefly: Contractor In Ambulance Procurement Fiasco Appointed By Ismail Sabri’s Caretaker Government appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/dzulkefly-contractor-in-ambulance-procurement-fiasco-appointed-by-ismail-sabris-caretaker-government/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "508169abdd7e",
-      "title": "Wanita warga China keletihan ketika mendaki diselamatkan bomba | Sinar Harian - Sinar Harian",
-      "published": "2026-12-08T13:05:00+00:00",
-      "summary": "Wanita warga China keletihan ketika mendaki diselamatkan bomba | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SZ0YxWFV6NUVSOHI3N1lDM2VuZE1ZTkJGcnluWGJmUHZhOHpFNlZzSDR3dkJRdmNzdjhRUm95T3lHU0RvclBLUHlCdGxxN3VwZHd2Y0ZIanFFSnhf0gFcQVVfeXFMT1JnRjFYVXo1RVI4cjc3WUMzZW5kTVlOQkZyeW5YYmZQdmE4ekU2VnNINHd2QlF2Y3N2OFFSb3lPeUdTRG9yUEtQeUJ0bHE3dXBkd3ZjRkhqcUVKeF8?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bc2fd666faa6",
-      "title": "DAP Pulau Pinang perjelas status Mohd Sophian, nafi pernah jadi ahli parti | Sinar Harian - Sinar Harian",
-      "published": "2026-12-08T10:12:00+00:00",
-      "summary": "DAP Pulau Pinang perjelas status Mohd Sophian, nafi pernah jadi ahli parti | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OSms3YlVXNEFoS2N6TjNpWTV3RXY0U2ZUdEdyeUl1d1lCbEJQTXZMc1hVRFE1aEtKb3Yzdnh4M1BHVG02WmxxM3NuNUtDUERtOTBLeTc1dzZOU1V50gFcQVVfeXFMTU5KazdiVVc0QWhLY3pOM2lZNXdFdjRTZlR0R3J5SXV3WUJsQlBNdkxzWFVEUTVoS0pvdjN2eHgzUEdUbTZabHEzc241S0NQRG05MEt5NzV3Nk5TVXk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "16ab5a1c3b63",
-      "title": "Alebund Pharmaceuticals Announces Completion of Participant Enrollment in Global Phase IIb Multi-Regional Clinical Trial of AP306 - Kosmo Online",
-      "published": "2026-12-08T09:33:34+00:00",
-      "summary": "Alebund Pharmaceuticals Announces Completion of Participant Enrollment in Global Phase IIb Multi-Regional Clinical Trial of AP306&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ3Awc2EzUzgyeEZXbGVfc2pfTWpqM3ZaWFZhOEw1RlpDZXVQNWhRc2xGY3RHVnhfVEdqU2JBd3hWWVFYYUxnbnAwek5yanV6VXliV0NfcUtIWFhVVkdPaEE0azc3by1LUVNqZHowcS1BYkV5WU1XVkJXYUljOWZHVnc4LXlyQmgyQkU1LWhjZFE0S0VodDdiaUoyWlZlc0RfLVRnbVhjckN1eHVKMXR6Uno0WXFjb1BJSFktYWdQa2ZsSlctM2UwNXJHbmdMbVlKMWRGSmp5d0ZIaUlFektzNFhaUHRXTVZFQTg0cWpXMHhkbmJHRUFXb2pR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "29b65c5aad12",
-      "title": "Dzulkefly: Health Service Commission Can’t Set Emoluments Or Create Positions",
-      "published": "2026-12-08T08:31:02+00:00",
-      "summary": "Despite Minister in PM's Department Mustapha Sakmud expressing openness in discussing autonomy for a Health Service Commission (SPK) to set emoluments and create positions, Health Minister Dr Dzul says the proposed SPK won't have such powers. The post Dzulkefly: Health Service Commission Can’t Set Emoluments Or Create Positions appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/dzulkefly-health-service-commission-cant-set-emoluments-or-create-positions/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "351ab45f37b8",
-      "title": "7 tahun tanggung derita, adik Muhammad Khairul perlu jalani pembedahan segera | Sinar Harian - Sinar Harian",
-      "published": "2026-12-08T07:10:00+00:00",
-      "summary": "7 tahun tanggung derita, adik Muhammad Khairul perlu jalani pembedahan segera | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtenlFWndNemNEaHpJVjJxRmpKcFpIUTZocFczUmM0Y0xQNjVIRldRU1ZJWFhXb1BOVXB4Vm1yaEVRcktQTnlSQXVnLVJ4ak1OVEZlTEQ5RVQ1LTBu0gFcQVVfeXFMUG16eUVad016Y0RoeklWMnFGakpwWkhRNmhwVzNSYzRjTFA2NUhGV1FTVklYWFdvUE5VcHhWbXJoRVFyS1BOeVJBdWctUnhqTU5URmVMRDlFVDUtMG4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dacc3a3c1b0e",
-      "title": "Produce Timeline To End Contract Doctor System",
-      "published": "2026-12-08T05:40:07+00:00",
-      "summary": "Permanent appointments are crucial in providing doctors with job security, career certainty, and stability, all of which are essential to retaining talent in our public health care system and stemming the brain drain. The post Produce Timeline To End Contract Doctor System — MMA appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/produce-timeline-to-end-contract-doctor-system-mma/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9e1ad2649b6c",
-      "title": "Cấp cứu, điều trị đột quỵ trong giờ vàng tại Bệnh viện Đa khoa Tâm Minh Đức",
-      "published": "2026-12-05T05:51:36+00:00",
-      "summary": "Cấp cứu, điều trị đột quỵ trong giờ vàng tại Bệnh viện Đa khoa Tâm Minh Đức&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjRkVGNMYXg5WVNUaGFlS3VsUDhJZ0Rpc19jWE8yQTlWSTY2T1I3NkVYeGs3UzJScnZldk8wT2VRVVZCem1HeVBueGZnX0IwaWc5NXVYdHd1RHFnaHRpaHZwTllIc1AwbWdyYVhheDRRY21iekxwREdiSzktR2RyX04yWWszT19ITkwxRWlVeUZvTUtBb0IxaG5MbW0wcmdTS0E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0faf0000c847",
-      "title": "Evolusi pembedahan ginekologi tanpa parut - Berita Harian",
-      "published": "2026-12-05T04:46:58+00:00",
-      "summary": "Evolusi pembedahan ginekologi tanpa parut&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjY2YTNpUU5iZ0J0WDE0WVFoSlFIM2xIbmNJT3lNdHBGS3VBa29KTWt5YlNKYnpKeGZLaERFMS1Ia0txdXgzUFpLaEtMTE1MRWs1Y1FiRVZYcGwzRGxUMEZoY0RDX2k1V0kybEVsWDVpcEVkVHV6ZGJ4MW1nSjJCa3VvaDg3OHJxOFJtOGVpc0pqczhy0gGaAUFVX3lxTE9kdkdldWpDb2E2V3hzblV4SjRsc0NWN3VacXVRdnNORDQxMUQzR1ZCRTFNTnVuSU9FM0dwbXFQUWtIZHVUcm1LeVVZSmtDcDFRV0cwUWdtOW0zdkhTel9ySnF4SlhueUhLZVlFX1hYT1A0OWtlYVgwc0padU55eTdPcUU1TTl6dmhTbUFQQ0ZjLWh2ajNrcWNFQlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f530d39d16f1",
-      "title": "Adik Azizah rayu RM80,000 kos bedah jantung - Kosmo Online",
-      "published": "2026-12-05T00:50:00+00:00",
-      "summary": "Adik Azizah rayu RM80,000 kos bedah jantung&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkpxaUdpNnF0MGwzR2pzS0U3WmtoZ2pCUGIxMmh2U0xkcnl1ZGY3cXJxNl8tOUhtelJaSkJTcm1mVUFHcElKbnE0MHl1Ynp5eDBDdWNDWXJJckwxNldBXzJ6eTB1ZGVuWUF3TXRuTEhYc1FRRm9ydUtGLUxWYjJ2aGNqeC1Pdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4b3412ac0cd8",
-      "title": "Menggunakan AI pada gelang pintar untuk saringan awal penyakit kardiovaskular",
-      "published": "2026-12-09T10:25:38+00:00",
-      "summary": "Menggunakan AI pada gelang pintar untuk saringan awal penyakit kardiovaskular&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGRoNGp3dHZHUlVQZWV4TFdtZi00U1ppQmRIdzVBODNlZmM3aUlZZE90eGlCalhtb0tIZ016aF8wQVkyMFgzN25acVFOalZzS1JGMGxtQ01XWF9taEw3R2VYR29EUVQ3ak5CNkdQYnNmSXlMZm5yRjQ0TTBzZkdPLTJDR1pVQkpva2tJRmI3Y0ZWOVZFdThnZXhENFh5ODA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular disease",
-          "keyword": "Penyakit kardiovaskular"
         }
       ]
     },

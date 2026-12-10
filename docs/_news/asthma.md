@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan asma (asthma)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang asma (asthma). 1 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang asma (asthma). 2 berita, 2 ubat berkaitan."
 permalink: /news/asthma/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Berita berkaitan asma (asthma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan asma (asthma)?">
-<strong>asma (asthma)</strong> kini mempunyai <strong>1 berita</strong> dan 2 ubat berkaitan.
+<strong>asma (asthma)</strong> kini mempunyai <strong>2 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “asma” dan menyen
 </ul>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Melaksanakan pencegahan dan pengurusan di "titik sentuh komuniti" membantu mengurangkan kadar kematian akibat asma.](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1JEMm9pWkFUR2Q2ZXllcmNhZFRuUXVfTVVWRERxUjROd2JLQkJPLXM2RVBXSE8wdzdleTFlLXNvRzdHUG1oUU9uTzloSjFLWERYUGtvLVVJTk81MXJCM0k4dUk4V0NMNzNWQ1oxV0NFcDVSMzFmVnhqMEUtbWxFQi1yaVh0MUJOZmZRVlNWSTFUaGVqTmN0NGh0aGdBTEJJSHdRUWVrcG9adnVFYTdGd2ZFeEIyS0FNYUlzNGs3RFNVdG8?oc=5)
+
+2026-12-09
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1JEMm9pWkFUR2Q2ZXllcmNhZFRuUXVfTVVWRERxUjROd2JLQkJPLXM2RVBXSE8wdzdleTFlLXNvRzdHUG1oUU9uTzloSjFLWERYUGtvLVVJTk81MXJCM0k4dUk4V0NMNzNWQ1oxV0NFcDVSMzFmVnhqMEUtbWxFQi1yaVh0MUJOZmZRVlNWSTFUaGVqTmN0NGh0aGdBTEJJSHdRUWVrcG9adnVFYTdGd2ZFeEIyS0FNYUlzNGs3RFNVdG8?oc=5)
+
+---
 
 ### [Pakar berharap ubat biologi untuk asma yang teruk akan dilindungi oleh insurans kesihatan.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNZE45Nlp4OXFwWTdpbGRVd2FtNzZublNxeG8wWU4xdTFMbl9Cb3dza1p3VDJhU1VWQlZMeGdZSldZbTBWUFV1cjdZSHNHWU5hU1VtaHFiWmZmNkJJVWVMRFR6VjR3a0tseFI1eUNOcm1GanJScHgwLUEzTjVDWWtnVThYQ09Pam41cjJIY3ozQU9LWE1NYmRZSnpDVXFpN2MwblFJeA?oc=5)
 
