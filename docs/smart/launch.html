@@ -57,6 +57,7 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/fhirclient@2.5.4/build/fhir-client.min.js" integrity="sha384-oPoE+RWX2AZE9PQcDKKsuPU0dLmhGHCmCScrIneODytrl3mhPoRcGbDXVJyt0Q1t" crossorigin="anonymous"></script>
+    <script src="/assets/js/smart-analytics.js"></script>
     <script>
         // MyTxGNN SMART on FHIR configuration
         const CLIENT_ID = "mytxgnn-smart-app";
@@ -68,6 +69,7 @@
             redirect_uri: REDIRECT_URI,
             pkce: true
         }).catch(function(error) {
+          if (window.txgnnSmartTrack) window.txgnnSmartTrack('smart_launch_error', '', { error_stage: 'authorize' });
             document.getElementById("loading").style.display = "none";
             document.getElementById("error").style.display = "block";
             document.getElementById("error-message").textContent = error.message || "Unknown error";

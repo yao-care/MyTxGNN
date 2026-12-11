@@ -55,6 +55,12 @@
 
       // Load patient info and medications
       await loadPatientData();
+      if (window.txgnnSmartTrack) {
+        window.txgnnSmartTrack('smart_app_ready', fhirClient.state.serverUrl, {
+          med_count: patientMedications.length,
+          matched_count: mappingResults.filter(function (r) { return r.matched; }).length
+        });
+      }
 
       // Show main content
       showContent();
@@ -64,6 +70,11 @@
 
     } catch (error) {
       console.error('SMART App initialization error:', error);
+      if (window.txgnnSmartTrack) {
+        window.txgnnSmartTrack('smart_app_error', fhirClient ? fhirClient.state.serverUrl : '', {
+          error_stage: fhirClient ? 'after_auth' : 'before_auth'
+        });
+      }
       showError('Could not initialise the app: ' + (error.message || error));
     }
   }
