@@ -95,6 +95,18 @@
       "count": 2
     }
   ],
+  "/drugs/carbamazepine/": [
+    {
+      "url": "/news/carbamazepine/",
+      "title": "Berita berkaitan Carbamazepine",
+      "count": 3
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "Berita berkaitan bipolar (bipolar disorder)",
+      "count": 3
+    }
+  ],
   "/drugs/clobazam/": [
     {
       "url": "/news/clobazam/",
@@ -144,6 +156,11 @@
     }
   ],
   "/drugs/clozapine/": [
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "Berita berkaitan bipolar (bipolar disorder)",
+      "count": 3
+    },
     {
       "url": "/news/clozapine/",
       "title": "Berita berkaitan Clozapine",
@@ -577,12 +594,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Berita berkaitan Telmisartan",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
-      "title": "Berita berkaitan hipertensi (hypertension)",
-      "count": 2
+      "title": "Berita berkaitan tekanan darah tinggi (hypertension)",
+      "count": 3
     }
   ],
   "/drugs/theophylline/": [
@@ -613,12 +630,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Berita berkaitan Valsartan",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
-      "title": "Berita berkaitan hipertensi (hypertension)",
-      "count": 2
+      "title": "Berita berkaitan tekanan darah tinggi (hypertension)",
+      "count": 3
     }
   ],
   "/drugs/velpatasvir/": [

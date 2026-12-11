@@ -1,7 +1,106 @@
 {
-  "generated": "2026-12-10T23:33:18.664460+00:00",
-  "count": 96,
+  "generated": "2026-12-11T12:21:05.114178+00:00",
+  "count": 100,
   "news": [
+    {
+      "id": "129436e54e53",
+      "title": "Kemas kini berita kesihatan 11 Disember: Berhati-hati dengan risiko strok akibat tekanan darah tinggi semasa musim sejuk.",
+      "published": "2026-12-11T04:39:34+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3EtSHNHZ3pGWHNVcFkzdVN3dkFXbGxJb2Jkb1FMRVJ3b0hkZHlHRHQ3NGhudXJHaGpsdkQyeWJUQ2huNnFONkpVbGQteXktLVV1NGdFVzRKbVhVR2ZyOWxzZG9GSjRudEkzUGt6MUtKYkZKLXhJenhqVERpNl9VOElaZFczQ3diVXFaelBzbXFnVnJXa0x3cmNmOHUwYU1VYmRNa1hlbk9uamRUMDlacQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "tekanan darah tinggi",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cd4f2db84131",
+      "title": "Bapa Suspek Serang MB Kelantan Mohon Maaf, Dedah Anak Hidap Bipolar",
+      "published": "2026-12-07T06:02:33+00:00",
+      "sources": [
+        {
+          "name": "BuzzKini",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHJ4VkdJTkVnbko3RTV1cGE5NUlRbXFQWlNMY0JaNmtVRWo0V0cyT3puSDlLM0ZKRHo5dkRmWEhJdjRRenM2VWpFcDRRRVpYbzU0M19FVm9IdlVHdEp2N1h0Y1lfdTh6U2RRYVBxd2YwRHpNcldod1pCY0dwaC1MU2RLcnZSbERtSGhNV1FiSmY1TWJfRUtwSFhZOTF3b0RFN0RrUFZ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2aa4407ecc38",
+      "title": "“Anak saya ada bipolar” – Bapa Kepada Individu T*ndang MB Kelantan Mohon Maaf - Lobak Merah",
+      "published": "2026-12-07T04:29:10+00:00",
+      "sources": [
+        {
+          "name": "Lobak Merah",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY1ZYbFBsZDU5OTFkWG0zb080QUZJdFZ5Q2huUVNjaWNsd1AzT2F5QU54TVBzT1gweUE5WGRPRmVNa1F2R3p4dFdqTnZJWTE3Tk42czVIUTdnY25OS092TXZXUTU3T1F2bDRRbktGR2FJNEtzaFptNTFXVS1BNW5xQ05BSDRNZWFzRDJOS3Z4YU5WSUZSbUdxSHRQaUw?oc=5"
+        },
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmdRMlRpV2tTM3JPUURVSS1nd05MelFRZmMxbmtPdDB4elZ5bUZ2ZVpKVFc5dnNVWHlMNDRZcDBkMWFDdXF0V21OeUFtdC1pUG40ek41Z3lydExUQ0F1c1pBOVRfZlZBcERaZXFHV3hnZzNacjBWN2tWMS1jOG0wMFR3Z056SVFFZnl6dHNJTU5lRjY4RXdUaHpuSWR5eWRva3pjZ1VIaGJTdkpmcWtaN0MtZ2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3e01df2bc604",
+      "title": "Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar - Malaysia Tribune",
+      "published": "2026-12-07T03:18:57+00:00",
+      "sources": [
+        {
+          "name": "Malaysia Tribune",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3FiRWk3X3RPbEVjOGJjSTNLRGQ4VEM5YkNTbWY3bjVVbDhtU3FMQ1M1RjYxVU9vdUt2MWtoekhBUGpqN0gtX2tLYUVWQ0ZkM3JiRWJ4aFFGT1lEUV9wd192Ty0zcEk3aXZPRjUzWjhQc3BOdV9PRXY1MWloS0dWMlFTTGU1ZjhoakdwTmNub2VWMm8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0375a4d1f1eb",
+      "title": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp",
+      "published": "2026-12-05T22:57:00+00:00",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "1a014787e0af",
       "title": "Kekurangan vitamin D dikaitkan dengan tidur yang kurang baik pada orang dewasa yang lebih tua.",
@@ -1764,25 +1863,6 @@
           "type": "indication",
           "name": "hypertension",
           "keyword": "hipertensi",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "0375a4d1f1eb",
-      "title": "Jepun lapor wabak selesema burung pertama di wilayah Kyushu - BERITA Mediacorp",
-      "published": "2026-12-05T22:57:00+00:00",
-      "sources": [
-        {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT1Znek9wWHZkeXpOMlI0Vmd4SHZidWlrb3Q4UGpsejRRbjl6NEJQWVJsWmU5eDlhSmRQR19xUXF5TnJQNHNDenZ1ZFRrYkQtWm13QjRscUhzS2NiU2t1MGNsWl8xV3Q2X1htQXRibTlrc3FIVVo0MndzWTI2LU9ydDh0OVphNFJvX1ZLakpmVksxZU1mSUVBU2VzcTlvdmRVZjFB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
           "related_drugs": []
         }
       ]

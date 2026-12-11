@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Valsartan. 6 indikasi diramal."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Berita berkaitan Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Valsartan?">
-<strong>Valsartan</strong> kini mempunyai <strong>2 berita</strong> dan 6 indikasi diramal.
+<strong>Valsartan</strong> kini mempunyai <strong>3 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Valsartan dengan berita kesih
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Kemas kini berita kesihatan 11 Disember: Berhati-hati dengan risiko strok akibat tekanan darah tinggi semasa musim sejuk.](https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3EtSHNHZ3pGWHNVcFkzdVN3dkFXbGxJb2Jkb1FMRVJ3b0hkZHlHRHQ3NGhudXJHaGpsdkQyeWJUQ2huNnFONkpVbGQteXktLVV1NGdFVzRKbVhVR2ZyOWxzZG9GSjRudEkzUGt6MUtKYkZKLXhJenhqVERpNl9VOElaZFczQ3diVXFaelBzbXFnVnJXa0x3cmNmOHUwYU1VYmRNa1hlbk9uamRUMDlacQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tekanan darah tinggi</span>
+
+<span class="news-basis">Kaitan: “tekanan darah tinggi” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3EtSHNHZ3pGWHNVcFkzdVN3dkFXbGxJb2Jkb1FMRVJ3b0hkZHlHRHQ3NGhudXJHaGpsdkQyeWJUQ2huNnFONkpVbGQteXktLVV1NGdFVzRKbVhVR2ZyOWxzZG9GSjRudEkzUGt6MUtKYkZKLXhJenhqVERpNl9VOElaZFczQ3diVXFaelBzbXFnVnJXa0x3cmNmOHUwYU1VYmRNa1hlbk9uamRUMDlacQ?oc=5)
+
+---
 
 ### [Jangkaan yang tinggi terhadap strategi baharu untuk mengawal hipertensi dan diabetes.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSi1HTTlScGRGQXVSNFBXbWh3OEZ6Yy02NGh1ZmZ3UWJYMFlqUlBHV3ZrckRmX2VZZUY1SlFZWWlLaDdOWDdZQm1YeXpwQzR0NlVqZG9weU5Ocm9sTU9rc1pUQjdSY0NXX0dlaFVTM09yU29lbTNrNlFaMVNaTGlPYjhzZC04V3pRcjBPZ3loU3FzRjJ4Q2VhNkpCRzc?oc=5)
 
