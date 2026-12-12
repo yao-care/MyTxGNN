@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 3 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 5 berita, 1 ubat berkaitan."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>3 berita</strong> dan 1 ubat berkaitan.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>5 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “FIRES” dan menye
 </ul>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (5)
+
+### [North Korea fires at least one unidentified projectile – Seoul](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnZJdllhMVFUdTJzYjVuNkkwdTZPTnFhdGFkellwZU1BakRvb1RIWFB0dFA4MEk3UWJHN3V6dVBEbklZQktaWG5lUzNsZU5wZHBTMGUySThBZXgyNVVSUDlsajh1cEU5OGd1aVd0bEpJUmpBSThQSG9WS01ZWUQ2Si03MVZUc0NtT3NIWEpsV3dHUVRBMjFqbjllMWxtazZ2akE?oc=5)
+
+2026-12-09
+
+Sumber: [MalaysiaGazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnZJdllhMVFUdTJzYjVuNkkwdTZPTnFhdGFkellwZU1BakRvb1RIWFB0dFA4MEk3UWJHN3V6dVBEbklZQktaWG5lUzNsZU5wZHBTMGUySThBZXgyNVVSUDlsajh1cEU5OGd1aVd0bEpJUmpBSThQSG9WS01ZWUQ2Si03MVZUc0NtT3NIWEpsV3dHUVRBMjFqbjllMWxtazZ2akE?oc=5)
+
+---
+
+### [Faulty wiring causes more than 77pct of Kelantan fires - NST Online](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTIwNFVCSE1lQlZUS3dsMThaNHN4OGFaOEhmNldrNGVDa3AwWjZVODBhd3VRZndFR1c3T0ZBbkZOTzA1Q19hWDVCM0xIUV91dWszVUZRVWZIR2dtaTJ5UFUybnNUVVYzOF9ia213WmpDZnNhSHhTV2VIMU5saktRVV8yd3hUMlgzSUFRZXBEVkZWZGdFdC16Tlh1Sl9PSzMx0gGmAUFVX3lxTE52RVlBQng1UmNtUVdoS0FTYmhZMTd0dUZLdlZkTWtnMHhuNTJVYzFoYVNjUHJwMHFYdkdwc1d3M2wyLUtLQlYtdVl4eEVXc1BIXzdTcVRCbzIwTVBBZmtDQUVJTEk4cndILW1BakpJUHdiUzRaZVpOejZQNHU5c0ZqTm9uRUZXb19uM014OUt4Ylk5OERIZVFrSnVmbGx3ajBKVHJwLUE?oc=5)
+
+2026-12-06
+
+Sumber: [NST Online](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTIwNFVCSE1lQlZUS3dsMThaNHN4OGFaOEhmNldrNGVDa3AwWjZVODBhd3VRZndFR1c3T0ZBbkZOTzA1Q19hWDVCM0xIUV91dWszVUZRVWZIR2dtaTJ5UFUybnNUVVYzOF9ia213WmpDZnNhSHhTV2VIMU5saktRVV8yd3hUMlgzSUFRZXBEVkZWZGdFdC16Tlh1Sl9PSzMx0gGmAUFVX3lxTE52RVlBQng1UmNtUVdoS0FTYmhZMTd0dUZLdlZkTWtnMHhuNTJVYzFoYVNjUHJwMHFYdkdwc1d3M2wyLUtLQlYtdVl4eEVXc1BIXzdTcVRCbzIwTVBBZmtDQUVJTEk4cndILW1BakpJUHdiUzRaZVpOejZQNHU5c0ZqTm9uRUZXb19uM014OUt4Ylk5OERIZVFrSnVmbGx3ajBKVHJwLUE?oc=5)
+
+---
 
 ### [‘The people want us to be dominant, so what?’: Abang Johari fires back over GPS’s 29-seat walkover](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3NrZmpPNm1OclpwQXUyQTVJMlAxbWdLS1ZnZWRRRm1odmNGdTV3cUM0dXJoVWJJRGJiSGRxRnNhLUxLRXRJT0prbm0xUmJLcnZVaWtGYlNhdm5sdmh2YWhQRXE5MlNTWHZCN3dHTGF2OXpEdF9uQlZNM3EzN2JIRUV2bHI5VUxnMkVOUFVkZnZZTnp6TDlRRHhNOHpZNnBwOURIb3d3cGFwTmlOZjZSMlhoTFdGQ0U?oc=5)
 

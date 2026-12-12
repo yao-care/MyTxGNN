@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Guaiacol. 1 indikasi diramal."
 permalink: /news/guaiacol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Berita berkaitan Guaiacol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Guaiacol?">
-<strong>Guaiacol</strong> kini mempunyai <strong>14 berita</strong> dan 1 indikasi diramal.
+<strong>Guaiacol</strong> kini mempunyai <strong>15 berita</strong> dan 1 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Guaiacol dengan berita kesiha
 <p><a href="{{ '/drugs/guaiacol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (14)
+## Berita berkaitan (15)
+
+### [Tindak balas proaktif semasa musim puncak selesema dan peningkatan di banyak negara.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2ZxQjhlcjFDNGxhYTlXN3E4aWRQTTA0d01WSXg5VWtfSTl3Q0d6Qmo2VE9KQ3JtNnFrMzBoUkh0c0pQOGtQLWpLTTFyU3BFUnBtNm5JblRXWjhGSUZIZ3YxT3Z3RFZ3QlpEZEdwTDNxNW9LUnhqaWNyS0QzazFjVXBWWXRXRHQyX3ZCWUR4VUh5c29MdndHYlRMdDBFUDg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2ZxQjhlcjFDNGxhYTlXN3E4aWRQTTA0d01WSXg5VWtfSTl3Q0d6Qmo2VE9KQ3JtNnFrMzBoUkh0c0pQOGtQLWpLTTFyU3BFUnBtNm5JblRXWjhGSUZIZ3YxT3Z3RFZ3QlpEZEdwTDNxNW9LUnhqaWNyS0QzazFjVXBWWXRXRHQyX3ZCWUR4VUh5c29MdndHYlRMdDBFUDg?oc=5)
+
+---
 
 ### [New Zealand membantu penternak ayam berwaspada terhadap selesema burung](https://news.google.com/rss/articles/CBMiogFBVV95cUxQay16VVJjSXI0OW14VGFhbXhJcjFmTG5vUVhiNlg3d1dBNEJ2YW1paVpjTUM0anZCVGg4ZGVMUFRnZnVyS0lNU2xmNDFYcGtSNTh6Ykx3bW9zQ1BuazEtTjNMdUxMMkNyZWdYZ1AySnZwODZublpTUUtWUjJKdU00TXdnWEtVMTY4SDJUZGpOeHM2Z1JnWlBsdDNwbGFSeEt6REE?oc=5)
 

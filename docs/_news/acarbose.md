@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Acarbose. 9 indikasi diramal."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Berita berkaitan Acarbose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Acarbose?">
-<strong>Acarbose</strong> kini mempunyai <strong>6 berita</strong> dan 9 indikasi diramal.
+<strong>Acarbose</strong> kini mempunyai <strong>7 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Acarbose dengan berita kesiha
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (7)
+
+### [Orang yang menghidap diabetes mungkin mengalami keretakan tulang yang tidak dijangka jika mereka mengabaikan perkara-perkara ini.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmpOZFZtcUxDejlQeU8yZnJvR1VncFBoOFd4V2pfQ216dnFHWEFUd2RKSTVEQ0RrOEFmd19lTFk3QUhUR3NQamd5ZXIxTkpXaTR3dlFFMHkxZVhRQVhTMThSd3FuQXR6VVlscFY3WWVqMGFfTGc3MGdMMVlUczExY1Rfd1RUMVBGeGlkTEtPUGhVdE94ZVgzMWdmdGNvVzVKMGZQTUVKR3Y?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Kaitan: “diabetes” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmpOZFZtcUxDejlQeU8yZnJvR1VncFBoOFd4V2pfQ216dnFHWEFUd2RKSTVEQ0RrOEFmd19lTFk3QUhUR3NQamd5ZXIxTkpXaTR3dlFFMHkxZVhRQVhTMThSd3FuQXR6VVlscFY3WWVqMGFfTGc3MGdMMVlUczExY1Rfd1RUMVBGeGlkTEtPUGhVdE94ZVgzMWdmdGNvVzVKMGZQTUVKR3Y?oc=5)
+
+---
 
 ### [Jangkaan yang tinggi terhadap strategi baharu untuk mengawal hipertensi dan diabetes.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSi1HTTlScGRGQXVSNFBXbWh3OEZ6Yy02NGh1ZmZ3UWJYMFlqUlBHV3ZrckRmX2VZZUY1SlFZWWlLaDdOWDdZQm1YeXpwQzR0NlVqZG9weU5Ocm9sTU9rc1pUQjdSY0NXX0dlaFVTM09yU29lbTNrNlFaMVNaTGlPYjhzZC04V3pRcjBPZ3loU3FzRjJ4Q2VhNkpCRzc?oc=5)
 

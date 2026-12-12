@@ -3,12 +3,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Berita berkaitan Acarbose",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Berita berkaitan diabetes (diabetes mellitus)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/alprostadil/": [
@@ -63,12 +63,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Berita berkaitan Baclofen",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/bicalutamide/": [
@@ -87,12 +87,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Berita berkaitan Bupropion",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/carbamazepine/": [
@@ -111,12 +111,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Berita berkaitan Clobazam",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/clofarabine/": [
@@ -147,29 +147,29 @@
     {
       "url": "/news/clomipramine/",
       "title": "Berita berkaitan Clomipramine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/clozapine/": [
     {
-      "url": "/news/bipolar-disorder/",
-      "title": "Berita berkaitan bipolar (bipolar disorder)",
-      "count": 3
-    },
-    {
       "url": "/news/clozapine/",
       "title": "Berita berkaitan Clozapine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/bipolar-disorder/",
+      "title": "Berita berkaitan bipolar (bipolar disorder)",
+      "count": 3
     }
   ],
   "/drugs/cyanocobalamin/": [
@@ -212,12 +212,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Berita berkaitan Diazepam",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/docetaxel/": [
@@ -332,12 +332,12 @@
     {
       "url": "/news/guaiacol/",
       "title": "Berita berkaitan Guaiacol",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/imiquimod/": [
@@ -445,12 +445,12 @@
     {
       "url": "/news/methylphenidate/",
       "title": "Berita berkaitan Methylphenidate",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ofatumumab/": [
@@ -522,12 +522,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Berita berkaitan Ropinirole",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/roxithromycin/": [
@@ -546,7 +546,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/sofosbuvir/": [

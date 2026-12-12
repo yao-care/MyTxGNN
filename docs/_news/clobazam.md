@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clobazam. 10 indikasi diramal."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Berita berkaitan Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clobazam?">
-<strong>Clobazam</strong> kini mempunyai <strong>3 berita</strong> dan 10 indikasi diramal.
+<strong>Clobazam</strong> kini mempunyai <strong>5 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clobazam dengan berita kesiha
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (5)
+
+### [North Korea fires at least one unidentified projectile – Seoul](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnZJdllhMVFUdTJzYjVuNkkwdTZPTnFhdGFkellwZU1BakRvb1RIWFB0dFA4MEk3UWJHN3V6dVBEbklZQktaWG5lUzNsZU5wZHBTMGUySThBZXgyNVVSUDlsajh1cEU5OGd1aVd0bEpJUmpBSThQSG9WS01ZWUQ2Si03MVZUc0NtT3NIWEpsV3dHUVRBMjFqbjllMWxtazZ2akE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Kaitan: “FIRES” → indikasi ramalan “Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)” (L5)</span>
+
+Sumber: [MalaysiaGazette](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnZJdllhMVFUdTJzYjVuNkkwdTZPTnFhdGFkellwZU1BakRvb1RIWFB0dFA4MEk3UWJHN3V6dVBEbklZQktaWG5lUzNsZU5wZHBTMGUySThBZXgyNVVSUDlsajh1cEU5OGd1aVd0bEpJUmpBSThQSG9WS01ZWUQ2Si03MVZUc0NtT3NIWEpsV3dHUVRBMjFqbjllMWxtazZ2akE?oc=5)
+
+---
+
+### [Faulty wiring causes more than 77pct of Kelantan fires - NST Online](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTIwNFVCSE1lQlZUS3dsMThaNHN4OGFaOEhmNldrNGVDa3AwWjZVODBhd3VRZndFR1c3T0ZBbkZOTzA1Q19hWDVCM0xIUV91dWszVUZRVWZIR2dtaTJ5UFUybnNUVVYzOF9ia213WmpDZnNhSHhTV2VIMU5saktRVV8yd3hUMlgzSUFRZXBEVkZWZGdFdC16Tlh1Sl9PSzMx0gGmAUFVX3lxTE52RVlBQng1UmNtUVdoS0FTYmhZMTd0dUZLdlZkTWtnMHhuNTJVYzFoYVNjUHJwMHFYdkdwc1d3M2wyLUtLQlYtdVl4eEVXc1BIXzdTcVRCbzIwTVBBZmtDQUVJTEk4cndILW1BakpJUHdiUzRaZVpOejZQNHU5c0ZqTm9uRUZXb19uM014OUt4Ylk5OERIZVFrSnVmbGx3ajBKVHJwLUE?oc=5)
+
+2026-12-06 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Kaitan: “FIRES” → indikasi ramalan “Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)” (L5)</span>
+
+Sumber: [NST Online](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTIwNFVCSE1lQlZUS3dsMThaNHN4OGFaOEhmNldrNGVDa3AwWjZVODBhd3VRZndFR1c3T0ZBbkZOTzA1Q19hWDVCM0xIUV91dWszVUZRVWZIR2dtaTJ5UFUybnNUVVYzOF9ia213WmpDZnNhSHhTV2VIMU5saktRVV8yd3hUMlgzSUFRZXBEVkZWZGdFdC16Tlh1Sl9PSzMx0gGmAUFVX3lxTE52RVlBQng1UmNtUVdoS0FTYmhZMTd0dUZLdlZkTWtnMHhuNTJVYzFoYVNjUHJwMHFYdkdwc1d3M2wyLUtLQlYtdVl4eEVXc1BIXzdTcVRCbzIwTVBBZmtDQUVJTEk4cndILW1BakpJUHdiUzRaZVpOejZQNHU5c0ZqTm9uRUZXb19uM014OUt4Ylk5OERIZVFrSnVmbGx3ajBKVHJwLUE?oc=5)
+
+---
 
 ### [‘The people want us to be dominant, so what?’: Abang Johari fires back over GPS’s 29-seat walkover](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3NrZmpPNm1OclpwQXUyQTVJMlAxbWdLS1ZnZWRRRm1odmNGdTV3cUM0dXJoVWJJRGJiSGRxRnNhLUxLRXRJT0prbm0xUmJLcnZVaWtGYlNhdm5sdmh2YWhQRXE5MlNTWHZCN3dHTGF2OXpEdF9uQlZNM3EzN2JIRUV2bHI5VUxnMkVOUFVkZnZZTnp6TDlRRHhNOHpZNnBwOURIb3d3cGFwTmlOZjZSMlhoTFdGQ0U?oc=5)
 

@@ -1,7 +1,170 @@
 {
-  "generated": "2026-12-11T12:21:05.114178+00:00",
-  "count": 100,
+  "generated": "2026-12-12T06:10:20.797293+00:00",
+  "count": 105,
   "news": [
+    {
+      "id": "2a541a0a2f3a",
+      "title": "Orang yang menghidap diabetes mungkin mengalami keretakan tulang yang tidak dijangka jika mereka mengabaikan perkara-perkara ini.",
+      "published": "2026-12-12T02:09:58+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmpOZFZtcUxDejlQeU8yZnJvR1VncFBoOFd4V2pfQ216dnFHWEFUd2RKSTVEQ0RrOEFmd19lTFk3QUhUR3NQamd5ZXIxTkpXaTR3dlFFMHkxZVhRQVhTMThSd3FuQXR6VVlscFY3WWVqMGFfTGc3MGdMMVlUczExY1Rfd1RUMVBGeGlkTEtPUGhVdE94ZVgzMWdmdGNvVzVKMGZQTUVKR3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "318fc98b4def",
+      "title": "Tindak balas proaktif semasa musim puncak selesema dan peningkatan di banyak negara.",
+      "published": "2026-12-10T02:36:57+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2ZxQjhlcjFDNGxhYTlXN3E4aWRQTTA0d01WSXg5VWtfSTl3Q0d6Qmo2VE9KQ3JtNnFrMzBoUkh0c0pQOGtQLWpLTTFyU3BFUnBtNm5JblRXWjhGSUZIZ3YxT3Z3RFZ3QlpEZEdwTDNxNW9LUnhqaWNyS0QzazFjVXBWWXRXRHQyX3ZCWUR4VUh5c29MdndHYlRMdDBFUDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0cb5eb86bf72",
+      "title": "North Korea fires at least one unidentified projectile – Seoul",
+      "published": "2026-12-09T08:20:23+00:00",
+      "sources": [
+        {
+          "name": "MalaysiaGazette",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnZJdllhMVFUdTJzYjVuNkkwdTZPTnFhdGFkellwZU1BakRvb1RIWFB0dFA4MEk3UWJHN3V6dVBEbklZQktaWG5lUzNsZU5wZHBTMGUySThBZXgyNVVSUDlsajh1cEU5OGd1aVd0bEpJUmpBSThQSG9WS01ZWUQ2Si03MVZUc0NtT3NIWEpsV3dHUVRBMjFqbjllMWxtazZ2akE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93bc71fc833f",
+      "title": "Murung ketika hamil tingkat risiko ADHD anak - Berita Harian",
+      "published": "2026-12-09T07:42:23+00:00",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRy1KRjRGV0RtcDY4SHFWTFRUUkd2RjhuV2RjLXBqd0QxOXVacWJOQ2pEQ3hib2MwdHBMQkUteHVDQXBxdllyWGt4WnVmYkRLUF96ajFjMFRWbDBKdXoyY2xyVmpjT01sa05ueEd4cmxET3hoRnVEYjM4VlN3TGdTakJOaDh1eGZZcWFxdXJtMFlCZ1FvYVoyUtIBngFBVV95cUxQa0EtRnIxeTBMSUI2cWp1N09KTHJwWTRKdmtYYmZqaFk5YzVIQjV0SV92Q1NGOW1iYUxJbjd4S2VpU0dnX3g2amJGS1hWY0hfSC1JR212czZzbjVEVjk3ZVhoY2lpaDhqck95d2FJeS1tUTlWNENDRVJtUWUtS25vZkQwRlktWDlUR3c1czNNRzJRS3V5T2lwZDRzZHQ4QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d47e112782a2",
+      "title": "Faulty wiring causes more than 77pct of Kelantan fires - NST Online",
+      "published": "2026-12-06T12:09:55+00:00",
+      "sources": [
+        {
+          "name": "NST Online",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTIwNFVCSE1lQlZUS3dsMThaNHN4OGFaOEhmNldrNGVDa3AwWjZVODBhd3VRZndFR1c3T0ZBbkZOTzA1Q19hWDVCM0xIUV91dWszVUZRVWZIR2dtaTJ5UFUybnNUVVYzOF9ia213WmpDZnNhSHhTV2VIMU5saktRVV8yd3hUMlgzSUFRZXBEVkZWZGdFdC16Tlh1Sl9PSzMx0gGmAUFVX3lxTE52RVlBQng1UmNtUVdoS0FTYmhZMTd0dUZLdlZkTWtnMHhuNTJVYzFoYVNjUHJwMHFYdkdwc1d3M2wyLUtLQlYtdVl4eEVXc1BIXzdTcVRCbzIwTVBBZmtDQUVJTEk4cndILW1BakpJUHdiUzRaZVpOejZQNHU5c0ZqTm9uRUZXb19uM014OUt4Ylk5OERIZVFrSnVmbGx3ajBKVHJwLUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "327e94a544ba",
+      "title": "‘The people want us to be dominant, so what?’: Abang Johari fires back over GPS’s 29-seat walkover",
+      "published": "2026-12-05T06:16:38+00:00",
+      "sources": [
+        {
+          "name": "DayakDaily",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3NrZmpPNm1OclpwQXUyQTVJMlAxbWdLS1ZnZWRRRm1odmNGdTV3cUM0dXJoVWJJRGJiSGRxRnNhLUxLRXRJT0prbm0xUmJLcnZVaWtGYlNhdm5sdmh2YWhQRXE5MlNTWHZCN3dHTGF2OXpEdF9uQlZNM3EzN2JIRUV2bHI5VUxnMkVOUFVkZnZZTnp6TDlRRHhNOHpZNnBwOURIb3d3cGFwTmlOZjZSMlhoTFdGQ0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "129436e54e53",
       "title": "Kemas kini berita kesihatan 11 Disember: Berhati-hati dengan risiko strok akibat tekanan darah tinggi semasa musim sejuk.",
@@ -4837,31 +5000,6 @@
               "slug": "lisinopril",
               "name": "Lisinopril",
               "url": "/drugs/lisinopril/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "327e94a544ba",
-      "title": "‘The people want us to be dominant, so what?’: Abang Johari fires back over GPS’s 29-seat walkover",
-      "published": "2026-12-05T06:16:38+00:00",
-      "sources": [
-        {
-          "name": "DayakDaily",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3NrZmpPNm1OclpwQXUyQTVJMlAxbWdLS1ZnZWRRRm1odmNGdTV3cUM0dXJoVWJJRGJiSGRxRnNhLUxLRXRJT0prbm0xUmJLcnZVaWtGYlNhdm5sdmh2YWhQRXE5MlNTWHZCN3dHTGF2OXpEdF9uQlZNM3EzN2JIRUV2bHI5VUxnMkVOUFVkZnZZTnp6TDlRRHhNOHpZNnBwOURIb3d3cGFwTmlOZjZSMlhoTFdGQ0U?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
             }
           ]
         }

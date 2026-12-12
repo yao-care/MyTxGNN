@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T12:19:54.393527",
+  "fetched": "2026-12-12T06:09:10.700145",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 16,
+  "total_items": 13,
   "items": [
     {
       "title": "TPA’s New Medication Refill Arrangement Risks Patient Safety — MMA, MPCAM & Perdim",
@@ -112,63 +112,34 @@
       ]
     },
     {
-      "title": "Gold scheme or something bigger? Cops yet to rule out drug link to Kedai Emas Sri Semantan",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/11/gold-scheme-or-something-bigger-cops-yet-to-rule-out-drug-link-to-kedai-emas-sri-semantan/246875",
+      "title": "Police to meet Indonesian authorities on Monday over drug kingpin Devid Udin’s return",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/12/police-to-meet-indonesian-authorities-on-monday-over-drug-kingpin-devid-udins-return/246947",
       "source": "Malay Mail",
-      "published": "2026-12-11T10:31:00",
-      "summary": "GEORGE TOWN, Dec 11 — Police have not ruled out that Kedai Emas Sri Semantan Sdn Bhd’s operations are linked to drug-rel...",
+      "published": "2026-12-12T05:42:00",
+      "summary": "KUCHING, Dec 12 — The Royal Malaysia Police (PDRM) will send a Narcotics Criminal Investigation Department (NCID) team t...",
       "keywords_matched": [
         "drug"
       ]
     },
     {
-      "title": "High Court fixes Nov 2027 trial for Rosmah’s suit against comedian Harith Iskander",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/11/high-court-fixes-nov-2027-trial-for-rosmahs-suit-against-comedian-harith-iskander/246865",
+      "title": "Abolish 6pc SST on commercial rentals to rescue struggling retailers, Guan Eng tells Putrajaya",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/12/abolish-6pc-sst-on-commercial-rentals-to-rescue-struggling-retailers-guan-eng-tells-putrajaya/246932",
       "source": "Malay Mail",
-      "published": "2026-12-11T09:22:00",
-      "summary": "KUALA LUMPUR, Dec 11 — The High Court will hear a civil suit filed by Datin Seri Rosmah Mansor against comedian and acto...",
+      "published": "2026-12-12T04:17:00",
+      "summary": "KUALA LUMPUR, Dec 12 — Putrajaya should abolish the 6 per cent Sales and Service Tax (SST) on commercial and industrial...",
       "keywords_matched": [
         "trial"
       ]
     },
     {
-      "title": "PM Anwar declares ‘all-out war’ on criminals, drug traffickers",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/11/pm-anwar-declares-all-out-war-on-criminals-drug-traffickers/246861",
+      "title": "Private clinics must provide initial emergency care before referring patients, says MOH",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/12/private-clinics-must-provide-initial-emergency-care-before-referring-patients-says-moh/246897",
       "source": "Malay Mail",
-      "published": "2026-12-11T09:08:00",
-      "summary": "KUALA LUMPUR, Dec 11 — Prime Minister Datuk Seri Anwar Ibrahim today declared an all-out war on criminals, robbers and d...",
+      "published": "2026-12-12T01:08:00",
+      "summary": "PUTRAJAYA, Dec 12 — Private clinics are responsible for providing initial emergency treatment according to the capabilit...",
       "keywords_matched": [
-        "drug"
-      ]
-    },
-    {
-      "title": "Sabah now key transit hub for drugs bound for Philippines, Indonesia, says police",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/11/sabah-now-key-transit-hub-for-drugs-bound-for-philippines-indonesia-says-police/246860",
-      "source": "Malay Mail",
-      "published": "2026-12-11T09:04:00",
-      "summary": "KOTA KINABALU, Dec 11 — Sabah has become a transit hub for drug trafficking networks believed to be sourcing their suppl...",
-      "keywords_matched": [
-        "drug"
-      ]
-    },
-    {
-      "title": "Home minister: Devid Udin to be remanded upon return from Indonesia in RMAF drug probe",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/11/home-minister-devid-udin-to-be-remanded-upon-return-from-indonesia-in-rmaf-drug-probe/246856",
-      "source": "Malay Mail",
-      "published": "2026-12-11T08:37:00",
-      "summary": "KULIM, Dec 11 — Police will seek a remand order for Devid Udin upon his return to Malaysia from Indonesia next week to f...",
-      "keywords_matched": [
-        "drug"
-      ]
-    },
-    {
-      "title": "Armed Filipinos held off Lahad Datu may have drug syndicate ties, says Saifuddin Nasution",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/11/armed-filipinos-held-off-lahad-datu-may-have-drug-syndicate-ties-says-saifuddin-nasution/246852",
-      "source": "Malay Mail",
-      "published": "2026-12-11T08:12:00",
-      "summary": "KULIM, Dec 11 — The authorities have not ruled out the possibility that seven Filipinos detained for allegedly intruding...",
-      "keywords_matched": [
-        "drug"
+        "treatment",
+        "patient"
       ]
     }
   ]
