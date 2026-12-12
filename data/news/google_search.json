@@ -1,265 +1,369 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-12T06:09:16.662840+00:00",
-  "count": 15,
+  "fetched_at": "2026-12-12T22:43:14.403266+00:00",
+  "count": 23,
   "queries": [
-    "varis esofagus berdarah",
-    "virus imunodefisiensi simian",
-    "vulvar melanoma",
-    "wabak septisemik",
-    "ADHD",
-    "ADHD jenis kurang perhatian",
-    "AIDS felin",
-    "AIDS kucing",
-    "ALCAPA",
-    "Adenokarsinoma mukinus rektum",
-    "Adenokarsinoma sel jernih ovari",
-    "Agorafobia",
-    "Alopesia",
-    "Alopesia areata",
-    "Amenorea",
-    "Anemia pramatang",
-    "Aneurisma septum interventrikular",
-    "Angina Prinzmetal",
-    "Arteriosklerosis intrakranial",
-    "Artritis bakteria",
-    "Artritis reumatoid",
-    "Atrofoderma vermikulata",
-    "Benign prostatic hyperplasia",
-    "Blok berkas cabang",
-    "COVID jangka panjang",
-    "Demam Mediterranean familial resesif autosom",
-    "Demam paratifoid",
-    "Dermatitis atopik yang degil",
-    "Dispepsia",
-    "Empiema pleura",
-    "Epiglotitis",
-    "Eritroderma iktiosiform kongenital",
-    "FIRES",
-    "Fibromatosis gingiva",
-    "Gangguan Hiperaktiviti Kurang Perhatian",
-    "Gangguan afektif bipolar manik",
-    "Gangguan afektif major",
-    "Gangguan distimik",
-    "Gangguan hipertensi",
-    "Gangguan kecemasan",
-    "Gangguan migrain",
-    "Gangguan obsesif-kompulsif",
-    "Gangguan pasca-bakteria",
-    "Gangguan pelepasan primer platelet",
-    "Hamartoma kondroid",
-    "Hemofilia simptomatik pada pembawa wanita",
-    "Hemoglobinopati",
-    "Hiperamilasemia",
-    "Hiperkolesterolemia familial homozigot",
-    "Hipermobiliti tulang ekor",
-    "Hiperplasia prostat benigna",
-    "Hipertrikosis",
-    "Hipervitaminosis",
-    "Hipoalfalipoproteinemia",
-    "Hipogonadisme hipogonadotropik dengan atau tanpa anosmia",
-    "Hipourisemia renal",
-    "Histiositosis sel Langerhans",
-    "IPMN",
-    "Infarksi batang otak",
-    "Infarksi miokardium"
+    "jangkitan salmonela",
+    "jangkitan sitomegalovirus",
+    "jangkitan staph",
+    "jangkitan telinga luar",
+    "jangkitan telinga tengah",
+    "jangkitan telinga tengah kronik",
+    "jangkitan virus hepatitis C",
+    "jangkitan yis",
+    "jangkitan yis faraj",
+    "jantung berlubang",
+    "jaundis obstruktif",
+    "kandidiasis",
+    "kandidiasis esofagus",
+    "kandidiasis mulut",
+    "kandidiasis oral",
+    "kandidiasis vulvovaginal",
+    "kanser",
+    "kanser kulit melanoma",
+    "kanser metastatik",
+    "kanser ovari",
+    "kanser ovarium",
+    "kanser paru-paru sel kecil",
+    "kanser payudara HER2 positif",
+    "kanser payudara negatif reseptor progesteron",
+    "kanser payudara positif reseptor progesteron",
+    "kanser vulva",
+    "kardiomiopati",
+    "kardiomiopati alkohol",
+    "kardiomiopati hipertrofi",
+    "kardiomiopati hipertrofik",
+    "kardiomiopati sirotik",
+    "karsinoma pseudopapilari pepejal pankreas",
+    "karsinoma puting",
+    "karsinoma sel peralihan",
+    "karsinosarkoma rahim",
+    "karsinosarkoma uterus",
+    "katarak diabetik",
+    "katarak kortikal",
+    "katarak matang",
+    "katarak nuklear",
+    "katarak senil",
+    "katarak warga emas",
+    "kecacatan septum jantung",
+    "kecederaan hati akibat ubat",
+    "kecelaruan bipolar",
+    "kegagalan ovari pramatang",
+    "kejutan anafilaktik",
+    "kekurangan adrenal",
+    "kekurangan faktor XI",
+    "kekurangan kalium",
+    "kekurangan kofaktor heparin 2",
+    "kekurangan piruvat kinase",
+    "kekurangan vitamin",
+    "kekurangan vitamin D",
+    "kekurangan vitamin D lapuk",
+    "kekurangan vitamin K pada bayi",
+    "kelenjar tiroid terlampau aktif",
+    "kemurungan neurotik",
+    "keratokonjunktivitis epidemik",
+    "keratokonjunktivitis epitelium punktat"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "1585a9184f47",
-      "title": "Afrika Selatan: Bilik terapi deria membantu menyokong kesihatan mental. - Vietnam.vn",
-      "published": "2026-12-11T04:02:27+00:00",
-      "summary": "Afrika Selatan: Bilik terapi deria membantu menyokong kesihatan mental.&nbsp;&nbsp;Vietnam.vn",
+      "id": "800a00eb4419",
+      "title": "Bayi tiga bulan perlukan RM90,000 untuk pembedahan jantung - Newswav",
+      "published": "2026-12-11T05:20:00+00:00",
+      "summary": "Bayi tiga bulan perlukan RM90,000 untuk pembedahan jantung&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeWIwd3RCWlo0M0QzTG0yRi1mY21mcnNMcXZEM3pxSmJ1VGpEMlpLUXN5aUVoTklwY18wX19yVjVoMllfLS1mb253RWFfcnU4NWFfQTIyZ0p5dEtvOTZJTGxBMmFZOWZjbFhBcERDUXVUdS10dm1pWlk2N3lTQ3ktRFBuOGJIMHlYbUFlanJoLWR0amdDQ2JHZFg3VGtXdnh4?oc=5"
+        }
+      ],
+      "query": "jantung berlubang"
+    },
+    {
+      "id": "e346dfe99118",
+      "title": "Lelaki juga boleh dijangkiti rubela - Pakar - Harian Metro",
+      "published": "2026-12-10T07:35:52+00:00",
+      "summary": "Lelaki juga boleh dijangkiti rubela - Pakar&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVpYWGJWS0tKQzUyN3pvR01HNjBrV0tZbHNDWkozb3JwUzQ2RkxpcEVHdm1KeVA2SmN4M1JyelNJMVUyRFlTSXlNbmN5ZFRvQ1Ezby1EZjhrTGhKWHItMkx3clVjNk1xekU4czFVNkMtNTNGc0Q0ZjFzTHRNd2lvQ0ZSWkduaUFudlFuYllDZkhQOGvSAZgBQVVfeXFMUG5PdWk1dzlpZk5EVlBpV1h6Sm4xVTlaX2NpVi1kR1g0TGFnMU9ZQ25fbHRqbkJqeW1oRU1za3czVVJYT0pZX042eWZpQXAtb1F2Z3JLdkhRaUUzUS1hQXk5YU5ZbjB3QUtQS1hWRDhFLTZzUmR2ai0tX2YzVHhlU1Jod253eWtKX2UwNENDWExyaEtxVUU3WG4?oc=5"
+        }
+      ],
+      "query": "jantung berlubang"
+    },
+    {
+      "id": "3ce4998b5e9a",
+      "title": "Khairul derita sakit jantung, perlu dana RM100,000 - Kosmo Online",
+      "published": "2026-12-10T00:36:00+00:00",
+      "summary": "Khairul derita sakit jantung, perlu dana RM100,000&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUZjRENiMzhlUmZVdnBTUVN2OTZVV3NCZDhCbUxzejJhNnk2NTNzTlhyZmlIMHI3cXpUZ2p4YWFiZ095bmljREVhU3ROUklhTW1QTVBUd1N3WkpjMWNhNjV5cU1kd2NHeGwtbk1GaXhnZ0Q2RG9HUlI3SE5IeE5WX1lVcjdpdmVZM3BrWHhB?oc=5"
+        }
+      ],
+      "query": "jantung berlubang"
+    },
+    {
+      "id": "0f43f60e5d94",
+      "title": "18 cerun di dua laluan Bukit Bendera berisiko sangat tinggi - KKR | Sinar Harian - Sinar Harian",
+      "published": "2026-12-09T05:04:00+00:00",
+      "summary": "18 cerun di dua laluan Bukit Bendera berisiko sangat tinggi - KKR | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yODBYd3ZMem1LOWFFeGlSY2VkejN0dVNOblFIbVNIWXYwSVJUdF9VQ21sb3I4d2M2VzhoVEwtMlo5R2M4VjBhRkFMNFQwM1lXSzY2WEJGemxmMWVr0gFcQVVfeXFMT3I4MFh3dkx6bUs5YUV4aVJjZWR6M3R1U05uUUhtU0hZdjBJUlR0X1VDbWxvcjh3YzZXOGhUTC0yWjlHYzhWMGFGQUw0VDAzWVdLNjZYQkZ6bGYxZWs?oc=5"
+        }
+      ],
+      "query": "jantung berlubang"
+    },
+    {
+      "id": "bc2fd666faa6",
+      "title": "DAP Pulau Pinang perjelas status Mohd Sophian, nafi pernah jadi ahli parti | Sinar Harian - Sinar Harian",
+      "published": "2026-12-08T10:12:00+00:00",
+      "summary": "DAP Pulau Pinang perjelas status Mohd Sophian, nafi pernah jadi ahli parti | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OSms3YlVXNEFoS2N6TjNpWTV3RXY0U2ZUdEdyeUl1d1lCbEJQTXZMc1hVRFE1aEtKb3Yzdnh4M1BHVG02WmxxM3NuNUtDUERtOTBLeTc1dzZOU1V50gFcQVVfeXFMTU5KazdiVVc0QWhLY3pOM2lZNXdFdjRTZlR0R3J5SXV3WUJsQlBNdkxzWFVEUTVoS0pvdjN2eHgzUEdUbTZabHEzc241S0NQRG05MEt5NzV3Nk5TVXk?oc=5"
+        }
+      ],
+      "query": "jantung berlubang"
+    },
+    {
+      "id": "0e76addcd2e4",
+      "title": "7 tahun tanggung derita, adik Muhammad Khairul perlu jalani pembedahan segera | Sinar Harian - Sinar Harian",
+      "published": "2026-12-08T07:10:00+00:00",
+      "summary": "7 tahun tanggung derita, adik Muhammad Khairul perlu jalani pembedahan segera | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV1hxdy10NmFWQjBBOGN6NjRmWlZudTJWd21UX3gyZl9pUURFY21zY05GYkxJT015c2dCM1RHTUJMZnpZX1hlRGU4dlZ0cDdaM2hSZmpDR2JPX2VjdkYtTS1NT2NYdlVJQXFpX3RaM0dBNXZMS3pQeHh4Mi1vV3ROYjBJQTA4bEt0MTAxbVdWdDZxc0dmWVN6c0NBNk8yQ3NDaEN1YVM0TW5CRk1ZLTZ5V0lfUFhSOFRSUmxjQVlBcGpTMk5wSlktOUhOYldrRmPSAVxBVV95cUxQbXp5RVp3TXpjRGh6SVYycUZqSnBaSFE2aHBXM1JjNGNMUDY1SEZXUVNWSVhYV29QTlVweFZtcmhFUXJLUE55UkF1Zy1SeGpNTlRGZUxEOUVUNS0wbg?oc=5"
+        }
+      ],
+      "query": "jantung berlubang"
+    },
+    {
+      "id": "438464ba4fa7",
+      "title": "Bekerjasama untuk menjaga kesihatan wanita di wilayah timur wilayah Lam Dong. - Vietnam.vn",
+      "published": "2026-12-12T19:36:44+00:00",
+      "summary": "Bekerjasama untuk menjaga kesihatan wanita di wilayah timur wilayah Lam Dong.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGtoX0RYOWVVMTlVQ3prX29wVmo1OWJVZXZ2SjdIZGlTdGd4dXJUZmlBYllNVzJMSlcwU3RRLUpTWjdOV2VEMXNqNldSVjRiOTF0RnppeFh5ZFdWd0dkMDluZVdQd1ZzTmktSjVhOWNtWEQzMGVubF84dnBHdGo4cHZrX1JuTnZTbUVZeGhkbDJlbFU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWWtud1Fma255eFFBSlFMa09aUkM3ZjFLeFVHcFRGSUV2Q0taNWNub19sOUdjUXI4ZWVXVHNwZXM1bDdMNGxUNnhlWGNpRDRHMjdjSEJqMWJCR25GV24zRnJfQ2l6Q19Ia25xUGg5Q1ZoRXA4QmNZSGozTHlRdzhyOG0wckZSamhnWVRUeTlCU3ZnWUFuOEE?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "kanser"
     },
     {
-      "id": "93bc71fc833f",
-      "title": "Murung ketika hamil tingkat risiko ADHD anak - Berita Harian",
-      "published": "2026-12-09T07:42:23+00:00",
-      "summary": "Murung ketika hamil tingkat risiko ADHD anak&nbsp;&nbsp;Berita Harian",
+      "id": "00e84238b0a7",
+      "title": "Lelaki menemui tumor pundi kencing selepas membuang air kecil darah tanpa rasa sakit. - Vietnam.vn",
+      "published": "2026-12-12T12:23:14+00:00",
+      "summary": "Lelaki menemui tumor pundi kencing selepas membuang air kecil darah tanpa rasa sakit.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUIzbDJhRk4xVXlEanFDUEdKOHBSR1NKMkU1b1p4RExWWEpXdDFJcHBhQ3JSMlotTW1TdUJ6TURXRnhXNWR2VlFkVnhBVkh5b21NUlIyemloVHRkaFUtbUtBUlFZV3R3ZU4tSWY2M3djeWlITm14a2FXdHppMEU5Qi1CLUNmS1V2d3pjNmFQV0dpU2tDRGZv?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "a4fde7321561",
+      "title": "Batuk kering berterusan, diikuti dengan pemeriksaan perubatan yang mendedahkan diagnosis serentak dua jenis kanser paru-paru. - Vietnam.vn",
+      "published": "2026-12-12T06:08:08+00:00",
+      "summary": "Batuk kering berterusan, diikuti dengan pemeriksaan perubatan yang mendedahkan diagnosis serentak dua jenis kanser paru-paru.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2l1UENadEtYc25EZ0syT3h3QTZGXzFWamtCSlpTZk92TkdtVHRQYUVFdEhzbXhHZTBGRGxpLU1iRVVDZzhQTGJyWEVlLTU0UE1qOWZCMnJRVkl3Xzc4LUJpUi1WRFhPbktTTVpoSEZUN2stTEZKMmk1V1ZiMWg0eU9JSTZyOEdpU2I0Qk1JSGJadnJYb0dV?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "07ed9029a3df",
+      "title": "Pengarah Hospital Onkologi Bandar Raya Ho Chi Minh menggariskan enam kumpulan orang yang memerlukan saringan kanser. - Vietnam.vn",
+      "published": "2026-12-12T05:09:33+00:00",
+      "summary": "Pengarah Hospital Onkologi Bandar Raya Ho Chi Minh menggariskan enam kumpulan orang yang memerlukan saringan kanser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnlobDhoLXhyWjNSdy14eUE3Y2ludUR0aWFJREg5YUFpeHRScjE5N1J6ZWFKZ1FMZ18zcEVhU1VZQmRKMGU2OGhjTFJvSl9tdURuekN6MzhmbTV1bDRHWHFPSGJIVW9kbmREcmlYX1YzdTBPX2QxamUyZVhtZ2kzdVZIVE9faHVwVXpHV1FtVFQ5Q2k0bjNqNFcwUjVDWTdDQXlOaXZ5MnpvWnFpa1E?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "118f63fefac5",
+      "title": "Naib juara Hoang Thi Hoa meninggal dunia pada usia 51 tahun akibat kanser. - Vietnam.vn",
+      "published": "2026-12-12T02:40:26+00:00",
+      "summary": "Naib juara Hoang Thi Hoa meninggal dunia pada usia 51 tahun akibat kanser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45NEVkNkxZdVlXVVoyVmFDZzZ6TGV5dUZMQkFBSDNsUElPTzNCSFdHX2FRd3RxXzNidmdVc3E4WDNsMEJSblJ2R1Z3OWM1NzhhWEVibzJUVHNUczhEb2xnTVdBVTIyRjRMdDFaeW9fdW5EY0hZTEMxTTNCenY?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "4744ed449be4",
+      "title": "Menemui pendekatan baharu dalam rawatan kanser. - Vietnam.vn",
+      "published": "2026-12-12T02:09:56+00:00",
+      "summary": "Menemui pendekatan baharu dalam rawatan kanser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3VCUHdRYm12dk12UUQtMENhS3V2dFlEem5tanh2X1dzS1NwZWtIVW1ZcjN5SkJ3bnFFSFRjYXNoelhDY3JSbk9MZk1HNi1NWVp4WnRKVndlNWQzTkxqWnRheVg3Rm9IYTgyQmo1UkJERkFWVUJVLTFDa3hqamhMWWJDSQ?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "64332085a9d9",
+      "title": "Vietnam menerima teknologi sel daripada Jepun buat kali pertama: Lebih banyak harapan untuk pesakit kanser. - Vietnam.vn",
+      "published": "2026-12-11T20:56:36+00:00",
+      "summary": "Vietnam menerima teknologi sel daripada Jepun buat kali pertama: Lebih banyak harapan untuk pesakit kanser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUUxeGt0alBvb1oyN1hzajhYa3NoSDRvdDZjeDNrZVZJS01ieURjWGh6ZDdubUtidFlhLUZ6ckRSM2pzUk1MVG5fdzNOVE9ENmZXN1VsS2hmMmpmOENjcTdZaTNlYXVRMldKc01tVVg0UUpxX0tNQndYMFJSSDYzeU1nc3FlbHVGODVNcHNGOGFYcU55TnNPQkhtNVh0cHM1MllsTlcwQnExVXN3ckcwLW5Oa3BNdFpS?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "c40998cb18ae",
+      "title": "FWD C-Defender menyokong rakyat Malaysia dengan perlindungan penyakit kritikal - Newswav",
+      "published": "2026-12-11T16:40:03+00:00",
+      "summary": "FWD C-Defender menyokong rakyat Malaysia dengan perlindungan penyakit kritikal&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFNSbDlNZi1SbW5MY0tnZDFfMWdEQXFUV2R5TmltWjFYc3F0aDE2ZkpzaVdRcERIcmJ1Q0lVcTlyU0J2OHctalpGQTZ2a1Rmank4QzZxaG9kVUlxaTU5VUdsRHhMb0xaQWlVS1dLemZQZFZsYi12em1HMHVGRHY5UzNuYmxlY19PTFczM1E2clNQNUxYR0hUMjNxaW4tOWNaTWgxdngwNHBQZjJLUWZnZjB0U1BhVzg?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "542a247e4493",
+      "title": "WTCKL rai 40 kanak-kanak bermasalah kesihatan, nikmati detik gembira - Berita Harian",
+      "published": "2026-12-11T11:33:21+00:00",
+      "summary": "WTCKL rai 40 kanak-kanak bermasalah kesihatan, nikmati detik gembira&nbsp;&nbsp;Berita Harian",
       "sources": [
         {
           "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRy1KRjRGV0RtcDY4SHFWTFRUUkd2RjhuV2RjLXBqd0QxOXVacWJOQ2pEQ3hib2MwdHBMQkUteHVDQXBxdllyWGt4WnVmYkRLUF96ajFjMFRWbDBKdXoyY2xyVmpjT01sa05ueEd4cmxET3hoRnVEYjM4VlN3TGdTakJOaDh1eGZZcWFxdXJtMFlCZ1FvYVoyUtIBngFBVV95cUxQa0EtRnIxeTBMSUI2cWp1N09KTHJwWTRKdmtYYmZqaFk5YzVIQjV0SV92Q1NGOW1iYUxJbjd4S2VpU0dnX3g2amJGS1hWY0hfSC1JR212czZzbjVEVjk3ZVhoY2lpaDhqck95d2FJeS1tUTlWNENDRVJtUWUtS25vZkQwRlktWDlUR3c1czNNRzJRS3V5T2lwZDRzZHQ4QQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTGFWNGZ6OFJ0YWJtM3dZVTJpSzdFS3NtODlYN2hpeS1vYTU1V1FIUWFTTnZXa000Yk1WbklUZy0wQU1uNEpjX3hmS2c3ZnpZMDhoVGUtMnNicG9XNUx4UEs2NFF0eVFLZnRKaE5RY1hZTVZsNUhpX1F0OTlOZzRlWExSQjRrRmY1cHBPaXRDV2VyeDNNWE1MV3BLMEtFaHZSM0lMcURjaTV5bGJIb2lmS2s5VjIxTEx0SjFXb040eUFLOEZzYVJpYUJ30gHKAUFVX3lxTE5MYVY0Zno4UnRhYm0zd1lVMmlLN0VLc204OVg3aGl5LW9hNTVXUUhRYVNOdldrTTRiTVZuSVRnLTBBTW40SmNfeGZLZzdmelkwOGhUZS0yc2Jwb1c1THhQSzY0UXR5UUtmdEpoTlFjWFlNVmw1SGlfUXQ5OU5nNGVYTFJCNGtGZjVwcE9pdENXZXJ4M01YTUxXcEswS0VodlIzSUxxRGNpNXlsYkhvaWZLazlWMjFMTHRKMVdvTjR5QUs4RnNhUmlhQnc?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "kanser"
     },
     {
-      "id": "2a541a0a2f3a",
-      "title": "Orang yang menghidap diabetes mungkin mengalami keretakan tulang yang tidak dijangka jika mereka mengabaikan perkara-perkara ini. - Vietnam.vn",
-      "published": "2026-12-12T02:09:58+00:00",
-      "summary": "Orang yang menghidap diabetes mungkin mengalami keretakan tulang yang tidak dijangka jika mereka mengabaikan perkara-perkara ini.&nbsp;&nbsp;Vietnam.vn",
+      "id": "36433e751332",
+      "title": "Australia: \"The Pink Man\" telah mengumpul dana untuk menyokong pesakit kanser selama lebih 20 tahun. - Vietnam.vn",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "Australia: \"The Pink Man\" telah mengumpul dana untuk menyokong pesakit kanser selama lebih 20 tahun.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmpOZFZtcUxDejlQeU8yZnJvR1VncFBoOFd4V2pfQ216dnFHWEFUd2RKSTVEQ0RrOEFmd19lTFk3QUhUR3NQamd5ZXIxTkpXaTR3dlFFMHkxZVhRQVhTMThSd3FuQXR6VVlscFY3WWVqMGFfTGc3MGdMMVlUczExY1Rfd1RUMVBGeGlkTEtPUGhVdE94ZVgzMWdmdGNvVzVKMGZQTUVKR3Y?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSG9DZ0thazJxWGlydDREMkpRME9BWW0wdTFNT1hoZWVwX2Z3V1RtNmJib2p1bkZkdHMtTTlfa0VBMWlLZ19XS2xFZF8ydmhYNFhoTzlFVUhzSnZHZlBBTjdaSVgyY3BKTWMwZnU5NkhKWDhqUTcxSW1DazY3bXJ3a2tNYlNLaGRMd2Y0ZElHTnc4SkZta1V2TjBwZV9HajdlMUxJUA?oc=5"
         }
       ],
-      "query": "Artritis reumatoid"
+      "query": "kanser"
     },
     {
-      "id": "925ed47c2fd5",
-      "title": "Encik Pankaj Vishwamitra mengalami kecederaan kaki | Hospital Apollo - Apollo Hospitals",
-      "published": "2026-12-10T00:48:34+00:00",
-      "summary": "Encik Pankaj Vishwamitra mengalami kecederaan kaki | Hospital Apollo&nbsp;&nbsp;Apollo Hospitals",
-      "sources": [
-        {
-          "name": "Apollo Hospitals",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Tb1BqeFJ0VFEzd2o4cElrRmdmX21MdTJqUS1nUUJacjhLMWN2X0hjdnJxSTQ0ZlZiUWF6WExaN1Fub0hzRlp4b21nWERWc2R3YXNRNmdoNDk4NUNoblNWd0VkV1N5enJmbzJRX3EwZjZoVWVyOXc?oc=5"
-        }
-      ],
-      "query": "Artritis reumatoid"
-    },
-    {
-      "id": "23bb94242d47",
-      "title": "Apollo Hospitals Kolkata Melancarkan Fellowship dalam Uro-Onkologi Robotik dan Pembedahan Pelvik - Apollo Hospitals",
-      "published": "2026-12-05T20:26:56+00:00",
-      "summary": "Apollo Hospitals Kolkata Melancarkan Fellowship dalam Uro-Onkologi Robotik dan Pembedahan Pelvik&nbsp;&nbsp;Apollo Hospitals",
-      "sources": [
-        {
-          "name": "Apollo Hospitals",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ013Z1E0d1ZsdGdLeGFZaFYxcGREb1FQRW95Xzczb29TQ1RURzBwY0M5U3FqQ04waWdfZjROaElwYXhpSkMzMVJLNUJYVjZQMkVmN0kxbXdKR1liNl9KV0ZXUG1HZ2Nkemg2NjNLYTJSS055cER6Z2tlWV9LNlN1RjVvTGFYRWJrdkROVzJ2YV9oelYxcXN0RzhsdmhXQUIxU1FVeVNKdTA1N1NCYllwY3U5UFp2UDh2SXQzWEsxUHJGQ3hMSmpvcnhlQTdMVndmMnJKV2dCQWU?oc=5"
-        }
-      ],
-      "query": "Artritis reumatoid"
-    },
-    {
-      "id": "6a802f4ed4b7",
-      "title": "JEREBU RENTAS SEMPADAN: Kebakaran hutan dan tanah di Indonesia jejas lebih 3.5 juta hektar kawasan dalam 11 bulan pertama 2026 - BERITA Mediacorp",
-      "published": "2026-12-10T07:25:30+00:00",
-      "summary": "JEREBU RENTAS SEMPADAN: Kebakaran hutan dan tanah di Indonesia jejas lebih 3.5 juta hektar kawasan dalam 11 bulan pertama 2026&nbsp;&nbsp;BERITA Mediacorp",
-      "sources": [
-        {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQenJVRG51WkgtdzJLcnI3c051TnFNTHZ6VXYwM2ItT0VPMUR3NkFoYnBLTC01R2stQWFaWF9LeV8yODRoNWpad0I2MW15alVDeHRfd29nZ0hDMkotX2F6Ylh5TzlqNFYyVEF4WW9rcDd2aFY2UlE2OW53cTl4S2VPVXljN1BWQXdhNmFMbFBISkF5RGRYZzhJT1l2ZndHMldHeDZBMjZTeUFlS3Y1TkYxb2wtVU50bTlYUVkwdEQxRWdwcWNxd0JmR29IS2hwTlA3M2FhWEdBRTJSZlMzZndPa1pFd2tOYnJPRG83Uk0wVHd3c0NaM2tJYmJ3?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "ff26c6f04182",
-      "title": "UL Research Institutes Announces Selected Recipients of Discoveries in Safety Grants Program - Kosmo Online",
-      "published": "2026-12-10T07:00:00+00:00",
-      "summary": "UL Research Institutes Announces Selected Recipients of Discoveries in Safety Grants Program&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRGVGell0bUt0cFJwYnpoSTM4MHlQX2IwZlhxaTJ2UHZMVk45R0pBMWFoamJjOWxUVmozV1BLaVBYZTRUaFRDZ0tESEtNSUNFSHozSmkwcnpidHhVQ1BNdGpsOV96R2JtZ01jMGlKb0szRERHY0FSVXl6QWxZY1l2UVNZbnJWV3lqVlBLMk8zNTFMYTJKWmJ1Q0duQWZaaFlxaFZ1OWxFYzU3eWhFUEZiTUdxLW5wZUNlMTJtQUloM29lRzBlTEZiVA?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "52d031a17432",
-      "title": "Indonesia sends aid to riot-hit Papua as 5,100 evacuated - MalaysiaGazette",
-      "published": "2026-12-09T08:25:08+00:00",
-      "summary": "Indonesia sends aid to riot-hit Papua as 5,100 evacuated&nbsp;&nbsp;MalaysiaGazette",
-      "sources": [
-        {
-          "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONWg0NDhtQjVxRFJLS3pYcDdBbHFTU2RhR2k5Z3RmY3REWm02dXVLQ19Yd3NWTnZsTzFoSXZFSEIzaWpmbjhKdXNFSmdnU2FqTGFmU2IwNklUTmNsSzBsY2tWV1l2Z25SOU5Bemk1eVA5VVJqVDgtZkZZQVNrUUt0ZVA5azFFOGxmN1hsQ2szR1ZUY0FwdnMtNEdpbw?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "0cb5eb86bf72",
-      "title": "North Korea fires at least one unidentified projectile – Seoul - MalaysiaGazette",
-      "published": "2026-12-09T08:20:23+00:00",
-      "summary": "North Korea fires at least one unidentified projectile – Seoul&nbsp;&nbsp;MalaysiaGazette",
-      "sources": [
-        {
-          "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnZJdllhMVFUdTJzYjVuNkkwdTZPTnFhdGFkellwZU1BakRvb1RIWFB0dFA4MEk3UWJHN3V6dVBEbklZQktaWG5lUzNsZU5wZHBTMGUySThBZXgyNVVSUDlsajh1cEU5OGd1aVd0bEpJUmpBSThQSG9WS01ZWUQ2Si03MVZUc0NtT3NIWEpsV3dHUVRBMjFqbjllMWxtazZ2akE?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "78979a5e4f80",
-      "title": "Shanghai Grumman Showcases Three Firefighting Vehicles for Supertall Buildings in Guangzhou - Kosmo Online",
-      "published": "2026-12-08T06:01:00+00:00",
-      "summary": "Shanghai Grumman Showcases Three Firefighting Vehicles for Supertall Buildings in Guangzhou&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWWMyZm1TZUhxUWhFVkJNelBIRmdvUE1Jb0ZJQ0NuTm1TQnlpZGJhUjRpTWhYTzRuMExlbmdwT0M2dGs5bU4xUFlpR29xcndvN0FtSWhnYmk1VDc2SFNTMnV2VmJfTVltV3NkTmlmbkQtb1hzVUtmNmlSdHR5Q2UxSWl6Z19RTEZQRllQUDFOWTd4Z1U1Yzhqa09VWHVaQVBMQjljUkJpenJGUU9CQzdaMGpjWmFidGNvRmRiREdGcHBickt6V3RZ?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "5721b2b51b0d",
-      "title": "Two elderly women killed in Kota Tinggi crash - The Sun Malaysia",
-      "published": "2026-12-07T00:12:48+00:00",
-      "summary": "Two elderly women killed in Kota Tinggi crash&nbsp;&nbsp;The Sun Malaysia",
-      "sources": [
-        {
-          "name": "The Sun Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdEotWXdaQlNLM2p1dk4zZXZQdDBwMFpPRHFCdnVMR0xLaEZZWm5fOWw1Z3pKSmlFWFN1NW9Db2ZUNW14U20xZkp2UGo5SFpfVHlKdkNPN0ZOQW45MHk2MVV0WFBjdTRVSWFkNTYyYzVDQzBTbkJBVTBCbldnV3IzRDAyV3FIS05za0RBMEphU1lzNW53b2xncWY2WEhXZw?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "aea4232d1cc5",
-      "title": "Cempuling music gazetted as selangor heritage art - The Sun Malaysia",
-      "published": "2026-12-06T23:35:56+00:00",
-      "summary": "Cempuling music gazetted as selangor heritage art&nbsp;&nbsp;The Sun Malaysia",
-      "sources": [
-        {
-          "name": "The Sun Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ042cTlaQmxobGxGcFZidWYyRm1TaXZ3SnJYVEh0VU9pdjhuV0MyUDdPM1JBYV95V2RFNjhqNTZlYWFaWk9BSGxLTWNNb1FYOGJSSmYzQkNOelVxMU5XQ3k1c1RzdDB1SWhlMDRDLTRKbVB2VWRrUWd4bGowOHpWeUY4ZjlLN3gycEdHZVlHUEdxNzF5UUp0Qm02ODgwQVp5SWx3?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "d47e112782a2",
-      "title": "Faulty wiring causes more than 77pct of Kelantan fires - NST Online",
-      "published": "2026-12-06T12:09:55+00:00",
-      "summary": "Faulty wiring causes more than 77pct of Kelantan fires&nbsp;&nbsp;NST Online",
-      "sources": [
-        {
-          "name": "NST Online",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTIwNFVCSE1lQlZUS3dsMThaNHN4OGFaOEhmNldrNGVDa3AwWjZVODBhd3VRZndFR1c3T0ZBbkZOTzA1Q19hWDVCM0xIUV91dWszVUZRVWZIR2dtaTJ5UFUybnNUVVYzOF9ia213WmpDZnNhSHhTV2VIMU5saktRVV8yd3hUMlgzSUFRZXBEVkZWZGdFdC16Tlh1Sl9PSzMx0gGmAUFVX3lxTE52RVlBQng1UmNtUVdoS0FTYmhZMTd0dUZLdlZkTWtnMHhuNTJVYzFoYVNjUHJwMHFYdkdwc1d3M2wyLUtLQlYtdVl4eEVXc1BIXzdTcVRCbzIwTVBBZmtDQUVJTEk4cndILW1BakpJUHdiUzRaZVpOejZQNHU5c0ZqTm9uRUZXb19uM014OUt4Ylk5OERIZVFrSnVmbGx3ajBKVHJwLUE?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "327e94a544ba",
-      "title": "‘The people want us to be dominant, so what?’: Abang Johari fires back over GPS’s 29-seat walkover - DayakDaily",
-      "published": "2026-12-05T06:16:38+00:00",
-      "summary": "‘The people want us to be dominant, so what?’: Abang Johari fires back over GPS’s 29-seat walkover&nbsp;&nbsp;DayakDaily",
-      "sources": [
-        {
-          "name": "DayakDaily",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3NrZmpPNm1OclpwQXUyQTVJMlAxbWdLS1ZnZWRRRm1odmNGdTV3cUM0dXJoVWJJRGJiSGRxRnNhLUxLRXRJT0prbm0xUmJLcnZVaWtGYlNhdm5sdmh2YWhQRXE5MlNTWHZCN3dHTGF2OXpEdF9uQlZNM3EzN2JIRUV2bHI5VUxnMkVOUFVkZnZZTnp6TDlRRHhNOHpZNnBwOURIb3d3cGFwTmlOZjZSMlhoTFdGQ0U?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "318fc98b4def",
-      "title": "Tindak balas proaktif semasa musim puncak selesema dan peningkatan di banyak negara. - Vietnam.vn",
-      "published": "2026-12-10T02:36:57+00:00",
-      "summary": "Tindak balas proaktif semasa musim puncak selesema dan peningkatan di banyak negara.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c6721fcac2ce",
+      "title": "Mengabaikan tahi lalat di lokasi yang tidak dijangka, wanita berusia 50 tahun itu sangat menyesalinya. - Vietnam.vn",
+      "published": "2026-12-10T21:22:52+00:00",
+      "summary": "Mengabaikan tahi lalat di lokasi yang tidak dijangka, wanita berusia 50 tahun itu sangat menyesalinya.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2ZxQjhlcjFDNGxhYTlXN3E4aWRQTTA0d01WSXg5VWtfSTl3Q0d6Qmo2VE9KQ3JtNnFrMzBoUkh0c0pQOGtQLWpLTTFyU3BFUnBtNm5JblRXWjhGSUZIZ3YxT3Z3RFZ3QlpEZEdwTDNxNW9LUnhqaWNyS0QzazFjVXBWWXRXRHQyX3ZCWUR4VUh5c29MdndHYlRMdDBFUDg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGtSVHNIMWJWY0Fib3RjVGxmYmVob0pka1Jjc0szU0UyM1ZuNDg4aUhJenBMNjZ6MmRnb3FFZ1dpTVpSNmN6c0VjT1NkOUlFbmtJRUpLWTZKYk5FMzZCcDVWbjAxWS1jS1JCaHh2Uk83SFM1dE03U1Vhb19wYXp0T0p4QTFCVHZSamlvbUZySkZZbEFXUk5xcnNCTG5OM0ly?oc=5"
         }
       ],
-      "query": "Infarksi miokardium"
+      "query": "kanser kulit melanoma"
+    },
+    {
+      "id": "6d5c1ccfd6d8",
+      "title": "Hospital-hospital berada di bawah tekanan yang besar akibat influenza A dan demam denggi, dengan laluan pejalan kaki digunakan sebagai katil. - Vietnam.vn",
+      "published": "2026-12-11T12:39:52+00:00",
+      "summary": "Hospital-hospital berada di bawah tekanan yang besar akibat influenza A dan demam denggi, dengan laluan pejalan kaki digunakan sebagai katil.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNlhUQTJESHBLZThJTDR0M2wyTEh2aWM4ajlyVEd4S21XRVhhckFrNG02Z2MwaFNZV2dGM2xvODJkQjVYVnVyTl9NMUg1bG0zRmxjS2dOdUxpbXhIQXBBemlrRnFJanhra1ZncDBibGxDcnNiemxrR01iZ0dBdDJYVEJNNDQ3X1dCX21fMDc5S29scndPVjhUN1A0SmMwOUJIeUtHUm9n?oc=5"
+        }
+      ],
+      "query": "kekurangan adrenal"
+    },
+    {
+      "id": "7af3a2c4852b",
+      "title": "Thói quen mang danh ‘lành’ khiến cơ thể nhiều người kêu cứu - Vietnam.vn",
+      "published": "2026-12-11T07:48:43+00:00",
+      "summary": "Thói quen mang danh ‘lành’ khiến cơ thể nhiều người kêu cứu&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT1l3bWZldWlxTnJQZThMbEFOZVdGSE14Vzl6TVZqOWo2OGNkUlR5SndIYnZ4MFhuUVBfNENCX3U4d1JWSVY1bS1Hc3VfY2NxTTlKTVJyVUlDaVk4NTZHQ21kWUZ5TFlxT3ZoaElVM1Q3TjgyQlFDSTFsUkpDcHlZOFg0dDN2cWFSOVo4?oc=5"
+        }
+      ],
+      "query": "kekurangan adrenal"
+    },
+    {
+      "id": "6d3249fe9a4f",
+      "title": "Tay Ninh sedang bersedia untuk melancarkan fasa kedua kempen suplemen vitamin A 2026 untuk kanak-kanak. - Vietnam.vn",
+      "published": "2026-12-10T18:36:30+00:00",
+      "summary": "Tay Ninh sedang bersedia untuk melancarkan fasa kedua kempen suplemen vitamin A 2026 untuk kanak-kanak.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjRwcEZRZG1IdEM4M1dWV285Zjl1cEpvYWtDbnp2MkhwQXZxaUtwVUMtSzZsenBjRk9ndHNYZjVza2tpa29ZRWk5VWxaNkozTnEtWWgzSHI5VG5kbVpWZHhJSkpFWVZFUTNCYWtZQVMyb1VvbG4zWFZGQjRtcXVNMEhHb2FmRGdjc1N5bWE0bUdteDl1ZG4zUlFXdHI1aTJkVm5kMXJyWWFCb1ZCSHc?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "d6ae710b7c2d",
+      "title": "Neutrofil Rendah: Julat ANC, Punca, dan Langkah Seterusnya - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "Neutrofil Rendah: Julat ANC, Punca, dan Langkah Seterusnya&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY1V3X3BGUXplMS1nMG1wcTFXNnVLcDhtdmoxZ21sanZoblhfQ3RhYkhZWHJTNUlNZWtaa3UtVmxEWHlFLTI2Y0JyZVRPdWFzOHdWMm9ORVkwYkFmV1Nab0hraTktMXhxZ0JSZTNvdGhxVUtNc2xNNEJJWnBTa1ItdjlEUFhralhHN0N2VXdrdw?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "59dc2fe48fc1",
+      "title": "Hampir 90 juta orang telah menjalani pemeriksaan dan saringan kesihatan. - Vietnam.vn",
+      "published": "2026-12-09T17:30:26+00:00",
+      "summary": "Hampir 90 juta orang telah menjalani pemeriksaan dan saringan kesihatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jaU00ZXUzZV9RbTVvRzVWMC05S056WUxjMk1TdXdDYzRsT3oxWXNaTW94UVM4SWEyLUQtMXI2UUVPOWdRSE5EcTM5Wmh3dHBDRmg4Z2U5N0o2X2FEZEJSTjFMc2liNVJmdWxTdWYwcy1LWkFlR0hWRmlGS1M?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "e77f9a051e0b",
+      "title": "Wilayah Dong Nai secara serentak menganjurkan pemberian vitamin A dos yang tinggi kepada kanak-kanak. - Vietnam.vn",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "Wilayah Dong Nai secara serentak menganjurkan pemberian vitamin A dos yang tinggi kepada kanak-kanak.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORDdsNlN3UGR2ZVcxMmRTdFcwVWVidkdBbi1XeGFYdU42aEt2WDdrd0Z4NjFreWxDZlZVQU5VX1ZRMEJPWHNIVVRGVlczTlJ3eVVyak1oSWlHYkVDUGRzMTBjaHBPZTVDWHlveW1UVHBMZVdwZUtKNVZ1TGR5QWZWQlJqTHQ2eEYtcFpPaA?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
     }
   ]
 }

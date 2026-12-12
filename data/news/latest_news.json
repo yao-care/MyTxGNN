@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-12T06:09:10.700145",
+  "fetched": "2026-12-12T22:43:08.464063",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 13,
+  "total_items": 11,
   "items": [
     {
       "title": "TPA’s New Medication Refill Arrangement Risks Patient Safety — MMA, MPCAM & Perdim",
@@ -112,34 +112,13 @@
       ]
     },
     {
-      "title": "Police to meet Indonesian authorities on Monday over drug kingpin Devid Udin’s return",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/12/police-to-meet-indonesian-authorities-on-monday-over-drug-kingpin-devid-udins-return/246947",
+      "title": "Driver tests positive for drugs after lorry wipes out family of three in Keningau",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/12/driver-tests-positive-for-drugs-after-lorry-wipes-out-family-of-three-in-keningau/246969",
       "source": "Malay Mail",
-      "published": "2026-12-12T05:42:00",
-      "summary": "KUCHING, Dec 12 — The Royal Malaysia Police (PDRM) will send a Narcotics Criminal Investigation Department (NCID) team t...",
+      "published": "2026-12-12T07:38:00",
+      "summary": "KOTA KINABALU, Dec 12 — The lorry driver involved in yesterday’s fatal accident along Jalan Sook-Nabawan tested positive...",
       "keywords_matched": [
         "drug"
-      ]
-    },
-    {
-      "title": "Abolish 6pc SST on commercial rentals to rescue struggling retailers, Guan Eng tells Putrajaya",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/12/abolish-6pc-sst-on-commercial-rentals-to-rescue-struggling-retailers-guan-eng-tells-putrajaya/246932",
-      "source": "Malay Mail",
-      "published": "2026-12-12T04:17:00",
-      "summary": "KUALA LUMPUR, Dec 12 — Putrajaya should abolish the 6 per cent Sales and Service Tax (SST) on commercial and industrial...",
-      "keywords_matched": [
-        "trial"
-      ]
-    },
-    {
-      "title": "Private clinics must provide initial emergency care before referring patients, says MOH",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/12/private-clinics-must-provide-initial-emergency-care-before-referring-patients-says-moh/246897",
-      "source": "Malay Mail",
-      "published": "2026-12-12T01:08:00",
-      "summary": "PUTRAJAYA, Dec 12 — Private clinics are responsible for providing initial emergency treatment according to the capabilit...",
-      "keywords_matched": [
-        "treatment",
-        "patient"
       ]
     }
   ]

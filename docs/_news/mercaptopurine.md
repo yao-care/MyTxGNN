@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Mercaptopurine. 8 indikasi diramal."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Berita berkaitan Mercaptopurine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Mercaptopurine?">
-<strong>Mercaptopurine</strong> kini mempunyai <strong>35 berita</strong> dan 8 indikasi diramal.
+<strong>Mercaptopurine</strong> kini mempunyai <strong>41 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Mercaptopurine dengan berita 
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (35)
+## Berita berkaitan (41)
+
+### [Batuk kering berterusan, diikuti dengan pemeriksaan perubatan yang mendedahkan diagnosis serentak dua jenis kanser paru-paru.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2l1UENadEtYc25EZ0syT3h3QTZGXzFWamtCSlpTZk92TkdtVHRQYUVFdEhzbXhHZTBGRGxpLU1iRVVDZzhQTGJyWEVlLTU0UE1qOWZCMnJRVkl3Xzc4LUJpUi1WRFhPbktTTVpoSEZUN2stTEZKMmk1V1ZiMWg0eU9JSTZyOEdpU2I0Qk1JSGJadnJYb0dV?oc=5)
+
+2026-12-12 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2l1UENadEtYc25EZ0syT3h3QTZGXzFWamtCSlpTZk92TkdtVHRQYUVFdEhzbXhHZTBGRGxpLU1iRVVDZzhQTGJyWEVlLTU0UE1qOWZCMnJRVkl3Xzc4LUJpUi1WRFhPbktTTVpoSEZUN2stTEZKMmk1V1ZiMWg0eU9JSTZyOEdpU2I0Qk1JSGJadnJYb0dV?oc=5)
+
+---
+
+### [Pengarah Hospital Onkologi Bandar Raya Ho Chi Minh menggariskan enam kumpulan orang yang memerlukan saringan kanser.](https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnlobDhoLXhyWjNSdy14eUE3Y2ludUR0aWFJREg5YUFpeHRScjE5N1J6ZWFKZ1FMZ18zcEVhU1VZQmRKMGU2OGhjTFJvSl9tdURuekN6MzhmbTV1bDRHWHFPSGJIVW9kbmREcmlYX1YzdTBPX2QxamUyZVhtZ2kzdVZIVE9faHVwVXpHV1FtVFQ5Q2k0bjNqNFcwUjVDWTdDQXlOaXZ5MnpvWnFpa1E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnlobDhoLXhyWjNSdy14eUE3Y2ludUR0aWFJREg5YUFpeHRScjE5N1J6ZWFKZ1FMZ18zcEVhU1VZQmRKMGU2OGhjTFJvSl9tdURuekN6MzhmbTV1bDRHWHFPSGJIVW9kbmREcmlYX1YzdTBPX2QxamUyZVhtZ2kzdVZIVE9faHVwVXpHV1FtVFQ5Q2k0bjNqNFcwUjVDWTdDQXlOaXZ5MnpvWnFpa1E?oc=5)
+
+---
+
+### [Naib juara Hoang Thi Hoa meninggal dunia pada usia 51 tahun akibat kanser.](https://news.google.com/rss/articles/CBMifEFVX3lxTE45NEVkNkxZdVlXVVoyVmFDZzZ6TGV5dUZMQkFBSDNsUElPTzNCSFdHX2FRd3RxXzNidmdVc3E4WDNsMEJSblJ2R1Z3OWM1NzhhWEVibzJUVHNUczhEb2xnTVdBVTIyRjRMdDFaeW9fdW5EY0hZTEMxTTNCenY?oc=5)
+
+2026-12-12 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE45NEVkNkxZdVlXVVoyVmFDZzZ6TGV5dUZMQkFBSDNsUElPTzNCSFdHX2FRd3RxXzNidmdVc3E4WDNsMEJSblJ2R1Z3OWM1NzhhWEVibzJUVHNUczhEb2xnTVdBVTIyRjRMdDFaeW9fdW5EY0hZTEMxTTNCenY?oc=5)
+
+---
+
+### [Menemui pendekatan baharu dalam rawatan kanser.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3VCUHdRYm12dk12UUQtMENhS3V2dFlEem5tanh2X1dzS1NwZWtIVW1ZcjN5SkJ3bnFFSFRjYXNoelhDY3JSbk9MZk1HNi1NWVp4WnRKVndlNWQzTkxqWnRheVg3Rm9IYTgyQmo1UkJERkFWVUJVLTFDa3hqamhMWWJDSQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3VCUHdRYm12dk12UUQtMENhS3V2dFlEem5tanh2X1dzS1NwZWtIVW1ZcjN5SkJ3bnFFSFRjYXNoelhDY3JSbk9MZk1HNi1NWVp4WnRKVndlNWQzTkxqWnRheVg3Rm9IYTgyQmo1UkJERkFWVUJVLTFDa3hqamhMWWJDSQ?oc=5)
+
+---
+
+### [Vietnam menerima teknologi sel daripada Jepun buat kali pertama: Lebih banyak harapan untuk pesakit kanser.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUUxeGt0alBvb1oyN1hzajhYa3NoSDRvdDZjeDNrZVZJS01ieURjWGh6ZDdubUtidFlhLUZ6ckRSM2pzUk1MVG5fdzNOVE9ENmZXN1VsS2hmMmpmOENjcTdZaTNlYXVRMldKc01tVVg0UUpxX0tNQndYMFJSSDYzeU1nc3FlbHVGODVNcHNGOGFYcU55TnNPQkhtNVh0cHM1MllsTlcwQnExVXN3ckcwLW5Oa3BNdFpS?oc=5)
+
+2026-12-11 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUUxeGt0alBvb1oyN1hzajhYa3NoSDRvdDZjeDNrZVZJS01ieURjWGh6ZDdubUtidFlhLUZ6ckRSM2pzUk1MVG5fdzNOVE9ENmZXN1VsS2hmMmpmOENjcTdZaTNlYXVRMldKc01tVVg0UUpxX0tNQndYMFJSSDYzeU1nc3FlbHVGODVNcHNGOGFYcU55TnNPQkhtNVh0cHM1MllsTlcwQnExVXN3ckcwLW5Oa3BNdFpS?oc=5)
+
+---
+
+### [Australia: "The Pink Man" telah mengumpul dana untuk menyokong pesakit kanser selama lebih 20 tahun.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSG9DZ0thazJxWGlydDREMkpRME9BWW0wdTFNT1hoZWVwX2Z3V1RtNmJib2p1bkZkdHMtTTlfa0VBMWlLZ19XS2xFZF8ydmhYNFhoTzlFVUhzSnZHZlBBTjdaSVgyY3BKTWMwZnU5NkhKWDhqUTcxSW1DazY3bXJ3a2tNYlNLaGRMd2Y0ZElHTnc4SkZta1V2TjBwZV9HajdlMUxJUA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSG9DZ0thazJxWGlydDREMkpRME9BWW0wdTFNT1hoZWVwX2Z3V1RtNmJib2p1bkZkdHMtTTlfa0VBMWlLZ19XS2xFZF8ydmhYNFhoTzlFVUhzSnZHZlBBTjdaSVgyY3BKTWMwZnU5NkhKWDhqUTcxSW1DazY3bXJ3a2tNYlNLaGRMd2Y0ZElHTnc4SkZta1V2TjBwZV9HajdlMUxJUA?oc=5)
+
+---
 
 ### [Kementerian Kesihatan: Membangunkan rancangan untuk menubuhkan sebuah hospital khusus bagi merawat kanser kanak-kanak.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTFQOVZTcktONkJjZTZBVHEtaDZ1TWdDT0lHNDVQS1lxazhLTjhCSnF0MThnWkhUb3lEbG9xbFk2UGs0RkEwdFNNdWtidE9vSmxGX3pDRGtpV2VHS1NCNWlhT1dtZXZRU0h1blptVnRWcmZueGE2UEFZdGt5WEg0SGp4OExJd2M2Z1RERWw1SkNveTVZMThhbg?oc=5)
 
