@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan Kebimbangan (anxiety)"
+title: "Berita berkaitan keresahan (anxiety)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang Kebimbangan (anxiety). 3 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang keresahan (anxiety). 5 berita, 2 ubat berkaitan."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 ---
 
-# Berita berkaitan Kebimbangan (anxiety)
+# Berita berkaitan keresahan (anxiety)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan Kebimbangan (anxiety)?">
-<strong>Kebimbangan (anxiety)</strong> kini mempunyai <strong>3 berita</strong> dan 2 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan keresahan (anxiety)?">
+<strong>keresahan (anxiety)</strong> kini mempunyai <strong>5 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “Kebimbangan” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “keresahan” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,23 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “Kebimbangan” dan
 </ul>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (5)
+
+### [Pendakwah perlu fahami keresahan anak muda, kehidupan golongan terpinggir - Suara Keadilan](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1lWa0JMUWhRTDEza3F5bkViSms1U3lzeHVWX0stdEZrMTRDOUw3SGFaOHhiZDg2dDByd1VCRHhjSXRiR29vZnNGbVBlcjA3WjRqcFNFN0FTTzExWUVMdHNjQU5ocjFWYVBCZUpKT09LVC1WclctRW5nUU9wZWw4eVNwNHBxaXlNNklPNEczOXpqLUprUGU2VS1xTmhXVkgxYWtDSzNBWC1pdw?oc=5)
+
+2026-12-13
+
+Sumber: [Suara Keadilan](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1lWa0JMUWhRTDEza3F5bkViSms1U3lzeHVWX0stdEZrMTRDOUw3SGFaOHhiZDg2dDByd1VCRHhjSXRiR29vZnNGbVBlcjA3WjRqcFNFN0FTTzExWUVMdHNjQU5ocjFWYVBCZUpKT09LVC1WclctRW5nUU9wZWw4eVNwNHBxaXlNNklPNEczOXpqLUprUGU2VS1xTmhXVkgxYWtDSzNBWC1pdw?oc=5)
+
+---
+
+### [ECRL bermula, tamat keresahan penduduk KotaSAS - Utusan Malaysia](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3lRTzFqMEJmd2tyQUZWSjJONjdHVVNxTTFremk1R0JmVTUyTndYdUhBSFZEdndfbGF6Q042cW9xM0VXVThOcnFsSDhDQkpZR21SVTE1dmlwanI2LTVJMHJHbV90R0lLbWdrRkJud2l5cU5GRzl1MlUtMkthU1ZVSnh1NklyRzJqa3ptOUtZWXo?oc=5)
+
+2026-12-12
+
+Sumber: [Utusan Malaysia](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3lRTzFqMEJmd2tyQUZWSjJONjdHVVNxTTFremk1R0JmVTUyTndYdUhBSFZEdndfbGF6Q042cW9xM0VXVThOcnFsSDhDQkpZR21SVTE1dmlwanI2LTVJMHJHbV90R0lLbWdrRkJud2l5cU5GRzl1MlUtMkthU1ZVSnh1NklyRzJqa3ptOUtZWXo?oc=5)
+
+---
 
 ### [Beratus-ratus orang terpaksa mengambil antibiotik profilaktik untuk mencegah penyakit meningokokal, sekali gus menimbulkan kebimbangan tentang risiko jangkitan.](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5)
 

@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Pregabalin. 6 indikasi diramal."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 ---
 
 # Berita berkaitan Pregabalin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Pregabalin?">
-<strong>Pregabalin</strong> kini mempunyai <strong>3 berita</strong> dan 6 indikasi diramal.
+<strong>Pregabalin</strong> kini mempunyai <strong>5 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Pregabalin dengan berita kesi
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (5)
+
+### [Pendakwah perlu fahami keresahan anak muda, kehidupan golongan terpinggir - Suara Keadilan](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1lWa0JMUWhRTDEza3F5bkViSms1U3lzeHVWX0stdEZrMTRDOUw3SGFaOHhiZDg2dDByd1VCRHhjSXRiR29vZnNGbVBlcjA3WjRqcFNFN0FTTzExWUVMdHNjQU5ocjFWYVBCZUpKT09LVC1WclctRW5nUU9wZWw4eVNwNHBxaXlNNklPNEczOXpqLUprUGU2VS1xTmhXVkgxYWtDSzNBWC1pdw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">keresahan</span>
+
+<span class="news-basis">Kaitan: “keresahan” → indikasi asal</span>
+
+Sumber: [Suara Keadilan](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1lWa0JMUWhRTDEza3F5bkViSms1U3lzeHVWX0stdEZrMTRDOUw3SGFaOHhiZDg2dDByd1VCRHhjSXRiR29vZnNGbVBlcjA3WjRqcFNFN0FTTzExWUVMdHNjQU5ocjFWYVBCZUpKT09LVC1WclctRW5nUU9wZWw4eVNwNHBxaXlNNklPNEczOXpqLUprUGU2VS1xTmhXVkgxYWtDSzNBWC1pdw?oc=5)
+
+---
+
+### [ECRL bermula, tamat keresahan penduduk KotaSAS - Utusan Malaysia](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3lRTzFqMEJmd2tyQUZWSjJONjdHVVNxTTFremk1R0JmVTUyTndYdUhBSFZEdndfbGF6Q042cW9xM0VXVThOcnFsSDhDQkpZR21SVTE1dmlwanI2LTVJMHJHbV90R0lLbWdrRkJud2l5cU5GRzl1MlUtMkthU1ZVSnh1NklyRzJqa3ptOUtZWXo?oc=5)
+
+2026-12-12 <span class="news-indication-tag">keresahan</span>
+
+<span class="news-basis">Kaitan: “keresahan” → indikasi asal</span>
+
+Sumber: [Utusan Malaysia](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3lRTzFqMEJmd2tyQUZWSjJONjdHVVNxTTFremk1R0JmVTUyTndYdUhBSFZEdndfbGF6Q042cW9xM0VXVThOcnFsSDhDQkpZR21SVTE1dmlwanI2LTVJMHJHbV90R0lLbWdrRkJud2l5cU5GRzl1MlUtMkthU1ZVSnh1NklyRzJqa3ptOUtZWXo?oc=5)
+
+---
 
 ### [Beratus-ratus orang terpaksa mengambil antibiotik profilaktik untuk mencegah penyakit meningokokal, sekali gus menimbulkan kebimbangan tentang risiko jangkitan.](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5)
 

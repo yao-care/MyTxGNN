@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-12T22:44:23.486712+00:00",
-  "count": 113,
+  "generated": "2026-12-13T09:49:19.693585+00:00",
+  "count": 115,
   "news": [
+    {
+      "id": "5c7165fa4743",
+      "title": "Pendakwah perlu fahami keresahan anak muda, kehidupan golongan terpinggir - Suara Keadilan",
+      "published": "2026-12-13T03:03:35+00:00",
+      "sources": [
+        {
+          "name": "Suara Keadilan",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1lWa0JMUWhRTDEza3F5bkViSms1U3lzeHVWX0stdEZrMTRDOUw3SGFaOHhiZDg2dDByd1VCRHhjSXRiR29vZnNGbVBlcjA3WjRqcFNFN0FTTzExWUVMdHNjQU5ocjFWYVBCZUpKT09LVC1WclctRW5nUU9wZWw4eVNwNHBxaXlNNklPNEczOXpqLUprUGU2VS1xTmhXVkgxYWtDSzNBWC1pdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "keresahan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a4fde7321561",
       "title": "Batuk kering berterusan, diikuti dengan pemeriksaan perubatan yang mendedahkan diagnosis serentak dua jenis kanser paru-paru.",
@@ -99,6 +124,51 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "c011288937ac",
+      "title": "ECRL bermula, tamat keresahan penduduk KotaSAS - Utusan Malaysia",
+      "published": "2026-12-12T00:29:00+00:00",
+      "sources": [
+        {
+          "name": "Utusan Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3lRTzFqMEJmd2tyQUZWSjJONjdHVVNxTTFremk1R0JmVTUyTndYdUhBSFZEdndfbGF6Q042cW9xM0VXVThOcnFsSDhDQkpZR21SVTE1dmlwanI2LTVJMHJHbV90R0lLbWdrRkJud2l5cU5GRzl1MlUtMkthU1ZVSnh1NklyRzJqa3ptOUtZWXo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "keresahan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e77f9a051e0b",
+      "title": "Wilayah Dong Nai secara serentak menganjurkan pemberian vitamin A dos yang tinggi kepada kanak-kanak.",
+      "published": "2026-12-09T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORDdsNlN3UGR2ZVcxMmRTdFcwVWVidkdBbi1XeGFYdU42aEt2WDdrd0Z4NjFreWxDZlZVQU5VX1ZRMEJPWHNIVVRGVlczTlJ3eVVyak1oSWlHYkVDUGRzMTBjaHBPZTVDWHlveW1UVHBMZVdwZUtKNVZ1TGR5QWZWQlJqTHQ2eEYtcFpPaA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vitamin a",
+          "name": "Vitamin A",
+          "slug": "vitamin-a",
+          "url": "/drugs/vitamin-a/"
         }
       ]
     },
@@ -654,26 +724,6 @@
               "url": "/drugs/lisinopril/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "e77f9a051e0b",
-      "title": "Wilayah Dong Nai secara serentak menganjurkan pemberian vitamin A dos yang tinggi kepada kanak-kanak.",
-      "published": "2026-12-09T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORDdsNlN3UGR2ZVcxMmRTdFcwVWVidkdBbi1XeGFYdU42aEt2WDdrd0Z4NjFreWxDZlZVQU5VX1ZRMEJPWHNIVVRGVlczTlJ3eVVyak1oSWlHYkVDUGRzMTBjaHBPZTVDWHlveW1UVHBMZVdwZUtKNVZ1TGR5QWZWQlJqTHQ2eEYtcFpPaA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "vitamin a",
-          "name": "Vitamin A",
-          "slug": "vitamin-a",
-          "url": "/drugs/vitamin-a/"
         }
       ]
     },

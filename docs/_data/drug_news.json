@@ -356,12 +356,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Berita berkaitan Iohexol",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/anxiety/",
-      "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 3
+      "title": "Berita berkaitan keresahan (anxiety)",
+      "count": 5
     }
   ],
   "/drugs/iron/": [
@@ -493,12 +493,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Berita berkaitan Pregabalin",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/anxiety/",
-      "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 3
+      "title": "Berita berkaitan keresahan (anxiety)",
+      "count": 5
     }
   ],
   "/drugs/pretomanid/": [
