@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Sunitinib. 5 indikasi diramal."
 permalink: /news/sunitinib/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Berita berkaitan Sunitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Sunitinib?">
-<strong>Sunitinib</strong> kini mempunyai <strong>41 berita</strong> dan 5 indikasi diramal.
+<strong>Sunitinib</strong> kini mempunyai <strong>42 berita</strong> dan 5 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Sunitinib dengan berita kesih
 <p><a href="{{ '/drugs/sunitinib/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (41)
+## Berita berkaitan (42)
+
+### [Doktor menunjukkan tanda-tanda amaran sebagai punca utama kanser hati.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzh6anJ1QmxKejNXUlVqX1lYTnVrQ1RJclBiUEcwWnMtYi14ZUM1VWFJbzZmRDkxUU9qdExZbjc5TUlNc1VkQWhHOUhmS01YcUxXa2U5NWZUWUF1Vzd2Z3RramNSV2lHN19BX1g2QW1OSGRzSHZvY3JTUkI4SzBkUmRJUFB5YnBySkpIcklYWUVRSk5wdWxr?oc=5)
+
+2026-12-13 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzh6anJ1QmxKejNXUlVqX1lYTnVrQ1RJclBiUEcwWnMtYi14ZUM1VWFJbzZmRDkxUU9qdExZbjc5TUlNc1VkQWhHOUhmS01YcUxXa2U5NWZUWUF1Vzd2Z3RramNSV2lHN19BX1g2QW1OSGRzSHZvY3JTUkI4SzBkUmRJUFB5YnBySkpIcklYWUVRSk5wdWxr?oc=5)
+
+---
 
 ### [Batuk kering berterusan, diikuti dengan pemeriksaan perubatan yang mendedahkan diagnosis serentak dua jenis kanser paru-paru.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2l1UENadEtYc25EZ0syT3h3QTZGXzFWamtCSlpTZk92TkdtVHRQYUVFdEhzbXhHZTBGRGxpLU1iRVVDZzhQTGJyWEVlLTU0UE1qOWZCMnJRVkl3Xzc4LUJpUi1WRFhPbktTTVpoSEZUN2stTEZKMmk1V1ZiMWg0eU9JSTZyOEdpU2I0Qk1JSGJadnJYb0dV?oc=5)
 

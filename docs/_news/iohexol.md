@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Iohexol. 2 indikasi diramal."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Berita berkaitan Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Iohexol?">
-<strong>Iohexol</strong> kini mempunyai <strong>5 berita</strong> dan 2 indikasi diramal.
+<strong>Iohexol</strong> kini mempunyai <strong>11 berita</strong> dan 2 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,67 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Iohexol dengan berita kesihat
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (5)
+## Berita berkaitan (11)
+
+### [Penghantaran makanan dalam talian: satu kebimbangan untuk ibu bapa.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVT2FOVEF5eTBFUUZ1eWRILUxObHFhOXJqRzltMXk4OG93OVY2T2lqMTJwcVlNRlhjMlE0aEh4OGhYclM4eDFCZmUwOVlpQmFPelFQaGxQcmJZRVhQMTFaQUxfaVhiS0cz?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVT2FOVEF5eTBFUUZ1eWRILUxObHFhOXJqRzltMXk4OG93OVY2T2lqMTJwcVlNRlhjMlE0aEh4OGhYclM4eDFCZmUwOVlpQmFPelFQaGxQcmJZRVhQMTFaQUxfaVhiS0cz?oc=5)
+
+---
+
+### [Terdapat lebih banyak kebimbangan daripada kegembiraan mengenai sukan-sukan penting.](https://news.google.com/rss/articles/CBMif0FVX3lxTE03MGgtVHUtTHNuNWZ2cXJTY29UbU94YmhjSzdKcUxjdVhaYUxXQzV4VHc4SFE1Mm9OdkJLenVicFNZTWZkTDRrMlFMSkszc0lydTlHblk3ZEx2blZFYzlTeWpzcFJJRkV1Q084bGNhdHk1Z0RRcjlUN3RvQzE5XzA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE03MGgtVHUtTHNuNWZ2cXJTY29UbU94YmhjSzdKcUxjdVhaYUxXQzV4VHc4SFE1Mm9OdkJLenVicFNZTWZkTDRrMlFMSkszc0lydTlHblk3ZEx2blZFYzlTeWpzcFJJRkV1Q084bGNhdHk1Z0RRcjlUN3RvQzE5XzA?oc=5)
+
+---
+
+### [Manchester United tewas 2-1 di Crystal Palace, kebimbangan penyingkiran meningkat](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RNlBqbzFHMzNOd2FjZlh0NVpvTlAwZUc3b3VJZ2xoXzBseUNER0ZWbWctVkFGX2JDekxtTklDaVNyQ2F6ckNIb2Z4YnZjcVU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RNlBqbzFHMzNOd2FjZlh0NVpvTlAwZUc3b3VJZ2xoXzBseUNER0ZWbWctVkFGX2JDekxtTklDaVNyQ2F6ckNIb2Z4YnZjcVU?oc=5)
+
+---
+
+### [Bitcoin merosot ke paras terendah $40,876 apabila pelabur jangka panjang menjualnya di tengah-tengah kebimbangan mengenai AI dan pengkomputeran kuantum.](https://news.google.com/rss/articles/CBMivwFBVV95cUxNUjRISUF6eWdqVjlJc0hBSzAxNURMRU5zWDNPRWc3STJtOEdOOGtUeG5CRjJBT3F4enM3SktjQVBzcDFQSlR5OGcxUFVoRXlSOXB2bG0zOWFaT0dyMGw0UFRCM050WVhKYU1NY2tZS2h3czZ0NllHRkc0akdRR1Itd1NERWZBY0YtXzZGc1BITFNjMnMydm5ManZ5UjBfV1VGNzlCSlVVS1BmQmhvQ3hidEFWZ1p1c0FJUlZvUE5MRQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxNUjRISUF6eWdqVjlJc0hBSzAxNURMRU5zWDNPRWc3STJtOEdOOGtUeG5CRjJBT3F4enM3SktjQVBzcDFQSlR5OGcxUFVoRXlSOXB2bG0zOWFaT0dyMGw0UFRCM050WVhKYU1NY2tZS2h3czZ0NllHRkc0akdRR1Itd1NERWZBY0YtXzZGc1BITFNjMnMydm5ManZ5UjBfV1VGNzlCSlVVS1BmQmhvQ3hidEFWZ1p1c0FJUlZvUE5MRQ?oc=5)
+
+---
+
+### [Menggunakan sukan sebagai 'ubat untuk jiwa' membantu pelajar mengurangkan kebimbangan.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEM5ckRLTzNJYlBvbENGZGZMc3ZVQ2tkMEN1UHhHMTB0dXBiUUVhVjdnTl9FdDR5M0dsTy1DX2lNa1d5OUtDeUI4Mi1BUE4wWEVFU2pMdE1ZOE5USGhfSG13Rlp2bE8wZWc3TTgwWTZMa0JCQ215ZDJ5ZUlaNkVjVW1HMm9mN09IRTlaeWVwdE43bnQ0ZUlfZHBn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEM5ckRLTzNJYlBvbENGZGZMc3ZVQ2tkMEN1UHhHMTB0dXBiUUVhVjdnTl9FdDR5M0dsTy1DX2lNa1d5OUtDeUI4Mi1BUE4wWEVFU2pMdE1ZOE5USGhfSG13Rlp2bE8wZWc3TTgwWTZMa0JCQ215ZDJ5ZUlaNkVjVW1HMm9mN09IRTlaeWVwdE43bnQ0ZUlfZHBn?oc=5)
+
+---
+
+### [Pasukan Kebangsaan Vietnam: Jurang umur 25 tahun dan satu kebimbangan buat jurulatih Kim Sang Sik](https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0gyNWRIT1BCMENmTDFzWjVFbnE2NTYzRWlXVHhpVmh5bzNfTkNvZ2ZoQjR3Wm16SzEzQ3lkZFA1RUs2LWhqX2lLc0hnMk9zX0NZUGhGMFp4eFJvZU9nVm91YnJvNjFXSEI4bG9JTXhORGlyV0RFSExsX3lqQlNYX19BaHRZMVJncDlMTERfOHJPYUw0UTNF?oc=5)
+
+2026-12-13 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0gyNWRIT1BCMENmTDFzWjVFbnE2NTYzRWlXVHhpVmh5bzNfTkNvZ2ZoQjR3Wm16SzEzQ3lkZFA1RUs2LWhqX2lLc0hnMk9zX0NZUGhGMFp4eFJvZU9nVm91YnJvNjFXSEI4bG9JTXhORGlyV0RFSExsX3lqQlNYX19BaHRZMVJncDlMTERfOHJPYUw0UTNF?oc=5)
+
+---
 
 ### [Pendakwah perlu fahami keresahan anak muda, kehidupan golongan terpinggir - Suara Keadilan](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1lWa0JMUWhRTDEza3F5bkViSms1U3lzeHVWX0stdEZrMTRDOUw3SGFaOHhiZDg2dDByd1VCRHhjSXRiR29vZnNGbVBlcjA3WjRqcFNFN0FTTzExWUVMdHNjQU5ocjFWYVBCZUpKT09LVC1WclctRW5nUU9wZWw4eVNwNHBxaXlNNklPNEczOXpqLUprUGU2VS1xTmhXVkgxYWtDSzNBWC1pdw?oc=5)
 
