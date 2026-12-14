@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Sunitinib?">
-<strong>Sunitinib</strong> kini mempunyai <strong>42 berita</strong> dan 5 indikasi diramal.
+<strong>Sunitinib</strong> kini mempunyai <strong>48 berita</strong> dan 5 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,67 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Sunitinib dengan berita kesih
 <p><a href="{{ '/drugs/sunitinib/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (42)
+## Berita berkaitan (48)
+
+### [Rayan Cherki bawa kanak-kanak pesakit kanser tonton Man City 3-3 Chelsea](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xYk5uVTJ3UzRJSzd6VlZfSjFhQkJNZk5aS2ptVGxROWNOSDNjejJYZ0FOS3ZwNkNod1RFZjR6OWY2SzhXdm92cThqVDgtSjg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
+
+Sumber: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xYk5uVTJ3UzRJSzd6VlZfSjFhQkJNZk5aS2ptVGxROWNOSDNjejJYZ0FOS3ZwNkNod1RFZjR6OWY2SzhXdm92cThqVDgtSjg?oc=5)
+
+---
+
+### ["Wanita tercantik" pernah bertarung dengan kanser: Pada usia 52 tahun, dia kekal muda dan cantik, dan kehidupannya sekarang menarik perhatian.](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcElwWXdWZ2gzNlJkbjNSZ0ZMbHFOdHlBSmNnNGdrV2xNbXNWOHNiOVZydVdXODRDRFB2UWN0d0UwYld5N3pIU1pMX3F1TENTYXpPeDhkdzZITVJ6TUhDTGsyNHlLWGMxaDh3Y01lck5pczFwNi12Y2pYM1RKZmliclFVcTgyTTl4RnBRdHpLVkNoTmgyV29rbWlsaWtXRkV1akZfVnVR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcElwWXdWZ2gzNlJkbjNSZ0ZMbHFOdHlBSmNnNGdrV2xNbXNWOHNiOVZydVdXODRDRFB2UWN0d0UwYld5N3pIU1pMX3F1TENTYXpPeDhkdzZITVJ6TUhDTGsyNHlLWGMxaDh3Y01lck5pczFwNi12Y2pYM1RKZmliclFVcTgyTTl4RnBRdHpLVkNoTmgyV29rbWlsaWtXRkV1akZfVnVR?oc=5)
+
+---
+
+### [VNVC bekerjasama dengan Moderna, peneraju dunia dalam teknologi mRNA, membuka prospek untuk penyelidikan dan rawatan kanser di Vietnam.](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkNBaFNLRU9tV1RFeHlTclZoYmVyMWd2TTJfNTBwWFNPV2V1RGp4NDZ5YVo0X28yU1JYX2k0YksxRTJDc0lfVnZQZjViRzRzdnhZclgyS1BGd2ZCQ04xUTNGMkZvNFNzT1liRnNITTBxbmpzOUtWanpLMm9BVG9FVEFYTVdxY2dLcDBNbV9WZTZId3RqN2hBY1p3WGhHZlhfTFRZNXpIa2FvNnB0bGtfSkdFaXRhSXdsT0l5ZjV2YnpMVkI2TWpmMmdHZ3hNM2NwTW5XanlVN1UtcThlY1VHOV96UQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkNBaFNLRU9tV1RFeHlTclZoYmVyMWd2TTJfNTBwWFNPV2V1RGp4NDZ5YVo0X28yU1JYX2k0YksxRTJDc0lfVnZQZjViRzRzdnhZclgyS1BGd2ZCQ04xUTNGMkZvNFNzT1liRnNITTBxbmpzOUtWanpLMm9BVG9FVEFYTVdxY2dLcDBNbV9WZTZId3RqN2hBY1p3WGhHZlhfTFRZNXpIa2FvNnB0bGtfSkdFaXRhSXdsT0l5ZjV2YnpMVkI2TWpmMmdHZ3hNM2NwTW5XanlVN1UtcThlY1VHOV96UQ?oc=5)
+
+---
+
+### [Penyelidikan: Alat AI baharu membantu mengesan kanser buah pinggang melalui imbasan CT](https://news.google.com/rss/articles/CBMingFBVV95cUxORTRzN25Cd1FWSlZESC1VQV81aXN6a3NXdkZLdUo5dkUyOEkyaTJoaks4a2RIY1BQTWJuOHF5RkU5bWw1U2M3cGdJc1B4SDhUSmk2RXJVbjVCX283VlYyVXBEczRTYWN4TDhIRWVGb0dDRk9jNVByS0ZEU0E2VlhmNE9ZeS1hTVFNRFpqZllPQmxjUFl3RTFaTmdsbGJ2QQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxORTRzN25Cd1FWSlZESC1VQV81aXN6a3NXdkZLdUo5dkUyOEkyaTJoaks4a2RIY1BQTWJuOHF5RkU5bWw1U2M3cGdJc1B4SDhUSmk2RXJVbjVCX283VlYyVXBEczRTYWN4TDhIRWVGb0dDRk9jNVByS0ZEU0E2VlhmNE9ZeS1hTVFNRFpqZllPQmxjUFl3RTFaTmdsbGJ2QQ?oc=5)
+
+---
+
+### [Da Nang membangunkan satu pelan untuk pencegahan dan kawalan kanser payudara.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVV9nUHloSmowYlIwZWtPUGJLNlByRmF1WHlld2F5Y3l1R3F2MXIzeldSTlJEd1JXY01MUWdvS2dUNFE4QjJZODlWNERuSnc0ZGlaaGxYSEhTOXVyWlcydnpwM1RBenE3dTZwQWt1MlVSQUw3MVJJaFdzNHBPVjQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVV9nUHloSmowYlIwZWtPUGJLNlByRmF1WHlld2F5Y3l1R3F2MXIzeldSTlJEd1JXY01MUWdvS2dUNFE4QjJZODlWNERuSnc0ZGlaaGxYSEhTOXVyWlcydnpwM1RBenE3dTZwQWt1MlVSQUw3MVJJaFdzNHBPVjQ?oc=5)
+
+---
+
+### [Rawatan kanser ketika hamil perlu utamakan ibu dan bayi - Berita Harian](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkx2WVVLaFZSSUNvZlhyR0RaOXJTSDBqQVNqNXkzb3poTWZ2ZmZsVTRCVkdIOVNxNGlLMEdldUhRZEt1bTJGYkoyNGRsMUJhbmdpd2I0ZGFWdDdLY0FVcHZqcG1MbU1aeTB4cnIzeFhLc2NpZ1l1TEV0X2dUaE5ESUpHem5PRk9SN0swd3BXTjJ1VnUyQ2tfcGUxRDFqd0NvRGxGcXFrY2ZfZkt60gGsAUFVX3lxTE5STHZZVUtoVlJJQ29mWHJHRFo5clNIMGpBU2o1eTNvemhNZnZmZmxVNEJWR0g5U3E0aUswR2V1SFFkS3VtMkZiSjI0ZGwxQmFuZ2l3YjRkYVZ0N0tjQVVwdmpwbUxtTVp5MHhycjN4WEtzY2lnWXVMRXRfZ1RoTkRJSkd6bk9GT1I3SzB3cFdOMnVWdTJDa19wZTFEMWp3Q29EbEZxcWtjZl9mS3o?oc=5)
+
+2026-12-14 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
+
+Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkx2WVVLaFZSSUNvZlhyR0RaOXJTSDBqQVNqNXkzb3poTWZ2ZmZsVTRCVkdIOVNxNGlLMEdldUhRZEt1bTJGYkoyNGRsMUJhbmdpd2I0ZGFWdDdLY0FVcHZqcG1MbU1aeTB4cnIzeFhLc2NpZ1l1TEV0X2dUaE5ESUpHem5PRk9SN0swd3BXTjJ1VnUyQ2tfcGUxRDFqd0NvRGxGcXFrY2ZfZkt60gGsAUFVX3lxTE5STHZZVUtoVlJJQ29mWHJHRFo5clNIMGpBU2o1eTNvemhNZnZmZmxVNEJWR0g5U3E0aUswR2V1SFFkS3VtMkZiSjI0ZGwxQmFuZ2l3YjRkYVZ0N0tjQVVwdmpwbUxtTVp5MHhycjN4WEtzY2lnWXVMRXRfZ1RoTkRJSkd6bk9GT1I3SzB3cFdOMnVWdTJDa19wZTFEMWp3Q29EbEZxcWtjZl9mS3o?oc=5)
+
+---
 
 ### [Doktor menunjukkan tanda-tanda amaran sebagai punca utama kanser hati.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzh6anJ1QmxKejNXUlVqX1lYTnVrQ1RJclBiUEcwWnMtYi14ZUM1VWFJbzZmRDkxUU9qdExZbjc5TUlNc1VkQWhHOUhmS01YcUxXa2U5NWZUWUF1Vzd2Z3RramNSV2lHN19BX1g2QW1OSGRzSHZvY3JTUkI4SzBkUmRJUFB5YnBySkpIcklYWUVRSk5wdWxr?oc=5)
 

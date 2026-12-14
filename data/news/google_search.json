@@ -1,161 +1,96 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-14T02:11:32.856937+00:00",
-  "count": 36,
+  "fetched_at": "2026-12-14T17:59:02.155304+00:00",
+  "count": 22,
   "queries": [
-    "Hipervitaminosis",
-    "Hipoalfalipoproteinemia",
-    "Hipogonadisme hipogonadotropik dengan atau tanpa anosmia",
-    "Hipourisemia renal",
-    "Histiositosis sel Langerhans",
-    "IPMN",
-    "Infarksi batang otak",
-    "Infarksi miokardium",
-    "Jangkitan HIV",
-    "Jangkitan saluran kencing",
-    "Jangkitan virus hepatitis B",
-    "Jangkitan virus hepatitis C kronik",
-    "Jangkitan virus imunodefisiensi simian",
-    "Jerawat",
-    "Kanser pituitari",
-    "Kaposi's sarcoma",
-    "Karsinoma paru-paru sel kecil",
-    "Karsinoma payudara HER2 positif",
-    "Karsinoma payudara wanita",
-    "Katarak kraniostenosis",
-    "Kebimbangan",
-    "Kecederaan",
-    "Kekurangan hormon pertumbuhan terpencil",
-    "Kekurangan protrombin kongenital",
-    "Keratitis pendedahan",
-    "Keratosis seborea",
-    "Koarktasi aorta atipikal",
-    "Kolangitis sklerosis",
-    "Konjunktivitis",
-    "Konjunktivitis berjangkit akut",
-    "Konjunktivitis papilari",
-    "Konjunktivitis rosasea",
-    "Kurap badan",
-    "Kusta",
-    "Laringitis",
-    "Leukemia mieloid",
-    "Limfoma folikular",
-    "Limfoma sel mantel",
-    "Limfoma sel-T kutaneus primer",
-    "Lipoma kolon",
-    "Liposarkoma",
-    "Malaria Plasmodium falciparum",
-    "Malformasi aorta",
-    "Malformasi arteriovenus pulmonari",
-    "Malformasi esofagus bukan sindromik",
-    "Mania gangguan afektif bipolar",
-    "Mastositoma ekstrakutaneus",
-    "Mesotelioma pleura malignan",
-    "Miasis",
-    "Mieloma sel plasma",
-    "Migrain dengan aura batang otak",
-    "Miopati visera familial",
-    "Neoplasma cauda equina",
-    "Neoplasma epiglotis",
-    "Neoplasma kolon",
-    "Neoplasma mieloproliferatif",
-    "Neoplasma pra-malignan",
-    "Neoplasma saluran aerodigestif atas",
-    "Neoplasma saraf trigeminal",
-    "Neoplasma sel B"
+    "infarksi hati",
+    "infarksi serebrum",
+    "iskemia miokardium",
+    "jangkitan CMV",
+    "jangkitan Staphylococcus aureus",
+    "jangkitan buah pinggang",
+    "jangkitan hepatitis B kronik",
+    "jangkitan meningokokus",
+    "jangkitan salmonela",
+    "jangkitan sitomegalovirus",
+    "jangkitan staph",
+    "jangkitan telinga luar",
+    "jangkitan telinga tengah",
+    "jangkitan telinga tengah kronik",
+    "jangkitan virus hepatitis C",
+    "jangkitan yis",
+    "jangkitan yis faraj",
+    "jantung berlubang",
+    "jaundis obstruktif",
+    "kandidiasis",
+    "kandidiasis esofagus",
+    "kandidiasis mulut",
+    "kandidiasis oral",
+    "kandidiasis vulvovaginal",
+    "kanser",
+    "kanser kulit melanoma",
+    "kanser metastatik",
+    "kanser ovari",
+    "kanser ovarium",
+    "kanser paru-paru sel kecil",
+    "kanser payudara HER2 positif",
+    "kanser payudara negatif reseptor progesteron",
+    "kanser payudara positif reseptor progesteron",
+    "kanser vulva",
+    "kardiomiopati",
+    "kardiomiopati alkohol",
+    "kardiomiopati hipertrofi",
+    "kardiomiopati hipertrofik",
+    "kardiomiopati sirotik",
+    "karsinoma pseudopapilari pepejal pankreas",
+    "karsinoma puting",
+    "karsinoma sel peralihan",
+    "karsinosarkoma rahim",
+    "karsinosarkoma uterus",
+    "katarak diabetik",
+    "katarak kortikal",
+    "katarak matang",
+    "katarak nuklear",
+    "katarak senil",
+    "katarak warga emas",
+    "kecacatan septum jantung",
+    "kecederaan hati akibat ubat",
+    "kecelaruan bipolar",
+    "kegagalan ovari pramatang",
+    "kejutan anafilaktik",
+    "kekurangan adrenal",
+    "kekurangan faktor XI",
+    "kekurangan kalium",
+    "kekurangan kofaktor heparin 2",
+    "kekurangan piruvat kinase"
   ],
-  "failed": 5,
+  "failed": 0,
   "news": [
     {
-      "id": "ba4d9b192171",
-      "title": "Adakah vaksin kayap membantu mengurangkan risiko serangan jantung dan strok? - Vietnam.vn",
-      "published": "2026-12-13T15:32:14+00:00",
-      "summary": "Adakah vaksin kayap membantu mengurangkan risiko serangan jantung dan strok?&nbsp;&nbsp;Vietnam.vn",
+      "id": "bdafae18a45d",
+      "title": "Walaupun selepas 'waktu keemasan' untuk pemulihan strok, pesakit masih berpeluang menyelamatkan otak mereka. - Vietnam.vn",
+      "published": "2026-12-14T01:29:08+00:00",
+      "summary": "Walaupun selepas 'waktu keemasan' untuk pemulihan strok, pesakit masih berpeluang menyelamatkan otak mereka.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXVLbW9yTzJOaG4xVkFWRjJmdFdGWmxSejh1WFJMQUhTblRhYkFiVXgtOExQU3FKY1EtbjZ6dWhBdWhoZDFqQVh2eWczOFl4YVVnRzdFRnBMQW0yS1llUXZ0TGtTTk01eVhwTUJ0WndfR29UTkZWV0ZhQ0wtRnNQUlRlXzlmM0ZSd0NVNlpjTkxqdFpCak0zczVB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUDRzZDYxN0duaHBsbVZkNlR5UWdEbHpmSXdKMU16d0IxMDlBRzhxYlRWcWlsMS15emU1Si13REhJZ29vVmZ6ckd5T3NzVkFndV8wUWNFNkUxTmtKVGVWckdyWG9NUHJZV2dIR01Gb1hqR1lUM2lVOHdNTWkyMUk0NDgxYWQxbWZWdXcw?oc=5"
         }
       ],
-      "query": "Infarksi miokardium"
+      "query": "infarksi serebrum"
     },
     {
-      "id": "318fc98b4def",
-      "title": "Tindak balas proaktif semasa musim puncak selesema dan peningkatan di banyak negara. - Vietnam.vn",
-      "published": "2026-12-10T02:36:57+00:00",
-      "summary": "Tindak balas proaktif semasa musim puncak selesema dan peningkatan di banyak negara.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0c3306751460",
+      "title": "Penyakit genetik yang jarang berlaku menyebabkan pelbagai strok ditemui - Vietnam.vn",
+      "published": "2026-12-10T13:54:14+00:00",
+      "summary": "Penyakit genetik yang jarang berlaku menyebabkan pelbagai strok ditemui&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2ZxQjhlcjFDNGxhYTlXN3E4aWRQTTA0d01WSXg5VWtfSTl3Q0d6Qmo2VE9KQ3JtNnFrMzBoUkh0c0pQOGtQLWpLTTFyU3BFUnBtNm5JblRXWjhGSUZIZ3YxT3Z3RFZ3QlpEZEdwTDNxNW9LUnhqaWNyS0QzazFjVXBWWXRXRHQyX3ZCWUR4VUh5c29MdndHYlRMdDBFUDg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObUV4RDRJYjVBaDU0V0ltTlc4ODBMYmtRTmk1TkJTdy05VktnUDFKSzB3ek1YU28zQXZkQW44a01tSjNydjJLQW40U0xvanhYMVlfX1ZzS2pEa2pZbDRmLUJrSVlnZld6eUFXREhuWEh2UUhwSWIxclhTMHJpRG5sVGxwSU5pRnVsZXd5Tw?oc=5"
         }
       ],
-      "query": "Infarksi miokardium"
-    },
-    {
-      "id": "d484232dc4a8",
-      "title": "Pelajar lelaki itu menangis teresak-esak sebaik sahaja menerima keputusan ujian darahnya. - Vietnam.vn",
-      "published": "2026-12-09T04:25:36+00:00",
-      "summary": "Pelajar lelaki itu menangis teresak-esak sebaik sahaja menerima keputusan ujian darahnya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZS1EMmNOR2hhckRnOTB0bk1Sd2Fqb0ZENnJ3anBSa09oenZIVm1nVW5QdnAwTXNUT1NwZDNabUd0eDlmalJEUWtzMF9wUmlVMERKY2lTRGl4alFWRU53OGY0Sm9SUjhCaXpFazBCZWlYSURNcjlIOWV4aGlDNFJKaQ?oc=5"
-        }
-      ],
-      "query": "Jangkitan HIV"
-    },
-    {
-      "id": "00e84238b0a7",
-      "title": "Lelaki menemui tumor pundi kencing selepas membuang air kecil darah tanpa rasa sakit. - Vietnam.vn",
-      "published": "2026-12-12T12:23:14+00:00",
-      "summary": "Lelaki menemui tumor pundi kencing selepas membuang air kecil darah tanpa rasa sakit.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUIzbDJhRk4xVXlEanFDUEdKOHBSR1NKMkU1b1p4RExWWEpXdDFJcHBhQ3JSMlotTW1TdUJ6TURXRnhXNWR2VlFkVnhBVkh5b21NUlIyemloVHRkaFUtbUtBUlFZV3R3ZU4tSWY2M3djeWlITm14a2FXdHppMEU5Qi1CLUNmS1V2d3pjNmFQV0dpU2tDRGZv?oc=5"
-        }
-      ],
-      "query": "Jangkitan saluran kencing"
-    },
-    {
-      "id": "77bee23cc595",
-      "title": "Endoskopi mengeluarkan belut sepanjang hampir 30cm dari pundi kencing seorang lelaki berusia 69 tahun. - Vietnam.vn",
-      "published": "2026-12-10T15:15:05+00:00",
-      "summary": "Endoskopi mengeluarkan belut sepanjang hampir 30cm dari pundi kencing seorang lelaki berusia 69 tahun.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGZyR095aXdhX09UeWFRWDN3YW9WUzhlUnJPYmlGWGJ4NGtLcHpsV3BpcVNFRVZWUUNwdWZMQTI2RFpacVNDa2dpMDFzeXhxT0xlQUpGOU1GZ1ljM044QlJhbmdjZEc5Nl82Rnl6ZjYtVGdac3hFaDg1eWY5c3NhMmlFdnlnXzBPc1hKVUZCMzZTcDhQZXBlSWVoLU9yRmc?oc=5"
-        }
-      ],
-      "query": "Jangkitan saluran kencing"
-    },
-    {
-      "id": "e76152c6f194",
-      "title": "Bermain pickleball tidak semudah yang difikirkan ramai orang, pakar memberi amaran. - Vietnam.vn",
-      "published": "2026-12-10T03:37:28+00:00",
-      "summary": "Bermain pickleball tidak semudah yang difikirkan ramai orang, pakar memberi amaran.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUpVLW9BLXEyT2pWRjlKa3FjR3FLSzlyMW0zbU1CRmNUUXRxcjNyWFNHYlVlWG1aX1k1amotcnc5NUZNNDB0WU1Za2kxV1dzVXpmMERab1FVcGw2SUNpY3NRN0NBSHFrc1QzWklVMENMUVdyQmFTZ3p2Q2tTV1Ztam8tZ0lYY09ZQXdydjBPMG9TZ3ZtZ0VPLVdDNVNteG8?oc=5"
-        }
-      ],
-      "query": "Jangkitan saluran kencing"
-    },
-    {
-      "id": "faedb95bf5bd",
-      "title": "Protein dalam Urin: Jejak, 1+, 2+, 3+ Keputusan - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "Protein dalam Urin: Jejak, 1+, 2+, 3+ Keputusan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVdlaExGQ0ZvM2hVbjBnaklGWFR2dWFEV3R1TjdqQ3J5U25vYlU0YmFhT1dUbUR6U0xFM0JwdEFGTDBtNldrTmVTWTBlaFhNT3FxbjdhUkt4NkZCTzNfV2txcTJtXzV3NjZNdVJsR0RVSWxDeWVjZjNaU2dJQWlHZUZNb0pydS1QQVkxTFZLZFRVY2s?oc=5"
-        }
-      ],
-      "query": "Jangkitan saluran kencing"
+      "query": "infarksi serebrum"
     },
     {
       "id": "4ef6fc516ae8",
@@ -168,20 +103,7 @@
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFdodk04Y3h0SUZVQVNfRHZmenhBOTUxX3RTX1JENEZERWVZaUtTZm9zQlRpdl9FaExqMTBucXhZTE82akx1eGNLRi0ycHFwc2FPVjBKaXlYc1A3a0p5RFZHb0U0V2VSYXJlOXBUdXlxaFpaVmZiV21nNEhlczJydUlPZllaQWdwWUl6NHdB?oc=5"
         }
       ],
-      "query": "Jangkitan saluran kencing"
-    },
-    {
-      "id": "89a4f64292b6",
-      "title": "Walaupun memperoleh 18 juta VND sebulan, gadis itu mengadu tentang keadaan kewangannya yang muflis kerana dia perlu memelihara dua ekor kucing. - Vietnam.vn",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "Walaupun memperoleh 18 juta VND sebulan, gadis itu mengadu tentang keadaan kewangannya yang muflis kerana dia perlu memelihara dua ekor kucing.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFdXREpQc0FoOXFFNUsyUlZETEFrMXhhSHFEZ1VKMnZFazk0bmRjVnl2cUVTT0tNUDNkRmdPLWZGVXRTa21hNWlGbVFsdWNBbExQTWJ5Qm5HekM2bWd0MVV1azNUZERFMjZrTWtlSS14alAyZVJwc2VpTlp4azNRdlQ5QXZ0d21ldU0yOUlxUnRHa28?oc=5"
-        }
-      ],
-      "query": "Jangkitan saluran kencing"
+      "query": "jangkitan buah pinggang"
     },
     {
       "id": "bdd78dfeb719",
@@ -194,345 +116,241 @@
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzh6anJ1QmxKejNXUlVqX1lYTnVrQ1RJclBiUEcwWnMtYi14ZUM1VWFJbzZmRDkxUU9qdExZbjc5TUlNc1VkQWhHOUhmS01YcUxXa2U5NWZUWUF1Vzd2Z3RramNSV2lHN19BX1g2QW1OSGRzSHZvY3JTUkI4SzBkUmRJUFB5YnBySkpIcklYWUVRSk5wdWxr?oc=5"
         }
       ],
-      "query": "Jangkitan virus hepatitis B"
+      "query": "jangkitan hepatitis B kronik"
     },
     {
-      "id": "adc318bb24b2",
-      "title": "Persidangan Saintifik Antarabangsa \"Kemas Kini tentang Penyakit Penghadaman dan Hepatobiliari pada Tahun 2026\" - Vietnam.vn",
-      "published": "2026-12-12T22:41:05+00:00",
-      "summary": "Persidangan Saintifik Antarabangsa \"Kemas Kini tentang Penyakit Penghadaman dan Hepatobiliari pada Tahun 2026\"&nbsp;&nbsp;Vietnam.vn",
+      "id": "800a00eb4419",
+      "title": "Bayi tiga bulan perlukan RM90,000 untuk pembedahan jantung - Newswav",
+      "published": "2026-12-11T05:20:00+00:00",
+      "summary": "Bayi tiga bulan perlukan RM90,000 untuk pembedahan jantung&nbsp;&nbsp;Newswav",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1NBSFNGLVNJZzgzb3JWcnBkcXhJQzRCdEdkSkhRNWlUSk1GdWJTdkZmZ1BBMEtsLTN2T0lxYS1sMDF3T25wQlhIZ1dWY3VJS2E0ejVLWjB0M0NLQmE4bzN5WnlqUDA5aGZKY0hHNTBQUEZ5cmlIOHl5VE4tazdVTXlvOER6a0lwa2UzTE5iUE1SSGc?oc=5"
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeWIwd3RCWlo0M0QzTG0yRi1mY21mcnNMcXZEM3pxSmJ1VGpEMlpLUXN5aUVoTklwY18wX19yVjVoMllfLS1mb253RWFfcnU4NWFfQTIyZ0p5dEtvOTZJTGxBMmFZOWZjbFhBcERDUXVUdS10dm1pWlk2N3lTQ3ktRFBuOGJIMHlYbUFlanJoLWR0amdDQ2JHZFg3VGtXdnh4?oc=5"
         }
       ],
-      "query": "Jangkitan virus hepatitis B"
+      "query": "jantung berlubang"
     },
     {
-      "id": "026c210e2fe9",
-      "title": "Kemas kini berita kesihatan 9 Disember: Amaran tentang risiko kanser hati pada penghidap hepatitis B kronik. - Vietnam.vn",
-      "published": "2026-12-09T04:21:33+00:00",
-      "summary": "Kemas kini berita kesihatan 9 Disember: Amaran tentang risiko kanser hati pada penghidap hepatitis B kronik.&nbsp;&nbsp;Vietnam.vn",
+      "id": "46ba44814199",
+      "title": "Lelaki juga boleh dijangkiti rubela - Pakar - Harian Metro",
+      "published": "2026-12-10T07:35:52+00:00",
+      "summary": "Lelaki juga boleh dijangkiti rubela - Pakar&nbsp;&nbsp;Harian Metro",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUJZdG9aUFNMbXBRSkl3VkFBeVNnc0pXd3ZDZTNEWjI2RGhfdGZWYy1GcnVObW5YMDlwcm83bVlOSDFqaXp6SElIdUFGYUtlU0RYVlZxM1pTZjNSOHA5eFZxbTVqMEJpSGV0NDFnZ3BaMkQ5Ynk4N3oxRnY0VklSTjRkY3VnenlhZHlKakYyZTFXSTFUekdoVjRFVHpJeHpzcUZzdFViMWhHUDNZVnc?oc=5"
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUhCdFFMcndnd0pKOHUxN3F4LWcwSGdVMUotOTA4elZDUHdSY21Wa05hU0V0ZXZ1MmRyZWJRUjVJR3lwWS0xVXhJUWZwckJjVXB1b1E5cHRBbnpfNWlycjRKaGNfLTNiR1NSMDE4dF9hWHd5LUZxblFqaDJSaDdGYUNrVG43N2JnT2gyRmw2TTlJbUFva2FrWGlwTmdvN2kzSm9xNTRB0gGYAUFVX3lxTFBuT3VpNXc5aWZORFZQaVdYekpuMVU5Wl9jaVYtZEdYNExhZzFPWUNuX2x0am5CanltaEVNc2t3M1VSWE9KWV9ONnlmaUFwLW9RdmdyS3ZIUWlFM1EtYUF5OWFOWW4wd0FLUEtYVkQ4RS02c1JkdmotLV9mM1R4ZVNSaHdud3lrSl9lMDRDQ1hMcmhLcVVFN1hu?oc=5"
         }
       ],
-      "query": "Jangkitan virus hepatitis B"
+      "query": "jantung berlubang"
     },
     {
-      "id": "7b623f31992a",
-      "title": "Makeup Lebih Flawless, Ini 6 Moisturizer yang Cocok Dipakai Sebelum Makeup - Yoursay.id",
-      "published": "2026-12-10T07:50:00+00:00",
-      "summary": "Makeup Lebih Flawless, Ini 6 Moisturizer yang Cocok Dipakai Sebelum Makeup&nbsp;&nbsp;Yoursay.id",
+      "id": "3ce4998b5e9a",
+      "title": "Khairul derita sakit jantung, perlu dana RM100,000 - Kosmo Online",
+      "published": "2026-12-10T00:36:00+00:00",
+      "summary": "Khairul derita sakit jantung, perlu dana RM100,000&nbsp;&nbsp;Kosmo Online",
       "sources": [
         {
-          "name": "Yoursay.id",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVBFTE1FWkoyTk9NRUdXNkw0c2h3eW9uRDFnamw2c1pVMDhtd19mVEY1OFhoWXlsakoxSTdXZlBnRnAwTHprVElSM3BhZExBY2k5OV9ZQkJTSDBZeWN4Wm1LYTYzekV5WXB3SG5mSzVEX2htUmhKbzBYY2RXR2EyRWpVa0E2YnZ4QVFUY1JzNTQ1YkNRTjJJTkpwVUEyVV9KYUZ5MnZMYkFyZW5BeEJ6WFRINEN5aUdrVFVuSjBCd0ZDVEdxWmfSAcsBQVVfeXFMUHRoczJTNmNkSnhoTTFOeWRTSmpBVTFocGJTOUdmR1pyVng5d1htT0VMTVV0TmxRajNEUWk4MFVRTXBkdWxNdkFSODBsSUF3SjlWZkFqUzVkYjE3b1Q4WEJ3bmFmSGMzS3U0OFpNa3VYcjdldE1nZkpDaUJiQ1dfdjhseW9YYkxqN29XVDZqNGRuWUJEMW1saVhLeXpVdDdnbG1rNkRUYTJyeGlZWmlBWDRSMWoyaTdxNlc0bW80cThzdGp5MzNKSnh5bkk?oc=5"
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUZjRENiMzhlUmZVdnBTUVN2OTZVV3NCZDhCbUxzejJhNnk2NTNzTlhyZmlIMHI3cXpUZ2p4YWFiZ095bmljREVhU3ROUklhTW1QTVBUd1N3WkpjMWNhNjV5cU1kd2NHeGwtbk1GaXhnZ0Q2RG9HUlI3SE5IeE5WX1lVcjdpdmVZM3BrWHhB?oc=5"
         }
       ],
-      "query": "Jerawat"
+      "query": "jantung berlubang"
     },
     {
-      "id": "046ea4cbda98",
-      "title": "“Ramai Wanita Suka Cukur Licin” - Pakar O&G Kongsi Kebaikan Simpan Bulu Miss V [Video] - BuzzKini",
-      "published": "2026-12-10T06:50:55+00:00",
-      "summary": "“Ramai Wanita Suka Cukur Licin” - Pakar O&amp;G Kongsi Kebaikan Simpan Bulu Miss V [Video]&nbsp;&nbsp;BuzzKini",
-      "sources": [
-        {
-          "name": "BuzzKini",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLUxWMDJSbG9CNGRlNnBpaG1DcERVT2pIdjR3a21MM1VBc0o2aUV4TUJxdURIV0xXQzJuMlVGWUhwaDVSTlI5QzlOU1c5R0FJM2tBc0xZZWt5aEdmcnlnR2VrcjJFcWZRdVhrNVJrMHpBbGQ5aXNJdlVFNUFEMm5IbHIwMXdmcHhrTXA4U0hicGQ0a3FSQW0tcFNwNTA0eS1vYnl5UE1mZ0JCY29CZFZ5eDNUbk93LTQ?oc=5"
-        }
-      ],
-      "query": "Jerawat"
-    },
-    {
-      "id": "609db4dab97c",
-      "title": "Penghantaran makanan dalam talian: satu kebimbangan untuk ibu bapa. - Vietnam.vn",
-      "published": "2026-12-14T01:27:03+00:00",
-      "summary": "Penghantaran makanan dalam talian: satu kebimbangan untuk ibu bapa.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVT2FOVEF5eTBFUUZ1eWRILUxObHFhOXJqRzltMXk4OG93OVY2T2lqMTJwcVlNRlhjMlE0aEh4OGhYclM4eDFCZmUwOVlpQmFPelFQaGxQcmJZRVhQMTFaQUxfaVhiS0cz?oc=5"
-        }
-      ],
-      "query": "Kebimbangan"
-    },
-    {
-      "id": "1203564eb569",
-      "title": "Terdapat lebih banyak kebimbangan daripada kegembiraan mengenai sukan-sukan penting. - Vietnam.vn",
-      "published": "2026-12-14T01:14:59+00:00",
-      "summary": "Terdapat lebih banyak kebimbangan daripada kegembiraan mengenai sukan-sukan penting.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03MGgtVHUtTHNuNWZ2cXJTY29UbU94YmhjSzdKcUxjdVhaYUxXQzV4VHc4SFE1Mm9OdkJLenVicFNZTWZkTDRrMlFMSkszc0lydTlHblk3ZEx2blZFYzlTeWpzcFJJRkV1Q084bGNhdHk1Z0RRcjlUN3RvQzE5XzA?oc=5"
-        }
-      ],
-      "query": "Kebimbangan"
-    },
-    {
-      "id": "f0388bb9cc99",
-      "title": "Manchester United tewas 2-1 di Crystal Palace, kebimbangan penyingkiran meningkat - 懂球帝",
-      "published": "2026-12-13T22:32:00+00:00",
-      "summary": "Manchester United tewas 2-1 di Crystal Palace, kebimbangan penyingkiran meningkat&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RNlBqbzFHMzNOd2FjZlh0NVpvTlAwZUc3b3VJZ2xoXzBseUNER0ZWbWctVkFGX2JDekxtTklDaVNyQ2F6ckNIb2Z4YnZjcVU?oc=5"
-        }
-      ],
-      "query": "Kebimbangan"
-    },
-    {
-      "id": "b819da55d65a",
-      "title": "Bitcoin merosot ke paras terendah $40,876 apabila pelabur jangka panjang menjualnya di tengah-tengah kebimbangan mengenai AI dan pengkomputeran kuantum. - Vietnam.vn",
-      "published": "2026-12-13T17:04:35+00:00",
-      "summary": "Bitcoin merosot ke paras terendah $40,876 apabila pelabur jangka panjang menjualnya di tengah-tengah kebimbangan mengenai AI dan pengkomputeran kuantum.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUjRISUF6eWdqVjlJc0hBSzAxNURMRU5zWDNPRWc3STJtOEdOOGtUeG5CRjJBT3F4enM3SktjQVBzcDFQSlR5OGcxUFVoRXlSOXB2bG0zOWFaT0dyMGw0UFRCM050WVhKYU1NY2tZS2h3czZ0NllHRkc0akdRR1Itd1NERWZBY0YtXzZGc1BITFNjMnMydm5ManZ5UjBfV1VGNzlCSlVVS1BmQmhvQ3hidEFWZ1p1c0FJUlZvUE5MRQ?oc=5"
-        }
-      ],
-      "query": "Kebimbangan"
-    },
-    {
-      "id": "bc2cc119959f",
-      "title": "Menggunakan sukan sebagai 'ubat untuk jiwa' membantu pelajar mengurangkan kebimbangan. - Vietnam.vn",
-      "published": "2026-12-13T15:02:00+00:00",
-      "summary": "Menggunakan sukan sebagai 'ubat untuk jiwa' membantu pelajar mengurangkan kebimbangan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEM5ckRLTzNJYlBvbENGZGZMc3ZVQ2tkMEN1UHhHMTB0dXBiUUVhVjdnTl9FdDR5M0dsTy1DX2lNa1d5OUtDeUI4Mi1BUE4wWEVFU2pMdE1ZOE5USGhfSG13Rlp2bE8wZWc3TTgwWTZMa0JCQ215ZDJ5ZUlaNkVjVW1HMm9mN09IRTlaeWVwdE43bnQ0ZUlfZHBn?oc=5"
-        }
-      ],
-      "query": "Kebimbangan"
-    },
-    {
-      "id": "6888eed0af8a",
-      "title": "Tembakan Pusat Islam Milwaukee: Identiti Penembak Dikenal Pasti - www.beritaharian.sg",
-      "published": "2026-12-13T07:03:48+00:00",
-      "summary": "Tembakan Pusat Islam Milwaukee: Identiti Penembak Dikenal Pasti&nbsp;&nbsp;www.beritaharian.sg",
-      "sources": [
-        {
-          "name": "www.beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSy1qM0lBcUFpRllMUkpHVW4zYXRTT003TmpzM3BqandxMVlOSmpqTzRrakh0T3FVOHlTN1JtVUxIeEs1WXphbnlDS0pXVk5XTWdpaV9ETVFTTW42QzJyY055bzdBUXVxbEhzX3pXd3RDMWQzQXltX0wwbG9MbTVZSUJ2S00xZTFTVHV6b3o1LS1JVTQ?oc=5"
-        }
-      ],
-      "query": "Kebimbangan"
-    },
-    {
-      "id": "1930fa8cc9ce",
-      "title": "Quick News & Shorts by Berita Harian - www.beritaharian.sg",
-      "published": "2026-12-13T07:03:00+00:00",
-      "summary": "Quick News & Shorts by Berita Harian&nbsp;&nbsp;www.beritaharian.sg",
-      "sources": [
-        {
-          "name": "www.beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRODJSUHZERnN5R0UzTzFXRENqcjFCOTJnS0xBQ09JZWtzX0ZYbW5UeUVBOHMyWjZWY2FsbXY5Nnd4aVdfYXd3NWVRNjB2RTlQdU93OWN4SWxmUDQ?oc=5"
-        }
-      ],
-      "query": "Kebimbangan"
-    },
-    {
-      "id": "25a98de34730",
-      "title": "Pasukan Kebangsaan Vietnam: Jurang umur 25 tahun dan satu kebimbangan buat jurulatih Kim Sang Sik - Vietnam.vn",
-      "published": "2026-12-13T06:11:42+00:00",
-      "summary": "Pasukan Kebangsaan Vietnam: Jurang umur 25 tahun dan satu kebimbangan buat jurulatih Kim Sang Sik&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0gyNWRIT1BCMENmTDFzWjVFbnE2NTYzRWlXVHhpVmh5bzNfTkNvZ2ZoQjR3Wm16SzEzQ3lkZFA1RUs2LWhqX2lLc0hnMk9zX0NZUGhGMFp4eFJvZU9nVm91YnJvNjFXSEI4bG9JTXhORGlyV0RFSExsX3lqQlNYX19BaHRZMVJncDlMTERfOHJPYUw0UTNF?oc=5"
-        }
-      ],
-      "query": "Kebimbangan"
-    },
-    {
-      "id": "dff2c0f0cbe9",
-      "title": "Johor belum muktamadkan projek perlombongan REE di Labis, Bekok - Exco | Sinar Harian - Sinar Harian",
-      "published": "2026-12-13T03:47:00+00:00",
-      "summary": "Johor belum muktamadkan projek perlombongan REE di Labis, Bekok - Exco | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "id": "0e76addcd2e4",
+      "title": "7 tahun tanggung derita, adik Muhammad Khairul perlu jalani pembedahan segera | Sinar Harian - Sinar Harian",
+      "published": "2026-12-08T07:10:00+00:00",
+      "summary": "7 tahun tanggung derita, adik Muhammad Khairul perlu jalani pembedahan segera | Sinar Harian&nbsp;&nbsp;Sinar Harian",
       "sources": [
         {
           "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM3RxU3dwTlBqaGQ2TGJjQWFRVHVrV3VrMWEwbDlEN3NhdG9Na25IVFlZYkNYUm1fVWdJWGNScWhyQmNaVlZFbFhQUF9VTUZyVlY0V21BeHdad3FKZDlabXNFZHdyLWpoQWhkWGN3OU1nQlFRcTBuY2dsLUJLemFZU0xMbHhBcGx6eHpaRmhUT0tEVUFETVJFek9MQTRHZlNuZ2l0TDMybGVOV0NJb3lTbmxhZ0hxeE16R25IcEFWQ2dya2hWcEHSAVxBVV95cUxQQ1VhOVJnb2ZKU3BFb0I3UlpYbWhSMXU4NjlWMnd6WUI1Yl9OTVR2eEpMcXdIODlIbTRjSE95Q3NGd090ZHVQX2ItZml1UDFUZFJLaWpGZVAzb2dVcg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV1hxdy10NmFWQjBBOGN6NjRmWlZudTJWd21UX3gyZl9pUURFY21zY05GYkxJT015c2dCM1RHTUJMZnpZX1hlRGU4dlZ0cDdaM2hSZmpDR2JPX2VjdkYtTS1NT2NYdlVJQXFpX3RaM0dBNXZMS3pQeHh4Mi1vV3ROYjBJQTA4bEt0MTAxbVdWdDZxc0dmWVN6c0NBNk8yQ3NDaEN1YVM0TW5CRk1ZLTZ5V0lfUFhSOFRSUmxjQVlBcGpTMk5wSlktOUhOYldrRmPSAVxBVV95cUxQbXp5RVp3TXpjRGh6SVYycUZqSnBaSFE2aHBXM1JjNGNMUDY1SEZXUVNWSVhYV29QTlVweFZtcmhFUXJLUE55UkF1Zy1SeGpNTlRGZUxEOUVUNS0wbg?oc=5"
         }
       ],
-      "query": "Kebimbangan"
+      "query": "jantung berlubang"
     },
     {
-      "id": "b85b2bddf368",
-      "title": "Piala Dunia beralih ke Netflix? - Harian Metro",
-      "published": "2026-12-12T23:08:44+00:00",
-      "summary": "Piala Dunia beralih ke Netflix?&nbsp;&nbsp;Harian Metro",
+      "id": "5f26df387541",
+      "title": "Rayan Cherki bawa kanak-kanak pesakit kanser tonton Man City 3-3 Chelsea - 懂球帝",
+      "published": "2026-12-14T15:05:00+00:00",
+      "summary": "Rayan Cherki bawa kanak-kanak pesakit kanser tonton Man City 3-3 Chelsea&nbsp;&nbsp;懂球帝",
       "sources": [
         {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbUdIbEt6ckhyY0g4UWRKV3dILXAyWWh6LXpxQXZwODVDaEhMVUlvRUhMd3RYekctaGlNN3loZGw3elFPa1k2clVLWGl6Q1RsTlMwV3N2NVNQN29MRU9IX2szTlFDN2FZeU1ya0pBNk05blYtSlhfcDlPZmRxbVhjaF9VN08yUUdRYjl1MkRYVkMyeC05X0xqenJCVmhCQ2JGRXROVzRn0gGYAUFVX3lxTFBoR0x1ZWl1ZFF1V1JYcGl1MnRxUVMzRFpMeEQ3ZEhoZW90TDQ3QTliUzgxQmlla09DZzRqaFVqdGpOV2swdmRPZlkxSFpPTElKdExXbGxCdmhEdTZoVTFsXy1wMGhPLUI0eWNSTklKcEZVSW1pN1lYaU1xdFRETXZ3Zms3OFNmb3VpQWI0NDh0LUpSaUc2YzY4?oc=5"
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xYk5uVTJ3UzRJSzd6VlZfSjFhQkJNZk5aS2ptVGxROWNOSDNjejJYZ0FOS3ZwNkNod1RFZjR6OWY2SzhXdm92cThqVDgtSjg?oc=5"
         }
       ],
-      "query": "Kebimbangan"
+      "query": "kanser"
     },
     {
-      "id": "d4c6d0509b20",
-      "title": "7 cedera dalam serangan di Vienna, suspek ditembak mati - Berita Harian",
-      "published": "2026-12-14T00:12:33+00:00",
-      "summary": "7 cedera dalam serangan di Vienna, suspek ditembak mati&nbsp;&nbsp;Berita Harian",
+      "id": "a60c2aebd280",
+      "title": "\"Wanita tercantik\" pernah bertarung dengan kanser: Pada usia 52 tahun, dia kekal muda dan cantik, dan kehidupannya sekarang menarik perhatian. - Vietnam.vn",
+      "published": "2026-12-14T14:11:50+00:00",
+      "summary": "\"Wanita tercantik\" pernah bertarung dengan kanser: Pada usia 52 tahun, dia kekal muda dan cantik, dan kehidupannya sekarang menarik perhatian.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcElwWXdWZ2gzNlJkbjNSZ0ZMbHFOdHlBSmNnNGdrV2xNbXNWOHNiOVZydVdXODRDRFB2UWN0d0UwYld5N3pIU1pMX3F1TENTYXpPeDhkdzZITVJ6TUhDTGsyNHlLWGMxaDh3Y01lck5pczFwNi12Y2pYM1RKZmliclFVcTgyTTl4RnBRdHpLVkNoTmgyV29rbWlsaWtXRkV1akZfVnVR?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "83bc0259876c",
+      "title": "Suboi dan Long Châu menghantar pesanan khas kepada wanita Lam Dong: Jangan lupa jaga diri. - Vietnam.vn",
+      "published": "2026-12-14T13:41:48+00:00",
+      "summary": "Suboi dan Long Châu menghantar pesanan khas kepada wanita Lam Dong: Jangan lupa jaga diri.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdlhMVjVMd194SXg2eWJBS2hFT25hVXZiYWpRVHdadUZTeDR5NE95QnpZNzZyTmJLRlZ2UEZzRTlVdFpaRUZXay1DU3NUUEJOTzdlMi0wZHRLeWZYQTZFallVeVI4bXJOQkpraWlNSXNva2Vmd0JOY0JTeWtsSkRuUDVLV2tXS0V5aExULXo1U241TzVfcXp3ak9oYkZqRXlrWFFNN0x3NWdsNGpkUEpYa0hyU1NkN2dYNXc?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "231f83b0cb0b",
+      "title": "Hari istimewa untuk muhasabah diri bagi beribu-ribu wanita di Lam Dong. - Vietnam.vn",
+      "published": "2026-12-14T13:41:48+00:00",
+      "summary": "Hari istimewa untuk muhasabah diri bagi beribu-ribu wanita di Lam Dong.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOHVkcW44aXJzYUlweE9sc1FEWkNOdUFURkEyTmpEaVpoempxYk50d0I0NmxWYW43MU5YeUhvbjVQbkRNWE9tc3JWTHptaTJUa0tJYVB6QWdpYmR5TVI4VldkTjBpTllHMlpOTUpqNWJ3MEoweVVkYUpFZENYenJaMmFYUjFlT05FZGcxZE8yY0t6Ym1lTmVMamQ0Yw?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "f630e3fddfb8",
+      "title": "Kerana takut menjalani pembedahan, lelaki itu membiarkan tumor di wajahnya membesar hingga 20 cm. - Vietnam.vn",
+      "published": "2026-12-14T11:19:17+00:00",
+      "summary": "Kerana takut menjalani pembedahan, lelaki itu membiarkan tumor di wajahnya membesar hingga 20 cm.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSE1Zd2hGNWFXUWdyUkl5T0xnMVZ6UzZ5emg2OTNLUXlIbGpkMXRDUlZrcUFmYzU5cGxDSjkzak1PeTcxaVlQNnhtOHNrUU9KaXl0MTBqZGVOZ2NtNXRHWXQyaVZBMVJKMlBFVWdySlA0WmxWRkVHSWpNUy0tT0lzMkgyN1hDYWhQY2d0cXdPYw?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "52dec30a581b",
+      "title": "VNVC bekerjasama dengan Moderna, peneraju dunia dalam teknologi mRNA, membuka prospek untuk penyelidikan dan rawatan kanser di Vietnam. - Vietnam.vn",
+      "published": "2026-12-14T08:48:16+00:00",
+      "summary": "VNVC bekerjasama dengan Moderna, peneraju dunia dalam teknologi mRNA, membuka prospek untuk penyelidikan dan rawatan kanser di Vietnam.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkNBaFNLRU9tV1RFeHlTclZoYmVyMWd2TTJfNTBwWFNPV2V1RGp4NDZ5YVo0X28yU1JYX2k0YksxRTJDc0lfVnZQZjViRzRzdnhZclgyS1BGd2ZCQ04xUTNGMkZvNFNzT1liRnNITTBxbmpzOUtWanpLMm9BVG9FVEFYTVdxY2dLcDBNbV9WZTZId3RqN2hBY1p3WGhHZlhfTFRZNXpIa2FvNnB0bGtfSkdFaXRhSXdsT0l5ZjV2YnpMVkI2TWpmMmdHZ3hNM2NwTW5XanlVN1UtcThlY1VHOV96UQ?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "da7457541af1",
+      "title": "Penyelidikan: Alat AI baharu membantu mengesan kanser buah pinggang melalui imbasan CT - Vietnam.vn",
+      "published": "2026-12-14T08:44:44+00:00",
+      "summary": "Penyelidikan: Alat AI baharu membantu mengesan kanser buah pinggang melalui imbasan CT&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTRzN25Cd1FWSlZESC1VQV81aXN6a3NXdkZLdUo5dkUyOEkyaTJoaks4a2RIY1BQTWJuOHF5RkU5bWw1U2M3cGdJc1B4SDhUSmk2RXJVbjVCX283VlYyVXBEczRTYWN4TDhIRWVGb0dDRk9jNVByS0ZEU0E2VlhmNE9ZeS1hTVFNRFpqZllPQmxjUFl3RTFaTmdsbGJ2QQ?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "cbbf4dc5c496",
+      "title": "Lelaki sering terlepas pandang risiko jangkitan HPV kerana salah tanggapan yang biasa. - Vietnam.vn",
+      "published": "2026-12-14T08:22:39+00:00",
+      "summary": "Lelaki sering terlepas pandang risiko jangkitan HPV kerana salah tanggapan yang biasa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONk52SFE4LV9OQTlPSURoc0gxR0tQS09QQkFGQ3ZrSFRsVTdTY3lPeGx1aXZSMEUwa1FLNTVJN0VtTER2NjhydnEzUzJYUTJCSkVaQlZuYUFnVVBGZlB1Z1B6dGEwMmRrTjdoVnVWb0pIUV90UVJmOHJKc0tKUGE0Zi1KVWdJRFJxOHJsZnprLXBhZw?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "3e54f72fa41a",
+      "title": "Semangat hidup yang tidak terhingga bagi \"pahlawan wanita K\" - Vietnam.vn",
+      "published": "2026-12-14T08:22:38+00:00",
+      "summary": "Semangat hidup yang tidak terhingga bagi \"pahlawan wanita K\"&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSjNJVGtfTVdrNHZULWxGSTIzRENMRHJEVGZ4enVSUEVjdHpVcDliUzVxbnd0QnV3akl2eUdIMjJuU2VUV3paNHNYV2w2NFBndFp4aDJmQldHMk9QZGM4Tm5lMG8zTDNaM2J4N3NJR0U5elJCQXJra01yUEs1SFpVcg?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "7ae4c338e116",
+      "title": "Da Nang membangunkan satu pelan untuk pencegahan dan kawalan kanser payudara. - Vietnam.vn",
+      "published": "2026-12-14T08:22:37+00:00",
+      "summary": "Da Nang membangunkan satu pelan untuk pencegahan dan kawalan kanser payudara.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVV9nUHloSmowYlIwZWtPUGJLNlByRmF1WHlld2F5Y3l1R3F2MXIzeldSTlJEd1JXY01MUWdvS2dUNFE4QjJZODlWNERuSnc0ZGlaaGxYSEhTOXVyWlcydnpwM1RBenE3dTZwQWt1MlVSQUw3MVJJaFdzNHBPVjQ?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "c6721fcac2ce",
+      "title": "Mengabaikan tahi lalat di lokasi yang tidak dijangka, wanita berusia 50 tahun itu sangat menyesalinya. - Vietnam.vn",
+      "published": "2026-12-10T21:22:52+00:00",
+      "summary": "Mengabaikan tahi lalat di lokasi yang tidak dijangka, wanita berusia 50 tahun itu sangat menyesalinya.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGtSVHNIMWJWY0Fib3RjVGxmYmVob0pka1Jjc0szU0UyM1ZuNDg4aUhJenBMNjZ6MmRnb3FFZ1dpTVpSNmN6c0VjT1NkOUlFbmtJRUpLWTZKYk5FMzZCcDVWbjAxWS1jS1JCaHh2Uk83SFM1dE03U1Vhb19wYXp0T0p4QTFCVHZSamlvbUZySkZZbEFXUk5xcnNCTG5OM0ly?oc=5"
+        }
+      ],
+      "query": "kanser kulit melanoma"
+    },
+    {
+      "id": "070b6978218d",
+      "title": "Rawatan kanser ketika hamil perlu utamakan ibu dan bayi - Berita Harian",
+      "published": "2026-12-14T05:50:37+00:00",
+      "summary": "Rawatan kanser ketika hamil perlu utamakan ibu dan bayi&nbsp;&nbsp;Berita Harian",
       "sources": [
         {
           "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZHlwcUFpMHVmeXB0VnVONmpCWlNpR0xNczFqSkxjT1hTLVVaaVhlQmVaT3F5NXhhQklBdWRNRDAyU1hqV3dOc29mOU95VU1FMmFRcDBtX3BsYU1PbjlKODU3cVBTczJUdjZBUEZyZkxHSmVxUkw5ZWo1NXVFSktQdFFOVkZVZEZrejFTa19tSElGN3RsNE9lTmd0SmdGb1hoVDVLRHN3bXBSSjJnSHFfOFNqTnXSAbQBQVVfeXFMTmR5cHFBaTB1ZnlwdFZ1TjZqQlpTaUdMTXMxakpMY09YUy1VWmlYZUJlWk9xeTV4YUJJQXVkTUQwMlNYald3TnNvZjlPeVVNRTJhUXAwbV9wbGFNT245Sjg1N3FQU3MyVHY2QVBGcmZMR0plcVJMOWVqNTV1RUpLUHRRTlZGVWRGa3oxU2tfbUhJRjd0bDRPZU5ndEpnRm9YaFQ1S0Rzd21wUkoyZ0hxXzhTak51?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkx2WVVLaFZSSUNvZlhyR0RaOXJTSDBqQVNqNXkzb3poTWZ2ZmZsVTRCVkdIOVNxNGlLMEdldUhRZEt1bTJGYkoyNGRsMUJhbmdpd2I0ZGFWdDdLY0FVcHZqcG1MbU1aeTB4cnIzeFhLc2NpZ1l1TEV0X2dUaE5ESUpHem5PRk9SN0swd3BXTjJ1VnUyQ2tfcGUxRDFqd0NvRGxGcXFrY2ZfZkt60gGsAUFVX3lxTE5STHZZVUtoVlJJQ29mWHJHRFo5clNIMGpBU2o1eTNvemhNZnZmZmxVNEJWR0g5U3E0aUswR2V1SFFkS3VtMkZiSjI0ZGwxQmFuZ2l3YjRkYVZ0N0tjQVVwdmpwbUxtTVp5MHhycjN4WEtzY2lnWXVMRXRfZ1RoTkRJSkd6bk9GT1I3SzB3cFdOMnVWdTJDa19wZTFEMWp3Q29EbEZxcWtjZl9mS3o?oc=5"
         }
       ],
-      "query": "Kecederaan"
+      "query": "kanser ovari"
     },
     {
-      "id": "e98e7708c491",
-      "title": "AUG: Arif Afifudin buktikan sentuhan emas selepas kecederaan berulang - Stadium Astro",
-      "published": "2026-12-13T16:10:00+00:00",
-      "summary": "AUG: Arif Afifudin buktikan sentuhan emas selepas kecederaan berulang&nbsp;&nbsp;Stadium Astro",
-      "sources": [
-        {
-          "name": "Stadium Astro",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkVPMnptQ0VaYVdzYVZIalY1TTFXMzlTdWtOTEpUWlFSX1VvdnMzRGVxWjlEd2VBeTZwMlhiOHNNcWloZ2xCSWNTcDg5Tjl0aHppRXowTm1PYlUtWkVmaDhtNl9Cb1V3aVY3U1phMmNWaUdiMm40V1cwUGNCaVpBcHV5Uk5LT0w0NWJ5MWJUSGZsMWhvQjdOTGlLNzRZbkRz?oc=5"
-        }
-      ],
-      "query": "Kecederaan"
-    },
-    {
-      "id": "99a0a5c7d59a",
-      "title": "Apa kata pakar tentang kecederaan sukan baru-baru ini? - Vietnam.vn",
-      "published": "2026-12-13T15:04:01+00:00",
-      "summary": "Apa kata pakar tentang kecederaan sukan baru-baru ini?&nbsp;&nbsp;Vietnam.vn",
+      "id": "6d5c1ccfd6d8",
+      "title": "Hospital-hospital berada di bawah tekanan yang besar akibat influenza A dan demam denggi, dengan laluan pejalan kaki digunakan sebagai katil. - Vietnam.vn",
+      "published": "2026-12-11T12:39:52+00:00",
+      "summary": "Hospital-hospital berada di bawah tekanan yang besar akibat influenza A dan demam denggi, dengan laluan pejalan kaki digunakan sebagai katil.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU0xvbGNJeGdJWXlNVWNwc2RRQ080eHpQTHN2d2haRGp4clZpb3M5TTJ6YVh0WGRIaEhRLTRUUUNndlc2TjJLak9DcThYa0xGd2wxVVFGSlNDVWJUZGlid2NFcDFJbVMwa2tXNF9pcHd4d0xPNzBCNG8zQWdab0lhMmFTbmw3dGRTN2E4YTJkekxfdkVRMnNwNUdWMzJMSThsQ0Jn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNlhUQTJESHBLZThJTDR0M2wyTEh2aWM4ajlyVEd4S21XRVhhckFrNG02Z2MwaFNZV2dGM2xvODJkQjVYVnVyTl9NMUg1bG0zRmxjS2dOdUxpbXhIQXBBemlrRnFJanhra1ZncDBibGxDcnNiemxrR01iZ0dBdDJYVEJNNDQ3X1dCX21fMDc5S29scndPVjhUN1A0SmMwOUJIeUtHUm9n?oc=5"
         }
       ],
-      "query": "Kecederaan"
+      "query": "kekurangan adrenal"
     },
     {
-      "id": "3431bd6f2310",
-      "title": "Dua motosikal bergesel, remaja maut dirempuh kereta - MalaysiaGazette",
-      "published": "2026-12-13T13:59:36+00:00",
-      "summary": "Dua motosikal bergesel, remaja maut dirempuh kereta&nbsp;&nbsp;MalaysiaGazette",
-      "sources": [
-        {
-          "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdXgydEZqYUtXNFBlVE4ySjQyclRKRm0yWEtEaFpIQjZNZW9lNExYM3I3eW1uRDlJdnNjcDFtbjBPRjcyMnI1UGRtZHFVOUpZSFBFZ2h6em0yTlh3eDRFRm9ZYVhwNWY5S1JYdmlZZ0VUVUtQSTdiZVVWSUdjV3RNM1NIVEIxc2tGQjU3RzYxMktKLTdp?oc=5"
-        }
-      ],
-      "query": "Kecederaan"
-    },
-    {
-      "id": "12263f058f5e",
-      "title": "Kesebelasan Utama FC Chambly vs Epinal: Berita Pasukan & Kecederaan | Coupe de France - 懂球帝",
-      "published": "2026-12-13T12:34:59+00:00",
-      "summary": "Kesebelasan Utama FC Chambly vs Epinal: Berita Pasukan & Kecederaan | Coupe de France&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VaF9QRWJNUWFNQVZjQm5oVXRsVXhpQ1Vkb3lxTEZidk1xMG5OUElEVXMydjI5NlVDWWxDVFVGYVRKdDdIa1gyZWFiQm53UkNUdzBqMUlB?oc=5"
-        }
-      ],
-      "query": "Kecederaan"
-    },
-    {
-      "id": "097b121fd50b",
-      "title": "Arif Arifudin bangkit daripada kecederaan dengan tuai emas karate di temasya AUG 2026 - Stadium Astro",
-      "published": "2026-12-13T12:01:17+00:00",
-      "summary": "Arif Arifudin bangkit daripada kecederaan dengan tuai emas karate di temasya AUG 2026&nbsp;&nbsp;Stadium Astro",
-      "sources": [
-        {
-          "name": "Stadium Astro",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZUN0R0JNRDRfZnltbVBPbTFieTNPenlwWEJNU2JLVkxDT1dOa0hfSGppVDlsVV9rNUJ0VFI4T080Y0MxQXNwYmxEZTlVVHlnNml3ajZKRDN2SjdGWUhfRHUwbkNQOUNFcnJFNm9uaGVKNW5LOVZsMC1yUUgzM2tITk05WENNN3BOUnVnQ0N6a2taSnUzdjF2aW5kWVBDd1ZoYXdaNkd5MXRNTnh6elV4cUdueS16bnM?oc=5"
-        }
-      ],
-      "query": "Kecederaan"
-    },
-    {
-      "id": "94bbdc0015b5",
-      "title": "Bazli UNIC selesai jalani pembedahan kaki selepas kemalangan motosikal - Harian Metro",
-      "published": "2026-12-13T10:46:09+00:00",
-      "summary": "Bazli UNIC selesai jalani pembedahan kaki selepas kemalangan motosikal&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVBaZGlRWGQtdWhqQTdTQ2k5TktlT1VIV0lMcXJ3Vm1TMXY4YzlLTHlPWjNTZDN1MWpWNWZDT1NJTkJkcEhDZm13czFlREFhSWdVMUNrbDNFM2tLNk5Nd1lSQWRSU3hDNzY1bzhUVlBQdkhpOU5jbDJrU2JRRENVdjRSUVhycGdnVHN3ak5LWEtfNVRGZDBqLW5UNVdWM0FZNHRFd3pPVmdHV0tyMW5SakcwYTlxS2lrZ2ZLZkhXZndkMGvSAcgBQVVfeXFMUGozRHdVMjZROHdaSjFyeWlINkU5SUxLaXdPcEtPX25haWF4Z3ltQ0QxbWw1X2h1UURiRHA1TFFRYW5lNVNBRzBrdGRmczdleXdnT2RsNWIxaS11YnVLa2ZxemJQMmFhOGd0R3g2R0tiamxDbGFEV1RJMWhreXE0TG40WlhOZC1qSmxUXzB0RzI4ZExhX1Eya3RVaFJVc1pnV3pSRkNvTUNHQUhwWFZiLVFGZlg1ek94blJqN3B1OWVrSTk0Y1BYRTM?oc=5"
-        }
-      ],
-      "query": "Kecederaan"
-    },
-    {
-      "id": "d71440bddc62",
-      "title": "Walaupun mengalami kecederaan otak traumatik, beliau gigih meneruskan pengajian di sekolah vokasional, kolej, dan kemudian tamat pengajian di universiti. - Vietnam.vn",
-      "published": "2026-12-13T10:30:53+00:00",
-      "summary": "Walaupun mengalami kecederaan otak traumatik, beliau gigih meneruskan pengajian di sekolah vokasional, kolej, dan kemudian tamat pengajian di universiti.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7af3a2c4852b",
+      "title": "Thói quen mang danh ‘lành’ khiến cơ thể nhiều người kêu cứu - Vietnam.vn",
+      "published": "2026-12-11T07:48:43+00:00",
+      "summary": "Thói quen mang danh ‘lành’ khiến cơ thể nhiều người kêu cứu&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQjEzX3NKWlJDR2diMWE5Q0h0bjZXdWpCTjhFSHJnd25meG1vVXo3elFBUjdIckxuYTFqczRPQndfR25meTFCZGNsYmdWLTVISDF2V0FIbk5qMk9SNWN1NExVQjNGUmM1VkdZbk9nN29tY0JJN2w3WVl2T2lidEdMdUpHZjdOa2NKMTZrdnVpRGk0X0ZMRXVpcEl5QlpNcE1GYlRN?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT1l3bWZldWlxTnJQZThMbEFOZVdGSE14Vzl6TVZqOWo2OGNkUlR5SndIYnZ4MFhuUVBfNENCX3U4d1JWSVY1bS1Hc3VfY2NxTTlKTVJyVUlDaVk4NTZHQ21kWUZ5TFlxT3ZoaElVM1Q3TjgyQlFDSTFsUkpDcHlZOFg0dDN2cWFSOVo4?oc=5"
         }
       ],
-      "query": "Kecederaan"
-    },
-    {
-      "id": "b932675534d6",
-      "title": "Kesebelasan Utama Esteghlal Khuzestan vs Foolad: Berita Pasukan & Kecederaan | Liga Pro Iran - 懂球帝",
-      "published": "2026-12-13T09:14:31+00:00",
-      "summary": "Kesebelasan Utama Esteghlal Khuzestan vs Foolad: Berita Pasukan & Kecederaan | Liga Pro Iran&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LZjY0bEtSbnhVX3I4b21CMy00Q3JMVDc5RDBnMVVyM3lfYUVNcGZfNFhkNG9aR0NFTUo5VnZjakZ6WERyZ2JVTC1KRTJnTi1yTjVtbTRB?oc=5"
-        }
-      ],
-      "query": "Kecederaan"
-    },
-    {
-      "id": "e4be26fd96a6",
-      "title": "UCAM Murcia vs Deportiva Minera: kesebelasan utama, formasi dan berita kecederaan - 懂球帝",
-      "published": "2026-12-13T09:10:32+00:00",
-      "summary": "UCAM Murcia vs Deportiva Minera: kesebelasan utama, formasi dan berita kecederaan&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ERVlyY2dCQjI3ZUQ3VWlnM1dlMURMSjUyRTZPcVBDcGFIM2lsSWgwbGNDOTM2c2VPdGNOdTRUSXBaamlVb3NrTDdBenhTLTJ6YWJ4ajNR?oc=5"
-        }
-      ],
-      "query": "Kecederaan"
-    },
-    {
-      "id": "912368464101",
-      "title": "Saya pergi ke doktor mata kerana kegatalan dan kerengsaan, dan terkejut apabila mendapati kutu mata. - Vietnam.vn",
-      "published": "2026-12-10T15:14:01+00:00",
-      "summary": "Saya pergi ke doktor mata kerana kegatalan dan kerengsaan, dan terkejut apabila mendapati kutu mata.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fcVp3N1Z3RDhacjlqQ1JyTHczeE8xR2NPZ3JjRTVfX3k2eW50Vy1QbnJrbEVwVlg4YnN4V3lsUFUwYzA1d1Q4R0Ywd1RFRkVQaHhHcWgydjJfX0NManFVU203ZlgtSkhuSVVMNmtDZl8yeVMwMUM4a0FjV1ZhY2M?oc=5"
-        }
-      ],
-      "query": "Konjunktivitis"
-    },
-    {
-      "id": "39bf13af8853",
-      "title": "Singapura aktifkan subsidi rawatan penyakit berkaitan jerebu - Portal Berita RTM",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "Singapura aktifkan subsidi rawatan penyakit berkaitan jerebu&nbsp;&nbsp;Portal Berita RTM",
-      "sources": [
-        {
-          "name": "Portal Berita RTM",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcGlKQ3RYSl8xOXIyQUxpUmdnRW5GcGhQS2FOaDZQWnpQNzc4QldWUkRNRm9qYjZja2ZVMUl0eC1kcGc2Vi0xTVV3WUF1NjR0TnR6VDZqVUdtT2dMOVREVmFmVmdMYnhFZTlRNUlKcjlDY0gwdWNOMzRSeTBscjg0TjFWbTNOc3FobGdGWlZ0Q1VrR2Rpb2h4dXAzYi1STVJ0N0lwM2RITG1UWWhnREZSWWVTTDBsdkhLUm1vS09GeEppSlhiVHVIcUV5REQ?oc=5"
-        }
-      ],
-      "query": "Konjunktivitis"
+      "query": "kekurangan adrenal"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T02:11:29.320811",
+  "fetched": "2026-12-14T17:58:58.796424",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,44 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 12,
+  "total_items": 10,
   "items": [
+    {
+      "title": "Protect Your Employees, Not Just Your Health Care Budget — Dr Steven Chow",
+      "url": "https://codeblue.galencentre.org/2026/12/protect-your-employees-not-just-your-health-care-budget-dr-steven-chow/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-14T08:00:00",
+      "summary": "We call upon the public, consumer organisations, employers, and employees to support stronger regulation of managed health care practices. The post Protect Your Employees, Not Just Your Health Care Budget — Dr Steven Chow appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health"
+      ]
+    },
+    {
+      "title": "Cyberjaya Hospital’s Doctors, Nurses Reaching Limits Of Endurance — Medical Officer",
+      "url": "https://codeblue.galencentre.org/2026/12/cyberjaya-hospitals-doctors-nurses-reaching-limits-of-endurance-medical-officer/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-14T06:00:00",
+      "summary": "Cyberjaya Hospital is severely understaffed with overworked doctors and nurses. Two medical officers handle 33 patients. MOs in the medical department are doing 8 on-calls this month. Nurses are pulling double shifts (7am-9pm) EOD without proper off-days. The post Cyberjaya Hospital’s Doctors, Nurses Reaching Limits Of Endurance — Medical Officer appeared first on CodeBlue .",
+      "keywords_matched": [
+        "medical",
+        "hospital",
+        "doctor",
+        "patient",
+        "hospital"
+      ]
+    },
+    {
+      "title": "SSH Sepang Offers Affordable Specialist Care In Southern Selangor, KLIA Corridor",
+      "url": "https://codeblue.galencentre.org/2026/12/ssh-sepang-offers-affordable-specialist-care-in-southern-selangor-klia-corridor/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-14T03:30:00",
+      "summary": "Selgate Specialist Hospital Sepang, which serves southern Selangor and surrounding areas, aims to bridge the gap between congested public hospitals and more expensive private hospitals by offering affordable prices. SSH Sepang targets medical tourism too. The post SSH Sepang Offers Affordable Specialist Care In Southern Selangor, KLIA Corridor appeared first on CodeBlue .",
+      "keywords_matched": [
+        "medical",
+        "hospital",
+        "hospital"
+      ]
+    },
     {
       "title": "Doctors Get Higher Allowances Than PTD Officers, Says MOH Official",
       "url": "https://codeblue.galencentre.org/2026/12/doctors-get-higher-allowances-than-ptd-officers-says-moh-official/",
@@ -86,50 +122,6 @@
         "medical",
         "hospital",
         "hospital"
-      ]
-    },
-    {
-      "title": "Too Old To Work, Too Poor To Retire",
-      "url": "https://codeblue.galencentre.org/2026/12/too-old-to-work-too-poor-to-retire/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-10T06:13:37",
-      "summary": "Without affordable community elder care and formal long-term care financing, Malaysia risks passing financial vulnerability onto the next generation of seniors. The post Too Old To Work, Too Poor To Retire appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "Malaysia’s Beef Self-Sufficiency Ratio Only 18%: Agriculture Ministry",
-      "url": "https://codeblue.galencentre.org/2026/12/malaysias-beef-self-sufficiency-ratio-only-18-agriculture-ministry/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-10T04:43:26",
-      "summary": "KPKM says Malaysia's self-sufficiency ratio (SSR) for beef or buffalo meat only stands at 18.4%, mutton or lamb at 9.3%, and fresh milk at 81.8%, adding that the setting of SSR targets under the 13MP must be \"realistic\" and supported by clear action plans. The post Malaysia’s Beef Self-Sufficiency Ratio Only 18%: Agriculture Ministry appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "Give Consumers A Choice: MediAsas Without Cost-Sharing — Dr Mohamed Rafick Khan",
-      "url": "https://codeblue.galencentre.org/2026/12/give-consumers-a-choice-mediasas-without-cost-sharing-dr-mohamed-rafick-khan/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-10T04:00:00",
-      "summary": "Regulation should safeguard consumer interests, promote competition, and enable informed decisions. The post Give Consumers A Choice: MediAsas Without Cost-Sharing — Dr Mohamed Rafick Khan appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "No travel ban, no extra screening: Health minister says low risk from new Covid-19 subvariant",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/13/no-travel-ban-no-extra-screening-health-minister-says-low-risk-from-new-covid-19-subvariant/247090",
-      "source": "Malay Mail",
-      "published": "2026-12-13T09:46:00",
-      "summary": "KUALA SELANGOR, Dec 13 — The Ministry of Health (MOH) has confirmed that only one case of the Covid-19 subvariant PJ.2.1...",
-      "keywords_matched": [
-        "health"
-      ]
-    },
-    {
-      "title": "Home minister explains why police invoked Sosma in RMAF-linked drug probe",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/13/home-minister-explains-why-police-invoked-sosma-in-rmaf-linked-drug-probe/247085",
-      "source": "Malay Mail",
-      "published": "2026-12-13T09:22:00",
-      "summary": "TAPAH, Dec 13 — The complexity of investigations involving cross-border drug distribution networks and the large number...",
-      "keywords_matched": [
-        "drug"
       ]
     }
   ]
