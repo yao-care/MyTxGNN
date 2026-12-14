@@ -5,7 +5,7 @@ parent: Medium Evidence (L3)
 nav_order: 310
 evidence_level: L3
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "DUPILUMAB"
 predicted_indications: ["bronchitis", "acne keloid", "exanthem (disease)", "neonatal dermatomyositis", "acrodermatitis chronica atrophicans", "amyopathic dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy"]
 description: "Dupilumab: indikasi baharu diramal Bronkitis (bronchitis) (tahap bukti L3). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)"
@@ -95,8 +95,8 @@ Bukti untuk bronkitis umum masih tidak langsung dan diekstrapolasi daripada peny
 
 | No. Pendaftaran | Nama Produk (NPRA, bahasa asal) | Jenis | Pemegang Pendaftaran | Status |
 |------|------|------|------|------|
-| MAL19056001AZ | Dupixent 300 mg Solution for Injection in Pre-filled Syringe | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah |
-| MAL20116006AZ | Dupixent 200mg Solution for Injection in Pre-Filled Syringe | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah |
+| MAL19056001AZ | Dupixent 300 mg Solution for Injection in Pre-filled Syringe | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah (kini disenaraikan sebagai MAL19056001ARZ) |
+| MAL20116006AZ | Dupixent 200mg Solution for Injection in Pre-Filled Syringe | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah (kini disenaraikan sebagai MAL20116006ARZ) |
 
 <!-- licenses:end -->
 

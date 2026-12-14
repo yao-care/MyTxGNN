@@ -1088,7 +1088,7 @@
     "l": "L5",
     "i": "inborn disorder of bilirubin metabolism",
     "lt": 251,
-    "lv": 229,
+    "lv": 228,
     "r": 2,
     "rs": "Bilangan pendaftaran: “Vitamin E didaftarkan dalam 245 produk (semuanya sah).” → “Vitamin E didaftarkan dalam…",
     "x": 0
@@ -2227,6 +2227,17 @@
     "x": 0
    },
    {
+    "t": "Levofloxacin",
+    "u": "/drugs/levofloxacin/",
+    "l": "L5",
+    "i": "Keratokonjunktivitis epitelium punktat",
+    "lt": 20,
+    "lv": 18,
+    "r": 1,
+    "rs": "Dipadam: \"Levofloxacin berstatus dipasarkan di Malaysia, dengan 19 lesen sah dan tiada lesen yang dibatalkan.…",
+    "x": 0
+   },
+   {
     "t": "Salmeterol",
     "u": "/drugs/salmeterol/",
     "l": "L5",
@@ -2257,17 +2268,6 @@
     "lv": 17,
     "r": 3,
     "rs": "Dipadam: \"kerana tiada lesen aktif\"",
-    "x": 0
-   },
-   {
-    "t": "Levofloxacin",
-    "u": "/drugs/levofloxacin/",
-    "l": "L5",
-    "i": "Keratokonjunktivitis epitelium punktat",
-    "lt": 20,
-    "lv": 17,
-    "r": 1,
-    "rs": "Dipadam: \"Levofloxacin berstatus dipasarkan di Malaysia, dengan 19 lesen sah dan tiada lesen yang dibatalkan.…",
     "x": 0
    },
    {
@@ -4449,6 +4449,17 @@
     "x": 0
    },
    {
+    "t": "Fluorouracil",
+    "u": "/drugs/fluorouracil/",
+    "l": "L5",
+    "i": "botryoid-type embryonal rhabdomyosarcoma of the vagina",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "x": 0
+   },
+   {
     "t": "Haloperidol",
     "u": "/drugs/haloperidol/",
     "l": "L5",
@@ -5128,17 +5139,6 @@
     "lv": 2,
     "r": 0,
     "rs": "",
-    "x": 0
-   },
-   {
-    "t": "Fluorouracil",
-    "u": "/drugs/fluorouracil/",
-    "l": "L5",
-    "i": "botryoid-type embryonal rhabdomyosarcoma of the vagina",
-    "lt": 3,
-    "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
    },
    {

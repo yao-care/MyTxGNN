@@ -7,7 +7,7 @@ parent: Low Evidence (L4-L5)
 nav_order: 470
 evidence_level: L5
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 predicted_indications: []
 ---
 
@@ -98,8 +98,8 @@ Dua lesen produk didaftarkan di bawah NPRA Malaysia untuk lixisenatide.
 
 | No. Pendaftaran | Nama Produk (NPRA, bahasa asal) | Jenis | Pemegang Pendaftaran | Status |
 |------|------|------|------|------|
-| MAL19056043AZ | Soliqua SoloStar 100units/mL+33mcg/mL solution for injection in a pre-filled pen | Kombinasi | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah |
-| MAL19056044AZ | Soliqua SoloStar 100units/mL+50mcg/mL solution for injection in a pre-filled pen | Kombinasi | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah |
+| MAL19056043AZ | Soliqua SoloStar 100units/mL+33mcg/mL solution for injection in a pre-filled pen | Kombinasi | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah (kini disenaraikan sebagai MAL19056043ARZ) |
+| MAL19056044AZ | Soliqua SoloStar 100units/mL+50mcg/mL solution for injection in a pre-filled pen | Kombinasi | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah (kini disenaraikan sebagai MAL19056044ARZ) |
 
 <!-- licenses:end -->
 
