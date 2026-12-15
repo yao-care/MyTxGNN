@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Valsartan. 6 indikasi diramal."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Berita berkaitan Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Valsartan?">
-<strong>Valsartan</strong> kini mempunyai <strong>3 berita</strong> dan 6 indikasi diramal.
+<strong>Valsartan</strong> kini mempunyai <strong>4 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Valsartan dengan berita kesih
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (4)
+
+### [‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem](https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">disease</span>
+
+<span class="news-basis">Kaitan: “high blood pressure” → indikasi asal</span>
+
+Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/)
+
+---
 
 ### [Kemas kini berita kesihatan 11 Disember: Berhati-hati dengan risiko strok akibat tekanan darah tinggi semasa musim sejuk.](https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3EtSHNHZ3pGWHNVcFkzdVN3dkFXbGxJb2Jkb1FMRVJ3b0hkZHlHRHQ3NGhudXJHaGpsdkQyeWJUQ2huNnFONkpVbGQteXktLVV1NGdFVzRKbVhVR2ZyOWxzZG9GSjRudEkzUGt6MUtKYkZKLXhJenhqVERpNl9VOElaZFczQ3diVXFaelBzbXFnVnJXa0x3cmNmOHUwYU1VYmRNa1hlbk9uamRUMDlacQ?oc=5)
 

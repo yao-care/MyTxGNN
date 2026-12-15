@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-15T02:43:58.923547",
+  "fetched": "2026-12-15T14:26:08.390770",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -9,6 +9,83 @@
   ],
   "total_items": 11,
   "items": [
+    {
+      "title": "Dewan Negara Approves Controversial Food Amendment Bill",
+      "url": "https://codeblue.galencentre.org/2026/12/dewan-negara-approves-controversial-food-amendment-bill/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-15T10:50:36",
+      "summary": "Despite senators disputing overlapping roles between food technologists and environmental health officers under proposed amendments to the Food Act, Dewan Negara proceeded to pass the bill that introduces tougher penalties and stronger enforcement powers. The post Dewan Negara Approves Controversial Food Amendment Bill appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health"
+      ]
+    },
+    {
+      "title": "Don’t Compare Doctors With Other Civil Servants: MMA",
+      "url": "https://codeblue.galencentre.org/2026/12/dont-compare-doctors-with-other-civil-servants-mma/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-15T09:13:23",
+      "summary": "MMA says doctors shouldn't be compared with other civil servants, after an MOH official angered doctors by comparing medical officers' allowances with other schemes like PTDs. Doctors work up to 36 hours on-call and hold responsibility for someone's life. The post Don’t Compare Doctors With Other Civil Servants: MMA appeared first on CodeBlue .",
+      "keywords_matched": [
+        "medical",
+        "doctor"
+      ]
+    },
+    {
+      "title": "Ignoring Retirement: The Malaysian Experiment — Dr Vekneswaraj Arumugam",
+      "url": "https://codeblue.galencentre.org/2026/12/ignoring-retirement-the-malaysian-experiment-dr-vekneswaraj-arumugam/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-15T07:50:00",
+      "summary": "The purpose of economic progress should not merely be to make institutions more sustainable. It should be to make the lives of the people sustaining those institutions more secure. The post Ignoring Retirement: The Malaysian Experiment — Dr Vekneswaraj Arumugam appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
+    {
+      "title": "Kulim Hospital Launches Internal Probe Into Teen’s Death",
+      "url": "https://codeblue.galencentre.org/2026/12/kulim-hospital-launches-internal-probe-into-teens-death/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-15T07:47:31",
+      "summary": "Kulim Hospital has launched an internal probe into the death of a 17-year-old patient, allegedly caused by a medication administration error. The Kedah state health department urged the public not to speculate, but provided scant details in a statement. The post Kulim Hospital Launches Internal Probe Into Teen’s Death appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "hospital",
+        "patient",
+        "hospital"
+      ]
+    },
+    {
+      "title": "Here’s How To Find Extra RM20b For Public Health Care: Bukit Gasing Rep",
+      "url": "https://codeblue.galencentre.org/2026/12/heres-how-to-find-extra-rm20b-for-public-health-care-bukit-gasing-rep/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-15T06:00:00",
+      "summary": "Bukit Gasing rep Rajiv lists 7 measures on how to find an extra RM20b for public health care: abolish sugar subsidy, increase fees at public clinics/hospitals for those who can afford it, extend sugary drinks tax to food, tax UPF, raise tobacco/vape taxes. The post Here’s How To Find Extra RM20b For Public Health Care: Bukit Gasing Rep appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "hospital",
+        "hospital"
+      ]
+    },
+    {
+      "title": "Teen Dies After Alleged Wrong Administration Of Medication At Kulim Hospital",
+      "url": "https://codeblue.galencentre.org/2026/12/teen-dies-after-alleged-wrong-administration-of-medication-at-kulim-hospital/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-15T03:58:00",
+      "summary": "A 17-year-old teenager died yesterday after a house officer allegedly administered an oral gastric medication through IV for the male patient at Kulim Hospital's emergency department. Police are probing the case for causing death by negligence. The post Teen Dies After Alleged Wrong Administration Of Medication At Kulim Hospital appeared first on CodeBlue .",
+      "keywords_matched": [
+        "hospital",
+        "patient",
+        "hospital"
+      ]
+    },
+    {
+      "title": "‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem",
+      "url": "https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-15T03:30:00",
+      "summary": "Specialists say heart failure isn't just a mere heart problem as it can be caused by a cascade of conditions under CRM syndrome like diabetes, high blood pressure, obesity, or kidney disease, where each factor is worsened by the other in a vicious cycle. The post ‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem appeared first on CodeBlue .",
+      "keywords_matched": [
+        "disease",
+        "diabetes"
+      ]
+    },
     {
       "title": "Annus Horribilis For MOH: Recapping Malaysian Health Care In 2026",
       "url": "https://codeblue.galencentre.org/2026/12/annus-horribilis-for-moh-recapping-malaysian-health-care-in-2026/",
@@ -46,92 +123,13 @@
       ]
     },
     {
-      "title": "SSH Sepang Offers Affordable Specialist Care In Southern Selangor, KLIA Corridor",
-      "url": "https://codeblue.galencentre.org/2026/12/ssh-sepang-offers-affordable-specialist-care-in-southern-selangor-klia-corridor/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-14T03:30:00",
-      "summary": "Selgate Specialist Hospital Sepang, which serves southern Selangor and surrounding areas, aims to bridge the gap between congested public hospitals and more expensive private hospitals by offering affordable prices. SSH Sepang targets medical tourism too. The post SSH Sepang Offers Affordable Specialist Care In Southern Selangor, KLIA Corridor appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medical",
-        "hospital",
-        "hospital"
-      ]
-    },
-    {
-      "title": "Doctors Get Higher Allowances Than PTD Officers, Says MOH Official",
-      "url": "https://codeblue.galencentre.org/2026/12/doctors-get-higher-allowances-than-ptd-officers-says-moh-official/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-14T02:00:00",
-      "summary": "MOH deputy sec-gen Afifah says doctors earn among the highest allowances, compared to dental, pharmacy, legal, education service, and PTD officers. A medical officer receives RM2,250 in fixed monthly allowances, more than double the RM900 for PTD officers. The post Doctors Get Higher Allowances Than PTD Officers, Says MOH Official appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medical",
-        "doctor"
-      ]
-    },
-    {
-      "title": "TPA’s New Medication Refill Arrangement Risks Patient Safety — MMA, MPCAM & Perdim",
-      "url": "https://codeblue.galencentre.org/2026/12/tpas-new-medication-refill-arrangement-risks-patient-safety-mma-mpcam-perdim/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-11T08:41:05",
-      "summary": "Three doctors' groups demand that a TPA suspend a new long-term medication refill arrangement, where medicines will be supplied through an appointed telemedicine partner. Panel GPs retain clinical/medico-legal responsibilities for RM20 per consultation. The post TPA’s New Medication Refill Arrangement Risks Patient Safety — MMA, MPCAM & Perdim appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medicine",
-        "doctor",
-        "patient",
-        "clinical"
-      ]
-    },
-    {
-      "title": "Beyond Rehabilitation: Empowering Recovery Through Community Health Promotion — Dr Noor Hasliza Che Seman, Dr Jufri Hidayat, Vijaya Babu Appalasamy & Mayzuraliza Ahmad Basah",
-      "url": "https://codeblue.galencentre.org/2026/12/beyond-rehabilitation-empowering-recovery-through-community-health-promotion-dr-noor-hasliza-che-seman-dr-jufri-hidayat-vijaya-babu-appalasamy-mayzuraliza-ahmad-basah/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-11T07:30:00",
-      "summary": "Recovery is a journey that requires an environment that provides knowledge, opportunities, acceptance, and continuous support. The post Beyond Rehabilitation: Empowering Recovery Through Community Health Promotion — Dr Noor Hasliza Che Seman, Dr Jufri Hidayat, Vijaya Babu Appalasamy & Mayzuraliza Ahmad Basah appeared first on CodeBlue .",
-      "keywords_matched": [
-        "health"
-      ]
-    },
-    {
-      "title": "While Asia Prepares, Malaysia Waits: The Cost Of Aged Care Inaction",
-      "url": "https://codeblue.galencentre.org/2026/12/while-asia-prepares-malaysia-waits-the-cost-of-aged-care-inaction/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-11T05:30:00",
-      "summary": "Malaysia still lacks a concrete long-term care financing mechanism to support an ageing population living longer with more complex health needs. The post While Asia Prepares, Malaysia Waits: The Cost Of Aged Care Inaction appeared first on CodeBlue .",
-      "keywords_matched": [
-        "health"
-      ]
-    },
-    {
-      "title": "Rethink Proposed Medical Insurance Requirements Affecting Consumers: MCA",
-      "url": "https://codeblue.galencentre.org/2026/12/rethink-proposed-medical-insurance-requirements-affecting-consumers-mca/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-11T04:41:25",
-      "summary": "MCA tells Bank Negara to defer or reconsider some proposed requirements for existing medical insurance products that affect consumers, namely 7-year claims contestability, minimum RM500,000 death benefit for ILPs with medical riders and minimum copayments. The post Rethink Proposed Medical Insurance Requirements Affecting Consumers: MCA appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medical"
-      ]
-    },
-    {
-      "title": "Private Hospital Pricing: Anwar’s Warning And The Government’s Conflict Of Interest — Dr Mohamed Rafick Khan",
-      "url": "https://codeblue.galencentre.org/2026/12/private-hospital-pricing-anwars-warning-and-the-governments-conflict-of-interest/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-11T03:55:00",
-      "summary": "KPJ Healthcare is ultimately linked to JCorp, whereas Khazanah (owned by MOF Inc.) holds a substantial interest in IHH Healthcare. These investments demonstrate that government-linked interests participate directly in the commercial health care market. The post Private Hospital Pricing: Anwar’s Warning And The Government’s Conflict Of Interest — Dr Mohamed Rafick Khan appeared first on CodeBlue .",
-      "keywords_matched": [
-        "health",
-        "hospital",
-        "hospital"
-      ]
-    },
-    {
-      "title": "Police probe death of 17-year-old at Kedah hospital after mother alleges medication error",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/15/police-probe-death-of-17-year-old-at-kedah-hospital-after-mother-alleges-medication-error/247215",
+      "title": "Devid Udin had been on police radar long before arrest, says Saifuddin",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/15/devid-udin-had-been-on-police-radar-long-before-arrest-says-saifuddin/247290",
       "source": "Malay Mail",
-      "published": "2026-12-15T01:37:00",
-      "summary": "KULIM, Dec 15 — Police are investigating the death of a 17-year-old boy at Kulim Hospital in Kedah after his mother alle...",
+      "published": "2026-12-15T08:56:00",
+      "summary": "KUALA LUMPUR, Dec 15 — Devid Udin, the main suspect in a drug smuggling case involving the alleged use of Royal Malaysia...",
       "keywords_matched": [
-        "hospital",
-        "hospital"
+        "drug"
       ]
     }
   ]

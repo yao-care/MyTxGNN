@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clofarabine. 8 indikasi diramal."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Berita berkaitan Clofarabine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clofarabine?">
-<strong>Clofarabine</strong> kini mempunyai <strong>48 berita</strong> dan 8 indikasi diramal.
+<strong>Clofarabine</strong> kini mempunyai <strong>50 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clofarabine dengan berita kes
 <p><a href="{{ '/drugs/clofarabine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (48)
+## Berita berkaitan (50)
+
+### [Kumpulan darah dengan risiko tertinggi menghidap kanser](https://news.google.com/rss/articles/CBMidEFVX3lxTFByX0ZZb0Vud21ER2QwTmUtd3Q1M3VGLXJnVGJwYXFtNHVHTDFuNGh3VFJCbG5ST2V6SFFtellpb1dyVTJWUFNIdS04MzVnT1ZwQVEzX29QTHR2cFVjVXBtVlJZY1pBUno3cVhaVkF4THBzSWRH?oc=5)
+
+2026-12-15 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFByX0ZZb0Vud21ER2QwTmUtd3Q1M3VGLXJnVGJwYXFtNHVHTDFuNGh3VFJCbG5ST2V6SFFtellpb1dyVTJWUFNIdS04MzVnT1ZwQVEzX29QTHR2cFVjVXBtVlJZY1pBUno3cVhaVkF4THBzSWRH?oc=5)
+
+---
+
+### [Pembedahan kanser payudara digabungkan dengan pembinaan semula payudara segera untuk pesakit berusia 60 tahun.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUF9EX3hwWFBwTUxrY3Vfb1hoeFhqb2w3OXRXdEJvd0ZtbVhJRktvc3BnVWQwS1E3dXpKRlBzUXotY29yNWp5WHRqdnFXMkI2RE5ma1NycFI2SEtZelF0aDBhd24zbUJ6TmpPLU9KQnRGM1IxX2pTVllHS0t3anFTTGhSeGt5UmNHalIwb1hzMjhteFVxX0l1NXhSRmVOMW5Z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUF9EX3hwWFBwTUxrY3Vfb1hoeFhqb2w3OXRXdEJvd0ZtbVhJRktvc3BnVWQwS1E3dXpKRlBzUXotY29yNWp5WHRqdnFXMkI2RE5ma1NycFI2SEtZelF0aDBhd24zbUJ6TmpPLU9KQnRGM1IxX2pTVllHS0t3anFTTGhSeGt5UmNHalIwb1hzMjhteFVxX0l1NXhSRmVOMW5Z?oc=5)
+
+---
+
+### [Long Chau, dengan kerjasama wilayah Lam Dong, sedang memperluaskan peluang saringan kanser untuk wanita di kawasan pergunungan.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQy1sS3pPM0dVQnBqbzlJbDF3cUZpOXZyd09tSWFfck9uWlNjb3dRN0tVX0NmdGpJWmFkbGdFU0Fsa3pqR01BeGd4Zmw2N05lMzlGNXI1V3ZhbW0xbjFmZ2Z0dmpidHh6Ukd5YXlIUmc1Q2VMdkl1SS01c1Zrc3hEVHkzODhFZUxoX2daOG5ieml6QVJLeHF3cUpxTTROT01IV3FaXzZ3ZTdfcjRLWGZ3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQy1sS3pPM0dVQnBqbzlJbDF3cUZpOXZyd09tSWFfck9uWlNjb3dRN0tVX0NmdGpJWmFkbGdFU0Fsa3pqR01BeGd4Zmw2N05lMzlGNXI1V3ZhbW0xbjFmZ2Z0dmpidHh6Ukd5YXlIUmc1Q2VMdkl1SS01c1Zrc3hEVHkzODhFZUxoX2daOG5ieml6QVJLeHF3cUpxTTROT01IV3FaXzZ3ZTdfcjRLWGZ3?oc=5)
+
+---
+
+### [VNVC dan Moderna bekerjasama dalam penyelidikan vaksin dan pembangunan ubat kanser.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0ZBNVdRZFFRUF9BNVF0YnBEdDNQa0ZOcHlPZ0gzRm1WeklrMTdOV1VxLWNyX2hpNFRsQ0FNSW8wekpKWGExaHVsbVBFakNiekROSVQta3dxUXhqTzhCamd3eFNrMlpjanV5dE16YkJ3bVhmZDlLczlDM0I4YzZ5QXhYY1BsRzlWZ08yalU3UV9DVlZpTVQ3VDRIdVgzd1VxVTBvRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0ZBNVdRZFFRUF9BNVF0YnBEdDNQa0ZOcHlPZ0gzRm1WeklrMTdOV1VxLWNyX2hpNFRsQ0FNSW8wekpKWGExaHVsbVBFakNiekROSVQta3dxUXhqTzhCamd3eFNrMlpjanV5dE16YkJ3bVhmZDlLczlDM0I4YzZ5QXhYY1BsRzlWZ08yalU3UV9DVlZpTVQ3VDRIdVgzd1VxVTBvRQ?oc=5)
+
+---
+
+### [Raoni Metuktire meninggal dunia selepas bertarung dengan kanser - Utusan Malaysia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVBrS21TU2dSWHRJcmwwc19UeWhMbXJqX25KSnB1S2duN3RqOWxoX05ZTnBJZUltQmJhX1ExaDlQUHdsdm1xN1BQQnNRb2gtOWFKc0pVRk9ZbUVPTTN1c2VmY0owLVJtdFdoYVY3cjJmSFFJVEVQXzIxYXZ0NjRSdV9XM09OYUplUEJFbk5SaTFwMmFsVFpPZDhBeGQ4LU5DQVJuQ2NZWngwVFo4RS1v?oc=5)
+
+2026-12-15 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
+
+Sumber: [Utusan Malaysia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVBrS21TU2dSWHRJcmwwc19UeWhMbXJqX25KSnB1S2duN3RqOWxoX05ZTnBJZUltQmJhX1ExaDlQUHdsdm1xN1BQQnNRb2gtOWFKc0pVRk9ZbUVPTTN1c2VmY0owLVJtdFdoYVY3cjJmSFFJVEVQXzIxYXZ0NjRSdV9XM09OYUplUEJFbk5SaTFwMmFsVFpPZDhBeGQ4LU5DQVJuQ2NZWngwVFo4RS1v?oc=5)
+
+---
+
+### [Dua kali lawan kanser, Acerbi gantung but pada usia 38 tahun - Harian Metro](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWW5vc3VhMWZNWGFZcV93WnBtT2pfWUJaNXNydzZBQ1liTXdGblVaWTZEeC1weDhJTFdONG9YSnBabDd0RzJrZURpcGY4SHZPSVUzTmhwV2hjQUxIekdONV9TME5tR3cxUlBWdGd3RFhLTDhkSnVxV0Jlc19kaWFxWGF1VkpyWjF6V051N212RlZJSnZDaGRzQ2owTDZTMGYxNW4tZTl6Q3lmcEVjTklXaW1RRWzSAboBQVVfeXFMTm5FRW1TUTJfTGZnazNhRC1kTEhKZnZtdzllLVVKMC0wV0ZCQUtndGlLVlN0dVRZQWpBSGFxY2xOdG5ob2RURUYxZTM4ZExWXzl4dnBjeVpEcnRjZXNyQnphcGVIOF9DNDhjR0FRbXg1Q0hhT0tCU2VMdERReWNfcHBWQ2NFVFRGRVJ6RzBTeXZQSjRpa2dlZEJqd2R2MFFkcHpKaXVxWjhXTTRvQUFMUl9TR3MyRmFhMGdB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWW5vc3VhMWZNWGFZcV93WnBtT2pfWUJaNXNydzZBQ1liTXdGblVaWTZEeC1weDhJTFdONG9YSnBabDd0RzJrZURpcGY4SHZPSVUzTmhwV2hjQUxIekdONV9TME5tR3cxUlBWdGd3RFhLTDhkSnVxV0Jlc19kaWFxWGF1VkpyWjF6V051N212RlZJSnZDaGRzQ2owTDZTMGYxNW4tZTl6Q3lmcEVjTklXaW1RRWzSAboBQVVfeXFMTm5FRW1TUTJfTGZnazNhRC1kTEhKZnZtdzllLVVKMC0wV0ZCQUtndGlLVlN0dVRZQWpBSGFxY2xOdG5ob2RURUYxZTM4ZExWXzl4dnBjeVpEcnRjZXNyQnphcGVIOF9DNDhjR0FRbXg1Q0hhT0tCU2VMdERReWNfcHBWQ2NFVFRGRVJ6RzBTeXZQSjRpa2dlZEJqd2R2MFFkcHpKaXVxWjhXTTRvQUFMUl9TR3MyRmFhMGdB?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XVmlaZjB2YmVfOEpSc1p1eFFZZTJuS2s3RXVKLUFuUktSRzUxamJIMElTZmhaWDFsWHdYUGF0TnhSSm9ibjA2WmxFdWlsZnJtQUZka3kycGxKSzlFRVE?oc=5)
+
+---
 
 ### [Rayan Cherki bawa kanak-kanak pesakit kanser tonton Man City 3-3 Chelsea](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xYk5uVTJ3UzRJSzd6VlZfSjFhQkJNZk5aS2ptVGxROWNOSDNjejJYZ0FOS3ZwNkNod1RFZjR6OWY2SzhXdm92cThqVDgtSjg?oc=5)
 
@@ -479,46 +539,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UF
 <span class="news-basis">Kaitan: “cancer” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
 
 Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/)
-
----
-
-### [Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services](https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/)
-
-2026-12-02 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Kaitan: “cancer” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
-
-Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/)
-
----
-
-### [AI berpotensi ramal keberkesanan rawatan kanser ovari - Kajian - Astro Awani](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMmg0RzVQVXA2VGlyX2xDZ3dXanJ2aV80VWp2U2JGUGFmY01FRUcyaERCaklKNVhCS2VhWlJQMllDdDYyb2YtNTFYWlJIYUZFN1pQSlUzTnlTMkk3NnJiQktsYmpHVVdVaHZaaC1qRGN5bnBhd1ZWVFNPczJfSVFRSDJQZ09mRWJRampvbDZEejVPQmxXV3Nid3JsbjFJVVhERXloaXJTSDNsQmlGWEM4UUN3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">kanser</span> <span class="news-indication-tag">kanser ovari</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
-
-Sumber: [Astro Awani](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMmg0RzVQVXA2VGlyX2xDZ3dXanJ2aV80VWp2U2JGUGFmY01FRUcyaERCaklKNVhCS2VhWlJQMllDdDYyb2YtNTFYWlJIYUZFN1pQSlUzTnlTMkk3NnJiQktsYmpHVVdVaHZaaC1qRGN5bnBhd1ZWVFNPczJfSVFRSDJQZ09mRWJRampvbDZEejVPQmxXV3Nid3JsbjFJVVhERXloaXJTSDNsQmlGWEM4UUN3?oc=5)
-
----
-
-### [Doktor, saya ingin tahu bagaimana ICG boleh meningkatkan keselamatan dalam pembedahan kanser kolon.](https://news.google.com/rss/articles/CBMioAFBVV95cUxORFJURnpxOWRsdldVU1FWX2Y2ZVI3S0xtTXh5c3Fma3gxV1BXT2dtWFVjSFBkTmtaeHRDRS1DMWFYdlY1VVFtcHZLQlkzRmJDMGpGaGFURXEwcy1TOXUyb2JxbzdWeC1WX281X1RBRGhrSlhzSDZTTV9YUlJPUFpLQUNsSnIxOHpFZllwU2RLa1VEZ3Z6aHFrUWlGeF9RWTlW?oc=5)
-
-2026-12-01 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxORFJURnpxOWRsdldVU1FWX2Y2ZVI3S0xtTXh5c3Fma3gxV1BXT2dtWFVjSFBkTmtaeHRDRS1DMWFYdlY1VVFtcHZLQlkzRmJDMGpGaGFURXEwcy1TOXUyb2JxbzdWeC1WX281X1RBRGhrSlhzSDZTTV9YUlJPUFpLQUNsSnIxOHpFZllwU2RLa1VEZ3Z6aHFrUWlGeF9RWTlW?oc=5)
-
----
-
-### [Mengabaikan hepatitis B boleh menyebabkan perkembangan kanser hati secara senyap.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5)
-
-2026-12-01 <span class="news-indication-tag">kanser</span> <span class="news-indication-tag">hepatitis B</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5)
 
 ---
 

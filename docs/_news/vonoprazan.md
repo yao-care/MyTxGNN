@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Vonoprazan. 8 indikasi diramal."
 permalink: /news/vonoprazan/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-15
 ---
 
 # Berita berkaitan Vonoprazan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Vonoprazan?">
-<strong>Vonoprazan</strong> kini mempunyai <strong>1 berita</strong> dan 8 indikasi diramal.
+<strong>Vonoprazan</strong> kini mempunyai <strong>2 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Vonoprazan dengan berita kesi
 <p><a href="{{ '/drugs/vonoprazan/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem](https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/)
+
+2026-12-15 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span> <span class="news-indication-tag">disease</span>
+
+<span class="news-basis">Kaitan: “disease” → indikasi ramalan “hiatus hernia (disease)” (L3)</span>
+
+Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/)
+
+---
 
 ### [Why The Prime Minister Is Wrong About Sugar](https://codeblue.galencentre.org/2026/12/why-the-prime-minister-is-wrong-about-sugar/)
 
