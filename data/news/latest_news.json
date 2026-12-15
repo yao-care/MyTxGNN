@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T17:58:58.796424",
+  "fetched": "2026-12-15T02:43:58.923547",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,20 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 10,
+  "total_items": 11,
   "items": [
+    {
+      "title": "Annus Horribilis For MOH: Recapping Malaysian Health Care In 2026",
+      "url": "https://codeblue.galencentre.org/2026/12/annus-horribilis-for-moh-recapping-malaysian-health-care-in-2026/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-15T02:00:00",
+      "summary": "MOH suffered a horrible year in 2026 with service disruptions, doctor no-shows for permanent posts and an FDS chopper crash. MOH lost a nicotine case to anti-tobacco groups. Amid the health service's existential crisis, MOH touts private medical insurance. The post Annus Horribilis For MOH: Recapping Malaysian Health Care In 2026 appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "medical",
+        "doctor"
+      ]
+    },
     {
       "title": "Protect Your Employees, Not Just Your Health Care Budget — Dr Steven Chow",
       "url": "https://codeblue.galencentre.org/2026/12/protect-your-employees-not-just-your-health-care-budget-dr-steven-chow/",
@@ -112,14 +124,12 @@
       ]
     },
     {
-      "title": "Over 4,100 Medical Officers Quit From 2023 To 2026: Dzulkefly",
-      "url": "https://codeblue.galencentre.org/2026/12/over-4100-medical-officers-quit-from-2023-to-2026-dzulkefly/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-11T02:00:00",
-      "summary": "In a Nov 25 parliament reply, Health Minister Dzulkefly Ahmad says 4,126 medical officers (permanent and contract) quit the Health Ministry from 2023 to 2026. Currently, MOH hospitals have a 22% vacancy rate for medical officer positions (4,396 vacancies). The post Over 4,100 Medical Officers Quit From 2023 To 2026: Dzulkefly appeared first on CodeBlue .",
+      "title": "Police probe death of 17-year-old at Kedah hospital after mother alleges medication error",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/15/police-probe-death-of-17-year-old-at-kedah-hospital-after-mother-alleges-medication-error/247215",
+      "source": "Malay Mail",
+      "published": "2026-12-15T01:37:00",
+      "summary": "KULIM, Dec 15 — Police are investigating the death of a 17-year-old boy at Kulim Hospital in Kedah after his mother alle...",
       "keywords_matched": [
-        "health",
-        "medical",
         "hospital",
         "hospital"
       ]
