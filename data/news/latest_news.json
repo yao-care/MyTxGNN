@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T00:45:45.134403",
+  "fetched": "2026-12-16T07:10:04.325782",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,56 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 13,
   "items": [
+    {
+      "title": "A Strong Economy Needs Malaysians To Age Well — Muhammad Hafeez Basri",
+      "url": "https://codeblue.galencentre.org/2026/12/a-strong-economy-needs-malaysians-to-age-well-muhammad-hafeez-basri/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-16T06:00:00",
+      "summary": "If you’re 45 today, you’ll be about 64 in 2045. Looking after your health and fitness now can give you more choices about how you live then. The post A Strong Economy Needs Malaysians To Age Well — Muhammad Hafeez Basri appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health"
+      ]
+    },
+    {
+      "title": "Kulim Rep Demands Transparent Probe Into Teen’s Death After Alleged Medication Error",
+      "url": "https://codeblue.galencentre.org/2026/12/kulim-rep-demands-transparent-probe-into-teens-death-after-alleged-medication-error/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-16T04:02:46",
+      "summary": "Kulim assemblyman Wong Chia Zhen wants a probe into the death of Putera Adam, whose mother alleges oral gastric medication was administered through an IV line at Kulim Hospital. She says a medical officer appeared shocked at the houseman's actions. The post Kulim Rep Demands Transparent Probe Into Teen’s Death After Alleged Medication Error appeared first on CodeBlue .",
+      "keywords_matched": [
+        "medical",
+        "hospital",
+        "hospital"
+      ]
+    },
+    {
+      "title": "Selgate Specialist Hospital Sepang Aims To Expand Into Subspecialty Services",
+      "url": "https://codeblue.galencentre.org/2026/12/selgate-specialist-hospital-sepang-aims-to-expand-into-subspecialty-services/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-16T03:30:00",
+      "summary": "Selgate Specialist Hospital (SSH) Sepang is building its orthopaedic, O&G, and metabolic health services, as it plans to develop beyond a community-based hospital by expanding into more specialised services. The post Selgate Specialist Hospital Sepang Aims To Expand Into Subspecialty Services appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "hospital",
+        "hospital"
+      ]
+    },
+    {
+      "title": "DRG No Silver Bullet For Medical Inflation, But A Crucial First Step: ProtectHealth",
+      "url": "https://codeblue.galencentre.org/2026/12/drg-no-silver-bullet-for-medical-inflation-but-a-crucial-first-step-protecthealth/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-16T02:00:00",
+      "summary": "ProtectHealth aims to curb medical inflation to single digits with DRG. Its initial rollout under MediAsas spans 303 treatment groups covering 79% of private hospital cases, using a 50:50 hybrid model (DRG/fee-for-service). DRG rewards efficient hospitals. The post DRG No Silver Bullet For Medical Inflation, But A Crucial First Step: ProtectHealth appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "medical",
+        "treatment",
+        "hospital",
+        "hospital"
+      ]
+    },
     {
       "title": "Dewan Negara Approves Controversial Food Amendment Bill",
       "url": "https://codeblue.galencentre.org/2026/12/dewan-negara-approves-controversial-food-amendment-bill/",
@@ -76,58 +124,31 @@
       ]
     },
     {
-      "title": "‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem",
-      "url": "https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-15T03:30:00",
-      "summary": "Specialists say heart failure isn't just a mere heart problem as it can be caused by a cascade of conditions under CRM syndrome like diabetes, high blood pressure, obesity, or kidney disease, where each factor is worsened by the other in a vicious cycle. The post ‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem appeared first on CodeBlue .",
+      "title": "Police postpone presser on RMAF drug suspect Devid Udin to 10.30pm",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/16/police-postpone-presser-on-rmaf-drug-suspect-devid-udin-to-1030pm/247378",
+      "source": "Malay Mail",
+      "published": "2026-12-16T04:36:00",
+      "summary": "KUALA LUMPUR, Dec 16 — A police press conference on the return of Devid Udin, a key suspect in an alleged drug smuggling...",
       "keywords_matched": [
-        "disease",
-        "diabetes"
+        "drug"
       ]
     },
     {
-      "title": "Annus Horribilis For MOH: Recapping Malaysian Health Care In 2026",
-      "url": "https://codeblue.galencentre.org/2026/12/annus-horribilis-for-moh-recapping-malaysian-health-care-in-2026/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-15T02:00:00",
-      "summary": "MOH suffered a horrible year in 2026 with service disruptions, doctor no-shows for permanent posts and an FDS chopper crash. MOH lost a nicotine case to anti-tobacco groups. Amid the health service's existential crisis, MOH touts private medical insurance. The post Annus Horribilis For MOH: Recapping Malaysian Health Care In 2026 appeared first on CodeBlue .",
+      "title": "Kulim police probe death of 17-year-old over alleged medication error, no arrests yet",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/16/kulim-police-probe-death-of-17-year-old-over-alleged-medication-error-no-arrests-yet/247368",
+      "source": "Malay Mail",
+      "published": "2026-12-16T03:35:00",
+      "summary": "KULIM, Dec 16 — Police have recorded statements from five individuals, including a 27-year-old male trainee doctor, to a...",
       "keywords_matched": [
-        "health",
-        "medical",
         "doctor"
       ]
     },
     {
-      "title": "Protect Your Employees, Not Just Your Health Care Budget — Dr Steven Chow",
-      "url": "https://codeblue.galencentre.org/2026/12/protect-your-employees-not-just-your-health-care-budget-dr-steven-chow/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-14T08:00:00",
-      "summary": "We call upon the public, consumer organisations, employers, and employees to support stronger regulation of managed health care practices. The post Protect Your Employees, Not Just Your Health Care Budget — Dr Steven Chow appeared first on CodeBlue .",
-      "keywords_matched": [
-        "health"
-      ]
-    },
-    {
-      "title": "Cyberjaya Hospital’s Doctors, Nurses Reaching Limits Of Endurance — Medical Officer",
-      "url": "https://codeblue.galencentre.org/2026/12/cyberjaya-hospitals-doctors-nurses-reaching-limits-of-endurance-medical-officer/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-14T06:00:00",
-      "summary": "Cyberjaya Hospital is severely understaffed with overworked doctors and nurses. Two medical officers handle 33 patients. MOs in the medical department are doing 8 on-calls this month. Nurses are pulling double shifts (7am-9pm) EOD without proper off-days. The post Cyberjaya Hospital’s Doctors, Nurses Reaching Limits Of Endurance — Medical Officer appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medical",
-        "hospital",
-        "doctor",
-        "patient",
-        "hospital"
-      ]
-    },
-    {
-      "title": "Devid Udin had been on police radar long before arrest, says Saifuddin",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/15/devid-udin-had-been-on-police-radar-long-before-arrest-says-saifuddin/247290",
+      "title": "What ‘gabra’? Umno rejects claims of panic meeting over Devid Udin case",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/16/what-gabra-umno-rejects-claims-of-panic-meeting-over-devid-udin-case/247334",
       "source": "Malay Mail",
-      "published": "2026-12-15T08:56:00",
-      "summary": "KUALA LUMPUR, Dec 15 — Devid Udin, the main suspect in a drug smuggling case involving the alleged use of Royal Malaysia...",
+      "published": "2026-12-16T01:32:00",
+      "summary": "KUALA LUMPUR, Dec 16 — Umno has rejected claims that it called an emergency meeting over the arrest of drug trafficking...",
       "keywords_matched": [
         "drug"
       ]
