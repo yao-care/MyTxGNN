@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clofazimine. 3 indikasi diramal."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-16
 ---
 
 # Berita berkaitan Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clofazimine?">
-<strong>Clofazimine</strong> kini mempunyai <strong>6 berita</strong> dan 3 indikasi diramal.
+<strong>Clofazimine</strong> kini mempunyai <strong>9 berita</strong> dan 3 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clofazimine dengan berita kes
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (9)
+
+### [Bhutan diiktiraf negara bebas malaria oleh WHO - Portal Berita RTM](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Kaitan: “malaria” → indikasi ramalan “malaria” (L5)</span>
+
+Sumber: [Portal Berita RTM](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5)
+
+---
+
+### [Pencegahan, kawalan, dan pembasmian malaria perlu dikekalkan secara berkala dan berterusan.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVZXdHpfeFVvdExUNi1EcXI3OTBMb1gwS0hhQ3V6cHo2QjB0Z2FOaTZaNG1UX1RqUmduNm9ZMm9sNFZ2U1p5TzktSmFucW82QjhPX1AwTlNkenFnWllsSTdldGE2NEdBZEJLQ2FmaTRSQXZWNTZxd3hfWlpuQlBhWFNqR0pHZnNwQW1VZl9MNk9tNjA5NmE3NDR4YjRBSGNZ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Kaitan: “malaria” → indikasi ramalan “malaria” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVZXdHpfeFVvdExUNi1EcXI3OTBMb1gwS0hhQ3V6cHo2QjB0Z2FOaTZaNG1UX1RqUmduNm9ZMm9sNFZ2U1p5TzktSmFucW82QjhPX1AwTlNkenFnWllsSTdldGE2NEdBZEJLQ2FmaTRSQXZWNTZxd3hfWlpuQlBhWFNqR0pHZnNwQW1VZl9MNk9tNjA5NmE3NDR4YjRBSGNZ?oc=5)
+
+---
+
+### [26 wilayah telah diiktiraf telah menghapuskan malaria.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZcGNTU3c3WjhRT01iLXVUdnNMb29iVVFVcG5jeVhqY0hpU2NXc3lOSXIwRERGZHd3SlpxbE5qSHdFSzJ1by1fRDZGeXRXamJ3TFhuTFJPUlVoaTdxaGZWdVBnRXVNVnB4VTRjM21GNTFNd0EzVWZB?oc=5)
+
+2026-12-12 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Kaitan: “malaria” → indikasi ramalan “malaria” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZcGNTU3c3WjhRT01iLXVUdnNMb29iVVFVcG5jeVhqY0hpU2NXc3lOSXIwRERGZHd3SlpxbE5qSHdFSzJ1by1fRDZGeXRXamJ3TFhuTFJPUlVoaTdxaGZWdVBnRXVNVnB4VTRjM21GNTFNd0EzVWZB?oc=5)
+
+---
 
 ### [Fosun's Global Anti-Malaria Efforts Selected for United Nations Global Compact's 2026 Representative Cases of Chinese Enterprises' Sustainable Overseas Expansion - Kosmo Online](https://news.google.com/rss/articles/CBMioAJBVV95cUxPMXNjbTdnWjg5TTFWaGVZUi1VajA5VTMyanBYSklZdU94dDJzT3BSV3dXbWRUd2NsWFFidXZpWFdWRDhranM2VFhobjhtVnNNUm5rWmJBU3l6d0ZBclVIcGRQOVh3ZENaSVNleTdmNFdFaEFaVkpGcFEwUmxINXpXSXc3RzRibDRLclkyYUxzcG1sUFBRVVAwejlKUnN2akZIYURWNTROODFOcGZWQWFZb19YeDdNU1FFOVdTNDhoc2d0cjV2WXpRRmpzS1RJWmI3Skg2UTlqc3lqS3k2Tmt3ZkVmajBJMTlvTlBLSTdxLW5GS1p4SUtCLVRoNlM0dGl1ZTR5Zzd4NXJhV0w5eWNuOXpfRVlOMVk0WXJHUmlBci0?oc=5)
 
