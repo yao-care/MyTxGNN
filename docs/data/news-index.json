@@ -1,7 +1,128 @@
 {
-  "generated": "2026-12-15T14:27:33.787370+00:00",
-  "count": 140,
+  "generated": "2026-12-16T00:47:04.878444+00:00",
+  "count": 141,
   "news": [
+    {
+      "id": "ca4e2b41ef7c",
+      "title": "‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem",
+      "published": "2026-12-15T03:30:00+00:00",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "high blood pressure",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "disease",
+          "related_drugs": [
+            {
+              "slug": "vonoprazan",
+              "name": "Vonoprazan",
+              "url": "/drugs/vonoprazan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de30ecbd9c65",
+      "title": "Mengalami insomnia yang berpanjangan, wanita itu berulang kali mengalami episod berjalan dalam tidur.",
+      "published": "2026-12-14T10:41:14+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTh4elI1YVplTFpDZU1TazFKdWE3TVktU3Q4R3QzQUhIOTJaQjFUUVY3T25hS1dLeXoyRldsdDRpSmNkQXFmcG0tZ0JfTHhfUE54QzZoRkpvNVVwMnAxV05kLWNncTdOajlJWXlCWEtyQS1HTjNjTU9ZWFZ6YjRDWWU5OHJPZWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "alprazolam",
+              "name": "Alprazolam",
+              "url": "/drugs/alprazolam/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "Midazolam",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "129436e54e53",
+      "title": "Kemas kini berita kesihatan 11 Disember: Berhati-hati dengan risiko strok akibat tekanan darah tinggi semasa musim sejuk.",
+      "published": "2026-12-11T04:39:34+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3EtSHNHZ3pGWHNVcFkzdVN3dkFXbGxJb2Jkb1FMRVJ3b0hkZHlHRHQ3NGhudXJHaGpsdkQyeWJUQ2huNnFONkpVbGQteXktLVV1NGdFVzRKbVhVR2ZyOWxzZG9GSjRudEkzUGt6MUtKYkZKLXhJenhqVERpNl9VOElaZFczQ3diVXFaelBzbXFnVnJXa0x3cmNmOHUwYU1VYmRNa1hlbk9uamRUMDlacQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "tekanan darah tinggi",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "f6c57bc07219",
       "title": "Kumpulan darah dengan risiko tertinggi menghidap kanser",
@@ -422,43 +543,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ca4e2b41ef7c",
-      "title": "‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem",
-      "published": "2026-12-15T03:30:00+00:00",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "high blood pressure",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "disease",
-          "keyword": "disease",
-          "related_drugs": [
-            {
-              "slug": "vonoprazan",
-              "name": "Vonoprazan",
-              "url": "/drugs/vonoprazan/"
             }
           ]
         }
@@ -2637,25 +2721,6 @@
               "url": "/drugs/clobazam/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "129436e54e53",
-      "title": "Kemas kini berita kesihatan 11 Disember: Berhati-hati dengan risiko strok akibat tekanan darah tinggi semasa musim sejuk.",
-      "published": "2026-12-11T04:39:34+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3EtSHNHZ3pGWHNVcFkzdVN3dkFXbGxJb2Jkb1FMRVJ3b0hkZHlHRHQ3NGhudXJHaGpsdkQyeWJUQ2huNnFONkpVbGQteXktLVV1NGdFVzRKbVhVR2ZyOWxzZG9GSjRudEkzUGt6MUtKYkZKLXhJenhqVERpNl9VOElaZFczQ3diVXFaelBzbXFnVnJXa0x3cmNmOHUwYU1VYmRNa1hlbk9uamRUMDlacQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "tekanan darah tinggi",
-          "related_drugs": []
         }
       ]
     },

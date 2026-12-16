@@ -11,6 +11,18 @@
       "count": 8
     }
   ],
+  "/drugs/alprazolam/": [
+    {
+      "url": "/news/alprazolam/",
+      "title": "Berita berkaitan Alprazolam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
+    }
+  ],
   "/drugs/alprostadil/": [
     {
       "url": "/news/alprostadil/",
@@ -107,6 +119,18 @@
       "count": 3
     }
   ],
+  "/drugs/chlordiazepoxide/": [
+    {
+      "url": "/news/chlordiazepoxide/",
+      "title": "Berita berkaitan Chlordiazepoxide",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
+    }
+  ],
   "/drugs/clobazam/": [
     {
       "url": "/news/clobazam/",
@@ -155,6 +179,18 @@
       "count": 3
     }
   ],
+  "/drugs/clonazepam/": [
+    {
+      "url": "/news/clonazepam/",
+      "title": "Berita berkaitan Clonazepam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
+    }
+  ],
   "/drugs/clozapine/": [
     {
       "url": "/news/clozapine/",
@@ -181,6 +217,18 @@
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Berita berkaitan kekurangan vitamin (vitamin deficiency disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/cycloserine/": [
+    {
+      "url": "/news/cycloserine/",
+      "title": "Berita berkaitan Cycloserine",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
       "count": 1
     }
   ],
@@ -212,12 +260,17 @@
     {
       "url": "/news/diazepam/",
       "title": "Berita berkaitan Diazepam",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
       "count": 3
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
     }
   ],
   "/drugs/docetaxel/": [
@@ -368,12 +421,17 @@
     {
       "url": "/news/iohexol/",
       "title": "Berita berkaitan Iohexol",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
       "count": 11
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
     }
   ],
   "/drugs/iron/": [
@@ -385,6 +443,18 @@
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Berita berkaitan kekurangan vitamin (vitamin deficiency disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/lacosamide/": [
+    {
+      "url": "/news/lacosamide/",
+      "title": "Berita berkaitan Lacosamide",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
       "count": 1
     }
   ],
@@ -463,6 +533,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
       "count": 3
+    }
+  ],
+  "/drugs/midazolam/": [
+    {
+      "url": "/news/midazolam/",
+      "title": "Berita berkaitan Midazolam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
     }
   ],
   "/drugs/ofatumumab/": [
@@ -635,6 +717,18 @@
     {
       "url": "/news/vascular-disease/",
       "title": "Berita berkaitan penyakit vaskular (vascular disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/tryptophan/": [
+    {
+      "url": "/news/tryptophan/",
+      "title": "Berita berkaitan Tryptophan",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
       "count": 1
     }
   ],

@@ -1,26 +1,20 @@
 {
-  "last_updated": "2026-12-15T14:27:33.630982+00:00",
-  "total_count": 165,
-  "matched_count": 140,
+  "last_updated": "2026-12-16T00:47:04.774511+00:00",
+  "total_count": 160,
+  "matched_count": 141,
   "news": [
     {
-      "id": "f6c57bc07219",
-      "title": "Kumpulan darah dengan risiko tertinggi menghidap kanser",
-      "published": "2026-12-15T13:27:37+00:00",
-      "summary": "Kumpulan darah dengan risiko tertinggi menghidap kanser&nbsp;&nbsp;Vietnam.vn",
+      "id": "b2621085b76b",
+      "title": "Kerap berjalan dalam tidur menyebabkan kesusahan bagi wanita itu kerana bahaya yang mengintai pada waktu malam.",
+      "published": "2026-12-15T13:29:12+00:00",
+      "summary": "Kerap berjalan dalam tidur menyebabkan kesusahan bagi wanita itu kerana bahaya yang mengintai pada waktu malam.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByX0ZZb0Vud21ER2QwTmUtd3Q1M3VGLXJnVGJwYXFtNHVHTDFuNGh3VFJCbG5ST2V6SFFtellpb1dyVTJWUFNIdS04MzVnT1ZwQVEzX29QTHR2cFVjVXBtVlJZY1pBUno3cVhaVkF4THBzSWRH?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRERvVHVaYkZWaWpncWR2emtzYUFnYVp6MXhueDlGZVJRTXFyd2k4a3U3QTF1UHNMM1N0ZW5MMEJVYXo4cXpjTnp4VUFaSUFPLXoyS3ZIdUk1alhZQ0IteTZ5eGRjaUJvUFEtcDN0UXFiY3JNSlVpLVgxQVVMU2ZRRWk3OFFFMWVoc0NjRERwS3pDQVI3cVhSMkpyejExbjg?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "1ddc31af9adc",
@@ -88,17 +82,263 @@
       "matched_keywords": []
     },
     {
-      "id": "67c872ff859e",
-      "title": "Kakitangan bilik kecemasan bergegas masuk pada tengah malam selepas pada mulanya mendiagnosis sakit perut, hanya untuk mendapati pesakit itu mengalami serangan jantung.",
-      "published": "2026-12-15T07:16:43+00:00",
-      "summary": "Kakitangan bilik kecemasan bergegas masuk pada tengah malam selepas pada mulanya mendiagnosis sakit perut, hanya untuk mendapati pesakit itu mengalami serangan jantung.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b8f835977767",
+      "title": "Here’s How To Find Extra RM20b For Public Health Care: Bukit Gasing Rep",
+      "published": "2026-12-15T06:00:00+00:00",
+      "summary": "Bukit Gasing rep Rajiv lists 7 measures on how to find an extra RM20b for public health care: abolish sugar subsidy, increase fees at public clinics/hospitals for those who can afford it, extend sugary drinks tax to food, tax UPF, raise tobacco/vape taxes. The post Here’s How To Find Extra RM20b For Public Health Care: Bukit Gasing Rep appeared first on CodeBlue .",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWEo4dXA5amc4ZGd0Z2VuZ0Z5TkVvUUItQWNQTjJFMXNyWmNkSktZbzdUWGhTbEVtcWNVOVFSek4taHdzQkw2SkgxTG83SXR6MURRMUhralRKWkRyYm5zTE1MWkpKNHF5U2w3am1iUUJPcktnMC1DODFXU0RFaVZyV2JNR3prSm1SUDFMLVdfR2RBdjBVUWVnUGU5SW8yZTJF?oc=5"
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/heres-how-to-find-extra-rm20b-for-public-health-care-bukit-gasing-rep/"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "849a2d428222",
+      "title": "Teen Dies After Alleged Wrong Administration Of Medication At Kulim Hospital",
+      "published": "2026-12-15T03:58:00+00:00",
+      "summary": "A 17-year-old teenager died yesterday after a house officer allegedly administered an oral gastric medication through IV for the male patient at Kulim Hospital's emergency department. Police are probing the case for causing death by negligence. The post Teen Dies After Alleged Wrong Administration Of Medication At Kulim Hospital appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/teen-dies-after-alleged-wrong-administration-of-medication-at-kulim-hospital/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ca4e2b41ef7c",
+      "title": "‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem",
+      "published": "2026-12-15T03:30:00+00:00",
+      "summary": "Specialists say heart failure isn't just a mere heart problem as it can be caused by a cascade of conditions under CRM syndrome like diabetes, high blood pressure, obesity, or kidney disease, where each factor is worsened by the other in a vicious cycle. The post ‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "high blood pressure"
+        },
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "disease"
+        }
+      ]
+    },
+    {
+      "id": "f3d36d2cac04",
+      "title": "Annus Horribilis For MOH: Recapping Malaysian Health Care In 2026",
+      "published": "2026-12-15T02:00:00+00:00",
+      "summary": "MOH suffered a horrible year in 2026 with service disruptions, doctor no-shows for permanent posts and an FDS chopper crash. MOH lost a nicotine case to anti-tobacco groups. Amid the health service's existential crisis, MOH touts private medical insurance. The post Annus Horribilis For MOH: Recapping Malaysian Health Care In 2026 appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/annus-horribilis-for-moh-recapping-malaysian-health-care-in-2026/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "747c86b05646",
+      "title": "Perubahan cuaca, peningkatan pencemaran: Berhati-hati dengan pelbagai penyakit.",
+      "published": "2026-12-14T23:18:18+00:00",
+      "summary": "Perubahan cuaca, peningkatan pencemaran: Berhati-hati dengan pelbagai penyakit.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa24xMTNUajRDTTB4ZmpMUWJSWUFSUXdtVzJsOU1mYkNtWmlmTDVIa1JQV1Jqd3FNSjN2X1NHbFFZdFJ3dzU1dEpZLTEwR1c4QTNuWTNmUk94amdpbXNDYnpaeEh1ZVpxaDBvc19tMHQ3Q1NDM0c3blRkVDV1aks2aGNnSXczeGtiSTlJQjR4bm9HUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e5e5612db49f",
+      "title": "Hospital Kanak-kanak Hai Phong membuka klinik pakar dermatologi.",
+      "published": "2026-12-14T14:11:45+00:00",
+      "summary": "Hospital Kanak-kanak Hai Phong membuka klinik pakar dermatologi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSUUwVVd6ZXdfSVU4ZGR4QTZ2MDJTQ29wVndjWmJjV2dZUWc5UnRVbXJLbVdSd01lQTYzSEJkc0x3YWNZVElyYWczSU9oZ25QaUNhOHVDLVlERHRKTGJUSGxCRVBHbUZ3WWNpZXdKQnFFZFpQQXNTekZ6ZWgzR0Zsamplb04yemtqalRz?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e7cd72f9d3f4",
+      "title": "Amaran tentang episod berjalan dalam tidur yang disebabkan oleh tekanan, yang boleh mencederakan diri sendiri.",
+      "published": "2026-12-14T12:21:29+00:00",
+      "summary": "Amaran tentang episod berjalan dalam tidur yang disebabkan oleh tekanan, yang boleh mencederakan diri sendiri.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalRWLUdPZnBaM1YtcDFBUW1JQm1GOEJUeEhsUTNlcExUd05vZHNZQS1Lb0JWNUtGc1RvU2hieVNXUnQ1RWJDUzVsR1dZRUdDNTNGYzF4Y0QwNklTUFZ5VkFWZW90ajFhX0xYbzNBUjZrb0RjTEJJT1ZXUkZSQ1IzNHY1U25CQkxmdExkRk9PNW9UeTBqVnI1MVF6S2JUYlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "de30ecbd9c65",
+      "title": "Mengalami insomnia yang berpanjangan, wanita itu berulang kali mengalami episod berjalan dalam tidur.",
+      "published": "2026-12-14T10:41:14+00:00",
+      "summary": "Mengalami insomnia yang berpanjangan, wanita itu berulang kali mengalami episod berjalan dalam tidur.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTh4elI1YVplTFpDZU1TazFKdWE3TVktU3Q4R3QzQUhIOTJaQjFUUVY3T25hS1dLeXoyRldsdDRpSmNkQXFmcG0tZ0JfTHhfUE54QzZoRkpvNVVwMnAxV05kLWNncTdOajlJWXlCWEtyQS1HTjNjTU9ZWFZ6YjRDWWU5OHJPZWM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "insomnia"
+        }
+      ]
+    },
+    {
+      "id": "9e6282d80500",
+      "title": "Protect Your Employees, Not Just Your Health Care Budget — Dr Steven Chow",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "We call upon the public, consumer organisations, employers, and employees to support stronger regulation of managed health care practices. The post Protect Your Employees, Not Just Your Health Care Budget — Dr Steven Chow appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/protect-your-employees-not-just-your-health-care-budget-dr-steven-chow/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b0d39e6b69b0",
+      "title": "Cyberjaya Hospital’s Doctors, Nurses Reaching Limits Of Endurance — Medical Officer",
+      "published": "2026-12-14T06:00:00+00:00",
+      "summary": "Cyberjaya Hospital is severely understaffed with overworked doctors and nurses. Two medical officers handle 33 patients. MOs in the medical department are doing 8 on-calls this month. Nurses are pulling double shifts (7am-9pm) EOD without proper off-days. The post Cyberjaya Hospital’s Doctors, Nurses Reaching Limits Of Endurance — Medical Officer appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/cyberjaya-hospitals-doctors-nurses-reaching-limits-of-endurance-medical-officer/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "866bdf70f3f6",
+      "title": "Bild: Cottbus hadapi krisis kecederaan sebelum derby, Wollitz kritik akademi",
+      "published": "2026-12-11T10:22:00+00:00",
+      "summary": "Bild: Cottbus hadapi krisis kecederaan sebelum derby, Wollitz kritik akademi&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZzlVRnRmNkZUQ0RwdjlUTVhERHprTS10S2RlZVdoc25EN2lOMkVBVWU1dTdpY25rMm81c1ZpalZJU0YySHFTMTZobDA2bmlrVE1kdlpUdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9b4168ddb6a4",
+      "title": "Fenerbahçe vs 24 Erzincanspor masa sepak mula, saluran TV, prestasi, H2H & kecederaan | Piala Turkiye | All Football",
+      "published": "2026-12-11T07:07:42+00:00",
+      "summary": "Fenerbahçe vs 24 Erzincanspor masa sepak mula, saluran TV, prestasi, H2H & kecederaan | Piala Turkiye | All Football&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03UzRYNzlDYkl1Z1NSLWUzd0g2UXQ2ZzhnV2V1Y28zOElaWHljYlMyajNiUnJlMTEyNnU5ZUNpWnlnMDhZelJJbmtObHNYc08tdU1YTnVWNA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "129436e54e53",
+      "title": "Kemas kini berita kesihatan 11 Disember: Berhati-hati dengan risiko strok akibat tekanan darah tinggi semasa musim sejuk.",
+      "published": "2026-12-11T04:39:34+00:00",
+      "summary": "Kemas kini berita kesihatan 11 Disember: Berhati-hati dengan risiko strok akibat tekanan darah tinggi semasa musim sejuk.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3EtSHNHZ3pGWHNVcFkzdVN3dkFXbGxJb2Jkb1FMRVJ3b0hkZHlHRHQ3NGhudXJHaGpsdkQyeWJUQ2huNnFONkpVbGQteXktLVV1NGdFVzRKbVhVR2ZyOWxzZG9GSjRudEkzUGt6MUtKYkZKLXhJenhqVERpNl9VOElaZFczQ3diVXFaelBzbXFnVnJXa0x3cmNmOHUwYU1VYmRNa1hlbk9uamRUMDlacQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "tekanan darah tinggi"
+        }
+      ]
+    },
+    {
+      "id": "f383435791db",
+      "title": "Demi Nak Sara Hidup, Amir Raja Lawak Terpaksa Jual Motosikal RM18,000 - “Pendapatan Kedai Pun Hanya…”",
+      "published": "2026-12-11T04:20:00+00:00",
+      "summary": "Demi Nak Sara Hidup, Amir Raja Lawak Terpaksa Jual Motosikal RM18,000 - “Pendapatan Kedai Pun Hanya…”&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS3k3Ykc2bEJOWHVtWkEwajc1LUV3akR2TzBQY2pnZlp4LXprNHR6enZLMHdwZ3hxU05ubGU5NDRrdklvZzdyNm9XVzREQ2VrZlBPb2JJMWlzbHdTMU5fZHRqN2tKQzBoUU5lcXNxeV9mNHNFb21LZGV5QUE4YVhjV0pFd3U3cExMMWpJTTlNWUotNWNIOWtCZlBDaVZ2WUZnZ0phZlVENjBqQXpFaGlfY1U5ZHJEWGM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "52e0beb9f1b2",
+      "title": "Biarpun fobia laut dalam tetapi cabar diri dengan latihan menyelam berterusan - Harian Metro",
+      "published": "2026-12-10T22:30:22+00:00",
+      "summary": "Biarpun fobia laut dalam tetapi cabar diri dengan latihan menyelam berterusan&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX3YtelAweVNuM3VJdjNKQlA0bm9LSWRpc2UwR0JSbUtITjlTSVlGanU4VjhlM0twMkJtX2Q2RV94VWJkaHM3dkNjektteXNlWDhkMm9FbThQS3VFWVV4OGtfRWJMMFdtaTRBbVZySU91Vk5ubjUtQTJPbHpZLXFHMHdNazkxZGNEbUlzT0VjY0w0U3VpcUpYTGhyVHJtOVY2Z1BPb1V6QUtheF81Zm5OMHc1YjlCRmd0bElvOHh3S2VUeTNEOUxEbFk5b3RkVUYtOHhNRkdn0gHIAUFVX3lxTE0wc2JYeTltYUZGZDE4UVJNUlI3bkJiMDZDZFNKd204M0hyWkVhd09rNFJONmpaZ3BXLUozM2J0RThhNG1sbEdLQjRsN204VW5HMHRNMTc5T0huNVl4c3J0SFdqOGR5dUNWMGFVY0ZxbWpsNFJ5SFB6UmNFNl9zb29oQ0FfdUxsamZYeE54d3NQZUd4THVwenZrcXBSZkFUNG5MT01EeV9ZZS1yRENteFY4ck1xYUpyYjRDXzlJQUlVUnN5czJMNnht?oc=5"
+        },
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV0xjRjJ2b3A4R3lVTzgxcmhfQlJuWDJvU0NEc2cydVd5M3lTZ3N3Q1pPRnpPb3pELXRWYTZ3cEs0enpaOGFERFpLdk9GdEx4NlZpZHJkUVByUUVkRFlBRUpHdXlfNmUtMks0cnRwVmZDM1NZMVlOQk96ekpUY2FfSmhBMGZ0Zzg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "16c6b16250ff",
+      "title": "Influenza: Lapan kluster Direkodkan, Kadar Jangkitan Menurun Di Terengganu",
+      "published": "2026-12-09T22:39:25+00:00",
+      "summary": "Influenza: Lapan kluster Direkodkan, Kadar Jangkitan Menurun Di Terengganu&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZExOSjkzQXo2OVVCcWFpLWtCQW1mV05tVUJ4MnJ3WkVNYXo0TWNENlI2Zk1Zdy1ScXd3dVI0MlFhY2RSbmNudUxnUEZrQ2lkMnVLTlAxZFpKeGJTMkltUGhRTktyMmF2SUJFZnNreVhmM2dsTlAtcjBDMzN2N3pvTVBKNXU3UkxVQnJwb3BjNXJVUGdDSVU4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f6c57bc07219",
+      "title": "Kumpulan darah dengan risiko tertinggi menghidap kanser",
+      "published": "2026-12-15T13:27:37+00:00",
+      "summary": "Kumpulan darah dengan risiko tertinggi menghidap kanser&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByX0ZZb0Vud21ER2QwTmUtd3Q1M3VGLXJnVGJwYXFtNHVHTDFuNGh3VFJCbG5ST2V6SFFtellpb1dyVTJWUFNIdS04MzVnT1ZwQVEzX29QTHR2cFVjVXBtVlJZY1pBUno3cVhaVkF4THBzSWRH?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
     },
     {
       "id": "a8a142e1e3e9",
@@ -177,74 +417,6 @@
       ]
     },
     {
-      "id": "b8f835977767",
-      "title": "Here’s How To Find Extra RM20b For Public Health Care: Bukit Gasing Rep",
-      "published": "2026-12-15T06:00:00+00:00",
-      "summary": "Bukit Gasing rep Rajiv lists 7 measures on how to find an extra RM20b for public health care: abolish sugar subsidy, increase fees at public clinics/hospitals for those who can afford it, extend sugary drinks tax to food, tax UPF, raise tobacco/vape taxes. The post Here’s How To Find Extra RM20b For Public Health Care: Bukit Gasing Rep appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/heres-how-to-find-extra-rm20b-for-public-health-care-bukit-gasing-rep/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "849a2d428222",
-      "title": "Teen Dies After Alleged Wrong Administration Of Medication At Kulim Hospital",
-      "published": "2026-12-15T03:58:00+00:00",
-      "summary": "A 17-year-old teenager died yesterday after a house officer allegedly administered an oral gastric medication through IV for the male patient at Kulim Hospital's emergency department. Police are probing the case for causing death by negligence. The post Teen Dies After Alleged Wrong Administration Of Medication At Kulim Hospital appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/teen-dies-after-alleged-wrong-administration-of-medication-at-kulim-hospital/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2c9932b7e8d9",
-      "title": "'Selamat tinggal, saya pergi dulu' - Harian Metro",
-      "published": "2026-12-15T03:38:38+00:00",
-      "summary": "'Selamat tinggal, saya pergi dulu'&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcWx2VHpRYkQ5TzdYdzNERnJPeDNPYktRMGRlMnNENFNpYzd4ZkF2dEcySmNIY1lfUHhqclFHc195ZGFBMk1YNnQ4REtIRDZ1SWxjaEFaT1IyUlFYSGxXTjdnUENUaGV0MFRROXk0ZGNtZ05vRDZOOExVLThtZ2ZLandtQnhPbzZFR2hWZU130gGTAUFVX3lxTE5RZzU4SjVGVWU4dXBsbFhTSFp5eS1JT3NvZkxZMFpHTHdFTmNfeGpGbkE5b1dpY0lDVWdMVzdYUFNSQy1ad3A1R1N6REI4bXlDOHVwbWp4WFgyaFgyZzhpcmpDNjFSNE82UW1sMVlwNlR3NjRuQXhIeVVlNGExVzBmOWtJOUlkZ0M5a0t5M1NpSGlNbw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ca4e2b41ef7c",
-      "title": "‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem",
-      "published": "2026-12-15T03:30:00+00:00",
-      "summary": "Specialists say heart failure isn't just a mere heart problem as it can be caused by a cascade of conditions under CRM syndrome like diabetes, high blood pressure, obesity, or kidney disease, where each factor is worsened by the other in a vicious cycle. The post ‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes"
-        },
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "high blood pressure"
-        },
-        {
-          "type": "indication",
-          "name": "disease",
-          "keyword": "disease"
-        }
-      ]
-    },
-    {
       "id": "8eabe9418008",
       "title": "Raoni Metuktire meninggal dunia selepas bertarung dengan kanser - Utusan Malaysia",
       "published": "2026-12-15T02:00:00+00:00",
@@ -262,45 +434,6 @@
           "keyword": "kanser"
         }
       ]
-    },
-    {
-      "id": "f3d36d2cac04",
-      "title": "Annus Horribilis For MOH: Recapping Malaysian Health Care In 2026",
-      "published": "2026-12-15T02:00:00+00:00",
-      "summary": "MOH suffered a horrible year in 2026 with service disruptions, doctor no-shows for permanent posts and an FDS chopper crash. MOH lost a nicotine case to anti-tobacco groups. Amid the health service's existential crisis, MOH touts private medical insurance. The post Annus Horribilis For MOH: Recapping Malaysian Health Care In 2026 appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/annus-horribilis-for-moh-recapping-malaysian-health-care-in-2026/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "106c540eb83e",
-      "title": "Rubela: Wajibkan pelajar asing imunisasi - Utusan Malaysia",
-      "published": "2026-12-14T23:15:00+00:00",
-      "summary": "Rubela: Wajibkan pelajar asing imunisasi&nbsp;&nbsp;Utusan Malaysia",
-      "sources": [
-        {
-          "name": "Utusan Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcTJFcmUtMFR5YnhhYWZUcHFidzVrSXB4WFl1ZTNIeVU0VjJUN0NONm43N2FHRGJnNWhISmR3S055a0pYZGZidVduWlZmU2JoOFljTi1EajJsc2ZQWVdXb3lWQUlzUUVyVlptU0U4dXR2VC1rcTBoSWY5ZDZhcGRrNU9iUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cdcdbf5314b8",
-      "title": "Perlu RM30,000 bawa Tiara pulang ke rumah - Harian Metro",
-      "published": "2026-12-14T23:00:32+00:00",
-      "summary": "Perlu RM30,000 bawa Tiara pulang ke rumah&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzdmS0xyLW0zRF9JRDhqVUxmTk5hRDBYTGpBT2paUnhDcllzS0tMcFhEQmVfM190VURPb2p2U3VTdnNWNVJKbmh6OHN6azZFZnFETnRNcEJlbDZkbXpicEYxRlQ5RVIwb1FDdEpSWjhKWklSdGY1Rl9sLVc0LS1DeDZPaDBuQXhVcnB6clF4cmJPQdIBlwFBVV95cUxPWnRrbUZIeEZXQnJDOEcyZC05SHQ3Y01IaXE3X3M2eU5TaXZpRGhtQUtNUG1xdTVuSnpKa2kzTkI3X1d2U2lzLWEwaHhvMWhnR3NuOUhhdFFEYkU0eHRITW9aak1xcVF4bGNONzVGYVBMYUhGR1ZjYkU0UjdBb2VRd0NoM19JNWcyNTN2WTBaWUtoMUhKNlJz?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "f0976ca1cbab",
@@ -345,71 +478,6 @@
       ]
     },
     {
-      "id": "20c8255d4f6d",
-      "title": "Daripada hasil kepada tindakan: Projek Global Fund terus memajukan matlamat untuk menamatkan AIDS menjelang 2030.",
-      "published": "2026-12-14T11:19:18+00:00",
-      "summary": "Daripada hasil kepada tindakan: Projek Global Fund terus memajukan matlamat untuk menamatkan AIDS menjelang 2030.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnN3d1BHY1ZpbHdubWg0Q1J5WUVHb0ZzMzZndUJ1bDdQWmUyTlJERFhxd0VvSlUxaG5pWDB2VVVTSWFiOU4tVWRkcXNZbVlPT3M2cHNGZGJWOWtxdGlvSWNScXdqWlNuWmhXLXh6c0Vucm1vVy04ZGVPTUFTbndscU5IOXh6VnlNSnF5QjZhUVF5clFieWItY0VGWFkteHJVeGZDTDNCSFhkZ2hSdE1fUjU2YW5WbEtPcVBqU3RoS1c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "25c6392b69fb",
-      "title": "Di seluruh negara, lebih daripada 192,000 orang yang dijangkiti HIV sedang menerima rawatan ARV.",
-      "published": "2026-12-14T10:41:15+00:00",
-      "summary": "Di seluruh negara, lebih daripada 192,000 orang yang dijangkiti HIV sedang menerima rawatan ARV.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlRkd2NNY1ctOThoR3BfSlFCTGZtbEdLWWRXdEZqc0Zzc2kwb0tBdkllSEtwZlpaNlFMZTB1TVNDTUlLMnpCWmgxZmdORU5mRkpWZmhSU0ZGcHVMWnIxSklYVFRHMkFJQW9xU3RRM2JfbzNIUVhMVTFmcHE5OGpZQ1ZqdV9fSTUyQXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9e6282d80500",
-      "title": "Protect Your Employees, Not Just Your Health Care Budget — Dr Steven Chow",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "We call upon the public, consumer organisations, employers, and employees to support stronger regulation of managed health care practices. The post Protect Your Employees, Not Just Your Health Care Budget — Dr Steven Chow appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/protect-your-employees-not-just-your-health-care-budget-dr-steven-chow/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b0d39e6b69b0",
-      "title": "Cyberjaya Hospital’s Doctors, Nurses Reaching Limits Of Endurance — Medical Officer",
-      "published": "2026-12-14T06:00:00+00:00",
-      "summary": "Cyberjaya Hospital is severely understaffed with overworked doctors and nurses. Two medical officers handle 33 patients. MOs in the medical department are doing 8 on-calls this month. Nurses are pulling double shifts (7am-9pm) EOD without proper off-days. The post Cyberjaya Hospital’s Doctors, Nurses Reaching Limits Of Endurance — Medical Officer appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/cyberjaya-hospitals-doctors-nurses-reaching-limits-of-endurance-medical-officer/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bdafae18a45d",
-      "title": "Walaupun selepas 'waktu keemasan' untuk pemulihan strok, pesakit masih berpeluang menyelamatkan otak mereka.",
-      "published": "2026-12-14T01:29:08+00:00",
-      "summary": "Walaupun selepas 'waktu keemasan' untuk pemulihan strok, pesakit masih berpeluang menyelamatkan otak mereka.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUDRzZDYxN0duaHBsbVZkNlR5UWdEbHpmSXdKMU16d0IxMDlBRzhxYlRWcWlsMS15emU1Si13REhJZ29vVmZ6ckd5T3NzVkFndV8wUWNFNkUxTmtKVGVWckdyWG9NUHJZV2dIR01Gb1hqR1lUM2lVOHdNTWkyMUk0NDgxYWQxbWZWdXcw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "bdd78dfeb719",
       "title": "Doktor menunjukkan tanda-tanda amaran sebagai punca utama kanser hati.",
       "published": "2026-12-13T15:40:05+00:00",
@@ -429,97 +497,6 @@
       ]
     },
     {
-      "id": "5f2d35ea2b4e",
-      "title": "Penentuan harga ubat yang telus, peningkatan manfaat untuk pesakit.",
-      "published": "2026-12-13T15:34:13+00:00",
-      "summary": "Penentuan harga ubat yang telus, peningkatan manfaat untuk pesakit.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5SXl5UHJaUUJ3YU9SZ1JwQ3FDMVc4amg3RlY3RVE4ekxIdUlvdFV0dEtUM1lPMUdPVloxTWk3SVkycmMtMUZsZUVSNWZaeUpwSl9IdnY2SFdsd0d1UGRURDBCSEE3Y2I5MVJOTGtMTF9EeFByX2Zxc2JIdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5ec5fa79a545",
-      "title": "Lebih 500 profesional penjagaan kesihatan menghadiri persidangan saintifik antarabangsa \"Kemas Kini Gastroenterologi dan Hepatologi pada tahun 2026\" di Gia Lai.",
-      "published": "2026-12-13T03:45:22+00:00",
-      "summary": "Lebih 500 profesional penjagaan kesihatan menghadiri persidangan saintifik antarabangsa \"Kemas Kini Gastroenterologi dan Hepatologi pada tahun 2026\" di Gia Lai.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVWZ4bWxINkdVY3lnbll1cjdsU0cweXRqWVV4akZwU1ZHc2paY2l1S2ZzMVExekFoM0lKYVNpMDlSak1LVmFLUmlvcGpZekZwR20weklDRzBiVlh3cko5ZTdsQW1Ydi16TVc1N3BQVUJvM1VtYjRyR0txSk4zX2w1cUFlVnc0X2VDTVhfU3QwUFhtdXBrVU4tS1F2QjEyMjJlWE5ZbTNvY1Jab2h3a0FLSkJOcXNjbDlBNC1kQ0MzZUJZWDk5dndRRQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "adc318bb24b2",
-      "title": "Persidangan Saintifik Antarabangsa \"Kemas Kini tentang Penyakit Penghadaman dan Hepatobiliari pada Tahun 2026\"",
-      "published": "2026-12-12T22:41:05+00:00",
-      "summary": "Persidangan Saintifik Antarabangsa \"Kemas Kini tentang Penyakit Penghadaman dan Hepatobiliari pada Tahun 2026\"&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1NBSFNGLVNJZzgzb3JWcnBkcXhJQzRCdEdkSkhRNWlUSk1GdWJTdkZmZ1BBMEtsLTN2T0lxYS1sMDF3T25wQlhIZ1dWY3VJS2E0ejVLWjB0M0NLQmE4bzN5WnlqUDA5aGZKY0hHNTBQUEZ5cmlIOHl5VE4tazdVTXlvOER6a0lwa2UzTE5iUE1SSGc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "08a5c1d1bae4",
-      "title": "Kecederaan pickleball yang menghantui di seluruh dunia.",
-      "published": "2026-12-10T20:58:04+00:00",
-      "summary": "Kecederaan pickleball yang menghantui di seluruh dunia.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUzU0YTFsUHRwVVpwTUlBQ3V3bmhVTEt4bFYxSV9HLThVd2VOc0kxV3VDSFJRS2dzZU9YOFBxdHl5UXJxUjRQQ2RWZzUyQXFSQ29mTHBOR3RkOTRLZGpvUDV5eHRiVXNfU214WjdzWjFhcHhBYXgybkJuOU92enZZYXZVeVV1NlpIcjhjbDNTT3ViNF9zelE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0c3306751460",
-      "title": "Penyakit genetik yang jarang berlaku menyebabkan pelbagai strok ditemui",
-      "published": "2026-12-10T13:54:14+00:00",
-      "summary": "Penyakit genetik yang jarang berlaku menyebabkan pelbagai strok ditemui&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObUV4RDRJYjVBaDU0V0ltTlc4ODBMYmtRTmk1TkJTdy05VktnUDFKSzB3ek1YU28zQXZkQW44a01tSjNydjJLQW40U0xvanhYMVlfX1ZzS2pEa2pZbDRmLUJrSVlnZld6eUFXREhuWEh2UUhwSWIxclhTMHJpRG5sVGxwSU5pRnVsZXd5Tw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d6ae710b7c2d",
-      "title": "Neutrofil Rendah: Julat ANC, Punca, dan Langkah Seterusnya - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "Neutrofil Rendah: Julat ANC, Punca, dan Langkah Seterusnya&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY1V3X3BGUXplMS1nMG1wcTFXNnVLcDhtdmoxZ21sanZoblhfQ3RhYkhZWHJTNUlNZWtaa3UtVmxEWHlFLTI2Y0JyZVRPdWFzOHdWMm9ORVkwYkFmV1Nab0hraTktMXhxZ0JSZTNvdGhxVUtNc2xNNEJJWnBTa1ItdjlEUFhralhHN0N2VXdrdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "46ba44814199",
-      "title": "Lelaki juga boleh dijangkiti rubela - Pakar - Harian Metro",
-      "published": "2026-12-10T07:35:52+00:00",
-      "summary": "Lelaki juga boleh dijangkiti rubela - Pakar&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUhCdFFMcndnd0pKOHUxN3F4LWcwSGdVMUotOTA4elZDUHdSY21Wa05hU0V0ZXZ1MmRyZWJRUjVJR3lwWS0xVXhJUWZwckJjVXB1b1E5cHRBbnpfNWlycjRKaGNfLTNiR1NSMDE4dF9hWHd5LUZxblFqaDJSaDdGYUNrVG43N2JnT2gyRmw2TTlJbUFva2FrWGlwTmdvN2kzSm9xNTRB0gGYAUFVX3lxTFBuT3VpNXc5aWZORFZQaVdYekpuMVU5Wl9jaVYtZEdYNExhZzFPWUNuX2x0am5CanltaEVNc2t3M1VSWE9KWV9ONnlmaUFwLW9RdmdyS3ZIUWlFM1EtYUF5OWFOWW4wd0FLUEtYVkQ4RS02c1JkdmotLV9mM1R4ZVNSaHdud3lrSl9lMDRDQ1hMcmhLcVVFN1hu?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "3ce4998b5e9a",
       "title": "Khairul derita sakit jantung, perlu dana RM100,000 - Kosmo Online",
       "published": "2026-12-10T00:36:00+00:00",
@@ -537,19 +514,6 @@
           "keyword": "sakit jantung"
         }
       ]
-    },
-    {
-      "id": "87ac731ea3c5",
-      "title": "Lupeng Pharmaceutical Announces Publication of Rocbrutinib First Approval Review in Drugs - Kosmo Online",
-      "published": "2026-12-08T23:18:00+00:00",
-      "summary": "Lupeng Pharmaceutical Announces Publication of Rocbrutinib First Approval Review in Drugs&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWEI5UDVLbnUxN25RbkdVMFM3Z2NCMG9UQm01bk10Qm5MNFh2c0xFejdRaDI5c3NhRUFYYmJuTjk0cW5iajU3ZG56cUI1WlQ3c253OUlSVFlfN0RKbktISzhIVHMzRU5FUVR3VlNtLV9Pd1UzSTZVSEs2enR6ZDlPWkoyZUxLZmlUMnlmTHJDN0VNWVJtb214RlpkcnVTMlJ6aXUwM01hVUtLZzR1bmNOck1IZC1kdGVGb2pHUWFhdjNvaEZo?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "d95d5632570a",
@@ -1170,25 +1134,6 @@
           "type": "indication",
           "name": "febrile infection-related epilepsy syndrome",
           "keyword": "FIRES"
-        }
-      ]
-    },
-    {
-      "id": "129436e54e53",
-      "title": "Kemas kini berita kesihatan 11 Disember: Berhati-hati dengan risiko strok akibat tekanan darah tinggi semasa musim sejuk.",
-      "published": "2026-12-11T04:39:34+00:00",
-      "summary": "Kemas kini berita kesihatan 11 Disember: Berhati-hati dengan risiko strok akibat tekanan darah tinggi semasa musim sejuk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM3EtSHNHZ3pGWHNVcFkzdVN3dkFXbGxJb2Jkb1FMRVJ3b0hkZHlHRHQ3NGhudXJHaGpsdkQyeWJUQ2huNnFONkpVbGQteXktLVV1NGdFVzRKbVhVR2ZyOWxzZG9GSjRudEkzUGt6MUtKYkZKLXhJenhqVERpNl9VOElaZFczQ3diVXFaelBzbXFnVnJXa0x3cmNmOHUwYU1VYmRNa1hlbk9uamRUMDlacQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "tekanan darah tinggi"
         }
       ]
     },
