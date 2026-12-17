@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan sakit jantung (heart disease)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang sakit jantung (heart disease). 9 berita, 3 ubat berkaitan."
+description: "Berita kesihatan tentang sakit jantung (heart disease). 10 berita, 3 ubat berkaitan."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Berita berkaitan sakit jantung (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan sakit jantung (heart disease)?">
-<strong>sakit jantung (heart disease)</strong> kini mempunyai <strong>9 berita</strong> dan 3 ubat berkaitan.
+<strong>sakit jantung (heart disease)</strong> kini mempunyai <strong>10 berita</strong> dan 3 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “sakit jantung” d
 </ul>
 </div>
 
-## Berita berkaitan (9)
+## Berita berkaitan (10)
+
+### [Remaja hidap sakit jantung meninggal selepas dihukum squat 15 kali | Sinar Harian - Sinar Harian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3JpNXMyck44MUtQaFdzRVUyQlpTV3FiSV9qbVJhaTFjRDhqRmtqbXgzT1FPcldFQXBkbldCQW9VbDk4aVVLNVpScHBIeTdqZWtpa2xwT3U2bnNWMlhVQkhjU2lBUFJqdUxha2pPYjM3WEswa3JIU21nbHFDQnNVM3NjWFpHX2F3RzhzTmxPVDJORExHakJoQUw2MTNRZ2sxcTh2RmNGNWRkZ292RXk2OEx6cnFwWTk0bHZr0gFcQVVfeXFMTXAyakZsTVJ4UFJZYUxaWl91b2FXLVMwUFAwRFJ1NVV1eE80ZktPcVR4T2N4TVRaY3ZMczl5WnVPYnMtR3BKN0NXOHlpMUQzTzh4TzM3aHhtMEVKV3o?oc=5)
+
+2026-12-12
+
+Sumber: [Sinar Harian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3JpNXMyck44MUtQaFdzRVUyQlpTV3FiSV9qbVJhaTFjRDhqRmtqbXgzT1FPcldFQXBkbldCQW9VbDk4aVVLNVpScHBIeTdqZWtpa2xwT3U2bnNWMlhVQkhjU2lBUFJqdUxha2pPYjM3WEswa3JIU21nbHFDQnNVM3NjWFpHX2F3RzhzTmxPVDJORExHakJoQUw2MTNRZ2sxcTh2RmNGNWRkZ292RXk2OEx6cnFwWTk0bHZr0gFcQVVfeXFMTXAyakZsTVJ4UFJZYUxaWl91b2FXLVMwUFAwRFJ1NVV1eE80ZktPcVR4T2N4TVRaY3ZMczl5WnVPYnMtR3BKN0NXOHlpMUQzTzh4TzM3aHhtMEVKV3o?oc=5)
+
+---
 
 ### [Khairul derita sakit jantung, perlu dana RM100,000 - Kosmo Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUZjRENiMzhlUmZVdnBTUVN2OTZVV3NCZDhCbUxzejJhNnk2NTNzTlhyZmlIMHI3cXpUZ2p4YWFiZ095bmljREVhU3ROUklhTW1QTVBUd1N3WkpjMWNhNjV5cU1kd2NHeGwtbk1GaXhnZ0Q2RG9HUlI3SE5IeE5WX1lVcjdpdmVZM3BrWHhB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Felodipine. 5 indikasi diramal."
 permalink: /news/felodipine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Berita berkaitan Felodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Felodipine?">
-<strong>Felodipine</strong> kini mempunyai <strong>9 berita</strong> dan 5 indikasi diramal.
+<strong>Felodipine</strong> kini mempunyai <strong>10 berita</strong> dan 5 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Felodipine dengan berita kesi
 <p><a href="{{ '/drugs/felodipine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (9)
+## Berita berkaitan (10)
+
+### [Remaja hidap sakit jantung meninggal selepas dihukum squat 15 kali | Sinar Harian - Sinar Harian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3JpNXMyck44MUtQaFdzRVUyQlpTV3FiSV9qbVJhaTFjRDhqRmtqbXgzT1FPcldFQXBkbldCQW9VbDk4aVVLNVpScHBIeTdqZWtpa2xwT3U2bnNWMlhVQkhjU2lBUFJqdUxha2pPYjM3WEswa3JIU21nbHFDQnNVM3NjWFpHX2F3RzhzTmxPVDJORExHakJoQUw2MTNRZ2sxcTh2RmNGNWRkZ292RXk2OEx6cnFwWTk0bHZr0gFcQVVfeXFMTXAyakZsTVJ4UFJZYUxaWl91b2FXLVMwUFAwRFJ1NVV1eE80ZktPcVR4T2N4TVRaY3ZMczl5WnVPYnMtR3BKN0NXOHlpMUQzTzh4TzM3aHhtMEVKV3o?oc=5)
+
+2026-12-12 <span class="news-indication-tag">sakit jantung</span>
+
+<span class="news-basis">Kaitan: “sakit jantung” → indikasi ramalan “chronic pulmonary heart disease” (L4)</span>
+
+Sumber: [Sinar Harian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3JpNXMyck44MUtQaFdzRVUyQlpTV3FiSV9qbVJhaTFjRDhqRmtqbXgzT1FPcldFQXBkbldCQW9VbDk4aVVLNVpScHBIeTdqZWtpa2xwT3U2bnNWMlhVQkhjU2lBUFJqdUxha2pPYjM3WEswa3JIU21nbHFDQnNVM3NjWFpHX2F3RzhzTmxPVDJORExHakJoQUw2MTNRZ2sxcTh2RmNGNWRkZ292RXk2OEx6cnFwWTk0bHZr0gFcQVVfeXFMTXAyakZsTVJ4UFJZYUxaWl91b2FXLVMwUFAwRFJ1NVV1eE80ZktPcVR4T2N4TVRaY3ZMczl5WnVPYnMtR3BKN0NXOHlpMUQzTzh4TzM3aHhtMEVKV3o?oc=5)
+
+---
 
 ### [Khairul derita sakit jantung, perlu dana RM100,000 - Kosmo Online](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUZjRENiMzhlUmZVdnBTUVN2OTZVV3NCZDhCbUxzejJhNnk2NTNzTlhyZmlIMHI3cXpUZ2p4YWFiZ095bmljREVhU3ROUklhTW1QTVBUd1N3WkpjMWNhNjV5cU1kd2NHeGwtbk1GaXhnZ0Q2RG9HUlI3SE5IeE5WX1lVcjdpdmVZM3BrWHhB?oc=5)
 

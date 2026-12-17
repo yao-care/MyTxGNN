@@ -1,7 +1,142 @@
 {
-  "generated": "2026-12-16T18:23:54.199396+00:00",
-  "count": 146,
+  "generated": "2026-12-17T00:37:57.887177+00:00",
+  "count": 147,
   "news": [
+    {
+      "id": "de36610aeee0",
+      "title": "Bhutan diiktiraf negara bebas malaria oleh WHO - Portal Berita RTM",
+      "published": "2026-12-16T10:57:32+00:00",
+      "sources": [
+        {
+          "name": "Portal Berita RTM",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f8ed515f66e",
+      "title": "Lumpuh kedua-dua belah kaki secara tiba-tiba pada usia 35 tahun, didiagnosis dengan hipokalemia akibat tirotoksikosis.",
+      "published": "2026-12-15T06:39:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUNZMXY3eThTRldZZ1dVSnctZVh0Q0E5OHdYS1Q3UkdBVTNIUlgwR0dyWVBLVW5BVWx1ZE50cEhnbXNXdUZjZ0R0dk5MWklFWWdyYmNrZG5faUxNOHFDZjBJRm1WS0k0OGdISWl6TEQxd244emhVSVc2VFE5VURRNkZ1ZTdTUzRoWDN0ZHJybzNETEFVcHRMaTE4SE00OXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "potassium deficiency disease",
+          "keyword": "hipokalemia",
+          "related_drugs": [
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fab1b0a9818b",
+      "title": "Pencegahan, kawalan, dan pembasmian malaria perlu dikekalkan secara berkala dan berterusan.",
+      "published": "2026-12-13T10:34:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVZXdHpfeFVvdExUNi1EcXI3OTBMb1gwS0hhQ3V6cHo2QjB0Z2FOaTZaNG1UX1RqUmduNm9ZMm9sNFZ2U1p5TzktSmFucW82QjhPX1AwTlNkenFnWllsSTdldGE2NEdBZEJLQ2FmaTRSQXZWNTZxd3hfWlpuQlBhWFNqR0pHZnNwQW1VZl9MNk9tNjA5NmE3NDR4YjRBSGNZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ef808835e858",
+      "title": "Remaja hidap sakit jantung meninggal selepas dihukum squat 15 kali | Sinar Harian - Sinar Harian",
+      "published": "2026-12-12T23:15:00+00:00",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3JpNXMyck44MUtQaFdzRVUyQlpTV3FiSV9qbVJhaTFjRDhqRmtqbXgzT1FPcldFQXBkbldCQW9VbDk4aVVLNVpScHBIeTdqZWtpa2xwT3U2bnNWMlhVQkhjU2lBUFJqdUxha2pPYjM3WEswa3JIU21nbHFDQnNVM3NjWFpHX2F3RzhzTmxPVDJORExHakJoQUw2MTNRZ2sxcTh2RmNGNWRkZ292RXk2OEx6cnFwWTk0bHZr0gFcQVVfeXFMTXAyakZsTVJ4UFJZYUxaWl91b2FXLVMwUFAwRFJ1NVV1eE80ZktPcVR4T2N4TVRaY3ZMczl5WnVPYnMtR3BKN0NXOHlpMUQzTzh4TzM3aHhtMEVKV3o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sakit jantung",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c011288937ac",
+      "title": "ECRL bermula, tamat keresahan penduduk KotaSAS - Utusan Malaysia",
+      "published": "2026-12-12T00:29:00+00:00",
+      "sources": [
+        {
+          "name": "Utusan Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3lRTzFqMEJmd2tyQUZWSjJONjdHVVNxTTFremk1R0JmVTUyTndYdUhBSFZEdndfbGF6Q042cW9xM0VXVThOcnFsSDhDQkpZR21SVTE1dmlwanI2LTVJMHJHbV90R0lLbWdrRkJud2l5cU5GRzl1MlUtMkthU1ZVSnh1NklyRzJqa3ptOUtZWXo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "keresahan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "bdd78dfeb719",
       "title": "Doktor menunjukkan tanda-tanda amaran sebagai punca utama kanser hati.",
@@ -103,31 +238,6 @@
       ]
     },
     {
-      "id": "de36610aeee0",
-      "title": "Bhutan diiktiraf negara bebas malaria oleh WHO - Portal Berita RTM",
-      "published": "2026-12-16T10:57:32+00:00",
-      "sources": [
-        {
-          "name": "Portal Berita RTM",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "84dff98374ca",
       "title": "Duduk di pejabat sepanjang hari, dengan sedikit pendedahan kepada cahaya matahari: Bolehkah ini menyebabkan kekurangan vitamin D dan penyerapan kalsium yang berkurangan?",
       "published": "2026-12-16T03:59:40+00:00",
@@ -153,56 +263,6 @@
       ]
     },
     {
-      "id": "6f8ed515f66e",
-      "title": "Lumpuh kedua-dua belah kaki secara tiba-tiba pada usia 35 tahun, didiagnosis dengan hipokalemia akibat tirotoksikosis.",
-      "published": "2026-12-15T06:39:26+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUNZMXY3eThTRldZZ1dVSnctZVh0Q0E5OHdYS1Q3UkdBVTNIUlgwR0dyWVBLVW5BVWx1ZE50cEhnbXNXdUZjZ0R0dk5MWklFWWdyYmNrZG5faUxNOHFDZjBJRm1WS0k0OGdISWl6TEQxd244emhVSVc2VFE5VURRNkZ1ZTdTUzRoWDN0ZHJybzNETEFVcHRMaTE4SE00OXM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "potassium deficiency disease",
-          "keyword": "hipokalemia",
-          "related_drugs": [
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fab1b0a9818b",
-      "title": "Pencegahan, kawalan, dan pembasmian malaria perlu dikekalkan secara berkala dan berterusan.",
-      "published": "2026-12-13T10:34:50+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVZXdHpfeFVvdExUNi1EcXI3OTBMb1gwS0hhQ3V6cHo2QjB0Z2FOaTZaNG1UX1RqUmduNm9ZMm9sNFZ2U1p5TzktSmFucW82QjhPX1AwTlNkenFnWllsSTdldGE2NEdBZEJLQ2FmaTRSQXZWNTZxd3hfWlpuQlBhWFNqR0pHZnNwQW1VZl9MNk9tNjA5NmE3NDR4YjRBSGNZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "373771de452f",
       "title": "26 wilayah telah diiktiraf telah menghapuskan malaria.",
       "published": "2026-12-12T17:23:42+00:00",
@@ -222,31 +282,6 @@
               "slug": "clofazimine",
               "name": "Clofazimine",
               "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c011288937ac",
-      "title": "ECRL bermula, tamat keresahan penduduk KotaSAS - Utusan Malaysia",
-      "published": "2026-12-12T00:29:00+00:00",
-      "sources": [
-        {
-          "name": "Utusan Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3lRTzFqMEJmd2tyQUZWSjJONjdHVVNxTTFremk1R0JmVTUyTndYdUhBSFZEdndfbGF6Q042cW9xM0VXVThOcnFsSDhDQkpZR21SVTE1dmlwanI2LTVJMHJHbV90R0lLbWdrRkJud2l5cU5GRzl1MlUtMkthU1ZVSnh1NklyRzJqa3ptOUtZWXo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "keresahan",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
             }
           ]
         }

@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T18:22:44.000004",
+  "fetched": "2026-12-17T00:36:35.321149",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 12,
+  "total_items": 11,
   "items": [
     {
       "title": "Co-Sharing: Making Patients Pay For The Failures Of Health Care Cost Control? — Dr Mohamed Rafick Khan",
@@ -129,16 +129,6 @@
       "source": "Malay Mail",
       "published": "2026-12-16T08:20:00",
       "summary": "JAKARTA, Dec 16 — Wanted RMAF drug suspect Devid Udin has been handed over to the Royal Malaysia Police (PDRM) by Indone...",
-      "keywords_matched": [
-        "drug"
-      ]
-    },
-    {
-      "title": "Devid Udin to be investigated under organised crime law as police widen probe into RMAF drug syndicate",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/16/devid-udin-to-be-investigated-under-organised-crime-law-as-police-widen-probe-into-rmaf-drug-syndicate/247409",
-      "source": "Malay Mail",
-      "published": "2026-12-16T07:12:00",
-      "summary": "KUALA LUMPUR, Dec 16 — The police (PDRM) will investigate the alleged mastermind behind a drug smuggling syndicate that...",
       "keywords_matched": [
         "drug"
       ]

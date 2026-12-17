@@ -1,148 +1,304 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-16T18:22:47.397017+00:00",
-  "count": 20,
+  "fetched_at": "2026-12-17T00:36:41.269340+00:00",
+  "count": 33,
   "queries": [
-    "Adenokarsinoma sel jernih ovari",
-    "Agorafobia",
-    "Alopesia",
-    "Alopesia areata",
-    "Amenorea",
-    "Anemia pramatang",
-    "Aneurisma septum interventrikular",
-    "Angina Prinzmetal",
-    "Arteriosklerosis intrakranial",
-    "Artritis bakteria",
-    "Artritis reumatoid",
-    "Atrofoderma vermikulata",
-    "Benign prostatic hyperplasia",
-    "Blok berkas cabang",
-    "COVID jangka panjang",
-    "Demam Mediterranean familial resesif autosom",
-    "Demam paratifoid",
-    "Dermatitis atopik yang degil",
-    "Dispepsia",
-    "Empiema pleura",
-    "Epiglotitis",
-    "Eritroderma iktiosiform kongenital",
-    "FIRES",
-    "Fibromatosis gingiva",
-    "Gangguan Hiperaktiviti Kurang Perhatian",
-    "Gangguan afektif bipolar manik",
-    "Gangguan afektif major",
-    "Gangguan distimik",
-    "Gangguan hipertensi",
-    "Gangguan kecemasan",
-    "Gangguan migrain",
-    "Gangguan obsesif-kompulsif",
-    "Gangguan pasca-bakteria",
-    "Gangguan pelepasan primer platelet",
-    "Hamartoma kondroid",
-    "Hemofilia simptomatik pada pembawa wanita",
-    "Hemoglobinopati",
-    "Hiperamilasemia",
-    "Hiperkolesterolemia familial homozigot",
-    "Hipermobiliti tulang ekor",
-    "Hiperplasia prostat benigna",
-    "Hipertrikosis",
-    "Hipervitaminosis",
-    "Hipoalfalipoproteinemia",
-    "Hipogonadisme hipogonadotropik dengan atau tanpa anosmia",
-    "Hipourisemia renal",
-    "Histiositosis sel Langerhans",
-    "IPMN",
-    "Infarksi batang otak",
-    "Infarksi miokardium",
-    "Jangkitan HIV",
-    "Jangkitan saluran kencing",
-    "Jangkitan virus hepatitis B",
-    "Jangkitan virus hepatitis C kronik",
-    "Jangkitan virus imunodefisiensi simian",
-    "Jerawat",
-    "Kanser pituitari",
-    "Kaposi's sarcoma",
-    "Karsinoma paru-paru sel kecil",
-    "Karsinoma payudara HER2 positif"
+    "kemurungan neurotik",
+    "keratokonjunktivitis epidemik",
+    "keratokonjunktivitis epitelium punktat",
+    "keratopati neurotrofik",
+    "keratosis folikel songsang vulva",
+    "keratosis seboreik",
+    "keresahan",
+    "kerosakan hati akibat ubat",
+    "kesan pasca COVID-19",
+    "ketagihan nikotin",
+    "ketidakcukupan pankreas eksokrin",
+    "ketidakserasian kumpulan darah",
+    "ketuat",
+    "ketuat biasa",
+    "ketumbuhan",
+    "klaudikasi berselang",
+    "koksigodinia",
+    "kolitis Crohn",
+    "kompleks Carney",
+    "konjunktivitis atopik",
+    "konjunktivitis berjangkit",
+    "konjunktivitis hemoragik akut",
+    "konjunktivitis vernal",
+    "kontraktur Dupuytren",
+    "kor pulmonale akut",
+    "kor pulmonale kronik",
+    "koroideremia",
+    "lagoftalmos",
+    "laringotrakeitis",
+    "lemah jantung",
+    "lepra",
+    "lesi Dieulafoy",
+    "leukemia limfositik akut",
+    "leukemia monositik",
+    "limfangiektasia",
+    "limfogranuloma venereum",
+    "limfoma Hodgkin",
+    "limfoma MALT",
+    "limfoma sel B kutaneus primer",
+    "limfoma sel T kutaneus",
+    "linitis plastika",
+    "livedo retikularis",
+    "long COVID",
+    "lumpuh berkala",
+    "lumpuh berkala hipokalemia",
+    "malaria",
+    "malaria falciparum",
+    "malformasi pernafasan",
+    "mania bipolar",
+    "masalah jantung",
+    "mata kering",
+    "mata merah",
+    "megaloblastic anemia",
+    "melankolia",
+    "meningitis kriptokokus",
+    "meningokokemia",
+    "menopaus pramatang",
+    "mesotelioma epitelioid",
+    "mesotelioma peritoneum",
+    "miasis luka"
   ],
   "failed": 2,
   "news": [
     {
-      "id": "a0c81bc6ea99",
-      "title": "MUSIM HUJAN DI TERENGGANU: JAGA JARAK 4 SAAT! - Majlis Keselamatan Negara (MKN)",
-      "published": "2026-12-15T04:11:40+00:00",
-      "summary": "MUSIM HUJAN DI TERENGGANU: JAGA JARAK 4 SAAT!&nbsp;&nbsp;Majlis Keselamatan Negara (MKN)",
+      "id": "fb7202695eef",
+      "title": "Ahli Parlimen Terengganu Gesa Putrajaya Bertindak Tegas Isu Rohingya, Bawa ke Parlimen - TRDI.my",
+      "published": "2026-12-16T12:05:08+00:00",
+      "summary": "Ahli Parlimen Terengganu Gesa Putrajaya Bertindak Tegas Isu Rohingya, Bawa ke Parlimen&nbsp;&nbsp;TRDI.my",
       "sources": [
         {
-          "name": "Majlis Keselamatan Negara (MKN)",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeFpXb0cyX1pOTlNFS2lhdnpsQnBYcUpqdzIwTnAwWVh3bWZKZWJCaVRKMDRYd2lNcDZxY01lbndQc1BiREdBUl9BMENWdks4M2hDMDVUQlJWaUdtSFpRY3ZTU1NvUVZheDIyMldncUxPM0FnRmxrX3pET0NuRHRjdGE0NkdoTHFJaFBhTEFR?oc=5"
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjMzVzF1aE91ZV9WVWw5a2ZRUkZndU10QTV4S1MxS0pHTWpDSUNrM0VIY3I3emRDU0JHZEd1WDB3YnFyWWs3aDY0Ui1Ib2VNRHJRRnZqWTNNZTRVYVJwZTdQN0k1dFBUa1N2TVZLY1NFU0k1aExWVmM5U2lndnNTcGM1QmpzMHNydUFvaG1oWHd5TEZESEJzMXJ3?oc=5"
         }
       ],
-      "query": "Artritis reumatoid"
+      "query": "keresahan"
     },
     {
-      "id": "2f6ef682c9e5",
-      "title": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030 - Majlis Keselamatan Negara (MKN)",
-      "published": "2026-12-15T02:56:35+00:00",
-      "summary": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030&nbsp;&nbsp;Majlis Keselamatan Negara (MKN)",
+      "id": "1f1425f76cfe",
+      "title": "Bagaimanakah kafein dalam kopi dan teh mempengaruhi badan? - Vietnam.vn",
+      "published": "2026-12-16T07:21:21+00:00",
+      "summary": "Bagaimanakah kafein dalam kopi dan teh mempengaruhi badan?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Majlis Keselamatan Negara (MKN)",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDZlNVE1V0pUU2ItYmdadTgxa291eVJDRFZrOWpZUTZqZElUNUU5Xy1TSmtacGJGLXdlQnJSdkdpb1EzV193cEc3ek44akllVjg0b2d2RUdFRUl5OXp2MVRvVFJwWm1KQmxENTlnWUVfMkhndWFwRi1oQW8tQVJEQnhuOVNranhodmFFQmUteTVCX2luQy1RYzlKQlFSUU85cUpjZWYwbHJSblhzWDhQNV9GbUl2UWlLcTVmT2hBLVBWNjU1TTVuU2JOMHFYeHBFX0tN?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2xuS2Zjc0RtblJPdDVqYXZkcHdBRnhiU1U2WDVyaWc1N2NSdk1ydjYweWtjNGJDdnd2bWR1LTZXV1lBS2NkZTE4dDJyYmFyTlhLQXE4QlJmRk14U1ZBZHVGYmtlcldJaVU4LWF4MFFzX1Y3WXQxOXN0a0JrR19QcE12ZDhpZ2FVM21N?oc=5"
         }
       ],
-      "query": "Artritis reumatoid"
+      "query": "keresahan"
     },
     {
-      "id": "925ed47c2fd5",
-      "title": "Encik Pankaj Vishwamitra mengalami kecederaan kaki | Hospital Apollo - Apollo Hospitals",
-      "published": "2026-12-10T00:48:34+00:00",
-      "summary": "Encik Pankaj Vishwamitra mengalami kecederaan kaki | Hospital Apollo&nbsp;&nbsp;Apollo Hospitals",
+      "id": "e7cd72f9d3f4",
+      "title": "Amaran tentang episod berjalan dalam tidur yang disebabkan oleh tekanan, yang boleh mencederakan diri sendiri. - Vietnam.vn",
+      "published": "2026-12-14T12:21:29+00:00",
+      "summary": "Amaran tentang episod berjalan dalam tidur yang disebabkan oleh tekanan, yang boleh mencederakan diri sendiri.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Apollo Hospitals",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Tb1BqeFJ0VFEzd2o4cElrRmdmX21MdTJqUS1nUUJacjhLMWN2X0hjdnJxSTQ0ZlZiUWF6WExaN1Fub0hzRlp4b21nWERWc2R3YXNRNmdoNDk4NUNoblNWd0VkV1N5enJmbzJRX3EwZjZoVWVyOXc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalRWLUdPZnBaM1YtcDFBUW1JQm1GOEJUeEhsUTNlcExUd05vZHNZQS1Lb0JWNUtGc1RvU2hieVNXUnQ1RWJDUzVsR1dZRUdDNTNGYzF4Y0QwNklTUFZ5VkFWZW90ajFhX0xYbzNBUjZrb0RjTEJJT1ZXUkZSQ1IzNHY1U25CQkxmdExkRk9PNW9UeTBqVnI1MVF6S2JUYlE?oc=5"
         }
       ],
-      "query": "Artritis reumatoid"
+      "query": "keresahan"
     },
     {
-      "id": "67c872ff859e",
-      "title": "Kakitangan bilik kecemasan bergegas masuk pada tengah malam selepas pada mulanya mendiagnosis sakit perut, hanya untuk mendapati pesakit itu mengalami serangan jantung. - Vietnam.vn",
+      "id": "d743f680da86",
+      "title": "Hutang Afiq, Aprena pula jadi buruan - Berita Harian",
+      "published": "2026-12-14T07:38:13+00:00",
+      "summary": "Hutang Afiq, Aprena pula jadi buruan&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa1FyaXpYaHRyY19YbWJsX19pLU9uM29lYjBaWktpMHlyQm90Y1JCTTZ4SjJ3VU1fQkYweElpZUs4elJEZXJYMEY5YVVHY1VSUzNYVmN3cXdYZjFvNW1XeEpadndyclJ3TXFsb2pwaVpoN1ota1RqTjEybF9ybllmZnFPWk9mZWltYUJJRDFSekxSZlc4M3JXcjNwYkhfaFh0UHfSAaIBQVVfeXFMTmtRcml6WGh0cmNfWG1ibF9faS1PbjNvZWIwWlpLaTB5ckJvdGNSQk02eEoyd1VNX0JGMHhJaWVLOHpSRGVyWDBGOWFVR2NVUlMzWFZjd3F3WGYxbzVtV3hKWnZ3cnJSd01xbG9qcGlaaDdaLWtUak4xMmxfcm5ZZmZxT1pPZmVpbWFCSUQxUnpMUmZXODNyV3IzcGJIX2hYdFB3?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "c011288937ac",
+      "title": "ECRL bermula, tamat keresahan penduduk KotaSAS - Utusan Malaysia",
+      "published": "2026-12-12T00:29:00+00:00",
+      "summary": "ECRL bermula, tamat keresahan penduduk KotaSAS&nbsp;&nbsp;Utusan Malaysia",
+      "sources": [
+        {
+          "name": "Utusan Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3lRTzFqMEJmd2tyQUZWSjJONjdHVVNxTTFremk1R0JmVTUyTndYdUhBSFZEdndfbGF6Q042cW9xM0VXVThOcnFsSDhDQkpZR21SVTE1dmlwanI2LTVJMHJHbV90R0lLbWdrRkJud2l5cU5GRzl1MlUtMkthU1ZVSnh1NklyRzJqa3ptOUtZWXo?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "60096e1d5c40",
+      "title": "Diplomasi Malaysia-Myanmar berjaya hantar pulang 14,000 PATI - Anwar | Sinar Harian - Sinar Harian",
+      "published": "2026-12-10T12:35:00+00:00",
+      "summary": "Diplomasi Malaysia-Myanmar berjaya hantar pulang 14,000 PATI - Anwar | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVmc2Nmx5SmRHcm4zaWRUVHhOVGdzLWdvS3ZXTldMc1A3eDRGTVJKbGtpTVN3Yk9mRkhPUGp1aVo5X2duWlJKMzZpYmpxUXBseGNEbTdJRFdGY25pdV9pbFM5eFVRRTVybjF6eWJyTVFFdkdfVWI2OFJaelRDeWhGaEFncDZWLXVzUVRVRHVBWXFudnNKZEZhOTI5cTZqSV9VRktPQmhYMzNkTnVyMmo1OEo1d19ER2Z2TUIxb0V6WDlKNDBRTVJCTNIBXEFVX3lxTE9obFBkWG4wUWxXWllVaEFrZkhNV0lVV1dWaDVhZjFvQmdmOHl5YmpBZElFOWZJbGpiRndCQWlMQThVYXFIUldrZUhJTjdxdzVsZkdzUU81S0pLdlVz?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "19990503d8e5",
+      "title": "Hubungan diplomasi baik Malaysia-Myanmar, 14,000 PATI dihantar pulang - Harian Metro",
+      "published": "2026-12-10T11:30:03+00:00",
+      "summary": "Hubungan diplomasi baik Malaysia-Myanmar, 14,000 PATI dihantar pulang&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcEJiX2JMcTRQSjFUU0luSjJ3bF9PZDIxYlQ4QnYwV2tkQndQYUJhanJLUFZ0WDNEc3I2S2NFdzdLbzNqVmR3dHQ2NC1NTE1HUm1hNzRkYkZJWEp6anpIaG04bi1FSTl2dFRKNEtTbVhPbkFkRks2ZFVqWThPWGV4SzNpQUowV1ZrQjdqRi1KRFI4V2pyUzZmNUNPelFTYkczRDJRblpvandFSWc5ZjQyTFg3UmszR2V1TnFFWUJzOVJiazVVN0RDb3FUdUTSAb8BQVVfeXFMTmp5MWlvZlgxeFpRRDBTUlJLTEpMRUY1VURMbXdkcnc0UFpQMTZsUkRTQVhsYVp2ZGFmb0YzSllLOGNNWV9NZmlMQXg5Vmd4czJJR3E4VXRvNnlzQUxrRnZ6Q2FvOUQxLXZLXzlWbEN2RHFvc3J5R28yNGhUMHNHUlRGVVBtaFE4RnVjZThQTkdZOE1lN3VrSXZuczdhWDAyWG44Q2JsSDBKLVVxaWdsLTFnY3pFaHJwdHJHWUJpMms?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "9e5782f8a21a",
+      "title": "Tiada perubahan, peperiksaan ulangan SPM kekal - Portal Berita RTM",
+      "published": "2026-12-10T08:29:44+00:00",
+      "summary": "Tiada perubahan, peperiksaan ulangan SPM kekal&nbsp;&nbsp;Portal Berita RTM",
+      "sources": [
+        {
+          "name": "Portal Berita RTM",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFVWS05WcXdiZ2s2bHBmZllKV2J6OFB1amhFVkdJbFpkeGQzT0ZZZUhnQW1peHgwUzh1MFRSUl9KeTRsNWg2MHItYVhIcTFqbGtBaXVPaDhDOXU0ejNza3ptZzBVU3dmOFd1bHA4OWdfSy1iREg4UEp2V2xQbW5PMUlIdVdtUllla0QyNktpSUpfR0NHaW5ENGlpS0NjVjdCS25heGNfSFVFamw0ZWd2cUpYRkZONGRxczRqZVdB?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "365e4114e1a7",
+      "title": "Kerajaan tak setuju keputusan percubaan ganti SPM, kata Anwar - Free Malaysia Today",
+      "published": "2026-12-10T08:04:00+00:00",
+      "summary": "Kerajaan tak setuju keputusan percubaan ganti SPM, kata Anwar&nbsp;&nbsp;Free Malaysia Today",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdGJCemNWNDk3Rk92OV9wR19wY25VTWQtQnU5Y241SDE2MEVLd0xXYnNkcmVJMzJCRmwwMVBGUVFtV0FIZ0VGN3U2cmVnRzJsUlQzbzRTa0tmYTJRTnRrYVh2aFIzX3J2WmYyRGllTzNoQ0pFM19Va2NtNzRLYjYyY1AyempLWUNtZFk2d3FsYy12U0Q3TDgyZUotSURuZUUwdFNXT1J2Q3M5eDFaREtzcGJxS0t2LTY2WWk1T1NYRTFwYkpOeFh6WWdn?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "daa0d655dd1e",
+      "title": "Larangan Penjualan Cecair Vape Dalam Pembungkusan Botol Berkuat Kuasa 1 Jan 2027 - KKM - Bernama",
+      "published": "2026-12-16T09:49:00+00:00",
+      "summary": "Larangan Penjualan Cecair Vape Dalam Pembungkusan Botol Berkuat Kuasa 1 Jan 2027 - KKM&nbsp;&nbsp;Bernama",
+      "sources": [
+        {
+          "name": "Bernama",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ta0hyVWNMTjNsZkxPSC1wRzFDZ2VNTGJQeUVpa3VwcmJuM3lUNTJuc3dtNUZleEhySzR4ZmM1aF9ZT1ZfWmtpaDlkcmkwNHZESC1Ic21LQno4bGxYLVE?oc=5"
+        }
+      ],
+      "query": "ketagihan nikotin"
+    },
+    {
+      "id": "17c006426cf3",
+      "title": "Rajin gym, lari marathon, tetapi masih merokok dan vape? - Newswav",
+      "published": "2026-12-14T02:00:40+00:00",
+      "summary": "Rajin gym, lari marathon, tetapi masih merokok dan vape?&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0JZam1MMjBGRGdpZXYtZzBVZ3N1THJBdFJ3SHh6Sy1IQUd4MDdRY3RjY2t4VGJnZTF0V0J3enM3WExwRk55ajFMV1IwTWFseWdxdm1Hek5JWm95YXYxYWc1VVc0bktMSGNLQXI3N2MwMlRXSVFHeVdMZVdkYVYwLTg4Z1Z2ODdZZHZQX0FoZ0dQSEhDOEMwMVNB?oc=5"
+        }
+      ],
+      "query": "ketagihan nikotin"
+    },
+    {
+      "id": "9dab3df00ed5",
+      "title": "Pengharaman Vape: Tetapkan garis masa jelas, perkukuh penguatkuasaan Akta 852 - Malaysia Dateline",
+      "published": "2026-12-10T10:00:00+00:00",
+      "summary": "Pengharaman Vape: Tetapkan garis masa jelas, perkukuh penguatkuasaan Akta 852&nbsp;&nbsp;Malaysia Dateline",
+      "sources": [
+        {
+          "name": "Malaysia Dateline",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbFQwbXhBY3g5akRiUmZrSlRSaFJ3d0xGb3otaWNWSWRIMjl3WHhERG1FS1hpR181Y2tYcnN0RU03NFYwQ2I3bDRraUM5MUliaFE2X1d3cFdGSkw1a0wzSUQtMmQ3RDVYVTlNWnhTUmlQbTVMeDBvcEZ4U0VHbTljdU1fT0FmNExaY1Bmem1Ma3FxWkFCUFFKWG5zVTdYempGaVRJeXFSR3lYdU1fb2c?oc=5"
+        }
+      ],
+      "query": "ketagihan nikotin"
+    },
+    {
+      "id": "cbbf4dc5c496",
+      "title": "Lelaki sering terlepas pandang risiko jangkitan HPV kerana salah tanggapan yang biasa. - Vietnam.vn",
+      "published": "2026-12-14T08:22:39+00:00",
+      "summary": "Lelaki sering terlepas pandang risiko jangkitan HPV kerana salah tanggapan yang biasa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONk52SFE4LV9OQTlPSURoc0gxR0tQS09QQkFGQ3ZrSFRsVTdTY3lPeGx1aXZSMEUwa1FLNTVJN0VtTER2NjhydnEzUzJYUTJCSkVaQlZuYUFnVVBGZlB1Z1B6dGEwMmRrTjdoVnVWb0pIUV90UVJmOHJKc0tKUGE0Zi1KVWdJRFJxOHJsZnprLXBhZw?oc=5"
+        }
+      ],
+      "query": "ketuat"
+    },
+    {
+      "id": "95cd117ebfc8",
+      "title": "Risiko menggunakan produk kecantikan tiruan untuk rawatan diri. - Vietnam.vn",
+      "published": "2026-12-13T02:39:00+00:00",
+      "summary": "Risiko menggunakan produk kecantikan tiruan untuk rawatan diri.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nc1VKRFFtRmJpTUZwOEwxSFVOSE8yNWo0THc0MlRzYlFCRE1DU0hVVl8wZWFFaWZSTEtrNE44RHpaRVJiMXlaMXdpOG9STnRMT3NCUW9xbTFiWFNKOXktZFowbzM3QTdYUVRNRUlDc1NlRUx5N1ZIdXlB?oc=5"
+        }
+      ],
+      "query": "ketuat"
+    },
+    {
+      "id": "cdcdbf5314b8",
+      "title": "Perlu RM30,000 bawa Tiara pulang ke rumah - Harian Metro",
+      "published": "2026-12-14T23:00:32+00:00",
+      "summary": "Perlu RM30,000 bawa Tiara pulang ke rumah&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzdmS0xyLW0zRF9JRDhqVUxmTk5hRDBYTGpBT2paUnhDcllzS0tMcFhEQmVfM190VURPb2p2U3VTdnNWNVJKbmh6OHN6azZFZnFETnRNcEJlbDZkbXpicEYxRlQ5RVIwb1FDdEpSWjhKWklSdGY1Rl9sLVc0LS1DeDZPaDBuQXhVcnB6clF4cmJPQdIBlwFBVV95cUxPWnRrbUZIeEZXQnJDOEcyZC05SHQ3Y01IaXE3X3M2eU5TaXZpRGhtQUtNUG1xdTVuSnpKa2kzTkI3X1d2U2lzLWEwaHhvMWhnR3NuOUhhdFFEYkU0eHRITW9aak1xcVF4bGNONzVGYVBMYUhGR1ZjYkU0UjdBb2VRd0NoM19JNWcyNTN2WTBaWUtoMUhKNlJz?oc=5"
+        }
+      ],
+      "query": "ketumbuhan"
+    },
+    {
+      "id": "6f8ed515f66e",
+      "title": "Lumpuh kedua-dua belah kaki secara tiba-tiba pada usia 35 tahun, didiagnosis dengan hipokalemia akibat tirotoksikosis. - Vietnam.vn",
+      "published": "2026-12-15T06:39:26+00:00",
+      "summary": "Lumpuh kedua-dua belah kaki secara tiba-tiba pada usia 35 tahun, didiagnosis dengan hipokalemia akibat tirotoksikosis.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUNZMXY3eThTRldZZ1dVSnctZVh0Q0E5OHdYS1Q3UkdBVTNIUlgwR0dyWVBLVW5BVWx1ZE50cEhnbXNXdUZjZ0R0dk5MWklFWWdyYmNrZG5faUxNOHFDZjBJRm1WS0k0OGdISWl6TEQxd244emhVSVc2VFE5VURRNkZ1ZTdTUzRoWDN0ZHJybzNETEFVcHRMaTE4SE00OXM?oc=5"
+        }
+      ],
+      "query": "lumpuh berkala"
+    },
+    {
+      "id": "de36610aeee0",
+      "title": "Bhutan diiktiraf negara bebas malaria oleh WHO - Portal Berita RTM",
+      "published": "2026-12-16T10:57:32+00:00",
+      "summary": "Bhutan diiktiraf negara bebas malaria oleh WHO&nbsp;&nbsp;Portal Berita RTM",
+      "sources": [
+        {
+          "name": "Portal Berita RTM",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5"
+        }
+      ],
+      "query": "malaria"
+    },
+    {
+      "id": "61e785150723",
+      "title": "Jika rumah anda mempunyai banyak nyamuk, periksa 4 kawasan tertentu ini dengan segera. - Vietnam.vn",
       "published": "2026-12-15T07:16:43+00:00",
-      "summary": "Kakitangan bilik kecemasan bergegas masuk pada tengah malam selepas pada mulanya mendiagnosis sakit perut, hanya untuk mendapati pesakit itu mengalami serangan jantung.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Jika rumah anda mempunyai banyak nyamuk, periksa 4 kawasan tertentu ini dengan segera.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWEo4dXA5amc4ZGd0Z2VuZ0Z5TkVvUUItQWNQTjJFMXNyWmNkSktZbzdUWGhTbEVtcWNVOVFSek4taHdzQkw2SkgxTG83SXR6MURRMUhralRKWkRyYm5zTE1MWkpKNHF5U2w3am1iUUJPcktnMC1DODFXU0RFaVZyV2JNR3prSm1SUDFMLVdfR2RBdjBVUWVnUGU5SW8yZTJF?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdmFnenJIU2RJMXRpdjVBLTN3Wm40dGZBbVMzVkZsYzNOMkpOTEU3ay1wak92T29MNG9jQkwtc2FHeTUtNkJuWG5nM2diUWd3dEVpVjJ0N1NTdUd1V1dYZVVzNlkwcHctX0xPSXBBaF94MU9oRWdkVVEwUnZic1J0MFpvSDF3NkRER25ReA?oc=5"
         }
       ],
-      "query": "Infarksi miokardium"
-    },
-    {
-      "id": "ba4d9b192171",
-      "title": "Adakah vaksin kayap membantu mengurangkan risiko serangan jantung dan strok? - Vietnam.vn",
-      "published": "2026-12-13T15:32:14+00:00",
-      "summary": "Adakah vaksin kayap membantu mengurangkan risiko serangan jantung dan strok?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXVLbW9yTzJOaG4xVkFWRjJmdFdGWmxSejh1WFJMQUhTblRhYkFiVXgtOExQU3FKY1EtbjZ6dWhBdWhoZDFqQVh2eWczOFl4YVVnRzdFRnBMQW0yS1llUXZ0TGtTTk01eVhwTUJ0WndfR29UTkZWV0ZhQ0wtRnNQUlRlXzlmM0ZSd0NVNlpjTkxqdFpCak0zczVB?oc=5"
-        }
-      ],
-      "query": "Infarksi miokardium"
-    },
-    {
-      "id": "d8189d239cc9",
-      "title": "Troponin I vs Troponin T: Perbezaan Ujian Jantung - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Troponin I vs Troponin T: Perbezaan Ujian Jantung&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1I3NnR4WFExbXk2SjZFQmhRbWc4alBYN3pVRExUdkVhNlhLSEVCMmdZZ0dkYThRR1JKQWJEWkRaN3dDV2tCM0ZHeFRMOHI5OFhNYlk2eHdNcHBZQ1piNl9zTy1jTXdyNlF0ZTZibTVnOU1oWWd5U3VhVjRfVnE1TjU2RUhHSFhvTExBa0J6U0M?oc=5"
-        }
-      ],
-      "query": "Infarksi miokardium"
+      "query": "malaria"
     },
     {
       "id": "6ca5878390ad",
@@ -155,7 +311,7 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeXd0eUhBa3psNjk5d2dsekJFaWtsTW5ZR01QZFE0Y0ZiMUVkR0ZJZDlGVVRZS0pHT0pLd1BjaWtDR2JqYVlITFgycTY0MGZiZnBYYzl6TjhFWHBoQ0ptM0xXUF9ZNjZEUUs1d2c3MDloNThSMDVxaGU5M3NOa0dGZEFrZ3RHZURwdWtUSWZqS2M2VUxGX3p6NkJCUFYyUjRqbGxHTWpvMEVGYmJleWozWlF3Q0hGdVVYYTFR?oc=5"
         }
       ],
-      "query": "Jangkitan HIV"
+      "query": "malaria"
     },
     {
       "id": "20c8255d4f6d",
@@ -168,163 +324,176 @@
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnN3d1BHY1ZpbHdubWg0Q1J5WUVHb0ZzMzZndUJ1bDdQWmUyTlJERFhxd0VvSlUxaG5pWDB2VVVTSWFiOU4tVWRkcXNZbVlPT3M2cHNGZGJWOWtxdGlvSWNScXdqWlNuWmhXLXh6c0Vucm1vVy04ZGVPTUFTbndscU5IOXh6VnlNSnF5QjZhUVF5clFieWItY0VGWFkteHJVeGZDTDNCSFhkZ2hSdE1fUjU2YW5WbEtPcVBqU3RoS1c?oc=5"
         }
       ],
-      "query": "Jangkitan HIV"
+      "query": "malaria"
     },
     {
-      "id": "25c6392b69fb",
-      "title": "Di seluruh negara, lebih daripada 192,000 orang yang dijangkiti HIV sedang menerima rawatan ARV. - Vietnam.vn",
-      "published": "2026-12-14T10:41:15+00:00",
-      "summary": "Di seluruh negara, lebih daripada 192,000 orang yang dijangkiti HIV sedang menerima rawatan ARV.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fab1b0a9818b",
+      "title": "Pencegahan, kawalan, dan pembasmian malaria perlu dikekalkan secara berkala dan berterusan. - Vietnam.vn",
+      "published": "2026-12-13T10:34:50+00:00",
+      "summary": "Pencegahan, kawalan, dan pembasmian malaria perlu dikekalkan secara berkala dan berterusan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlRkd2NNY1ctOThoR3BfSlFCTGZtbEdLWWRXdEZqc0Zzc2kwb0tBdkllSEtwZlpaNlFMZTB1TVNDTUlLMnpCWmgxZmdORU5mRkpWZmhSU0ZGcHVMWnIxSklYVFRHMkFJQW9xU3RRM2JfbzNIUVhMVTFmcHE5OGpZQ1ZqdV9fSTUyQXc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVZXdHpfeFVvdExUNi1EcXI3OTBMb1gwS0hhQ3V6cHo2QjB0Z2FOaTZaNG1UX1RqUmduNm9ZMm9sNFZ2U1p5TzktSmFucW82QjhPX1AwTlNkenFnWllsSTdldGE2NEdBZEJLQ2FmaTRSQXZWNTZxd3hfWlpuQlBhWFNqR0pHZnNwQW1VZl9MNk9tNjA5NmE3NDR4YjRBSGNZ?oc=5"
         }
       ],
-      "query": "Jangkitan HIV"
+      "query": "malaria"
     },
     {
-      "id": "0067644f2170",
-      "title": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas. - Vietnam.vn",
-      "published": "2026-12-16T15:22:11+00:00",
-      "summary": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9520a0520ca4",
+      "title": "AWANI Pagi: Penguatkuasaan penuh Akta Profesion Kesihatan Bersekutu 2016 [Akta 774] - Astro Awani",
+      "published": "2026-12-11T01:05:58+00:00",
+      "summary": "AWANI Pagi: Penguatkuasaan penuh Akta Profesion Kesihatan Bersekutu 2016 [Akta 774]&nbsp;&nbsp;Astro Awani",
+      "sources": [
+        {
+          "name": "Astro Awani",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNVVzWTgxck5tT1RJdl9nQlFrT19WN0tuVHhXN2dFS1FCTlFWUWJwSGQ2c3NMM0xuaURPM2NEbHB4UUgySTNfZVlPODI4djF0R2xRTXNneXFVNzZ3TUNrRGVIR1pZR0RBNW5XQnBZUU9Fei13U2dYeWVfVmtnZzRrUnB6TTBna2pzSXdXSTZRNWp1MnVqWldXQnZUWjJBWW5nVjdWTEJJRmxnTWZjYkVnbnZLVQ?oc=5"
+        }
+      ],
+      "query": "malaria"
+    },
+    {
+      "id": "e44f9662fcab",
+      "title": "Pendedahan berpanjangan bunyi bising boleh tingkatkan risiko strok - Pakar - Berita Harian",
+      "published": "2026-12-16T08:17:36+00:00",
+      "summary": "Pendedahan berpanjangan bunyi bising boleh tingkatkan risiko strok - Pakar&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaW1KNkpXQmtnaUk3bWxVa3RqU0dYNHo1X0ZVNl9xOXZ2elZkbGV3MExOQVJWT0JDcV90QUVGM0Z6c1VjQ0NlY3BsMEZMQ1VwRk1hR1pmMHBvZXFVaU8wdlBvRXhtQzJyS1N1ODNfUllmcGJMLURUS2dFMnlPeDRzOUZXRlE2NjUwa2ViclY3anZrT18xYk8zUUROV2ZvMEFQRVZTZGxmZ1FZbmstNy1DM05URFJCS09CMDFaUEx5NVlfLTdsM2hzNdIByAFBVV95cUxOaW1KNkpXQmtnaUk3bWxVa3RqU0dYNHo1X0ZVNl9xOXZ2elZkbGV3MExOQVJWT0JDcV90QUVGM0Z6c1VjQ0NlY3BsMEZMQ1VwRk1hR1pmMHBvZXFVaU8wdlBvRXhtQzJyS1N1ODNfUllmcGJMLURUS2dFMnlPeDRzOUZXRlE2NjUwa2ViclY3anZrT18xYk8zUUROV2ZvMEFQRVZTZGxmZ1FZbmstNy1DM05URFJCS09CMDFaUEx5NVlfLTdsM2hzNQ?oc=5"
+        }
+      ],
+      "query": "masalah jantung"
+    },
+    {
+      "id": "0f2c8a6a5456",
+      "title": "Empat lelaki didakwa tipu tawaran darjah kebesaran Selangor - Newswav",
+      "published": "2026-12-14T06:15:00+00:00",
+      "summary": "Empat lelaki didakwa tipu tawaran darjah kebesaran Selangor&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS2pfV3RpODY1MHZ0ck10dGNQNGpOWDh2RUVKTllTOTFza2R0TkJEaVExb055SktFMzZlbTA5dXJRQkJ2SXd6dmdIdnVRbngtTk1iN3MwbEw5T3VDMVNyM2lDWExxZnlybm5Ec0QwWHhsazlZaGt1NnRZMEJoVmV1V044WFRGU3hKYWFlZVZ1UFduTVVHMUlkR09rZXV0MmFNYVE?oc=5"
+        }
+      ],
+      "query": "masalah jantung"
+    },
+    {
+      "id": "21ec06cf4a98",
+      "title": "Bolehkah seseorang 'tidur terlalu lama'? Apakah kesan tidur berpanjangan terhadap kesihatan anda? - BERITA Mediacorp",
+      "published": "2026-12-13T03:32:00+00:00",
+      "summary": "Bolehkah seseorang 'tidur terlalu lama'? Apakah kesan tidur berpanjangan terhadap kesihatan anda?&nbsp;&nbsp;BERITA Mediacorp",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd0tmOTAtN01mbEsxVk92NVpuVkFUSTNlWHU3M3pYdUVzXzBKNnRhcWZKeUZhd0xNS2RsSmJLclVIYXdMWnBFODI2aHlhbWpZYXdOOG8zOG1iNzI5WlpkQUZkQXJqMlJoTGNwSzhfTTVMeUVDTnJ3bzM5TENtZ2RjWUlMa0NpenUtRjNneFJyVTFZNndsQjhaN0N0TjhrU0hyNG1FdUw4SjlxZC0ta3cyd2ZyYUpKODZiRHFfVnhxUTU1SFRLTlgtZ0x3T3Y0bkQyWExfb2JwSQ?oc=5"
+        }
+      ],
+      "query": "masalah jantung"
+    },
+    {
+      "id": "421d51fd1c64",
+      "title": "Pulangku tanpa emak - Harian Metro",
+      "published": "2026-12-12T23:15:18+00:00",
+      "summary": "Pulangku tanpa emak&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lazhWcUE2TWQ5V2VRdnMyMGZvc2t0Vms1SDF4QnJudGdwZVVGUlNfS012NVlfQThpcm9SMXVxbnl1UW1pVk9IeEdJd09yWDFlcUtkdDZFLUNlUllFZFdPR2VUNEJ2a0c3UDMxOGc2WW1GWk1xR3fSAXtBVV95cUxNNTgzVHBSSk1YYnpTaTJ2QmV6RmZSaWpjbU15dVRFQWU3RWpESjdXQUJvYkZpV2pibGVkWm0tNklnWnZlWnJyOWJDOWRVa3c2YXk2eS0wYWZZSUFXdGtOWXlhOFp1YUhHQ09IQXF2OFZKclZFdE9BRmdJRXc?oc=5"
+        }
+      ],
+      "query": "masalah jantung"
+    },
+    {
+      "id": "ef808835e858",
+      "title": "Remaja hidap sakit jantung meninggal selepas dihukum squat 15 kali | Sinar Harian - Sinar Harian",
+      "published": "2026-12-12T23:15:00+00:00",
+      "summary": "Remaja hidap sakit jantung meninggal selepas dihukum squat 15 kali | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3JpNXMyck44MUtQaFdzRVUyQlpTV3FiSV9qbVJhaTFjRDhqRmtqbXgzT1FPcldFQXBkbldCQW9VbDk4aVVLNVpScHBIeTdqZWtpa2xwT3U2bnNWMlhVQkhjU2lBUFJqdUxha2pPYjM3WEswa3JIU21nbHFDQnNVM3NjWFpHX2F3RzhzTmxPVDJORExHakJoQUw2MTNRZ2sxcTh2RmNGNWRkZ292RXk2OEx6cnFwWTk0bHZr0gFcQVVfeXFMTXAyakZsTVJ4UFJZYUxaWl91b2FXLVMwUFAwRFJ1NVV1eE80ZktPcVR4T2N4TVRaY3ZMczl5WnVPYnMtR3BKN0NXOHlpMUQzTzh4TzM3aHhtMEVKV3o?oc=5"
+        }
+      ],
+      "query": "masalah jantung"
+    },
+    {
+      "id": "6b16318e078e",
+      "title": "‘Baru tahu ada penyokong, kemenangan ini untuk ‘syurga’ saya’ - Kosmo Online",
+      "published": "2026-12-12T14:35:00+00:00",
+      "summary": "‘Baru tahu ada penyokong, kemenangan ini untuk ‘syurga’ saya’&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOU81V01pR0otNFczbWJmaVMwa3lxbDZVMkZuQmp5M2wzT3lXRGlpWEx3MWo5RkVuSkRCc2lYai01MXBSNm1VWkF5czRMQjR3Tm1hTzRUY2NfU0k0bHNVaDdac3ZTWV8zd01xVDZ6b1FDZWY2aVZaYmZqaldFTXZ5cmsySmlNQ0xwa0EtSG9PRzhnY3YtRE9LYg?oc=5"
+        }
+      ],
+      "query": "masalah jantung"
+    },
+    {
+      "id": "fbe34f831275",
+      "title": "‘Kami perlukan RM90,000 demi jantung Alisha’ - Kosmo Online",
+      "published": "2026-12-12T00:45:00+00:00",
+      "summary": "‘Kami perlukan RM90,000 demi jantung Alisha’&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWZaNnRrMGdMclBlYVFMOUtsaGlSMm4zdzk2Z1BEWnNLbEwyemZuX1c5dVJLY2hwWW56cXo5Tnc3LVpBdXEyTjJzSnFSNXgyb1ZGOW8yOElhN19LYnM5WVEzM29qOXJBVzAxc1VCRElKLWk0V3ZzeVRzODN1dVl2cEsxbUg?oc=5"
+        }
+      ],
+      "query": "masalah jantung"
+    },
+    {
+      "id": "18f9a36d0261",
+      "title": "KKM pantau penjualan produk haram di TikTok - Buletin TV3",
+      "published": "2026-12-11T01:10:23+00:00",
+      "summary": "KKM pantau penjualan produk haram di TikTok&nbsp;&nbsp;Buletin TV3",
+      "sources": [
+        {
+          "name": "Buletin TV3",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMng1TDRHdEVMUjgzU2ZWYTNvVUxfdWszckFqUkZGS2FuYlI3VG9SaThqRDdNLXJvby1GVUxaTUgtVndJaTdicmVPQU1kTGl5bHpvaUhhU3JUN2dOQmFwaW9BWENxdkxHODZ5NjAzYUJBVWl1OTdmLVFIU0gxMWxjRTJRbFVFdw?oc=5"
+        }
+      ],
+      "query": "masalah jantung"
+    },
+    {
+      "id": "68822d43088c",
+      "title": "Sesi pasaran saham pada 15 Disember: Saham kecil dan sederhana melonjak ke harga siling mereka, tetapi Indeks VN masih jatuh disebabkan oleh VIC. - Vietnam.vn",
+      "published": "2026-12-15T12:26:34+00:00",
+      "summary": "Sesi pasaran saham pada 15 Disember: Saham kecil dan sederhana melonjak ke harga siling mereka, tetapi Indeks VN masih jatuh disebabkan oleh VIC.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVkJBdkU1dWRua3V0R09YckhGZ0Z2ZExYZTVoOEM1VnlpYXlUdTY0US02U01rWXlaX2lJNmU0am5YRkFQeklhLVl5bENySGVIa2w5d0F2TDhqRkJYc25lMTQ5d1QzSkNLUHQ2LUJhekZEcndHNlVITW4ybzZZTnN4bkVyN0w2bGFkMThZ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMTc3RWFtekFCZ1NDZjJWNnFSMnlFRmVuQWNwc1QyR1Nqa0hXcDhnMHFjcWRGTkptNkhSMmltaWdENDhJSk9nYUQyLUhOeUFfWUFXb0pZU1BVWGlMWEFtLWwwQk5KekR2cjBKNkxaVkxQRWhGZUlFWGhZekxLSXhGbkRIc1hZZ3lfMnhJMk9fWWdiZnpSM2Jjdm16ZU1Zc0hPeUF0cWhkcmRRWFlSX0E?oc=5"
         }
       ],
-      "query": "Jangkitan saluran kencing"
+      "query": "mata merah"
     },
     {
-      "id": "6e424768897d",
-      "title": "Elakkan kencing pada waktu malam dan dapatkan tidur yang lena berkat perubatan tradisional. - Vietnam.vn",
-      "published": "2026-12-16T07:21:21+00:00",
-      "summary": "Elakkan kencing pada waktu malam dan dapatkan tidur yang lena berkat perubatan tradisional.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2517d1de733d",
+      "title": "Jangan sorok jika ada tanda rubela | Sinar Harian - Sinar Harian",
+      "published": "2026-12-13T23:50:00+00:00",
+      "summary": "Jangan sorok jika ada tanda rubela | Sinar Harian&nbsp;&nbsp;Sinar Harian",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVEp3MzFBOE1reWptTnd3RWZ1czFGMGsxWmNJMUgwRFptd2p1a1lxaUJhcFk2Wm93WUJ0X0s5d2xhY0w2SElabGFudzV1SUprR1FRb3pERmpmNkV4MjgwTUdBbjdpdzhQa1pnWktMc09TOV9hSG02SFdfV3o1X3YzWloyTDVCSkp4Tk1vT0lXUDI?oc=5"
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnEzSnM0N0RWUGlNNU4taUpQZTl3YXFnNnZaOGdCOFZjNDd0aVZwVUEyaWVlai1JU1BKbmxrdlI1NVpCVEQ4Mk8zNlVXRU1JWExOMzFqWm5iNk16OVJlSXdURkJQd3FpaXJPaERzeDFMUHRXTVZ3VE9pQnJsWk1JQV8tVkNpNlJleHlWelQ4WXpLR3lmcWFJOVdqTGFLTUY0cUZ2RVBiQ0wtWHJw0gFcQVVfeXFMTzV3QmV2ekg1VFU3M1lHcGctNmxuNi1EdnZzWC1rYVZNYzRoSk1XZlR6WlJBMTBYdTA5OXdubERuc0xTb3Nuc1Fzd3JneFVzbVZ2MFprbEoyeC1GSzM?oc=5"
         }
       ],
-      "query": "Jangkitan saluran kencing"
+      "query": "mata merah"
     },
     {
-      "id": "0dffe75e60d2",
-      "title": "Can Tho menghabiskan 70 hari cuba menyelamatkan seorang budak lelaki berusia 14 tahun yang mengalami tiga serangan jantung. - Vietnam.vn",
-      "published": "2026-12-14T19:56:24+00:00",
-      "summary": "Can Tho menghabiskan 70 hari cuba menyelamatkan seorang budak lelaki berusia 14 tahun yang mengalami tiga serangan jantung.&nbsp;&nbsp;Vietnam.vn",
+      "id": "818f571e7c85",
+      "title": "Bukan Demam Campak Biasa! Ini Sebab Wabak Rubella Berisiko Besar Buat Ibu Hamil & Bayi Dalam Kandungan - Newswav",
+      "published": "2026-12-11T08:18:01+00:00",
+      "summary": "Bukan Demam Campak Biasa! Ini Sebab Wabak Rubella Berisiko Besar Buat Ibu Hamil & Bayi Dalam Kandungan&nbsp;&nbsp;Newswav",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYzc5bW05ODZvcW9CR193MDhpenpqMWJYQzIxUGlKbFJOaWlqOTQ1ZXowNllZcFdwME9vLUNXalBYRHhUWF9iMmtWb294ZkNZNlYybFE4SXFSejhZNUd2LWVtRVZ5SnNUMTU5SldkRkpoNlk0WVZ1TUJranUtejVNVGtreHE5dlB5WF9lNFhvLXVueVVQT1poYXpOdjc?oc=5"
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1BGNTdHaERtWUZjRGp0a2N4MTFEcElzeHBwQXhYR2M2SE9kVXRBcms1QWFtZHNaT0tYUzRUQUZLQ0RqSDhwMFZoZDJYM281Ym9fYm1nV21ZVGxlNWhXMGdsS1VNd3pDeFBiLXRsdmpFRjZ6c2xiQ092WUd6THhxMkM4U0tSX2p3SWVRNGlEV2lzM1M2MFhVUG5HaUR3NE9IVWU2b1VsR2Z5Um45c3FLVnhwcEVsTTQ?oc=5"
         }
       ],
-      "query": "Jangkitan saluran kencing"
-    },
-    {
-      "id": "f08909e5969b",
-      "title": "Hospital Besar Pusat Can Tho berjaya menyelamatkan seorang kanak-kanak yang mengalami serangan jantung sebanyak tiga kali menggunakan teknik ECMO. - Vietnam.vn",
-      "published": "2026-12-14T13:40:01+00:00",
-      "summary": "Hospital Besar Pusat Can Tho berjaya menyelamatkan seorang kanak-kanak yang mengalami serangan jantung sebanyak tiga kali menggunakan teknik ECMO.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd2dwNnAxSDItTkl6UGVBa1htdWRCZmY1bW1HWEpCd2VyN3pWNlE4ZkxRRWJ1TnFjZWhqa0lVV2Nzd3ZPSXo1RjFXbzlKOERmMmZFUDY0NXRDbGQyNFYybm54aUsyOWRNcDE3cU92NVRCWW8zQ21EYlpFb0FrX24yVXJXeDVGU1BEM29LalpmM1JMcFpBU1FVZjhFY2Q2a2pvYlladjVJTWxlX1RacFlSd1ZObks?oc=5"
-        }
-      ],
-      "query": "Jangkitan saluran kencing"
-    },
-    {
-      "id": "00e84238b0a7",
-      "title": "Lelaki menemui tumor pundi kencing selepas membuang air kecil darah tanpa rasa sakit. - Vietnam.vn",
-      "published": "2026-12-12T12:23:14+00:00",
-      "summary": "Lelaki menemui tumor pundi kencing selepas membuang air kecil darah tanpa rasa sakit.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUIzbDJhRk4xVXlEanFDUEdKOHBSR1NKMkU1b1p4RExWWEpXdDFJcHBhQ3JSMlotTW1TdUJ6TURXRnhXNWR2VlFkVnhBVkh5b21NUlIyemloVHRkaFUtbUtBUlFZV3R3ZU4tSWY2M3djeWlITm14a2FXdHppMEU5Qi1CLUNmS1V2d3pjNmFQV0dpU2tDRGZv?oc=5"
-        }
-      ],
-      "query": "Jangkitan saluran kencing"
-    },
-    {
-      "id": "77bee23cc595",
-      "title": "Endoskopi mengeluarkan belut sepanjang hampir 30cm dari pundi kencing seorang lelaki berusia 69 tahun. - Vietnam.vn",
-      "published": "2026-12-10T15:15:05+00:00",
-      "summary": "Endoskopi mengeluarkan belut sepanjang hampir 30cm dari pundi kencing seorang lelaki berusia 69 tahun.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGZyR095aXdhX09UeWFRWDN3YW9WUzhlUnJPYmlGWGJ4NGtLcHpsV3BpcVNFRVZWUUNwdWZMQTI2RFpacVNDa2dpMDFzeXhxT0xlQUpGOU1GZ1ljM044QlJhbmdjZEc5Nl82Rnl6ZjYtVGdac3hFaDg1eWY5c3NhMmlFdnlnXzBPc1hKVUZCMzZTcDhQZXBlSWVoLU9yRmc?oc=5"
-        }
-      ],
-      "query": "Jangkitan saluran kencing"
-    },
-    {
-      "id": "bdd78dfeb719",
-      "title": "Doktor menunjukkan tanda-tanda amaran sebagai punca utama kanser hati. - Vietnam.vn",
-      "published": "2026-12-13T15:40:05+00:00",
-      "summary": "Doktor menunjukkan tanda-tanda amaran sebagai punca utama kanser hati.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzh6anJ1QmxKejNXUlVqX1lYTnVrQ1RJclBiUEcwWnMtYi14ZUM1VWFJbzZmRDkxUU9qdExZbjc5TUlNc1VkQWhHOUhmS01YcUxXa2U5NWZUWUF1Vzd2Z3RramNSV2lHN19BX1g2QW1OSGRzSHZvY3JTUkI4SzBkUmRJUFB5YnBySkpIcklYWUVRSk5wdWxr?oc=5"
-        }
-      ],
-      "query": "Jangkitan virus hepatitis B"
-    },
-    {
-      "id": "b14fbbe4b210",
-      "title": "Persidangan Saintifik Antarabangsa \"Kemas Kini mengenai Penyakit Penghadaman dan Hepatobiliari pada tahun 2026\" - Vietnam.vn",
-      "published": "2026-12-12T22:41:05+00:00",
-      "summary": "Persidangan Saintifik Antarabangsa \"Kemas Kini mengenai Penyakit Penghadaman dan Hepatobiliari pada tahun 2026\"&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1NBSFNGLVNJZzgzb3JWcnBkcXhJQzRCdEdkSkhRNWlUSk1GdWJTdkZmZ1BBMEtsLTN2T0lxYS1sMDF3T25wQlhIZ1dWY3VJS2E0ejVLWjB0M0NLQmE4bzN5WnlqUDA5aGZKY0hHNTBQUEZ5cmlIOHl5VE4tazdVTXlvOER6a0lwa2UzTE5iUE1SSGc?oc=5"
-        }
-      ],
-      "query": "Jangkitan virus hepatitis B"
-    },
-    {
-      "id": "26c6606b155c",
-      "title": "Pencemaran udara dan cuaca sejuk meningkatkan risiko penyakit kulit yang berulang dan berkembang. - Vietnam.vn",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "Pencemaran udara dan cuaca sejuk meningkatkan risiko penyakit kulit yang berulang dan berkembang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZk54RDgwX0o2VE4yb0NkZEVKbG9NeC1MeUJ6cmptZHVVVXVwU3pSTDRjc3Z5REpqc08wSHljVEUtWGxpZGR2QVBZeDlQbDI5WW9iN0R4d0JERXlmS1oyNTZJdmxiNWpLTThYQkF2OEluSFY1OWVQZVR5bTdvWlJTdEFTWktLOHFRMktXZlVmbDBtNjJiUlpMQ1gxbUh3ZEZ6TDJUa01BN0ZpeWs?oc=5"
-        }
-      ],
-      "query": "Jerawat"
-    },
-    {
-      "id": "7b623f31992a",
-      "title": "Makeup Lebih Flawless, Ini 6 Moisturizer yang Cocok Dipakai Sebelum Makeup - Yoursay.id",
-      "published": "2026-12-10T07:50:00+00:00",
-      "summary": "Makeup Lebih Flawless, Ini 6 Moisturizer yang Cocok Dipakai Sebelum Makeup&nbsp;&nbsp;Yoursay.id",
-      "sources": [
-        {
-          "name": "Yoursay.id",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVBFTE1FWkoyTk9NRUdXNkw0c2h3eW9uRDFnamw2c1pVMDhtd19mVEY1OFhoWXlsakoxSTdXZlBnRnAwTHprVElSM3BhZExBY2k5OV9ZQkJTSDBZeWN4Wm1LYTYzekV5WXB3SG5mSzVEX2htUmhKbzBYY2RXR2EyRWpVa0E2YnZ4QVFUY1JzNTQ1YkNRTjJJTkpwVUEyVV9KYUZ5MnZMYkFyZW5BeEJ6WFRINEN5aUdrVFVuSjBCd0ZDVEdxWmfSAcsBQVVfeXFMUHRoczJTNmNkSnhoTTFOeWRTSmpBVTFocGJTOUdmR1pyVng5d1htT0VMTVV0TmxRajNEUWk4MFVRTXBkdWxNdkFSODBsSUF3SjlWZkFqUzVkYjE3b1Q4WEJ3bmFmSGMzS3U0OFpNa3VYcjdldE1nZkpDaUJiQ1dfdjhseW9YYkxqN29XVDZqNGRuWUJEMW1saVhLeXpVdDdnbG1rNkRUYTJyeGlZWmlBWDRSMWoyaTdxNlc0bW80cThzdGp5MzNKSnh5bkk?oc=5"
-        }
-      ],
-      "query": "Jerawat"
-    },
-    {
-      "id": "046ea4cbda98",
-      "title": "“Ramai Wanita Suka Cukur Licin” - Pakar O&G Kongsi Kebaikan Simpan Bulu Miss V [Video] - BuzzKini",
-      "published": "2026-12-10T06:50:55+00:00",
-      "summary": "“Ramai Wanita Suka Cukur Licin” - Pakar O&amp;G Kongsi Kebaikan Simpan Bulu Miss V [Video]&nbsp;&nbsp;BuzzKini",
-      "sources": [
-        {
-          "name": "BuzzKini",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLUxWMDJSbG9CNGRlNnBpaG1DcERVT2pIdjR3a21MM1VBc0o2aUV4TUJxdURIV0xXQzJuMlVGWUhwaDVSTlI5QzlOU1c5R0FJM2tBc0xZZWt5aEdmcnlnR2VrcjJFcWZRdVhrNVJrMHpBbGQ5aXNJdlVFNUFEMm5IbHIwMXdmcHhrTXA4U0hicGQ0a3FSQW0tcFNwNTA0eS1vYnl5UE1mZ0JCY29CZFZ5eDNUbk93LTQ?oc=5"
-        }
-      ],
-      "query": "Jerawat"
+      "query": "mata merah"
     }
   ]
 }
