@@ -1,7 +1,170 @@
 {
-  "generated": "2026-12-17T06:37:49.097090+00:00",
-  "count": 150,
+  "generated": "2026-12-17T13:46:59.268687+00:00",
+  "count": 153,
   "news": [
+    {
+      "id": "083836c456c0",
+      "title": "Jururawat berusia 33 tahun mengalami serangan jantung secara tiba-tiba, menimbulkan kebimbangan tentang sindrom kematian bayi secara mengejut.",
+      "published": "2026-12-16T15:22:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDRwZkNtYXJmSEk3V0h2Q3FvZ2o2R1FEb1BCMWU1Zm8wOVNSa29ja25iTWRZcF8zOU95OXhLc0Y5a21fblNKbjVfMDdaa3ZrV0tuU3lFdjY3VXhPR2JDUG5HcXpXMVFhZmEyRjFEdmhFRnl4X3FRSC1GejRCV3dNUU8ydkRGWGdranFwMGJqUUJnZUZ2TzktLWxpOVRvY2c0TS13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "Kebimbangan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd437e670052",
+      "title": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.",
+      "published": "2026-12-16T11:47:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4af8c434790c",
+      "title": "VNVC dan Moderna bekerjasama dalam penyelidikan vaksin dan pembangunan ubat kanser.",
+      "published": "2026-12-15T06:14:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0ZBNVdRZFFRUF9BNVF0YnBEdDNQa0ZOcHlPZ0gzRm1WeklrMTdOV1VxLWNyX2hpNFRsQ0FNSW8wekpKWGExaHVsbVBFakNiekROSVQta3dxUXhqTzhCamd3eFNrMlpjanV5dE16YkJ3bVhmZDlLczlDM0I4YzZ5QXhYY1BsRzlWZ08yalU3UV9DVlZpTVQ3VDRIdVgzd1VxVTBvRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7d7ad9b8d13",
+      "title": "Rundingan dalam talian: Keadaan kesihatan yang mendasari tidak boleh dipandang ringan ketika menghadapi selesema bermusim.",
+      "published": "2026-12-14T02:43:05+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObl93WVVuaG5waG8zT2hfeXZDRWYwb1BucmZtVVdhcUxpbTdFc1gzWHR6VmNJUTlxNm5aeThEU2xxbHdSaDZOdTF1QkdLNWRTV2RXeW9LRGFObFhMS2FDaVI5SkdDcDZuM3ltSzRQVUlyWUpsXzV2LWhMZ29NMDdKamJMcXZVWWVSSnU4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "f23d836f5127",
       "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.",
@@ -910,106 +1073,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQy1sS3pPM0dVQnBqbzlJbDF3cUZpOXZyd09tSWFfck9uWlNjb3dRN0tVX0NmdGpJWmFkbGdFU0Fsa3pqR01BeGd4Zmw2N05lMzlGNXI1V3ZhbW0xbjFmZ2Z0dmpidHh6Ukd5YXlIUmc1Q2VMdkl1SS01c1Zrc3hEVHkzODhFZUxoX2daOG5ieml6QVJLeHF3cUpxTTROT01IV3FaXzZ3ZTdfcjRLWGZ3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4af8c434790c",
-      "title": "VNVC dan Moderna bekerjasama dalam penyelidikan vaksin dan pembangunan ubat kanser.",
-      "published": "2026-12-15T06:14:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0ZBNVdRZFFRUF9BNVF0YnBEdDNQa0ZOcHlPZ0gzRm1WeklrMTdOV1VxLWNyX2hpNFRsQ0FNSW8wekpKWGExaHVsbVBFakNiekROSVQta3dxUXhqTzhCamd3eFNrMlpjanV5dE16YkJ3bVhmZDlLczlDM0I4YzZ5QXhYY1BsRzlWZ08yalU3UV9DVlZpTVQ3VDRIdVgzd1VxVTBvRQ?oc=5"
         }
       ],
       "keywords": [

@@ -385,12 +385,12 @@
     {
       "url": "/news/guaiacol/",
       "title": "Berita berkaitan Guaiacol",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 15
+      "count": 17
     }
   ],
   "/drugs/imiquimod/": [
@@ -421,12 +421,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Berita berkaitan Iohexol",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/insomnia/",
@@ -587,12 +587,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Berita berkaitan Pregabalin",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/pretomanid/": [
@@ -640,7 +640,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 15
+      "count": 17
     }
   ],
   "/drugs/sofosbuvir/": [

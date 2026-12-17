@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Guaiacol. 1 indikasi diramal."
 permalink: /news/guaiacol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # Berita berkaitan Guaiacol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Guaiacol?">
-<strong>Guaiacol</strong> kini mempunyai <strong>15 berita</strong> dan 1 indikasi diramal.
+<strong>Guaiacol</strong> kini mempunyai <strong>17 berita</strong> dan 1 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Guaiacol dengan berita kesiha
 <p><a href="{{ '/drugs/guaiacol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (15)
+## Berita berkaitan (17)
+
+### [Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5)
+
+---
+
+### [Rundingan dalam talian: Keadaan kesihatan yang mendasari tidak boleh dipandang ringan ketika menghadapi selesema bermusim.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObl93WVVuaG5waG8zT2hfeXZDRWYwb1BucmZtVVdhcUxpbTdFc1gzWHR6VmNJUTlxNm5aeThEU2xxbHdSaDZOdTF1QkdLNWRTV2RXeW9LRGFObFhMS2FDaVI5SkdDcDZuM3ltSzRQVUlyWUpsXzV2LWhMZ29NMDdKamJMcXZVWWVSSnU4?oc=5)
+
+2026-12-14 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxObl93WVVuaG5waG8zT2hfeXZDRWYwb1BucmZtVVdhcUxpbTdFc1gzWHR6VmNJUTlxNm5aeThEU2xxbHdSaDZOdTF1QkdLNWRTV2RXeW9LRGFObFhMS2FDaVI5SkdDcDZuM3ltSzRQVUlyWUpsXzV2LWhMZ29NMDdKamJMcXZVWWVSSnU4?oc=5)
+
+---
 
 ### [Tindak balas proaktif semasa musim puncak selesema dan peningkatan di banyak negara.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2ZxQjhlcjFDNGxhYTlXN3E4aWRQTTA0d01WSXg5VWtfSTl3Q0d6Qmo2VE9KQ3JtNnFrMzBoUkh0c0pQOGtQLWpLTTFyU3BFUnBtNm5JblRXWjhGSUZIZ3YxT3Z3RFZ3QlpEZEdwTDNxNW9LUnhqaWNyS0QzazFjVXBWWXRXRHQyX3ZCWUR4VUh5c29MdndHYlRMdDBFUDg?oc=5)
 

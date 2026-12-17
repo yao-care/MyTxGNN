@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Pregabalin. 6 indikasi diramal."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Berita berkaitan Pregabalin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Pregabalin?">
-<strong>Pregabalin</strong> kini mempunyai <strong>11 berita</strong> dan 6 indikasi diramal.
+<strong>Pregabalin</strong> kini mempunyai <strong>12 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Pregabalin dengan berita kesi
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (11)
+## Berita berkaitan (12)
+
+### [Jururawat berusia 33 tahun mengalami serangan jantung secara tiba-tiba, menimbulkan kebimbangan tentang sindrom kematian bayi secara mengejut.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDRwZkNtYXJmSEk3V0h2Q3FvZ2o2R1FEb1BCMWU1Zm8wOVNSa29ja25iTWRZcF8zOU95OXhLc0Y5a21fblNKbjVfMDdaa3ZrV0tuU3lFdjY3VXhPR2JDUG5HcXpXMVFhZmEyRjFEdmhFRnl4X3FRSC1GejRCV3dNUU8ydkRGWGdranFwMGJqUUJnZUZ2TzktLWxpOVRvY2c0TS13?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDRwZkNtYXJmSEk3V0h2Q3FvZ2o2R1FEb1BCMWU1Zm8wOVNSa29ja25iTWRZcF8zOU95OXhLc0Y5a21fblNKbjVfMDdaa3ZrV0tuU3lFdjY3VXhPR2JDUG5HcXpXMVFhZmEyRjFEdmhFRnl4X3FRSC1GejRCV3dNUU8ydkRGWGdranFwMGJqUUJnZUZ2TzktLWxpOVRvY2c0TS13?oc=5)
+
+---
 
 ### [Penghantaran makanan dalam talian: satu kebimbangan untuk ibu bapa.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVT2FOVEF5eTBFUUZ1eWRILUxObHFhOXJqRzltMXk4OG93OVY2T2lqMTJwcVlNRlhjMlE0aEh4OGhYclM4eDFCZmUwOVlpQmFPelFQaGxQcmJZRVhQMTFaQUxfaVhiS0cz?oc=5)
 

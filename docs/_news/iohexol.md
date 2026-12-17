@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Iohexol. 2 indikasi diramal."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Berita berkaitan Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Iohexol?">
-<strong>Iohexol</strong> kini mempunyai <strong>12 berita</strong> dan 2 indikasi diramal.
+<strong>Iohexol</strong> kini mempunyai <strong>13 berita</strong> dan 2 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Iohexol dengan berita kesihat
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (12)
+## Berita berkaitan (13)
+
+### [Jururawat berusia 33 tahun mengalami serangan jantung secara tiba-tiba, menimbulkan kebimbangan tentang sindrom kematian bayi secara mengejut.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDRwZkNtYXJmSEk3V0h2Q3FvZ2o2R1FEb1BCMWU1Zm8wOVNSa29ja25iTWRZcF8zOU95OXhLc0Y5a21fblNKbjVfMDdaa3ZrV0tuU3lFdjY3VXhPR2JDUG5HcXpXMVFhZmEyRjFEdmhFRnl4X3FRSC1GejRCV3dNUU8ydkRGWGdranFwMGJqUUJnZUZ2TzktLWxpOVRvY2c0TS13?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDRwZkNtYXJmSEk3V0h2Q3FvZ2o2R1FEb1BCMWU1Zm8wOVNSa29ja25iTWRZcF8zOU95OXhLc0Y5a21fblNKbjVfMDdaa3ZrV0tuU3lFdjY3VXhPR2JDUG5HcXpXMVFhZmEyRjFEdmhFRnl4X3FRSC1GejRCV3dNUU8ydkRGWGdranFwMGJqUUJnZUZ2TzktLWxpOVRvY2c0TS13?oc=5)
+
+---
 
 ### [Mengalami insomnia yang berpanjangan, wanita itu berulang kali mengalami episod berjalan dalam tidur.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTh4elI1YVplTFpDZU1TazFKdWE3TVktU3Q4R3QzQUhIOTJaQjFUUVY3T25hS1dLeXoyRldsdDRpSmNkQXFmcG0tZ0JfTHhfUE54QzZoRkpvNVVwMnAxV05kLWNncTdOajlJWXlCWEtyQS1HTjNjTU9ZWFZ6YjRDWWU5OHJPZWM?oc=5)
 

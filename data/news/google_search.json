@@ -1,135 +1,252 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-17T06:36:34.201862+00:00",
-  "count": 23,
+  "fetched_at": "2026-12-17T13:45:41.245986+00:00",
+  "count": 20,
   "queries": [
-    "Konjunktivitis rosasea",
-    "Kurap badan",
-    "Kusta",
-    "Laringitis",
-    "Leukemia mieloid",
-    "Limfoma folikular",
-    "Limfoma sel mantel",
-    "Limfoma sel-T kutaneus primer",
-    "Lipoma kolon",
-    "Liposarkoma",
-    "Malaria Plasmodium falciparum",
-    "Malformasi aorta",
-    "Malformasi arteriovenus pulmonari",
-    "Malformasi esofagus bukan sindromik",
-    "Mania gangguan afektif bipolar",
-    "Mastositoma ekstrakutaneus",
-    "Mesotelioma pleura malignan",
-    "Miasis",
-    "Mieloma sel plasma",
-    "Migrain dengan aura batang otak",
-    "Miopati visera familial",
-    "Neoplasma cauda equina",
-    "Neoplasma epiglotis",
-    "Neoplasma kolon",
-    "Neoplasma mieloproliferatif",
-    "Neoplasma pra-malignan",
-    "Neoplasma saluran aerodigestif atas",
-    "Neoplasma saraf trigeminal",
-    "Neoplasma sel B",
-    "Opsismodisplasia",
-    "Osteoartritis",
-    "Osteoporosis aruhan ubat",
-    "Osteoporosis pascamenopaus",
-    "Otitis media berjangkit",
-    "POTS",
-    "PRES",
-    "Pankreatitis",
-    "Pelekatan vitreus",
-    "Penyakit Paget payudara",
-    "Penyakit arteri koronari",
-    "Penyakit buah pinggang hipertensif malignan",
-    "Penyakit esofagus",
-    "Penyakit fibrosistik payudara",
-    "Penyakit jantung pulmonari akut",
-    "Penyakit kardiovaskular",
-    "Penyakit kuning obstruktif",
-    "Penyakit mata",
-    "Penyakit paru obstruktif",
-    "Penyakit renal hipertensi malignan",
-    "Penyakit renal hipertensif malignan",
-    "Penyakit simpanan lisosom dengan penglibatan rangka",
-    "Penyakit trombotik",
-    "Pneumosistosis",
-    "Polio bulbar",
-    "Porfiria hepatik",
-    "Preeklampsia",
-    "Rabdomiosarkoma",
-    "Rabdomiosarkoma embrionil jenis botrioid pada faraj",
-    "Radang paru-paru streptokokus",
-    "Refluks duodenogastrik"
+    "penyempitan arteri koronari",
+    "perforasi ulser peptik",
+    "pergantungan nikotin",
+    "perikoronitis",
+    "pielitis",
+    "pielonefritis",
+    "pielonefritis xantogranulomatosa",
+    "pilorospasma",
+    "plag septisemik",
+    "pneumonia streptokokus",
+    "polimikrogiria parieto-oksipital parasagital bilateral",
+    "polip dubur",
+    "polip endometrium",
+    "polip pita suara",
+    "polip rahim",
+    "porfiria intermiten akut",
+    "pra-eklampsia",
+    "pre-eklampsia teruk",
+    "preeklampsia ringan",
+    "priapisme",
+    "proktitis",
+    "pseudoakondroplasia",
+    "psikosis",
+    "purpura trombositopenik",
+    "purpura trombositopenik trombotik",
+    "rabdomiosarkoma embrionik parameningeal",
+    "radang gusi",
+    "radang konjunktiva",
+    "radang larinks",
+    "radang pankreas",
+    "radang paru-paru pneumocystis",
+    "radang sendi reumatoid",
+    "radang tekak",
+    "radang tendon",
+    "renal hypoplasia",
+    "retinopati diabetik",
+    "reumatoid artritis",
+    "riket hipofosfatemia keturunan",
+    "rinitis",
+    "rinosinusitis kronik",
+    "sakit jantung",
+    "sakit kepala migrain",
+    "sakit tulang ekor",
+    "salmonelosis",
+    "sariawan mulut",
+    "sarkoma Kaposi",
+    "sarkoma hati",
+    "sarkoma vulva",
+    "sciatica",
+    "scleroderma",
+    "sekatan duodenum",
+    "selesema",
+    "selsema biasa",
+    "senak perut",
+    "serangan jantung",
+    "siatika",
+    "sindrom Aarskog",
+    "sindrom Lesch-Nyhan",
+    "sindrom Malan",
+    "sindrom May-Thurner"
   ],
-  "failed": 3,
+  "failed": 11,
   "news": [
     {
-      "id": "77d64a3d6118",
-      "title": "Gatal yang berterusan mendedahkan mutasi gen JAK2 dan trombositosis. - Vietnam.vn",
-      "published": "2026-12-15T08:49:58+00:00",
-      "summary": "Gatal yang berterusan mendedahkan mutasi gen JAK2 dan trombositosis.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d42756cf3504",
+      "title": "Seorang wanita berusia 29 tahun hampir menjadi buta kerana satu tabiat biasa. - Vietnam.vn",
+      "published": "2026-12-15T23:19:14+00:00",
+      "summary": "Seorang wanita berusia 29 tahun hampir menjadi buta kerana satu tabiat biasa.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQmFSVlFTMlptN1dmRlVIa3RGc0NwZXVEUWxyTlFfamYyTzJmUmhJQ3BLVVJPQkN1UUhVNHBvOEhjNXpJYzBkNElDdnFvb2ZDZE9Ia1o0VmJRODRHLWYtLWJwanhjLW9vX0pUSmtTSmtxRTVLeDQxSW9wZWVJdkdjelcza2dKU0pUVmlhMWhR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdm04VFYzQ1JVeHI3bC1NaDZSSDYwYWhjQ2I2Z0c5MF9oR3NPeUZPSHpaTmw1UTI4eUUzWVBOTF9aV25mVERFUGJJY2djZFFJZ25DUi1laVFBQm1LNFA1NHRXZG81RnlRTF9iVlc2MDEzVWQtcHhMT3hjaDN4amlILVY5UlUtNzly?oc=5"
         }
       ],
-      "query": "Neoplasma mieloproliferatif"
+      "query": "rinosinusitis kronik"
     },
     {
-      "id": "228e71714313",
-      "title": "Artroskopi serentak kedua-dua lutut untuk pesakit dengan jantung terletak di sebelah kanan. - Vietnam.vn",
-      "published": "2026-12-17T04:31:21+00:00",
-      "summary": "Artroskopi serentak kedua-dua lutut untuk pesakit dengan jantung terletak di sebelah kanan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fd437e670052",
+      "title": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun. - Vietnam.vn",
+      "published": "2026-12-16T11:47:11+00:00",
+      "summary": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbk1qQlUtVjZ4VHcxRGxrdlNDcTJJWXEzOUhRdW1xWFZtc3dwLWh3N3BPZ1AtZFdCZ0NlMlFJcjFoT2ZzRU1qLWNHUnZKelZHX00xZHBvRmlRQ0xQa1ZEQlFpUXBFZU1hTUx5Z1dQM2MzTTJwd0NpaWNqOGRwbXBoTFZ4bllvOTAzNVdtcF9xY080MVJLQ2NpYlgySGJEdXFGalJ3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5"
         }
       ],
-      "query": "Osteoartritis"
+      "query": "selesema"
     },
     {
-      "id": "d12c7168cac0",
-      "title": "Meningkatkan kualiti penjagaan kesihatan untuk warga emas di wad Ngoc Ha. - Vietnam.vn",
-      "published": "2026-12-15T07:16:43+00:00",
-      "summary": "Meningkatkan kualiti penjagaan kesihatan untuk warga emas di wad Ngoc Ha.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4af8c434790c",
+      "title": "VNVC dan Moderna bekerjasama dalam penyelidikan vaksin dan pembangunan ubat kanser. - Vietnam.vn",
+      "published": "2026-12-15T06:14:00+00:00",
+      "summary": "VNVC dan Moderna bekerjasama dalam penyelidikan vaksin dan pembangunan ubat kanser.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUTFnRk1vd3hjREVuTV9Ja2VsbXpqVC1IalliekJQX0hCNFRyZmFnZ3RYc1phSDRZZnB4bzdjak9xak5lUGpNVHZtVkNHcE9tcGhLbHdmX0hDcjhrQ2gwMWhaZmpldXR3dFdkQVJfZ3AwY1phMThVNmkyS3RBUlAydWRuVjRLQWh1UzRBaERJcVEyQXc0cWoxbHhVLW5iQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0ZBNVdRZFFRUF9BNVF0YnBEdDNQa0ZOcHlPZ0gzRm1WeklrMTdOV1VxLWNyX2hpNFRsQ0FNSW8wekpKWGExaHVsbVBFakNiekROSVQta3dxUXhqTzhCamd3eFNrMlpjanV5dE16YkJ3bVhmZDlLczlDM0I4YzZ5QXhYY1BsRzlWZ08yalU3UV9DVlZpTVQ3VDRIdVgzd1VxVTBvRQ?oc=5"
         }
       ],
-      "query": "Osteoartritis"
+      "query": "selesema"
     },
     {
-      "id": "2127899da5d1",
-      "title": "Pankreatitis akut disebabkan oleh batu karang; sista ovari tambahan ditemui pada gadis muda. - Vietnam.vn",
-      "published": "2026-12-14T08:22:38+00:00",
-      "summary": "Pankreatitis akut disebabkan oleh batu karang; sista ovari tambahan ditemui pada gadis muda.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b7d7ad9b8d13",
+      "title": "Rundingan dalam talian: Keadaan kesihatan yang mendasari tidak boleh dipandang ringan ketika menghadapi selesema bermusim. - Vietnam.vn",
+      "published": "2026-12-14T02:43:05+00:00",
+      "summary": "Rundingan dalam talian: Keadaan kesihatan yang mendasari tidak boleh dipandang ringan ketika menghadapi selesema bermusim.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTR6RHg0M0E4cTBNNGpQdmxFVFo4bVBJc1N5MVlGZG4zeG9hNlRVOWN5Wl96M3E1VDNuUHN0cVlSSU1mY0l2UlFjb01QT1hRQW5XemlBZnZYRTZvV3dLZHhJT01OdDRJdWgyYndLVXd6d0dXRk5heW1FU1NBNTY0dzNvanV2QU5nWTBMZDRZWmtkX09kdXVOVGFB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObl93WVVuaG5waG8zT2hfeXZDRWYwb1BucmZtVVdhcUxpbTdFc1gzWHR6VmNJUTlxNm5aeThEU2xxbHdSaDZOdTF1QkdLNWRTV2RXeW9LRGFObFhMS2FDaVI5SkdDcDZuM3ltSzRQVUlyWUpsXzV2LWhMZ29NMDdKamJMcXZVWWVSSnU4?oc=5"
         }
       ],
-      "query": "Pankreatitis"
+      "query": "selesema"
     },
     {
-      "id": "747c86b05646",
-      "title": "Perubahan cuaca, peningkatan pencemaran: Berhati-hati dengan pelbagai penyakit. - Vietnam.vn",
-      "published": "2026-12-14T23:18:18+00:00",
-      "summary": "Perubahan cuaca, peningkatan pencemaran: Berhati-hati dengan pelbagai penyakit.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d2e41b150b87",
+      "title": "Jerman catat peningkatan jangkitan mpox - Berita Harian",
+      "published": "2026-12-14T00:23:26+00:00",
+      "summary": "Jerman catat peningkatan jangkitan mpox&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdC11STd4LVFkRy1SS1FiUVhaUmYtUEdTMWdkMFFudkxOREVxQVBPU05HNV9LQ055LWgzdGR1MFc5QXFnMU5BcXRKcDh3MkI5aHRFQ0dlc2t4UlRQR1JycXZqamloM1NhdnRGQWhGeDVMb2psbVJEelZmeGxMTDlZYTh2LXZlc0tkT182SEZJc2JaeEFIcVc3dTk5eXRBTnBs0gGgAUFVX3lxTE90LXVJN3gtUWRHLVJLUWJRWFpSZi1QR1MxZ2QwUW52TE5ERXFBUE9TTkc1X0tDTnktaDN0ZHUwVzlBcWcxTkFxdEpwOHcyQjlodEVDR2Vza3hSVFBHUnJxdmpqaWgzU2F2dEZBaEZ4NUxvamxtUkR6VmZ4bExMOVlhOHYtdmVzS2RPXzZIRklzYlp4QUhxVzd1OTl5dEFOcGw?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "d232e2d96631",
+      "title": "Virus misteri sedang menular? | Sinar Harian - Sinar Harian",
+      "published": "2026-12-13T23:30:00+00:00",
+      "summary": "Virus misteri sedang menular? | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPektodHEzaFVNTTJQVXA0Q3pPNHZ6WkxiUmRobU1NaEpfdnM5RDg2bzBYX0FZLWtSZTQzakg1emhXWG5zbElPblNRcVRFcWdJWUFhcjR0SFlsVm9lTnpvbWZtMUdMdkRiV2N1d3VXTlVZWVlHY3lGUnRnSG95ejRQSmUxWmM5Tm9R0gFcQVVfeXFMTUxlN196RlBmQ3lDQ2ltX0xISDZNN2xYV2kwWURYcTJzSlBoQkJ2VTdXYUhabk8tbzBsOXl5THVRMjRmMTZiSUZqSmJOMldwLUF4NjNjbFF5S29lZDc?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "f5ddf7903236",
+      "title": "Hoe Yean buka langkah dengan dua emas - Newswav",
+      "published": "2026-12-13T13:39:01+00:00",
+      "summary": "Hoe Yean buka langkah dengan dua emas&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUFFGSHpKSXMzTGlNT1VRbkQyNXh2QktpUEdzSmlOekVxejEtbFpBUmdXY2x0eVEtb1RmX2Q3ZXNrVzRNZ1JMZGlTbGd0UkRtWUw0QVB0Vll5S2R1bDRweUNKLTNwM2Q5Yzk0RGc5NDNIWkQyYkppRGhqRXZQdnpvVnFFdHY?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "c375c6255766",
+      "title": "AS mahu menyediakan bantuan perubatan bernilai $200-300 juta kepada Iran. - Vietnam.vn",
+      "published": "2026-12-12T22:58:37+00:00",
+      "summary": "AS mahu menyediakan bantuan perubatan bernilai $200-300 juta kepada Iran.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa24xMTNUajRDTTB4ZmpMUWJSWUFSUXdtVzJsOU1mYkNtWmlmTDVIa1JQV1Jqd3FNSjN2X1NHbFFZdFJ3dzU1dEpZLTEwR1c4QTNuWTNmUk94amdpbXNDYnpaeEh1ZVpxaDBvc19tMHQ3Q1NDM0c3blRkVDV1aks2aGNnSXczeGtiSTlJQjR4bm9HUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNlU5bFZFZkFpMXRBcmFvOUlMNjFlOWVkeEFvaTdVR295ZWlod3p4Ri1hcFFsa0cwWHFHRTc0Nk9yOHBuSUxjQ3RfemJ0UUM2bTltbUF2WnhBYkNMT1k3eG9VLURaWFk4QldWbzB5cTg2bzc2aFV3SmtvSXdYMmtXbmJ2emxxZzhybjVWekJpdWE5SUU?oc=5"
         }
       ],
-      "query": "Penyakit arteri koronari"
+      "query": "selesema"
+    },
+    {
+      "id": "1460aa3e4910",
+      "title": "Iran memberi seluruh negara cuti tambahan sehari untuk menjimatkan bahan api. - Vietnam.vn",
+      "published": "2026-12-12T22:36:28+00:00",
+      "summary": "Iran memberi seluruh negara cuti tambahan sehari untuk menjimatkan bahan api.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDZXai10NnRvZW9pZ19qUHhXTEhZaXFISDFUR0cwTm5nVGtMckNyX09JcWJ3Y21PbUpVZVQzZ1hwSVFXZTd5U2NSMzBianJ3aTU0WGU0YnN3eEx4ZkZCZlJsdkpZWlEwT2lCQTE2aldOVjYxb0lpUWY4WnN1M1JJVndlbUF1cXBJY01VdklB?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "3fa9069b797e",
+      "title": "Hong Kong gantung import daging ayam itik dari County Cavan, Ireland - Harian Metro",
+      "published": "2026-12-12T02:55:32+00:00",
+      "summary": "Hong Kong gantung import daging ayam itik dari County Cavan, Ireland&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdm1xMHY5YUdWdW5PUm1NOEtKcDBvWDZIR1ZzOURVVk80eWNILXFrc3FxdjJ1YXlDYl9QXzg5Qy1YejFZNENmOVRSQ1RrV2xhWmU2X3I0SE01V0dva1MyeGNNMng5aG5DWXhtUzJRTEtLTjZWcDE2UVhGU0lKOFdSdUcyVkxaSFBqeTBOMXVrYzlkMDFONVotSlJCQXF2RWdhaXNHWk1EMmZyemdtdmQxUURmOFU1OU9CMXp2SU9fa1J2eUtSYzRuQWNEc2ZYTER30gHDAUFVX3lxTE02VERGTzlOQ0RCQ3M2UkhGbTU5MzU0QXZQSFBUcjMwU285bl83aF9xUWs3VjlaUlpuSTlMODh1Z1BBNlJuSktYbWw0QUZqYm9kMU9PcTloZnVVRzhvVl9jUGY4a0RhekJ1YWxhajRGWHpoNXV1LTdMUnNiVEJxbjd3eTROa2pLQnBPY0Z0bDZYMXZZamVneUluZVhuV1NNNHF3WUlLRHJ0YnZWcVNFa2RvaTBOclkzdnlGZEM1Q1ZaM014UQ?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "8c6311a09968",
+      "title": "Vaksin semburan influenza: Satu lagi pilihan untuk melindungi kanak-kanak daripada penyakit ini. - Vietnam.vn",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "Vaksin semburan influenza: Satu lagi pilihan untuk melindungi kanak-kanak daripada penyakit ini.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeVJFYUNBTUVUQUFKZDVBM2RKLW04YTNCUXRfVll5QWxKTnB2aTcwanVmU1JDZTJySWZlbU1jalVla3B2VUZsQUVuM3paNmxPcVc2OGdzLTNlOE95MDNFazE4Y0pFX0lhNjhheTNnNWNhUnRqMHp2VEpkY2V4Wk9iQmVRaUhjUQ?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "083836c456c0",
+      "title": "Jururawat berusia 33 tahun mengalami serangan jantung secara tiba-tiba, menimbulkan kebimbangan tentang sindrom kematian bayi secara mengejut. - Vietnam.vn",
+      "published": "2026-12-16T15:22:12+00:00",
+      "summary": "Jururawat berusia 33 tahun mengalami serangan jantung secara tiba-tiba, menimbulkan kebimbangan tentang sindrom kematian bayi secara mengejut.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDRwZkNtYXJmSEk3V0h2Q3FvZ2o2R1FEb1BCMWU1Zm8wOVNSa29ja25iTWRZcF8zOU95OXhLc0Y5a21fblNKbjVfMDdaa3ZrV0tuU3lFdjY3VXhPR2JDUG5HcXpXMVFhZmEyRjFEdmhFRnl4X3FRSC1GejRCV3dNUU8ydkRGWGdranFwMGJqUUJnZUZ2TzktLWxpOVRvY2c0TS13?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "fc8f79863900",
+      "title": "70 hari untuk menyelamatkan nyawa seorang budak lelaki berusia 14 tahun yang mengalami tiga serangan jantung. - Vietnam.vn",
+      "published": "2026-12-16T13:07:35+00:00",
+      "summary": "70 hari untuk menyelamatkan nyawa seorang budak lelaki berusia 14 tahun yang mengalami tiga serangan jantung.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOWZ6czRnNHZKbEFELWhtY21ybVJ3NEkxcUVWSnNPOEMybmR3dExLV3FNdFh4SnlCY1ltcVZJal9QSmlLeFNCVmJCbTFNbXJGZUQyQjd6STU3a3UwVElhSmVScTdNNk8yYXhSVm1PNU9Ea1FUcmVJMmFWdTVoZTlBZVRB?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "4e166cc51284",
+      "title": "Dua kanak-kanak kecil berada dalam keadaan kritikal selepas lemas; doktor sedang berusaha untuk menyelamatkan nyawa mereka. - Vietnam.vn",
+      "published": "2026-12-15T15:18:21+00:00",
+      "summary": "Dua kanak-kanak kecil berada dalam keadaan kritikal selepas lemas; doktor sedang berusaha untuk menyelamatkan nyawa mereka.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG9MWFFJek9iUUFUWmdjeXZYV2dLY0tOb0xpUTZvSWgtZzA2S2ZmZmI5X1NkSWVaQmd2RVRnMi1aT1UwbTk0TjMzZ1lDV3hxQy1LTXNLeTdpZUV4SERlTU5NbGFVVF9QZTlyRHRSaXJQOTBoSDNEV2RqS1VrYTBUTHlBNDNQNFlmQXotU2pNNFp4VjFlWDY3S2ZYOVl1ajFZbEotWUdWamNadWlrOGFLaXFtVQ?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
     },
     {
       "id": "17c006426cf3",
@@ -142,33 +259,7 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0JZam1MMjBGRGdpZXYtZzBVZ3N1THJBdFJ3SHh6Sy1IQUd4MDdRY3RjY2t4VGJnZTF0V0J3enM3WExwRk55ajFMV1IwTWFseWdxdm1Hek5JWm95YXYxYWc1VVc0bktMSGNLQXI3N2MwMlRXSVFHeVdMZVdkYVYwLTg4Z1Z2ODdZZHZQX0FoZ0dQSEhDOEMwMVNB?oc=5"
         }
       ],
-      "query": "Penyakit arteri koronari"
-    },
-    {
-      "id": "f23d836f5127",
-      "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang. - Vietnam.vn",
-      "published": "2026-12-16T15:22:12+00:00",
-      "summary": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "20fef25c7c05",
-      "title": "7,000 doktor telah menyertai latihan mengenai diagnosis, rawatan dan pengurusan penyakit kardiovaskular, buah pinggang dan metabolik. - Vietnam.vn",
-      "published": "2026-12-15T14:37:14+00:00",
-      "summary": "7,000 doktor telah menyertai latihan mengenai diagnosis, rawatan dan pengurusan penyakit kardiovaskular, buah pinggang dan metabolik.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObnQySlZfejdsaEQwZXNySlBQVWs1SnNKYXkyWlJNMGZoVXZoakZQSUFIUm9aYjNwWTliMUtYNDJPX0pDLUw2MjdieWx0QmZGakxnT2cycEwzVU5ZMFlDc1IwRGpQOTV0RllHTFc1bTM0Q0FWb2hmZlBwYmFITEZINzVwT0ZHc3VJa0hiRjVjUWRpak9QTVBCVzA0ek9RTnVrUUZJTzRoWlcxdEh2RFR0THF2STlXTFJyR3pkV2RvOFU?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
+      "query": "serangan jantung"
     },
     {
       "id": "ba4d9b192171",
@@ -181,189 +272,59 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXVLbW9yTzJOaG4xVkFWRjJmdFdGWmxSejh1WFJMQUhTblRhYkFiVXgtOExQU3FKY1EtbjZ6dWhBdWhoZDFqQVh2eWczOFl4YVVnRzdFRnBMQW0yS1llUXZ0TGtTTk01eVhwTUJ0WndfR29UTkZWV0ZhQ0wtRnNQUlRlXzlmM0ZSd0NVNlpjTkxqdFpCak0zczVB?oc=5"
         }
       ],
-      "query": "Penyakit kardiovaskular"
+      "query": "serangan jantung"
     },
     {
-      "id": "4f8b1d8d2bec",
-      "title": "Hospital Obstetrik dan Pediatrik Da Nang menyediakan pemeriksaan perubatan, mendermakan peralatan perubatan dan mengagihkan 500 bungkusan hadiah di komune Dong Giang. - Vietnam.vn",
-      "published": "2026-12-13T09:30:53+00:00",
-      "summary": "Hospital Obstetrik dan Pediatrik Da Nang menyediakan pemeriksaan perubatan, mendermakan peralatan perubatan dan mengagihkan 500 bungkusan hadiah di komune Dong Giang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPXzNmQkc2T1EyVWFQT0tGZHJuUWNaMGlIMllDZV9BNTZCamV5Z1BSclVUSFprRTdIX1pEcFhGNUJGZnBKeTdMbmJXVGhycHU5c3BLOWh1a2lVODJHS1lqZ2EwMFNsdnVPSEJvVjluTWF6ZVk0emZ3bGJMdWRZRGRxMEpyTTJ1Y1dxejFzNTNXc2R3WVZUYi1Pblk5N21WVWtUc1g0RGFxTW15UTg4S2dMSHFCRUwtYTNvQ0E?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "626856fe895c",
-      "title": "Adakah tidur terlalu lama merupakan tanda amaran masalah kesihatan? - Vietnam.vn",
+      "id": "67a4888d38b3",
+      "title": "Pusat Perubatan Wilayah Van Chan berjaya menyelamatkan seorang pesakit yang mengalami serangan jantung kritikal. - Vietnam.vn",
       "published": "2026-12-13T08:00:00+00:00",
-      "summary": "Adakah tidur terlalu lama merupakan tanda amaran masalah kesihatan?&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Pusat Perubatan Wilayah Van Chan berjaya menyelamatkan seorang pesakit yang mengalami serangan jantung kritikal.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WRGhBWVJ5QlBrZjdjdU1USmtHQVJlRTVLejRWWlJRX0J4dGJIeUo1b0ZJTTd3RktfNzRab0xKdUV1NHJtcWwxYTFLdHFzUDFqX0pfbVh1Z3BodE9aOF80VXVpdVlRMmpXZVJtSnAzcXhZLUxETmtWMUViWm0wQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb0F0NE5SQVNLMk84TXhTNmdjQ01DX3NtRDhJYkFZVVRDd3J1M095TzZ1SGtERVBiOGxvRnNSeWJMYzBNZmU2TDhBYXpxQWFTR1B3Z3ZEVGZ3TDJBU0UxM3dFVFR1cndyZWs5dGVUTGFJQ2pINURwRVhwTGxtUnp4Rm9wQ252d08yRGlldllfcXRJQThfMFVjcGY0eERqVmVQZV8zUFo4ejlac2EzYjRqS3BR?oc=5"
         }
       ],
-      "query": "Penyakit kardiovaskular"
+      "query": "serangan jantung"
     },
     {
-      "id": "299ecfe1d138",
-      "title": "\"Membersihkan\" aliran saluran darah: Kawal LDL-C lebih awal untuk mengurangkan risiko kejadian kardiovaskular. - Vietnam.vn",
-      "published": "2026-12-13T04:37:27+00:00",
-      "summary": "\"Membersihkan\" aliran saluran darah: Kawal LDL-C lebih awal untuk mengurangkan risiko kejadian kardiovaskular.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNF9fSnhtbnRYcnBRZ2JqQWNCSDgyTUlkc3ZCVm4wdlhWUnB0TWF6Rzc2ZHlmdVEtQnp2Q25sOTZucjl1Y2FTMm9ZTHhGNVlYZDM5ZW80djdkZVpOVUNIZThzUmdrVUtUWkVaR2F3LUZaakJWTEtKaEVySEw4VkE2X0xXamtwS3RuNDZBTEZsYXR6Z095U2ZhNS16WTE3OUM5TnFzQUYwRkZrTU5lUmc?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "4e3734fb38b8",
-      "title": "Menyediakan penjagaan kesihatan untuk warga emas dari peringkat akar umbi. - Vietnam.vn",
+      "id": "d8189d239cc9",
+      "title": "Troponin I vs Troponin T: Perbezaan Ujian Jantung - Kantesti - AI Blood Test Analyzer",
       "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Menyediakan penjagaan kesihatan untuk warga emas dari peringkat akar umbi.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Troponin I vs Troponin T: Perbezaan Ujian Jantung&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FV2RJa3ZYOEhTejg4OWpmQnhUWFNBNEszczBvNW1IUHRwbVVYQWpXd2JsUW42WUN5bWp3UVNkQXFFQW5RV181Y29PLXNKc3FwY01QVkJZX0dQSE9zRFFMNnRKZzlkVTZ2dl9Rc0xiTFRhUVJzX2lZVGdLQm0?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1I3NnR4WFExbXk2SjZFQmhRbWc4alBYN3pVRExUdkVhNlhLSEVCMmdZZ0dkYThRR1JKQWJEWkRaN3dDV2tCM0ZHeFRMOHI5OFhNYlk2eHdNcHBZQ1piNl9zTy1jTXdyNlF0ZTZibTVnOU1oWWd5U3VhVjRfVnE1TjU2RUhHSFhvTExBa0J6U0M?oc=5"
         }
       ],
-      "query": "Penyakit kardiovaskular"
+      "query": "serangan jantung"
     },
     {
-      "id": "073830c1ae9b",
-      "title": "Hospital Besar Wilayah Thanh Hoa sedang meningkatkan aplikasi sains dan teknologi untuk manfaat pesakit. - Vietnam.vn",
+      "id": "cba3df3c6bd5",
+      "title": "Vaksin kayap sedang diuji untuk menguji potensinya dalam mengurangkan strok. - Vietnam.vn",
       "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Hospital Besar Wilayah Thanh Hoa sedang meningkatkan aplikasi sains dan teknologi untuk manfaat pesakit.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Vaksin kayap sedang diuji untuk menguji potensinya dalam mengurangkan strok.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcktOSkJpMHlXN2NxVXNOZjl4NUxDRzZQVUg3U1h3Zm5IaEdQV3R0TkRnUS1mQzJvRmJOU25TNENZRl9vRXNVSnN5aWd2MEs5UlN6emJIMlJuX2prVklCR09Ca01sRFBLUkFOTHpYbEFzYmNfSWFPdmJhLXZRZGgyeGhLb2ZTdjU0NWZSU29pSGd6R2xlTWF0QW9BbW1OM2lVTXpWNU44NUM2Q3p4?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTlIWTRQdWpxakF3SlJwRFJhUGYySUh5bVhCUTV5TkZraWxvRW5vSnR5Y21VOHFXN3BUbTlYMzdxOGJKZk01T3F1YnEyUW5IaGhCeVNlMjZIekFzX0FDcTV1V2JCNERwMVFiQ0VKc1FxVVlaVWJPeXFKeHAyYmFTVlpHQTc1dklmbzZDMUlmZ3hfOGd4VkppUkppQWRwRmM?oc=5"
         }
       ],
-      "query": "Penyakit kardiovaskular"
+      "query": "serangan jantung"
     },
     {
-      "id": "15d3a518f8e6",
-      "title": "Novo memperkukuh perkongsian awam-swasta untuk bersama-sama mengurangkan beban obesiti. - Vietnam.vn",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "Novo memperkukuh perkongsian awam-swasta untuk bersama-sama mengurangkan beban obesiti.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9ab1a0627b1f",
+      "title": "Don McLean pencipta American Pie meninggal dunia pada usia 81 tahun - Harian Metro",
+      "published": "2026-12-11T03:49:04+00:00",
+      "summary": "Don McLean pencipta American Pie meninggal dunia pada usia 81 tahun&nbsp;&nbsp;Harian Metro",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQlpNRXZMVUNxMFpqc0xuWTJ2TzNUZDFZT0ZsVTIwVjBJLXdreEJSdjh5SjVEY3ZYbXdURjFvdTExZ2hkYmtjaERTTkFFNVg5SHZzOG1UbjZWV2gtZHdLZWZWd01MWkRWN0E3cnZPal9ybW5MZTdQZVNyZjRNTXRSd1NaZWoyS282RURxSjBmWkVDenB2?oc=5"
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1p0eXVOTm9VRlIya1pGd2l6YWlFTS1EeXVtT01TU1NGdlFaRnBxcmNrZzJGQ082VkJ4TW1xNUZLeWlpUzBMRVdUUjhfNWVpeTE5WWFRZnhINzJFVGtVc1NzZFBFOHVEX2hLNWlMQ190dDRIZmhVbE1JOTM2enp0TEJkOUF6MERORV9TRjVldGxYNjIwbDBicHpMbzhUUmEtVVNLUjlmcHdUdlVLT0NINkdySlphSE1WX0tvOGxEcGNGYUk0RV9rZjVWd3ZqbjBWRHfSAcQBQVVfeXFMUFZxbnpHT0hEeEdmcWtoWHVxUDlxZlJPT0JwbTk4SUNGTTRHN2tlQXA1TE1GbnNuSGd3RzB3TkV5Q2Y0QzM5WEtGNDd6clFBSzcyaklTWlBxVnVldFpkdHNDaEpXVS16Wk56UU43R2tacV9EYkd6NjR1Zmk1WlVGQjQ4YUNfdTJkNkJ3d1FrY1RWWWhTaW9FQTFLN0RQSXpYaDRNcmxEV0t5TWlrYjNMT3BONUdaUWdvYzNfY0lNM1FfaHMtVw?oc=5"
         }
       ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "a347b5970d3d",
-      "title": "Penjagaan perubatan kecemasan yang cepat, tanpa kos. - Vietnam.vn",
-      "published": "2026-12-11T05:37:42+00:00",
-      "summary": "Penjagaan perubatan kecemasan yang cepat, tanpa kos.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHM2g1ZWd6a2w3dEpnaUN3azR0Wmtod1BubTZMclJNdDBSMy1zeWJTdExXZkQ1VGtHSWNBaUJqQlRoSi1WdWhwSzFrdDJfQWdUMU9XSDh4a2lHQWFwQzFaUmpyRC1OSFRIMHFmVHR3Z00xV01NaWFjbw?oc=5"
-        }
-      ],
-      "query": "Penyakit kardiovaskular"
-    },
-    {
-      "id": "baf27c517fe3",
-      "title": "Hospital Besar Dong Do: Memperluas keupayaan perubatan khusus, bertujuan untuk penjagaan kesihatan yang komprehensif. - Vietnam.vn",
-      "published": "2026-12-15T12:59:07+00:00",
-      "summary": "Hospital Besar Dong Do: Memperluas keupayaan perubatan khusus, bertujuan untuk penjagaan kesihatan yang komprehensif.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbXBybHdra1pEdUI3enpWMjhFUDA4dVFiTlNvRTFJazQtTnV5RkY0aHlNajhaZzlObTRvT1lBdzRLd19WSzJ2TWtacTNpYjFndFpfdklBNW1lMUE2VzJVV2RkX1BTZ3lMZ0lPN05rYWxGT2FpQTlMd3FfQWxLVlZyWjdiaEZSS3NCNXhVaWZsWENjNi1rNGtYRmdzaV9haWp5dEhZOG53MEJiOTg3Rkk3cTdFcG5pQVRTYzFrWVNDdw?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "d7d385ada7a6",
-      "title": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan - TRDI.my",
-      "published": "2026-12-14T09:58:13+00:00",
-      "summary": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0FBLWZ0Zy15bkdjS09rN2xqOWxOREk4cXJyX01IOXBwcTdJaTVQWUpSZ0M3V1FiUUEwci1HSldubnQtd0ZEOVcwNTJQQlczb1FYR01ZZllvTTJmQVBodFowclA0U0otejZOeHVsSFcxaUM1VEhEb0hKXzNsLUhyRDhOeURlZ1NqWWlWcGx3WnFSZDU2RWtDTS1tdGxkYjZUVUJXaEdB?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "eb95a11d72bb",
-      "title": "Nha Trang bersinar terang semasa larian amal untuk laut dan pulau-pulau. - Vietnam.vn",
-      "published": "2026-12-12T22:24:44+00:00",
-      "summary": "Nha Trang bersinar terang semasa larian amal untuk laut dan pulau-pulau.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZW5MamUxd0g5dWVwSDZBSFZjR1ZUVEluR2hsal92Q2dnSEx5ZzF6OHQtbURtMVNRM0o5Y0NyLXYwOFQ0TkdRTm5RZFpyYV9leDhKZDQ2VWpHdEJuc3J0TFhROW9yQllvbGxlTlFONGRYZl9GRDkzY181RFYwQlIzdFkxcjg?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "0e0552dfcb57",
-      "title": "Majlis Perasmian Perlumbaan “Nha Trang Night Run Sanest, Sanvinest - BKH 2026” - Vietnam.vn",
-      "published": "2026-12-12T19:20:46+00:00",
-      "summary": "Majlis Perasmian Perlumbaan “Nha Trang Night Run Sanest, Sanvinest - BKH 2026”&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeDNDbXZ4YWZnT0dST2tGdGlTRHc3eC1HOUIwTjRqcnFPajRQUDVWLU00VnVkNHYzZnRMc2dkTkVFWXRfTW02YkRSV3ZYMVlpNTlfRU9kUXpwbVdUazhnUi1ta1ZUZ2hYQjc5UThKU2pVb3Bja2ZjTVd4Y0d3RGNuV1NXRW9CM1RFVjY1c3V3?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "f2bdae847b78",
-      "title": "Selepas membaca akhbar Tuoi Tre, guru itu telah mengumpul 40 juta VND untuk membantu seorang budak lelaki yang menghidap kanser yang ibunya lumpuh dan neneknya buta. - Vietnam.vn",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Selepas membaca akhbar Tuoi Tre, guru itu telah mengumpul 40 juta VND untuk membantu seorang budak lelaki yang menghidap kanser yang ibunya lumpuh dan neneknya buta.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2QySzVULVZKQU1VV2xNNVlfbTdzZUs4MFNreE5HbXpkME82aVd0X2luQl93OHRoeE5FX3VraktSQ3BvN1Zham5YVWMyckZtdXpiWkMxY0hCMHAwTGxMcnRpUlhINFQ3ckEwX2t3UVFFTUV1WTVSVXkwNGFJRlFYemZWNWFwX2I4ZHVVZlhsNjlKTFpvYXJibHVGMGdiUTlwTTlQZmRNeUNDSXM?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "6cd0485df558",
-      "title": "Majlis Perasmian Perlumbaan \"Nha Trang Night Run Sanest, Sanvinest - BKH 2026\" - Vietnam.vn",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Majlis Perasmian Perlumbaan \"Nha Trang Night Run Sanest, Sanvinest - BKH 2026\"&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRk9tZ2VPa2stdDF2N0c3VTVpVWFTSUdYM1ZVVFZ3OU1QYVlOYkMwM3g1WktKSFViSnhlbXR6bGQ1bEQ1aEs0T0lielVNbERyMFlKSl85SE51QWkyNDBxVDNwTDdkc3hBMzF1cjF4bnN4OGhNRVJIc2djRmFLU0ZmNEpXRlR0WUxpQ0tBNks1aHRXMC1x?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "bbd684771170",
-      "title": "Hospital Mata dan Dermatologi Ca Mau menerima sistem pengimejan fundus confocal DRS Plus. - Vietnam.vn",
-      "published": "2026-12-12T04:46:53+00:00",
-      "summary": "Hospital Mata dan Dermatologi Ca Mau menerima sistem pengimejan fundus confocal DRS Plus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd2hzYjN6d3ozd05pZDBpYWcxU2ZDdnFKUzl0VGh3Z01aLUVtMjlNcl82SE5XQm1FUmZzVEtuYUo5ZU4zUVV1Tkk2NVdUc3FkMzE2eThaWXVnNWppdHdJTllhSkNGVHczblVZY2NkWEhBTnBLal85YnFSMXZWMlNVQVUtbkp3VDFHaFlhVXVSdXNPLU9TQVVfRjFneXRSYWRpMHJzQ1dENVVqQjFERXc?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
+      "query": "serangan jantung"
     }
   ]
 }

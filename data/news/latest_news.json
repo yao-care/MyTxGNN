@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T06:36:28.175575",
+  "fetched": "2026-12-17T13:45:35.217461",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,37 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 14,
+  "total_items": 13,
   "items": [
+    {
+      "title": "Set Firm Date For Nationwide Vape Ban — MMA",
+      "url": "https://codeblue.galencentre.org/2026/12/set-firm-date-for-nationwide-vape-ban-mma/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-17T09:41:24",
+      "summary": "The cost of further delays will be measured not only in the health of our younger generation but also in rising expenditure, preventable diseases, and additional pressure on an already overstretched health care system. The post Set Firm Date For Nationwide Vape Ban — MMA appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "disease"
+      ]
+    },
+    {
+      "title": "From National Heroes To National Liabilities: How Quickly They Have Forgotten Us — Subspecialist",
+      "url": "https://codeblue.galencentre.org/2026/12/from-national-heroes-to-national-liabilities-how-quickly-they-have-forgotten-us-subspecialist/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-17T08:15:00",
+      "summary": "Throughout 2026, Malaysian public service doctors have been treated to a remarkable series of statements and administrative decisions. It is understandable that those who have never walked in our shoes may struggle to appreciate what we endure. The post From National Heroes To National Liabilities: How Quickly They Have Forgotten Us — Subspecialist appeared first on CodeBlue .",
+      "keywords_matched": [
+        "doctor"
+      ]
+    },
+    {
+      "title": "Madani’s Vape Legacy",
+      "url": "https://codeblue.galencentre.org/2026/12/madanis-vape-legacy/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-17T07:00:00",
+      "summary": "As the months went by, it became increasingly difficult to shake off the impression that the Madani government was paying lip service to a vape and e-cigarette ban. At least KJ made a serious attempt to introduce a generational ban on both tobacco and vape. The post Madani’s Vape Legacy appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
     {
       "title": "MOH Mulls New Incentive For Health Workers Posted To Sabah, Sarawak, Labuan",
       "url": "https://codeblue.galencentre.org/2026/12/moh-mulls-new-incentive-for-health-workers-posted-to-sabah-sarawak-labuan/",
@@ -78,76 +107,33 @@
       ]
     },
     {
-      "title": "Health Minister Exempts Liquid Nicotine From Poisons List",
-      "url": "https://codeblue.galencentre.org/2026/12/health-minister-exempts-liquid-nicotine-from-poisons-list/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-16T07:19:39",
-      "summary": "Health Minister Dr Dzul has gazetted an order exempting liquid nicotine from the Poisons List, enabling nicotine vapes to remain legal for adults' recreational use under Act 852. But sale of vape liquids packaged in bottles will be banned on Jan 1, 2027. The post Health Minister Exempts Liquid Nicotine From Poisons List appeared first on CodeBlue .",
+      "title": "Economic pressures, family conflicts and social media threaten children’s mental well-being, warns Wan Azizah",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/17/economic-pressures-family-conflicts-and-social-media-threaten-childrens-mental-well-being-warns-wan-azizah/247586",
+      "source": "Malay Mail",
+      "published": "2026-12-17T11:51:00",
+      "summary": "NILAI, Dec 17 — The family institution must be strengthened as the primary line of defence in addressing mental health i...",
       "keywords_matched": [
         "health"
       ]
     },
     {
-      "title": "A Strong Economy Needs Malaysians To Age Well — Muhammad Hafeez Basri",
-      "url": "https://codeblue.galencentre.org/2026/12/a-strong-economy-needs-malaysians-to-age-well-muhammad-hafeez-basri/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-16T06:00:00",
-      "summary": "If you’re 45 today, you’ll be about 64 in 2045. Looking after your health and fitness now can give you more choices about how you live then. The post A Strong Economy Needs Malaysians To Age Well — Muhammad Hafeez Basri appeared first on CodeBlue .",
+      "title": "‘Mr G’ identity must be verified before further action in RMAF drug probe, says Saifuddin Nasution",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/17/mr-g-identity-must-be-verified-before-further-action-in-rmaf-drug-probe-says-saifuddin-nasution/247574",
+      "source": "Malay Mail",
+      "published": "2026-12-17T09:57:00",
+      "summary": "TUMPAT, Dec 17 — Information on the identity of an individual known as ‘Mr G’, who is alleged to have been involved in s...",
+      "keywords_matched": [
+        "drug"
+      ]
+    },
+    {
+      "title": "Two years on, pregnant Malaysians abroad face agonising choices as citizenship reforms remain in limbo",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/17/two-years-on-pregnant-malaysians-abroad-face-agonising-choices-as-citizenship-reforms-remain-in-limbo/247555",
+      "source": "Malay Mail",
+      "published": "2026-12-17T08:41:00",
+      "summary": "KUALA LUMPUR, Dec 17 — Pregnant Malaysian women living overseas are weighing whether to risk their health by travelling...",
       "keywords_matched": [
         "health"
-      ]
-    },
-    {
-      "title": "Kulim Rep Demands Transparent Probe Into Teen’s Death After Alleged Medication Error",
-      "url": "https://codeblue.galencentre.org/2026/12/kulim-rep-demands-transparent-probe-into-teens-death-after-alleged-medication-error/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-16T04:02:46",
-      "summary": "Kulim assemblyman Wong Chia Zhen wants a probe into the death of Putera Adam, whose mother alleges oral gastric medication was administered through an IV line at Kulim Hospital. She says a medical officer appeared shocked at the houseman's actions. The post Kulim Rep Demands Transparent Probe Into Teen’s Death After Alleged Medication Error appeared first on CodeBlue .",
-      "keywords_matched": [
-        "medical",
-        "hospital",
-        "hospital"
-      ]
-    },
-    {
-      "title": "Police get six-day remand for Devid Udin in RMAF-linked drug probe",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/17/police-get-six-day-remand-for-devid-udin-in-rmaf-linked-drug-probe/247515",
-      "source": "Malay Mail",
-      "published": "2026-12-17T05:04:00",
-      "summary": "SHAH ALAM, Dec 17 — Devid Udin, the main suspect in a syndicate suspected of smuggling drugs using Royal Malaysian Air F...",
-      "keywords_matched": [
-        "drug"
-      ]
-    },
-    {
-      "title": "Anwar congratulates Bukit Mertajam Hospital staff on sustainability award",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/17/anwar-congratulates-bukit-mertajam-hospital-staff-on-sustainability-award/247514",
-      "source": "Malay Mail",
-      "published": "2026-12-17T05:01:00",
-      "summary": "KUALA LUMPUR, Dec 17 — Prime Minister Datuk Seri Anwar Ibrahim has congratulated staff at Bukit Mertajam Hospital on win...",
-      "keywords_matched": [
-        "hospital",
-        "hospital"
-      ]
-    },
-    {
-      "title": "Drug smuggling suspect Devid Udin back in Malaysia, police say Indonesian authorities want him too",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/17/drug-smuggling-suspect-devid-udin-back-in-malaysia-police-say-indonesian-authorities-want-him-too/247502",
-      "source": "Malay Mail",
-      "published": "2026-12-17T03:20:00",
-      "summary": "SEPANG, Dec 17 — Devid Udin, the main suspect in a drug smuggling syndicate that used military assets, was brought back...",
-      "keywords_matched": [
-        "drug"
-      ]
-    },
-    {
-      "title": "Police name three more suspects in military-linked drug case, identify ‘Michael’ as alleged leader",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/17/police-name-three-more-suspects-in-military-linked-drug-case-identify-michael-as-alleged-leader/247499",
-      "source": "Malay Mail",
-      "published": "2026-12-17T02:44:00",
-      "summary": "SEPANG, Dec 17 — Police are tracking down three individuals suspected of smuggling drugs using military assets, includin...",
-      "keywords_matched": [
-        "drug"
       ]
     }
   ]
