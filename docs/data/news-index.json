@@ -1,7 +1,72 @@
 {
-  "generated": "2026-12-17T13:46:59.268687+00:00",
+  "generated": "2026-12-17T19:20:07.821803+00:00",
   "count": 153,
   "news": [
+    {
+      "id": "de30ecbd9c65",
+      "title": "Mengalami insomnia yang berpanjangan, wanita itu berulang kali mengalami episod berjalan dalam tidur.",
+      "published": "2026-12-14T10:41:14+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTh4elI1YVplTFpDZU1TazFKdWE3TVktU3Q4R3QzQUhIOTJaQjFUUVY3T25hS1dLeXoyRldsdDRpSmNkQXFmcG0tZ0JfTHhfUE54QzZoRkpvNVVwMnAxV05kLWNncTdOajlJWXlCWEtyQS1HTjNjTU9ZWFZ6YjRDWWU5OHJPZWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "insomnia",
+          "keyword": "insomnia",
+          "related_drugs": [
+            {
+              "slug": "alprazolam",
+              "name": "Alprazolam",
+              "url": "/drugs/alprazolam/"
+            },
+            {
+              "slug": "chlordiazepoxide",
+              "name": "Chlordiazepoxide",
+              "url": "/drugs/chlordiazepoxide/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "midazolam",
+              "name": "Midazolam",
+              "url": "/drugs/midazolam/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "083836c456c0",
       "title": "Jururawat berusia 33 tahun mengalami serangan jantung secara tiba-tiba, menimbulkan kebimbangan tentang sindrom kematian bayi secara mengejut.",
@@ -776,71 +841,6 @@
               "slug": "vonoprazan",
               "name": "Vonoprazan",
               "url": "/drugs/vonoprazan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de30ecbd9c65",
-      "title": "Mengalami insomnia yang berpanjangan, wanita itu berulang kali mengalami episod berjalan dalam tidur.",
-      "published": "2026-12-14T10:41:14+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTh4elI1YVplTFpDZU1TazFKdWE3TVktU3Q4R3QzQUhIOTJaQjFUUVY3T25hS1dLeXoyRldsdDRpSmNkQXFmcG0tZ0JfTHhfUE54QzZoRkpvNVVwMnAxV05kLWNncTdOajlJWXlCWEtyQS1HTjNjTU9ZWFZ6YjRDWWU5OHJPZWM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "insomnia",
-          "keyword": "insomnia",
-          "related_drugs": [
-            {
-              "slug": "alprazolam",
-              "name": "Alprazolam",
-              "url": "/drugs/alprazolam/"
-            },
-            {
-              "slug": "chlordiazepoxide",
-              "name": "Chlordiazepoxide",
-              "url": "/drugs/chlordiazepoxide/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "cycloserine",
-              "name": "Cycloserine",
-              "url": "/drugs/cycloserine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "midazolam",
-              "name": "Midazolam",
-              "url": "/drugs/midazolam/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
             }
           ]
         }
