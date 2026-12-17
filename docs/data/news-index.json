@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-17T19:20:07.821803+00:00",
+  "generated": "2026-12-17T23:05:07.833408+00:00",
   "count": 153,
   "news": [
+    {
+      "id": "f23d836f5127",
+      "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.",
+      "published": "2026-12-16T15:22:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "de30ecbd9c65",
       "title": "Mengalami insomnia yang berpanjangan, wanita itu berulang kali mengalami episod berjalan dalam tidur.",
@@ -227,31 +252,6 @@
           "name": "common cold",
           "keyword": "selesema",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f23d836f5127",
-      "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.",
-      "published": "2026-12-16T15:22:12+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular disease",
-          "keyword": "Penyakit kardiovaskular",
-          "related_drugs": [
-            {
-              "slug": "streptokinase",
-              "name": "Streptokinase",
-              "url": "/drugs/streptokinase/"
-            }
-          ]
         }
       ]
     },
