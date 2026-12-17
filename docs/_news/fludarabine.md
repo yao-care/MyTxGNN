@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Fludarabine. 10 indikasi diramal."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Berita berkaitan Fludarabine
@@ -171,6 +171,16 @@ Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkx
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzh6anJ1QmxKejNXUlVqX1lYTnVrQ1RJclBiUEcwWnMtYi14ZUM1VWFJbzZmRDkxUU9qdExZbjc5TUlNc1VkQWhHOUhmS01YcUxXa2U5NWZUWUF1Vzd2Z3RramNSV2lHN19BX1g2QW1OSGRzSHZvY3JTUkI4SzBkUmRJUFB5YnBySkpIcklYWUVRSk5wdWxr?oc=5)
+
+---
+
+### [Selepas membaca akhbar Tuoi Tre, guru itu telah mengumpul 40 juta VND untuk membantu seorang budak lelaki yang menghidap kanser yang ibunya lumpuh dan neneknya buta.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2QySzVULVZKQU1VV2xNNVlfbTdzZUs4MFNreE5HbXpkME82aVd0X2luQl93OHRoeE5FX3VraktSQ3BvN1Zham5YVWMyckZtdXpiWkMxY0hCMHAwTGxMcnRpUlhINFQ3ckEwX2t3UVFFTUV1WTVSVXkwNGFJRlFYemZWNWFwX2I4ZHVVZlhsNjlKTFpvYXJibHVGMGdiUTlwTTlQZmRNeUNDSXM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2QySzVULVZKQU1VV2xNNVlfbTdzZUs4MFNreE5HbXpkME82aVd0X2luQl93OHRoeE5FX3VraktSQ3BvN1Zham5YVWMyckZtdXpiWkMxY0hCMHAwTGxMcnRpUlhINFQ3ckEwX2t3UVFFTUV1WTVSVXkwNGFJRlFYemZWNWFwX2I4ZHVVZlhsNjlKTFpvYXJibHVGMGdiUTlwTTlQZmRNeUNDSXM?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Sumber: [Kisah Dunia](https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3Z5N
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5)
-
----
-
-### [Patients Can Get Their Life Back With Innovative Medicines: PhAMA](https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/)
-
-2026-12-03 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Kaitan: “cancer” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
-
-Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Streptokinase. 5 indikasi diramal."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # Berita berkaitan Streptokinase
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Streptokinase?">
-<strong>Streptokinase</strong> kini mempunyai <strong>4 berita</strong> dan 5 indikasi diramal.
+<strong>Streptokinase</strong> kini mempunyai <strong>6 berita</strong> dan 5 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Streptokinase dengan berita k
 <p><a href="{{ '/drugs/streptokinase/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (4)
+## Berita berkaitan (6)
+
+### [Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Penyakit kardiovaskular</span>
+
+<span class="news-basis">Kaitan: “Penyakit kardiovaskular” → indikasi ramalan “peripheral vascular disease” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5)
+
+---
+
+### [7,000 doktor telah menyertai latihan mengenai diagnosis, rawatan dan pengurusan penyakit kardiovaskular, buah pinggang dan metabolik.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObnQySlZfejdsaEQwZXNySlBQVWs1SnNKYXkyWlJNMGZoVXZoakZQSUFIUm9aYjNwWTliMUtYNDJPX0pDLUw2MjdieWx0QmZGakxnT2cycEwzVU5ZMFlDc1IwRGpQOTV0RllHTFc1bTM0Q0FWb2hmZlBwYmFITEZINzVwT0ZHc3VJa0hiRjVjUWRpak9QTVBCVzA0ek9RTnVrUUZJTzRoWlcxdEh2RFR0THF2STlXTFJyR3pkV2RvOFU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Penyakit kardiovaskular</span>
+
+<span class="news-basis">Kaitan: “Penyakit kardiovaskular” → indikasi ramalan “peripheral vascular disease” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxObnQySlZfejdsaEQwZXNySlBQVWs1SnNKYXkyWlJNMGZoVXZoakZQSUFIUm9aYjNwWTliMUtYNDJPX0pDLUw2MjdieWx0QmZGakxnT2cycEwzVU5ZMFlDc1IwRGpQOTV0RllHTFc1bTM0Q0FWb2hmZlBwYmFITEZINzVwT0ZHc3VJa0hiRjVjUWRpak9QTVBCVzA0ek9RTnVrUUZJTzRoWlcxdEh2RFR0THF2STlXTFJyR3pkV2RvOFU?oc=5)
+
+---
 
 ### [Menggunakan AI pada gelang pintar untuk saringan awal penyakit kardiovaskular](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGRoNGp3dHZHUlVQZWV4TFdtZi00U1ppQmRIdzVBODNlZmM3aUlZZE90eGlCalhtb0tIZ016aF8wQVkyMFgzN25acVFOalZzS1JGMGxtQ01XWF9taEw3R2VYR29EUVQ3ak5CNkdQYnNmSXlMZm5yRjQ0TTBzZkdPLTJDR1pVQkpva2tJRmI3Y0ZWOVZFdThnZXhENFh5ODA?oc=5)
 
