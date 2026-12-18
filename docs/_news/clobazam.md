@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clobazam. 10 indikasi diramal."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Berita berkaitan Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clobazam?">
-<strong>Clobazam</strong> kini mempunyai <strong>6 berita</strong> dan 10 indikasi diramal.
+<strong>Clobazam</strong> kini mempunyai <strong>7 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clobazam dengan berita kesiha
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (7)
+
+### [Seven families affected by fires, natural disasters receive aid - Borneo Bulletin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Kaitan: “FIRES” → indikasi ramalan “Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)” (L5)</span>
+
+Sumber: [Borneo Bulletin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5)
+
+---
 
 ### [Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka - Borneo Bulletin](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzFNMEQtcVdPZEhVMk03alhuT2I3U1RzZlRtOTZ6Z01tR0ttdFBhckFnZVV2QkF0d002UUhGLS1nVU9XX29Mc2wwSUJuRWJQcDZNWlVjNUZHTWgwbUNWZWhvb2RadlRrV3FCank0WHktS3IwRG91UUFhYS1NTUhrZzVhT3ZSbUpXQW9Fd2hKaw?oc=5)
 

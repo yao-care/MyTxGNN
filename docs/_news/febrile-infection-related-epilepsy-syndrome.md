@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 6 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 7 berita, 1 ubat berkaitan."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>6 berita</strong> dan 1 ubat berkaitan.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>7 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “FIRES” dan menye
 </ul>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (7)
+
+### [Seven families affected by fires, natural disasters receive aid - Borneo Bulletin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5)
+
+2026-12-16
+
+Sumber: [Borneo Bulletin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5)
+
+---
 
 ### [Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka - Borneo Bulletin](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzFNMEQtcVdPZEhVMk03alhuT2I3U1RzZlRtOTZ6Z01tR0ttdFBhckFnZVV2QkF0d002UUhGLS1nVU9XX29Mc2wwSUJuRWJQcDZNWlVjNUZHTWgwbUNWZWhvb2RadlRrV3FCank0WHktS3IwRG91UUFhYS1NTUhrZzVhT3ZSbUpXQW9Fd2hKaw?oc=5)
 
