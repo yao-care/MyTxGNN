@@ -1,174 +1,473 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-18T02:43:52.938506+00:00",
-  "count": 8,
+  "fetched_at": "2026-12-18T08:46:53.336904+00:00",
+  "count": 31,
   "queries": [
-    "tumor payudara luminal A atau B",
-    "tumor rabdoid",
-    "ulser esofagus",
-    "ulser peptik",
-    "ulser peptik berlubang",
-    "ulser vulva",
-    "urtikaria alergik",
-    "urtikaria papular",
-    "urtikaria sejuk",
-    "usus tersumbat",
-    "vaginitis atrofik",
-    "varis esofagus berdarah",
-    "virus imunodefisiensi simian",
-    "vulvar melanoma",
-    "wabak septisemik",
-    "ADHD",
-    "ADHD jenis kurang perhatian",
-    "AIDS felin",
-    "AIDS kucing",
-    "ALCAPA",
-    "Adenokarsinoma mukinus rektum",
-    "Adenokarsinoma sel jernih ovari",
-    "Agorafobia",
-    "Alopesia",
-    "Alopesia areata",
-    "Amenorea",
-    "Anemia pramatang",
-    "Aneurisma septum interventrikular",
-    "Angina Prinzmetal",
-    "Arteriosklerosis intrakranial",
-    "Artritis bakteria",
-    "Artritis reumatoid",
-    "Atrofoderma vermikulata",
-    "Benign prostatic hyperplasia",
-    "Blok berkas cabang",
-    "COVID jangka panjang",
-    "Demam Mediterranean familial resesif autosom",
-    "Demam paratifoid",
-    "Dermatitis atopik yang degil",
-    "Dispepsia",
-    "Empiema pleura",
-    "Epiglotitis",
-    "Eritroderma iktiosiform kongenital",
-    "FIRES",
-    "Fibromatosis gingiva",
-    "Gangguan Hiperaktiviti Kurang Perhatian",
-    "Gangguan afektif bipolar manik",
-    "Gangguan afektif major",
-    "Gangguan distimik",
-    "Gangguan hipertensi",
-    "Gangguan kecemasan",
-    "Gangguan migrain",
-    "Gangguan obsesif-kompulsif",
-    "Gangguan pasca-bakteria",
-    "Gangguan pelepasan primer platelet",
-    "Hamartoma kondroid",
-    "Hemofilia simptomatik pada pembawa wanita",
-    "Hemoglobinopati",
-    "Hiperamilasemia",
-    "Hiperkolesterolemia familial homozigot"
+    "katarak diabetik",
+    "katarak kortikal",
+    "katarak matang",
+    "katarak nuklear",
+    "katarak senil",
+    "katarak warga emas",
+    "kecacatan septum jantung",
+    "kecederaan hati akibat ubat",
+    "kecelaruan bipolar",
+    "kegagalan ovari pramatang",
+    "kejutan anafilaktik",
+    "kekurangan adrenal",
+    "kekurangan faktor XI",
+    "kekurangan kalium",
+    "kekurangan kofaktor heparin 2",
+    "kekurangan piruvat kinase",
+    "kekurangan vitamin",
+    "kekurangan vitamin D",
+    "kekurangan vitamin D lapuk",
+    "kekurangan vitamin K pada bayi",
+    "kelenjar tiroid terlampau aktif",
+    "kemurungan neurotik",
+    "keratokonjunktivitis epidemik",
+    "keratokonjunktivitis epitelium punktat",
+    "keratopati neurotrofik",
+    "keratosis folikel songsang vulva",
+    "keratosis seboreik",
+    "keresahan",
+    "kerosakan hati akibat ubat",
+    "kesan pasca COVID-19",
+    "ketagihan nikotin",
+    "ketidakcukupan pankreas eksokrin",
+    "ketidakserasian kumpulan darah",
+    "ketuat",
+    "ketuat biasa",
+    "ketumbuhan",
+    "klaudikasi berselang",
+    "koksigodinia",
+    "kolitis Crohn",
+    "kompleks Carney",
+    "konjunktivitis atopik",
+    "konjunktivitis berjangkit",
+    "konjunktivitis hemoragik akut",
+    "konjunktivitis vernal",
+    "kontraktur Dupuytren",
+    "kor pulmonale akut",
+    "kor pulmonale kronik",
+    "koroideremia",
+    "lagoftalmos",
+    "laringotrakeitis",
+    "lemah jantung",
+    "lepra",
+    "lesi Dieulafoy",
+    "leukemia limfositik akut",
+    "leukemia monositik",
+    "limfangiektasia",
+    "limfogranuloma venereum",
+    "limfoma Hodgkin",
+    "limfoma MALT",
+    "limfoma sel B kutaneus primer"
   ],
   "failed": 3,
   "news": [
     {
-      "id": "f5a39fdeac63",
-      "title": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam. - Vietnam.vn",
-      "published": "2026-12-14T01:43:04+00:00",
-      "summary": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fcbfd458f475",
+      "title": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3NPclBqM1ZVTW5uMnNMWUgxZXV6LXVpSEtzcE5fN2RlUWdfQ0FUVGFlSWhreFdvS01iX0M3TTdKZ0R6UFotbkJKYk1HOVB5aUlHTmFJX0k5NW5vejdOMWVuSS0yalRxaEhfRFlITHluWmVYb2F2SG1taDVsbHZtWUFLSXFPT3FUZk1sMGR3?oc=5"
+        }
+      ],
+      "query": "kecederaan hati akibat ubat"
+    },
+    {
+      "id": "24d3419513d7",
+      "title": "Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal. - Vietnam.vn",
+      "published": "2026-12-17T01:18:07+00:00",
+      "summary": "Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM01wMExzdDFFcXJGUzRHV0ZlSUlZSVFTbEtweFJvOWJzV284Y2FUZEw4bVNkZF80dlltS3VqOF9Ud1E3Z2VnV2g1aFI4VXNHWEZJTGc0XzBrRks4RENENFc2bVkzZTdTRFU2RThwYUhXdXNnU3V0NEtjWEl3d2pfOVNNUlV4NVpBdEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdWOWpPd2tLVWl5blJiOFVpaERJbVRoRjFWS0VNclBDTS1jQ2xJNUNEYmFIV1dsckFPa0ZrYUJwTVhVUXVuTmI4VGxob3FlQTBDR1hCYnh5ZXZ4RFhNNDNXZElpUDFmTndadWt3UDNuNjdYOGxpVHNQMGNoazMtMllfTlhHT0JmaEdPS21sV0lMTEE?oc=5"
         }
       ],
-      "query": "ulser peptik"
+      "query": "kekurangan adrenal"
     },
     {
-      "id": "a0c81bc6ea99",
-      "title": "MUSIM HUJAN DI TERENGGANU: JAGA JARAK 4 SAAT! - Majlis Keselamatan Negara (MKN)",
-      "published": "2026-12-15T04:11:40+00:00",
-      "summary": "MUSIM HUJAN DI TERENGGANU: JAGA JARAK 4 SAAT!&nbsp;&nbsp;Majlis Keselamatan Negara (MKN)",
-      "sources": [
-        {
-          "name": "Majlis Keselamatan Negara (MKN)",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeFpXb0cyX1pOTlNFS2lhdnpsQnBYcUpqdzIwTnAwWVh3bWZKZWJCaVRKMDRYd2lNcDZxY01lbndQc1BiREdBUl9BMENWdks4M2hDMDVUQlJWaUdtSFpRY3ZTU1NvUVZheDIyMldncUxPM0FnRmxrX3pET0NuRHRjdGE0NkdoTHFJaFBhTEFR?oc=5"
-        }
-      ],
-      "query": "Artritis reumatoid"
-    },
-    {
-      "id": "2f6ef682c9e5",
-      "title": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030 - Majlis Keselamatan Negara (MKN)",
-      "published": "2026-12-15T02:56:35+00:00",
-      "summary": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030&nbsp;&nbsp;Majlis Keselamatan Negara (MKN)",
-      "sources": [
-        {
-          "name": "Majlis Keselamatan Negara (MKN)",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDZlNVE1V0pUU2ItYmdadTgxa291eVJDRFZrOWpZUTZqZElUNUU5Xy1TSmtacGJGLXdlQnJSdkdpb1EzV193cEc3ek44akllVjg0b2d2RUdFRUl5OXp2MVRvVFJwWm1KQmxENTlnWUVfMkhndWFwRi1oQW8tQVJEQnhuOVNranhodmFFQmUteTVCX2luQy1RYzlKQlFSUU85cUpjZWYwbHJSblhzWDhQNV9GbUl2UWlLcTVmT2hBLVBWNjU1TTVuU2JOMHFYeHBFX0tN?oc=5"
-        }
-      ],
-      "query": "Artritis reumatoid"
-    },
-    {
-      "id": "e740ad30e73d",
-      "title": "Terapi di tengah lautan pasir Xinjiang | Sinar Harian - Sinar Harian",
-      "published": "2026-12-14T04:27:00+00:00",
-      "summary": "Terapi di tengah lautan pasir Xinjiang | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcEdWZktIZ3I0WElFQzNJYlRpOTJkMGt3MmE3LXZkbEtGVHpqQlR6am13UjRqckQ2WjR1aWdCUi1ibUV4bFJHcVJ0SlN6MzZUWVBrLUp1UFZ0OGlyVUZPcUpTQkRsb0l3T0Z5cGRzNGFfTzZIdExOcUtndjBYZGwweHNneVNTTVlZWlAtR09IYWZMWDR3Q1NOcTJtMXdGSm8teWcwTDBTNlYxbFhH0gFcQVVfeXFMUDE2MUR1Z2FtSjNpWDRmVWE1QmtXTEI5YlQ1MXdNSzZaSE1xZ1hpMlhURWRNRXp5QzJsem13MlBBbGM0WlNWUVBST2U0cFFMMVQ3VVFzYnZJQVU3Z1Q?oc=5"
-        }
-      ],
-      "query": "Artritis reumatoid"
-    },
-    {
-      "id": "d621b0274b52",
-      "title": "Canadian Dollar finds support as oil prices rise on Middle East shipping attacks - tmgm.com",
-      "published": "2026-12-18T02:29:45+00:00",
-      "summary": "Canadian Dollar finds support as oil prices rise on Middle East shipping attacks&nbsp;&nbsp;tmgm.com",
-      "sources": [
-        {
-          "name": "tmgm.com",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeFJGU1Z6VkFmbnlHZE5KeFp3SXdDY3E4SWwtUjFSb0FWbDBxX29JVjVXTnlmNzFyQmVmdE5waU8tTFZOX1ZOdUNZMkM5d2txUEVJTGw4eFkwOF9fVFpGa2I2ZFFfb1ZxM0FicUdsaTdVLTVZZHNlQTBFRnpLZzFYcjVIeTVfT296MmplY2FYQ0xfY3BLNGV6dXpQUVRka3Rud1BSaU9NNXExTVNjaDBvUmtuUXBDbmE2WHA1SmppT2RSb3FDTVM5SG9mZTFycExhajhmSVJUbExtSXNKUm8w?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "ba2b3502fac2",
-      "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
-      "published": "2026-12-16T08:45:18+00:00",
-      "summary": "Seven families affected by fires, natural disasters receive aid&nbsp;&nbsp;Borneo Bulletin",
-      "sources": [
-        {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "c7f3f73af9c2",
-      "title": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka - Borneo Bulletin",
-      "published": "2026-12-14T01:00:57+00:00",
-      "summary": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka&nbsp;&nbsp;Borneo Bulletin",
-      "sources": [
-        {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzFNMEQtcVdPZEhVMk03alhuT2I3U1RzZlRtOTZ6Z01tR0ttdFBhckFnZVV2QkF0d002UUhGLS1nVU9XX29Mc2wwSUJuRWJQcDZNWlVjNUZHTWgwbUNWZWhvb2RadlRrV3FCank0WHktS3IwRG91UUFhYS1NTUhrZzVhT3ZSbUpXQW9Fd2hKaw?oc=5"
-        }
-      ],
-      "query": "FIRES"
-    },
-    {
-      "id": "bcdb68b0e04c",
-      "title": "Satu profesion baharu sedang muncul: menemani pelajar yang digantung atau tidak hadir ke sekolah buat sementara waktu. - Vietnam.vn",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "Satu profesion baharu sedang muncul: menemani pelajar yang digantung atau tidak hadir ke sekolah buat sementara waktu.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b2568f9df43f",
+      "title": "Makanan sarapan pagi yang menggalakkan kesihatan hati - Vietnam.vn",
+      "published": "2026-12-16T07:21:21+00:00",
+      "summary": "Makanan sarapan pagi yang menggalakkan kesihatan hati&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEdxY19IREJNeV9Xbk1ZNmpRWWVjMTJ6SWhJWEg2WUhRVllMTkQ3ajFTSGFCRTFyTzlMMFNCWWF5cTZYaTduNzhNUE1WMVBVWFR1Q1BWdTYwOVdvS25jMkRzOWxDVzRpNU1ZSHA2MXpld1hOdVdLb2FIVk5FcjFjM1ZpOXh0WkhVZzJYWld3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LU3NLQjVCQWtIV2dMdmR0cld0Qk56a1A4cnRqY28xNXB1NHVsWHpIYUlTcXBxdFBSQ3owRGFyMG00Y2FFR1hFVTJlcS1zN3U1TFBzaTQzdVZXMEFOUGZKR0hSUGVVY0k?oc=5"
         }
       ],
-      "query": "Gangguan obsesif-kompulsif"
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "c2c285042bbc",
+      "title": "Dengan Krismas yang semakin hampir, Bandar Raya Ho Chi Minh dan Vietnam Selatan kekal terik: Bagaimanakah kita dapat melindungi kesihatan kita? - Vietnam.vn",
+      "published": "2026-12-16T02:57:36+00:00",
+      "summary": "Dengan Krismas yang semakin hampir, Bandar Raya Ho Chi Minh dan Vietnam Selatan kekal terik: Bagaimanakah kita dapat melindungi kesihatan kita?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0hJZzJhYkRELUU2b0RLUmktVGZ0ZkZ2ZHRqWFNRalkycnE5NUoxRkZSRkpoanZ6bHFPNm5Lb1I1RmhBMHZEMkRTMVlKY2NVYmNvUEllc1JWYUFjTUVrN0E0bTc1X1JmUm1IZUZEMzF5T0Z4SW83SkhsUS1Nd2NvMXEwYS1oTjhPRzVpWjdNdk9uRUVZakx0UDNGclhxZTlaV3lpYQ?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "cb3a1fb41e58",
+      "title": "Ujian Darah Biasa: Peraturan Puasa untuk Setiap Ujian - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T10:14:59+00:00",
+      "summary": "Ujian Darah Biasa: Peraturan Puasa untuk Setiap Ujian&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zdlNkMHVBenAwYnJpTU00N05BX2RQTWVabHJoNllpWU0yRmQtdFdHNTEyWVNsNVRuZ3JxQWZ1eHBzWWU1MjNiX2dpcnBIc1J6SWplcFlSaEtqNlhMeDFwVFZsbmFMdEpFd1huSmtoOWRlRHhBNzlj?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "8ce63a261cf8",
+      "title": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMMnhNWWE0b2FSTHlFUUIwNU9aSXRON0c1cW1rb3l2QWZiSUV5eWFTeURseGZjdUJNQUVyYTFjWHVteGlhemJXOFJtaEhHU1VlczNYcENwZ1lBVVBmVmZLMG9nRE5DRmN4REZybWk5RzhtblRUM3pUWGItX0p3dw?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "c3334808084f",
+      "title": "Panduan Keselamatan Suplemen Vitamin K2: Ubat Penipis Darah - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Panduan Keselamatan Suplemen Vitamin K2: Ubat Penipis Darah&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlFmdUNXY0pZZVc1X2NUekZFOHNIUmltZEh2OFVwcno4d1h4YUgzYVpYQmxLdVZYTTNSTUprM01CM21UR0FIaUdKWWU4WFhPc0NUM2lfODRuRmE0RERTMUlRV2NTVkdJQlF3M0Y5OGZnNjFGOGhMZzZVNHFZSDdKNFRDZkpSWHlJWl9rM3lIX0NuZ1E?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "04d9d11de07e",
+      "title": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHkyYTMtS0xvNHpYZndCZndYMG8yREtmeVJnYkNkTW5ESG5fZ2xKakdEaF8xdm13ZGs4MnJGRHdhc0lVclF5QUxYems2M1lJbG1xbGluME95TzBETGtvWmR4RUVYa2hKR2RCbkpKaF82dnBUREFQNC1KUXdOVVRqTHUyYlFpR2hZNURvOU9R?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "b032dae8a1c7",
+      "title": "Julat Normal untuk Fosfatase Alkali | Panduan ALP - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Julat Normal untuk Fosfatase Alkali | Panduan ALP&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaHBGc1NjdVlmN1drZzJpV3l0SEcxZldhWjZQazVfR3FvMWJXVlJTX3BhUVRudG8xQTVla0dZZTlYOVA1SGVxVjZrUGs5WEZHOFpTWjRTbUlBZmppYTFKVzRybm9hNTJLaDZZbkRRRFBFdF9EcTV0MC1SSEFZeTZNbnVraDZrMVlDTlE?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "16e2f06ff680",
+      "title": "Diet untuk Ferritin Rendah: Makanan untuk Meningkatkan Keputusan Ferritin - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Diet untuk Ferritin Rendah: Makanan untuk Meningkatkan Keputusan Ferritin&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUE1OcnZJZmJ1T2NYREI4SkZ1c2hYRmQwRS0yRHNzLWt2ZjhCSDQxQ3lvTUhUNXpSLTIxS0NPVUZRXzJuOTRRTXFtb1RCcWJ0ZU1ZZlRUUWIxQ3NnQVBkMFBpMlJrTVB5azZHcU1xZ0JTUGJHaWJad0kwdjhrY3dEUHl0UjBCZ3hpYkhPV0tiQm9xTllHU2NSdUdTRzA5ZVF6SjI4?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "704c96b63f6e",
+      "title": "Apakah Maksud MCHC dalam Ujian Darah? Petunjuk Rendah vs Tinggi - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Apakah Maksud MCHC dalam Ujian Darah? Petunjuk Rendah vs Tinggi&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORmVEVFlabEtMTWt2enBYYzRUZFVsNVdweWtoeGtVWU5QenBraU1LMFFXTmMwRDRUOFlZUkd2S2V5STRMNldhMUowSzZQc2N5QjlzNUYtby1rTXJqRzI0S0ZKMGtkcVo5UWxTSzcwTEhnZU9qa2hjeHNzcW14N0RfRXRYSnN3UzRSc0JNeGZSVndnUnhP?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "08bea1be6a88",
+      "title": "Menakluki ketinggian perubatan - Vietnam.vn",
+      "published": "2026-12-16T02:47:32+00:00",
+      "summary": "Menakluki ketinggian perubatan&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zazRhX3BIRDV4REFFRHpoN1Y1Z3liLTV6TUF1N05kZUVsbTk2QkZUbGd3MVRIZnpwZHZHbk5rdTRDaEFkeFJLY3NzRHNPOWItVjlmbFcyQXRQQWlOQ2tBRVJDcWhmTDBG?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin D"
+    },
+    {
+      "id": "cc9f5c21a486",
+      "title": "Misi tahun 2027 tingkat taraf hidup pekerja, ekonomi gig - Berita Harian",
+      "published": "2026-12-18T00:46:32+00:00",
+      "summary": "Misi tahun 2027 tingkat taraf hidup pekerja, ekonomi gig&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRTJHQ2pkNHlaLU56N1RMMzJQc2NtV19lakw1RWRMb2EyRzdhUXFCLTB2SHNzSExrUzZqbEs5S2tGVEZrcUEyYllJQmNIUkdzUHlnRTVWQVhycUtqX1U1TndBanR6Rnlrclk1NlBaRkJTd3VYM0ExN0xlRVlHU0tlQlJTZHgwTEc1bEtCSzdOU0JoMGVERWZDLWxVNTB6d1UxSGNNMHBLYjFNdnM1b2RQNNIBsAFBVV95cUxNRTJHQ2pkNHlaLU56N1RMMzJQc2NtV19lakw1RWRMb2EyRzdhUXFCLTB2SHNzSExrUzZqbEs5S2tGVEZrcUEyYllJQmNIUkdzUHlnRTVWQVhycUtqX1U1TndBanR6Rnlrclk1NlBaRkJTd3VYM0ExN0xlRVlHU0tlQlJTZHgwTEc1bEtCSzdOU0JoMGVERWZDLWxVNTB6d1UxSGNNMHBLYjFNdnM1b2RQNA?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "f8032c9bfd8b",
+      "title": "Lelaki turut dilindungi undang-undang keganasan rumah tangga - Berita Harian",
+      "published": "2026-12-17T06:52:38+00:00",
+      "summary": "Lelaki turut dilindungi undang-undang keganasan rumah tangga&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXhDQndTTzc4LUJGYkwxNTNRMWd2eWx5RUNVcVplR1JfclUxT2FiTkNGT2d2Q29GeFl6QXlXUll4bm5Gb2dUa0NkbXp0ZzBhNldGN3Z4SElPOWtibEg2M3g2Ql9SZ3pSSlU1RlZWbEN4Mm5TRDZGaHhkSnVlMWlYdlRnQ21ZNURhNk44UTYtbEJfOFdyY0x3X2hpRHV4bDNFMGtRUEpoejg2NlI4NVloQVVQdm14YVIyZ0F3aHdQZ2TSAcABQVVfeXFMTXl4Q0J3U083OC1CRmJMMTUzUTFndnlseUVDVXFaZUdSX3JVMU9hYk5DRk9ndkNvRnhZekF5V1JZeG5uRm9nVGtDZG16dGcwYTZXRjd2eEhJTzlrYmxINjN4NkJfUmd6UkpVNUZWVmxDeDJuU0Q2Rmh4ZEp1ZTFpWHZUZ0NtWTVEYTZOOFE2LWxCXzhXcmNMd19oaUR1eGwzRTBrUVBKaHo4NjZSODVZaEFVUHZteGFSMmdBd2h3UGdk?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "885078c21818",
+      "title": "Amaran Kesihatan Mental Moden - Bahagian 2: Gangguan Kebimbangan yang Disebabkan oleh Ketidaksempurnaan Diri dan Emosi yang Ditimbulkan oleh Diri Sendiri - Vietnam.vn",
+      "published": "2026-12-17T06:03:50+00:00",
+      "summary": "Amaran Kesihatan Mental Moden - Bahagian 2: Gangguan Kebimbangan yang Disebabkan oleh Ketidaksempurnaan Diri dan Emosi yang Ditimbulkan oleh Diri Sendiri&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYVBocG1PbHNaa0tQWHdUVFluOVdPTE4ycmZERUVQY2FTYXJZWVA3ajk4ZmdoaTRzRS0xTlNzZGIzb284N3RCSnI3OFl3azM3TktOU21lYlhmNjBfRHctYWhCNUZJaS1PX3lSeGE1VVFZaDRZLVcteDlBbzg1ZGlhcW9VRWdLX2YyeUNRZ3FwSXdKUHNkdC11SFlmLXdyaXNyaklyd2Fua2NpZ09mM2lTd3dHRUdBazFwSkM5NHJEZ0MyVWNaUGVEMmZhNjl0MHlKcmpzR21aVWFIX3kzb0E?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "fb7202695eef",
+      "title": "Ahli Parlimen Terengganu Gesa Putrajaya Bertindak Tegas Isu Rohingya, Bawa ke Parlimen - TRDI.my",
+      "published": "2026-12-16T12:05:08+00:00",
+      "summary": "Ahli Parlimen Terengganu Gesa Putrajaya Bertindak Tegas Isu Rohingya, Bawa ke Parlimen&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjMzVzF1aE91ZV9WVWw5a2ZRUkZndU10QTV4S1MxS0pHTWpDSUNrM0VIY3I3emRDU0JHZEd1WDB3YnFyWWs3aDY0Ui1Ib2VNRHJRRnZqWTNNZTRVYVJwZTdQN0k1dFBUa1N2TVZLY1NFU0k1aExWVmM5U2lndnNTcGM1QmpzMHNydUFvaG1oWHd5TEZESEJzMXJ3?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "229845b7c869",
+      "title": "'Anxiety' Buatkan 200 Orang Berhimpun di Masjid Ladang - TRDI.my",
+      "published": "2026-12-16T11:33:45+00:00",
+      "summary": "'Anxiety' Buatkan 200 Orang Berhimpun di Masjid Ladang&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TSjlOTDBqeTdqYjRPUjJXbnNZNm90aHNNUVBrRl9sMHN3V0RLalVmZWk2NVBvT0JLek1NVGZqWlUyYnFMUnJiYThFN3UtZzBMR1JodUdFc0FsVXBoeUJqYlJSb21QVnljc3pUUzFUT2NjbVVIbE9z?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "9038c2bba490",
+      "title": "Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir - TRDI.my",
+      "published": "2026-12-16T08:04:39+00:00",
+      "summary": "Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "1f1425f76cfe",
+      "title": "Bagaimanakah kafein dalam kopi dan teh mempengaruhi badan? - Vietnam.vn",
+      "published": "2026-12-16T07:21:21+00:00",
+      "summary": "Bagaimanakah kafein dalam kopi dan teh mempengaruhi badan?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2xuS2Zjc0RtblJPdDVqYXZkcHdBRnhiU1U2WDVyaWc1N2NSdk1ydjYweWtjNGJDdnd2bWR1LTZXV1lBS2NkZTE4dDJyYmFyTlhLQXE4QlJmRk14U1ZBZHVGYmtlcldJaVU4LWF4MFFzX1Y3WXQxOXN0a0JrR19QcE12ZDhpZ2FVM21N?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "e7cd72f9d3f4",
+      "title": "Amaran tentang episod berjalan dalam tidur yang disebabkan oleh tekanan, yang boleh mencederakan diri sendiri. - Vietnam.vn",
+      "published": "2026-12-14T12:21:29+00:00",
+      "summary": "Amaran tentang episod berjalan dalam tidur yang disebabkan oleh tekanan, yang boleh mencederakan diri sendiri.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalRWLUdPZnBaM1YtcDFBUW1JQm1GOEJUeEhsUTNlcExUd05vZHNZQS1Lb0JWNUtGc1RvU2hieVNXUnQ1RWJDUzVsR1dZRUdDNTNGYzF4Y0QwNklTUFZ5VkFWZW90ajFhX0xYbzNBUjZrb0RjTEJJT1ZXUkZSQ1IzNHY1U25CQkxmdExkRk9PNW9UeTBqVnI1MVF6S2JUYlE?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "d743f680da86",
+      "title": "Hutang Afiq, Aprena pula jadi buruan - Berita Harian",
+      "published": "2026-12-14T07:38:13+00:00",
+      "summary": "Hutang Afiq, Aprena pula jadi buruan&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa1FyaXpYaHRyY19YbWJsX19pLU9uM29lYjBaWktpMHlyQm90Y1JCTTZ4SjJ3VU1fQkYweElpZUs4elJEZXJYMEY5YVVHY1VSUzNYVmN3cXdYZjFvNW1XeEpadndyclJ3TXFsb2pwaVpoN1ota1RqTjEybF9ybllmZnFPWk9mZWltYUJJRDFSekxSZlc4M3JXcjNwYkhfaFh0UHfSAaIBQVVfeXFMTmtRcml6WGh0cmNfWG1ibF9faS1PbjNvZWIwWlpLaTB5ckJvdGNSQk02eEoyd1VNX0JGMHhJaWVLOHpSRGVyWDBGOWFVR2NVUlMzWFZjd3F3WGYxbzVtV3hKWnZ3cnJSd01xbG9qcGlaaDdaLWtUak4xMmxfcm5ZZmZxT1pPZmVpbWFCSUQxUnpMUmZXODNyV3IzcGJIX2hYdFB3?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "c011288937ac",
+      "title": "ECRL bermula, tamat keresahan penduduk KotaSAS - Utusan Malaysia",
+      "published": "2026-12-12T00:29:00+00:00",
+      "summary": "ECRL bermula, tamat keresahan penduduk KotaSAS&nbsp;&nbsp;Utusan Malaysia",
+      "sources": [
+        {
+          "name": "Utusan Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3lRTzFqMEJmd2tyQUZWSjJONjdHVVNxTTFremk1R0JmVTUyTndYdUhBSFZEdndfbGF6Q042cW9xM0VXVThOcnFsSDhDQkpZR21SVTE1dmlwanI2LTVJMHJHbV90R0lLbWdrRkJud2l5cU5GRzl1MlUtMkthU1ZVSnh1NklyRzJqa3ptOUtZWXo?oc=5"
+        }
+      ],
+      "query": "keresahan"
+    },
+    {
+      "id": "3e456b6ad1f2",
+      "title": "Beri 6 bulan habiskan stok vape boleh tambah pengguna remaja, kata pakar - Free Malaysia Today",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Beri 6 bulan habiskan stok vape boleh tambah pengguna remaja, kata pakar&nbsp;&nbsp;Free Malaysia Today",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTzJiRFNCQmVxblV6SXdaUWc2cy04ZG9MQ3hveTBHWjRVU0ZLWHBiMDY3VXpNVWlnem9Ha2pwNXVXSG5OUVVldWRpcWZFeVI5b0tPdVQ1UDBiM1ZUbXFYTUF1a3Y5MnFDamxieE5Ha0RfZzRkcVNTTjJld1RrdllYNWdnTUtlVlVGcURFbm1nUHRVcVJqNF84TmFIM0FXRTgza19PcHRkcTNFM0FHZXFJZURTNUR0Q1U0YldLWTgzSG93WXV5TDdKS2pKTjJSQVdKUTc1X1lsNTQ?oc=5"
+        }
+      ],
+      "query": "ketagihan nikotin"
+    },
+    {
+      "id": "1425ae6ee690",
+      "title": "MMA gesa tetapkan tarikh muktamad larangan vape - Newswav",
+      "published": "2026-12-17T11:47:56+00:00",
+      "summary": "MMA gesa tetapkan tarikh muktamad larangan vape&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYjRGcmctU3RnQjdjclh5cE1ON21pSTBPM0VsLV9wUWN1dFU1Z2dSOXZlV3NydTdxZ2FEUTFGTjVKb0ZDRG14UHR0ZmFfczVXU0c3VTZXX2MxMElqY1dub2JUdTdWaHM5NGw3WXZ4RVBwV0RRZkpsUTVBTU5ycm14UERUVXlwWlhkVEpxb1FLaTUxdw?oc=5"
+        }
+      ],
+      "query": "ketagihan nikotin"
+    },
+    {
+      "id": "7f360f89996c",
+      "title": "Tetapkan tarikh jelas haram vape menyeluruh, MMA gesa menteri kesihatan - Free Malaysia Today",
+      "published": "2026-12-17T10:50:33+00:00",
+      "summary": "Tetapkan tarikh jelas haram vape menyeluruh, MMA gesa menteri kesihatan&nbsp;&nbsp;Free Malaysia Today",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMmRac1k1RjZTbXV6OEI4ai1yZDg4SkRyeGdkY3BRYVIyVTJZMmpSUVRmQkFWaFhoUTdnZnBvZzBxOXJVMVdPenNaenl1a1FSQ2pYNU84NlA4dGNjWjd5b2dRSTNWdVRsUUE3NmZfRXVhWTNIX2ZKRVlMVE1ib0ZXdkY5WG5aSFozSkFac3lWQ3hxZUR5UkhhOWxicEUxdGlabWRrVERKdGZFdjRRaWJGV21Bd0VCbVA4eGJEaXBTWGpSYmpKZ1gyWWlCdVE3bXBweFEwanZXQQ?oc=5"
+        }
+      ],
+      "query": "ketagihan nikotin"
+    },
+    {
+      "id": "8e058ff16ce4",
+      "title": "MMA gesa kerajaan tetapkan tarikh jelas larangan penuh vape - Berita Harian",
+      "published": "2026-12-17T10:22:29+00:00",
+      "summary": "MMA gesa kerajaan tetapkan tarikh jelas larangan penuh vape&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWJBOVJUeGhIcHNTQm54Vi1FMFpSd2RGd212bkNQYjJVTFNhMFkyY1NUOVZ2VllGbkdpemlEUlZ2R3F3bDB2RU5qQWstZUFGcFRucjdtRW9adk5rWnlISm5hNUloNTVrTkcwWm5FRzRxQlNmNml4T0FBbGs0b2p2bnppTnpEeGNpVGx6ZXZ3UmVEVnRmbVZLWDJqNXF4akNYbGY3eEdrNkVIMUF5Mmt1aWhoVkNuZEV4YkFrSkpyVdIBvwFBVV95cUxPeWJBOVJUeGhIcHNTQm54Vi1FMFpSd2RGd212bkNQYjJVTFNhMFkyY1NUOVZ2VllGbkdpemlEUlZ2R3F3bDB2RU5qQWstZUFGcFRucjdtRW9adk5rWnlISm5hNUloNTVrTkcwWm5FRzRxQlNmNml4T0FBbGs0b2p2bnppTnpEeGNpVGx6ZXZ3UmVEVnRmbVZLWDJqNXF4akNYbGY3eEdrNkVIMUF5Mmt1aWhoVkNuZEV4YkFrSkpyVQ?oc=5"
+        }
+      ],
+      "query": "ketagihan nikotin"
+    },
+    {
+      "id": "ba4f80249858",
+      "title": "Penjualan cecair vape dalam botol dilarang mulai 1 Januari depan - Newswav",
+      "published": "2026-12-16T06:26:25+00:00",
+      "summary": "Penjualan cecair vape dalam botol dilarang mulai 1 Januari depan&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanZpV2t5TWhyWjdqem5KcWtDaDItTGRPRGhBRFpiNEN3RGM2ZTltaHFwZ01VZG9aa2RLZEpwZ19penF4M09MUVNmaEt4QXA2amI0Z195eHNCbkhpa3VzOUJoQlhHSHl1Y0hEalJZcEFyZjRJdDVyNzJrUXhBbGhHSmlQaVNsU0Y5dkpxRUJWeHp0Z1haaEVNM0E0U0lSRVY3NTBWVzhSd0Q?oc=5"
+        }
+      ],
+      "query": "ketagihan nikotin"
+    },
+    {
+      "id": "17c006426cf3",
+      "title": "Rajin gym, lari marathon, tetapi masih merokok dan vape? - Newswav",
+      "published": "2026-12-14T02:00:40+00:00",
+      "summary": "Rajin gym, lari marathon, tetapi masih merokok dan vape?&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0JZam1MMjBGRGdpZXYtZzBVZ3N1THJBdFJ3SHh6Sy1IQUd4MDdRY3RjY2t4VGJnZTF0V0J3enM3WExwRk55ajFMV1IwTWFseWdxdm1Hek5JWm95YXYxYWc1VVc0bktMSGNLQXI3N2MwMlRXSVFHeVdMZVdkYVYwLTg4Z1Z2ODdZZHZQX0FoZ0dQSEhDOEMwMVNB?oc=5"
+        }
+      ],
+      "query": "ketagihan nikotin"
+    },
+    {
+      "id": "8918599d4b55",
+      "title": "Doktor terkejut temui 'kembar' janin lengkap dalam perut budak - Harian Metro",
+      "published": "2026-12-18T05:21:17+00:00",
+      "summary": "Doktor terkejut temui 'kembar' janin lengkap dalam perut budak&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNamlQeW0xd2NTdmRHR3NQQjdJSFJhZDQ3b0VMdXBRUEdlczdYY3gzLXo3bi12RlhCNzl2SHB2ajVmSjBvYVFCLUtIemgydjRoMlkzR01ndjJIZDZremxfUnJBdmZjcXNQTjNILU1GYXVpamJOUUlpV0hWT3c2b0RXdTN0QW9GbWdTa1FJWmlxcDhybEFCa09xOVNQamZ2WWR6aFlNQmhxbGlvYWV2OTB2S3ZVVkdKRUlkb1HSAboBQVVfeXFMTWppUHltMXdjU3ZkR0dzUEI3SUhSYWQ0N29FTHVwUVBHZXM3WGN4My16N24tdkZYQjc5dkhwdmo1Zkowb2FRQi1LSHpoMnY0aDJZM0dNZ3YySGQ2a3psX1JyQXZmY3FzUE4zSC1NRmF1aWpiTlFJaVdIVk93Nm9EV3UzdEFvRm1nU2tRSVppcXA4cmxBQmtPcTlTUGpmdllkemhZTUJocWxpb2Fldjkwdkt2VVZHSkVJZG9R?oc=5"
+        }
+      ],
+      "query": "ketumbuhan"
+    },
+    {
+      "id": "a8809a8426f7",
+      "title": "Duit lesap, sakit tak hilang akibat ditipu bomoh kanser - Kosmo Online",
+      "published": "2026-12-17T01:00:00+00:00",
+      "summary": "Duit lesap, sakit tak hilang akibat ditipu bomoh kanser&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3h1YTdLVHJMQzFFczg2ZGxjU1MxZFB4cW9sSWNZOFBHd1dtMjRPMmdxdnhqaTF5al90cEZDMFVUYXJ2RDVKYno5U2M0SENvRkxFMU5IZ0Ryc2FhbnRSVU55QnBHOG5VYThoZUxXM2RVMlF2TEJQUkNEa2tsTk1nMlVZNzk2LWhSSFlOeGc3cmJQQ2NfekE?oc=5"
+        }
+      ],
+      "query": "ketumbuhan"
+    },
+    {
+      "id": "13efeb30eda9",
+      "title": "Perlu RM30,000 bawa Tiara pulang ke rumah - Harian Metro",
+      "published": "2026-12-14T23:00:32+00:00",
+      "summary": "Perlu RM30,000 bawa Tiara pulang ke rumah&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPRXRsSjJ6eVRjNEQxb2tqQkRRWEVBR2Z3ZEtuci14bDQybk1nN3VkcVBmRjB1U1Y1TDF4b01jZExINkU0dUgzOUF4SzZSMXBuRGRNd2RjWk45YVU0SjVpVko0SG5BN2NHWkZrUFZQWWxpRTFWWkZPbFJpZ2dyQkNHekxwOFFPNzVNQUtnS1RUVTR0amg0V3UxeHNnVFdnRkdfM1RsZk1WVEl1S2V0MkZYUVNQbHNGd2dmMjZlNlRvWWpxZzFNNnd0cEFIX0RRMlVLZnMxZHRiUjlqd0t2TENyOVFfZm9LRG1FdU52eFhFdWRhM3pjRHBaN2FWTnM1OGZ2cVgxa2t4S25wWGFvdnVIUEFDdktvQXVnQmJMOFkwd3JCbDZZOHNycEUzSW5WaG9DWTFXQmJ2UmNVWTh3a1ZrVVlFRHZZTzBqUGt4by1lRWpIZkRpcnVjWnZDd3B6WVlMS2I4S0ZGNTN5VEJ5bTNLUXJLY0Rhby03dktKR194M2hDSFQ4cnFHTtIBlwFBVV95cUxPWnRrbUZIeEZXQnJDOEcyZC05SHQ3Y01IaXE3X3M2eU5TaXZpRGhtQUtNUG1xdTVuSnpKa2kzTkI3X1d2U2lzLWEwaHhvMWhnR3NuOUhhdFFEYkU0eHRITW9aak1xcVF4bGNONzVGYVBMYUhGR1ZjYkU0UjdBb2VRd0NoM19JNWcyNTN2WTBaWUtoMUhKNlJz?oc=5"
+        }
+      ],
+      "query": "ketumbuhan"
     }
   ]
 }

@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Iohexol. 2 indikasi diramal."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Berita berkaitan Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Iohexol?">
-<strong>Iohexol</strong> kini mempunyai <strong>13 berita</strong> dan 2 indikasi diramal.
+<strong>Iohexol</strong> kini mempunyai <strong>15 berita</strong> dan 2 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Iohexol dengan berita kesihat
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (13)
+## Berita berkaitan (15)
+
+### [Amaran Kesihatan Mental Moden - Bahagian 2: Gangguan Kebimbangan yang Disebabkan oleh Ketidaksempurnaan Diri dan Emosi yang Ditimbulkan oleh Diri Sendiri](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYVBocG1PbHNaa0tQWHdUVFluOVdPTE4ycmZERUVQY2FTYXJZWVA3ajk4ZmdoaTRzRS0xTlNzZGIzb284N3RCSnI3OFl3azM3TktOU21lYlhmNjBfRHctYWhCNUZJaS1PX3lSeGE1VVFZaDRZLVcteDlBbzg1ZGlhcW9VRWdLX2YyeUNRZ3FwSXdKUHNkdC11SFlmLXdyaXNyaklyd2Fua2NpZ09mM2lTd3dHRUdBazFwSkM5NHJEZ0MyVWNaUGVEMmZhNjl0MHlKcmpzR21aVWFIX3kzb0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gangguan kebimbangan</span> <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYVBocG1PbHNaa0tQWHdUVFluOVdPTE4ycmZERUVQY2FTYXJZWVA3ajk4ZmdoaTRzRS0xTlNzZGIzb284N3RCSnI3OFl3azM3TktOU21lYlhmNjBfRHctYWhCNUZJaS1PX3lSeGE1VVFZaDRZLVcteDlBbzg1ZGlhcW9VRWdLX2YyeUNRZ3FwSXdKUHNkdC11SFlmLXdyaXNyaklyd2Fua2NpZ09mM2lTd3dHRUdBazFwSkM5NHJEZ0MyVWNaUGVEMmZhNjl0MHlKcmpzR21aVWFIX3kzb0E?oc=5)
+
+---
 
 ### [Jururawat berusia 33 tahun mengalami serangan jantung secara tiba-tiba, menimbulkan kebimbangan tentang sindrom kematian bayi secara mengejut.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDRwZkNtYXJmSEk3V0h2Q3FvZ2o2R1FEb1BCMWU1Zm8wOVNSa29ja25iTWRZcF8zOU95OXhLc0Y5a21fblNKbjVfMDdaa3ZrV0tuU3lFdjY3VXhPR2JDUG5HcXpXMVFhZmEyRjFEdmhFRnl4X3FRSC1GejRCV3dNUU8ydkRGWGdranFwMGJqUUJnZUZ2TzktLWxpOVRvY2c0TS13?oc=5)
 
@@ -43,6 +53,26 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Iohexol dengan berita kesihat
 <span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDRwZkNtYXJmSEk3V0h2Q3FvZ2o2R1FEb1BCMWU1Zm8wOVNSa29ja25iTWRZcF8zOU95OXhLc0Y5a21fblNKbjVfMDdaa3ZrV0tuU3lFdjY3VXhPR2JDUG5HcXpXMVFhZmEyRjFEdmhFRnl4X3FRSC1GejRCV3dNUU8ydkRGWGdranFwMGJqUUJnZUZ2TzktLWxpOVRvY2c0TS13?oc=5)
+
+---
+
+### ['Anxiety' Buatkan 200 Orang Berhimpun di Masjid Ladang](https://news.google.com/rss/articles/CBMid0FVX3lxTE5TSjlOTDBqeTdqYjRPUjJXbnNZNm90aHNNUVBrRl9sMHN3V0RLalVmZWk2NVBvT0JLek1NVGZqWlUyYnFMUnJiYThFN3UtZzBMR1JodUdFc0FsVXBoeUJqYlJSb21QVnljc3pUUzFUT2NjbVVIbE9z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Kaitan: “anxiety” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [TRDI.my](https://news.google.com/rss/articles/CBMid0FVX3lxTE5TSjlOTDBqeTdqYjRPUjJXbnNZNm90aHNNUVBrRl9sMHN3V0RLalVmZWk2NVBvT0JLek1NVGZqWlUyYnFMUnJiYThFN3UtZzBMR1JodUdFc0FsVXBoeUJqYlJSb21QVnljc3pUUzFUT2NjbVVIbE9z?oc=5)
+
+---
+
+### [Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">keresahan</span>
+
+<span class="news-basis">Kaitan: “keresahan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [TRDI.my](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
 
 ---
 
@@ -143,16 +173,6 @@ Sumber: [Utusan Malaysia](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc
 <span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5)
-
----
-
-### [Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">keresahan</span>
-
-<span class="news-basis">Kaitan: “keresahan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
-
-Sumber: [TRDI.my](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
 
 ---
 

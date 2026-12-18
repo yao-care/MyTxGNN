@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Cytarabine. 9 indikasi diramal."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Berita berkaitan Cytarabine
@@ -42,6 +42,16 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Cytarabine dengan berita kesi
 </div>
 
 ## Berita berkaitan (50)
+
+### [Duit lesap, sakit tak hilang akibat ditipu bomoh kanser - Kosmo Online](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3h1YTdLVHJMQzFFczg2ZGxjU1MxZFB4cW9sSWNZOFBHd1dtMjRPMmdxdnhqaTF5al90cEZDMFVUYXJ2RDVKYno5U2M0SENvRkxFMU5IZ0Ryc2FhbnRSVU55QnBHOG5VYThoZUxXM2RVMlF2TEJQUkNEa2tsTk1nMlVZNzk2LWhSSFlOeGc3cmJQQ2NfekE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Karsinoma paru-paru sel kecil (small cell lung carcinoma)” (L4)</span>
+
+Sumber: [Kosmo Online](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3h1YTdLVHJMQzFFczg2ZGxjU1MxZFB4cW9sSWNZOFBHd1dtMjRPMmdxdnhqaTF5al90cEZDMFVUYXJ2RDVKYno5U2M0SENvRkxFMU5IZ0Ryc2FhbnRSVU55QnBHOG5VYThoZUxXM2RVMlF2TEJQUkNEa2tsTk1nMlVZNzk2LWhSSFlOeGc3cmJQQ2NfekE?oc=5)
+
+---
 
 ### [Kumpulan darah dengan risiko tertinggi menghidap kanser](https://news.google.com/rss/articles/CBMidEFVX3lxTFByX0ZZb0Vud21ER2QwTmUtd3Q1M3VGLXJnVGJwYXFtNHVHTDFuNGh3VFJCbG5ST2V6SFFtellpb1dyVTJWUFNIdS04MzVnT1ZwQVEzX29QTHR2cFVjVXBtVlJZY1pBUno3cVhaVkF4THBzSWRH?oc=5)
 
@@ -530,16 +540,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzRMN2
 <span class="news-basis">Kaitan: “barah” → indikasi ramalan “Karsinoma paru-paru sel kecil (small cell lung carcinoma)” (L4)</span>
 
 Sumber: [Kisah Dunia](https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3Z5NkdCdDRGd1hBZWlMdFRBVnhwQ2I1NjRQSGd5OGRFX1R0YWxJQWdIOTM4RWpKNDRuX2ZLdFZYZ2R4LS1RSTBlUTVVXzVIU0N4aVQ5TE0zdDM3X1Q1THhZXzYyckdmSlFxM0Q0Mno1TnVjTFhnMm1xX28xX3RRaVVnUDNYZmtmcU5tRnNBWXp2bWZyeThWQg?oc=5)
-
----
-
-### [Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Karsinoma paru-paru sel kecil (small cell lung carcinoma)” (L4)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ1Y4UFEwbTBNSzR1LWZYWXpxUVdlSFdRemJKQTNCT3BkZDdOUEtoZHhKaS1icnJ1Vkl5dlBuWktCWXg2cmJEbUFaNXhFQk1qYkpaMW16X3JsdWFKYVNyUkpiMzUzX2Z4SzdQMDUxek1rTE91eUlIbXdlRXdjcDNBbHdqMnJ0V19IRmotaExR?oc=5)
 
 ---
 

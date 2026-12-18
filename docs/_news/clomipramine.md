@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clomipramine. 8 indikasi diramal."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Berita berkaitan Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clomipramine?">
-<strong>Clomipramine</strong> kini mempunyai <strong>3 berita</strong> dan 8 indikasi diramal.
+<strong>Clomipramine</strong> kini mempunyai <strong>4 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clomipramine dengan berita ke
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (4)
+
+### [Amaran Kesihatan Mental Moden - Bahagian 2: Gangguan Kebimbangan yang Disebabkan oleh Ketidaksempurnaan Diri dan Emosi yang Ditimbulkan oleh Diri Sendiri](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYVBocG1PbHNaa0tQWHdUVFluOVdPTE4ycmZERUVQY2FTYXJZWVA3ajk4ZmdoaTRzRS0xTlNzZGIzb284N3RCSnI3OFl3azM3TktOU21lYlhmNjBfRHctYWhCNUZJaS1PX3lSeGE1VVFZaDRZLVcteDlBbzg1ZGlhcW9VRWdLX2YyeUNRZ3FwSXdKUHNkdC11SFlmLXdyaXNyaklyd2Fua2NpZ09mM2lTd3dHRUdBazFwSkM5NHJEZ0MyVWNaUGVEMmZhNjl0MHlKcmpzR21aVWFIX3kzb0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gangguan kebimbangan</span> <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “gangguan kebimbangan” → indikasi ramalan “Gangguan kecemasan (anxiety disorder)” (L1)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYVBocG1PbHNaa0tQWHdUVFluOVdPTE4ycmZERUVQY2FTYXJZWVA3ajk4ZmdoaTRzRS0xTlNzZGIzb284N3RCSnI3OFl3azM3TktOU21lYlhmNjBfRHctYWhCNUZJaS1PX3lSeGE1VVFZaDRZLVcteDlBbzg1ZGlhcW9VRWdLX2YyeUNRZ3FwSXdKUHNkdC11SFlmLXdyaXNyaklyd2Fua2NpZ09mM2lTd3dHRUdBazFwSkM5NHJEZ0MyVWNaUGVEMmZhNjl0MHlKcmpzR21aVWFIX3kzb0E?oc=5)
+
+---
 
 ### [Murung ketika hamil tingkat risiko ADHD anak - Berita Harian](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRy1KRjRGV0RtcDY4SHFWTFRUUkd2RjhuV2RjLXBqd0QxOXVacWJOQ2pEQ3hib2MwdHBMQkUteHVDQXBxdllyWGt4WnVmYkRLUF96ajFjMFRWbDBKdXoyY2xyVmpjT01sa05ueEd4cmxET3hoRnVEYjM4VlN3TGdTakJOaDh1eGZZcWFxdXJtMFlCZ1FvYVoyUtIBngFBVV95cUxQa0EtRnIxeTBMSUI2cWp1N09KTHJwWTRKdmtYYmZqaFk5YzVIQjV0SV92Q1NGOW1iYUxJbjd4S2VpU0dnX3g2amJGS1hWY0hfSC1JR212czZzbjVEVjk3ZVhoY2lpaDhqck95d2FJeS1tUTlWNENDRVJtUWUtS25vZkQwRlktWDlUR3c1czNNRzJRS3V5T2lwZDRzZHQ4QQ?oc=5)
 

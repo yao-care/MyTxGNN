@@ -119,6 +119,30 @@
       "count": 3
     }
   ],
+  "/drugs/carbocisteine/": [
+    {
+      "url": "/news/carbocisteine/",
+      "title": "Berita berkaitan Carbocisteine",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
+      "count": 1
+    }
+  ],
+  "/drugs/cefoperazone/": [
+    {
+      "url": "/news/cefoperazone/",
+      "title": "Berita berkaitan Cefoperazone",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
+      "count": 1
+    }
+  ],
   "/drugs/chlordiazepoxide/": [
     {
       "url": "/news/chlordiazepoxide/",
@@ -141,6 +165,18 @@
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)",
       "count": 7
+    }
+  ],
+  "/drugs/clobetasone/": [
+    {
+      "url": "/news/clobetasone/",
+      "title": "Berita berkaitan Clobetasone",
+      "count": 1
+    },
+    {
+      "url": "/news/adrenocortical-insufficiency/",
+      "title": "Berita berkaitan kekurangan adrenal (adrenocortical insufficiency)",
+      "count": 1
     }
   ],
   "/drugs/clofarabine/": [
@@ -171,12 +207,17 @@
     {
       "url": "/news/clomipramine/",
       "title": "Berita berkaitan Clomipramine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
       "count": 3
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Berita berkaitan gangguan kebimbangan (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/clonazepam/": [
@@ -242,6 +283,18 @@
       "url": "/news/cancer/",
       "title": "Berita berkaitan kanser (cancer)",
       "count": 50
+    }
+  ],
+  "/drugs/daptomycin/": [
+    {
+      "url": "/news/daptomycin/",
+      "title": "Berita berkaitan Daptomycin",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
+      "count": 1
     }
   ],
   "/drugs/dasatinib/": [
@@ -369,6 +422,18 @@
       "count": 50
     }
   ],
+  "/drugs/fluvoxamine/": [
+    {
+      "url": "/news/fluvoxamine/",
+      "title": "Berita berkaitan Fluvoxamine",
+      "count": 1
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Berita berkaitan gangguan kebimbangan (anxiety disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/gemcitabine/": [
     {
       "url": "/news/gemcitabine/",
@@ -391,6 +456,13 @@
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
       "count": 17
+    }
+  ],
+  "/drugs/hydroquinone/": [
+    {
+      "url": "/news/hydroquinone/",
+      "title": "Berita berkaitan Hydroquinone",
+      "count": 1
     }
   ],
   "/drugs/imiquimod/": [
@@ -421,12 +493,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Berita berkaitan Iohexol",
-      "count": 13
+      "count": 15
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/insomnia/",
@@ -547,6 +619,18 @@
       "count": 1
     }
   ],
+  "/drugs/nitrofurantoin/": [
+    {
+      "url": "/news/nitrofurantoin/",
+      "title": "Berita berkaitan Nitrofurantoin",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
+      "count": 1
+    }
+  ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
@@ -587,12 +671,17 @@
     {
       "url": "/news/pregabalin/",
       "title": "Berita berkaitan Pregabalin",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 12
+      "count": 14
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Berita berkaitan gangguan kebimbangan (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/pretomanid/": [
@@ -609,6 +698,30 @@
     {
       "url": "/news/myocardial-ischemia/",
       "title": "Berita berkaitan iskemia miokardium (myocardial ischemia)",
+      "count": 1
+    }
+  ],
+  "/drugs/probenecid/": [
+    {
+      "url": "/news/probenecid/",
+      "title": "Berita berkaitan Probenecid",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
+      "count": 1
+    }
+  ],
+  "/drugs/rivaroxaban/": [
+    {
+      "url": "/news/rivaroxaban/",
+      "title": "Berita berkaitan Rivaroxaban",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
       "count": 1
     }
   ],
