@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T08:52:17.547196+00:00",
+  "generated": "2026-12-18T15:58:06.674862+00:00",
   "count": 159,
   "news": [
     {
@@ -19,6 +19,150 @@
           "name": "Hydroquinone",
           "slug": "hydroquinone",
           "url": "/drugs/hydroquinone/"
+        }
+      ]
+    },
+    {
+      "id": "f23d836f5127",
+      "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.",
+      "published": "2026-12-16T15:22:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7d7ad9b8d13",
+      "title": "Rundingan dalam talian: Keadaan kesihatan yang mendasari tidak boleh dipandang ringan ketika menghadapi selesema bermusim.",
+      "published": "2026-12-14T02:43:05+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObl93WVVuaG5waG8zT2hfeXZDRWYwb1BucmZtVVdhcUxpbTdFc1gzWHR6VmNJUTlxNm5aeThEU2xxbHdSaDZOdTF1QkdLNWRTV2RXeW9LRGFObFhMS2FDaVI5SkdDcDZuM3ltSzRQVUlyWUpsXzV2LWhMZ29NMDdKamJMcXZVWWVSSnU4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f2bdae847b78",
+      "title": "Selepas membaca akhbar Tuoi Tre, guru itu telah mengumpul 40 juta VND untuk membantu seorang budak lelaki yang menghidap kanser yang ibunya lumpuh dan neneknya buta.",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2QySzVULVZKQU1VV2xNNVlfbTdzZUs4MFNreE5HbXpkME82aVd0X2luQl93OHRoeE5FX3VraktSQ3BvN1Zham5YVWMyckZtdXpiWkMxY0hCMHAwTGxMcnRpUlhINFQ3ckEwX2t3UVFFTUV1WTVSVXkwNGFJRlFYemZWNWFwX2I4ZHVVZlhsNjlKTFpvYXJibHVGMGdiUTlwTTlQZmRNeUNDSXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
         }
       ]
     },
@@ -347,31 +491,6 @@
       ]
     },
     {
-      "id": "f23d836f5127",
-      "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.",
-      "published": "2026-12-16T15:22:12+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular disease",
-          "keyword": "Penyakit kardiovaskular",
-          "related_drugs": [
-            {
-              "slug": "streptokinase",
-              "name": "Streptokinase",
-              "url": "/drugs/streptokinase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "de30ecbd9c65",
       "title": "Mengalami insomnia yang berpanjangan, wanita itu berulang kali mengalami episod berjalan dalam tidur.",
       "published": "2026-12-14T10:41:14+00:00",
@@ -581,25 +700,6 @@
       ]
     },
     {
-      "id": "b7d7ad9b8d13",
-      "title": "Rundingan dalam talian: Keadaan kesihatan yang mendasari tidak boleh dipandang ringan ketika menghadapi selesema bermusim.",
-      "published": "2026-12-14T02:43:05+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObl93WVVuaG5waG8zT2hfeXZDRWYwb1BucmZtVVdhcUxpbTdFc1gzWHR6VmNJUTlxNm5aeThEU2xxbHdSaDZOdTF1QkdLNWRTV2RXeW9LRGFObFhMS2FDaVI5SkdDcDZuM3ltSzRQVUlyWUpsXzV2LWhMZ29NMDdKamJMcXZVWWVSSnU4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "20fef25c7c05",
       "title": "7,000 doktor telah menyertai latihan mengenai diagnosis, rawatan dan pengurusan penyakit kardiovaskular, buah pinggang dan metabolik.",
       "published": "2026-12-15T14:37:14+00:00",
@@ -644,106 +744,6 @@
               "slug": "lactulose",
               "name": "Lactulose",
               "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f2bdae847b78",
-      "title": "Selepas membaca akhbar Tuoi Tre, guru itu telah mengumpul 40 juta VND untuk membantu seorang budak lelaki yang menghidap kanser yang ibunya lumpuh dan neneknya buta.",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2QySzVULVZKQU1VV2xNNVlfbTdzZUs4MFNreE5HbXpkME82aVd0X2luQl93OHRoeE5FX3VraktSQ3BvN1Zham5YVWMyckZtdXpiWkMxY0hCMHAwTGxMcnRpUlhINFQ3ckEwX2t3UVFFTUV1WTVSVXkwNGFJRlFYemZWNWFwX2I4ZHVVZlhsNjlKTFpvYXJibHVGMGdiUTlwTTlQZmRNeUNDSXM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }

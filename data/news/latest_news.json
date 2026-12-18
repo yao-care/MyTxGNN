@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T08:50:57.410116",
+  "fetched": "2026-12-18T15:56:41.313538",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -110,6 +110,16 @@
       "keywords_matched": []
     },
     {
+      "title": "Kuching company director faces two charges over alleged contact between halal, non-halal food",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/18/kuching-company-director-faces-two-charges-over-alleged-contact-between-halal-non-halal-food/247724",
+      "source": "Malay Mail",
+      "published": "2026-12-18T09:06:00",
+      "summary": "KUCHING, Dec 18 — A company director claimed trial at the Sessions Court here on Thursday to two charges of allegedly al...",
+      "keywords_matched": [
+        "trial"
+      ]
+    },
+    {
       "title": "Health Ministry orders halt to Perfect Skin toner sales over banned ingredient hydroquinone",
       "url": "https://www.malaymail.com/news/malaysia/2026/12/18/health-ministry-orders-halt-to-perfect-skin-toner-sales-over-banned-ingredient-hydroquinone/247705",
       "source": "Malay Mail",
@@ -127,16 +137,6 @@
       "summary": "PUTRAJAYA, Dec 18 — The Malaysian Well-Being Index (MyWI) rose 1.4 per cent to 122.1 points in 2025, up from 120.4 point...",
       "keywords_matched": [
         "health"
-      ]
-    },
-    {
-      "title": "Malaysia recalls Kathmandu diplomat, launches probe into alleged medical fee collusion at embassy",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/18/malaysia-recalls-kathmandu-diplomat-launches-probe-into-alleged-medical-fee-collusion-at-embassy/247652",
-      "source": "Malay Mail",
-      "published": "2026-12-18T03:34:00",
-      "summary": "KUALA LUMPUR, Dec 18 — The Foreign Ministry has set up a special committee to conduct an internal investigation into all...",
-      "keywords_matched": [
-        "medical"
       ]
     }
   ]

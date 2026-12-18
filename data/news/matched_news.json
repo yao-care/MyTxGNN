@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-18T08:52:17.390693+00:00",
-  "total_count": 190,
+  "last_updated": "2026-12-18T15:58:06.513454+00:00",
+  "total_count": 189,
   "matched_count": 159,
   "news": [
+    {
+      "id": "aa6908b005fb",
+      "title": "Kuching company director faces two charges over alleged contact between halal, non-halal food",
+      "published": "2026-12-18T09:06:00+00:00",
+      "summary": "KUCHING, Dec 18 — A company director claimed trial at the Sessions Court here on Thursday to two charges of allegedly al...",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/18/kuching-company-director-faces-two-charges-over-alleged-contact-between-halal-non-halal-food/247724"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "38145b9002ef",
       "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
@@ -12,6 +25,19 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/a-national-health-fund-financing-health-care-reform-without-increasing-the-governments-financial-burden-dr-mohamed-rafick-khan/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "38746ae401c3",
+      "title": "Persidangan saintifik tentang kemajuan dalam intervensi kardiovaskular.",
+      "published": "2026-12-18T07:35:14+00:00",
+      "summary": "Persidangan saintifik tentang kemajuan dalam intervensi kardiovaskular.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzkxbjVCeV9NaTYxeVZUYnA2WXF0MGxkTnpwdEtIMjAxTHV0UEZ2aGtqT2xCeGxEaXY1Vk4tazYyR3pyRmZ1c3hXMmtqSTI1OExRV2YzZnlLeUZVQ1NzSFUySnVNR1FUcTVlalU5ZGJsenNnNDRWV1BhekRxTWtFUm5uRUNEdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -90,27 +116,14 @@
       "matched_keywords": []
     },
     {
-      "id": "8918599d4b55",
-      "title": "Doktor terkejut temui 'kembar' janin lengkap dalam perut budak - Harian Metro",
-      "published": "2026-12-18T05:21:17+00:00",
-      "summary": "Doktor terkejut temui 'kembar' janin lengkap dalam perut budak&nbsp;&nbsp;Harian Metro",
+      "id": "63ce30d15e58",
+      "title": "Selepas mengalami strok dalam cuaca sejuk, lelaki itu tinggal di rumah selama 3 hari dan menyapu balm mentol pada dirinya sendiri.",
+      "published": "2026-12-18T04:45:04+00:00",
+      "summary": "Selepas mengalami strok dalam cuaca sejuk, lelaki itu tinggal di rumah selama 3 hari dan menyapu balm mentol pada dirinya sendiri.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNamlQeW0xd2NTdmRHR3NQQjdJSFJhZDQ3b0VMdXBRUEdlczdYY3gzLXo3bi12RlhCNzl2SHB2ajVmSjBvYVFCLUtIemgydjRoMlkzR01ndjJIZDZremxfUnJBdmZjcXNQTjNILU1GYXVpamJOUUlpV0hWT3c2b0RXdTN0QW9GbWdTa1FJWmlxcDhybEFCa09xOVNQamZ2WWR6aFlNQmhxbGlvYWV2OTB2S3ZVVkdKRUlkb1HSAboBQVVfeXFMTWppUHltMXdjU3ZkR0dzUEI3SUhSYWQ0N29FTHVwUVBHZXM3WGN4My16N24tdkZYQjc5dkhwdmo1Zkowb2FRQi1LSHpoMnY0aDJZM0dNZ3YySGQ2a3psX1JyQXZmY3FzUE4zSC1NRmF1aWpiTlFJaVdIVk93Nm9EV3UzdEFvRm1nU2tRSVppcXA4cmxBQmtPcTlTUGpmdllkemhZTUJocWxpb2Fldjkwdkt2VVZHSkVJZG9R?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "85f6c360a184",
-      "title": "Malaysia recalls Kathmandu diplomat, launches probe into alleged medical fee collusion at embassy",
-      "published": "2026-12-18T03:34:00+00:00",
-      "summary": "KUALA LUMPUR, Dec 18 — The Foreign Ministry has set up a special committee to conduct an internal investigation into all...",
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/18/malaysia-recalls-kathmandu-diplomat-launches-probe-into-alleged-medical-fee-collusion-at-embassy/247652"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVEo0R1VWYW8xbENJbEVIR3VBLV9zVzM4VUFSRWxYYkdRVzVhYmRZYWNfc3luaUVneUJUX1Y1OGdBMGRQbEdjRlp3aVBvbkN3YjR5dktmSDNoUGtRdHowRXpiYktINF9EdmR1VXlLZTZya1U4TERuam5Zb1VSMnpBcF9MSjlDc3lLUzdKUzRSaUlUZw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -142,6 +155,19 @@
       "matched_keywords": []
     },
     {
+      "id": "c41973670a6e",
+      "title": "Enam kumpulan orang berisiko lebih tinggi untuk menghidap leukemia.",
+      "published": "2026-12-18T02:47:10+00:00",
+      "summary": "Enam kumpulan orang berisiko lebih tinggi untuk menghidap leukemia.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ENW8wa2QwcnZQRXg0ZDZyRk54aGFRQWlCYkUwR1ZZaWlydFdGT1dhM0VQaVpSN2FyeExLdm5VMklnaWk2U1VCclIwYkFtbENxRlZDSFd4M0FEOGNvQ1ljT0M0YXZab3lFMGZaZFZYa3AzSGh2OVVyblhsbnVnZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "0ef25c5222e5",
       "title": "How PTDs Can Help Rather Than Hinder Doctors",
       "published": "2026-12-18T02:00:00+00:00",
@@ -155,14 +181,27 @@
       "matched_keywords": []
     },
     {
-      "id": "cc9f5c21a486",
-      "title": "Misi tahun 2027 tingkat taraf hidup pekerja, ekonomi gig - Berita Harian",
-      "published": "2026-12-18T00:46:32+00:00",
-      "summary": "Misi tahun 2027 tingkat taraf hidup pekerja, ekonomi gig&nbsp;&nbsp;Berita Harian",
+      "id": "e515f8a4a214",
+      "title": "Asap tembakau memberi kesan kepada mata.",
+      "published": "2026-12-18T00:55:28+00:00",
+      "summary": "Asap tembakau memberi kesan kepada mata.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRTJHQ2pkNHlaLU56N1RMMzJQc2NtV19lakw1RWRMb2EyRzdhUXFCLTB2SHNzSExrUzZqbEs5S2tGVEZrcUEyYllJQmNIUkdzUHlnRTVWQVhycUtqX1U1TndBanR6Rnlrclk1NlBaRkJTd3VYM0ExN0xlRVlHU0tlQlJTZHgwTEc1bEtCSzdOU0JoMGVERWZDLWxVNTB6d1UxSGNNMHBLYjFNdnM1b2RQNNIBsAFBVV95cUxNRTJHQ2pkNHlaLU56N1RMMzJQc2NtV19lakw1RWRMb2EyRzdhUXFCLTB2SHNzSExrUzZqbEs5S2tGVEZrcUEyYllJQmNIUkdzUHlnRTVWQVhycUtqX1U1TndBanR6Rnlrclk1NlBaRkJTd3VYM0ExN0xlRVlHU0tlQlJTZHgwTEc1bEtCSzdOU0JoMGVERWZDLWxVNTB6d1UxSGNNMHBLYjFNdnM1b2RQNA?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wR1lDMVlpdjl3SXgwTDVNaGMwS0c5N1NjandXeEhIc0sxZFRHVElEQkR1NE45aHpMMU04NVg1UG1fdnBicGs2a1o3UjBHSFZiVlc5Z1VzS0hTQ05xYnZVbTU5OFBuTFM3b0E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b5736fc17875",
+      "title": "Meningkatkan kapasiti pemeriksaan dan diagnosis mata di peringkat penjagaan kesihatan primer.",
+      "published": "2026-12-17T14:34:15+00:00",
+      "summary": "Meningkatkan kapasiti pemeriksaan dan diagnosis mata di peringkat penjagaan kesihatan primer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd1Q2S2FrSDY1STR2SENwRk9Od0YtTWxSeUdHVE96dlJjSUlBdUdnM3BDdnlEU0JZM2dUbDdtMWNkTnYyNGsxT0p5c0o1Y0JlOEZHWDR4N3R3MThmeHB5M2FpYlVaLXdaek1VcF84U3pLb2FPWXVvek1zRy0yZWJIVVJBXzFJRWlyTkIwS1dNZ205M3h6bVE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -207,14 +246,231 @@
       "matched_keywords": []
     },
     {
-      "id": "f8032c9bfd8b",
-      "title": "Lelaki turut dilindungi undang-undang keganasan rumah tangga - Berita Harian",
-      "published": "2026-12-17T06:52:38+00:00",
-      "summary": "Lelaki turut dilindungi undang-undang keganasan rumah tangga&nbsp;&nbsp;Berita Harian",
+      "id": "e8aaed551a1a",
+      "title": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan",
+      "published": "2026-12-16T22:07:09+00:00",
+      "summary": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan&nbsp;&nbsp;TRDI.my",
       "sources": [
         {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXhDQndTTzc4LUJGYkwxNTNRMWd2eWx5RUNVcVplR1JfclUxT2FiTkNGT2d2Q29GeFl6QXlXUll4bm5Gb2dUa0NkbXp0ZzBhNldGN3Z4SElPOWtibEg2M3g2Ql9SZ3pSSlU1RlZWbEN4Mm5TRDZGaHhkSnVlMWlYdlRnQ21ZNURhNk44UTYtbEJfOFdyY0x3X2hpRHV4bDNFMGtRUEpoejg2NlI4NVloQVVQdm14YVIyZ0F3aHdQZ2TSAcABQVVfeXFMTXl4Q0J3U083OC1CRmJMMTUzUTFndnlseUVDVXFaZUdSX3JVMU9hYk5DRk9ndkNvRnhZekF5V1JZeG5uRm9nVGtDZG16dGcwYTZXRjd2eEhJTzlrYmxINjN4NkJfUmd6UkpVNUZWVmxDeDJuU0Q2Rmh4ZEp1ZTFpWHZUZ0NtWTVEYTZOOFE2LWxCXzhXcmNMd19oaUR1eGwzRTBrUVBKaHo4NjZSODVZaEFVUHZteGFSMmdBd2h3UGdk?oc=5"
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMm15Y2xja2RxXzhBTTdGRldSY0t1eVhtU2cwOVBqN3d2Y19FZ0NnRnpnbEx5Nm91YU1NQTU1cUZlUkNMdmdkNkJsN2ZMU2xpT3Q1eHZQVzJPLWthYWpMTVE3NFFmcUdlUlM5eldRUzBuTVB4RWIxa0dBQ2xXNXFxYWtMWUh2dVNHS201ZHF5bnp4SDFwbEkyeQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f23d836f5127",
+      "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.",
+      "published": "2026-12-16T15:22:12+00:00",
+      "summary": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular"
+        }
+      ]
+    },
+    {
+      "id": "baf27c517fe3",
+      "title": "Hospital Besar Dong Do: Memperluas keupayaan perubatan khusus, bertujuan untuk penjagaan kesihatan yang komprehensif.",
+      "published": "2026-12-15T12:59:07+00:00",
+      "summary": "Hospital Besar Dong Do: Memperluas keupayaan perubatan khusus, bertujuan untuk penjagaan kesihatan yang komprehensif.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbXBybHdra1pEdUI3enpWMjhFUDA4dVFiTlNvRTFJazQtTnV5RkY0aHlNajhaZzlObTRvT1lBdzRLd19WSzJ2TWtacTNpYjFndFpfdklBNW1lMUE2VzJVV2RkX1BTZ3lMZ0lPN05rYWxGT2FpQTlMd3FfQWxLVlZyWjdiaEZSS3NCNXhVaWZsWENjNi1rNGtYRmdzaV9haWp5dEhZOG53MEJiOTg3Rkk3cTdFcG5pQVRTYzFrWVNDdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5c4211dd68f8",
+      "title": "Tiga pekerja Rusia di loji nuklear Bangladesh maut - Buletin TV3",
+      "published": "2026-12-15T08:17:08+00:00",
+      "summary": "Tiga pekerja Rusia di loji nuklear Bangladesh maut&nbsp;&nbsp;Buletin TV3",
+      "sources": [
+        {
+          "name": "Buletin TV3",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTGpnSHFQZlVkcVI5U3FkNFdwV201QnRXOEg4Ukg5LWo5Q2tJR1I2QnJjQk5SS1BTaTBSRk1qcE8tWlJNcjB3Nm5yUVFDSzJBMWhDSTEtVlZjblJHMzdEcU9FVGk5TnVYcDVjZGwwWHE5VE0tcmxSQ2lQTWZkNTRLdmxrT3E5elZzSVdHQWkxMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "98946e90f9eb",
+      "title": "Influenza bermusim boleh menyebabkan komplikasi jantung dan otak, mengancam nyawa.",
+      "published": "2026-12-14T07:23:37+00:00",
+      "summary": "Influenza bermusim boleh menyebabkan komplikasi jantung dan otak, mengancam nyawa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczRMRHpCWHU1ZWVtMU8zeGtiTGMtX0w1ekU3OWZtN2x4UUpvWjYwUFBlN0xaWi1sck9uMWxXUHlKdVhnQ0pra0dYUjVRVlJ3MUd3cWRUNi1fVlpIdkN5ZjFUUkpiWWRUU3FQVkNqRDdybHoyUndMSzNpd295Z1FLMUxzN1lHNG8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b7d7ad9b8d13",
+      "title": "Rundingan dalam talian: Keadaan kesihatan yang mendasari tidak boleh dipandang ringan ketika menghadapi selesema bermusim.",
+      "published": "2026-12-14T02:43:05+00:00",
+      "summary": "Rundingan dalam talian: Keadaan kesihatan yang mendasari tidak boleh dipandang ringan ketika menghadapi selesema bermusim.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObl93WVVuaG5waG8zT2hfeXZDRWYwb1BucmZtVVdhcUxpbTdFc1gzWHR6VmNJUTlxNm5aeThEU2xxbHdSaDZOdTF1QkdLNWRTV2RXeW9LRGFObFhMS2FDaVI5SkdDcDZuM3ltSzRQVUlyWUpsXzV2LWhMZ29NMDdKamJMcXZVWWVSSnU4?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
+        }
+      ]
+    },
+    {
+      "id": "17c006426cf3",
+      "title": "Rajin gym, lari marathon, tetapi masih merokok dan vape?",
+      "published": "2026-12-14T02:00:40+00:00",
+      "summary": "Rajin gym, lari marathon, tetapi masih merokok dan vape?&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0JZam1MMjBGRGdpZXYtZzBVZ3N1THJBdFJ3SHh6Sy1IQUd4MDdRY3RjY2t4VGJnZTF0V0J3enM3WExwRk55ajFMV1IwTWFseWdxdm1Hek5JWm95YXYxYWc1VVc0bktMSGNLQXI3N2MwMlRXSVFHeVdMZVdkYVYwLTg4Z1Z2ODdZZHZQX0FoZ0dQSEhDOEMwMVNB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "56973ceebe6d",
+      "title": "Influenza bermusim bukan sahaja menyebabkan penyakit pernafasan, tetapi juga boleh menyebabkan komplikasi pada jantung dan otak.",
+      "published": "2026-12-13T23:30:42+00:00",
+      "summary": "Influenza bermusim bukan sahaja menyebabkan penyakit pernafasan, tetapi juga boleh menyebabkan komplikasi pada jantung dan otak.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMzBkYW9hS2xJNUxTUFZrR1JJa29Kdk9rVXhCQVBOX3dZSmp0RXE3UVh1VnRHNjNzQWZObHRwUjJXSG1ybUczVG9PbWNPaWJkUUh6SFFUWkF3Q1pRZjJJT0VVOWNJS05QejQzWFEyRHU3dDZibUFDTThZRnNRV3hOS0tiMGNHRXRhVS1OdWVLMnkzeFJDMF8tMFl6TWE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "626856fe895c",
+      "title": "Adakah tidur terlalu lama merupakan tanda amaran masalah kesihatan?",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "Adakah tidur terlalu lama merupakan tanda amaran masalah kesihatan?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WRGhBWVJ5QlBrZjdjdU1USmtHQVJlRTVLejRWWlJRX0J4dGJIeUo1b0ZJTTd3RktfNzRab0xKdUV1NHJtcWwxYTFLdHFzUDFqX0pfbVh1Z3BodE9aOF80VXVpdVlRMmpXZVJtSnAzcXhZLUxETmtWMUViWm0wQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "eb95a11d72bb",
+      "title": "Nha Trang bersinar terang semasa larian amal untuk laut dan pulau-pulau.",
+      "published": "2026-12-12T22:24:44+00:00",
+      "summary": "Nha Trang bersinar terang semasa larian amal untuk laut dan pulau-pulau.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZW5MamUxd0g5dWVwSDZBSFZjR1ZUVEluR2hsal92Q2dnSEx5ZzF6OHQtbURtMVNRM0o5Y0NyLXYwOFQ0TkdRTm5RZFpyYV9leDhKZDQ2VWpHdEJuc3J0TFhROW9yQllvbGxlTlFONGRYZl9GRDkzY181RFYwQlIzdFkxcjg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0e0552dfcb57",
+      "title": "Majlis Perasmian Perlumbaan “Nha Trang Night Run Sanest, Sanvinest - BKH 2026”",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Majlis Perasmian Perlumbaan “Nha Trang Night Run Sanest, Sanvinest - BKH 2026”&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeDNDbXZ4YWZnT0dST2tGdGlTRHc3eC1HOUIwTjRqcnFPajRQUDVWLU00VnVkNHYzZnRMc2dkTkVFWXRfTW02YkRSV3ZYMVlpNTlfRU9kUXpwbVdUazhnUi1ta1ZUZ2hYQjc5UThKU2pVb3Bja2ZjTVd4Y0d3RGNuV1NXRW9CM1RFVjY1c3V3?oc=5"
+        },
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRk9tZ2VPa2stdDF2N0c3VTVpVWFTSUdYM1ZVVFZ3OU1QYVlOYkMwM3g1WktKSFViSnhlbXR6bGQ1bEQ1aEs0T0lielVNbERyMFlKSl85SE51QWkyNDBxVDNwTDdkc3hBMzF1cjF4bnN4OGhNRVJIc2djRmFLU0ZmNEpXRlR0WUxpQ0tBNks1aHRXMC1x?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cba3df3c6bd5",
+      "title": "Vaksin kayap sedang diuji untuk menguji potensinya dalam mengurangkan strok.",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Vaksin kayap sedang diuji untuk menguji potensinya dalam mengurangkan strok.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTlIWTRQdWpxakF3SlJwRFJhUGYySUh5bVhCUTV5TkZraWxvRW5vSnR5Y21VOHFXN3BUbTlYMzdxOGJKZk01T3F1YnEyUW5IaGhCeVNlMjZIekFzX0FDcTV1V2JCNERwMVFiQ0VKc1FxVVlaVWJPeXFKeHAyYmFTVlpHQTc1dklmbzZDMUlmZ3hfOGd4VkppUkppQWRwRmM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f2bdae847b78",
+      "title": "Selepas membaca akhbar Tuoi Tre, guru itu telah mengumpul 40 juta VND untuk membantu seorang budak lelaki yang menghidap kanser yang ibunya lumpuh dan neneknya buta.",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Selepas membaca akhbar Tuoi Tre, guru itu telah mengumpul 40 juta VND untuk membantu seorang budak lelaki yang menghidap kanser yang ibunya lumpuh dan neneknya buta.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2QySzVULVZKQU1VV2xNNVlfbTdzZUs4MFNreE5HbXpkME82aVd0X2luQl93OHRoeE5FX3VraktSQ3BvN1Zham5YVWMyckZtdXpiWkMxY0hCMHAwTGxMcnRpUlhINFQ3ckEwX2t3UVFFTUV1WTVSVXkwNGFJRlFYemZWNWFwX2I4ZHVVZlhsNjlKTFpvYXJibHVGMGdiUTlwTTlQZmRNeUNDSXM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "ee2c5f2e00b2",
+      "title": "Lebih 5,200 pelari menyertai perlumbaan malam di Nha Trang.",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Lebih 5,200 pelari menyertai perlumbaan malam di Nha Trang.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTlmNVN0VlIwd2dLSk50LWlOdGlfQzk4WmktallvNEdfLXJFeTEwX2E5SmVmeTQ4V2Y1cWZrdFhzOE11MnNJZzFsTGUtVy1xTFd3R2tMQ0VpYXJiVjMzeHNKX0Q2R1RhTFJZRmNrQjVBOHFjYjVkMlZ0V2piemw5NGw3ank5d3I0WnY1aA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "16e2f06ff680",
+      "title": "Diet untuk Ferritin Rendah: Makanan untuk Meningkatkan Keputusan Ferritin - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-12T08:00:00+00:00",
+      "summary": "Diet untuk Ferritin Rendah: Makanan untuk Meningkatkan Keputusan Ferritin&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUE1OcnZJZmJ1T2NYREI4SkZ1c2hYRmQwRS0yRHNzLWt2ZjhCSDQxQ3lvTUhUNXpSLTIxS0NPVUZRXzJuOTRRTXFtb1RCcWJ0ZU1ZZlRUUWIxQ3NnQVBkMFBpMlJrTVB5azZHcU1xZ0JTUGJHaWJad0kwdjhrY3dEUHl0UjBCZ3hpYkhPV0tiQm9xTllHU2NSdUdTRzA5ZVF6SjI4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bbd684771170",
+      "title": "Hospital Mata dan Dermatologi Ca Mau menerima sistem pengimejan fundus confocal DRS Plus.",
+      "published": "2026-12-12T04:46:53+00:00",
+      "summary": "Hospital Mata dan Dermatologi Ca Mau menerima sistem pengimejan fundus confocal DRS Plus.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd2hzYjN6d3ozd05pZDBpYWcxU2ZDdnFKUzl0VGh3Z01aLUVtMjlNcl82SE5XQm1FUmZzVEtuYUo5ZU4zUVV1Tkk2NVdUc3FkMzE2eThaWXVnNWppdHdJTllhSkNGVHczblVZY2NkWEhBTnBLal85YnFSMXZWMlNVQVUtbkp3VDFHaFlhVXVSdXNPLU9TQVVfRjFneXRSYWRpMHJzQ1dENVVqQjFERXc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -287,19 +543,6 @@
       ]
     },
     {
-      "id": "fb7202695eef",
-      "title": "Ahli Parlimen Terengganu Gesa Putrajaya Bertindak Tegas Isu Rohingya, Bawa ke Parlimen",
-      "published": "2026-12-16T12:05:08+00:00",
-      "summary": "Ahli Parlimen Terengganu Gesa Putrajaya Bertindak Tegas Isu Rohingya, Bawa ke Parlimen&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjMzVzF1aE91ZV9WVWw5a2ZRUkZndU10QTV4S1MxS0pHTWpDSUNrM0VIY3I3emRDU0JHZEd1WDB3YnFyWWs3aDY0Ui1Ib2VNRHJRRnZqWTNNZTRVYVJwZTdQN0k1dFBUa1N2TVZLY1NFU0k1aExWVmM5U2lndnNTcGM1QmpzMHNydUFvaG1oWHd5TEZESEJzMXJ3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "229845b7c869",
       "title": "'Anxiety' Buatkan 200 Orang Berhimpun di Masjid Ladang",
       "published": "2026-12-16T11:33:45+00:00",
@@ -336,201 +579,6 @@
           "keyword": "keresahan"
         }
       ]
-    },
-    {
-      "id": "b2568f9df43f",
-      "title": "Makanan sarapan pagi yang menggalakkan kesihatan hati",
-      "published": "2026-12-16T07:21:21+00:00",
-      "summary": "Makanan sarapan pagi yang menggalakkan kesihatan hati&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LU3NLQjVCQWtIV2dMdmR0cld0Qk56a1A4cnRqY28xNXB1NHVsWHpIYUlTcXBxdFBSQ3owRGFyMG00Y2FFR1hFVTJlcS1zN3U1TFBzaTQzdVZXMEFOUGZKR0hSUGVVY0k?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1f1425f76cfe",
-      "title": "Bagaimanakah kafein dalam kopi dan teh mempengaruhi badan?",
-      "published": "2026-12-16T07:21:21+00:00",
-      "summary": "Bagaimanakah kafein dalam kopi dan teh mempengaruhi badan?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2xuS2Zjc0RtblJPdDVqYXZkcHdBRnhiU1U2WDVyaWc1N2NSdk1ydjYweWtjNGJDdnd2bWR1LTZXV1lBS2NkZTE4dDJyYmFyTlhLQXE4QlJmRk14U1ZBZHVGYmtlcldJaVU4LWF4MFFzX1Y3WXQxOXN0a0JrR19QcE12ZDhpZ2FVM21N?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c2c285042bbc",
-      "title": "Dengan Krismas yang semakin hampir, Bandar Raya Ho Chi Minh dan Vietnam Selatan kekal terik: Bagaimanakah kita dapat melindungi kesihatan kita?",
-      "published": "2026-12-16T02:57:36+00:00",
-      "summary": "Dengan Krismas yang semakin hampir, Bandar Raya Ho Chi Minh dan Vietnam Selatan kekal terik: Bagaimanakah kita dapat melindungi kesihatan kita?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0hJZzJhYkRELUU2b0RLUmktVGZ0ZkZ2ZHRqWFNRalkycnE5NUoxRkZSRkpoanZ6bHFPNm5Lb1I1RmhBMHZEMkRTMVlKY2NVYmNvUEllc1JWYUFjTUVrN0E0bTc1X1JmUm1IZUZEMzF5T0Z4SW83SkhsUS1Nd2NvMXEwYS1oTjhPRzVpWjdNdk9uRUVZakx0UDNGclhxZTlaV3lpYQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "08bea1be6a88",
-      "title": "Menakluki ketinggian perubatan",
-      "published": "2026-12-16T02:47:32+00:00",
-      "summary": "Menakluki ketinggian perubatan&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zazRhX3BIRDV4REFFRHpoN1Y1Z3liLTV6TUF1N05kZUVsbTk2QkZUbGd3MVRIZnpwZHZHbk5rdTRDaEFkeFJLY3NzRHNPOWItVjlmbFcyQXRQQWlOQ2tBRVJDcWhmTDBG?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cb3a1fb41e58",
-      "title": "Ujian Darah Biasa: Peraturan Puasa untuk Setiap Ujian - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T10:14:59+00:00",
-      "summary": "Ujian Darah Biasa: Peraturan Puasa untuk Setiap Ujian&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zdlNkMHVBenAwYnJpTU00N05BX2RQTWVabHJoNllpWU0yRmQtdFdHNTEyWVNsNVRuZ3JxQWZ1eHBzWWU1MjNiX2dpcnBIc1J6SWplcFlSaEtqNlhMeDFwVFZsbmFMdEpFd1huSmtoOWRlRHhBNzlj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fcbfd458f475",
-      "title": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3NPclBqM1ZVTW5uMnNMWUgxZXV6LXVpSEtzcE5fN2RlUWdfQ0FUVGFlSWhreFdvS01iX0M3TTdKZ0R6UFotbkJKYk1HOVB5aUlHTmFJX0k5NW5vejdOMWVuSS0yalRxaEhfRFlITHluWmVYb2F2SG1taDVsbHZtWUFLSXFPT3FUZk1sMGR3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8ce63a261cf8",
-      "title": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMMnhNWWE0b2FSTHlFUUIwNU9aSXRON0c1cW1rb3l2QWZiSUV5eWFTeURseGZjdUJNQUVyYTFjWHVteGlhemJXOFJtaEhHU1VlczNYcENwZ1lBVVBmVmZLMG9nRE5DRmN4REZybWk5RzhtblRUM3pUWGItX0p3dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "13efeb30eda9",
-      "title": "Perlu RM30,000 bawa Tiara pulang ke rumah - Harian Metro",
-      "published": "2026-12-14T23:00:32+00:00",
-      "summary": "Perlu RM30,000 bawa Tiara pulang ke rumah&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPRXRsSjJ6eVRjNEQxb2tqQkRRWEVBR2Z3ZEtuci14bDQybk1nN3VkcVBmRjB1U1Y1TDF4b01jZExINkU0dUgzOUF4SzZSMXBuRGRNd2RjWk45YVU0SjVpVko0SG5BN2NHWkZrUFZQWWxpRTFWWkZPbFJpZ2dyQkNHekxwOFFPNzVNQUtnS1RUVTR0amg0V3UxeHNnVFdnRkdfM1RsZk1WVEl1S2V0MkZYUVNQbHNGd2dmMjZlNlRvWWpxZzFNNnd0cEFIX0RRMlVLZnMxZHRiUjlqd0t2TENyOVFfZm9LRG1FdU52eFhFdWRhM3pjRHBaN2FWTnM1OGZ2cVgxa2t4S25wWGFvdnVIUEFDdktvQXVnQmJMOFkwd3JCbDZZOHNycEUzSW5WaG9DWTFXQmJ2UmNVWTh3a1ZrVVlFRHZZTzBqUGt4by1lRWpIZkRpcnVjWnZDd3B6WVlMS2I4S0ZGNTN5VEJ5bTNLUXJLY0Rhby03dktKR194M2hDSFQ4cnFHTtIBlwFBVV95cUxPWnRrbUZIeEZXQnJDOEcyZC05SHQ3Y01IaXE3X3M2eU5TaXZpRGhtQUtNUG1xdTVuSnpKa2kzTkI3X1d2U2lzLWEwaHhvMWhnR3NuOUhhdFFEYkU0eHRITW9aak1xcVF4bGNONzVGYVBMYUhGR1ZjYkU0UjdBb2VRd0NoM19JNWcyNTN2WTBaWUtoMUhKNlJz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e7cd72f9d3f4",
-      "title": "Amaran tentang episod berjalan dalam tidur yang disebabkan oleh tekanan, yang boleh mencederakan diri sendiri.",
-      "published": "2026-12-14T12:21:29+00:00",
-      "summary": "Amaran tentang episod berjalan dalam tidur yang disebabkan oleh tekanan, yang boleh mencederakan diri sendiri.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalRWLUdPZnBaM1YtcDFBUW1JQm1GOEJUeEhsUTNlcExUd05vZHNZQS1Lb0JWNUtGc1RvU2hieVNXUnQ1RWJDUzVsR1dZRUdDNTNGYzF4Y0QwNklTUFZ5VkFWZW90ajFhX0xYbzNBUjZrb0RjTEJJT1ZXUkZSQ1IzNHY1U25CQkxmdExkRk9PNW9UeTBqVnI1MVF6S2JUYlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c3334808084f",
-      "title": "Panduan Keselamatan Suplemen Vitamin K2: Ubat Penipis Darah - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Panduan Keselamatan Suplemen Vitamin K2: Ubat Penipis Darah&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlFmdUNXY0pZZVc1X2NUekZFOHNIUmltZEh2OFVwcno4d1h4YUgzYVpYQmxLdVZYTTNSTUprM01CM21UR0FIaUdKWWU4WFhPc0NUM2lfODRuRmE0RERTMUlRV2NTVkdJQlF3M0Y5OGZnNjFGOGhMZzZVNHFZSDdKNFRDZkpSWHlJWl9rM3lIX0NuZ1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "04d9d11de07e",
-      "title": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHkyYTMtS0xvNHpYZndCZndYMG8yREtmeVJnYkNkTW5ESG5fZ2xKakdEaF8xdm13ZGs4MnJGRHdhc0lVclF5QUxYems2M1lJbG1xbGluME95TzBETGtvWmR4RUVYa2hKR2RCbkpKaF82dnBUREFQNC1KUXdOVVRqTHUyYlFpR2hZNURvOU9R?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b032dae8a1c7",
-      "title": "Julat Normal untuk Fosfatase Alkali | Panduan ALP - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Julat Normal untuk Fosfatase Alkali | Panduan ALP&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaHBGc1NjdVlmN1drZzJpV3l0SEcxZldhWjZQazVfR3FvMWJXVlJTX3BhUVRudG8xQTVla0dZZTlYOVA1SGVxVjZrUGs5WEZHOFpTWjRTbUlBZmppYTFKVzRybm9hNTJLaDZZbkRRRFBFdF9EcTV0MC1SSEFZeTZNbnVraDZrMVlDTlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d743f680da86",
-      "title": "Hutang Afiq, Aprena pula jadi buruan - Berita Harian",
-      "published": "2026-12-14T07:38:13+00:00",
-      "summary": "Hutang Afiq, Aprena pula jadi buruan&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa1FyaXpYaHRyY19YbWJsX19pLU9uM29lYjBaWktpMHlyQm90Y1JCTTZ4SjJ3VU1fQkYweElpZUs4elJEZXJYMEY5YVVHY1VSUzNYVmN3cXdYZjFvNW1XeEpadndyclJ3TXFsb2pwaVpoN1ota1RqTjEybF9ybllmZnFPWk9mZWltYUJJRDFSekxSZlc4M3JXcjNwYkhfaFh0UHfSAaIBQVVfeXFMTmtRcml6WGh0cmNfWG1ibF9faS1PbjNvZWIwWlpLaTB5ckJvdGNSQk02eEoyd1VNX0JGMHhJaWVLOHpSRGVyWDBGOWFVR2NVUlMzWFZjd3F3WGYxbzVtV3hKWnZ3cnJSd01xbG9qcGlaaDdaLWtUak4xMmxfcm5ZZmZxT1pPZmVpbWFCSUQxUnpMUmZXODNyV3IzcGJIX2hYdFB3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "16e2f06ff680",
-      "title": "Diet untuk Ferritin Rendah: Makanan untuk Meningkatkan Keputusan Ferritin - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Diet untuk Ferritin Rendah: Makanan untuk Meningkatkan Keputusan Ferritin&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUE1OcnZJZmJ1T2NYREI4SkZ1c2hYRmQwRS0yRHNzLWt2ZjhCSDQxQ3lvTUhUNXpSLTIxS0NPVUZRXzJuOTRRTXFtb1RCcWJ0ZU1ZZlRUUWIxQ3NnQVBkMFBpMlJrTVB5azZHcU1xZ0JTUGJHaWJad0kwdjhrY3dEUHl0UjBCZ3hpYkhPV0tiQm9xTllHU2NSdUdTRzA5ZVF6SjI4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "704c96b63f6e",
-      "title": "Apakah Maksud MCHC dalam Ujian Darah? Petunjuk Rendah vs Tinggi - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Apakah Maksud MCHC dalam Ujian Darah? Petunjuk Rendah vs Tinggi&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORmVEVFlabEtMTWt2enBYYzRUZFVsNVdweWtoeGtVWU5QenBraU1LMFFXTmMwRDRUOFlZUkd2S2V5STRMNldhMUowSzZQc2N5QjlzNUYtby1rTXJqRzI0S0ZKMGtkcVo5UWxTSzcwTEhnZU9qa2hjeHNzcW14N0RfRXRYSnN3UzRSc0JNeGZSVndnUnhP?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "c011288937ac",
@@ -586,25 +634,6 @@
           "type": "indication",
           "name": "febrile infection-related epilepsy syndrome",
           "keyword": "FIRES"
-        }
-      ]
-    },
-    {
-      "id": "f23d836f5127",
-      "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.",
-      "published": "2026-12-16T15:22:12+00:00",
-      "summary": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular disease",
-          "keyword": "Penyakit kardiovaskular"
         }
       ]
     },
@@ -685,25 +714,6 @@
       ]
     },
     {
-      "id": "b7d7ad9b8d13",
-      "title": "Rundingan dalam talian: Keadaan kesihatan yang mendasari tidak boleh dipandang ringan ketika menghadapi selesema bermusim.",
-      "published": "2026-12-14T02:43:05+00:00",
-      "summary": "Rundingan dalam talian: Keadaan kesihatan yang mendasari tidak boleh dipandang ringan ketika menghadapi selesema bermusim.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObl93WVVuaG5waG8zT2hfeXZDRWYwb1BucmZtVVdhcUxpbTdFc1gzWHR6VmNJUTlxNm5aeThEU2xxbHdSaDZOdTF1QkdLNWRTV2RXeW9LRGFObFhMS2FDaVI5SkdDcDZuM3ltSzRQVUlyWUpsXzV2LWhMZ29NMDdKamJMcXZVWWVSSnU4?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema"
-        }
-      ]
-    },
-    {
       "id": "20fef25c7c05",
       "title": "7,000 doktor telah menyertai latihan mengenai diagnosis, rawatan dan pengurusan penyakit kardiovaskular, buah pinggang dan metabolik.",
       "published": "2026-12-15T14:37:14+00:00",
@@ -738,25 +748,6 @@
           "type": "indication",
           "name": "nephrolithiasis",
           "keyword": "batu karang"
-        }
-      ]
-    },
-    {
-      "id": "f2bdae847b78",
-      "title": "Selepas membaca akhbar Tuoi Tre, guru itu telah mengumpul 40 juta VND untuk membantu seorang budak lelaki yang menghidap kanser yang ibunya lumpuh dan neneknya buta.",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Selepas membaca akhbar Tuoi Tre, guru itu telah mengumpul 40 juta VND untuk membantu seorang budak lelaki yang menghidap kanser yang ibunya lumpuh dan neneknya buta.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2QySzVULVZKQU1VV2xNNVlfbTdzZUs4MFNreE5HbXpkME82aVd0X2luQl93OHRoeE5FX3VraktSQ3BvN1Zham5YVWMyckZtdXpiWkMxY0hCMHAwTGxMcnRpUlhINFQ3ckEwX2t3UVFFTUV1WTVSVXkwNGFJRlFYemZWNWFwX2I4ZHVVZlhsNjlKTFpvYXJibHVGMGdiUTlwTTlQZmRNeUNDSXM?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
         }
       ]
     },
