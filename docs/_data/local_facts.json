@@ -1,37 +1,37 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 777,
+ "drugs_total": 639,
  "level_counts": {
-  "L1": 13,
-  "L2": 32,
-  "L3": 18,
-  "L4": 37,
-  "L5": 641
+  "L1": 11,
+  "L2": 28,
+  "L3": 14,
+  "L4": 34,
+  "L5": 523
  },
- "level_na": 36,
- "public_pages": 777,
+ "level_na": 29,
+ "public_pages": 639,
  "licence_snapshot": "my_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 777,
-  "drugs_with_current": 772,
-  "drugs_none_current": 5,
+  "drugs_with_data": 639,
+  "drugs_with_current": 635,
+  "drugs_none_current": 4,
   "drugs_without_data": 0,
   "drugs_partial": 0,
-  "items_total": 14499,
-  "items_current": 14031
+  "items_total": 12923,
+  "items_current": 12489
  },
  "reviews": {
-  "records": 1033,
-  "pages": 675,
-  "public_pages_with_records": 655,
+  "records": 914,
+  "pages": 568,
+  "public_pages_with_records": 548,
   "by_action": {
    "correct": 441,
-   "mechanism": 592
+   "mechanism": 473
   }
  },
  "fhir": {
-  "medication_knowledge": 776,
-  "clinical_use_definition": 4244
+  "medication_knowledge": 638,
+  "clinical_use_definition": 3634
  },
  "top_licensed": [
   {
@@ -89,15 +89,6 @@
    "i": "Dispepsia"
   },
   {
-   "t": "Thiamine Hydrochloride",
-   "u": "/drugs/thiamine-hydrochloride/",
-   "l": "L5",
-   "lt": 325,
-   "lv": 319,
-   "r": 0,
-   "i": "Rintangan hormon tiroid akibat mutasi pada reseptor hormon tiroid beta"
-  },
-  {
    "t": "Zinc Oxide",
    "u": "/drugs/zinc-oxide/",
    "l": "L5",
@@ -105,6 +96,15 @@
    "lv": 304,
    "r": 2,
    "i": "acne (disease)"
+  },
+  {
+   "t": "Acetaminophen",
+   "u": "/drugs/acetaminophen/",
+   "l": "N/A",
+   "lt": 248,
+   "lv": 248,
+   "r": 0,
+   "i": ""
   }
  ],
  "no_current": [
@@ -134,15 +134,6 @@
    "lv": 0,
    "r": 1,
    "i": "Agorafobia"
-  },
-  {
-   "t": "Varenicline Tartrate",
-   "u": "/drugs/varenicline-tartrate/",
-   "l": "L5",
-   "lt": 2,
-   "lv": 0,
-   "r": 1,
-   "i": "Gangguan migrain"
   },
   {
    "t": "Zanamivir",
@@ -212,13 +203,13 @@
   }
  ],
  "example": {
-  "t": "Montelukast Sodium",
-  "u": "/drugs/montelukast-sodium/",
+  "t": "Acetylcysteine",
+  "u": "/drugs/acetylcysteine/",
   "l": "L1",
-  "lt": 58,
-  "lv": 56,
-  "r": 0,
-  "i": "Bronkitis"
+  "lt": 36,
+  "lv": 36,
+  "r": 1,
+  "i": "Penyakit trombotik"
  },
  "recent_reviews": [
   {
@@ -417,29 +408,29 @@
   }
  ],
  "files": {
-  "search_index": 777,
-  "drugs_json": 777
+  "search_index": 639,
+  "drugs_json": 639
  },
  "by_level": {
   "L1": {
-   "n": 13,
-   "current": 13
+   "n": 11,
+   "current": 11
   },
   "L2": {
-   "n": 32,
-   "current": 31
+   "n": 28,
+   "current": 27
   },
   "L3": {
-   "n": 18,
-   "current": 18
+   "n": 14,
+   "current": 14
   },
   "L4": {
-   "n": 37,
-   "current": 37
+   "n": 34,
+   "current": 34
   },
   "L5": {
-   "n": 641,
-   "current": 637
+   "n": 523,
+   "current": 520
   }
  },
  "cross": {

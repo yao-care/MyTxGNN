@@ -3,12 +3,24 @@
     {
       "url": "/news/acarbose/",
       "title": "Berita berkaitan Acarbose",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Berita berkaitan diabetes (diabetes mellitus)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/alprazolam/": [
+    {
+      "url": "/news/alprazolam/",
+      "title": "Berita berkaitan Alprazolam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
     }
   ],
   "/drugs/alprostadil/": [
@@ -51,12 +63,12 @@
     {
       "url": "/news/axitinib/",
       "title": "Berita berkaitan Axitinib",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/baclofen/": [
@@ -107,52 +119,117 @@
       "count": 3
     }
   ],
+  "/drugs/carbocisteine/": [
+    {
+      "url": "/news/carbocisteine/",
+      "title": "Berita berkaitan Carbocisteine",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
+      "count": 1
+    }
+  ],
+  "/drugs/cefoperazone/": [
+    {
+      "url": "/news/cefoperazone/",
+      "title": "Berita berkaitan Cefoperazone",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
+      "count": 1
+    }
+  ],
+  "/drugs/chlordiazepoxide/": [
+    {
+      "url": "/news/chlordiazepoxide/",
+      "title": "Berita berkaitan Chlordiazepoxide",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
+    }
+  ],
   "/drugs/clobazam/": [
     {
       "url": "/news/clobazam/",
       "title": "Berita berkaitan Clobazam",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 5
+      "count": 8
+    }
+  ],
+  "/drugs/clobetasone/": [
+    {
+      "url": "/news/clobetasone/",
+      "title": "Berita berkaitan Clobetasone",
+      "count": 1
+    },
+    {
+      "url": "/news/adrenocortical-insufficiency/",
+      "title": "Berita berkaitan kekurangan adrenal (adrenocortical insufficiency)",
+      "count": 1
     }
   ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
       "title": "Berita berkaitan Clofarabine",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/clofazimine/": [
     {
       "url": "/news/clofazimine/",
       "title": "Berita berkaitan Clofazimine",
-      "count": 6
+      "count": 12
     },
     {
       "url": "/news/malaria/",
       "title": "Berita berkaitan malaria",
-      "count": 6
+      "count": 12
     }
   ],
   "/drugs/clomipramine/": [
     {
       "url": "/news/clomipramine/",
       "title": "Berita berkaitan Clomipramine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
       "count": 3
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Berita berkaitan gangguan kebimbangan (anxiety disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/clonazepam/": [
+    {
+      "url": "/news/clonazepam/",
+      "title": "Berita berkaitan Clonazepam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
     }
   ],
   "/drugs/clozapine/": [
@@ -176,11 +253,23 @@
     {
       "url": "/news/cyanocobalamin/",
       "title": "Berita berkaitan Cyanocobalamin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Berita berkaitan kekurangan vitamin (vitamin deficiency disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/cycloserine/": [
+    {
+      "url": "/news/cycloserine/",
+      "title": "Berita berkaitan Cycloserine",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
       "count": 1
     }
   ],
@@ -188,72 +277,89 @@
     {
       "url": "/news/cytarabine/",
       "title": "Berita berkaitan Cytarabine",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
+    }
+  ],
+  "/drugs/daptomycin/": [
+    {
+      "url": "/news/daptomycin/",
+      "title": "Berita berkaitan Daptomycin",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
+      "count": 1
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Berita berkaitan Dasatinib",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/diazepam/": [
     {
       "url": "/news/diazepam/",
       "title": "Berita berkaitan Diazepam",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
       "count": 3
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Berita berkaitan Docetaxel",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/doxofylline/": [
     {
       "url": "/news/doxofylline/",
       "title": "Berita berkaitan Doxofylline",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan sakit jantung (heart disease)",
-      "count": 9
+      "title": "Berita berkaitan masalah jantung (heart disease)",
+      "count": 11
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Berita berkaitan Doxorubicin",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/ebastine/": [
@@ -284,36 +390,60 @@
     {
       "url": "/news/everolimus/",
       "title": "Berita berkaitan Everolimus",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/felodipine/": [
     {
       "url": "/news/felodipine/",
       "title": "Berita berkaitan Felodipine",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan sakit jantung (heart disease)",
-      "count": 9
+      "title": "Berita berkaitan masalah jantung (heart disease)",
+      "count": 11
     }
   ],
   "/drugs/fludarabine/": [
     {
       "url": "/news/fludarabine/",
       "title": "Berita berkaitan Fludarabine",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
+    }
+  ],
+  "/drugs/fluvoxamine/": [
+    {
+      "url": "/news/fluvoxamine/",
+      "title": "Berita berkaitan Fluvoxamine",
+      "count": 1
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Berita berkaitan gangguan kebimbangan (anxiety disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/framycetin/": [
+    {
+      "url": "/news/framycetin/",
+      "title": "Berita berkaitan Framycetin",
+      "count": 1
+    },
+    {
+      "url": "/news/urinary-tract-infection/",
+      "title": "Berita berkaitan Jangkitan saluran kencing (urinary tract infection)",
+      "count": 1
     }
   ],
   "/drugs/gemcitabine/": [
@@ -332,47 +462,95 @@
     {
       "url": "/news/guaiacol/",
       "title": "Berita berkaitan Guaiacol",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 15
+      "count": 17
+    }
+  ],
+  "/drugs/hydroquinone/": [
+    {
+      "url": "/news/hydroquinone/",
+      "title": "Berita berkaitan Hydroquinone",
+      "count": 1
     }
   ],
   "/drugs/imiquimod/": [
     {
       "url": "/news/imiquimod/",
       "title": "Berita berkaitan Imiquimod",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
+    }
+  ],
+  "/drugs/inclisiran/": [
+    {
+      "url": "/news/inclisiran/",
+      "title": "Berita berkaitan Inclisiran",
+      "count": 1
+    },
+    {
+      "url": "/news/potassium-deficiency-disease/",
+      "title": "Berita berkaitan hipokalemia (potassium deficiency disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/indacaterol/": [
+    {
+      "url": "/news/indacaterol/",
+      "title": "Berita berkaitan Indacaterol",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Berita berkaitan anafilaksis (anaphylaxis)",
+      "count": 1
     }
   ],
   "/drugs/iohexol/": [
     {
       "url": "/news/iohexol/",
       "title": "Berita berkaitan Iohexol",
-      "count": 11
+      "count": 22
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 11
+      "count": 21
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
     }
   ],
   "/drugs/iron/": [
     {
       "url": "/news/iron/",
       "title": "Berita berkaitan Iron",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Berita berkaitan kekurangan vitamin (vitamin deficiency disorder)",
+      "count": 2
+    }
+  ],
+  "/drugs/lacosamide/": [
+    {
+      "url": "/news/lacosamide/",
+      "title": "Berita berkaitan Lacosamide",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
       "count": 1
     }
   ],
@@ -380,24 +558,24 @@
     {
       "url": "/news/lactulose/",
       "title": "Berita berkaitan Lactulose",
-      "count": 2
+      "count": 9
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "Berita berkaitan batu karang (nephrolithiasis)",
-      "count": 2
+      "count": 9
     }
   ],
   "/drugs/ledipasvir/": [
     {
       "url": "/news/ledipasvir/",
       "title": "Berita berkaitan Ledipasvir",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -409,36 +587,36 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Berita berkaitan Lenalidomide",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/lisinopril/": [
     {
       "url": "/news/lisinopril/",
       "title": "Berita berkaitan Lisinopril",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan sakit jantung (heart disease)",
-      "count": 9
+      "title": "Berita berkaitan masalah jantung (heart disease)",
+      "count": 11
     }
   ],
   "/drugs/mercaptopurine/": [
     {
       "url": "/news/mercaptopurine/",
       "title": "Berita berkaitan Mercaptopurine",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/methylphenidate/": [
@@ -453,28 +631,64 @@
       "count": 3
     }
   ],
+  "/drugs/midazolam/": [
+    {
+      "url": "/news/midazolam/",
+      "title": "Berita berkaitan Midazolam",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
+    }
+  ],
+  "/drugs/nitrofurantoin/": [
+    {
+      "url": "/news/nitrofurantoin/",
+      "title": "Berita berkaitan Nitrofurantoin",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
+      "count": 1
+    }
+  ],
+  "/drugs/nonivamide/": [
+    {
+      "url": "/news/nonivamide/",
+      "title": "Berita berkaitan Nonivamide",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Berita berkaitan anafilaksis (anaphylaxis)",
+      "count": 1
+    }
+  ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
       "title": "Berita berkaitan Ofatumumab",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/oxaliplatin/": [
     {
       "url": "/news/oxaliplatin/",
       "title": "Berita berkaitan Oxaliplatin",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/paclitaxel/": [
@@ -493,12 +707,17 @@
     {
       "url": "/news/pregabalin/",
       "title": "Berita berkaitan Pregabalin",
-      "count": 11
+      "count": 21
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 11
+      "count": 21
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "Berita berkaitan gangguan kebimbangan (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/pretomanid/": [
@@ -515,6 +734,30 @@
     {
       "url": "/news/myocardial-ischemia/",
       "title": "Berita berkaitan iskemia miokardium (myocardial ischemia)",
+      "count": 1
+    }
+  ],
+  "/drugs/probenecid/": [
+    {
+      "url": "/news/probenecid/",
+      "title": "Berita berkaitan Probenecid",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
+      "count": 1
+    }
+  ],
+  "/drugs/rivaroxaban/": [
+    {
+      "url": "/news/rivaroxaban/",
+      "title": "Berita berkaitan Rivaroxaban",
+      "count": 1
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Berita berkaitan gout",
       "count": 1
     }
   ],
@@ -546,19 +789,29 @@
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 15
+      "count": 17
+    },
+    {
+      "url": "/news/salbutamol/",
+      "title": "Berita berkaitan Salbutamol",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Berita berkaitan anafilaksis (anaphylaxis)",
+      "count": 1
     }
   ],
   "/drugs/sofosbuvir/": [
     {
       "url": "/news/sofosbuvir/",
       "title": "Berita berkaitan Sofosbuvir",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -570,36 +823,36 @@
     {
       "url": "/news/streptokinase/",
       "title": "Berita berkaitan Streptokinase",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/cardiovascular-disease/",
       "title": "Berita berkaitan Penyakit kardiovaskular (cardiovascular disease)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/sunitinib/": [
     {
       "url": "/news/sunitinib/",
       "title": "Berita berkaitan Sunitinib",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/telmisartan/": [
     {
       "url": "/news/telmisartan/",
       "title": "Berita berkaitan Telmisartan",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
-      "title": "Berita berkaitan tekanan darah tinggi (hypertension)",
-      "count": 3
+      "title": "Berita berkaitan high blood pressure (hypertension)",
+      "count": 4
     }
   ],
   "/drugs/theophylline/": [
@@ -626,64 +879,76 @@
       "count": 1
     }
   ],
+  "/drugs/tryptophan/": [
+    {
+      "url": "/news/tryptophan/",
+      "title": "Berita berkaitan Tryptophan",
+      "count": 1
+    },
+    {
+      "url": "/news/insomnia/",
+      "title": "Berita berkaitan insomnia",
+      "count": 1
+    }
+  ],
   "/drugs/valsartan/": [
     {
       "url": "/news/valsartan/",
       "title": "Berita berkaitan Valsartan",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
-      "title": "Berita berkaitan tekanan darah tinggi (hypertension)",
-      "count": 3
+      "title": "Berita berkaitan high blood pressure (hypertension)",
+      "count": 4
     }
   ],
   "/drugs/velpatasvir/": [
     {
       "url": "/news/velpatasvir/",
       "title": "Berita berkaitan Velpatasvir",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/vinblastine/": [
     {
       "url": "/news/vinblastine/",
       "title": "Berita berkaitan Vinblastine",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/vinorelbine/": [
     {
       "url": "/news/vinorelbine/",
       "title": "Berita berkaitan Vinorelbine",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
-      "count": 42
+      "title": "Berita berkaitan barah (cancer)",
+      "count": 50
     }
   ],
   "/drugs/vonoprazan/": [
     {
       "url": "/news/vonoprazan/",
       "title": "Berita berkaitan Vonoprazan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/disease/",
       "title": "Berita berkaitan disease",
-      "count": 1
+      "count": 2
     }
   ]
 }

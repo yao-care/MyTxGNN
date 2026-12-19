@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan diabetes (diabetes mellitus)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang diabetes (diabetes mellitus). 7 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang diabetes (diabetes mellitus). 8 berita, 2 ubat berkaitan."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Berita berkaitan diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>7 berita</strong> dan 2 ubat berkaitan.
+<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>8 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “diabetes” dan me
 </ul>
 </div>
 
-## Berita berkaitan (7)
+## Berita berkaitan (8)
+
+### [‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem](https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/)
+
+2026-12-15
+
+Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/)
+
+---
 
 ### [Orang yang menghidap diabetes mungkin mengalami keretakan tulang yang tidak dijangka jika mereka mengabaikan perkara-perkara ini.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmpOZFZtcUxDejlQeU8yZnJvR1VncFBoOFd4V2pfQ216dnFHWEFUd2RKSTVEQ0RrOEFmd19lTFk3QUhUR3NQamd5ZXIxTkpXaTR3dlFFMHkxZVhRQVhTMThSd3FuQXR6VVlscFY3WWVqMGFfTGc3MGdMMVlUczExY1Rfd1RUMVBGeGlkTEtPUGhVdE94ZVgzMWdmdGNvVzVKMGZQTUVKR3Y?oc=5)
 

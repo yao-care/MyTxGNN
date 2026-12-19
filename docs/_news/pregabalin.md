@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Pregabalin. 6 indikasi diramal."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Berita berkaitan Pregabalin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Pregabalin?">
-<strong>Pregabalin</strong> kini mempunyai <strong>11 berita</strong> dan 6 indikasi diramal.
+<strong>Pregabalin</strong> kini mempunyai <strong>21 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,117 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Pregabalin dengan berita kesi
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (11)
+## Berita berkaitan (21)
+
+### [Penggunaan AI syarikat penerbangan cetus kebimbangan - Astro Awani](https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0VZOHpZZExmZ3dmQ2dSOFhjWHl6MTk5NXpkNHo1UmIwM1Y0U0pRa0ZJenZyTDNHS0NnQTdocENFVmlPUS0wQk1kY0xnd25sQ09iUTgweTlwSUQzLS15RC1rNUVSQWhtdGtac0V1UG1KV08zR3RNS3EwbkppWS1HUFJSUmlLVlF5cVluSFFn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Astro Awani](https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0VZOHpZZExmZ3dmQ2dSOFhjWHl6MTk5NXpkNHo1UmIwM1Y0U0pRa0ZJenZyTDNHS0NnQTdocENFVmlPUS0wQk1kY0xnd25sQ09iUTgweTlwSUQzLS15RC1rNUVSQWhtdGtac0V1UG1KV08zR3RNS3EwbkppWS1HUFJSUmlLVlF5cVluSFFn?oc=5)
+
+---
+
+### [Harga emas hari ini: susut bawah $3,700 akibat kebimbangan kadar global](https://news.google.com/rss/articles/CBMitgFBVV95cUxNN21JaUtQeVFPdUFlTmptdFA0RzVTalpqa19DZ0k3SzdBT21vQXRLaEJJQ2huYUk1WU1HbjhVaThvNU15UHdnNVlrSXYySUdYdktxblk1clhHZWl6Tjd1LXFtN2JRNEViYjQtNW9GRG5rYlhaamFSSjJIV1BrZ21CQTNZd0U2YTlkSUVJNkE4ZDFCcFJoNjFyM2IyaUt2N2VzRW9HNWd1Tk5reFdsR0VZOGF2eUhSQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Invezz](https://news.google.com/rss/articles/CBMitgFBVV95cUxNN21JaUtQeVFPdUFlTmptdFA0RzVTalpqa19DZ0k3SzdBT21vQXRLaEJJQ2huYUk1WU1HbjhVaThvNU15UHdnNVlrSXYySUdYdktxblk1clhHZWl6Tjd1LXFtN2JRNEViYjQtNW9GRG5rYlhaamFSSjJIV1BrZ21CQTNZd0U2YTlkSUVJNkE4ZDFCcFJoNjFyM2IyaUt2N2VzRW9HNWd1Tk5reFdsR0VZOGF2eUhSQQ?oc=5)
+
+---
+
+### [Kos penghantaran ke Eropah telah meningkat hampir $1,000, menyebabkan kebimbangan selanjutnya bagi perniagaan.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNamo2UkxNeGJfUE80anBfSjg4N2JjMzRneVRuQVRXcmZ4R0NGUG5oeXd4RWgybVNMcGNDb3ZfUlExcVp4UW1PZXlRYmNYMExReVFRcXh1U05ZS3JqcVVKZl9KeThKbENnSVNlMUxTVFZ1UXZuYjRoM1BkMHhLYmI2YXZVdGtGQUpMN19OUllvc3IwZzhidnZFT25vTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNamo2UkxNeGJfUE80anBfSjg4N2JjMzRneVRuQVRXcmZ4R0NGUG5oeXd4RWgybVNMcGNDb3ZfUlExcVp4UW1PZXlRYmNYMExReVFRcXh1U05ZS3JqcVVKZl9KeThKbENnSVNlMUxTVFZ1UXZuYjRoM1BkMHhLYmI2YXZVdGtGQUpMN19OUllvc3IwZzhidnZFT25vTQ?oc=5)
+
+---
+
+### [Mengalami keresahan dan palpitasi yang berterusan, seorang wanita berusia 49 tahun mendapati dia mempunyai kecacatan jantung sejak kecil.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3hYY0tCclQ5LVU2QnJZNG1mbDlnYXNGdzJHSkxXMmpBVnpiQ2lueGxhUjJGYmFyZHQyN0d1UWM4b1VJOXNhQ0FXR3BDU05CVllNdFNtV3hJZThDeDBESkV0T1BXdmQ2LTBBbkhxa2lWU1VEcEtDajdrRzVsenZkbXo0RDlkdkpfdGlaVnRmN3hBZE13QkE3YkVuZ1dZVWlCekpJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">keresahan</span>
+
+<span class="news-basis">Kaitan: “keresahan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3hYY0tCclQ5LVU2QnJZNG1mbDlnYXNGdzJHSkxXMmpBVnpiQ2lueGxhUjJGYmFyZHQyN0d1UWM4b1VJOXNhQ0FXR3BDU05CVllNdFNtV3hJZThDeDBESkV0T1BXdmQ2LTBBbkhxa2lWU1VEcEtDajdrRzVsenZkbXo0RDlkdkpfdGlaVnRmN3hBZE13QkE3YkVuZ1dZVWlCekpJ?oc=5)
+
+---
+
+### [PERANG TIMUR TENGAH: Harga minyak susut, namun serangan terhadap kapal cetus semula kebimbangan bekalan - BERITA Mediacorp](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNFRkQml2NnVmQXdmNWlpNUdaUmhnWFZFb01zbTNsUVJWQ2JJS3phT3hheXFZamIxcjBtdHREaFk1SkVNNEw3bWt4Z01IT3dHTjVLOHRVMG1UY2QybWI3RmpqX0pFNVdxNHkxZDdKdE9HRExxTGNyZTZMc3VwN0FmTjlLLXdVazVfWGc5aGVDZy1GX0h0dWZtUDFuOXJmbXd6SDBUS0pHOHh2TElUenR3M2NWNnZDSXhvMENNR0ZENTloSEtJX0czVEU1a3NSUjAwVUd4OWJraGg0WTdWRk9r?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [BERITA Mediacorp](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNFRkQml2NnVmQXdmNWlpNUdaUmhnWFZFb01zbTNsUVJWQ2JJS3phT3hheXFZamIxcjBtdHREaFk1SkVNNEw3bWt4Z01IT3dHTjVLOHRVMG1UY2QybWI3RmpqX0pFNVdxNHkxZDdKdE9HRExxTGNyZTZMc3VwN0FmTjlLLXdVazVfWGc5aGVDZy1GX0h0dWZtUDFuOXJmbXd6SDBUS0pHOHh2TElUenR3M2NWNnZDSXhvMENNR0ZENTloSEtJX0czVEU1a3NSUjAwVUd4OWJraGg0WTdWRk9r?oc=5)
+
+---
+
+### [Kebimbangan tentang pengintegrasian kurikulum antarabangsa.](https://news.google.com/rss/articles/CBMieEFVX3lxTE82OGZsZExGekdpWGxyMUZOQUhRR3plNUp5OGtMbXhETGl4WkxxN0IxVGNCaGRQQUlFYnpMYlVPTlJXLVBDUHp0bGZpSlBrMFhIN1hKd0RPZFBZd1VVdTZBTmJlcnBYYm00UTVCamJYUFZ5eC0xY1RuOQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE82OGZsZExGekdpWGxyMUZOQUhRR3plNUp5OGtMbXhETGl4WkxxN0IxVGNCaGRQQUlFYnpMYlVPTlJXLVBDUHp0bGZpSlBrMFhIN1hKd0RPZFBZd1VVdTZBTmJlcnBYYm00UTVCamJYUFZ5eC0xY1RuOQ?oc=5)
+
+---
+
+### [Bursa Malaysia jatuh akibat kebimbangan berterusan terhadap sektor AI - Berita Harian](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTmZXQlJOanc0a3FtYkMwQmgzUkpfNGU3ZXZKQzdtVjQ0cFk4ZWZsaHg3WHc3VXdFVjF5NUJfc0NqZnhoUk8yWFI5bmdiQ3otUHpSVUVsVkJBYXI5eWJoVFFjX2R3dWMtV080bW9PM19lbHo3bC0wQ1dKcExiWjhSQWgyV0dfcjQt?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTmZXQlJOanc0a3FtYkMwQmgzUkpfNGU3ZXZKQzdtVjQ0cFk4ZWZsaHg3WHc3VXdFVjF5NUJfc0NqZnhoUk8yWFI5bmdiQ3otUHpSVUVsVkJBYXI5eWJoVFFjX2R3dWMtV080bW9PM19lbHo3bC0wQ1dKcExiWjhSQWgyV0dfcjQt?oc=5)
+
+---
+
+### [Amaran Kesihatan Mental Moden - Bahagian 2: Gangguan Kebimbangan yang Disebabkan oleh Ketidaksempurnaan Diri dan Emosi yang Ditimbulkan oleh Diri Sendiri](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYVBocG1PbHNaa0tQWHdUVFluOVdPTE4ycmZERUVQY2FTYXJZWVA3ajk4ZmdoaTRzRS0xTlNzZGIzb284N3RCSnI3OFl3azM3TktOU21lYlhmNjBfRHctYWhCNUZJaS1PX3lSeGE1VVFZaDRZLVcteDlBbzg1ZGlhcW9VRWdLX2YyeUNRZ3FwSXdKUHNkdC11SFlmLXdyaXNyaklyd2Fua2NpZ09mM2lTd3dHRUdBazFwSkM5NHJEZ0MyVWNaUGVEMmZhNjl0MHlKcmpzR21aVWFIX3kzb0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gangguan kebimbangan</span> <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “gangguan kebimbangan” → indikasi asal; “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYVBocG1PbHNaa0tQWHdUVFluOVdPTE4ycmZERUVQY2FTYXJZWVA3ajk4ZmdoaTRzRS0xTlNzZGIzb284N3RCSnI3OFl3azM3TktOU21lYlhmNjBfRHctYWhCNUZJaS1PX3lSeGE1VVFZaDRZLVcteDlBbzg1ZGlhcW9VRWdLX2YyeUNRZ3FwSXdKUHNkdC11SFlmLXdyaXNyaklyd2Fua2NpZ09mM2lTd3dHRUdBazFwSkM5NHJEZ0MyVWNaUGVEMmZhNjl0MHlKcmpzR21aVWFIX3kzb0E?oc=5)
+
+---
+
+### [Jururawat berusia 33 tahun mengalami serangan jantung secara tiba-tiba, menimbulkan kebimbangan tentang sindrom kematian bayi secara mengejut.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDRwZkNtYXJmSEk3V0h2Q3FvZ2o2R1FEb1BCMWU1Zm8wOVNSa29ja25iTWRZcF8zOU95OXhLc0Y5a21fblNKbjVfMDdaa3ZrV0tuU3lFdjY3VXhPR2JDUG5HcXpXMVFhZmEyRjFEdmhFRnl4X3FRSC1GejRCV3dNUU8ydkRGWGdranFwMGJqUUJnZUZ2TzktLWxpOVRvY2c0TS13?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDRwZkNtYXJmSEk3V0h2Q3FvZ2o2R1FEb1BCMWU1Zm8wOVNSa29ja25iTWRZcF8zOU95OXhLc0Y5a21fblNKbjVfMDdaa3ZrV0tuU3lFdjY3VXhPR2JDUG5HcXpXMVFhZmEyRjFEdmhFRnl4X3FRSC1GejRCV3dNUU8ydkRGWGdranFwMGJqUUJnZUZ2TzktLWxpOVRvY2c0TS13?oc=5)
+
+---
+
+### ['Anxiety' Buatkan 200 Orang Berhimpun di Masjid Ladang](https://news.google.com/rss/articles/CBMid0FVX3lxTE5TSjlOTDBqeTdqYjRPUjJXbnNZNm90aHNNUVBrRl9sMHN3V0RLalVmZWk2NVBvT0JLek1NVGZqWlUyYnFMUnJiYThFN3UtZzBMR1JodUdFc0FsVXBoeUJqYlJSb21QVnljc3pUUzFUT2NjbVVIbE9z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Kaitan: “anxiety” → indikasi asal</span>
+
+Sumber: [TRDI.my](https://news.google.com/rss/articles/CBMid0FVX3lxTE5TSjlOTDBqeTdqYjRPUjJXbnNZNm90aHNNUVBrRl9sMHN3V0RLalVmZWk2NVBvT0JLek1NVGZqWlUyYnFMUnJiYThFN3UtZzBMR1JodUdFc0FsVXBoeUJqYlJSb21QVnljc3pUUzFUT2NjbVVIbE9z?oc=5)
+
+---
+
+### [Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">keresahan</span>
+
+<span class="news-basis">Kaitan: “keresahan” → indikasi asal</span>
+
+Sumber: [TRDI.my](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
+
+---
 
 ### [Penghantaran makanan dalam talian: satu kebimbangan untuk ibu bapa.](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVT2FOVEF5eTBFUUZ1eWRILUxObHFhOXJqRzltMXk4OG93OVY2T2lqMTJwcVlNRlhjMlE0aEh4OGhYclM4eDFCZmUwOVlpQmFPelFQaGxQcmJZRVhQMTFaQUxfaVhiS0cz?oc=5)
 
@@ -127,16 +237,6 @@ Sumber: [Utusan Malaysia](https://news.google.com/rss/articles/CBMikAFBVV95cUxNc
 <span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEhOX2R5eUQ1aTRvSmpKNE1TLXJiUHdINk4yMEFfbm9aVW5xYmZmZkpVQVd6Y2JJSzktQ3lOWmdvNEtKUEdlNlFJcjhtNGphZzRCQnlORFJIVXJGdkZ4elhMR3FBTTBIQjJuaUgtekpsMW5FNHJ4RUtaNjdKdGp1d0VJTU9pTzBKRGJYTzBCU25QRGl4a2lsb0k3djF1YlBReEFWTFEzaGI4U1hKT0owekFqT1c?oc=5)
-
----
-
-### [Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">keresahan</span>
-
-<span class="news-basis">Kaitan: “keresahan” → indikasi asal</span>
-
-Sumber: [TRDI.my](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
 
 ---
 

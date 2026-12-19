@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/daptomycin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Berita berkaitan Daptomycin"
+parent: Berita Kesihatan
 nav_exclude: true
+description: "Berita kesihatan berkaitan Daptomycin. 9 indikasi diramal."
+permalink: /news/daptomycin/
+last_modified_at: 2026-12-18
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/daptomycin/">
-<meta http-equiv="refresh" content="0; url=/drugs/daptomycin/">
-<script>location="/drugs/daptomycin/"</script>
-<a href="/drugs/daptomycin/">/drugs/daptomycin/</a>
-</html>
+
+# Berita berkaitan Daptomycin
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Daptomycin?">
+<strong>Daptomycin</strong> kini mempunyai <strong>1 berita</strong> dan 9 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Daptomycin dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L5</li>
+<li><strong>Indikasi diramal (9)</strong>:<ul>
+<li>Osteoartritis (osteoarthritis)</li>
+<li>Artritis reumatoid (rheumatoid arthritis)</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
+<li>pseudoachondroplasia</li>
+<li>acromesomelic dysplasia, Hunter-Thompson type</li>
+<li>brachyolmia</li>
+<li>brachydactyly-syndactyly syndrome</li>
+<li>sindrom mikroftalmia kolobomatus-displasia rizomelik (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
+<li>sindrom brakiolmia-amelogenesis imperfekta (brachyolmia-amelogenesis imperfecta syndrome)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/daptomycin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (1)
+
+### [Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdWOWpPd2tLVWl5blJiOFVpaERJbVRoRjFWS0VNclBDTS1jQ2xJNUNEYmFIV1dsckFPa0ZrYUJwTVhVUXVuTmI4VGxob3FlQTBDR1hCYnh5ZXZ4RFhNNDNXZElpUDFmTndadWt3UDNuNjdYOGxpVHNQMGNoazMtMllfTlhHT0JmaEdPS21sV0lMTEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span> <span class="news-indication-tag">kekurangan adrenal</span>
+
+<span class="news-basis">Kaitan: “gout” → indikasi ramalan “gout” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdWOWpPd2tLVWl5blJiOFVpaERJbVRoRjFWS0VNclBDTS1jQ2xJNUNEYmFIV1dsckFPa0ZrYUJwTVhVUXVuTmI4VGxob3FlQTBDR1hCYnh5ZXZ4RFhNNDNXZElpUDFmTndadWt3UDNuNjdYOGxpVHNQMGNoazMtMllfTlhHT0JmaEdPS21sV0lMTEE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

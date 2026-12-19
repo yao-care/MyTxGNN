@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan malaria"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang malaria. 6 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang malaria. 12 berita, 1 ubat berkaitan."
 permalink: /news/malaria/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-19
 ---
 
 # Berita berkaitan malaria
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan malaria?">
-<strong>malaria</strong> kini mempunyai <strong>6 berita</strong> dan 1 ubat berkaitan.
+<strong>malaria</strong> kini mempunyai <strong>12 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “malaria” dan men
 </ul>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (12)
+
+### [Dong Nai memperkukuh langkah kawalan malaria.](https://news.google.com/rss/articles/CBMicEFVX3lxTE80TWtZOWwtQlZ2THF3blpGZG5HWmlxNk1NTWNOV2JRWTEzWXZMZHYzWUxobmxoQ0s5N2J0dS0zZWpRY1UtcUlKYWQ4b2dPQUtCQmNVOHVzUmh6R0dmVnQ1c0ZITGRfUUo4YThNOUdsOWw?oc=5)
+
+2026-12-17
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMicEFVX3lxTE80TWtZOWwtQlZ2THF3blpGZG5HWmlxNk1NTWNOV2JRWTEzWXZMZHYzWUxobmxoQ0s5N2J0dS0zZWpRY1UtcUlKYWQ4b2dPQUtCQmNVOHVzUmh6R0dmVnQ1c0ZITGRfUUo4YThNOUdsOWw?oc=5)
+
+---
+
+### [Wilayah Selatan tidak mencatatkan kes malaria yang ditularkan di dalam negara, dan kawalan yang lebih ketat ke atas kes import.](https://news.google.com/rss/articles/CBMisgFBVV95cUxNODlvRDJfUjZsTVNGMlB2a3h3WnpKZVREc1lXbnNxNTZENkRmM0xEQWNwdkVLdW5GS2owU2lSYkk3cjAyb1k5RUMzWUY2dzVibDVITXhRVG9QZ0J2MFNGWWtsZnhYc3ZzQ2czbjNidEVoMERXUURDdUlXREJ5bHFSVFZfVnB5S1ozUnRVTmNVRDVkRUh1dmRPTEgyZVRwdlpKM1FCMGp5NWVhVUJNdVhWSWNB?oc=5)
+
+2026-12-17
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxNODlvRDJfUjZsTVNGMlB2a3h3WnpKZVREc1lXbnNxNTZENkRmM0xEQWNwdkVLdW5GS2owU2lSYkk3cjAyb1k5RUMzWUY2dzVibDVITXhRVG9QZ0J2MFNGWWtsZnhYc3ZzQ2czbjNidEVoMERXUURDdUlXREJ5bHFSVFZfVnB5S1ozUnRVTmNVRDVkRUh1dmRPTEgyZVRwdlpKM1FCMGp5NWVhVUJNdVhWSWNB?oc=5)
+
+---
+
+### [Bhutan diiktiraf bebas malaria selepas enam dekad - Buletin TV3](https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2FHZ0oxNnphVlZTWVoxRkUwdkV4cVlFZzY5WkpLRnYyVGZZMmdQbXNwajUwanFrSWlqRHMxczdtcDhlam1rVGNPVl83NFhfek1POTEwbG9ReFRYb2NOd21LUWVQNkxRRGpDcWY3SEU3MGpyQUM2LVF5MWR1MHN3bXhRWjBCNnZrajNNMnR3?oc=5)
+
+2026-12-16
+
+Sumber: [Buletin TV3](https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2FHZ0oxNnphVlZTWVoxRkUwdkV4cVlFZzY5WkpLRnYyVGZZMmdQbXNwajUwanFrSWlqRHMxczdtcDhlam1rVGNPVl83NFhfek1POTEwbG9ReFRYb2NOd21LUWVQNkxRRGpDcWY3SEU3MGpyQUM2LVF5MWR1MHN3bXhRWjBCNnZrajNNMnR3?oc=5)
+
+---
+
+### [Bhutan diiktiraf negara bebas malaria oleh WHO - Portal Berita RTM](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5)
+
+2026-12-16
+
+Sumber: [Portal Berita RTM](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5)
+
+---
+
+### [Pencegahan, kawalan, dan pembasmian malaria perlu dikekalkan secara berkala dan berterusan.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVZXdHpfeFVvdExUNi1EcXI3OTBMb1gwS0hhQ3V6cHo2QjB0Z2FOaTZaNG1UX1RqUmduNm9ZMm9sNFZ2U1p5TzktSmFucW82QjhPX1AwTlNkenFnWllsSTdldGE2NEdBZEJLQ2FmaTRSQXZWNTZxd3hfWlpuQlBhWFNqR0pHZnNwQW1VZl9MNk9tNjA5NmE3NDR4YjRBSGNZ?oc=5)
+
+2026-12-13
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWVZXdHpfeFVvdExUNi1EcXI3OTBMb1gwS0hhQ3V6cHo2QjB0Z2FOaTZaNG1UX1RqUmduNm9ZMm9sNFZ2U1p5TzktSmFucW82QjhPX1AwTlNkenFnWllsSTdldGE2NEdBZEJLQ2FmaTRSQXZWNTZxd3hfWlpuQlBhWFNqR0pHZnNwQW1VZl9MNk9tNjA5NmE3NDR4YjRBSGNZ?oc=5)
+
+---
+
+### [26 wilayah telah diiktiraf telah menghapuskan malaria.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZcGNTU3c3WjhRT01iLXVUdnNMb29iVVFVcG5jeVhqY0hpU2NXc3lOSXIwRERGZHd3SlpxbE5qSHdFSzJ1by1fRDZGeXRXamJ3TFhuTFJPUlVoaTdxaGZWdVBnRXVNVnB4VTRjM21GNTFNd0EzVWZB?oc=5)
+
+2026-12-12
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZcGNTU3c3WjhRT01iLXVUdnNMb29iVVFVcG5jeVhqY0hpU2NXc3lOSXIwRERGZHd3SlpxbE5qSHdFSzJ1by1fRDZGeXRXamJ3TFhuTFJPUlVoaTdxaGZWdVBnRXVNVnB4VTRjM21GNTFNd0EzVWZB?oc=5)
+
+---
 
 ### [Fosun's Global Anti-Malaria Efforts Selected for United Nations Global Compact's 2026 Representative Cases of Chinese Enterprises' Sustainable Overseas Expansion - Kosmo Online](https://news.google.com/rss/articles/CBMioAJBVV95cUxPMXNjbTdnWjg5TTFWaGVZUi1VajA5VTMyanBYSklZdU94dDJzT3BSV3dXbWRUd2NsWFFidXZpWFdWRDhranM2VFhobjhtVnNNUm5rWmJBU3l6d0ZBclVIcGRQOVh3ZENaSVNleTdmNFdFaEFaVkpGcFEwUmxINXpXSXc3RzRibDRLclkyYUxzcG1sUFBRVVAwejlKUnN2akZIYURWNTROODFOcGZWQWFZb19YeDdNU1FFOVdTNDhoc2d0cjV2WXpRRmpzS1RJWmI3Skg2UTlqc3lqS3k2Tmt3ZkVmajBJMTlvTlBLSTdxLW5GS1p4SUtCLVRoNlM0dGl1ZTR5Zzd4NXJhV0w5eWNuOXpfRVlOMVk0WXJHUmlBci0?oc=5)
 

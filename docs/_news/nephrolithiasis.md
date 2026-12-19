@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan batu karang (nephrolithiasis)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang batu karang (nephrolithiasis). 2 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang batu karang (nephrolithiasis). 9 berita, 1 ubat berkaitan."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-19
 ---
 
 # Berita berkaitan batu karang (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan batu karang (nephrolithiasis)?">
-<strong>batu karang (nephrolithiasis)</strong> kini mempunyai <strong>2 berita</strong> dan 1 ubat berkaitan.
+<strong>batu karang (nephrolithiasis)</strong> kini mempunyai <strong>9 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “batu karang” dan
 </ul>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (9)
+
+### [Adam Lee Disahkan Ada Dua Batu Karang, Terpaksa Jalani Pembedahan – ‘Sakit Perut Ingat Gastrik’](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXc5cFh5WVd1UGpQTDV4Zk1DTlZIRnBITG93eDhHem1jaHNmY3VCbG1RQS1NS29ReHU4S3dnbzFVMnFsZ2ZWOFFJc0R5NzVfeTR6LUkyVmJGUXhtTGRSMUtUanBJR2R0V3FqQTRuN3FFbjd2X0NVampEQS1PbktvWnhiRGt6VjRJMmtCS3JENXpNTmN4SVAxVy1fbjFCSEFwMDl5NmNkZ21sSExDVUZHQtIBuAFBVV95cUxPLUVJcWxYOEdFNzZ4bHJSWFVRMWVodjduaEhkcWZTWHNhWmxUSWpUR0swUzV0RE0wYXA1M3NndHp6eG0tam9JSG1RMzBwM3J6UTg4YlFMcHo5dTNmMWp0SGF3bS1nM0ZLdVpGcl9iS3NnbjZkUmhXZEhjTTl5ZThzV1RCYkV4ZGlEd1JEUjRrUmx2bEY3NFF0Mk1MQ2xySTNySW9qTUpVVnlmZ1dBSkxjaWQzOXp3QjJT?oc=5)
+
+2026-12-16
+
+Sumber: [OHBULAN!](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXc5cFh5WVd1UGpQTDV4Zk1DTlZIRnBITG93eDhHem1jaHNmY3VCbG1RQS1NS29ReHU4S3dnbzFVMnFsZ2ZWOFFJc0R5NzVfeTR6LUkyVmJGUXhtTGRSMUtUanBJR2R0V3FqQTRuN3FFbjd2X0NVampEQS1PbktvWnhiRGt6VjRJMmtCS3JENXpNTmN4SVAxVy1fbjFCSEFwMDl5NmNkZ21sSExDVUZHQtIBuAFBVV95cUxPLUVJcWxYOEdFNzZ4bHJSWFVRMWVodjduaEhkcWZTWHNhWmxUSWpUR0swUzV0RE0wYXA1M3NndHp6eG0tam9JSG1RMzBwM3J6UTg4YlFMcHo5dTNmMWp0SGF3bS1nM0ZLdVpGcl9iS3NnbjZkUmhXZEhjTTl5ZThzV1RCYkV4ZGlEd1JEUjRrUmx2bEY3NFF0Mk1MQ2xySTNySW9qTUpVVnlmZ1dBSkxjaWQzOXp3QjJT?oc=5)
+
+---
+
+### [Bangun Pagi Tak Boleh Nak Bergerak, Adam Lee Selamat Jalani Pembedahan Segera Buang Batu Karang - “Bahagian Perut Rasa…”](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa29MZnROUHdwaFVEcmUzWVBScXVOcU1pQzNlSGFLUXBCTXB3SUVxd2RwUTFyWXlyQ1ZvOUw0eXVxdmVvSzNhNTBFdWJrSFVIeVhXMjJtZHhNcG5MZ3ZXQjZFTGZMMGNJZ015d3FQRmJERU4tRGZDZWpXOElJX2JLaF96S09TV3ZBc2dQSG5qN1J0cHBGS1ZiNnROanQ4M2I4UGt2bnJDWWJSRm90S2ZaRkpJV3BEWmJjWUlNT3V3?oc=5)
+
+2026-12-15
+
+Sumber: [Gempak](https://news.google.com/rss/articles/CBMivgFBVV95cUxPa29MZnROUHdwaFVEcmUzWVBScXVOcU1pQzNlSGFLUXBCTXB3SUVxd2RwUTFyWXlyQ1ZvOUw0eXVxdmVvSzNhNTBFdWJrSFVIeVhXMjJtZHhNcG5MZ3ZXQjZFTGZMMGNJZ015d3FQRmJERU4tRGZDZWpXOElJX2JLaF96S09TV3ZBc2dQSG5qN1J0cHBGS1ZiNnROanQ4M2I4UGt2bnJDWWJSRm90S2ZaRkpJV3BEWmJjWUlNT3V3?oc=5)
+
+---
+
+### [Adam Lee kena batu karang selepas ABPBH, selamat jalani pembedahan](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzBsT3hNNVpxVFRkaHFCanVGUWkwZjQ1N0lRNUhSUHdqTjFDdmVLUFV3cHB3OGZZZkxNcHZJbmVBSmN4aHRCbmxya0NLOGtoRnFRTjJVZFFSOUxSbjY2ODZfUzhITW9ZV3c1TzRxSUw1eVFkNmYtODZOckNudXIwU0swVFlUZWlLWlV5Q3N1eVZjLUx6WWhkdTlyNXlnREdfNmxQVEdkM0tJbnVYYnJrMkpudnBVRjJjQmx3?oc=5)
+
+2026-12-15
+
+Sumber: [mStar](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzBsT3hNNVpxVFRkaHFCanVGUWkwZjQ1N0lRNUhSUHdqTjFDdmVLUFV3cHB3OGZZZkxNcHZJbmVBSmN4aHRCbmxya0NLOGtoRnFRTjJVZFFSOUxSbjY2ODZfUzhITW9ZV3c1TzRxSUw1eVFkNmYtODZOckNudXIwU0swVFlUZWlLWlV5Q3N1eVZjLUx6WWhkdTlyNXlnREdfNmxQVEdkM0tJbnVYYnJrMkpudnBVRjJjQmx3?oc=5)
+
+---
+
+### [Dua prosedur penyingkiran batu karang endoskopik di universiti telah disiarkan secara langsung di televisyen.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0FHeVRiUDR1R2w2ZmpSYVRDeExydlNCXzY0c1d6a21qRFQ3eUxYRDQyY0JEQzVLcFlEaXNfZVN0eExrSTd1aGhZS0xlNGFtT2VuSnJoUDZyd0czd0w4TF9mLUdRd0NHUXZsX2d6WElUZmE1LUY5NkVGRWpTblRMYjVsM2t5NjhFX0Qwa1hPeWpIMGFKYm1CVS13?oc=5)
+
+2026-12-14
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0FHeVRiUDR1R2w2ZmpSYVRDeExydlNCXzY0c1d6a21qRFQ3eUxYRDQyY0JEQzVLcFlEaXNfZVN0eExrSTd1aGhZS0xlNGFtT2VuSnJoUDZyd0czd0w4TF9mLUdRd0NHUXZsX2d6WElUZmE1LUY5NkVGRWpTblRMYjVsM2t5NjhFX0Qwa1hPeWpIMGFKYm1CVS13?oc=5)
+
+---
+
+### [Pankreatitis akut disebabkan oleh batu karang; sista ovari tambahan ditemui pada gadis muda.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTR6RHg0M0E4cTBNNGpQdmxFVFo4bVBJc1N5MVlGZG4zeG9hNlRVOWN5Wl96M3E1VDNuUHN0cVlSSU1mY0l2UlFjb01QT1hRQW5XemlBZnZYRTZvV3dLZHhJT01OdDRJdWgyYndLVXd6d0dXRk5heW1FU1NBNTY0dzNvanV2QU5nWTBMZDRZWmtkX09kdXVOVGFB?oc=5)
+
+2026-12-14
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTR6RHg0M0E4cTBNNGpQdmxFVFo4bVBJc1N5MVlGZG4zeG9hNlRVOWN5Wl96M3E1VDNuUHN0cVlSSU1mY0l2UlFjb01QT1hRQW5XemlBZnZYRTZvV3dLZHhJT01OdDRJdWgyYndLVXd6d0dXRk5heW1FU1NBNTY0dzNvanV2QU5nWTBMZDRZWmtkX09kdXVOVGFB?oc=5)
+
+---
+
+### [Penyebab dalam makanan anda mungkin menyebabkan batu karang.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOUNwWHZHbzJwOGR0M1J6cEEtenRLcEptZEluaVJ5aHhrbXJLNGFraEFTSTBMdnhoNmFnYV8xUmdsa2NUYnF1Zm1GVU5ncGFNYXo2bWVNSWxtUkZib1VzZDM0bTlkbEpQQkMxbUhlUzk4RHROQzd6elFKT2NyZEk?oc=5)
+
+2026-12-13
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOUNwWHZHbzJwOGR0M1J6cEEtenRLcEptZEluaVJ5aHhrbXJLNGFraEFTSTBMdnhoNmFnYV8xUmdsa2NUYnF1Zm1GVU5ncGFNYXo2bWVNSWxtUkZib1VzZDM0bTlkbEpQQkMxbUhlUzk4RHROQzd6elFKT2NyZEk?oc=5)
+
+---
+
+### [Bot langgar batu karang, dua lelaki tinggal dadah RM4.13 juta | Sinar Harian - Sinar Harian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVFHMTVMdkd0ZVlVSUUzMVZRYlJEckljdVRyR19tTlZ0b2lVOWo1REo5SHlTSEpQYW0tMnJSMXRfNXIzWUdlU3Z4RFZXTXFPZnhHQmwxTXZ0M3pLTm5rMWZHUVV2UXVNMWk3dzdsR2J3bzZBeG56aHgzenAwdmtlemxzaDRkdGwwN1hRSmo3QXprVWFjaThiNFBiMGh1T055cnRWMk4yZlVqay11NElWYWFreVNWMGItcWo40gFcQVVfeXFMTUxJQzQtTlpWMEZHU1ZWU2JqT0w0dmRBZjVKNWc4c1VrVkctSnVSY1VjRmJWTklfenkzNkx4SXpSdmJIQTVNeUNDTHctOTdlZ1h5NGlyNVQzOERsYkU?oc=5)
+
+2026-12-08
+
+Sumber: [Sinar Harian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVFHMTVMdkd0ZVlVSUUzMVZRYlJEckljdVRyR19tTlZ0b2lVOWo1REo5SHlTSEpQYW0tMnJSMXRfNXIzWUdlU3Z4RFZXTXFPZnhHQmwxTXZ0M3pLTm5rMWZHUVV2UXVNMWk3dzdsR2J3bzZBeG56aHgzenAwdmtlemxzaDRkdGwwN1hRSmo3QXprVWFjaThiNFBiMGh1T055cnRWMk4yZlVqay11NElWYWFreVNWMGItcWo40gFcQVVfeXFMTUxJQzQtTlpWMEZHU1ZWU2JqT0w0dmRBZjVKNWc4c1VrVkctSnVSY1VjRmJWTklfenkzNkx4SXpSdmJIQTVNeUNDTHctOTdlZ1h5NGlyNVQzOERsYkU?oc=5)
+
+---
 
 ### [Pembedahan kecemasan dilakukan selepas seminggu rawatan tertangguh untuk batu karang.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQb3AxTWV0TlJHRk1FNmQ2cUxCelFHRmljUzdaaFVoRVlzNlRRT0ZsTkYtRTB4Tkg1UXBiZ2hHNHY3RHZ0dWFKS0pqNi12SlFNWUhYczlZeHVFcC1mLW43TjNPZV9mMFotNEpYa2FYTm9uR1NTY2FRSWkxWmlTVkR3UF9Ybw?oc=5)
 
