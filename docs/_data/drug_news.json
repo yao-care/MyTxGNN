@@ -67,7 +67,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -187,7 +187,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -281,7 +281,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -305,7 +305,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -334,7 +334,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -358,7 +358,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -394,7 +394,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -418,7 +418,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -485,7 +485,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -498,6 +498,18 @@
     {
       "url": "/news/potassium-deficiency-disease/",
       "title": "Berita berkaitan hipokalemia (potassium deficiency disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/indacaterol/": [
+    {
+      "url": "/news/indacaterol/",
+      "title": "Berita berkaitan Indacaterol",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Berita berkaitan anafilaksis (anaphylaxis)",
       "count": 1
     }
   ],
@@ -546,12 +558,12 @@
     {
       "url": "/news/lactulose/",
       "title": "Berita berkaitan Lactulose",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "Berita berkaitan batu karang (nephrolithiasis)",
-      "count": 6
+      "count": 9
     }
   ],
   "/drugs/ledipasvir/": [
@@ -579,7 +591,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -603,7 +615,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -643,6 +655,18 @@
       "count": 1
     }
   ],
+  "/drugs/nonivamide/": [
+    {
+      "url": "/news/nonivamide/",
+      "title": "Berita berkaitan Nonivamide",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Berita berkaitan anafilaksis (anaphylaxis)",
+      "count": 1
+    }
+  ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
@@ -651,7 +675,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -663,7 +687,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -766,6 +790,16 @@
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
       "count": 17
+    },
+    {
+      "url": "/news/salbutamol/",
+      "title": "Berita berkaitan Salbutamol",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Berita berkaitan anafilaksis (anaphylaxis)",
+      "count": 1
     }
   ],
   "/drugs/sofosbuvir/": [
@@ -805,7 +839,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -889,7 +923,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],
@@ -901,7 +935,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Berita berkaitan kanser (cancer)",
+      "title": "Berita berkaitan barah (cancer)",
       "count": 50
     }
   ],

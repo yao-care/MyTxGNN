@@ -1,7 +1,386 @@
 {
-  "generated": "2026-12-19T06:58:33.475059+00:00",
-  "count": 174,
+  "generated": "2026-12-19T13:36:00.698510+00:00",
+  "count": 180,
   "news": [
+    {
+      "id": "34430ac02629",
+      "title": "Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin",
+      "published": "2026-12-19T07:48:12+00:00",
+      "sources": [
+        {
+          "name": "www.beritaharian.sg",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7976ba20626",
+      "title": "Ibu hamil hidap barah jalani imbasan dibantu AI demi lindungi janin",
+      "published": "2026-12-19T07:39:16+00:00",
+      "sources": [
+        {
+          "name": "www.beritaharian.sg",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnJZRmU4SU53eEVKM180cXM4dUNiMDNDSTdjZmJ0VzRZSEI1eHloWjFmUUZSaDdMbHliWVE5Nm5IUTA4dHFldE55R1gxZ0R1X3lfRkJBQVp2UDR3eWpzUWR6QWpGMHplSGJOZXdyZWk5Vi1qdlZqcXJ0elg4MWlSdUo5N25Tcl9NQkRyNzJGdkdUbGVSeDF4S21wRG1vckFTXzVVbDV2N0I?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0088ea7ab241",
+      "title": "Jangan memandang rendah kegatalan selepas mengambil ubat; risiko kejutan anafilaksis mengancam nyawa.",
+      "published": "2026-12-18T11:44:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS281bHhBaWtpazgyU1ZkdjRWLUxrb0VWb3ZuMmotUDJ4ZXZ4eWNHSGstcEZpUk5Rc2EzSC1zajhXajJDVGRfSm9NQmJqZ0lvdGRZdXlrLXZfYnI5V1lTclluU3pSR244bVRYWExkTEVtWTdmRGljQTh4akV0Mm1Rb1Z2dW1QOVpwN0Rkc24zUWFtbU8xZ281NkVaUjNCN0NS?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaksis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "nonivamide",
+              "name": "Nonivamide",
+              "url": "/drugs/nonivamide/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd437e670052",
+      "title": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.",
+      "published": "2026-12-16T11:47:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7ad7000ff230",
+      "title": "Adam Lee Disahkan Ada Dua Batu Karang, Terpaksa Jalani Pembedahan – ‘Sakit Perut Ingat Gastrik’",
+      "published": "2026-12-16T01:25:15+00:00",
+      "sources": [
+        {
+          "name": "OHBULAN!",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXc5cFh5WVd1UGpQTDV4Zk1DTlZIRnBITG93eDhHem1jaHNmY3VCbG1RQS1NS29ReHU4S3dnbzFVMnFsZ2ZWOFFJc0R5NzVfeTR6LUkyVmJGUXhtTGRSMUtUanBJR2R0V3FqQTRuN3FFbjd2X0NVampEQS1PbktvWnhiRGt6VjRJMmtCS3JENXpNTmN4SVAxVy1fbjFCSEFwMDl5NmNkZ21sSExDVUZHQtIBuAFBVV95cUxPLUVJcWxYOEdFNzZ4bHJSWFVRMWVodjduaEhkcWZTWHNhWmxUSWpUR0swUzV0RE0wYXA1M3NndHp6eG0tam9JSG1RMzBwM3J6UTg4YlFMcHo5dTNmMWp0SGF3bS1nM0ZLdVpGcl9iS3NnbjZkUmhXZEhjTTl5ZThzV1RCYkV4ZGlEd1JEUjRrUmx2bEY3NFF0Mk1MQ2xySTNySW9qTUpVVnlmZ1dBSkxjaWQzOXp3QjJT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7b10b06da96",
+      "title": "Bangun Pagi Tak Boleh Nak Bergerak, Adam Lee Selamat Jalani Pembedahan Segera Buang Batu Karang - “Bahagian Perut Rasa…”",
+      "published": "2026-12-15T04:50:00+00:00",
+      "sources": [
+        {
+          "name": "Gempak",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa29MZnROUHdwaFVEcmUzWVBScXVOcU1pQzNlSGFLUXBCTXB3SUVxd2RwUTFyWXlyQ1ZvOUw0eXVxdmVvSzNhNTBFdWJrSFVIeVhXMjJtZHhNcG5MZ3ZXQjZFTGZMMGNJZ015d3FQRmJERU4tRGZDZWpXOElJX2JLaF96S09TV3ZBc2dQSG5qN1J0cHBGS1ZiNnROanQ4M2I4UGt2bnJDWWJSRm90S2ZaRkpJV3BEWmJjWUlNT3V3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29b3db72e045",
+      "title": "Adam Lee kena batu karang selepas ABPBH, selamat jalani pembedahan",
+      "published": "2026-12-15T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "mStar",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzBsT3hNNVpxVFRkaHFCanVGUWkwZjQ1N0lRNUhSUHdqTjFDdmVLUFV3cHB3OGZZZkxNcHZJbmVBSmN4aHRCbmxya0NLOGtoRnFRTjJVZFFSOUxSbjY2ODZfUzhITW9ZV3c1TzRxSUw1eVFkNmYtODZOckNudXIwU0swVFlUZWlLWlV5Q3N1eVZjLUx6WWhkdTlyNXlnREdfNmxQVEdkM0tJbnVYYnJrMkpudnBVRjJjQmx3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2127899da5d1",
+      "title": "Pankreatitis akut disebabkan oleh batu karang; sista ovari tambahan ditemui pada gadis muda.",
+      "published": "2026-12-14T08:22:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTR6RHg0M0E4cTBNNGpQdmxFVFo4bVBJc1N5MVlGZG4zeG9hNlRVOWN5Wl96M3E1VDNuUHN0cVlSSU1mY0l2UlFjb01QT1hRQW5XemlBZnZYRTZvV3dLZHhJT01OdDRJdWgyYndLVXd6d0dXRk5heW1FU1NBNTY0dzNvanV2QU5nWTBMZDRZWmtkX09kdXVOVGFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7b39dacb5ac0",
+      "title": "Penyebab dalam makanan anda mungkin menyebabkan batu karang.",
+      "published": "2026-12-13T08:36:10+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOUNwWHZHbzJwOGR0M1J6cEEtenRLcEptZEluaVJ5aHhrbXJLNGFraEFTSTBMdnhoNmFnYV8xUmdsa2NUYnF1Zm1GVU5ncGFNYXo2bWVNSWxtUkZib1VzZDM0bTlkbEpQQkMxbUhlUzk4RHROQzd6elFKT2NyZEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "bd6c7f8ba07d",
       "title": "Takut jarum sejak kecil, Hilal Azman kuat semangat rawat masalah jantung - Suria FM",
@@ -1202,25 +1581,6 @@
       ]
     },
     {
-      "id": "fd437e670052",
-      "title": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.",
-      "published": "2026-12-16T11:47:11+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "4af8c434790c",
       "title": "VNVC dan Moderna bekerjasama dalam penyelidikan vaksin dan pembangunan ubat kanser.",
       "published": "2026-12-15T06:14:00+00:00",
@@ -1340,31 +1700,6 @@
               "slug": "streptokinase",
               "name": "Streptokinase",
               "url": "/drugs/streptokinase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2127899da5d1",
-      "title": "Pankreatitis akut disebabkan oleh batu karang; sista ovari tambahan ditemui pada gadis muda.",
-      "published": "2026-12-14T08:22:38+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTR6RHg0M0E4cTBNNGpQdmxFVFo4bVBJc1N5MVlGZG4zeG9hNlRVOWN5Wl96M3E1VDNuUHN0cVlSSU1mY0l2UlFjb01QT1hRQW5XemlBZnZYRTZvV3dLZHhJT01OdDRJdWgyYndLVXd6d0dXRk5heW1FU1NBNTY0dzNvanV2QU5nWTBMZDRZWmtkX09kdXVOVGFB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "batu karang",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
             }
           ]
         }
@@ -2367,31 +2702,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0FHeVRiUDR1R2w2ZmpSYVRDeExydlNCXzY0c1d6a21qRFQ3eUxYRDQyY0JEQzVLcFlEaXNfZVN0eExrSTd1aGhZS0xlNGFtT2VuSnJoUDZyd0czd0w4TF9mLUdRd0NHUXZsX2d6WElUZmE1LUY5NkVGRWpTblRMYjVsM2t5NjhFX0Qwa1hPeWpIMGFKYm1CVS13?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "batu karang",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7b39dacb5ac0",
-      "title": "Penyebab dalam makanan anda mungkin menyebabkan batu karang.",
-      "published": "2026-12-13T08:36:10+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOUNwWHZHbzJwOGR0M1J6cEEtenRLcEptZEluaVJ5aHhrbXJLNGFraEFTSTBMdnhoNmFnYV8xUmdsa2NUYnF1Zm1GVU5ncGFNYXo2bWVNSWxtUkZib1VzZDM0bTlkbEpQQkMxbUhlUzk4RHROQzd6elFKT2NyZEk?oc=5"
         }
       ],
       "keywords": [

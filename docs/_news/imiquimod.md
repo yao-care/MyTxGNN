@@ -44,6 +44,26 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Imiquimod dengan berita kesih
 
 ## Berita berkaitan (50)
 
+### [Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">barah</span>
+
+<span class="news-basis">Kaitan: “barah” → indikasi ramalan “cervical neuroblastoma” (L3), indikasi ramalan “neoplasma sista (cystic neoplasm)” (L3), indikasi ramalan “inner ear neoplasm” (L3)</span>
+
+Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5)
+
+---
+
+### [Ibu hamil hidap barah jalani imbasan dibantu AI demi lindungi janin](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnJZRmU4SU53eEVKM180cXM4dUNiMDNDSTdjZmJ0VzRZSEI1eHloWjFmUUZSaDdMbHliWVE5Nm5IUTA4dHFldE55R1gxZ0R1X3lfRkJBQVp2UDR3eWpzUWR6QWpGMHplSGJOZXdyZWk5Vi1qdlZqcXJ0elg4MWlSdUo5N25Tcl9NQkRyNzJGdkdUbGVSeDF4S21wRG1vckFTXzVVbDV2N0I?oc=5)
+
+2026-12-19 <span class="news-indication-tag">barah</span>
+
+<span class="news-basis">Kaitan: “barah” → indikasi ramalan “cervical neuroblastoma” (L3), indikasi ramalan “neoplasma sista (cystic neoplasm)” (L3), indikasi ramalan “inner ear neoplasm” (L3)</span>
+
+Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnJZRmU4SU53eEVKM180cXM4dUNiMDNDSTdjZmJ0VzRZSEI1eHloWjFmUUZSaDdMbHliWVE5Nm5IUTA4dHFldE55R1gxZ0R1X3lfRkJBQVp2UDR3eWpzUWR6QWpGMHplSGJOZXdyZWk5Vi1qdlZqcXJ0elg4MWlSdUo5N25Tcl9NQkRyNzJGdkdUbGVSeDF4S21wRG1vckFTXzVVbDV2N0I?oc=5)
+
+---
+
 ### [Kanser hati boleh berkembang walaupun tanpa sirosis; jangan leka jika anda membawa virus hepatitis B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">kanser</span> <span class="news-indication-tag">hepatitis B</span>
@@ -521,26 +541,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZDlRMH
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “cervical neuroblastoma” (L3), indikasi ramalan “neoplasma sista (cystic neoplasm)” (L3), indikasi ramalan “inner ear neoplasm” (L3)</span>
 
 Sumber: [Portal Berita RTM](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ09Hb25KRUhaMWlQdFoxWXgwSGNib3BoVm9QZ3FqZlVVRmotNUF3OFhZaWN5MzFMc0pweERUcmxvMEdxa1pJNW1KejFJUkdYMWJDUnRvbEpHYmtoLUpIUDR0V1o5cG5RZ29oWHdLUXgtQU5XTVNuMjVHeDV6NE1UVGRMX29uemdfdlFSWi1sNDZSQnlYeWo5N1MzZXRkMzRveld4Y1VDRWItQ0ExSFZmNUtyejlsNkZDd1RLa0xUbHBwcnVkZFdBNS1wbVRtVVU?oc=5)
-
----
-
-### [Hampir 2,500 pelari telah mengumpul 680 juta VND untuk menyokong pesakit kanser.](https://news.google.com/rss/articles/CBMioAFBVV95cUxOV2ZtY2pmYnY0X0UyaUk4N1hhSE16b1FXM1FCZjU2XzJzWjVDQ3o2TlEtV3l3WTNkaF9fSVR5M0tCM0lLdVVLb3RQdElTcHNsS1BMOURWQ2tWVFJnaHRrUUtNTDR3UFo4dnFLbkhXd001eGhkY2I4b2g1SlBtMGlNUFo4SFRqTkpBd2hobTNTMDhObzJDUzQ2V1gyWnFNX2Rf?oc=5)
-
-2026-12-06 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “cervical neuroblastoma” (L3), indikasi ramalan “neoplasma sista (cystic neoplasm)” (L3), indikasi ramalan “inner ear neoplasm” (L3)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOV2ZtY2pmYnY0X0UyaUk4N1hhSE16b1FXM1FCZjU2XzJzWjVDQ3o2TlEtV3l3WTNkaF9fSVR5M0tCM0lLdVVLb3RQdElTcHNsS1BMOURWQ2tWVFJnaHRrUUtNTDR3UFo4dnFLbkhXd001eGhkY2I4b2g1SlBtMGlNUFo4SFRqTkpBd2hobTNTMDhObzJDUzQ2V1gyWnFNX2Rf?oc=5)
-
----
-
-### [Hampir 680 juta VND disediakan untuk menyokong pesakit kanser yang kurang bernasib baik.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZF93aGEzR3BOZWhzNDgxSnNMdEhhZXlWNmhTQnJrU0tBZUsxNG1GWUJ1d283ODI3c1VQWE5fVUx1d2duVUp4ZThTNW5Fb013c1Y5aURXQ3Y2MThScWl5Q08xM1NOSGx6c2NFTXFibFZ4R3FlcUlxRDQwNWFmQnl2NkhDUVk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “cervical neuroblastoma” (L3), indikasi ramalan “neoplasma sista (cystic neoplasm)” (L3), indikasi ramalan “inner ear neoplasm” (L3)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZF93aGEzR3BOZWhzNDgxSnNMdEhhZXlWNmhTQnJrU0tBZUsxNG1GWUJ1d283ODI3c1VQWE5fVUx1d2duVUp4ZThTNW5Fb013c1Y5aURXQ3Y2MThScWl5Q08xM1NOSGx6c2NFTXFibFZ4R3FlcUlxRDQwNWFmQnl2NkhDUVk?oc=5)
 
 ---
 
