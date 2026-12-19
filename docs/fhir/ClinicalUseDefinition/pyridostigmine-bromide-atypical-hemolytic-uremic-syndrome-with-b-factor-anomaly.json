@@ -1,0 +1,27 @@
+{
+  "resourceType": "ClinicalUseDefinition",
+  "id": "pyridostigmine-bromide-atypical-hemolytic-uremic-syndrome-with-b-factor-anomaly",
+  "type": "indication",
+  "subject": [
+    {
+      "reference": "MedicationKnowledge/pyridostigmine-bromide"
+    }
+  ],
+  "indication": {
+    "diseaseSymptomProcedure": {
+      "concept": {
+        "text": "atypical hemolytic-uremic syndrome with B factor anomaly"
+      }
+    }
+  },
+  "extension": [
+    {
+      "url": "https://mytxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    },
+    {
+      "url": "https://mytxgnn.yao.care/fhir/StructureDefinition/source",
+      "valueString": "TxGNN deep learning model"
+    }
+  ]
+}

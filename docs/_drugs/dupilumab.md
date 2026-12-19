@@ -95,8 +95,8 @@ Bukti untuk bronkitis umum masih tidak langsung dan diekstrapolasi daripada peny
 
 | No. Pendaftaran | Nama Produk (NPRA, bahasa asal) | Jenis | Pemegang Pendaftaran | Status |
 |------|------|------|------|------|
-| MAL19056001AZ | Dupixent 300 mg Solution for Injection in Pre-filled Syringe | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah |
-| MAL20116006AZ | Dupixent 200mg Solution for Injection in Pre-Filled Syringe | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah |
+| MAL19056001AZ | Dupixent 300 mg Solution for Injection in Pre-filled Syringe | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah (kini disenaraikan sebagai MAL19056001ARZ) |
+| MAL20116006AZ | Dupixent 200mg Solution for Injection in Pre-Filled Syringe | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah (kini disenaraikan sebagai MAL20116006ARZ) |
 
 <!-- licenses:end -->
 

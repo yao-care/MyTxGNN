@@ -8,7 +8,7 @@ indication_count: 9
 last_modified_at: 2026-11-24
 monitor_inn: "Levofloxacin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "congenital hematological disorder"]
-description: "Levofloxacin: indikasi baharu diramal Keratokonjunktivitis epitelium punktat (punctate epithelial keratoconjunctivitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 20 (sah: 17)"
+description: "Levofloxacin: indikasi baharu diramal Keratokonjunktivitis epitelium punktat (punctate epithelial keratoconjunctivitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 20 (sah: 18)"
 ---
 
 # Levofloxacin
@@ -48,8 +48,8 @@ Levofloxacin ialah antibiotik fluorokuinolon spektrum luas. Model TxGNN meramalk
 | Indikasi Baharu yang Diramalkan | Keratokonjunktivitis epitelium punktat (punctate epithelial keratoconjunctivitis) |
 | Skor Ramalan TxGNN | 0.9992 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 17 daripada 20) |
-| Bilangan Pendaftaran | 20 (sah: 17) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 18 daripada 20) |
+| Bilangan Pendaftaran | 20 (sah: 18) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?
@@ -76,9 +76,9 @@ Pada masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 |------|------|------|------|------|
 | MAL05061487AZ | LOXOF TABLETS 500mg | Bahan tunggal | RANBAXY (MALAYSIA) SDN. BHD. | Sah |
 | MAL06030806AZ | Glevo Tablets 250 mg | Bahan tunggal | Glenmark Pharmaceuticals (Malaysia) Sdn. Bhd. | Sah (pendaftaran bersyarat) |
+| MAL06030807AZ | Glevo Tablets 500 mg | Bahan tunggal | Glenmark Pharmaceuticals (Malaysia) Sdn. Bhd. | Sah (pendaftaran bersyarat) |
 | MAL09032008AZ | LEVOFLOXOL (Levofloxacin 5mg/mL Intravenous Infusion) | Bahan tunggal | AIN MEDICARE SDN. BHD. | Sah |
 | MAL11010021AZ | Olfovel 500mg Tablet | Bahan tunggal | IMEKS PHARMA SDN. BHD. | Sah |
-| MAL12020003ACSZ | Cravit IV 5mg/ml | Bahan tunggal | RANBAXY (MALAYSIA) SDN. BHD. | Sah |
 
 Jadual di atas menyenaraikan 5 daripada 20 pendaftaran NPRA bagi ubat ini.
 

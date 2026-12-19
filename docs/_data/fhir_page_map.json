@@ -93,6 +93,7 @@
         "DkTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -183,6 +184,7 @@
         "AuTxGNN",
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
         "UkTxGNN"
       ]
     },
@@ -368,6 +370,7 @@
         "FITxGNN",
         "HkTxGNN",
         "ITTxGNN",
+        "KrTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "SATxGNN",
@@ -783,6 +786,7 @@
       "page": "phentermine",
       "sources": [
         "HkTxGNN",
+        "KrTxGNN",
         "SgTxGNN",
         "UsTxGNN"
       ]
@@ -1395,6 +1399,7 @@
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
         "SgTxGNN"
       ]
     },
@@ -1690,6 +1695,7 @@
         "AuTxGNN",
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
         "SgTxGNN"
       ]
     },
@@ -1904,6 +1910,7 @@
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "SATxGNN",
@@ -2110,6 +2117,7 @@
         "ESTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
         "SgTxGNN",
         "UsTxGNN"
       ]
@@ -3173,6 +3181,7 @@
         "ITTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "SATxGNN",
@@ -3489,6 +3498,7 @@
         "HkTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -3592,6 +3602,7 @@
         "ESTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
         "SATxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -4592,6 +4603,7 @@
         "FRTxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -4701,6 +4713,7 @@
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
         "NOTxGNN",
         "NZTxGNN",
         "SATxGNN",
@@ -4904,6 +4917,7 @@
         "ITTxGNN",
         "InTxGNN",
         "JpTxGNN",
+        "KrTxGNN",
         "NZTxGNN",
         "SATxGNN",
         "SgTxGNN",
@@ -5894,6 +5908,7 @@
         "AuTxGNN",
         "CaTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -6512,6 +6527,7 @@
         "FITxGNN",
         "FRTxGNN",
         "HkTxGNN",
+        "KrTxGNN",
         "NOTxGNN",
         "SgTxGNN",
         "UsTxGNN",
@@ -7831,6 +7847,7 @@
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
+        "KrTxGNN",
         "NOTxGNN",
         "SgTxGNN"
       ]

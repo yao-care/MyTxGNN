@@ -2166,6 +2166,71 @@
    ],
    "resolved": "2026-11-24",
    "resolution": "2026-11-24 第二輪：講證據包欄位空白／表待補的句子以查核紀錄刪除或只拿掉錯的前提（程式表已列出號碼、品名、持有人與狀態）"
+  },
+  {
+   "file": "l-lysine_acetate.md",
+   "drug": "l-lysine_acetate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'l' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'l'"
+  },
+  {
+   "file": "mianserin_hydrochloride.md",
+   "drug": "mianserin_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'mianserin' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL6437 has no mechanism entry"
+  },
+  {
+   "file": "tetryzoline_hydrochloride.md",
+   "drug": "tetryzoline_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tetryzoline' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'tetryzoline'"
+  },
+  {
+   "file": "thiamine_hydrochloride.md",
+   "drug": "thiamine_hydrochloride",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'thiamine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1588 has no mechanism entry"
+  },
+  {
+   "file": "zuclopenthixol_acetate.md",
+   "drug": "zuclopenthixol_acetate",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-19",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'zuclopenthixol' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'zuclopenthixol'"
   }
  ]
 }

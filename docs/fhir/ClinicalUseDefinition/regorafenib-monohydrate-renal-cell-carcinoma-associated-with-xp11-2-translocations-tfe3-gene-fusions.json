@@ -1,0 +1,27 @@
+{
+  "resourceType": "ClinicalUseDefinition",
+  "id": "regorafenib-monohydrate-renal-cell-carcinoma-associated-with-xp11-2-translocations-tfe3-gene-fusions",
+  "type": "indication",
+  "subject": [
+    {
+      "reference": "MedicationKnowledge/regorafenib-monohydrate"
+    }
+  ],
+  "indication": {
+    "diseaseSymptomProcedure": {
+      "concept": {
+        "text": "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions"
+      }
+    }
+  },
+  "extension": [
+    {
+      "url": "https://mytxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L2"
+    },
+    {
+      "url": "https://mytxgnn.yao.care/fhir/StructureDefinition/source",
+      "valueString": "TxGNN deep learning model"
+    }
+  ]
+}

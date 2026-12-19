@@ -52,9 +52,9 @@ Setakat ini **tiada percubaan klinikal** dan **tiada penerbitan** yang mengkaji 
 | Indikasi Baharu yang Diramalkan | Rhabdomiosarkoma embrional botrioid pada vagina |
 | Skor Ramalan TxGNN | 0.9975 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 3) |
-| Bilangan Pendaftaran | 3 (sah: 2) |
-| Bilangan Kelulusan | 3 (sah: 2) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 3 daripada 3) |
+| Bilangan Pendaftaran | 3 (sah: 3) |
+| Bilangan Kelulusan | 3 (sah: 3) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---
@@ -87,7 +87,7 @@ Sebagai konteks, bagi penyakit berkaitan yang lebih umum (rhabdomiosarkoma), han
 
 | No. Pendaftaran | Nama Produk (NPRA, bahasa asal) | Jenis | Pemegang Pendaftaran | Status |
 |------|------|------|------|------|
-| MAL09082788AZ | FLURAC INJECTION B.P. 50MG/ML | Bahan tunggal | JETPHARMA SDN. BHD. | Tamat tempoh (tiada dalam daftar semasa NPRA) |
+| MAL09082788AZ | FLURAC INJECTION B.P. 50MG/ML | Bahan tunggal | JETPHARMA SDN. BHD. | Sah (pendaftaran bersyarat) |
 | MAL19871320AZ | VERRUMAL SOLUTION | Kombinasi | ZUELLIG PHARMA SDN. BHD. | Sah |
 | MAL19950200ARZ | DBL® Fluorouracil Injection BP 500mg/10ml | Bahan tunggal | PFIZER (MALAYSIA) SDN. BHD. | Sah |
 

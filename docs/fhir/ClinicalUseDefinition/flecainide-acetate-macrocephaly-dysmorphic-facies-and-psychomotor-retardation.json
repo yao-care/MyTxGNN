@@ -1,0 +1,27 @@
+{
+  "resourceType": "ClinicalUseDefinition",
+  "id": "flecainide-acetate-macrocephaly-dysmorphic-facies-and-psychomotor-retardation",
+  "type": "indication",
+  "subject": [
+    {
+      "reference": "MedicationKnowledge/flecainide-acetate"
+    }
+  ],
+  "indication": {
+    "diseaseSymptomProcedure": {
+      "concept": {
+        "text": "macrocephaly, dysmorphic facies, and psychomotor retardation"
+      }
+    }
+  },
+  "extension": [
+    {
+      "url": "https://mytxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    },
+    {
+      "url": "https://mytxgnn.yao.care/fhir/StructureDefinition/source",
+      "valueString": "TxGNN deep learning model"
+    }
+  ]
+}

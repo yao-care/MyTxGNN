@@ -91,9 +91,9 @@ Perlu diingatkan bahawa percubaan yang ada merangkumi sarkoma tisu lembut secara
 
 | No. Pendaftaran | Nama Produk (NPRA, bahasa asal) | Jenis | Pemegang Pendaftaran | Status |
 |------|------|------|------|------|
-| MAL21046002ACZ | CABOMETYX 20mg film-coated tablets | Bahan tunggal | ZUELLIG PHARMA SDN. BHD. | Sah (kini disenaraikan sebagai MAL21046002ARCZ) |
-| MAL21046003ACZ | CABOMETYX 40mg film-coated tablets | Bahan tunggal | ZUELLIG PHARMA SDN. BHD. | Sah (kini disenaraikan sebagai MAL21046003ARCZ) |
-| MAL21046004ACZ | CABOMETYX 60mg film-coated tablets | Bahan tunggal | ZUELLIG PHARMA SDN. BHD. | Sah (kini disenaraikan sebagai MAL21046004ARCZ) |
+| MAL21046002ACZ | CABOMETYX 20mg film-coated tablets | Bahan tunggal | ZUELLIG PHARMA SDN. BHD. | Sah (kini disenaraikan sebagai MAL21046002ACRZ) |
+| MAL21046003ACZ | CABOMETYX 40mg film-coated tablets | Bahan tunggal | ZUELLIG PHARMA SDN. BHD. | Sah (kini disenaraikan sebagai MAL21046003ACRZ) |
+| MAL21046004ACZ | CABOMETYX 60mg film-coated tablets | Bahan tunggal | ZUELLIG PHARMA SDN. BHD. | Sah (kini disenaraikan sebagai MAL21046004ACRZ) |
 
 <!-- licenses:end -->
 
