@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clobazam. 10 indikasi diramal."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Berita berkaitan Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clobazam?">
-<strong>Clobazam</strong> kini mempunyai <strong>7 berita</strong> dan 10 indikasi diramal.
+<strong>Clobazam</strong> kini mempunyai <strong>8 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clobazam dengan berita kesiha
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (7)
+## Berita berkaitan (8)
+
+### [Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Kaitan: “FIRES” → indikasi ramalan “Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)” (L5)</span>
+
+Sumber: [The Star](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5)
+
+---
 
 ### [Seven families affected by fires, natural disasters receive aid - Borneo Bulletin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5)
 
@@ -50,7 +60,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clobazam dengan berita kesiha
 
 <span class="news-basis">Kaitan: “FIRES” → indikasi ramalan “Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)” (L5)</span>
 
-Sumber: [Borneo Bulletin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5)
+Sumber: [Borneo Bulletin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5) · [Borneo Bulletin](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPblhVbTdLQ29BQ21uZnc5RlRlcldmNHY4T3VVdFU4dEE4Yld0SzdQaFM4Y3pBcHZqSTVUZDJlU1pyMDJKV09ud2VIc2tlLTZqTFI4SlNjVHRrV3c0RmRQd19zZ1BrVERUSjNDREx2Y0c5X2dsMm9wbjVUV3N4VjlvMjEyQ3QwOWZuMHpvQ3JpSjVucVcybXZ1UzdDV1RyY1RneGRNb1RmN0k1SWdkenF2QW1JRm5idVBaQnRmMUtaWTFTM1ZPZGFrYg?oc=5)
 
 ---
 

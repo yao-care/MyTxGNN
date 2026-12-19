@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Ledipasvir. 10 indikasi diramal."
 permalink: /news/ledipasvir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Berita berkaitan Ledipasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Ledipasvir?">
-<strong>Ledipasvir</strong> kini mempunyai <strong>2 berita</strong> dan 10 indikasi diramal.
+<strong>Ledipasvir</strong> kini mempunyai <strong>3 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Ledipasvir dengan berita kesi
 <p><a href="{{ '/drugs/ledipasvir/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Kanser hati boleh berkembang walaupun tanpa sirosis; jangan leka jika anda membawa virus hepatitis B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">kanser</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Kaitan: “hepatitis B” → indikasi ramalan “Jangkitan virus hepatitis B (hepatitis B virus infection)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5)
+
+---
 
 ### [Kemas kini berita kesihatan 9 Disember: Amaran tentang risiko kanser hati pada penghidap hepatitis B kronik.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUJZdG9aUFNMbXBRSkl3VkFBeVNnc0pXd3ZDZTNEWjI2RGhfdGZWYy1GcnVObW5YMDlwcm83bVlOSDFqaXp6SElIdUFGYUtlU0RYVlZxM1pTZjNSOHA5eFZxbTVqMEJpSGV0NDFnZ3BaMkQ5Ynk4N3oxRnY0VklSTjRkY3VnenlhZHlKakYyZTFXSTFUekdoVjRFVHpJeHpzcUZzdFViMWhHUDNZVnc?oc=5)
 

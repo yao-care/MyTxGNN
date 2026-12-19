@@ -159,12 +159,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Berita berkaitan Clobazam",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/clobetasone/": [
@@ -434,6 +434,18 @@
       "count": 1
     }
   ],
+  "/drugs/framycetin/": [
+    {
+      "url": "/news/framycetin/",
+      "title": "Berita berkaitan Framycetin",
+      "count": 1
+    },
+    {
+      "url": "/news/urinary-tract-infection/",
+      "title": "Berita berkaitan Jangkitan saluran kencing (urinary tract infection)",
+      "count": 1
+    }
+  ],
   "/drugs/gemcitabine/": [
     {
       "url": "/news/gemcitabine/",
@@ -493,12 +505,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Berita berkaitan Iohexol",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/insomnia/",
@@ -546,12 +558,12 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Berita berkaitan Ledipasvir",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -671,12 +683,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Berita berkaitan Pregabalin",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -760,12 +772,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Berita berkaitan Sofosbuvir",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -861,12 +873,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Berita berkaitan Velpatasvir",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/vinblastine/": [
