@@ -3,7 +3,7 @@ layout: default
 title: "Berita berkaitan Jangkitan saluran kencing (urinary tract infection)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang Jangkitan saluran kencing (urinary tract infection). 1 berita, 6 ubat berkaitan."
+description: "Berita kesihatan tentang Jangkitan saluran kencing (urinary tract infection). 1 berita, 7 ubat berkaitan."
 permalink: /news/urinary-tract-infection/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Jangkitan saluran kencing (urinary tract infection)?">
-<strong>Jangkitan saluran kencing (urinary tract infection)</strong> kini mempunyai <strong>1 berita</strong> dan 6 ubat berkaitan.
+<strong>Jangkitan saluran kencing (urinary tract infection)</strong> kini mempunyai <strong>1 berita</strong> dan 7 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">

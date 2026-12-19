@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan selesema (common cold)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang selesema (common cold). 17 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang selesema (common cold). 17 berita, 4 ubat berkaitan."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Berita berkaitan selesema (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan selesema (common cold)?">
-<strong>selesema (common cold)</strong> kini mempunyai <strong>17 berita</strong> dan 2 ubat berkaitan.
+<strong>selesema (common cold)</strong> kini mempunyai <strong>17 berita</strong> dan 4 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">

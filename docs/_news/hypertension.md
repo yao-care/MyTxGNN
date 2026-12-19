@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan high blood pressure (hypertension)"
+title: "Berita berkaitan hipertensi (hypertension)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang high blood pressure (hypertension). 4 berita, 4 ubat berkaitan."
+description: "Berita kesihatan tentang hipertensi (hypertension). 5 berita, 4 ubat berkaitan."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
-# Berita berkaitan high blood pressure (hypertension)
+# Berita berkaitan hipertensi (hypertension)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> kini mempunyai <strong>4 berita</strong> dan 4 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan hipertensi (hypertension)?">
+<strong>hipertensi (hypertension)</strong> kini mempunyai <strong>5 berita</strong> dan 4 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “high blood pressure” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “hipertensi” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “high blood pressur
 </ul>
 </div>
 
-## Berita berkaitan (4)
+## Berita berkaitan (5)
+
+### [Pesakit hipertensi dan diabetes di Can Tho akan diuruskan di stesen kesihatan tempatan.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFVkU2JSU3hEWHdSYzJsUmlUcGIyYkI3OTVvdXNoVlNlN0ZKTWV3NFkyYWRyMWU0NFlBSE9YTXdzb3RPRG9zSGh2R1llc0NrUmhiY2FYVFVBRGdXMDRhQWg4QWRIQy1TQ0I5clltUmpHUi1sTUZOZXRSYmo3aG1mZUI1dzBXVG94eW5LUmxRZmlxaGRqaTJkMkRYLXhFT1JXbGhUMGwyNW8?oc=5)
+
+2026-12-16
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFVkU2JSU3hEWHdSYzJsUmlUcGIyYkI3OTVvdXNoVlNlN0ZKTWV3NFkyYWRyMWU0NFlBSE9YTXdzb3RPRG9zSGh2R1llc0NrUmhiY2FYVFVBRGdXMDRhQWg4QWRIQy1TQ0I5clltUmpHUi1sTUZOZXRSYmo3aG1mZUI1dzBXVG94eW5LUmxRZmlxaGRqaTJkMkRYLXhFT1JXbGhUMGwyNW8?oc=5)
+
+---
 
 ### [‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem](https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/)
 

@@ -1,109 +1,291 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-19T13:34:52.055972+00:00",
-  "count": 16,
+  "fetched_at": "2026-12-19T17:54:22.145951+00:00",
+  "count": 19,
   "queries": [
-    "Sindrom Plummer-Vinson",
-    "Sindrom Richter",
-    "Sindrom Sanfilippo",
-    "Sindrom Scheie",
-    "Sindrom Tourette",
-    "Sindrom anggota kaku fokal",
-    "Sindrom antidiuresis tidak wajar nefrogenik",
-    "Sindrom brakiolmia-amelogenesis imperfekta",
-    "Sindrom cauda equina",
-    "Sindrom displasia rizomelik-mikroftalmia kolobomatus",
-    "Sindrom epilepsi berkaitan jangkitan demam",
-    "Sindrom hiperkelikatan poliklonal",
-    "Sindrom kaki resah",
-    "Sindrom kekurangan imun diperoleh kucing",
-    "Sindrom mielodisplastik",
-    "Sindrom sakit miofasial",
-    "Sindrom seperti isotretinoin",
-    "Sindrom usus rengsa",
-    "Takikardia ventrikel polimorfik katekolaminergik",
-    "Tuberkulosis ureter",
-    "Ulser duodenum",
-    "Uretritis Ureaplasma",
-    "Zink plasma meningkat",
-    "abses payudara",
-    "adenokarsinoma gaster dan poliposis proksimal gaster",
-    "adenokarsinoma janin paru-paru berdiferensiasi baik",
-    "adenoma vilus sekum",
-    "adenosis payudara",
-    "aklorhidria",
-    "akne",
-    "alopesia musinosa",
-    "amiloidosis AL",
-    "amiloidosis primer",
-    "amyloidosis",
-    "anafilaksis",
-    "anemia defisiensi folat",
-    "anemia kekurangan asid folik",
-    "aneurisma otak",
-    "aneurisme otak",
-    "angina vasospastik",
-    "angiodisplasia",
-    "angioedema didapati",
-    "angioedema herediter",
-    "angioedema keturunan",
-    "anovulasi",
-    "anus tidak berlubang",
-    "arteriosklerosis Monckeberg",
-    "artritis idiopatik juvenil",
-    "artritis juvenil",
-    "artritis septik",
-    "asidosis tiub renal",
-    "asidosis tubular renal",
-    "asma alahan",
-    "asma alergik",
-    "asma intrinsik",
-    "atrofi faraj",
-    "barah",
-    "barah ovari",
-    "batu buah pinggang",
-    "batu karang"
+    "disgerminoma ovari",
+    "displasia akromesomelik jenis Campailla Martinelli",
+    "distimia",
+    "ekinokokosis",
+    "eksostosis",
+    "ektasia vaskular",
+    "ekzema kontak",
+    "empiema",
+    "endomiometritis",
+    "ensefalitis Rasmussen",
+    "ensefalopati Wernicke",
+    "epidermolisis bulosa junctional",
+    "erectile dysfunction",
+    "eritroblastosis fetalis",
+    "exanthem",
+    "faringitis",
+    "fasioliasis",
+    "fenomena Raynaud",
+    "fibromialgia",
+    "fobia",
+    "gamopati monoklonal",
+    "gangguan bipolar",
+    "gangguan defisit perhatian dan hiperaktiviti",
+    "gangguan fobia",
+    "gangguan kebimbangan",
+    "gangguan keresahan",
+    "gangguan kitaran urea",
+    "gangguan neurotik",
+    "gangguan personaliti bergantung",
+    "gangguan personaliti narsisistik",
+    "gangguan personaliti paranoid",
+    "gangguan personaliti skizoid",
+    "gangguan personaliti skizotipal",
+    "gangguan psikotik",
+    "gangguan sakit kepala",
+    "gangguan skizofreniform",
+    "gangguan tik kronik",
+    "ganglioneuroblastoma",
+    "gingivitis kronik",
+    "glaukoma",
+    "glaukoma herediti primer",
+    "glaukoma neovaskular",
+    "glaukoma traumatik",
+    "goiter endemik",
+    "hemangioendotelioma",
+    "hematopoiesis kitaran",
+    "hemofilia",
+    "hemofilia C",
+    "hepatitis A",
+    "hepatitis B",
+    "hepatitis B kronik",
+    "hepatitis C",
+    "hepatitis C kronik",
+    "hepatitis E",
+    "hiatus hernia",
+    "hiperlipidemia gabungan keluarga",
+    "hiperoksaluria primer",
+    "hipertensi arteri pulmonari",
+    "hipertensi pulmonari",
+    "hipertermia malignan akibat senaman"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "c41973670a6e",
-      "title": "Enam kumpulan orang berisiko lebih tinggi untuk menghidap leukemia. - Vietnam.vn",
-      "published": "2026-12-18T02:47:10+00:00",
-      "summary": "Enam kumpulan orang berisiko lebih tinggi untuk menghidap leukemia.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fc0b602ca331",
+      "title": "Suara serak yang berterusan: Tanda amaran kanser laring. - Vietnam.vn",
+      "published": "2026-12-17T17:39:17+00:00",
+      "summary": "Suara serak yang berterusan: Tanda amaran kanser laring.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ENW8wa2QwcnZQRXg0ZDZyRk54aGFRQWlCYkUwR1ZZaWlydFdGT1dhM0VQaVpSN2FyeExLdm5VMklnaWk2U1VCclIwYkFtbENxRlZDSFd4M0FEOGNvQ1ljT0M0YXZab3lFMGZaZFZYa3AzSGh2OVVyblhsbnVnZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5"
         }
       ],
-      "query": "Sindrom mielodisplastik"
+      "query": "faringitis"
     },
     {
-      "id": "f536bb937a23",
-      "title": "Memantau pelaksanaan vaksinasi pneumokokus di 4 komun: Quang Trung, Doai Duong, Dam Thuy, dan Trung Khanh. - Vietnam.vn",
-      "published": "2026-12-18T14:33:44+00:00",
-      "summary": "Memantau pelaksanaan vaksinasi pneumokokus di 4 komun: Quang Trung, Doai Duong, Dam Thuy, dan Trung Khanh.&nbsp;&nbsp;Vietnam.vn",
+      "id": "885078c21818",
+      "title": "Amaran Kesihatan Mental Moden - Bahagian 2: Gangguan Kebimbangan yang Disebabkan oleh Ketidaksempurnaan Diri dan Emosi yang Ditimbulkan oleh Diri Sendiri - Vietnam.vn",
+      "published": "2026-12-17T06:03:50+00:00",
+      "summary": "Amaran Kesihatan Mental Moden - Bahagian 2: Gangguan Kebimbangan yang Disebabkan oleh Ketidaksempurnaan Diri dan Emosi yang Ditimbulkan oleh Diri Sendiri&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkI3RjJPZnRRbXpsZFhCSXlNSWZwTFhMa0pfZWdjWDJlbzlOelB2WklvdVV2d0tjMUUxTmpqUGtybk5kUkc5U09yLTJpQ09ZeEZQZG80aDNYczhBZjE5bkotS0p3NEJ1OUJ1OU9IVGNTSVo3SHY0VVZ5SUVJVkNVaGtUczRQTVZPTDlidXozc0JRNWhWcGF4a2lDc09sdzFMWWN4MDY3aFN5X1RzNnIzY0pWZmFHRFdIUEtBMmtfdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYVBocG1PbHNaa0tQWHdUVFluOVdPTE4ycmZERUVQY2FTYXJZWVA3ajk4ZmdoaTRzRS0xTlNzZGIzb284N3RCSnI3OFl3azM3TktOU21lYlhmNjBfRHctYWhCNUZJaS1PX3lSeGE1VVFZaDRZLVcteDlBbzg1ZGlhcW9VRWdLX2YyeUNRZ3FwSXdKUHNkdC11SFlmLXdyaXNyaklyd2Fua2NpZ09mM2lTd3dHRUdBazFwSkM5NHJEZ0MyVWNaUGVEMmZhNjl0MHlKcmpzR21aVWFIX3kzb0E?oc=5"
         }
       ],
-      "query": "anafilaksis"
+      "query": "gangguan kebimbangan"
     },
     {
-      "id": "0088ea7ab241",
-      "title": "Jangan memandang rendah kegatalan selepas mengambil ubat; risiko kejutan anafilaksis mengancam nyawa. - Vietnam.vn",
-      "published": "2026-12-18T11:44:39+00:00",
-      "summary": "Jangan memandang rendah kegatalan selepas mengambil ubat; risiko kejutan anafilaksis mengancam nyawa.&nbsp;&nbsp;Vietnam.vn",
+      "id": "95b10ae30508",
+      "title": "Amaran tentang bahaya berjalan dalam tidur. - Vietnam.vn",
+      "published": "2026-12-14T11:41:19+00:00",
+      "summary": "Amaran tentang bahaya berjalan dalam tidur.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS281bHhBaWtpazgyU1ZkdjRWLUxrb0VWb3ZuMmotUDJ4ZXZ4eWNHSGstcEZpUk5Rc2EzSC1zajhXajJDVGRfSm9NQmJqZ0lvdGRZdXlrLXZfYnI5V1lTclluU3pSR244bVRYWExkTEVtWTdmRGljQTh4akV0Mm1Rb1Z2dW1QOVpwN0Rkc24zUWFtbU8xZ281NkVaUjNCN0NS?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNcXV0ZUIxNEp1cGtTR0dfSGo1NUdacm1EM2tfQzZFODhpc2N3SUNYRWhVM1NDYnlOT25KOENiN3BLVFppbmtwTU5IODhqdG9OOFRjODZocGhiVFlzSHFCN1BRdnVZOEE2XzdqTkRZWmdnM2NQ?oc=5"
         }
       ],
-      "query": "anafilaksis"
+      "query": "gangguan kebimbangan"
+    },
+    {
+      "id": "08a6d914c130",
+      "title": "Membawa pengurusan dan rawatan hepatitis B dan C ke peringkat penjagaan kesihatan primer: Daripada projek perintis kepada peningkatan skala. - Vietnam.vn",
+      "published": "2026-12-19T07:38:31+00:00",
+      "summary": "Membawa pengurusan dan rawatan hepatitis B dan C ke peringkat penjagaan kesihatan primer: Daripada projek perintis kepada peningkatan skala.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBrMXo5eHU4cHhlb21nRWRaTHU5dmxXVTZhYzlwbDJEWGhKSXNIYUh3am9tZDgzNDZKMW13RVNQTHNfaE9ISjNST2R0UVFBZFB5QlR3LUh6UGRCY0djS2g2Xy1CTnRubHB3ZWdGd25mVElzOWIxUnJ2WUhZWHQ4LVBfLUJTRERncTZ6aFVaRUdJZmRCX2hjOXFrT04ybHJMSHVCZlJ1bXZnNm1URHc?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "263cd2086e09",
+      "title": "Menghidupkan rekod kesihatan. - Vietnam.vn",
+      "published": "2026-12-18T04:57:11+00:00",
+      "summary": "Menghidupkan rekod kesihatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16ZG9iX09ZSVI3OXk3QmJ4bXJFQnNFeHktbjEwckJVRWRreFUtRGNLRHNyRDRqZ08xbUdJMjdpQVpqZFNKV2x1YV9FREQybHVVR1RGa3E3THY1NjdWNDVmY1BEUU0tSFQ4LWc?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "75d1411554e5",
+      "title": "Hospital Gia An 115 menandatangani perjanjian dengan Siemens Healthineers, mengembangkan kapasitinya untuk rawatan kanser peringkat lanjut. - Vietnam.vn",
+      "published": "2026-12-18T04:56:53+00:00",
+      "summary": "Hospital Gia An 115 menandatangani perjanjian dengan Siemens Healthineers, mengembangkan kapasitinya untuk rawatan kanser peringkat lanjut.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVZSVDhpTmtCeFlUanNJbjNKYXh3MmJnZXJxRTNEWFdyQTI5NzVJcncwUzFEZGVBWEI5dmplMkMwT2N6QmRNSUVIbDFYMzJqeUtIOHhtVkt2RFZsdkNkbUhhYzBhM29CWkJJaWVMTGFGdHlKNENNNmh4ZzhBR1hwQml2WkZsczZmbUtrUEcySXJSc05JLW5sZURDekN1S0oyNENjbVgtUzc3QkZfQUlqa1RFd0twMHhkQTJGMWkzMXpDdw?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "aa7ee6d34fd4",
+      "title": "Menghapuskan halangan kepada akses kepada penjagaan kesihatan dan meluaskan peluang bantuan guaman untuk orang kurang upaya. - Vietnam.vn",
+      "published": "2026-12-18T04:53:40+00:00",
+      "summary": "Menghapuskan halangan kepada akses kepada penjagaan kesihatan dan meluaskan peluang bantuan guaman untuk orang kurang upaya.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZDIwWU5jRGJlRXlDY09Oa3F4QUxua1pxT2hDVHNkVUVsVE1ydFNMRkhmbU9zWDg5VGtaVkxncGUwdGZHVmlya0dGUmV6S2J3RkJIYzBieERsZVc1bG5ZV3FPTnB3VkhudjdjcFVURE9IT2VRRnVRLUxXVkc5ZGprVzFQT3d0TGNJMXRaZDYyOXJzSzRoRDdIc0xUREhMZnNqb1QwZEF3?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "0ae85397394a",
+      "title": "Dengan perut yang besar seperti sedang hamil sembilan bulan, wanita itu menemui tumor seberat 6kg. - Vietnam.vn",
+      "published": "2026-12-18T04:51:16+00:00",
+      "summary": "Dengan perut yang besar seperti sedang hamil sembilan bulan, wanita itu menemui tumor seberat 6kg.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDQ1dFZYZHhYTHo2N3VZT0tyX1l2d3ZrQ1pIZVZ4eFpzU1dwUjV0RlNqaTVvZmJNTEFIbGFoTzhNT1hUX1lUWkVvYjhud19vYTRqRFRxd0tLVGdfMG5EZTNhbDZPMFVPZnUzc0xCSnQxQ3Q1MkdKaklxcEl5YlMzSzlfVXRkX2VNSGZQbXNjOUUwdWc?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "63ce30d15e58",
+      "title": "Selepas mengalami strok dalam cuaca sejuk, lelaki itu tinggal di rumah selama 3 hari dan menyapu balm mentol pada dirinya sendiri. - Vietnam.vn",
+      "published": "2026-12-18T04:45:04+00:00",
+      "summary": "Selepas mengalami strok dalam cuaca sejuk, lelaki itu tinggal di rumah selama 3 hari dan menyapu balm mentol pada dirinya sendiri.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVEo0R1VWYW8xbENJbEVIR3VBLV9zVzM4VUFSRWxYYkdRVzVhYmRZYWNfc3luaUVneUJUX1Y1OGdBMGRQbEdjRlp3aVBvbkN3YjR5dktmSDNoUGtRdHowRXpiYktINF9EdmR1VXlLZTZya1U4TERuam5Zb1VSMnpBcF9MSjlDc3lLUzdKUzRSaUlUZw?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "fb3d0d395452",
+      "title": "Vietnam mempengerusikan bersama seminar ini sempena Hari Antarabangsa untuk Pencegahan dan Kawalan Penyakit 2026. - Vietnam.vn",
+      "published": "2026-12-18T04:43:31+00:00",
+      "summary": "Vietnam mempengerusikan bersama seminar ini sempena Hari Antarabangsa untuk Pencegahan dan Kawalan Penyakit 2026.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWgzZWhiWk1VdHNoNW0tRWpRdEZzbnNDYXZ1aU9XbTU1VWpVV2lPbGplcDZfdGtOYUF4bHNfNFpYcElkOEM3M21FcVVqSG9wSFNoeklQY0htdEhwNEt2MDVMNUZEb0U4c0ZjTnRzZ0JaWENsSWlaWjdhTF9tX3J6SkZYaWRiNnQxU3h3T2F4M0pKbU5LeFNaR0FQdzRSdlJoYnc?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "94540d50d979",
+      "title": "Budak lelaki berusia 15 tahun itu menghidap sindrom larva migrans kutaneus. - Vietnam.vn",
+      "published": "2026-12-18T04:35:01+00:00",
+      "summary": "Budak lelaki berusia 15 tahun itu menghidap sindrom larva migrans kutaneus.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUDRKLU5RQlpidTk0THNrRjRxeHdTbzlqczl2WnRQMzRSZUxoZURpeld0VWhVVE4tVkUwcVc1eE8xcEdrMmx3WmwwVTNQclFYSG9fQVlLdGcyU0QyLTlHQkJvR0YtNGJfZEVnMXluV1h0eXFTeFdEN3lSWG9seEE5WVl0Z01RbUFLX3c?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "7bf6107e78b7",
+      "title": "Kanser hati boleh berkembang walaupun tanpa sirosis; jangan leka jika anda membawa virus hepatitis B. - Vietnam.vn",
+      "published": "2026-12-18T00:59:13+00:00",
+      "summary": "Kanser hati boleh berkembang walaupun tanpa sirosis; jangan leka jika anda membawa virus hepatitis B.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "1447066546a2",
+      "title": "Patutkah wanita hamil yang menghidap HIV, sifilis dan hepatitis B menamatkan kehamilan mereka? - Vietnam.vn",
+      "published": "2026-12-18T00:30:42+00:00",
+      "summary": "Patutkah wanita hamil yang menghidap HIV, sifilis dan hepatitis B menamatkan kehamilan mereka?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2pBRkx3LTVJZDN3MTNkZnAtSnZFV0dQdno0bmVvZzZYUTMxSUFLSG9jTUFlUE1pVTY0MzRNT2J6ekJkSHlCaUlwMTVkaVMtMFJfcU16ZkwwSVY1a0pKTVliSXlWSGllUGtJYmdyakVxTXhIU0hvemdUTVY5U2lGbFpWS0NHUXlPN1pnLTRyZTk0dmFL?oc=5"
+        }
+      ],
+      "query": "hepatitis B"
+    },
+    {
+      "id": "006e1975be22",
+      "title": "Pesakit hipertensi dan diabetes di Can Tho akan diuruskan di stesen kesihatan tempatan. - Vietnam.vn",
+      "published": "2026-12-16T07:21:23+00:00",
+      "summary": "Pesakit hipertensi dan diabetes di Can Tho akan diuruskan di stesen kesihatan tempatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFVkU2JSU3hEWHdSYzJsUmlUcGIyYkI3OTVvdXNoVlNlN0ZKTWV3NFkyYWRyMWU0NFlBSE9YTXdzb3RPRG9zSGh2R1llc0NrUmhiY2FYVFVBRGdXMDRhQWg4QWRIQy1TQ0I5clltUmpHUi1sTUZOZXRSYmo3aG1mZUI1dzBXVG94eW5LUmxRZmlxaGRqaTJkMkRYLXhFT1JXbGhUMGwyNW8?oc=5"
+        }
+      ],
+      "query": "hepatitis B kronik"
+    },
+    {
+      "id": "fcbfd458f475",
+      "title": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3NPclBqM1ZVTW5uMnNMWUgxZXV6LXVpSEtzcE5fN2RlUWdfQ0FUVGFlSWhreFdvS01iX0M3TTdKZ0R6UFotbkJKYk1HOVB5aUlHTmFJX0k5NW5vejdOMWVuSS0yalRxaEhfRFlITHluWmVYb2F2SG1taDVsbHZtWUFLSXFPT3FUZk1sMGR3?oc=5"
+        }
+      ],
+      "query": "hepatitis C"
+    },
+    {
+      "id": "231ec853c04b",
+      "title": "Intervensi yang berjaya dalam kes kompleks pelbagai kecacatan septum atrium. - Vietnam.vn",
+      "published": "2026-12-19T03:49:01+00:00",
+      "summary": "Intervensi yang berjaya dalam kes kompleks pelbagai kecacatan septum atrium.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNclVGMlNidTluMS02dmplR3QwbzdNaEpQUDFUMGJEazhlV3h4UzFtWVpDSnZtVGp1bHNNclRqcGxTeGhmM3BSdHM1RkIzWWhsb2owSGFqU3U3ZGgxa1ZJSnJvaUF1MU9BRzlJOUdDa2dRaF9hUTR1VVY2bXItQ2x3OXpPX2tPcDJnaGc?oc=5"
+        }
+      ],
+      "query": "hipertensi pulmonari"
+    },
+    {
+      "id": "af02d3c31d5d",
+      "title": "Mengalami keresahan dan palpitasi yang berterusan, seorang wanita berusia 49 tahun mendapati dia mempunyai kecacatan jantung sejak kecil. - Vietnam.vn",
+      "published": "2026-12-18T07:35:15+00:00",
+      "summary": "Mengalami keresahan dan palpitasi yang berterusan, seorang wanita berusia 49 tahun mendapati dia mempunyai kecacatan jantung sejak kecil.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3hYY0tCclQ5LVU2QnJZNG1mbDlnYXNGdzJHSkxXMmpBVnpiQ2lueGxhUjJGYmFyZHQyN0d1UWM4b1VJOXNhQ0FXR3BDU05CVllNdFNtV3hJZThDeDBESkV0T1BXdmQ2LTBBbkhxa2lWU1VEcEtDajdrRzVsenZkbXo0RDlkdkpfdGlaVnRmN3hBZE13QkE3YkVuZ1dZVWlCekpJ?oc=5"
+        }
+      ],
+      "query": "hipertensi pulmonari"
     },
     {
       "id": "fd437e670052",
@@ -116,163 +298,20 @@
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5"
         }
       ],
-      "query": "anafilaksis"
+      "query": "hipertensi pulmonari"
     },
     {
-      "id": "34430ac02629",
-      "title": "Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin - www.beritaharian.sg",
-      "published": "2026-12-19T07:48:12+00:00",
-      "summary": "Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin&nbsp;&nbsp;www.beritaharian.sg",
-      "sources": [
-        {
-          "name": "www.beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5"
-        }
-      ],
-      "query": "barah"
-    },
-    {
-      "id": "a7976ba20626",
-      "title": "Ibu hamil hidap barah jalani imbasan dibantu AI demi lindungi janin - www.beritaharian.sg",
-      "published": "2026-12-19T07:39:16+00:00",
-      "summary": "Ibu hamil hidap barah jalani imbasan dibantu AI demi lindungi janin&nbsp;&nbsp;www.beritaharian.sg",
-      "sources": [
-        {
-          "name": "www.beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnJZRmU4SU53eEVKM180cXM4dUNiMDNDSTdjZmJ0VzRZSEI1eHloWjFmUUZSaDdMbHliWVE5Nm5IUTA4dHFldE55R1gxZ0R1X3lfRkJBQVp2UDR3eWpzUWR6QWpGMHplSGJOZXdyZWk5Vi1qdlZqcXJ0elg4MWlSdUo5N25Tcl9NQkRyNzJGdkdUbGVSeDF4S21wRG1vckFTXzVVbDV2N0I?oc=5"
-        }
-      ],
-      "query": "barah"
-    },
-    {
-      "id": "063add2c997f",
-      "title": "Jangan Tolak Tawaran MRSM Atas Faktor Kewangan - Asyraf Wajdi - Newswav",
-      "published": "2026-12-18T11:20:51+00:00",
-      "summary": "Jangan Tolak Tawaran MRSM Atas Faktor Kewangan - Asyraf Wajdi&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUdWQVNzSm1CZWlvVzQ2dGxndmdWUWpab1h3bEVrbHBZOWN4UTk5cDhOS1dSSy1ObW5RUHdRRkN3d2xmWUJxLWhjU2NUQml4clRSMS1URWNJMVY2dUpSTGozM3EtRGd6ZF9FQWVyNU1nVVhRRlZZM1AzNnRpbmdTaTRJdERYeE1CT3JVN3BvSTVuejEyZUZGMVRiZlNrQkdOOXc?oc=5"
-        }
-      ],
-      "query": "barah"
-    },
-    {
-      "id": "3a996e14b938",
-      "title": "Pelajar Madrasah Aljunied tabah hadapi kehilangan ibu sebulan sebelum peperiksaan - www.beritaharian.sg",
-      "published": "2026-12-18T08:41:55+00:00",
-      "summary": "Pelajar Madrasah Aljunied tabah hadapi kehilangan ibu sebulan sebelum peperiksaan&nbsp;&nbsp;www.beritaharian.sg",
-      "sources": [
-        {
-          "name": "www.beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHdkWkdjLVhhc2ZCUm5YREZ1Q3FhQTlSYWtjekZEa0xudUp3RnZSRk04UGRWZG1reFhqMVJvRHFzMjR1a3ljOHZHR2NPMHlpVUpwY1BpWWRlUzRGbzVvakgtdkNETUhBeVVwQXNzWHoxdng5b2xyVXQ1RWxtVGxsS1NFb0dRazNacnVINVhtUS00TUpVQVRUQ3JmbVZROXdRZzl5YmN6VXQtUVphZVhqUA?oc=5"
-        }
-      ],
-      "query": "barah"
-    },
-    {
-      "id": "dfebd792a984",
-      "title": "Kecekalan Hafiy tanpa anggota badan sentuh hati Boss A - Harian Metro",
-      "published": "2026-12-13T14:02:46+00:00",
-      "summary": "Kecekalan Hafiy tanpa anggota badan sentuh hati Boss A&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSDc1ZXdjdVJ4TjdhaEFnMW1DenFlY1dEV3B6NDhhRXJvb0YtazhrczNpcEJ5U1lOVXE5cnBLRFRuMV9aR3dvX1FmUFkxMkVhb0tDMmhnc3B0TnVyTGkwZjJTTnVCdE1zRGZLRzlrX0hiZWh0V2JiTUtrWW1HRUJHanlKSEJWNmQ4YTNpN3NEUE1UUmoxNXR4ODVpS1pxNHZsbHfSAacBQVVfeXFMUGtKYm5GVTQ3ZEd3NlB3TjluYlVYcHRPMjVUZnBYZUNEbS12bG9rR2NQb2hyQTc5dmp2cUgyZHk1eXROaXVIaDZGZnJMR1FCd2FNSENFNXpRd3dTN3A2T0JvWHQzMDdkeTc0TWdtNmgzNWZDNXpwQnhUVFV3b1NudVJuNzIwTFZhZU94cUhkVE5hdmxuV2hrbWJCWUhld3BpS3ctUmsxY1U?oc=5"
-        }
-      ],
-      "query": "barah"
-    },
-    {
-      "id": "b4f3f2cdd6c2",
-      "title": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun - TRDI.my",
-      "published": "2026-12-18T21:46:27+00:00",
-      "summary": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXE1YllMTHg2VE1ESzdwQzJVcG9IRDhSOWRDWk5uNG55Z3VnVXlGSHJ2b0ZES0NDRVlta3lYYld1QkZBUVhyOXhoNUdFUGdYeWd5Zkh0UzFGNGpmRHpWbFQyaUt2T2IycXhYNzdyT1laOWJxX1EwR0hiUzR2TG5LZzNnLTRKck16?oc=5"
-        }
-      ],
-      "query": "batu karang"
-    },
-    {
-      "id": "7ad7000ff230",
-      "title": "Adam Lee Disahkan Ada Dua Batu Karang, Terpaksa Jalani Pembedahan – ‘Sakit Perut Ingat Gastrik’ - OHBULAN!",
-      "published": "2026-12-16T01:25:15+00:00",
-      "summary": "Adam Lee Disahkan Ada Dua Batu Karang, Terpaksa Jalani Pembedahan – ‘Sakit Perut Ingat Gastrik’&nbsp;&nbsp;OHBULAN!",
-      "sources": [
-        {
-          "name": "OHBULAN!",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXc5cFh5WVd1UGpQTDV4Zk1DTlZIRnBITG93eDhHem1jaHNmY3VCbG1RQS1NS29ReHU4S3dnbzFVMnFsZ2ZWOFFJc0R5NzVfeTR6LUkyVmJGUXhtTGRSMUtUanBJR2R0V3FqQTRuN3FFbjd2X0NVampEQS1PbktvWnhiRGt6VjRJMmtCS3JENXpNTmN4SVAxVy1fbjFCSEFwMDl5NmNkZ21sSExDVUZHQtIBuAFBVV95cUxPLUVJcWxYOEdFNzZ4bHJSWFVRMWVodjduaEhkcWZTWHNhWmxUSWpUR0swUzV0RE0wYXA1M3NndHp6eG0tam9JSG1RMzBwM3J6UTg4YlFMcHo5dTNmMWp0SGF3bS1nM0ZLdVpGcl9iS3NnbjZkUmhXZEhjTTl5ZThzV1RCYkV4ZGlEd1JEUjRrUmx2bEY3NFF0Mk1MQ2xySTNySW9qTUpVVnlmZ1dBSkxjaWQzOXp3QjJT?oc=5"
-        }
-      ],
-      "query": "batu karang"
-    },
-    {
-      "id": "d7b10b06da96",
-      "title": "Bangun Pagi Tak Boleh Nak Bergerak, Adam Lee Selamat Jalani Pembedahan Segera Buang Batu Karang - “Bahagian Perut Rasa…” - Gempak",
-      "published": "2026-12-15T04:50:00+00:00",
-      "summary": "Bangun Pagi Tak Boleh Nak Bergerak, Adam Lee Selamat Jalani Pembedahan Segera Buang Batu Karang - “Bahagian Perut Rasa…”&nbsp;&nbsp;Gempak",
-      "sources": [
-        {
-          "name": "Gempak",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa29MZnROUHdwaFVEcmUzWVBScXVOcU1pQzNlSGFLUXBCTXB3SUVxd2RwUTFyWXlyQ1ZvOUw0eXVxdmVvSzNhNTBFdWJrSFVIeVhXMjJtZHhNcG5MZ3ZXQjZFTGZMMGNJZ015d3FQRmJERU4tRGZDZWpXOElJX2JLaF96S09TV3ZBc2dQSG5qN1J0cHBGS1ZiNnROanQ4M2I4UGt2bnJDWWJSRm90S2ZaRkpJV3BEWmJjWUlNT3V3?oc=5"
-        }
-      ],
-      "query": "batu karang"
-    },
-    {
-      "id": "29b3db72e045",
-      "title": "Adam Lee kena batu karang selepas ABPBH, selamat jalani pembedahan - mStar",
-      "published": "2026-12-15T04:00:00+00:00",
-      "summary": "Adam Lee kena batu karang selepas ABPBH, selamat jalani pembedahan&nbsp;&nbsp;mStar",
-      "sources": [
-        {
-          "name": "mStar",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzBsT3hNNVpxVFRkaHFCanVGUWkwZjQ1N0lRNUhSUHdqTjFDdmVLUFV3cHB3OGZZZkxNcHZJbmVBSmN4aHRCbmxya0NLOGtoRnFRTjJVZFFSOUxSbjY2ODZfUzhITW9ZV3c1TzRxSUw1eVFkNmYtODZOckNudXIwU0swVFlUZWlLWlV5Q3N1eVZjLUx6WWhkdTlyNXlnREdfNmxQVEdkM0tJbnVYYnJrMkpudnBVRjJjQmx3?oc=5"
-        }
-      ],
-      "query": "batu karang"
-    },
-    {
-      "id": "3451bd7b8d61",
-      "title": "Cubaan seludup keluar 1.36 tan minyak masak gagal, dua lelaki ditahan - Newswav",
-      "published": "2026-12-14T15:15:02+00:00",
-      "summary": "Cubaan seludup keluar 1.36 tan minyak masak gagal, dua lelaki ditahan&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeG9uaC0yVGxsWXhSSkp1ZjV4em5sTTRYcm5WOHp6THFPaVoyUjRYOXVkZW9fcVFNQVpxVEZQYkZOZXFrdVRWMEt0SnE1Q1c4TElpS1F2SjhuRTRmVldNeGtTUVdRdGlSYmJnME1UeGlFcThDdm40eVBYS053UEdidGFxc3FPM09fSDk1TjBxVHF3RUd4ejA5eWJ6Z0M1cFJvNmF3cEpnVE1tSEozalE?oc=5"
-        }
-      ],
-      "query": "batu karang"
-    },
-    {
-      "id": "2127899da5d1",
-      "title": "Pankreatitis akut disebabkan oleh batu karang; sista ovari tambahan ditemui pada gadis muda. - Vietnam.vn",
-      "published": "2026-12-14T08:22:38+00:00",
-      "summary": "Pankreatitis akut disebabkan oleh batu karang; sista ovari tambahan ditemui pada gadis muda.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e0244ded29ee",
+      "title": "Lebih sebulan di bawah rawatan ECMO, seorang kanak-kanak berusia 6 tahun yang berada dalam keadaan kritikal akibat influenza A telah diselamatkan. - Vietnam.vn",
+      "published": "2026-12-16T07:21:22+00:00",
+      "summary": "Lebih sebulan di bawah rawatan ECMO, seorang kanak-kanak berusia 6 tahun yang berada dalam keadaan kritikal akibat influenza A telah diselamatkan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTR6RHg0M0E4cTBNNGpQdmxFVFo4bVBJc1N5MVlGZG4zeG9hNlRVOWN5Wl96M3E1VDNuUHN0cVlSSU1mY0l2UlFjb01QT1hRQW5XemlBZnZYRTZvV3dLZHhJT01OdDRJdWgyYndLVXd6d0dXRk5heW1FU1NBNTY0dzNvanV2QU5nWTBMZDRZWmtkX09kdXVOVGFB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPek91VUxzX1ptbkJ3UWRqTlJnTHVxWWtTUjlHcFVEUnZjQjlKNzcyQkNLYWJHTVk2Yk9oZldtTVNTSFN3Z0xaaklIcnRsZjZyTFRYS09OSldWclRfSGxVbW5rLWQyMnUtbE1DY3ZsMVAzUGtrQ2dfT2hCX2FrZkJjdVBiODdMNXQyS0ZOSC1CZzJaeFlRMDloR2Z3?oc=5"
         }
       ],
-      "query": "batu karang"
-    },
-    {
-      "id": "7b39dacb5ac0",
-      "title": "Penyebab dalam makanan anda mungkin menyebabkan batu karang. - Vietnam.vn",
-      "published": "2026-12-13T08:36:10+00:00",
-      "summary": "Penyebab dalam makanan anda mungkin menyebabkan batu karang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOUNwWHZHbzJwOGR0M1J6cEEtenRLcEptZEluaVJ5aHhrbXJLNGFraEFTSTBMdnhoNmFnYV8xUmdsa2NUYnF1Zm1GVU5ncGFNYXo2bWVNSWxtUkZib1VzZDM0bTlkbEpQQkMxbUhlUzk4RHROQzd6elFKT2NyZEk?oc=5"
-        }
-      ],
-      "query": "batu karang"
+      "query": "hipertensi pulmonari"
     }
   ]
 }
