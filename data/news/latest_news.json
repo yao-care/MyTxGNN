@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T00:53:12.553838",
+  "fetched": "2026-12-19T06:57:14.460965",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 13,
+  "total_items": 11,
   "items": [
     {
       "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
@@ -110,31 +110,11 @@
       "keywords_matched": []
     },
     {
-      "title": "Kuching company director faces two charges over alleged contact between halal, non-halal food",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/18/kuching-company-director-faces-two-charges-over-alleged-contact-between-halal-non-halal-food/247724",
+      "title": "Influenza, Covid-19 cases can’t necessarily be blamed on Bukit Jalil concert, says Health Ministry",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/19/influenza-covid-19-cases-cant-necessarily-be-blamed-on-bukit-jalil-concert-says-health-ministry/247773",
       "source": "Malay Mail",
-      "published": "2026-12-18T09:06:00",
-      "summary": "KUCHING, Dec 18 — A company director claimed trial at the Sessions Court here on Thursday to two charges of allegedly al...",
-      "keywords_matched": [
-        "trial"
-      ]
-    },
-    {
-      "title": "Health Ministry orders halt to Perfect Skin toner sales over banned ingredient hydroquinone",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/18/health-ministry-orders-halt-to-perfect-skin-toner-sales-over-banned-ingredient-hydroquinone/247705",
-      "source": "Malay Mail",
-      "published": "2026-12-18T07:09:00",
-      "summary": "PUTRAJAYA, Dec 18 — The Ministry of Health (MOH) has urged the public to avoid buying or using Perfect Skin Extra Streng...",
-      "keywords_matched": [
-        "health"
-      ]
-    },
-    {
-      "title": "Culture, education lift Malaysia’s well-being index in 2025, but health takes a hit",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/18/culture-education-lift-malaysias-well-being-index-in-2025-but-health-takes-a-hit/247698",
-      "source": "Malay Mail",
-      "published": "2026-12-18T06:44:00",
-      "summary": "PUTRAJAYA, Dec 18 — The Malaysian Well-Being Index (MyWI) rose 1.4 per cent to 122.1 points in 2025, up from 120.4 point...",
+      "published": "2026-12-19T03:20:00",
+      "summary": "PUTRAJAYA, Dec 19 — Individuals who claim to have tested positive for influenza A or COVID-19 after attending an enterta...",
       "keywords_matched": [
         "health"
       ]

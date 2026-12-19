@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Felodipine. 5 indikasi diramal."
 permalink: /news/felodipine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Berita berkaitan Felodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Felodipine?">
-<strong>Felodipine</strong> kini mempunyai <strong>10 berita</strong> dan 5 indikasi diramal.
+<strong>Felodipine</strong> kini mempunyai <strong>11 berita</strong> dan 5 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Felodipine dengan berita kesi
 <p><a href="{{ '/drugs/felodipine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (10)
+## Berita berkaitan (11)
+
+### [Takut jarum sejak kecil, Hilal Azman kuat semangat rawat masalah jantung - Suria FM](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalhNT2NDSnNuRHhQTS1uVUdiR3pPajVqdkJKZmI1bmVQMmhXN2pjWkU4VjdqMmE1cDF1cUZNS1R3ZHZaUnpGYjZyTzRZdG4yU3hzM2FEdFpLQ0NHN2lfSlJCa3FHQ2U2bnQtUi00bGFVSmE4eDRGWWozZ0IwS1JadXdNN1VNYjYwUFBSVlFqQXI0cHhUb0RmRFU1bE1ZeTRnUnhZb1FQd1I?oc=5)
+
+2026-12-18 <span class="news-indication-tag">masalah jantung</span>
+
+<span class="news-basis">Kaitan: “masalah jantung” → indikasi ramalan “chronic pulmonary heart disease” (L4)</span>
+
+Sumber: [Suria FM](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalhNT2NDSnNuRHhQTS1uVUdiR3pPajVqdkJKZmI1bmVQMmhXN2pjWkU4VjdqMmE1cDF1cUZNS1R3ZHZaUnpGYjZyTzRZdG4yU3hzM2FEdFpLQ0NHN2lfSlJCa3FHQ2U2bnQtUi00bGFVSmE4eDRGWWozZ0IwS1JadXdNN1VNYjYwUFBSVlFqQXI0cHhUb0RmRFU1bE1ZeTRnUnhZb1FQd1I?oc=5)
+
+---
 
 ### [Remaja hidap sakit jantung meninggal selepas dihukum squat 15 kali | Sinar Harian - Sinar Harian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3JpNXMyck44MUtQaFdzRVUyQlpTV3FiSV9qbVJhaTFjRDhqRmtqbXgzT1FPcldFQXBkbldCQW9VbDk4aVVLNVpScHBIeTdqZWtpa2xwT3U2bnNWMlhVQkhjU2lBUFJqdUxha2pPYjM3WEswa3JIU21nbHFDQnNVM3NjWFpHX2F3RzhzTmxPVDJORExHakJoQUw2MTNRZ2sxcTh2RmNGNWRkZ292RXk2OEx6cnFwWTk0bHZr0gFcQVVfeXFMTXAyakZsTVJ4UFJZYUxaWl91b2FXLVMwUFAwRFJ1NVV1eE80ZktPcVR4T2N4TVRaY3ZMczl5WnVPYnMtR3BKN0NXOHlpMUQzTzh4TzM3aHhtMEVKV3o?oc=5)
 

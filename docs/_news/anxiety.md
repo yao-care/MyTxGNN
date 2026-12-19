@@ -3,7 +3,7 @@ layout: default
 title: "Berita berkaitan Kebimbangan (anxiety)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang Kebimbangan (anxiety). 20 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang Kebimbangan (anxiety). 21 berita, 2 ubat berkaitan."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Kebimbangan (anxiety)?">
-<strong>Kebimbangan (anxiety)</strong> kini mempunyai <strong>20 berita</strong> dan 2 ubat berkaitan.
+<strong>Kebimbangan (anxiety)</strong> kini mempunyai <strong>21 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “Kebimbangan” dan
 </ul>
 </div>
 
-## Berita berkaitan (20)
+## Berita berkaitan (21)
 
 ### [Penggunaan AI syarikat penerbangan cetus kebimbangan - Astro Awani](https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0VZOHpZZExmZ3dmQ2dSOFhjWHl6MTk5NXpkNHo1UmIwM1Y0U0pRa0ZJenZyTDNHS0NnQTdocENFVmlPUS0wQk1kY0xnd25sQ09iUTgweTlwSUQzLS15RC1rNUVSQWhtdGtac0V1UG1KV08zR3RNS3EwbkppWS1HUFJSUmlLVlF5cVluSFFn?oc=5)
 
@@ -61,6 +61,14 @@ Sumber: [Invezz](https://news.google.com/rss/articles/CBMitgFBVV95cUxNN21JaUtQeV
 2026-12-18
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNamo2UkxNeGJfUE80anBfSjg4N2JjMzRneVRuQVRXcmZ4R0NGUG5oeXd4RWgybVNMcGNDb3ZfUlExcVp4UW1PZXlRYmNYMExReVFRcXh1U05ZS3JqcVVKZl9KeThKbENnSVNlMUxTVFZ1UXZuYjRoM1BkMHhLYmI2YXZVdGtGQUpMN19OUllvc3IwZzhidnZFT25vTQ?oc=5)
+
+---
+
+### [Mengalami keresahan dan palpitasi yang berterusan, seorang wanita berusia 49 tahun mendapati dia mempunyai kecacatan jantung sejak kecil.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3hYY0tCclQ5LVU2QnJZNG1mbDlnYXNGdzJHSkxXMmpBVnpiQ2lueGxhUjJGYmFyZHQyN0d1UWM4b1VJOXNhQ0FXR3BDU05CVllNdFNtV3hJZThDeDBESkV0T1BXdmQ2LTBBbkhxa2lWU1VEcEtDajdrRzVsenZkbXo0RDlkdkpfdGlaVnRmN3hBZE13QkE3YkVuZ1dZVWlCekpJ?oc=5)
+
+2026-12-18
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3hYY0tCclQ5LVU2QnJZNG1mbDlnYXNGdzJHSkxXMmpBVnpiQ2lueGxhUjJGYmFyZHQyN0d1UWM4b1VJOXNhQ0FXR3BDU05CVllNdFNtV3hJZThDeDBESkV0T1BXdmQ2LTBBbkhxa2lWU1VEcEtDajdrRzVsenZkbXo0RDlkdkpfdGlaVnRmN3hBZE13QkE3YkVuZ1dZVWlCekpJ?oc=5)
 
 ---
 

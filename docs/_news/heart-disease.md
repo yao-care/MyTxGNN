@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan sakit jantung (heart disease)"
+title: "Berita berkaitan masalah jantung (heart disease)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang sakit jantung (heart disease). 10 berita, 3 ubat berkaitan."
+description: "Berita kesihatan tentang masalah jantung (heart disease). 11 berita, 3 ubat berkaitan."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
-# Berita berkaitan sakit jantung (heart disease)
+# Berita berkaitan masalah jantung (heart disease)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan sakit jantung (heart disease)?">
-<strong>sakit jantung (heart disease)</strong> kini mempunyai <strong>10 berita</strong> dan 3 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan masalah jantung (heart disease)?">
+<strong>masalah jantung (heart disease)</strong> kini mempunyai <strong>11 berita</strong> dan 3 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “sakit jantung” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “masalah jantung” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “sakit jantung” d
 </ul>
 </div>
 
-## Berita berkaitan (10)
+## Berita berkaitan (11)
+
+### [Takut jarum sejak kecil, Hilal Azman kuat semangat rawat masalah jantung - Suria FM](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalhNT2NDSnNuRHhQTS1uVUdiR3pPajVqdkJKZmI1bmVQMmhXN2pjWkU4VjdqMmE1cDF1cUZNS1R3ZHZaUnpGYjZyTzRZdG4yU3hzM2FEdFpLQ0NHN2lfSlJCa3FHQ2U2bnQtUi00bGFVSmE4eDRGWWozZ0IwS1JadXdNN1VNYjYwUFBSVlFqQXI0cHhUb0RmRFU1bE1ZeTRnUnhZb1FQd1I?oc=5)
+
+2026-12-18
+
+Sumber: [Suria FM](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalhNT2NDSnNuRHhQTS1uVUdiR3pPajVqdkJKZmI1bmVQMmhXN2pjWkU4VjdqMmE1cDF1cUZNS1R3ZHZaUnpGYjZyTzRZdG4yU3hzM2FEdFpLQ0NHN2lfSlJCa3FHQ2U2bnQtUi00bGFVSmE4eDRGWWozZ0IwS1JadXdNN1VNYjYwUFBSVlFqQXI0cHhUb0RmRFU1bE1ZeTRnUnhZb1FQd1I?oc=5)
+
+---
 
 ### [Remaja hidap sakit jantung meninggal selepas dihukum squat 15 kali | Sinar Harian - Sinar Harian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3JpNXMyck44MUtQaFdzRVUyQlpTV3FiSV9qbVJhaTFjRDhqRmtqbXgzT1FPcldFQXBkbldCQW9VbDk4aVVLNVpScHBIeTdqZWtpa2xwT3U2bnNWMlhVQkhjU2lBUFJqdUxha2pPYjM3WEswa3JIU21nbHFDQnNVM3NjWFpHX2F3RzhzTmxPVDJORExHakJoQUw2MTNRZ2sxcTh2RmNGNWRkZ292RXk2OEx6cnFwWTk0bHZr0gFcQVVfeXFMTXAyakZsTVJ4UFJZYUxaWl91b2FXLVMwUFAwRFJ1NVV1eE80ZktPcVR4T2N4TVRaY3ZMczl5WnVPYnMtR3BKN0NXOHlpMUQzTzh4TzM3aHhtMEVKV3o?oc=5)
 

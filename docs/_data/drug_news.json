@@ -195,12 +195,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "Berita berkaitan Clofazimine",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/malaria/",
       "title": "Berita berkaitan malaria",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/clomipramine/": [
@@ -342,12 +342,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Berita berkaitan Doxofylline",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan sakit jantung (heart disease)",
-      "count": 10
+      "title": "Berita berkaitan masalah jantung (heart disease)",
+      "count": 11
     }
   ],
   "/drugs/doxorubicin/": [
@@ -402,12 +402,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Berita berkaitan Felodipine",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan sakit jantung (heart disease)",
-      "count": 10
+      "title": "Berita berkaitan masalah jantung (heart disease)",
+      "count": 11
     }
   ],
   "/drugs/fludarabine/": [
@@ -505,12 +505,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Berita berkaitan Iohexol",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/insomnia/",
@@ -587,12 +587,12 @@
     {
       "url": "/news/lisinopril/",
       "title": "Berita berkaitan Lisinopril",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Berita berkaitan sakit jantung (heart disease)",
-      "count": 10
+      "title": "Berita berkaitan masalah jantung (heart disease)",
+      "count": 11
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -683,12 +683,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Berita berkaitan Pregabalin",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/anxiety-disorder/",
