@@ -1,7 +1,102 @@
 {
-  "generated": "2026-12-19T17:55:35.276878+00:00",
-  "count": 185,
+  "generated": "2026-12-19T21:41:49.402652+00:00",
+  "count": 186,
   "news": [
+    {
+      "id": "af02d3c31d5d",
+      "title": "Mengalami keresahan dan palpitasi yang berterusan, seorang wanita berusia 49 tahun mendapati dia mempunyai kecacatan jantung sejak kecil.",
+      "published": "2026-12-18T07:35:15+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3hYY0tCclQ5LVU2QnJZNG1mbDlnYXNGdzJHSkxXMmpBVnpiQ2lueGxhUjJGYmFyZHQyN0d1UWM4b1VJOXNhQ0FXR3BDU05CVllNdFNtV3hJZThDeDBESkV0T1BXdmQ2LTBBbkhxa2lWU1VEcEtDajdrRzVsenZkbXo0RDlkdkpfdGlaVnRmN3hBZE13QkE3YkVuZ1dZVWlCekpJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "keresahan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c425172a0191",
+      "title": "Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.",
+      "published": "2026-12-17T14:16:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f23d836f5127",
+      "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.",
+      "published": "2026-12-16T15:22:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "08a6d914c130",
       "title": "Membawa pengurusan dan rawatan hepatitis B dan C ke peringkat penjagaan kesihatan primer: Daripada projek perintis kepada peningkatan skala.",
@@ -32,31 +127,6 @@
               "slug": "velpatasvir",
               "name": "Velpatasvir",
               "url": "/drugs/velpatasvir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "af02d3c31d5d",
-      "title": "Mengalami keresahan dan palpitasi yang berterusan, seorang wanita berusia 49 tahun mendapati dia mempunyai kecacatan jantung sejak kecil.",
-      "published": "2026-12-18T07:35:15+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3hYY0tCclQ5LVU2QnJZNG1mbDlnYXNGdzJHSkxXMmpBVnpiQ2lueGxhUjJGYmFyZHQyN0d1UWM4b1VJOXNhQ0FXR3BDU05CVllNdFNtV3hJZThDeDBESkV0T1BXdmQ2LTBBbkhxa2lWU1VEcEtDajdrRzVsenZkbXo0RDlkdkpfdGlaVnRmN3hBZE13QkE3YkVuZ1dZVWlCekpJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "keresahan",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
             }
           ]
         }
@@ -1554,31 +1624,6 @@
               "slug": "framycetin",
               "name": "Framycetin",
               "url": "/drugs/framycetin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f23d836f5127",
-      "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.",
-      "published": "2026-12-16T15:22:12+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular disease",
-          "keyword": "Penyakit kardiovaskular",
-          "related_drugs": [
-            {
-              "slug": "streptokinase",
-              "name": "Streptokinase",
-              "url": "/drugs/streptokinase/"
             }
           ]
         }

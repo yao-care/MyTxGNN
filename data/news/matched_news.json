@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19T17:55:35.109690+00:00",
-  "total_count": 207,
-  "matched_count": 185,
+  "last_updated": "2026-12-19T21:41:49.220241+00:00",
+  "total_count": 218,
+  "matched_count": 186,
   "news": [
     {
       "id": "94344a1026c9",
@@ -30,25 +30,6 @@
       "matched_keywords": []
     },
     {
-      "id": "08a6d914c130",
-      "title": "Membawa pengurusan dan rawatan hepatitis B dan C ke peringkat penjagaan kesihatan primer: Daripada projek perintis kepada peningkatan skala.",
-      "published": "2026-12-19T07:38:31+00:00",
-      "summary": "Membawa pengurusan dan rawatan hepatitis B dan C ke peringkat penjagaan kesihatan primer: Daripada projek perintis kepada peningkatan skala.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBrMXo5eHU4cHhlb21nRWRaTHU5dmxXVTZhYzlwbDJEWGhKSXNIYUh3am9tZDgzNDZKMW13RVNQTHNfaE9ISjNST2R0UVFBZFB5QlR3LUh6UGRCY0djS2g2Xy1CTnRubHB3ZWdGd25mVElzOWIxUnJ2WUhZWHQ4LVBfLUJTRERncTZ6aFVaRUdJZmRCX2hjOXFrT04ybHJMSHVCZlJ1bXZnNm1URHc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "hepatitis B"
-        }
-      ]
-    },
-    {
       "id": "231ec853c04b",
       "title": "Intervensi yang berjaya dalam kes kompleks pelbagai kecacatan septum atrium.",
       "published": "2026-12-19T03:49:01+00:00",
@@ -57,6 +38,58 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNclVGMlNidTluMS02dmplR3QwbzdNaEpQUDFUMGJEazhlV3h4UzFtWVpDSnZtVGp1bHNNclRqcGxTeGhmM3BSdHM1RkIzWWhsb2owSGFqU3U3ZGgxa1ZJSnJvaUF1MU9BRzlJOUdDa2dRaF9hUTR1VVY2bXItQ2x3OXpPX2tPcDJnaGc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "60ae7b19c7e9",
+      "title": "Apalah 'dosa' pelari di KL? - Harian Metro",
+      "published": "2026-12-18T21:59:18+00:00",
+      "summary": "Apalah 'dosa' pelari di KL?&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUGdRNDUyNV9CNE80V3J0SWdSMEMwTzhGSXBIaEp5U1VPeHY4WkotUHRhRzZvMVVyM01TMzc5STNVTWJKRGhWTXFnYnFkOEx4TTdhSHZBbjdYaGFYeTcwZVVZWHJ5SzJJVWpjWUY2eDltbnNHSjFIWk90WTVFS0wwdUFHWjfSAYQBQVVfeXFMTVBnUTQ1MjVfQjRPNFdydElnUjBDME84RklwSGhKeVNVT3h2OFpKLVB0YUc2bzFVcjNNUzM3OUkzVU1iSkRoVk1xZ2JxZDhMeE03YUh2QW43WGhhWHk3MGVVWVhyeUsySVVqY1lGNng5bW5zR0oxSFpPdFk1RUtMMHVBR1o3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ed1c067650fe",
+      "title": "Amaran peningkatan risiko penyakit pernafasan akibat RSV dalam kalangan kanak-kanak kecil di Can Tho.",
+      "published": "2026-12-18T15:34:20+00:00",
+      "summary": "Amaran peningkatan risiko penyakit pernafasan akibat RSV dalam kalangan kanak-kanak kecil di Can Tho.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPajBTYnA1N3V3Z0hlQjJwLUw0eXF2TEZCcUJvY0FqYUVLQWFDOVdVeWVLNEhFUGFvMVdQeGdLSE1ybFY5SzdvY09qSW12SS1ZVGxlTjQ0N3FldWF4STgyNThrcVlMZW5PZDNZMC1XSzc3UVFwS1BTcndaNkYzQXpINlItbldGcldzbllXdjhQeTVhM0hiWFQw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cd567d7af78e",
+      "title": "Strain meningokokus sedang membangun daya tahan terhadap beberapa jenis antibiotik.",
+      "published": "2026-12-18T11:36:19+00:00",
+      "summary": "Strain meningokokus sedang membangun daya tahan terhadap beberapa jenis antibiotik.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVh1djRZdEhEcXhiTmtwS1puWjZyT2VlZkpNbS1ucElpQzdVUTNjLWJWaHdITVcxeHNfWWRNWkNNdTVmUHRzNEducEM4Z3Zsem9iZ0t0UkZ5eURwdGZFc202eHZyUjE1aUtiWXM2eEtXcmMyNFR6aWItYnIwMWJ4NEVwZEpjek1rbFYydGVIZTRIMGFsenp3RUdLdG12VGM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b83963089f40",
+      "title": "Amaran: Risiko penyakit pernafasan yang teruk pada kanak-kanak kecil akibat virus RSV.",
+      "published": "2026-12-18T11:16:30+00:00",
+      "summary": "Amaran: Risiko penyakit pernafasan yang teruk pada kanak-kanak kecil akibat virus RSV.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmpHZElKcE5BY2QzcHRuWWJwbGpCOFBzMmNsVHh2bHd1Y0M2QmhkNTRiaWxGc2RuR0dNdDlsVEtmN2dSQ3p5ODY1NGxTX053cDQ5dGU3V2Z0VW00c1RPbXoyeFZtbFJBT2NlZks2LUd6WDdkNVFxWVhtbnMzdnZTQ2lGbHBFMGlhYU5uUEZEY3p1VEk?oc=5"
         }
       ],
       "matched_keywords": []
@@ -133,103 +166,6 @@
       "matched_keywords": []
     },
     {
-      "id": "263cd2086e09",
-      "title": "Menghidupkan rekod kesihatan.",
-      "published": "2026-12-18T04:57:11+00:00",
-      "summary": "Menghidupkan rekod kesihatan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16ZG9iX09ZSVI3OXk3QmJ4bXJFQnNFeHktbjEwckJVRWRreFUtRGNLRHNyRDRqZ08xbUdJMjdpQVpqZFNKV2x1YV9FREQybHVVR1RGa3E3THY1NjdWNDVmY1BEUU0tSFQ4LWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "75d1411554e5",
-      "title": "Hospital Gia An 115 menandatangani perjanjian dengan Siemens Healthineers, mengembangkan kapasitinya untuk rawatan kanser peringkat lanjut.",
-      "published": "2026-12-18T04:56:53+00:00",
-      "summary": "Hospital Gia An 115 menandatangani perjanjian dengan Siemens Healthineers, mengembangkan kapasitinya untuk rawatan kanser peringkat lanjut.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVZSVDhpTmtCeFlUanNJbjNKYXh3MmJnZXJxRTNEWFdyQTI5NzVJcncwUzFEZGVBWEI5dmplMkMwT2N6QmRNSUVIbDFYMzJqeUtIOHhtVkt2RFZsdkNkbUhhYzBhM29CWkJJaWVMTGFGdHlKNENNNmh4ZzhBR1hwQml2WkZsczZmbUtrUEcySXJSc05JLW5sZURDekN1S0oyNENjbVgtUzc3QkZfQUlqa1RFd0twMHhkQTJGMWkzMXpDdw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
-        }
-      ]
-    },
-    {
-      "id": "aa7ee6d34fd4",
-      "title": "Menghapuskan halangan kepada akses kepada penjagaan kesihatan dan meluaskan peluang bantuan guaman untuk orang kurang upaya.",
-      "published": "2026-12-18T04:53:40+00:00",
-      "summary": "Menghapuskan halangan kepada akses kepada penjagaan kesihatan dan meluaskan peluang bantuan guaman untuk orang kurang upaya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZDIwWU5jRGJlRXlDY09Oa3F4QUxua1pxT2hDVHNkVUVsVE1ydFNMRkhmbU9zWDg5VGtaVkxncGUwdGZHVmlya0dGUmV6S2J3RkJIYzBieERsZVc1bG5ZV3FPTnB3VkhudjdjcFVURE9IT2VRRnVRLUxXVkc5ZGprVzFQT3d0TGNJMXRaZDYyOXJzSzRoRDdIc0xUREhMZnNqb1QwZEF3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0ae85397394a",
-      "title": "Dengan perut yang besar seperti sedang hamil sembilan bulan, wanita itu menemui tumor seberat 6kg.",
-      "published": "2026-12-18T04:51:16+00:00",
-      "summary": "Dengan perut yang besar seperti sedang hamil sembilan bulan, wanita itu menemui tumor seberat 6kg.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDQ1dFZYZHhYTHo2N3VZT0tyX1l2d3ZrQ1pIZVZ4eFpzU1dwUjV0RlNqaTVvZmJNTEFIbGFoTzhNT1hUX1lUWkVvYjhud19vYTRqRFRxd0tLVGdfMG5EZTNhbDZPMFVPZnUzc0xCSnQxQ3Q1MkdKaklxcEl5YlMzSzlfVXRkX2VNSGZQbXNjOUUwdWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "63ce30d15e58",
-      "title": "Selepas mengalami strok dalam cuaca sejuk, lelaki itu tinggal di rumah selama 3 hari dan menyapu balm mentol pada dirinya sendiri.",
-      "published": "2026-12-18T04:45:04+00:00",
-      "summary": "Selepas mengalami strok dalam cuaca sejuk, lelaki itu tinggal di rumah selama 3 hari dan menyapu balm mentol pada dirinya sendiri.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVEo0R1VWYW8xbENJbEVIR3VBLV9zVzM4VUFSRWxYYkdRVzVhYmRZYWNfc3luaUVneUJUX1Y1OGdBMGRQbEdjRlp3aVBvbkN3YjR5dktmSDNoUGtRdHowRXpiYktINF9EdmR1VXlLZTZya1U4TERuam5Zb1VSMnpBcF9MSjlDc3lLUzdKUzRSaUlUZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fb3d0d395452",
-      "title": "Vietnam mempengerusikan bersama seminar ini sempena Hari Antarabangsa untuk Pencegahan dan Kawalan Penyakit 2026.",
-      "published": "2026-12-18T04:43:31+00:00",
-      "summary": "Vietnam mempengerusikan bersama seminar ini sempena Hari Antarabangsa untuk Pencegahan dan Kawalan Penyakit 2026.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWgzZWhiWk1VdHNoNW0tRWpRdEZzbnNDYXZ1aU9XbTU1VWpVV2lPbGplcDZfdGtOYUF4bHNfNFpYcElkOEM3M21FcVVqSG9wSFNoeklQY0htdEhwNEt2MDVMNUZEb0U4c0ZjTnRzZ0JaWENsSWlaWjdhTF9tX3J6SkZYaWRiNnQxU3h3T2F4M0pKbU5LeFNaR0FQdzRSdlJoYnc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "94540d50d979",
-      "title": "Budak lelaki berusia 15 tahun itu menghidap sindrom larva migrans kutaneus.",
-      "published": "2026-12-18T04:35:01+00:00",
-      "summary": "Budak lelaki berusia 15 tahun itu menghidap sindrom larva migrans kutaneus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUDRKLU5RQlpidTk0THNrRjRxeHdTbzlqczl2WnRQMzRSZUxoZURpeld0VWhVVE4tVkUwcVc1eE8xcEdrMmx3WmwwVTNQclFYSG9fQVlLdGcyU0QyLTlHQkJvR0YtNGJfZEVnMXluV1h0eXFTeFdEN3lSWG9seEE5WVl0Z01RbUFLX3c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "1e346a9753bd",
       "title": "Dengue Vaccination Could Save Malaysia RM4 Billion Over 30 Years, Economic Model Suggests: AIG",
       "published": "2026-12-18T03:30:00+00:00",
@@ -267,6 +203,324 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "06bf41c9e23d",
+      "title": "Vaksinasi proaktif: Mewujudkan \"perisai\" terhadap penyakit ini dan meminimumkan akibat malang jangkitan meningokokal.",
+      "published": "2026-12-17T14:55:03+00:00",
+      "summary": "Vaksinasi proaktif: Mewujudkan \"perisai\" terhadap penyakit ini dan meminimumkan akibat malang jangkitan meningokokal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTl3NFVUaVdiUTg0U0htSEhxYkIxMUhDU29oWS03RTM4T3RodXVPaGU4OERjVkYzakVFNEdHamFVOW1pRk02TUZEVXZmcFVLSzVfaURiUkhLMEtuMS1tRTI5UXNMNzRJU3djNk1BOC1xa01Pa0Fid2FTQ0lZWFE3NGcxd1gxWWN4RnVPa2tJc3J5MWxqU1NIRzJRalBOTGVVWlI1bl9jbGNqTWlwQTNSMzlwTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c425172a0191",
+      "title": "Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.",
+      "published": "2026-12-17T14:16:44+00:00",
+      "summary": "Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout"
+        }
+      ]
+    },
+    {
+      "id": "a3ef2fe97b17",
+      "title": "Mengkaji tabiat gaya hidup dari perspektif saintifik.",
+      "published": "2026-12-17T13:52:50+00:00",
+      "summary": "Mengkaji tabiat gaya hidup dari perspektif saintifik.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DVkljby14bHB1amV4TEpFeHZVMDZoaGR6bTJVSU5SUGhtdHNwZ0JCaFRWZWZUUWFMenhFdXlTYm1DbVNaLWsyRzlrRTVJNkIzbGhvMXlrX3Y2MDl4c0htZGdzQ2NEaVVULW1LWXJPdTJlX0tvSVFwcmRDVQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8228f9e46509",
+      "title": "Pasangan warga emas itu sakit dan memerlukan bantuan.",
+      "published": "2026-12-17T13:01:35+00:00",
+      "summary": "Pasangan warga emas itu sakit dan memerlukan bantuan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIWGRVcXJ0MDJVWm1nTHFnVXp2VkpqTkZvSHJvczV4V0gxeC1nVEMxaWRwd2p4YXk0XzU5cXlIWnJ6bkJVMksxUzlqMXBPZ2hKa1FaWExDeGlBMDVveGhRV3RLeGtFQ21zZ2hQWUlB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bf46c4c4caa7",
+      "title": "‘Bapa saya seorang yang luar biasa’ – Alex Yoong - Kosmo Online",
+      "published": "2026-12-17T11:18:00+00:00",
+      "summary": "‘Bapa saya seorang yang luar biasa’ – Alex Yoong&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUlFNzlVUXFhMm9tYWMxWHlaa2JsYktOa1liMDAtcGp1SGlQOVFCQ0NoVG9QMHNFNExJR1c0bk15QVQ3anpRUTNSdHpXN3B3dGZWbWZkWTc0NEhWVlAtLWVnRTlfZ0JTLXEtbUhKV0NZRnFJdzEwSmdtd082eWU1QUNOMEUtb2ZrUGNqUjEtR0MxUmxvU3l3RA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fb9ae7d2346d",
+      "title": "Pemergian bapa tinggalkan kesan mendalam buat Alex Yoong - Berita Harian",
+      "published": "2026-12-17T10:45:00+00:00",
+      "summary": "Pemergian bapa tinggalkan kesan mendalam buat Alex Yoong&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTQyMnp1VDZHVlJaVzBkRFRhaUxZVlFvc2ZRZmZKejlrUWpYQi1CSjFoQzl1OUZZT256clhmd0xiSVhPZUx0QVBMbU1wdEZIWHoyWHBzNk1hQ2ZaVHJGWnEyc085U2xaQkhGOVNWTl9Lck5BLVR1b0oyaXJDc1hCMEdsUGdEMlJYMTVOeFh1cm1JMVh2LUlfc2RLV19WQkw1SlFaTEJMUlM2b0JfeFB4Qmd6TkpYcVhLVWkw0gG7AUFVX3lxTE9hNDIyenVUNkdWUlpXMGREVGFpTFlWUW9zZlFmZkp6OWtRalhCLUJKMWhDOXU5RllPbnpyWGZ3TGJJWE9lTHRBUExtTXB0RkhYejJYcHM2TWFDZlpUckZacTJzTzlTbFpCSEY5U1ZOX0tyTkEtVHVvSjJpckNzWEIwR2xQZ0QyUlgxNU54WHVybUkxWHYtSV9zZEtXX1ZCTDVKUVpMQkxSUzZvQl94UHhCZ3pOSlhxWEtVaTA?oc=5"
+        },
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0lEV09nOEpuUWNQaFdJOWdXZkxUQWQ5aHVmOERXUzgzNXp0QU5uckVrSGdlRk11dUFQVG1mT1VTUmxkLUwyYjBIRTR3YjMwTVNpQmQ2TFZvVWJoSlVvWm9EVHdodjZNWW5fMUQ5cTFyeTN5YVBJVXYyVG1jdnh5SUFlOXdKVXFo?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ffa134edc5be",
+      "title": "'Apa saja boleh dicapai' - Harian Metro",
+      "published": "2026-12-17T10:06:24+00:00",
+      "summary": "'Apa saja boleh dicapai'&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPel9mSWhkSGVxYTRab2w1anRUMnFqcHZ4UnJPNzZOaXZneF94YmNYSFhqdnBqdi1ISWZOemhhR3VqbEJpN1MxUVdwbm5raklNQm5UUU1pVFlhSEJNQzNYbTgxeTA3cFlLYnNhV3RJS0NoaENDS092dXFENEhyTWxZdGIwa01pem8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "abc6cb7fd4c3",
+      "title": "Set Firm Date For Nationwide Vape Ban",
+      "published": "2026-12-17T09:41:24+00:00",
+      "summary": "The cost of further delays will be measured not only in the health of our younger generation but also in rising expenditure, preventable diseases, and additional pressure on an already overstretched health care system. The post Set Firm Date For Nationwide Vape Ban — MMA appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/set-firm-date-for-nationwide-vape-ban-mma/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0cab8effc5fb",
+      "title": "From National Heroes To National Liabilities: How Quickly They Have Forgotten Us",
+      "published": "2026-12-17T08:15:00+00:00",
+      "summary": "Throughout 2026, Malaysian public service doctors have been treated to a remarkable series of statements and administrative decisions. It is understandable that those who have never walked in our shoes may struggle to appreciate what we endure. The post From National Heroes To National Liabilities: How Quickly They Have Forgotten Us — Subspecialist appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/from-national-heroes-to-national-liabilities-how-quickly-they-have-forgotten-us-subspecialist/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ef2f4d20d538",
+      "title": "JANGKITAN MENINGOKOKAL: PAKAR MEMBERI AMARAN TENTANG RISIKO PENYEBARAN, MENGESYORKAN LANGKAH PENCEGAHAN PROAKTIF",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "JANGKITAN MENINGOKOKAL: PAKAR MEMBERI AMARAN TENTANG RISIKO PENYEBARAN, MENGESYORKAN LANGKAH PENCEGAHAN PROAKTIF&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGxVSjQxa0hsVXg3QlRIMkRtVjdEQ3d3Ri1ROUVQb1UyRUxkYlFVTnVSMGlpb1I5aDhUemprTHkxbTVLSzY1RFkzYzczXzNFdkI2RDd5eVMzQlFrS3REeVo1c09OU2YyRDd0SkJBVkl0YldNM1NtbkdDbDVSSlo3dFNqVlA1ZzRLR0puU1lBWDdJckdYXzVtb3BTT1QzcTYta2tsdndn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d57da80c5899",
+      "title": "Madani’s Vape Legacy",
+      "published": "2026-12-17T07:00:00+00:00",
+      "summary": "As the months went by, it became increasingly difficult to shake off the impression that the Madani government was paying lip service to a vape and e-cigarette ban. At least KJ made a serious attempt to introduce a generational ban on both tobacco and vape. The post Madani’s Vape Legacy appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/madanis-vape-legacy/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "50d6cb2e61e0",
+      "title": "Satu siri rahsia menakjubkan yang tersembunyi di dalam mumi ais berusia 5,300 tahun.",
+      "published": "2026-12-17T01:40:14+00:00",
+      "summary": "Satu siri rahsia menakjubkan yang tersembunyi di dalam mumi ais berusia 5,300 tahun.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXY2Q1cxckJCU3BxTFhpb0xTczZCMlRJdHkyUWRZbF96anhVbEdDa3NTSGtCQ1ViaGpOU0dPQU51ZXdJejZjQ2VoTHZ4d0U1WjR4Q1NmSUJmcFdiWUU1QkdkcVBYVUhfZTdGTWJYSlJpbzk5c3BiTk1SYy1jUWhIT3FlVlN6d2pUeDFVdFBYUFVBajg5eEE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f23d836f5127",
+      "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.",
+      "published": "2026-12-16T15:22:12+00:00",
+      "summary": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular"
+        }
+      ]
+    },
+    {
+      "id": "364b7d3978f3",
+      "title": "Adakah Fosfatase Alkali Tinggi Berbahaya? Paras dan Tanda Amaran - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Adakah Fosfatase Alkali Tinggi Berbahaya? Paras dan Tanda Amaran&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXVHY1hzakNKWExKVVBET2FqSUxqTkNkSkhKRXJzNVdpOEdWVkZ6RW56MFFGYTdjREhtcEJITldvS25DZnVPRmVhTVJpMVJhNTNMZEZiNmplQWY5aXoxSnREajVPXy1MMkxGMlhWZWFwSGpYbjFPLTRBN0dUSjk0S0xETXRUZmNjWGlSQURR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1f1425f76cfe",
+      "title": "Bagaimanakah kafein dalam kopi dan teh mempengaruhi badan?",
+      "published": "2026-12-16T07:21:21+00:00",
+      "summary": "Bagaimanakah kafein dalam kopi dan teh mempengaruhi badan?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2xuS2Zjc0RtblJPdDVqYXZkcHdBRnhiU1U2WDVyaWc1N2NSdk1ydjYweWtjNGJDdnd2bWR1LTZXV1lBS2NkZTE4dDJyYmFyTlhLQXE4QlJmRk14U1ZBZHVGYmtlcldJaVU4LWF4MFFzX1Y3WXQxOXN0a0JrR19QcE12ZDhpZ2FVM21N?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a549a5ea209f",
+      "title": "Penuaan tulang belakang telah menyebabkan pembedahan untuk seorang pelajar darjah 10.",
+      "published": "2026-12-16T07:21:21+00:00",
+      "summary": "Penuaan tulang belakang telah menyebabkan pembedahan untuk seorang pelajar darjah 10.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUVRR3Q1MUF5dGVJZk9UZ1Zoc3RXbkZBVGVPeG5pQ1EyOVdTQWRHNFhVd3lQel8xSTYxWVBONTdmSU12aXc5MDFNbW5BSzBOYUJHNTNGd2dMeXB1NXYwbkpmbHVIMDRpX0xCUmktTDNRdExYbTViRkM4d0FGTW1RMS1tY3d6S1ljaDhj?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fb15d9795da8",
+      "title": "Apakah Maksud INR? Keputusan Dijelaskan Dengan Jelas - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Apakah Maksud INR? Keputusan Dijelaskan Dengan Jelas&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRTlKZ29oSmVuMWN5a3JKX0xEMWZxaDJkc1pKOU14WUtPVFhDYUpWV3g3bXE5YzJ0SVRVMFotTWFLeWdQTHlwcy1MaWJqNUlWSjhvTFBTSzFQUE12TzRRd29OSmJuZXI1QlU2WjBwWDJPd1g3WFJKWkl4UWJ5aUJ0TmZSSQ?oc=5"
+        },
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3NPclBqM1ZVTW5uMnNMWUgxZXV6LXVpSEtzcE5fN2RlUWdfQ0FUVGFlSWhreFdvS01iX0M3TTdKZ0R6UFotbkJKYk1HOVB5aUlHTmFJX0k5NW5vejdOMWVuSS0yalRxaEhfRFlITHluWmVYb2F2SG1taDVsbHZtWUFLSXFPT3FUZk1sMGR3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8ce63a261cf8",
+      "title": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMMnhNWWE0b2FSTHlFUUIwNU9aSXRON0c1cW1rb3l2QWZiSUV5eWFTeURseGZjdUJNQUVyYTFjWHVteGlhemJXOFJtaEhHU1VlczNYcENwZ1lBVVBmVmZLMG9nRE5DRmN4REZybWk5RzhtblRUM3pUWGItX0p3dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "04d9d11de07e",
+      "title": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHkyYTMtS0xvNHpYZndCZndYMG8yREtmeVJnYkNkTW5ESG5fZ2xKakdEaF8xdm13ZGs4MnJGRHdhc0lVclF5QUxYems2M1lJbG1xbGluME95TzBETGtvWmR4RUVYa2hKR2RCbkpKaF82dnBUREFQNC1KUXdOVVRqTHUyYlFpR2hZNURvOU9R?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4a92d92c2800",
+      "title": "Lebih 1,000 peserta meriahkan 'Run for Your Heart' - Pelita Brunei",
+      "published": "2026-12-14T00:11:00+00:00",
+      "summary": "Lebih 1,000 peserta meriahkan 'Run for Your Heart'&nbsp;&nbsp;Pelita Brunei",
+      "sources": [
+        {
+          "name": "Pelita Brunei",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNUVRYUZmNjFvZ2VBcjN4OFlTWnZhSGlOZWZoZ1VPYlZQaXVoX3JURzB6RGxzSWhyWkNnRE44bGhWTm9DNTZfdlBBV3FJWkZ5NVU5Ny15ZUQ5OWdYREVKUjBWN3hFWTZtNVBWNG5Db2dTWmxHM20xYURNZnd0SzFsWmJYcXVWOFQxbFE4VnNrN0NhZFl4WlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "08a6d914c130",
+      "title": "Membawa pengurusan dan rawatan hepatitis B dan C ke peringkat penjagaan kesihatan primer: Daripada projek perintis kepada peningkatan skala.",
+      "published": "2026-12-19T07:38:31+00:00",
+      "summary": "Membawa pengurusan dan rawatan hepatitis B dan C ke peringkat penjagaan kesihatan primer: Daripada projek perintis kepada peningkatan skala.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBrMXo5eHU4cHhlb21nRWRaTHU5dmxXVTZhYzlwbDJEWGhKSXNIYUh3am9tZDgzNDZKMW13RVNQTHNfaE9ISjNST2R0UVFBZFB5QlR3LUh6UGRCY0djS2g2Xy1CTnRubHB3ZWdGd25mVElzOWIxUnJ2WUhZWHQ4LVBfLUJTRERncTZ6aFVaRUdJZmRCX2hjOXFrT04ybHJMSHVCZlJ1bXZnNm1URHc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitis B"
+        }
+      ]
+    },
+    {
+      "id": "75d1411554e5",
+      "title": "Hospital Gia An 115 menandatangani perjanjian dengan Siemens Healthineers, mengembangkan kapasitinya untuk rawatan kanser peringkat lanjut.",
+      "published": "2026-12-18T04:56:53+00:00",
+      "summary": "Hospital Gia An 115 menandatangani perjanjian dengan Siemens Healthineers, mengembangkan kapasitinya untuk rawatan kanser peringkat lanjut.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVZSVDhpTmtCeFlUanNJbjNKYXh3MmJnZXJxRTNEWFdyQTI5NzVJcncwUzFEZGVBWEI5dmplMkMwT2N6QmRNSUVIbDFYMzJqeUtIOHhtVkt2RFZsdkNkbUhhYzBhM29CWkJJaWVMTGFGdHlKNENNNmh4ZzhBR1hwQml2WkZsczZmbUtrUEcySXJSc05JLW5sZURDekN1S0oyNENjbVgtUzc3QkZfQUlqa1RFd0twMHhkQTJGMWkzMXpDdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
     },
     {
       "id": "7bf6107e78b7",
@@ -329,45 +583,6 @@
           "keyword": "kanser"
         }
       ]
-    },
-    {
-      "id": "abc6cb7fd4c3",
-      "title": "Set Firm Date For Nationwide Vape Ban",
-      "published": "2026-12-17T09:41:24+00:00",
-      "summary": "The cost of further delays will be measured not only in the health of our younger generation but also in rising expenditure, preventable diseases, and additional pressure on an already overstretched health care system. The post Set Firm Date For Nationwide Vape Ban — MMA appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/set-firm-date-for-nationwide-vape-ban-mma/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0cab8effc5fb",
-      "title": "From National Heroes To National Liabilities: How Quickly They Have Forgotten Us",
-      "published": "2026-12-17T08:15:00+00:00",
-      "summary": "Throughout 2026, Malaysian public service doctors have been treated to a remarkable series of statements and administrative decisions. It is understandable that those who have never walked in our shoes may struggle to appreciate what we endure. The post From National Heroes To National Liabilities: How Quickly They Have Forgotten Us — Subspecialist appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/from-national-heroes-to-national-liabilities-how-quickly-they-have-forgotten-us-subspecialist/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d57da80c5899",
-      "title": "Madani’s Vape Legacy",
-      "published": "2026-12-17T07:00:00+00:00",
-      "summary": "As the months went by, it became increasingly difficult to shake off the impression that the Madani government was paying lip service to a vape and e-cigarette ban. At least KJ made a serious attempt to introduce a generational ban on both tobacco and vape. The post Madani’s Vape Legacy appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/madanis-vape-legacy/"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "885078c21818",
@@ -435,45 +650,6 @@
           "keyword": "hipertensi"
         }
       ]
-    },
-    {
-      "id": "e0244ded29ee",
-      "title": "Lebih sebulan di bawah rawatan ECMO, seorang kanak-kanak berusia 6 tahun yang berada dalam keadaan kritikal akibat influenza A telah diselamatkan.",
-      "published": "2026-12-16T07:21:22+00:00",
-      "summary": "Lebih sebulan di bawah rawatan ECMO, seorang kanak-kanak berusia 6 tahun yang berada dalam keadaan kritikal akibat influenza A telah diselamatkan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPek91VUxzX1ptbkJ3UWRqTlJnTHVxWWtTUjlHcFVEUnZjQjlKNzcyQkNLYWJHTVk2Yk9oZldtTVNTSFN3Z0xaaklIcnRsZjZyTFRYS09OSldWclRfSGxVbW5rLWQyMnUtbE1DY3ZsMVAzUGtrQ2dfT2hCX2FrZkJjdVBiODdMNXQyS0ZOSC1CZzJaeFlRMDloR2Z3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fcbfd458f475",
-      "title": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3NPclBqM1ZVTW5uMnNMWUgxZXV6LXVpSEtzcE5fN2RlUWdfQ0FUVGFlSWhreFdvS01iX0M3TTdKZ0R6UFotbkJKYk1HOVB5aUlHTmFJX0k5NW5vejdOMWVuSS0yalRxaEhfRFlITHluWmVYb2F2SG1taDVsbHZtWUFLSXFPT3FUZk1sMGR3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "95b10ae30508",
-      "title": "Amaran tentang bahaya berjalan dalam tidur.",
-      "published": "2026-12-14T11:41:19+00:00",
-      "summary": "Amaran tentang bahaya berjalan dalam tidur.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNcXV0ZUIxNEp1cGtTR0dfSGo1NUdacm1EM2tfQzZFODhpc2N3SUNYRWhVM1NDYnlOT25KOENiN3BLVFppbmtwTU5IODhqdG9OOFRjODZocGhiVFlzSHFCN1BRdnVZOEE2XzdqTkRZWmdnM2NQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "34430ac02629",
@@ -1029,25 +1205,6 @@
           "type": "indication",
           "name": "urinary tract infection",
           "keyword": "Jangkitan saluran kencing"
-        }
-      ]
-    },
-    {
-      "id": "f23d836f5127",
-      "title": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.",
-      "published": "2026-12-16T15:22:12+00:00",
-      "summary": "Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular disease",
-          "keyword": "Penyakit kardiovaskular"
         }
       ]
     },
