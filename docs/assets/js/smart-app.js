@@ -278,9 +278,18 @@
 
     let html = '';
 
+    // One card per distinct drug: two brands of the same medicine would
+    // otherwise repeat the same predictions.
+    const shownDrugs = new Set();
+
     selectedIndices.forEach(index => {
       const result = mappingResults[index];
       if (!result.twtxgnnMatch) return;
+      const drugKey = (result.twtxgnnMatch.slug || result.twtxgnnMatch.name || '').toLowerCase();
+      if (drugKey) {
+        if (shownDrugs.has(drugKey)) return;
+        shownDrugs.add(drugKey);
+      }
 
       const drug = result.twtxgnnMatch;
       const indications = drug.indications || [];
