@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19T21:41:49.220241+00:00",
-  "total_count": 218,
-  "matched_count": 186,
+  "last_updated": "2026-12-20T00:01:25.002343+00:00",
+  "total_count": 204,
+  "matched_count": 188,
   "news": [
     {
       "id": "94344a1026c9",
@@ -30,71 +30,6 @@
       "matched_keywords": []
     },
     {
-      "id": "231ec853c04b",
-      "title": "Intervensi yang berjaya dalam kes kompleks pelbagai kecacatan septum atrium.",
-      "published": "2026-12-19T03:49:01+00:00",
-      "summary": "Intervensi yang berjaya dalam kes kompleks pelbagai kecacatan septum atrium.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNclVGMlNidTluMS02dmplR3QwbzdNaEpQUDFUMGJEazhlV3h4UzFtWVpDSnZtVGp1bHNNclRqcGxTeGhmM3BSdHM1RkIzWWhsb2owSGFqU3U3ZGgxa1ZJSnJvaUF1MU9BRzlJOUdDa2dRaF9hUTR1VVY2bXItQ2x3OXpPX2tPcDJnaGc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "60ae7b19c7e9",
-      "title": "Apalah 'dosa' pelari di KL? - Harian Metro",
-      "published": "2026-12-18T21:59:18+00:00",
-      "summary": "Apalah 'dosa' pelari di KL?&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUGdRNDUyNV9CNE80V3J0SWdSMEMwTzhGSXBIaEp5U1VPeHY4WkotUHRhRzZvMVVyM01TMzc5STNVTWJKRGhWTXFnYnFkOEx4TTdhSHZBbjdYaGFYeTcwZVVZWHJ5SzJJVWpjWUY2eDltbnNHSjFIWk90WTVFS0wwdUFHWjfSAYQBQVVfeXFMTVBnUTQ1MjVfQjRPNFdydElnUjBDME84RklwSGhKeVNVT3h2OFpKLVB0YUc2bzFVcjNNUzM3OUkzVU1iSkRoVk1xZ2JxZDhMeE03YUh2QW43WGhhWHk3MGVVWVhyeUsySVVqY1lGNng5bW5zR0oxSFpPdFk1RUtMMHVBR1o3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ed1c067650fe",
-      "title": "Amaran peningkatan risiko penyakit pernafasan akibat RSV dalam kalangan kanak-kanak kecil di Can Tho.",
-      "published": "2026-12-18T15:34:20+00:00",
-      "summary": "Amaran peningkatan risiko penyakit pernafasan akibat RSV dalam kalangan kanak-kanak kecil di Can Tho.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPajBTYnA1N3V3Z0hlQjJwLUw0eXF2TEZCcUJvY0FqYUVLQWFDOVdVeWVLNEhFUGFvMVdQeGdLSE1ybFY5SzdvY09qSW12SS1ZVGxlTjQ0N3FldWF4STgyNThrcVlMZW5PZDNZMC1XSzc3UVFwS1BTcndaNkYzQXpINlItbldGcldzbllXdjhQeTVhM0hiWFQw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cd567d7af78e",
-      "title": "Strain meningokokus sedang membangun daya tahan terhadap beberapa jenis antibiotik.",
-      "published": "2026-12-18T11:36:19+00:00",
-      "summary": "Strain meningokokus sedang membangun daya tahan terhadap beberapa jenis antibiotik.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVh1djRZdEhEcXhiTmtwS1puWjZyT2VlZkpNbS1ucElpQzdVUTNjLWJWaHdITVcxeHNfWWRNWkNNdTVmUHRzNEducEM4Z3Zsem9iZ0t0UkZ5eURwdGZFc202eHZyUjE1aUtiWXM2eEtXcmMyNFR6aWItYnIwMWJ4NEVwZEpjek1rbFYydGVIZTRIMGFsenp3RUdLdG12VGM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b83963089f40",
-      "title": "Amaran: Risiko penyakit pernafasan yang teruk pada kanak-kanak kecil akibat virus RSV.",
-      "published": "2026-12-18T11:16:30+00:00",
-      "summary": "Amaran: Risiko penyakit pernafasan yang teruk pada kanak-kanak kecil akibat virus RSV.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmpHZElKcE5BY2QzcHRuWWJwbGpCOFBzMmNsVHh2bHd1Y0M2QmhkNTRiaWxGc2RuR0dNdDlsVEtmN2dSQ3p5ODY1NGxTX053cDQ5dGU3V2Z0VW00c1RPbXoyeFZtbFJBT2NlZks2LUd6WDdkNVFxWVhtbnMzdnZTQ2lGbHBFMGlhYU5uUEZEY3p1VEk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "38145b9002ef",
       "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
       "published": "2026-12-18T08:00:00+00:00",
@@ -106,25 +41,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "af02d3c31d5d",
-      "title": "Mengalami keresahan dan palpitasi yang berterusan, seorang wanita berusia 49 tahun mendapati dia mempunyai kecacatan jantung sejak kecil.",
-      "published": "2026-12-18T07:35:15+00:00",
-      "summary": "Mengalami keresahan dan palpitasi yang berterusan, seorang wanita berusia 49 tahun mendapati dia mempunyai kecacatan jantung sejak kecil.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3hYY0tCclQ5LVU2QnJZNG1mbDlnYXNGdzJHSkxXMmpBVnpiQ2lueGxhUjJGYmFyZHQyN0d1UWM4b1VJOXNhQ0FXR3BDU05CVllNdFNtV3hJZThDeDBESkV0T1BXdmQ2LTBBbkhxa2lWU1VEcEtDajdrRzVsenZkbXo0RDlkdkpfdGlaVnRmN3hBZE13QkE3YkVuZ1dZVWlCekpJ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "keresahan"
-        }
-      ]
     },
     {
       "id": "b27ecf1c0282",
@@ -205,105 +121,42 @@
       "matched_keywords": []
     },
     {
-      "id": "06bf41c9e23d",
-      "title": "Vaksinasi proaktif: Mewujudkan \"perisai\" terhadap penyakit ini dan meminimumkan akibat malang jangkitan meningokokal.",
-      "published": "2026-12-17T14:55:03+00:00",
-      "summary": "Vaksinasi proaktif: Mewujudkan \"perisai\" terhadap penyakit ini dan meminimumkan akibat malang jangkitan meningokokal.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fc0b602ca331",
+      "title": "Suara serak yang berterusan: Tanda amaran kanser laring.",
+      "published": "2026-12-17T17:39:17+00:00",
+      "summary": "Suara serak yang berterusan: Tanda amaran kanser laring.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTl3NFVUaVdiUTg0U0htSEhxYkIxMUhDU29oWS03RTM4T3RodXVPaGU4OERjVkYzakVFNEdHamFVOW1pRk02TUZEVXZmcFVLSzVfaURiUkhLMEtuMS1tRTI5UXNMNzRJU3djNk1BOC1xa01Pa0Fid2FTQ0lZWFE3NGcxd1gxWWN4RnVPa2tJc3J5MWxqU1NIRzJRalBOTGVVWlI1bl9jbGNqTWlwQTNSMzlwTQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c425172a0191",
-      "title": "Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.",
-      "published": "2026-12-17T14:16:44+00:00",
-      "summary": "Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "gout",
-          "keyword": "gout"
+          "name": "cancer",
+          "keyword": "kanser"
         }
       ]
     },
     {
-      "id": "a3ef2fe97b17",
-      "title": "Mengkaji tabiat gaya hidup dari perspektif saintifik.",
-      "published": "2026-12-17T13:52:50+00:00",
-      "summary": "Mengkaji tabiat gaya hidup dari perspektif saintifik.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a05b1a43e7c9",
+      "title": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.",
+      "published": "2026-12-17T10:25:49+00:00",
+      "summary": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DVkljby14bHB1amV4TEpFeHZVMDZoaGR6bTJVSU5SUGhtdHNwZ0JCaFRWZWZUUWFMenhFdXlTYm1DbVNaLWsyRzlrRTVJNkIzbGhvMXlrX3Y2MDl4c0htZGdzQ2NEaVVULW1LWXJPdTJlX0tvSVFwcmRDVQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVlFrVUlnRWxkcF9FeUdtSlFIRzg3aXZBVmpZMjYxZ04yOE1YWmVTbFlFT1FCemNGamZpTExqcmQ3Wl9HQWxteGxvZjQ2NF95aU96d2NDXzlVdU11eHJJUjV0Z3pEOE5mTWp2akEzZVFwaUlLRTRZS19pLTRwSTlVcVFySjJqeEVlLU5FSE9OamJZS0J4WVRaeTUtVFRmcXlLVXAwU1Rublk?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8228f9e46509",
-      "title": "Pasangan warga emas itu sakit dan memerlukan bantuan.",
-      "published": "2026-12-17T13:01:35+00:00",
-      "summary": "Pasangan warga emas itu sakit dan memerlukan bantuan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIWGRVcXJ0MDJVWm1nTHFnVXp2VkpqTkZvSHJvczV4V0gxeC1nVEMxaWRwd2p4YXk0XzU5cXlIWnJ6bkJVMksxUzlqMXBPZ2hKa1FaWExDeGlBMDVveGhRV3RLeGtFQ21zZ2hQWUlB?oc=5"
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
         }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bf46c4c4caa7",
-      "title": "‘Bapa saya seorang yang luar biasa’ – Alex Yoong - Kosmo Online",
-      "published": "2026-12-17T11:18:00+00:00",
-      "summary": "‘Bapa saya seorang yang luar biasa’ – Alex Yoong&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUlFNzlVUXFhMm9tYWMxWHlaa2JsYktOa1liMDAtcGp1SGlQOVFCQ0NoVG9QMHNFNExJR1c0bk15QVQ3anpRUTNSdHpXN3B3dGZWbWZkWTc0NEhWVlAtLWVnRTlfZ0JTLXEtbUhKV0NZRnFJdzEwSmdtd082eWU1QUNOMEUtb2ZrUGNqUjEtR0MxUmxvU3l3RA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fb9ae7d2346d",
-      "title": "Pemergian bapa tinggalkan kesan mendalam buat Alex Yoong - Berita Harian",
-      "published": "2026-12-17T10:45:00+00:00",
-      "summary": "Pemergian bapa tinggalkan kesan mendalam buat Alex Yoong&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTQyMnp1VDZHVlJaVzBkRFRhaUxZVlFvc2ZRZmZKejlrUWpYQi1CSjFoQzl1OUZZT256clhmd0xiSVhPZUx0QVBMbU1wdEZIWHoyWHBzNk1hQ2ZaVHJGWnEyc085U2xaQkhGOVNWTl9Lck5BLVR1b0oyaXJDc1hCMEdsUGdEMlJYMTVOeFh1cm1JMVh2LUlfc2RLV19WQkw1SlFaTEJMUlM2b0JfeFB4Qmd6TkpYcVhLVWkw0gG7AUFVX3lxTE9hNDIyenVUNkdWUlpXMGREVGFpTFlWUW9zZlFmZkp6OWtRalhCLUJKMWhDOXU5RllPbnpyWGZ3TGJJWE9lTHRBUExtTXB0RkhYejJYcHM2TWFDZlpUckZacTJzTzlTbFpCSEY5U1ZOX0tyTkEtVHVvSjJpckNzWEIwR2xQZ0QyUlgxNU54WHVybUkxWHYtSV9zZEtXX1ZCTDVKUVpMQkxSUzZvQl94UHhCZ3pOSlhxWEtVaTA?oc=5"
-        },
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0lEV09nOEpuUWNQaFdJOWdXZkxUQWQ5aHVmOERXUzgzNXp0QU5uckVrSGdlRk11dUFQVG1mT1VTUmxkLUwyYjBIRTR3YjMwTVNpQmQ2TFZvVWJoSlVvWm9EVHdodjZNWW5fMUQ5cTFyeTN5YVBJVXYyVG1jdnh5SUFlOXdKVXFo?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ffa134edc5be",
-      "title": "'Apa saja boleh dicapai' - Harian Metro",
-      "published": "2026-12-17T10:06:24+00:00",
-      "summary": "'Apa saja boleh dicapai'&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPel9mSWhkSGVxYTRab2w1anRUMnFqcHZ4UnJPNzZOaXZneF94YmNYSFhqdnBqdi1ISWZOemhhR3VqbEJpN1MxUVdwbm5raklNQm5UUU1pVFlhSEJNQzNYbTgxeTA3cFlLYnNhV3RJS0NoaENDS092dXFENEhyTWxZdGIwa01pem8?oc=5"
-        }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "abc6cb7fd4c3",
@@ -332,19 +185,6 @@
       "matched_keywords": []
     },
     {
-      "id": "ef2f4d20d538",
-      "title": "JANGKITAN MENINGOKOKAL: PAKAR MEMBERI AMARAN TENTANG RISIKO PENYEBARAN, MENGESYORKAN LANGKAH PENCEGAHAN PROAKTIF",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "JANGKITAN MENINGOKOKAL: PAKAR MEMBERI AMARAN TENTANG RISIKO PENYEBARAN, MENGESYORKAN LANGKAH PENCEGAHAN PROAKTIF&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGxVSjQxa0hsVXg3QlRIMkRtVjdEQ3d3Ri1ROUVQb1UyRUxkYlFVTnVSMGlpb1I5aDhUemprTHkxbTVLSzY1RFkzYzczXzNFdkI2RDd5eVMzQlFrS3REeVo1c09OU2YyRDd0SkJBVkl0YldNM1NtbkdDbDVSSlo3dFNqVlA1ZzRLR0puU1lBWDdJckdYXzVtb3BTT1QzcTYta2tsdndn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "d57da80c5899",
       "title": "Madani’s Vape Legacy",
       "published": "2026-12-17T07:00:00+00:00",
@@ -358,17 +198,132 @@
       "matched_keywords": []
     },
     {
-      "id": "50d6cb2e61e0",
-      "title": "Satu siri rahsia menakjubkan yang tersembunyi di dalam mumi ais berusia 5,300 tahun.",
-      "published": "2026-12-17T01:40:14+00:00",
-      "summary": "Satu siri rahsia menakjubkan yang tersembunyi di dalam mumi ais berusia 5,300 tahun.&nbsp;&nbsp;Vietnam.vn",
+      "id": "634d2109434e",
+      "title": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND.",
+      "published": "2026-12-16T23:21:45+00:00",
+      "summary": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXY2Q1cxckJCU3BxTFhpb0xTczZCMlRJdHkyUWRZbF96anhVbEdDa3NTSGtCQ1ViaGpOU0dPQU51ZXdJejZjQ2VoTHZ4d0U1WjR4Q1NmSUJmcFdiWUU1QkdkcVBYVUhfZTdGTWJYSlJpbzk5c3BiTk1SYy1jUWhIT3FlVlN6d2pUeDFVdFBYUFVBajg5eEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpBem1Ra2VCblpxRWRZcTF3V0dSTjlUQzlLV2pGSHFJRE5SUUkxRHVjTjQzX1NPRF9mSFJYcmh6Y2xnbk4wOWNHOEhFRXI2QjM1N3N4VnFHSzJoS1RFM0wyem5ieTFheGFWUmU0bE5EeGpVell4RTZJcFktUE44bDFHcmV0b3BiOWxmTFFRLWtVUTBlcjE1MVVsVG9UOXR1VXpUcG1xclk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "0067644f2170",
+      "title": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas.",
+      "published": "2026-12-16T15:22:11+00:00",
+      "summary": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVkJBdkU1dWRua3V0R09YckhGZ0Z2ZExYZTVoOEM1VnlpYXlUdTY0US02U01rWXlaX2lJNmU0am5YRkFQeklhLVl5bENySGVIa2w5d0F2TDhqRkJYc25lMTQ5d1QzSkNLUHQ2LUJhekZEcndHNlVITW4ybzZZTnN4bkVyN0w2bGFkMThZ?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "c1ac41630df7",
+      "title": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada.",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURnp3bkVtWm03bmVLQUxsblo1RjY5RFZWci1LdU5wa0RQbERBTktBZEQxSWRpY3ZRQ1FENS00ZVFUU2pqWGY5V0ZGRlBxUWZXMUdUVGRvaUR3dzJDdFhvVXhOc2hkQ0lucHlLa0dZS1ZuSzVMSUMtZEtwZkhzdXVoTEk2dzFUMm9zYjlSLVRGR1RhanJBYVlTNGFLdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor malignan"
+        }
+      ]
+    },
+    {
+      "id": "2f6ef682c9e5",
+      "title": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030 - Majlis Keselamatan Negara (MKN)",
+      "published": "2026-12-15T02:56:35+00:00",
+      "summary": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030&nbsp;&nbsp;Majlis Keselamatan Negara (MKN)",
+      "sources": [
+        {
+          "name": "Majlis Keselamatan Negara (MKN)",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDZlNVE1V0pUU2ItYmdadTgxa291eVJDRFZrOWpZUTZqZElUNUU5Xy1TSmtacGJGLXdlQnJSdkdpb1EzV193cEc3ek44akllVjg0b2d2RUdFRUl5OXp2MVRvVFJwWm1KQmxENTlnWUVfMkhndWFwRi1oQW8tQVJEQnhuOVNranhodmFFQmUteTVCX2luQy1RYzlKQlFSUU85cUpjZWYwbHJSblhzWDhQNV9GbUl2UWlLcTVmT2hBLVBWNjU1TTVuU2JOMHFYeHBFX0tN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e740ad30e73d",
+      "title": "Terapi di tengah lautan pasir Xinjiang | Sinar Harian - Sinar Harian",
+      "published": "2026-12-14T04:27:00+00:00",
+      "summary": "Terapi di tengah lautan pasir Xinjiang | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcEdWZktIZ3I0WElFQzNJYlRpOTJkMGt3MmE3LXZkbEtGVHpqQlR6am13UjRqckQ2WjR1aWdCUi1ibUV4bFJHcVJ0SlN6MzZUWVBrLUp1UFZ0OGlyVUZPcUpTQkRsb0l3T0Z5cGRzNGFfTzZIdExOcUtndjBYZGwweHNneVNTTVlZWlAtR09IYWZMWDR3Q1NOcTJtMXdGSm8teWcwTDBTNlYxbFhH0gFcQVVfeXFMUDE2MUR1Z2FtSjNpWDRmVWE1QmtXTEI5YlQ1MXdNSzZaSE1xZ1hpMlhURWRNRXp5QzJsem13MlBBbGM0WlNWUVBST2U0cFFMMVQ3VVFzYnZJQVU3Z1Q?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f5a39fdeac63",
+      "title": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam.",
+      "published": "2026-12-14T01:43:04+00:00",
+      "summary": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM01wMExzdDFFcXJGUzRHV0ZlSUlZSVFTbEtweFJvOWJzV284Y2FUZEw4bVNkZF80dlltS3VqOF9Ud1E3Z2VnV2g1aFI4VXNHWEZJTGc0XzBrRks4RENENFc2bVkzZTdTRFU2RThwYUhXdXNnU3V0NEtjWEl3d2pfOVNNUlV4NVpBdEE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "af02d3c31d5d",
+      "title": "Mengalami keresahan dan palpitasi yang berterusan, seorang wanita berusia 49 tahun mendapati dia mempunyai kecacatan jantung sejak kecil.",
+      "published": "2026-12-18T07:35:15+00:00",
+      "summary": "Mengalami keresahan dan palpitasi yang berterusan, seorang wanita berusia 49 tahun mendapati dia mempunyai kecacatan jantung sejak kecil.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3hYY0tCclQ5LVU2QnJZNG1mbDlnYXNGdzJHSkxXMmpBVnpiQ2lueGxhUjJGYmFyZHQyN0d1UWM4b1VJOXNhQ0FXR3BDU05CVllNdFNtV3hJZThDeDBESkV0T1BXdmQ2LTBBbkhxa2lWU1VEcEtDajdrRzVsenZkbXo0RDlkdkpfdGlaVnRmN3hBZE13QkE3YkVuZ1dZVWlCekpJ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "keresahan"
+        }
+      ]
+    },
+    {
+      "id": "c425172a0191",
+      "title": "Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.",
+      "published": "2026-12-17T14:16:44+00:00",
+      "summary": "Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout"
+        }
+      ]
     },
     {
       "id": "f23d836f5127",
@@ -388,101 +343,6 @@
           "keyword": "Penyakit kardiovaskular"
         }
       ]
-    },
-    {
-      "id": "364b7d3978f3",
-      "title": "Adakah Fosfatase Alkali Tinggi Berbahaya? Paras dan Tanda Amaran - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Adakah Fosfatase Alkali Tinggi Berbahaya? Paras dan Tanda Amaran&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXVHY1hzakNKWExKVVBET2FqSUxqTkNkSkhKRXJzNVdpOEdWVkZ6RW56MFFGYTdjREhtcEJITldvS25DZnVPRmVhTVJpMVJhNTNMZEZiNmplQWY5aXoxSnREajVPXy1MMkxGMlhWZWFwSGpYbjFPLTRBN0dUSjk0S0xETXRUZmNjWGlSQURR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1f1425f76cfe",
-      "title": "Bagaimanakah kafein dalam kopi dan teh mempengaruhi badan?",
-      "published": "2026-12-16T07:21:21+00:00",
-      "summary": "Bagaimanakah kafein dalam kopi dan teh mempengaruhi badan?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2xuS2Zjc0RtblJPdDVqYXZkcHdBRnhiU1U2WDVyaWc1N2NSdk1ydjYweWtjNGJDdnd2bWR1LTZXV1lBS2NkZTE4dDJyYmFyTlhLQXE4QlJmRk14U1ZBZHVGYmtlcldJaVU4LWF4MFFzX1Y3WXQxOXN0a0JrR19QcE12ZDhpZ2FVM21N?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a549a5ea209f",
-      "title": "Penuaan tulang belakang telah menyebabkan pembedahan untuk seorang pelajar darjah 10.",
-      "published": "2026-12-16T07:21:21+00:00",
-      "summary": "Penuaan tulang belakang telah menyebabkan pembedahan untuk seorang pelajar darjah 10.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUVRR3Q1MUF5dGVJZk9UZ1Zoc3RXbkZBVGVPeG5pQ1EyOVdTQWRHNFhVd3lQel8xSTYxWVBONTdmSU12aXc5MDFNbW5BSzBOYUJHNTNGd2dMeXB1NXYwbkpmbHVIMDRpX0xCUmktTDNRdExYbTViRkM4d0FGTW1RMS1tY3d6S1ljaDhj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fb15d9795da8",
-      "title": "Apakah Maksud INR? Keputusan Dijelaskan Dengan Jelas - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Apakah Maksud INR? Keputusan Dijelaskan Dengan Jelas&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRTlKZ29oSmVuMWN5a3JKX0xEMWZxaDJkc1pKOU14WUtPVFhDYUpWV3g3bXE5YzJ0SVRVMFotTWFLeWdQTHlwcy1MaWJqNUlWSjhvTFBTSzFQUE12TzRRd29OSmJuZXI1QlU2WjBwWDJPd1g3WFJKWkl4UWJ5aUJ0TmZSSQ?oc=5"
-        },
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3NPclBqM1ZVTW5uMnNMWUgxZXV6LXVpSEtzcE5fN2RlUWdfQ0FUVGFlSWhreFdvS01iX0M3TTdKZ0R6UFotbkJKYk1HOVB5aUlHTmFJX0k5NW5vejdOMWVuSS0yalRxaEhfRFlITHluWmVYb2F2SG1taDVsbHZtWUFLSXFPT3FUZk1sMGR3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8ce63a261cf8",
-      "title": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMMnhNWWE0b2FSTHlFUUIwNU9aSXRON0c1cW1rb3l2QWZiSUV5eWFTeURseGZjdUJNQUVyYTFjWHVteGlhemJXOFJtaEhHU1VlczNYcENwZ1lBVVBmVmZLMG9nRE5DRmN4REZybWk5RzhtblRUM3pUWGItX0p3dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "04d9d11de07e",
-      "title": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHkyYTMtS0xvNHpYZndCZndYMG8yREtmeVJnYkNkTW5ESG5fZ2xKakdEaF8xdm13ZGs4MnJGRHdhc0lVclF5QUxYems2M1lJbG1xbGluME95TzBETGtvWmR4RUVYa2hKR2RCbkpKaF82dnBUREFQNC1KUXdOVVRqTHUyYlFpR2hZNURvOU9R?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4a92d92c2800",
-      "title": "Lebih 1,000 peserta meriahkan 'Run for Your Heart' - Pelita Brunei",
-      "published": "2026-12-14T00:11:00+00:00",
-      "summary": "Lebih 1,000 peserta meriahkan 'Run for Your Heart'&nbsp;&nbsp;Pelita Brunei",
-      "sources": [
-        {
-          "name": "Pelita Brunei",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNUVRYUZmNjFvZ2VBcjN4OFlTWnZhSGlOZWZoZ1VPYlZQaXVoX3JURzB6RGxzSWhyWkNnRE44bGhWTm9DNTZfdlBBV3FJWkZ5NVU5Ny15ZUQ5OWdYREVKUjBWN3hFWTZtNVBWNG5Db2dTWmxHM20xYURNZnd0SzFsWmJYcXVWOFQxbFE4VnNrN0NhZFl4WlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "08a6d914c130",
@@ -562,25 +422,6 @@
           "type": "indication",
           "name": "hepatitis b virus infection",
           "keyword": "hepatitis B"
-        }
-      ]
-    },
-    {
-      "id": "fc0b602ca331",
-      "title": "Suara serak yang berterusan: Tanda amaran kanser laring.",
-      "published": "2026-12-17T17:39:17+00:00",
-      "summary": "Suara serak yang berterusan: Tanda amaran kanser laring.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
         }
       ]
     },
@@ -1125,25 +966,6 @@
           "type": "indication",
           "name": "anxiety",
           "keyword": "Kebimbangan"
-        }
-      ]
-    },
-    {
-      "id": "a05b1a43e7c9",
-      "title": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.",
-      "published": "2026-12-17T10:25:49+00:00",
-      "summary": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVlFrVUlnRWxkcF9FeUdtSlFIRzg3aXZBVmpZMjYxZ04yOE1YWmVTbFlFT1FCemNGamZpTExqcmQ3Wl9HQWxteGxvZjQ2NF95aU96d2NDXzlVdU11eHJJUjV0Z3pEOE5mTWp2akEzZVFwaUlLRTRZS19pLTRwSTlVcVFySjJqeEVlLU5FSE9OamJZS0J4WVRaeTUtVFRmcXlLVXAwU1Rublk?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
         }
       ]
     },
