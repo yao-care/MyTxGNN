@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-19T16:50:02.972999",
+  "last_check": "2026-12-20T04:00:24.463764",
   "seen_pmids": {
     "Abemaciclib": [
       "42858629",
@@ -9566,6 +9566,16 @@
     "Pitolisant Hydrochloride": [
       "43137682",
       "43199226"
+    ],
+    "Doxorubicin Hydrochloride": [
+      "43202320",
+      "43201812"
+    ],
+    "L-Tryptophan": [
+      "43177764"
+    ],
+    "L-Tyrosine": [
+      "43178118"
     ]
   }
 }
