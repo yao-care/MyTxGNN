@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan diabetes (diabetes mellitus)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang diabetes (diabetes mellitus). 8 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang diabetes (diabetes mellitus). 9 berita, 2 ubat berkaitan."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Berita berkaitan diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>8 berita</strong> dan 2 ubat berkaitan.
+<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>9 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “diabetes” dan me
 </ul>
 </div>
 
-## Berita berkaitan (8)
+## Berita berkaitan (9)
+
+### [Pesakit hipertensi dan diabetes di Can Tho akan diuruskan di stesen kesihatan tempatan.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFVkU2JSU3hEWHdSYzJsUmlUcGIyYkI3OTVvdXNoVlNlN0ZKTWV3NFkyYWRyMWU0NFlBSE9YTXdzb3RPRG9zSGh2R1llc0NrUmhiY2FYVFVBRGdXMDRhQWg4QWRIQy1TQ0I5clltUmpHUi1sTUZOZXRSYmo3aG1mZUI1dzBXVG94eW5LUmxRZmlxaGRqaTJkMkRYLXhFT1JXbGhUMGwyNW8?oc=5)
+
+2026-12-16
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFVkU2JSU3hEWHdSYzJsUmlUcGIyYkI3OTVvdXNoVlNlN0ZKTWV3NFkyYWRyMWU0NFlBSE9YTXdzb3RPRG9zSGh2R1llc0NrUmhiY2FYVFVBRGdXMDRhQWg4QWRIQy1TQ0I5clltUmpHUi1sTUZOZXRSYmo3aG1mZUI1dzBXVG94eW5LUmxRZmlxaGRqaTJkMkRYLXhFT1JXbGhUMGwyNW8?oc=5)
+
+---
 
 ### [‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem](https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/)
 

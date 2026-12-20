@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Nitrofurantoin. 10 indikasi diramal."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Berita berkaitan Nitrofurantoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> kini mempunyai <strong>1 berita</strong> dan 10 indikasi diramal.
+<strong>Nitrofurantoin</strong> kini mempunyai <strong>2 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Nitrofurantoin dengan berita 
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Kaitan: “gout” → indikasi ramalan “gout” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5)
+
+---
 
 ### [Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdWOWpPd2tLVWl5blJiOFVpaERJbVRoRjFWS0VNclBDTS1jQ2xJNUNEYmFIV1dsckFPa0ZrYUJwTVhVUXVuTmI4VGxob3FlQTBDR1hCYnh5ZXZ4RFhNNDNXZElpUDFmTndadWt3UDNuNjdYOGxpVHNQMGNoazMtMllfTlhHT0JmaEdPS21sV0lMTEE?oc=5)
 

@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Oxaliplatin. 4 indikasi diramal."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan Oxaliplatin
@@ -58,6 +58,16 @@ Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiqAFBVV95c
 
 ---
 
+### [Hospital Gia An 115 menandatangani perjanjian dengan Siemens Healthineers, mengembangkan kapasitinya untuk rawatan kanser peringkat lanjut.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVZSVDhpTmtCeFlUanNJbjNKYXh3MmJnZXJxRTNEWFdyQTI5NzVJcncwUzFEZGVBWEI5dmplMkMwT2N6QmRNSUVIbDFYMzJqeUtIOHhtVkt2RFZsdkNkbUhhYzBhM29CWkJJaWVMTGFGdHlKNENNNmh4ZzhBR1hwQml2WkZsczZmbUtrUEcySXJSc05JLW5sZURDekN1S0oyNENjbVgtUzc3QkZfQUlqa1RFd0twMHhkQTJGMWkzMXpDdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVZSVDhpTmtCeFlUanNJbjNKYXh3MmJnZXJxRTNEWFdyQTI5NzVJcncwUzFEZGVBWEI5dmplMkMwT2N6QmRNSUVIbDFYMzJqeUtIOHhtVkt2RFZsdkNkbUhhYzBhM29CWkJJaWVMTGFGdHlKNENNNmh4ZzhBR1hwQml2WkZsczZmbUtrUEcySXJSc05JLW5sZURDekN1S0oyNENjbVgtUzc3QkZfQUlqa1RFd0twMHhkQTJGMWkzMXpDdw?oc=5)
+
+---
+
 ### [Kanser hati boleh berkembang walaupun tanpa sirosis; jangan leka jika anda membawa virus hepatitis B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">kanser</span> <span class="news-indication-tag">hepatitis B</span>
@@ -65,6 +75,16 @@ Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiqAFBVV95c
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5)
+
+---
+
+### [Suara serak yang berterusan: Tanda amaran kanser laring.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5)
+
+2026-12-17 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5)
 
 ---
 
@@ -85,6 +105,26 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVl
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
 
 Sumber: [Kosmo Online](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3h1YTdLVHJMQzFFczg2ZGxjU1MxZFB4cW9sSWNZOFBHd1dtMjRPMmdxdnhqaTF5al90cEZDMFVUYXJ2RDVKYno5U2M0SENvRkxFMU5IZ0Ryc2FhbnRSVU55QnBHOG5VYThoZUxXM2RVMlF2TEJQUkNEa2tsTk1nMlVZNzk2LWhSSFlOeGc3cmJQQ2NfekE?oc=5)
+
+---
+
+### [Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpBem1Ra2VCblpxRWRZcTF3V0dSTjlUQzlLV2pGSHFJRE5SUUkxRHVjTjQzX1NPRF9mSFJYcmh6Y2xnbk4wOWNHOEhFRXI2QjM1N3N4VnFHSzJoS1RFM0wyem5ieTFheGFWUmU0bE5EeGpVell4RTZJcFktUE44bDFHcmV0b3BiOWxmTFFRLWtVUTBlcjE1MVVsVG9UOXR1VXpUcG1xclk?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpBem1Ra2VCblpxRWRZcTF3V0dSTjlUQzlLV2pGSHFJRE5SUUkxRHVjTjQzX1NPRF9mSFJYcmh6Y2xnbk4wOWNHOEhFRXI2QjM1N3N4VnFHSzJoS1RFM0wyem5ieTFheGFWUmU0bE5EeGpVell4RTZJcFktUE44bDFHcmV0b3BiOWxmTFFRLWtVUTBlcjE1MVVsVG9UOXR1VXpUcG1xclk?oc=5)
+
+---
+
+### [Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada.](https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURnp3bkVtWm03bmVLQUxsblo1RjY5RFZWci1LdU5wa0RQbERBTktBZEQxSWRpY3ZRQ1FENS00ZVFUU2pqWGY5V0ZGRlBxUWZXMUdUVGRvaUR3dzJDdFhvVXhOc2hkQ0lucHlLa0dZS1ZuSzVMSUMtZEtwZkhzdXVoTEk2dzFUMm9zYjlSLVRGR1RhanJBYVlTNGFLdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumor malignan</span>
+
+<span class="news-basis">Kaitan: “tumor malignan” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURnp3bkVtWm03bmVLQUxsblo1RjY5RFZWci1LdU5wa0RQbERBTktBZEQxSWRpY3ZRQ1FENS00ZVFUU2pqWGY5V0ZGRlBxUWZXMUdUVGRvaUR3dzJDdFhvVXhOc2hkQ0lucHlLa0dZS1ZuSzVMSUMtZEtwZkhzdXVoTEk2dzFUMm9zYjlSLVRGR1RhanJBYVlTNGFLdw?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVhlZG
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRk1jM0FNTXZMZ0hrYWR5aUxoMjd2SDVHeXhXUVpIa2NFQmlwb1ctSl83MktnTGNPRmdKVk9WYUJMUXU0UXV5eW5WQlNhMzExMTYzT204SkVDTzZ3VllXUVpIX0xOTGRBSkJzNXVNQ09lM1ROWkxKX3RhU0stU291WkZkLW1hclJoQzlhTlRR?oc=5)
-
----
-
-### [Suami menjemput Hoa Minzy pada tengah malam; Hau Hoang kekal optimis tentang rawatan kanser.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3RyUTJrU25CQms1RUc4cmtfajU5QzFfc0FTRFdaR3VDM2R4RWR5bm1KbHFRSG5ZeGkwNndiWjJTR2hOb3gyU2ljNWgzT1ZFOVh5c2RlcUhydjBxdWRlbmUzWnUwWlNDLThWclVCcy1oQkZYUjBxbXloOTJ6ZzItX2xaMHA2S1hiVXhvQ1BNRWRON1VrRnBJ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3RyUTJrU25CQms1RUc4cmtfajU5QzFfc0FTRFdaR3VDM2R4RWR5bm1KbHFRSG5ZeGkwNndiWjJTR2hOb3gyU2ljNWgzT1ZFOVh5c2RlcUhydjBxdWRlbmUzWnUwWlNDLThWclVCcy1oQkZYUjBxbXloOTJ6ZzItX2xaMHA2S1hiVXhvQ1BNRWRON1VrRnBJ?oc=5)
-
----
-
-### [Gadis seksi Dan Thy, dengan lebih 17 juta pengikut, meninggal dunia pada usia 23 tahun akibat kanser.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbWl2REVjVVlXWGg5MjQ1M0RFNE1GTEpHcENfa0VUZG9scWYyVkJwOUcyWWE0SDBpZnBRdWJtTkxveXN4M2cyX0xBUmU2eXA1SGYzN1dMUm5tOFRMNm1oMHhLTGJLWkJHZnNuQ0RDMU05OWhoMlA2Z2xRV3hPMEI0cGJ4MUtVcWJSLWpfLWZPY1ZkS3VoVlR2U3hJWG9BZmZw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbWl2REVjVVlXWGg5MjQ1M0RFNE1GTEpHcENfa0VUZG9scWYyVkJwOUcyWWE0SDBpZnBRdWJtTkxveXN4M2cyX0xBUmU2eXA1SGYzN1dMUm5tOFRMNm1oMHhLTGJLWkJHZnNuQ0RDMU05OWhoMlA2Z2xRV3hPMEI0cGJ4MUtVcWJSLWpfLWZPY1ZkS3VoVlR2U3hJWG9BZmZw?oc=5)
-
----
-
-### [Hampir 2,500 atlet menyertai larian pengumpulan dana untuk menyokong pesakit kanser.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZDlRMHZWa1kwekRaS2RtRWhrZlYxQjNfdFpnc19aWjNHQUxybUdsM1kzSzBUSnpaUFo1cGdBb0R0YktMUm5wS0ZOQzhkQ3FUNy13LU1tejJ1TWMzamZVVG5kTUJELUlPaEd2YnVaYW8tRmtuUlo0WGJQUEJXZi02NzR0SHNOMFB1TXltckVqX3d2bDZZbkVtdHNHWldabXNIRlhN?oc=5)
-
-2026-12-06 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZDlRMHZWa1kwekRaS2RtRWhrZlYxQjNfdFpnc19aWjNHQUxybUdsM1kzSzBUSnpaUFo1cGdBb0R0YktMUm5wS0ZOQzhkQ3FUNy13LU1tejJ1TWMzamZVVG5kTUJELUlPaEd2YnVaYW8tRmtuUlo0WGJQUEJXZi02NzR0SHNOMFB1TXltckVqX3d2bDZZbkVtdHNHWldabXNIRlhN?oc=5)
-
----
-
-### [CSM lancar kelab khusus santuni pesakit kanser kanak-kanak - Portal Berita RTM](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ09Hb25KRUhaMWlQdFoxWXgwSGNib3BoVm9QZ3FqZlVVRmotNUF3OFhZaWN5MzFMc0pweERUcmxvMEdxa1pJNW1KejFJUkdYMWJDUnRvbEpHYmtoLUpIUDR0V1o5cG5RZ29oWHdLUXgtQU5XTVNuMjVHeDV6NE1UVGRMX29uemdfdlFSWi1sNDZSQnlYeWo5N1MzZXRkMzRveld4Y1VDRWItQ0ExSFZmNUtyejlsNkZDd1RLa0xUbHBwcnVkZFdBNS1wbVRtVVU?oc=5)
-
-2026-12-06 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Portal Berita RTM](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ09Hb25KRUhaMWlQdFoxWXgwSGNib3BoVm9QZ3FqZlVVRmotNUF3OFhZaWN5MzFMc0pweERUcmxvMEdxa1pJNW1KejFJUkdYMWJDUnRvbEpHYmtoLUpIUDR0V1o5cG5RZ29oWHdLUXgtQU5XTVNuMjVHeDV6NE1UVGRMX29uemdfdlFSWi1sNDZSQnlYeWo5N1MzZXRkMzRveld4Y1VDRWItQ0ExSFZmNUtyejlsNkZDd1RLa0xUbHBwcnVkZFdBNS1wbVRtVVU?oc=5)
 
 ---
 

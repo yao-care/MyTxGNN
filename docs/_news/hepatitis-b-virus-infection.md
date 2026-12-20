@@ -3,7 +3,7 @@ layout: default
 title: "Berita berkaitan hepatitis B (hepatitis b virus infection)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang hepatitis B (hepatitis b virus infection). 3 berita, 3 ubat berkaitan."
+description: "Berita kesihatan tentang hepatitis B (hepatitis b virus infection). 5 berita, 3 ubat berkaitan."
 permalink: /news/hepatitis-b-virus-infection/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan hepatitis B (hepatitis b virus infection)?">
-<strong>hepatitis B (hepatitis b virus infection)</strong> kini mempunyai <strong>3 berita</strong> dan 3 ubat berkaitan.
+<strong>hepatitis B (hepatitis b virus infection)</strong> kini mempunyai <strong>5 berita</strong> dan 3 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,29 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “hepatitis B” dan
 </ul>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (5)
+
+### [Membawa pengurusan dan rawatan hepatitis B dan C ke peringkat penjagaan kesihatan primer: Daripada projek perintis kepada peningkatan skala.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBrMXo5eHU4cHhlb21nRWRaTHU5dmxXVTZhYzlwbDJEWGhKSXNIYUh3am9tZDgzNDZKMW13RVNQTHNfaE9ISjNST2R0UVFBZFB5QlR3LUh6UGRCY0djS2g2Xy1CTnRubHB3ZWdGd25mVElzOWIxUnJ2WUhZWHQ4LVBfLUJTRERncTZ6aFVaRUdJZmRCX2hjOXFrT04ybHJMSHVCZlJ1bXZnNm1URHc?oc=5)
+
+2026-12-19
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBrMXo5eHU4cHhlb21nRWRaTHU5dmxXVTZhYzlwbDJEWGhKSXNIYUh3am9tZDgzNDZKMW13RVNQTHNfaE9ISjNST2R0UVFBZFB5QlR3LUh6UGRCY0djS2g2Xy1CTnRubHB3ZWdGd25mVElzOWIxUnJ2WUhZWHQ4LVBfLUJTRERncTZ6aFVaRUdJZmRCX2hjOXFrT04ybHJMSHVCZlJ1bXZnNm1URHc?oc=5)
+
+---
 
 ### [Kanser hati boleh berkembang walaupun tanpa sirosis; jangan leka jika anda membawa virus hepatitis B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5)
 
 2026-12-18
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5)
+
+---
+
+### [Patutkah wanita hamil yang menghidap HIV, sifilis dan hepatitis B menamatkan kehamilan mereka?](https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2pBRkx3LTVJZDN3MTNkZnAtSnZFV0dQdno0bmVvZzZYUTMxSUFLSG9jTUFlUE1pVTY0MzRNT2J6ekJkSHlCaUlwMTVkaVMtMFJfcU16ZkwwSVY1a0pKTVliSXlWSGllUGtJYmdyakVxTXhIU0hvemdUTVY5U2lGbFpWS0NHUXlPN1pnLTRyZTk0dmFL?oc=5)
+
+2026-12-18
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2pBRkx3LTVJZDN3MTNkZnAtSnZFV0dQdno0bmVvZzZYUTMxSUFLSG9jTUFlUE1pVTY0MzRNT2J6ekJkSHlCaUlwMTVkaVMtMFJfcU16ZkwwSVY1a0pKTVliSXlWSGllUGtJYmdyakVxTXhIU0hvemdUTVY5U2lGbFpWS0NHUXlPN1pnLTRyZTk0dmFL?oc=5)
 
 ---
 

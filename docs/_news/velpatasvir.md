@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Velpatasvir?">
-<strong>Velpatasvir</strong> kini mempunyai <strong>3 berita</strong> dan 10 indikasi diramal.
+<strong>Velpatasvir</strong> kini mempunyai <strong>5 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Velpatasvir dengan berita kes
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (5)
+
+### [Membawa pengurusan dan rawatan hepatitis B dan C ke peringkat penjagaan kesihatan primer: Daripada projek perintis kepada peningkatan skala.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBrMXo5eHU4cHhlb21nRWRaTHU5dmxXVTZhYzlwbDJEWGhKSXNIYUh3am9tZDgzNDZKMW13RVNQTHNfaE9ISjNST2R0UVFBZFB5QlR3LUh6UGRCY0djS2g2Xy1CTnRubHB3ZWdGd25mVElzOWIxUnJ2WUhZWHQ4LVBfLUJTRERncTZ6aFVaRUdJZmRCX2hjOXFrT04ybHJMSHVCZlJ1bXZnNm1URHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Kaitan: “hepatitis B” → indikasi ramalan “Jangkitan virus hepatitis B (hepatitis B virus infection)” (L4)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFBrMXo5eHU4cHhlb21nRWRaTHU5dmxXVTZhYzlwbDJEWGhKSXNIYUh3am9tZDgzNDZKMW13RVNQTHNfaE9ISjNST2R0UVFBZFB5QlR3LUh6UGRCY0djS2g2Xy1CTnRubHB3ZWdGd25mVElzOWIxUnJ2WUhZWHQ4LVBfLUJTRERncTZ6aFVaRUdJZmRCX2hjOXFrT04ybHJMSHVCZlJ1bXZnNm1URHc?oc=5)
+
+---
 
 ### [Kanser hati boleh berkembang walaupun tanpa sirosis; jangan leka jika anda membawa virus hepatitis B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5)
 
@@ -51,6 +61,16 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Velpatasvir dengan berita kes
 <span class="news-basis">Kaitan: “hepatitis B” → indikasi ramalan “Jangkitan virus hepatitis B (hepatitis B virus infection)” (L4)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5)
+
+---
+
+### [Patutkah wanita hamil yang menghidap HIV, sifilis dan hepatitis B menamatkan kehamilan mereka?](https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2pBRkx3LTVJZDN3MTNkZnAtSnZFV0dQdno0bmVvZzZYUTMxSUFLSG9jTUFlUE1pVTY0MzRNT2J6ekJkSHlCaUlwMTVkaVMtMFJfcU16ZkwwSVY1a0pKTVliSXlWSGllUGtJYmdyakVxTXhIU0hvemdUTVY5U2lGbFpWS0NHUXlPN1pnLTRyZTk0dmFL?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Kaitan: “hepatitis B” → indikasi ramalan “Jangkitan virus hepatitis B (hepatitis B virus infection)” (L4)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2pBRkx3LTVJZDN3MTNkZnAtSnZFV0dQdno0bmVvZzZYUTMxSUFLSG9jTUFlUE1pVTY0MzRNT2J6ekJkSHlCaUlwMTVkaVMtMFJfcU16ZkwwSVY1a0pKTVliSXlWSGllUGtJYmdyakVxTXhIU0hvemdUTVY5U2lGbFpWS0NHUXlPN1pnLTRyZTk0dmFL?oc=5)
 
 ---
 

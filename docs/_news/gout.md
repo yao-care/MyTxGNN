@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan gout"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang gout. 1 berita, 9 ubat berkaitan."
+description: "Berita kesihatan tentang gout. 2 berita, 9 ubat berkaitan."
 permalink: /news/gout/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Berita berkaitan gout
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan gout?">
-<strong>gout</strong> kini mempunyai <strong>1 berita</strong> dan 9 ubat berkaitan.
+<strong>gout</strong> kini mempunyai <strong>2 berita</strong> dan 9 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “gout” dan menyen
 </ul>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5)
+
+2026-12-17
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5)
+
+---
 
 ### [Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdWOWpPd2tLVWl5blJiOFVpaERJbVRoRjFWS0VNclBDTS1jQ2xJNUNEYmFIV1dsckFPa0ZrYUJwTVhVUXVuTmI4VGxob3FlQTBDR1hCYnh5ZXZ4RFhNNDNXZElpUDFmTndadWt3UDNuNjdYOGxpVHNQMGNoazMtMllfTlhHT0JmaEdPS21sV0lMTEE?oc=5)
 

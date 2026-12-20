@@ -3,12 +3,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Berita berkaitan Acarbose",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Berita berkaitan diabetes (diabetes mellitus)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/alprazolam/": [
@@ -123,24 +123,24 @@
     {
       "url": "/news/carbocisteine/",
       "title": "Berita berkaitan Carbocisteine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gout/",
       "title": "Berita berkaitan gout",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cefoperazone/": [
     {
       "url": "/news/cefoperazone/",
       "title": "Berita berkaitan Cefoperazone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gout/",
       "title": "Berita berkaitan gout",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -289,12 +289,12 @@
     {
       "url": "/news/daptomycin/",
       "title": "Berita berkaitan Daptomycin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gout/",
       "title": "Berita berkaitan gout",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/dasatinib/": [
@@ -570,12 +570,12 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Berita berkaitan Ledipasvir",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -647,12 +647,12 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Berita berkaitan Nitrofurantoin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gout/",
       "title": "Berita berkaitan gout",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/nonivamide/": [
@@ -741,24 +741,24 @@
     {
       "url": "/news/probenecid/",
       "title": "Berita berkaitan Probenecid",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gout/",
       "title": "Berita berkaitan gout",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/rivaroxaban/": [
     {
       "url": "/news/rivaroxaban/",
       "title": "Berita berkaitan Rivaroxaban",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gout/",
       "title": "Berita berkaitan gout",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ropinirole/": [
@@ -806,12 +806,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Berita berkaitan Sofosbuvir",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -847,12 +847,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Berita berkaitan Telmisartan",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
-      "title": "Berita berkaitan high blood pressure (hypertension)",
-      "count": 4
+      "title": "Berita berkaitan hipertensi (hypertension)",
+      "count": 5
     }
   ],
   "/drugs/theophylline/": [
@@ -895,24 +895,24 @@
     {
       "url": "/news/valsartan/",
       "title": "Berita berkaitan Valsartan",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
-      "title": "Berita berkaitan high blood pressure (hypertension)",
-      "count": 4
+      "title": "Berita berkaitan hipertensi (hypertension)",
+      "count": 5
     }
   ],
   "/drugs/velpatasvir/": [
     {
       "url": "/news/velpatasvir/",
       "title": "Berita berkaitan Velpatasvir",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/vinblastine/": [

@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan kekurangan vitamin (vitamin deficiency disorder)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang kekurangan vitamin (vitamin deficiency disorder). 2 berita, 3 ubat berkaitan."
+description: "Berita kesihatan tentang kekurangan vitamin (vitamin deficiency disorder). 2 berita, 4 ubat berkaitan."
 permalink: /news/vitamin-deficiency-disorder/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Berita berkaitan kekurangan vitamin (vitamin deficiency disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan kekurangan vitamin (vitamin deficiency disorder)?">
-<strong>kekurangan vitamin (vitamin deficiency disorder)</strong> kini mempunyai <strong>2 berita</strong> dan 3 ubat berkaitan.
+<strong>kekurangan vitamin (vitamin deficiency disorder)</strong> kini mempunyai <strong>2 berita</strong> dan 4 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">

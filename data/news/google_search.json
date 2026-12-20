@@ -1,278 +1,174 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-19T13:34:52.055972+00:00",
-  "count": 16,
+  "fetched_at": "2026-12-20T00:00:26.503315+00:00",
+  "count": 8,
   "queries": [
-    "Sindrom Plummer-Vinson",
-    "Sindrom Richter",
-    "Sindrom Sanfilippo",
-    "Sindrom Scheie",
-    "Sindrom Tourette",
-    "Sindrom anggota kaku fokal",
-    "Sindrom antidiuresis tidak wajar nefrogenik",
-    "Sindrom brakiolmia-amelogenesis imperfekta",
-    "Sindrom cauda equina",
-    "Sindrom displasia rizomelik-mikroftalmia kolobomatus",
-    "Sindrom epilepsi berkaitan jangkitan demam",
-    "Sindrom hiperkelikatan poliklonal",
-    "Sindrom kaki resah",
-    "Sindrom kekurangan imun diperoleh kucing",
-    "Sindrom mielodisplastik",
-    "Sindrom sakit miofasial",
-    "Sindrom seperti isotretinoin",
-    "Sindrom usus rengsa",
-    "Takikardia ventrikel polimorfik katekolaminergik",
-    "Tuberkulosis ureter",
-    "Ulser duodenum",
-    "Uretritis Ureaplasma",
-    "Zink plasma meningkat",
-    "abses payudara",
-    "adenokarsinoma gaster dan poliposis proksimal gaster",
-    "adenokarsinoma janin paru-paru berdiferensiasi baik",
-    "adenoma vilus sekum",
-    "adenosis payudara",
-    "aklorhidria",
-    "akne",
-    "alopesia musinosa",
-    "amiloidosis AL",
-    "amiloidosis primer",
-    "amyloidosis",
-    "anafilaksis",
-    "anemia defisiensi folat",
-    "anemia kekurangan asid folik",
-    "aneurisma otak",
-    "aneurisme otak",
-    "angina vasospastik",
-    "angiodisplasia",
-    "angioedema didapati",
-    "angioedema herediter",
-    "angioedema keturunan",
-    "anovulasi",
-    "anus tidak berlubang",
-    "arteriosklerosis Monckeberg",
-    "artritis idiopatik juvenil",
-    "artritis juvenil",
-    "artritis septik",
-    "asidosis tiub renal",
-    "asidosis tubular renal",
-    "asma alahan",
-    "asma alergik",
-    "asma intrinsik",
-    "atrofi faraj",
-    "barah",
-    "barah ovari",
-    "batu buah pinggang",
-    "batu karang"
+    "tumor berkaitan virus herpes manusia 8",
+    "tumor kelenjar air liur",
+    "tumor malignan",
+    "tumor payudara luminal A atau B",
+    "tumor rabdoid",
+    "ulser esofagus",
+    "ulser peptik",
+    "ulser peptik berlubang",
+    "ulser vulva",
+    "untut",
+    "urtikaria alergik",
+    "urtikaria papular",
+    "urtikaria sejuk",
+    "usus tersumbat",
+    "vaginitis atrofik",
+    "varis esofagus berdarah",
+    "venous insufficiency",
+    "virus imunodefisiensi simian",
+    "vulvar melanoma",
+    "wabak septisemik",
+    "ADHD",
+    "ADHD jenis kurang perhatian",
+    "AIDS felin",
+    "AIDS kucing",
+    "ALCAPA",
+    "Adenokarsinoma mukinus rektum",
+    "Adenokarsinoma sel jernih ovari",
+    "Agorafobia",
+    "Akrodermatitis kronik atrofikans",
+    "Alopesia",
+    "Alopesia areata",
+    "Amenorea",
+    "Anemia pramatang",
+    "Aneurisma septum interventrikular",
+    "Angina Prinzmetal",
+    "Arteriosklerosis intrakranial",
+    "Artritis bakteria",
+    "Artritis reumatoid",
+    "Atrofoderma vermikulata",
+    "Benign prostatic hyperplasia",
+    "Blok berkas cabang",
+    "Blok cabang berkas",
+    "COVID jangka panjang",
+    "Demam Mediterranean familial resesif autosom",
+    "Demam paratifoid",
+    "Dermatitis atopik yang degil",
+    "Dermatofibrosarkoma protuberans",
+    "Dispepsia",
+    "Distal myopathy jenis Tateyama",
+    "Empiema pleura",
+    "Ensefalitis subakut Rasmussen",
+    "Epiglotitis",
+    "Eritroderma iktiosiform kongenital",
+    "FIRES",
+    "Fibromatosis gingiva",
+    "Gangguan Hiperaktiviti Kurang Perhatian",
+    "Gangguan afektif bipolar jenis mania",
+    "Gangguan afektif bipolar manik",
+    "Gangguan afektif major",
+    "Gangguan distimik"
   ],
-  "failed": 2,
+  "failed": 17,
   "news": [
     {
-      "id": "c41973670a6e",
-      "title": "Enam kumpulan orang berisiko lebih tinggi untuk menghidap leukemia. - Vietnam.vn",
-      "published": "2026-12-18T02:47:10+00:00",
-      "summary": "Enam kumpulan orang berisiko lebih tinggi untuk menghidap leukemia.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fc0b602ca331",
+      "title": "Suara serak yang berterusan: Tanda amaran kanser laring. - Vietnam.vn",
+      "published": "2026-12-17T17:39:17+00:00",
+      "summary": "Suara serak yang berterusan: Tanda amaran kanser laring.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ENW8wa2QwcnZQRXg0ZDZyRk54aGFRQWlCYkUwR1ZZaWlydFdGT1dhM0VQaVpSN2FyeExLdm5VMklnaWk2U1VCclIwYkFtbENxRlZDSFd4M0FEOGNvQ1ljT0M0YXZab3lFMGZaZFZYa3AzSGh2OVVyblhsbnVnZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5"
         }
       ],
-      "query": "Sindrom mielodisplastik"
+      "query": "tumor malignan"
     },
     {
-      "id": "f536bb937a23",
-      "title": "Memantau pelaksanaan vaksinasi pneumokokus di 4 komun: Quang Trung, Doai Duong, Dam Thuy, dan Trung Khanh. - Vietnam.vn",
-      "published": "2026-12-18T14:33:44+00:00",
-      "summary": "Memantau pelaksanaan vaksinasi pneumokokus di 4 komun: Quang Trung, Doai Duong, Dam Thuy, dan Trung Khanh.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a05b1a43e7c9",
+      "title": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku. - Vietnam.vn",
+      "published": "2026-12-17T10:25:49+00:00",
+      "summary": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkI3RjJPZnRRbXpsZFhCSXlNSWZwTFhMa0pfZWdjWDJlbzlOelB2WklvdVV2d0tjMUUxTmpqUGtybk5kUkc5U09yLTJpQ09ZeEZQZG80aDNYczhBZjE5bkotS0p3NEJ1OUJ1OU9IVGNTSVo3SHY0VVZ5SUVJVkNVaGtUczRQTVZPTDlidXozc0JRNWhWcGF4a2lDc09sdzFMWWN4MDY3aFN5X1RzNnIzY0pWZmFHRFdIUEtBMmtfdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVlFrVUlnRWxkcF9FeUdtSlFIRzg3aXZBVmpZMjYxZ04yOE1YWmVTbFlFT1FCemNGamZpTExqcmQ3Wl9HQWxteGxvZjQ2NF95aU96d2NDXzlVdU11eHJJUjV0Z3pEOE5mTWp2akEzZVFwaUlLRTRZS19pLTRwSTlVcVFySjJqeEVlLU5FSE9OamJZS0J4WVRaeTUtVFRmcXlLVXAwU1Rublk?oc=5"
         }
       ],
-      "query": "anafilaksis"
+      "query": "tumor malignan"
     },
     {
-      "id": "0088ea7ab241",
-      "title": "Jangan memandang rendah kegatalan selepas mengambil ubat; risiko kejutan anafilaksis mengancam nyawa. - Vietnam.vn",
-      "published": "2026-12-18T11:44:39+00:00",
-      "summary": "Jangan memandang rendah kegatalan selepas mengambil ubat; risiko kejutan anafilaksis mengancam nyawa.&nbsp;&nbsp;Vietnam.vn",
+      "id": "634d2109434e",
+      "title": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND. - Vietnam.vn",
+      "published": "2026-12-16T23:21:45+00:00",
+      "summary": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS281bHhBaWtpazgyU1ZkdjRWLUxrb0VWb3ZuMmotUDJ4ZXZ4eWNHSGstcEZpUk5Rc2EzSC1zajhXajJDVGRfSm9NQmJqZ0lvdGRZdXlrLXZfYnI5V1lTclluU3pSR244bVRYWExkTEVtWTdmRGljQTh4akV0Mm1Rb1Z2dW1QOVpwN0Rkc24zUWFtbU8xZ281NkVaUjNCN0NS?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpBem1Ra2VCblpxRWRZcTF3V0dSTjlUQzlLV2pGSHFJRE5SUUkxRHVjTjQzX1NPRF9mSFJYcmh6Y2xnbk4wOWNHOEhFRXI2QjM1N3N4VnFHSzJoS1RFM0wyem5ieTFheGFWUmU0bE5EeGpVell4RTZJcFktUE44bDFHcmV0b3BiOWxmTFFRLWtVUTBlcjE1MVVsVG9UOXR1VXpUcG1xclk?oc=5"
         }
       ],
-      "query": "anafilaksis"
+      "query": "tumor malignan"
     },
     {
-      "id": "fd437e670052",
-      "title": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun. - Vietnam.vn",
-      "published": "2026-12-16T11:47:11+00:00",
-      "summary": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0067644f2170",
+      "title": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas. - Vietnam.vn",
+      "published": "2026-12-16T15:22:11+00:00",
+      "summary": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVkJBdkU1dWRua3V0R09YckhGZ0Z2ZExYZTVoOEM1VnlpYXlUdTY0US02U01rWXlaX2lJNmU0am5YRkFQeklhLVl5bENySGVIa2w5d0F2TDhqRkJYc25lMTQ5d1QzSkNLUHQ2LUJhekZEcndHNlVITW4ybzZZTnN4bkVyN0w2bGFkMThZ?oc=5"
         }
       ],
-      "query": "anafilaksis"
+      "query": "tumor malignan"
     },
     {
-      "id": "34430ac02629",
-      "title": "Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin - www.beritaharian.sg",
-      "published": "2026-12-19T07:48:12+00:00",
-      "summary": "Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin&nbsp;&nbsp;www.beritaharian.sg",
-      "sources": [
-        {
-          "name": "www.beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5"
-        }
-      ],
-      "query": "barah"
-    },
-    {
-      "id": "a7976ba20626",
-      "title": "Ibu hamil hidap barah jalani imbasan dibantu AI demi lindungi janin - www.beritaharian.sg",
-      "published": "2026-12-19T07:39:16+00:00",
-      "summary": "Ibu hamil hidap barah jalani imbasan dibantu AI demi lindungi janin&nbsp;&nbsp;www.beritaharian.sg",
-      "sources": [
-        {
-          "name": "www.beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnJZRmU4SU53eEVKM180cXM4dUNiMDNDSTdjZmJ0VzRZSEI1eHloWjFmUUZSaDdMbHliWVE5Nm5IUTA4dHFldE55R1gxZ0R1X3lfRkJBQVp2UDR3eWpzUWR6QWpGMHplSGJOZXdyZWk5Vi1qdlZqcXJ0elg4MWlSdUo5N25Tcl9NQkRyNzJGdkdUbGVSeDF4S21wRG1vckFTXzVVbDV2N0I?oc=5"
-        }
-      ],
-      "query": "barah"
-    },
-    {
-      "id": "063add2c997f",
-      "title": "Jangan Tolak Tawaran MRSM Atas Faktor Kewangan - Asyraf Wajdi - Newswav",
-      "published": "2026-12-18T11:20:51+00:00",
-      "summary": "Jangan Tolak Tawaran MRSM Atas Faktor Kewangan - Asyraf Wajdi&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUdWQVNzSm1CZWlvVzQ2dGxndmdWUWpab1h3bEVrbHBZOWN4UTk5cDhOS1dSSy1ObW5RUHdRRkN3d2xmWUJxLWhjU2NUQml4clRSMS1URWNJMVY2dUpSTGozM3EtRGd6ZF9FQWVyNU1nVVhRRlZZM1AzNnRpbmdTaTRJdERYeE1CT3JVN3BvSTVuejEyZUZGMVRiZlNrQkdOOXc?oc=5"
-        }
-      ],
-      "query": "barah"
-    },
-    {
-      "id": "3a996e14b938",
-      "title": "Pelajar Madrasah Aljunied tabah hadapi kehilangan ibu sebulan sebelum peperiksaan - www.beritaharian.sg",
-      "published": "2026-12-18T08:41:55+00:00",
-      "summary": "Pelajar Madrasah Aljunied tabah hadapi kehilangan ibu sebulan sebelum peperiksaan&nbsp;&nbsp;www.beritaharian.sg",
-      "sources": [
-        {
-          "name": "www.beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHdkWkdjLVhhc2ZCUm5YREZ1Q3FhQTlSYWtjekZEa0xudUp3RnZSRk04UGRWZG1reFhqMVJvRHFzMjR1a3ljOHZHR2NPMHlpVUpwY1BpWWRlUzRGbzVvakgtdkNETUhBeVVwQXNzWHoxdng5b2xyVXQ1RWxtVGxsS1NFb0dRazNacnVINVhtUS00TUpVQVRUQ3JmbVZROXdRZzl5YmN6VXQtUVphZVhqUA?oc=5"
-        }
-      ],
-      "query": "barah"
-    },
-    {
-      "id": "dfebd792a984",
-      "title": "Kecekalan Hafiy tanpa anggota badan sentuh hati Boss A - Harian Metro",
-      "published": "2026-12-13T14:02:46+00:00",
-      "summary": "Kecekalan Hafiy tanpa anggota badan sentuh hati Boss A&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSDc1ZXdjdVJ4TjdhaEFnMW1DenFlY1dEV3B6NDhhRXJvb0YtazhrczNpcEJ5U1lOVXE5cnBLRFRuMV9aR3dvX1FmUFkxMkVhb0tDMmhnc3B0TnVyTGkwZjJTTnVCdE1zRGZLRzlrX0hiZWh0V2JiTUtrWW1HRUJHanlKSEJWNmQ4YTNpN3NEUE1UUmoxNXR4ODVpS1pxNHZsbHfSAacBQVVfeXFMUGtKYm5GVTQ3ZEd3NlB3TjluYlVYcHRPMjVUZnBYZUNEbS12bG9rR2NQb2hyQTc5dmp2cUgyZHk1eXROaXVIaDZGZnJMR1FCd2FNSENFNXpRd3dTN3A2T0JvWHQzMDdkeTc0TWdtNmgzNWZDNXpwQnhUVFV3b1NudVJuNzIwTFZhZU94cUhkVE5hdmxuV2hrbWJCWUhld3BpS3ctUmsxY1U?oc=5"
-        }
-      ],
-      "query": "barah"
-    },
-    {
-      "id": "b4f3f2cdd6c2",
-      "title": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun - TRDI.my",
-      "published": "2026-12-18T21:46:27+00:00",
-      "summary": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXE1YllMTHg2VE1ESzdwQzJVcG9IRDhSOWRDWk5uNG55Z3VnVXlGSHJ2b0ZES0NDRVlta3lYYld1QkZBUVhyOXhoNUdFUGdYeWd5Zkh0UzFGNGpmRHpWbFQyaUt2T2IycXhYNzdyT1laOWJxX1EwR0hiUzR2TG5LZzNnLTRKck16?oc=5"
-        }
-      ],
-      "query": "batu karang"
-    },
-    {
-      "id": "7ad7000ff230",
-      "title": "Adam Lee Disahkan Ada Dua Batu Karang, Terpaksa Jalani Pembedahan – ‘Sakit Perut Ingat Gastrik’ - OHBULAN!",
-      "published": "2026-12-16T01:25:15+00:00",
-      "summary": "Adam Lee Disahkan Ada Dua Batu Karang, Terpaksa Jalani Pembedahan – ‘Sakit Perut Ingat Gastrik’&nbsp;&nbsp;OHBULAN!",
-      "sources": [
-        {
-          "name": "OHBULAN!",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXc5cFh5WVd1UGpQTDV4Zk1DTlZIRnBITG93eDhHem1jaHNmY3VCbG1RQS1NS29ReHU4S3dnbzFVMnFsZ2ZWOFFJc0R5NzVfeTR6LUkyVmJGUXhtTGRSMUtUanBJR2R0V3FqQTRuN3FFbjd2X0NVampEQS1PbktvWnhiRGt6VjRJMmtCS3JENXpNTmN4SVAxVy1fbjFCSEFwMDl5NmNkZ21sSExDVUZHQtIBuAFBVV95cUxPLUVJcWxYOEdFNzZ4bHJSWFVRMWVodjduaEhkcWZTWHNhWmxUSWpUR0swUzV0RE0wYXA1M3NndHp6eG0tam9JSG1RMzBwM3J6UTg4YlFMcHo5dTNmMWp0SGF3bS1nM0ZLdVpGcl9iS3NnbjZkUmhXZEhjTTl5ZThzV1RCYkV4ZGlEd1JEUjRrUmx2bEY3NFF0Mk1MQ2xySTNySW9qTUpVVnlmZ1dBSkxjaWQzOXp3QjJT?oc=5"
-        }
-      ],
-      "query": "batu karang"
-    },
-    {
-      "id": "d7b10b06da96",
-      "title": "Bangun Pagi Tak Boleh Nak Bergerak, Adam Lee Selamat Jalani Pembedahan Segera Buang Batu Karang - “Bahagian Perut Rasa…” - Gempak",
-      "published": "2026-12-15T04:50:00+00:00",
-      "summary": "Bangun Pagi Tak Boleh Nak Bergerak, Adam Lee Selamat Jalani Pembedahan Segera Buang Batu Karang - “Bahagian Perut Rasa…”&nbsp;&nbsp;Gempak",
-      "sources": [
-        {
-          "name": "Gempak",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa29MZnROUHdwaFVEcmUzWVBScXVOcU1pQzNlSGFLUXBCTXB3SUVxd2RwUTFyWXlyQ1ZvOUw0eXVxdmVvSzNhNTBFdWJrSFVIeVhXMjJtZHhNcG5MZ3ZXQjZFTGZMMGNJZ015d3FQRmJERU4tRGZDZWpXOElJX2JLaF96S09TV3ZBc2dQSG5qN1J0cHBGS1ZiNnROanQ4M2I4UGt2bnJDWWJSRm90S2ZaRkpJV3BEWmJjWUlNT3V3?oc=5"
-        }
-      ],
-      "query": "batu karang"
-    },
-    {
-      "id": "29b3db72e045",
-      "title": "Adam Lee kena batu karang selepas ABPBH, selamat jalani pembedahan - mStar",
-      "published": "2026-12-15T04:00:00+00:00",
-      "summary": "Adam Lee kena batu karang selepas ABPBH, selamat jalani pembedahan&nbsp;&nbsp;mStar",
-      "sources": [
-        {
-          "name": "mStar",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzBsT3hNNVpxVFRkaHFCanVGUWkwZjQ1N0lRNUhSUHdqTjFDdmVLUFV3cHB3OGZZZkxNcHZJbmVBSmN4aHRCbmxya0NLOGtoRnFRTjJVZFFSOUxSbjY2ODZfUzhITW9ZV3c1TzRxSUw1eVFkNmYtODZOckNudXIwU0swVFlUZWlLWlV5Q3N1eVZjLUx6WWhkdTlyNXlnREdfNmxQVEdkM0tJbnVYYnJrMkpudnBVRjJjQmx3?oc=5"
-        }
-      ],
-      "query": "batu karang"
-    },
-    {
-      "id": "3451bd7b8d61",
-      "title": "Cubaan seludup keluar 1.36 tan minyak masak gagal, dua lelaki ditahan - Newswav",
-      "published": "2026-12-14T15:15:02+00:00",
-      "summary": "Cubaan seludup keluar 1.36 tan minyak masak gagal, dua lelaki ditahan&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeG9uaC0yVGxsWXhSSkp1ZjV4em5sTTRYcm5WOHp6THFPaVoyUjRYOXVkZW9fcVFNQVpxVEZQYkZOZXFrdVRWMEt0SnE1Q1c4TElpS1F2SjhuRTRmVldNeGtTUVdRdGlSYmJnME1UeGlFcThDdm40eVBYS053UEdidGFxc3FPM09fSDk1TjBxVHF3RUd4ejA5eWJ6Z0M1cFJvNmF3cEpnVE1tSEozalE?oc=5"
-        }
-      ],
-      "query": "batu karang"
-    },
-    {
-      "id": "2127899da5d1",
-      "title": "Pankreatitis akut disebabkan oleh batu karang; sista ovari tambahan ditemui pada gadis muda. - Vietnam.vn",
-      "published": "2026-12-14T08:22:38+00:00",
-      "summary": "Pankreatitis akut disebabkan oleh batu karang; sista ovari tambahan ditemui pada gadis muda.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c1ac41630df7",
+      "title": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada. - Vietnam.vn",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTR6RHg0M0E4cTBNNGpQdmxFVFo4bVBJc1N5MVlGZG4zeG9hNlRVOWN5Wl96M3E1VDNuUHN0cVlSSU1mY0l2UlFjb01QT1hRQW5XemlBZnZYRTZvV3dLZHhJT01OdDRJdWgyYndLVXd6d0dXRk5heW1FU1NBNTY0dzNvanV2QU5nWTBMZDRZWmtkX09kdXVOVGFB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURnp3bkVtWm03bmVLQUxsblo1RjY5RFZWci1LdU5wa0RQbERBTktBZEQxSWRpY3ZRQ1FENS00ZVFUU2pqWGY5V0ZGRlBxUWZXMUdUVGRvaUR3dzJDdFhvVXhOc2hkQ0lucHlLa0dZS1ZuSzVMSUMtZEtwZkhzdXVoTEk2dzFUMm9zYjlSLVRGR1RhanJBYVlTNGFLdw?oc=5"
         }
       ],
-      "query": "batu karang"
+      "query": "tumor malignan"
     },
     {
-      "id": "7b39dacb5ac0",
-      "title": "Penyebab dalam makanan anda mungkin menyebabkan batu karang. - Vietnam.vn",
-      "published": "2026-12-13T08:36:10+00:00",
-      "summary": "Penyebab dalam makanan anda mungkin menyebabkan batu karang.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f5a39fdeac63",
+      "title": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam. - Vietnam.vn",
+      "published": "2026-12-14T01:43:04+00:00",
+      "summary": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOUNwWHZHbzJwOGR0M1J6cEEtenRLcEptZEluaVJ5aHhrbXJLNGFraEFTSTBMdnhoNmFnYV8xUmdsa2NUYnF1Zm1GVU5ncGFNYXo2bWVNSWxtUkZib1VzZDM0bTlkbEpQQkMxbUhlUzk4RHROQzd6elFKT2NyZEk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM01wMExzdDFFcXJGUzRHV0ZlSUlZSVFTbEtweFJvOWJzV284Y2FUZEw4bVNkZF80dlltS3VqOF9Ud1E3Z2VnV2g1aFI4VXNHWEZJTGc0XzBrRks4RENENFc2bVkzZTdTRFU2RThwYUhXdXNnU3V0NEtjWEl3d2pfOVNNUlV4NVpBdEE?oc=5"
         }
       ],
-      "query": "batu karang"
+      "query": "ulser peptik"
+    },
+    {
+      "id": "2f6ef682c9e5",
+      "title": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030 - Majlis Keselamatan Negara (MKN)",
+      "published": "2026-12-15T02:56:35+00:00",
+      "summary": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030&nbsp;&nbsp;Majlis Keselamatan Negara (MKN)",
+      "sources": [
+        {
+          "name": "Majlis Keselamatan Negara (MKN)",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDZlNVE1V0pUU2ItYmdadTgxa291eVJDRFZrOWpZUTZqZElUNUU5Xy1TSmtacGJGLXdlQnJSdkdpb1EzV193cEc3ek44akllVjg0b2d2RUdFRUl5OXp2MVRvVFJwWm1KQmxENTlnWUVfMkhndWFwRi1oQW8tQVJEQnhuOVNranhodmFFQmUteTVCX2luQy1RYzlKQlFSUU85cUpjZWYwbHJSblhzWDhQNV9GbUl2UWlLcTVmT2hBLVBWNjU1TTVuU2JOMHFYeHBFX0tN?oc=5"
+        }
+      ],
+      "query": "Artritis reumatoid"
+    },
+    {
+      "id": "e740ad30e73d",
+      "title": "Terapi di tengah lautan pasir Xinjiang | Sinar Harian - Sinar Harian",
+      "published": "2026-12-14T04:27:00+00:00",
+      "summary": "Terapi di tengah lautan pasir Xinjiang | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcEdWZktIZ3I0WElFQzNJYlRpOTJkMGt3MmE3LXZkbEtGVHpqQlR6am13UjRqckQ2WjR1aWdCUi1ibUV4bFJHcVJ0SlN6MzZUWVBrLUp1UFZ0OGlyVUZPcUpTQkRsb0l3T0Z5cGRzNGFfTzZIdExOcUtndjBYZGwweHNneVNTTVlZWlAtR09IYWZMWDR3Q1NOcTJtMXdGSm8teWcwTDBTNlYxbFhH0gFcQVVfeXFMUDE2MUR1Z2FtSjNpWDRmVWE1QmtXTEI5YlQ1MXdNSzZaSE1xZ1hpMlhURWRNRXp5QzJsem13MlBBbGM0WlNWUVBST2U0cFFMMVQ3VVFzYnZJQVU3Z1Q?oc=5"
+        }
+      ],
+      "query": "Artritis reumatoid"
     }
   ]
 }
