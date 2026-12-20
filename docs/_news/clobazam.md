@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clobazam. 10 indikasi diramal."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clobazam?">
-<strong>Clobazam</strong> kini mempunyai <strong>8 berita</strong> dan 10 indikasi diramal.
+<strong>Clobazam</strong> kini mempunyai <strong>9 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clobazam dengan berita kesiha
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (8)
+## Berita berkaitan (9)
+
+### [Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia](https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Kaitan: “FIRES” → indikasi ramalan “Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)” (L5)</span>
+
+Sumber: [The Sun Malaysia](https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5)
+
+---
 
 ### [Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5)
 

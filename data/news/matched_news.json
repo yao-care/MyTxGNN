@@ -1,8 +1,322 @@
 {
-  "last_updated": "2026-12-20T05:40:16.744265+00:00",
-  "total_count": 240,
-  "matched_count": 206,
+  "last_updated": "2026-12-20T11:10:20.394830+00:00",
+  "total_count": 225,
+  "matched_count": 207,
   "news": [
+    {
+      "id": "673c2c03c745",
+      "title": "Fresh out of jail and back in a white coat? Woman allegedly poses as doctor again at Serdang clinic",
+      "published": "2026-12-20T06:14:00+00:00",
+      "summary": "KUALA LUMPUR, Dec 20 — A 30-year-old woman recently released from prison allegedly passed herself off as a doctor again,...",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/20/fresh-out-of-jail-and-back-in-a-white-coat-woman-allegedly-poses-as-doctor-again-at-serdang-clinic/247896"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "222c36d9db5d",
+      "title": "Two killed after car plunges into ditch - The Sun Malaysia",
+      "published": "2026-12-20T01:42:15+00:00",
+      "summary": "Two killed after car plunges into ditch&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUFuQWNGRjFBYl9WRjVZNUtxbURYY3BJTG9IZDQ2SzNfRHR6VDZpM3lsei12UWFGek5fUHFLZDlGczZGYXRMQU51SG5odmpHclEzYnlQVFpkOVA4RkFOMGdLMVk1dUtqNWFZcDhxbDdjeWxMaTIwUTRYNFVqOHJxUURwV2ZWVUdMT01iLXNnQWNlMUJCR0E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "64b6b02a5993",
+      "title": "1. 2,000 Lembah Pantai families receive 2027 school aid - The Sun Malaysia",
+      "published": "2026-12-19T08:43:23+00:00",
+      "summary": "1. 2,000 Lembah Pantai families receive 2027 school aid&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWxZcHpFbzJ5RkFjX21CdFhGaFVBWWhMVmtFeWtjOG9BOGlWSFZFQk9PU1hVN051U05nWFpNQW1fazFmbUFWWTFOVmI2andxcC0xYTR0ZUw2aVVxTHZvNENSRktQZGRFZUdlRXlIQVlSNV9GVXEtMWpqZjhON1ZPcA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8774fd9a23b5",
+      "title": "Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia",
+      "published": "2026-12-19T06:05:56+00:00",
+      "summary": "Fahmi fires back at calls to name those behind alleged backdoor plot&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
+        }
+      ]
+    },
+    {
+      "id": "28fbab377053",
+      "title": "Umno to stay in Unity Govt until term ends - Ahmad Zahid - The Sun Malaysia",
+      "published": "2026-12-19T05:57:11+00:00",
+      "summary": "Umno to stay in Unity Govt until term ends - Ahmad Zahid&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWVUszNlU4M18tZFh0V2tnUlZ3dHRWajNzUWZGN3NMSGhxY2JuUEM4a2NDLVllRlptNV9tYWhvWEFsUzEyMkYtQUx5WElhbGxZUFRkTGNJaXdJUG56LVA0UVN4OENDM1pVa1hUVU5FRlNjWkpRcWJnZlZab3E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b0c6154c7b15",
+      "title": "Government urged to adopt waste-to-energy after Kayu Madang fire - Daily Express Malaysia",
+      "published": "2026-12-19T04:46:02+00:00",
+      "summary": "Government urged to adopt waste-to-energy after Kayu Madang fire&nbsp;&nbsp;Daily Express Malaysia",
+      "sources": [
+        {
+          "name": "Daily Express Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQndGeFpVMEs5NXl6cUllVndtZkJ6ZDVXYW82MjhDLXZ1eXo1ZVluc0Z4aXhXeGVqMnh4OUN5ZU5veG1JSXdYbE9tTWplYjdpWngweEpWMkxXVm0tSEpnWWNSbWd3Y0RPN3dacWVJcHJXWlFvUHgzQTZQT2w3QkRXcXBHZ0dIUHJVYXdPVTQ1NW9uYnFZcFBPNnJaRDFyQ3JLQWtPQUFnNVBGcFZUVTlia1ZtS2hDLXFjaERwbVQ5N196ZUtsQzhZNnVMQnhTUnpsNXV5NjBQLUJiVWNzZGhj?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "34cc2480b983",
+      "title": "tags - Sinar Daily",
+      "published": "2026-12-19T02:33:05+00:00",
+      "summary": "tags&nbsp;&nbsp;Sinar Daily",
+      "sources": [
+        {
+          "name": "Sinar Daily",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUXpqeGFDM0tPeE9rVEtOOE5XdXlVazlkOUxGLXFqd3c3VmxSZklwZVkxQ2dNSzFJbmNfWFp6aEp6MTVCcmhTUFl0NTdyOU1CRUY1WWI3UVVKNXpaYjNMSUpNQ1hYeGM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "38145b9002ef",
+      "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "The NHF offers Malaysia an opportunity to reform health care financing, improve efficiency, and mobilise new capital without immediately imposing additional financial obligations on taxpayers or the government. The post A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/a-national-health-fund-financing-health-care-reform-without-increasing-the-governments-financial-burden-dr-mohamed-rafick-khan/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b27ecf1c0282",
+      "title": "NPRA Received 15 Reports On Generic Spinal Anaesthetic Drug: MOH",
+      "published": "2026-12-18T07:29:14+00:00",
+      "summary": "MOH says NPRA received 15 reports on Bupispine, a generic spinal anaesthetic, from July to Nov 17, 2026. As yet, the reported incidents don't establish product/batch defects but NPRA may recommend appropriate actions if significant concerns are identified. The post NPRA Received 15 Reports On Generic Spinal Anaesthetic Drug: MOH appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/npra-received-15-reports-on-generic-spinal-anaesthetic-drug-moh/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4905c635458c",
+      "title": "Experts Want National Stroke Registry To Cover More Hospitals, Track Long-Term Outcomes",
+      "published": "2026-12-18T05:55:00+00:00",
+      "summary": "National Stroke Registry (NSR) leaders want wider hospital participation, better follow-up, and more indicators to determine whether stroke care is timely and equitable nationwide, saying NSR may be missing at least half of Malaysia’s actual stroke cases. The post Experts Want National Stroke Registry To Cover More Hospitals, Track Long-Term Outcomes appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/experts-want-national-stroke-registry-to-cover-more-hospitals-track-long-term-outcomes/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "26f863f215c0",
+      "title": "Malaysia Goes Against Eight Asean Countries That Have Banned Vapes, Says Seatca",
+      "published": "2026-12-18T05:52:59+00:00",
+      "summary": "The Southeast Asia Tobacco Control Alliance (Seatca) says Malaysia is going against eight Asean countries that banned vapes by renewing its liquid nicotine exemption. The group says Malaysia squandered a second chance to protect children from nicotine addiction. The post Malaysia Goes Against Eight Asean Countries That Have Banned Vapes, Says Seatca appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/malaysia-goes-against-eight-asean-countries-that-have-banned-vapes-says-seatca/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c1a6004e1c98",
+      "title": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star",
+      "published": "2026-12-18T05:44:00+00:00",
+      "summary": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires&nbsp;&nbsp;The Star",
+      "sources": [
+        {
+          "name": "The Star",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
+        }
+      ]
+    },
+    {
+      "id": "1e346a9753bd",
+      "title": "Dengue Vaccination Could Save Malaysia RM4 Billion Over 30 Years, Economic Model Suggests: AIG",
+      "published": "2026-12-18T03:30:00+00:00",
+      "summary": "Malaysia’s new Adult Immunisation Guidelines (AIG) say routine dengue vaccination can reduce symptomatic cases and hospitalisations, resulting in RM4 billion potential savings over 30 years from 2025. MOH’s latest CPG recommends dengue vaccination may be considered in all adults. The post Dengue Vaccination Could Save Malaysia RM4 Billion Over 30 Years, Economic Model Suggests: AIG appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/dengue-vaccination-could-save-malaysia-rm4-billion-over-30-years-economic-model-suggests-aig/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8f45ac0a7e84",
+      "title": "Open Letter To MOH, JPA, And Government",
+      "published": "2026-12-18T03:00:00+00:00",
+      "summary": "If doctors are genuinely as privileged as the parliamentary explanation appears to suggest, a comprehensive, transparent, and independently scrutinised analysis should present absolutely no difficulty. The post Open Letter To MOH, JPA, And Government — Specialist appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/open-letter-to-moh-jpa-and-government-specialist/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0ef25c5222e5",
+      "title": "How PTDs Can Help Rather Than Hinder Doctors",
+      "published": "2026-12-18T02:00:00+00:00",
+      "summary": "PTD officers should justify investments in our health workforce. Finding the money for it is above their pay grade because it's the job of politicians to make the necessary trade-offs. High-ranked PTD officers posted to MOH should serve at least 5 years. The post How PTDs Can Help Rather Than Hinder Doctors appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/how-ptds-can-help-rather-than-hinder-doctors/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "abc6cb7fd4c3",
+      "title": "Set Firm Date For Nationwide Vape Ban",
+      "published": "2026-12-17T09:41:24+00:00",
+      "summary": "The cost of further delays will be measured not only in the health of our younger generation but also in rising expenditure, preventable diseases, and additional pressure on an already overstretched health care system. The post Set Firm Date For Nationwide Vape Ban — MMA appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/set-firm-date-for-nationwide-vape-ban-mma/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0cab8effc5fb",
+      "title": "From National Heroes To National Liabilities: How Quickly They Have Forgotten Us",
+      "published": "2026-12-17T08:15:00+00:00",
+      "summary": "Throughout 2026, Malaysian public service doctors have been treated to a remarkable series of statements and administrative decisions. It is understandable that those who have never walked in our shoes may struggle to appreciate what we endure. The post From National Heroes To National Liabilities: How Quickly They Have Forgotten Us — Subspecialist appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/from-national-heroes-to-national-liabilities-how-quickly-they-have-forgotten-us-subspecialist/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d57da80c5899",
+      "title": "Madani’s Vape Legacy",
+      "published": "2026-12-17T07:00:00+00:00",
+      "summary": "As the months went by, it became increasingly difficult to shake off the impression that the Madani government was paying lip service to a vape and e-cigarette ban. At least KJ made a serious attempt to introduce a generational ban on both tobacco and vape. The post Madani’s Vape Legacy appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/madanis-vape-legacy/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ba2b3502fac2",
+      "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
+      "published": "2026-12-16T08:45:18+00:00",
+      "summary": "Seven families affected by fires, natural disasters receive aid&nbsp;&nbsp;Borneo Bulletin",
+      "sources": [
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5"
+        },
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPblhVbTdLQ29BQ21uZnc5RlRlcldmNHY4T3VVdFU4dEE4Yld0SzdQaFM4Y3pBcHZqSTVUZDJlU1pyMDJKV09ud2VIc2tlLTZqTFI4SlNjVHRrV3c0RmRQd19zZ1BrVERUSjNDREx2Y0c5X2dsMm9wbjVUV3N4VjlvMjEyQ3QwOWZuMHpvQ3JpSjVucVcybXZ1UzdDV1RyY1RneGRNb1RmN0k1SWdkenF2QW1JRm5idVBaQnRmMUtaWTFTM1ZPZGFrYg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
+        }
+      ]
+    },
+    {
+      "id": "2f6ef682c9e5",
+      "title": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030 - Majlis Keselamatan Negara (MKN)",
+      "published": "2026-12-15T02:56:35+00:00",
+      "summary": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030&nbsp;&nbsp;Majlis Keselamatan Negara (MKN)",
+      "sources": [
+        {
+          "name": "Majlis Keselamatan Negara (MKN)",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDZlNVE1V0pUU2ItYmdadTgxa291eVJDRFZrOWpZUTZqZElUNUU5Xy1TSmtacGJGLXdlQnJSdkdpb1EzV193cEc3ek44akllVjg0b2d2RUdFRUl5OXp2MVRvVFJwWm1KQmxENTlnWUVfMkhndWFwRi1oQW8tQVJEQnhuOVNranhodmFFQmUteTVCX2luQy1RYzlKQlFSUU85cUpjZWYwbHJSblhzWDhQNV9GbUl2UWlLcTVmT2hBLVBWNjU1TTVuU2JOMHFYeHBFX0tN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e740ad30e73d",
+      "title": "Terapi di tengah lautan pasir Xinjiang | Sinar Harian - Sinar Harian",
+      "published": "2026-12-14T04:27:00+00:00",
+      "summary": "Terapi di tengah lautan pasir Xinjiang | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcEdWZktIZ3I0WElFQzNJYlRpOTJkMGt3MmE3LXZkbEtGVHpqQlR6am13UjRqckQ2WjR1aWdCUi1ibUV4bFJHcVJ0SlN6MzZUWVBrLUp1UFZ0OGlyVUZPcUpTQkRsb0l3T0Z5cGRzNGFfTzZIdExOcUtndjBYZGwweHNneVNTTVlZWlAtR09IYWZMWDR3Q1NOcTJtMXdGSm8teWcwTDBTNlYxbFhH0gFcQVVfeXFMUDE2MUR1Z2FtSjNpWDRmVWE1QmtXTEI5YlQ1MXdNSzZaSE1xZ1hpMlhURWRNRXp5QzJsem13MlBBbGM0WlNWUVBST2U0cFFMMVQ3VVFzYnZJQVU3Z1Q?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c7f3f73af9c2",
+      "title": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka - Borneo Bulletin",
+      "published": "2026-12-14T01:00:57+00:00",
+      "summary": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka&nbsp;&nbsp;Borneo Bulletin",
+      "sources": [
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzFNMEQtcVdPZEhVMk03alhuT2I3U1RzZlRtOTZ6Z01tR0ttdFBhckFnZVV2QkF0d002UUhGLS1nVU9XX29Mc2wwSUJuRWJQcDZNWlVjNUZHTWgwbUNWZWhvb2RadlRrV3FCank0WHktS3IwRG91UUFhYS1NTUhrZzVhT3ZSbUpXQW9Fd2hKaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
+        }
+      ]
+    },
     {
       "id": "6274e033baed",
       "title": "Pakar mengatakan kanser gastrousus peringkat awal boleh sembuh sepenuhnya.",
@@ -61,19 +375,6 @@
       ]
     },
     {
-      "id": "bcffe50991dd",
-      "title": "Berhenti merokok: Sukar, tetapi sepenuhnya mungkin.",
-      "published": "2026-12-20T03:51:20+00:00",
-      "summary": "Berhenti merokok: Sukar, tetapi sepenuhnya mungkin.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yalNjeWZWRDM2RXlkUzlXeXYzTEdOUjhKZFFOWS1sbGpNdWxfRGFXSDZXb3NDV3dyVFFuZmh4c01PdlBjRndGdFFobHNIQWdnZnJUTVg0RHBRVXhOVUVBdjVqUzhqdVlkWDloSGxtYlBfZVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "e889cd0dfd6c",
       "title": "Bukan cuma satu hingga empat! Doktor kongsi mengenai kanser ‘stage 0’, peluang sembuh hampir 100 peratus",
       "published": "2026-12-20T03:30:00+00:00",
@@ -112,19 +413,6 @@
       ]
     },
     {
-      "id": "97ff3bdc19b4",
-      "title": "The rising cost of staying covered: How medical bills and car repairs tested Malaysia’s insurers in 2026",
-      "published": "2026-12-20T02:28:00+00:00",
-      "summary": "KUALA LUMPUR, Dec 20 — Malaysia’s insurance sectors, comprising life and general insurance, navigated a challenging oper...",
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/20/the-rising-cost-of-staying-covered-how-medical-bills-and-car-repairs-tested-malaysias-insurers-in-2026/247866"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "7d925318f1b8",
       "title": "Perubahan haid, perut kembung dan sakit ketika bersama? Awas, mungkin tanda kanser ginekologi | SinarPlus",
       "published": "2026-12-20T01:23:00+00:00",
@@ -144,19 +432,6 @@
       ]
     },
     {
-      "id": "7ad20bb17856",
-      "title": "Ujian getir buat Siti Nur Aqila - Berita Harian",
-      "published": "2026-12-20T00:33:30+00:00",
-      "summary": "Ujian getir buat Siti Nur Aqila&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT19UU09pdVpENURMMDdTb1ZTY2VWWlhpMDNjckthR05mTXRyeVhDS3c5T25Gd3NuSGppaDNzTEpuTHVkTFZqSktnQ1V2UDVKckJlNTV1dFRNSHZpanp5QVI4cVZ5YVVBR25jZHhoSTJUUDcwaEVQbV9NaVFMRHRVZWNyQWk1UUNKaDM3d052cWhGbVnSAZgBQVVfeXFMTkd5Q25KU05TX0lKMGY2S3hKTUV5QTJfU1lkUmlLM0Q4RmRRcThFMEhicnA2R1VpS3p6ckJ3TVdWaU82RUhvQko4RTQ3VE9qSnd0TFdDdUxySmdhRmxYYTF3MlZaMk9kMGkybEhNaTg2bGRKVWRoNk91YWR0bmd4MjIyQ2syZHdER1lCWlRYNVc5My13THJnc1c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a139ba3c50fa",
       "title": "Tulang belakang keluarga terlantar derita kanser usus, berat badan Siti Nur Aqila susut kepada 31 kilogram - Harian Metro",
       "published": "2026-12-20T00:14:57+00:00",
@@ -174,71 +449,6 @@
           "keyword": "kanser"
         }
       ]
-    },
-    {
-      "id": "d864c0818875",
-      "title": "Amaran: Virus RSV menyebabkan pneumonia dan kegagalan pernafasan yang teruk: Lebih 80% kanak-kanak mudah terdedah.",
-      "published": "2026-12-19T23:42:47+00:00",
-      "summary": "Amaran: Virus RSV menyebabkan pneumonia dan kegagalan pernafasan yang teruk: Lebih 80% kanak-kanak mudah terdedah.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1dhTHJFVVREWU1mNUpZcGpTTjhpQUQyWnY0SU55NFFWVm50djY4LVRXZ21mUGg1WnBqcWVtXzhZTUdrVWNhY1ZIU1Q4SUVsMUYySm1jSDJKeGNUWklfZW5tUkVJc185TVo2MUFZV1U2TFFxbUdNeXJVM0pmd0JtMTl6aXQtazFndEg5bF9IVVJTY240dWNJ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fb0022de8afc",
-      "title": "Dana cukup, Hariz Raif bakal jalani pemindahan sumsum tulang - Utusan Malaysia",
-      "published": "2026-12-19T23:27:00+00:00",
-      "summary": "Dana cukup, Hariz Raif bakal jalani pemindahan sumsum tulang&nbsp;&nbsp;Utusan Malaysia",
-      "sources": [
-        {
-          "name": "Utusan Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbmNLcV9iUWN2bUstUlRfY3NWZ256cVBnUFF3MnVDdEs5T2RnTmpSVURzSzRCUmJWWENHWC1JM0R3SHo1cUZkZkZvOHNqbFlnaWwtcHllRURTc1pLMG1VSHhJdUtrdUlIYU5Ob21KWkVDc2lpREo4OVB1dlNXOVBJVDRMRUFjWFE1bmlvcXhPZlkwRXZIUUlhRjBjNERUVnZfSEJRei1R?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9d413a137c31",
-      "title": "3 tabiat pra-makan yang membantu mengawal gula darah dengan lebih baik",
-      "published": "2026-12-19T18:45:21+00:00",
-      "summary": "3 tabiat pra-makan yang membantu mengawal gula darah dengan lebih baik&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMVpYVG9lM2R4bGQ2cnR4TWZkQ05oQXBmX3ZUM200bGdEeDYxWXZKV0I2U1JFaF9RWXRGS19iZzVtZHpwcU53WFRMbkJ0Q3lwcHJMaFdxTU43VkticWtlVGpJSUROc3dSTExCaFR4Sk1nNzJ6QWN2dk9CRjNQTUFiVm5DTnN3SWJyc3Rxdkx3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "28e9056629c3",
-      "title": "Saringan pranatal dan bayi baru lahir: Pengesanan awal untuk mengurangkan beban penyakit.",
-      "published": "2026-12-19T18:37:51+00:00",
-      "summary": "Saringan pranatal dan bayi baru lahir: Pengesanan awal untuk mengurangkan beban penyakit.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcDhTTXhQZ0RTRi1yZUMyLWhPUTNjR2pEdFJsZHN1d2d1RkF5dTZxMGJ5LU9BODdKZlpKREgyTm9TYkIwVm1Qa0xzWWQ4cnUzYmdlMkY0NXZJazBmZG9ZMEpYX08ydXJPeTBnV3EwNWs2Nkk5ams2YzFZRUtENnRoRXg3d2lGcDZnb0xwRXAxWXNDX0RLQm1UYV9R?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8b1338681ba5",
-      "title": "Menyokong impian ibu bapa untuk keluarga tentera.",
-      "published": "2026-12-19T18:37:48+00:00",
-      "summary": "Menyokong impian ibu bapa untuk keluarga tentera.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObDRGeWJleVdyU0Y3MkNRQnpOTFV5UmtRdlZQTVZKQmtQM0plMG5Peml2bnp0dzg5YlN4RERVYUZ1TGh6anlBRkxpakNKYWFzYmlVOXBxQWlRZFo2dEt2QWhPT0VSN3FTYmVSYnIwMHY4cXdKUVRSM2hudTBSd3NfaEFGZ3Q2U0J4bVpBVGpBdHQ3TFpo?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "ba6c44ef5496",
@@ -303,19 +513,6 @@
       ]
     },
     {
-      "id": "3006fab40195",
-      "title": "Menyokong keluarga tentera yang bergelut dengan ketidaksuburan untuk merealisasikan impian mereka menjadi ibu bapa.",
-      "published": "2026-12-19T15:31:23+00:00",
-      "summary": "Menyokong keluarga tentera yang bergelut dengan ketidaksuburan untuk merealisasikan impian mereka menjadi ibu bapa.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZXVRdHYtQjBVQlp4MWVlejVsdElObV9GMVUxSVN5QkNWZ2IwbTgyd0dGWUpYYjYxVHJZcDBXcm5kVzZCZVhHYkEyajByQkRLeVpmLXBoY0gySUpObE1CdUdBTDhUcGdfWmszd3hoTmx2SEFaVmFKSjRhU01neWRZU3UtNXo0SC12VFpoTTJFbkNmQnM3ZC1wNg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f6047f41a0bc",
       "title": "Menyediakan 2,000 saringan kanser percuma untuk wanita yang kurang bernasib baik.",
       "published": "2026-12-19T11:21:11+00:00",
@@ -339,19 +536,6 @@
       ]
     },
     {
-      "id": "49fdaee1d5c2",
-      "title": "Jangkitan virus respiratori syncytial (RSV) dalam kalangan kanak-kanak kecil dan implikasinya yang memerlukan perhatian.",
-      "published": "2026-12-19T14:33:50+00:00",
-      "summary": "Jangkitan virus respiratori syncytial (RSV) dalam kalangan kanak-kanak kecil dan implikasinya yang memerlukan perhatian.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUdVcXIxbEtkemRUOWpSRmxQTlUwNTU3ejYtZTRpNUw4clQzN3VNM2JsUnVVd2Y3QkFtY3dTN2ZoWG5zS1F2VVBtQzBjTUpVdGNMaEtjQUdGMFZYcDNTQzc3dC0wVEI5V3lJWnd4akd6WXBITU1TZk5Wd3lQbUNWczN0YVdiMzlXRGFsbXRIT3JkMzh3ck13ZGNGdHl5Y3hSUXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "e6269de5ebc4",
       "title": "Menyediakan 2,010 pemeriksaan kanser percuma untuk membantu wanita yang kurang bernasib baik melindungi kesihatan mereka secara proaktif.",
       "published": "2026-12-19T07:38:30+00:00",
@@ -369,19 +553,6 @@
           "keyword": "kanser"
         }
       ]
-    },
-    {
-      "id": "f3d6f4472c94",
-      "title": "Ambil langkah proaktif untuk mencegah penyakit dan melindungi kesihatan anda menjelang Tet.",
-      "published": "2026-12-19T07:16:31+00:00",
-      "summary": "Ambil langkah proaktif untuk mencegah penyakit dan melindungi kesihatan anda menjelang Tet.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmhWNE5JeGhhb2lWeXpxS2taSHFWNmlwMWNNMDNBRExmc1k4bDRkaTRCYTVYWDd2anpocXpIZnFMTXduYmdNMjNyeURsUGJScDdpNGgwWTU4dG1qdFdhWjZWZ1pTNjNTdnRxLUdEZDZTQjdfZFFnTlNIbTBzYkV0cVB6S2ktbzQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "10b6656c89f2",
@@ -441,32 +612,6 @@
       ]
     },
     {
-      "id": "58a6b7923c97",
-      "title": "RSV menimbulkan ancaman kepada bayi pramatang.",
-      "published": "2026-12-18T13:46:49+00:00",
-      "summary": "RSV menimbulkan ancaman kepada bayi pramatang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41LWIwZ3cwWTJRMTVDeXFMajhqTXB0ZFBUYW9zS2hZTFlCU1VadmlieDF0TXV3bzR6blZpY3dLVkFtUWphdzNiVVdwSlFMWWlzTGxiemFzNVdCMDRUbGtQMDE4QjVlemh3WDE0aW5uRUJWbjA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "38145b9002ef",
-      "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "The NHF offers Malaysia an opportunity to reform health care financing, improve efficiency, and mobilise new capital without immediately imposing additional financial obligations on taxpayers or the government. The post A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/a-national-health-fund-financing-health-care-reform-without-increasing-the-governments-financial-burden-dr-mohamed-rafick-khan/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "ff5a80d3fc37",
       "title": "Menderma lebih 2,210 saringan kanser kepada wanita yang kurang bernasib baik.",
       "published": "2026-12-18T08:00:00+00:00",
@@ -486,97 +631,6 @@
       ]
     },
     {
-      "id": "b27ecf1c0282",
-      "title": "NPRA Received 15 Reports On Generic Spinal Anaesthetic Drug: MOH",
-      "published": "2026-12-18T07:29:14+00:00",
-      "summary": "MOH says NPRA received 15 reports on Bupispine, a generic spinal anaesthetic, from July to Nov 17, 2026. As yet, the reported incidents don't establish product/batch defects but NPRA may recommend appropriate actions if significant concerns are identified. The post NPRA Received 15 Reports On Generic Spinal Anaesthetic Drug: MOH appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/npra-received-15-reports-on-generic-spinal-anaesthetic-drug-moh/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4905c635458c",
-      "title": "Experts Want National Stroke Registry To Cover More Hospitals, Track Long-Term Outcomes",
-      "published": "2026-12-18T05:55:00+00:00",
-      "summary": "National Stroke Registry (NSR) leaders want wider hospital participation, better follow-up, and more indicators to determine whether stroke care is timely and equitable nationwide, saying NSR may be missing at least half of Malaysia’s actual stroke cases. The post Experts Want National Stroke Registry To Cover More Hospitals, Track Long-Term Outcomes appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/experts-want-national-stroke-registry-to-cover-more-hospitals-track-long-term-outcomes/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "26f863f215c0",
-      "title": "Malaysia Goes Against Eight Asean Countries That Have Banned Vapes, Says Seatca",
-      "published": "2026-12-18T05:52:59+00:00",
-      "summary": "The Southeast Asia Tobacco Control Alliance (Seatca) says Malaysia is going against eight Asean countries that banned vapes by renewing its liquid nicotine exemption. The group says Malaysia squandered a second chance to protect children from nicotine addiction. The post Malaysia Goes Against Eight Asean Countries That Have Banned Vapes, Says Seatca appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/malaysia-goes-against-eight-asean-countries-that-have-banned-vapes-says-seatca/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1e346a9753bd",
-      "title": "Dengue Vaccination Could Save Malaysia RM4 Billion Over 30 Years, Economic Model Suggests: AIG",
-      "published": "2026-12-18T03:30:00+00:00",
-      "summary": "Malaysia’s new Adult Immunisation Guidelines (AIG) say routine dengue vaccination can reduce symptomatic cases and hospitalisations, resulting in RM4 billion potential savings over 30 years from 2025. MOH’s latest CPG recommends dengue vaccination may be considered in all adults. The post Dengue Vaccination Could Save Malaysia RM4 Billion Over 30 Years, Economic Model Suggests: AIG appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/dengue-vaccination-could-save-malaysia-rm4-billion-over-30-years-economic-model-suggests-aig/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8f45ac0a7e84",
-      "title": "Open Letter To MOH, JPA, And Government",
-      "published": "2026-12-18T03:00:00+00:00",
-      "summary": "If doctors are genuinely as privileged as the parliamentary explanation appears to suggest, a comprehensive, transparent, and independently scrutinised analysis should present absolutely no difficulty. The post Open Letter To MOH, JPA, And Government — Specialist appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/open-letter-to-moh-jpa-and-government-specialist/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0ef25c5222e5",
-      "title": "How PTDs Can Help Rather Than Hinder Doctors",
-      "published": "2026-12-18T02:00:00+00:00",
-      "summary": "PTD officers should justify investments in our health workforce. Finding the money for it is above their pay grade because it's the job of politicians to make the necessary trade-offs. High-ranked PTD officers posted to MOH should serve at least 5 years. The post How PTDs Can Help Rather Than Hinder Doctors appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/how-ptds-can-help-rather-than-hinder-doctors/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4abca8fe9b99",
-      "title": "Influenza A boleh menyebabkan komplikasi yang berbahaya.",
-      "published": "2026-12-17T15:23:50+00:00",
-      "summary": "Influenza A boleh menyebabkan komplikasi yang berbahaya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80SFB1dEdvVHdUNEVVWkE5ZUE5LUZveHhkN0NDN2c1WEtCWms5bldQckJTZ21vc01hSUEtTUJqOEVHNDNwVDRabU5pRWc1TjN6VmlZZG1DQlpoejl0VkRGT3hmY1pWaWN4TlU1UDFFckQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "26ab2440fe6e",
       "title": "Bilangan kes selesema semakin meningkat, dengan ramai pesakit memerlukan rawatan rapi.",
       "published": "2026-12-17T13:14:44+00:00",
@@ -594,58 +648,6 @@
           "keyword": "selesema"
         }
       ]
-    },
-    {
-      "id": "abc6cb7fd4c3",
-      "title": "Set Firm Date For Nationwide Vape Ban",
-      "published": "2026-12-17T09:41:24+00:00",
-      "summary": "The cost of further delays will be measured not only in the health of our younger generation but also in rising expenditure, preventable diseases, and additional pressure on an already overstretched health care system. The post Set Firm Date For Nationwide Vape Ban — MMA appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/set-firm-date-for-nationwide-vape-ban-mma/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0cab8effc5fb",
-      "title": "From National Heroes To National Liabilities: How Quickly They Have Forgotten Us",
-      "published": "2026-12-17T08:15:00+00:00",
-      "summary": "Throughout 2026, Malaysian public service doctors have been treated to a remarkable series of statements and administrative decisions. It is understandable that those who have never walked in our shoes may struggle to appreciate what we endure. The post From National Heroes To National Liabilities: How Quickly They Have Forgotten Us — Subspecialist appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/from-national-heroes-to-national-liabilities-how-quickly-they-have-forgotten-us-subspecialist/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d57da80c5899",
-      "title": "Madani’s Vape Legacy",
-      "published": "2026-12-17T07:00:00+00:00",
-      "summary": "As the months went by, it became increasingly difficult to shake off the impression that the Madani government was paying lip service to a vape and e-cigarette ban. At least KJ made a serious attempt to introduce a generational ban on both tobacco and vape. The post Madani’s Vape Legacy appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/madanis-vape-legacy/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "45a0cbcec606",
-      "title": "Berhati-hati dengan campak pada kanak-kanak kecil yang belum cukup umur untuk divaksin.",
-      "published": "2026-12-17T06:03:23+00:00",
-      "summary": "Berhati-hati dengan campak pada kanak-kanak kecil yang belum cukup umur untuk divaksin.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPal9DRW5vbFBKdTNPa0tYY0hxU0ZYSTRhTGlaaUY3TU13SExkQVJBTC1taldyN2E2TFVNY1VpRFp3UmZEWFBmQjZESDBqb19Jd0JmSEQwLV9mOWhYRTdubFpkbGp0Nkd3YWJpSVZqMmpxTVNSTXVibXh1T0pxTGVjUU9SZXF1UQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "24d3419513d7",
@@ -691,45 +693,6 @@
       ]
     },
     {
-      "id": "364b7d3978f3",
-      "title": "Adakah Fosfatase Alkali Tinggi Berbahaya? Paras dan Tanda Amaran - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Adakah Fosfatase Alkali Tinggi Berbahaya? Paras dan Tanda Amaran&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXVHY1hzakNKWExKVVBET2FqSUxqTkNkSkhKRXJzNVdpOEdWVkZ6RW56MFFGYTdjREhtcEJITldvS25DZnVPRmVhTVJpMVJhNTNMZEZiNmplQWY5aXoxSnREajVPXy1MMkxGMlhWZWFwSGpYbjFPLTRBN0dUSjk0S0xETXRUZmNjWGlSQURR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e0244ded29ee",
-      "title": "Lebih sebulan di bawah rawatan ECMO, seorang kanak-kanak berusia 6 tahun yang berada dalam keadaan kritikal akibat influenza A telah diselamatkan.",
-      "published": "2026-12-16T07:21:22+00:00",
-      "summary": "Lebih sebulan di bawah rawatan ECMO, seorang kanak-kanak berusia 6 tahun yang berada dalam keadaan kritikal akibat influenza A telah diselamatkan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPek91VUxzX1ptbkJ3UWRqTlJnTHVxWWtTUjlHcFVEUnZjQjlKNzcyQkNLYWJHTVk2Yk9oZldtTVNTSFN3Z0xaaklIcnRsZjZyTFRYS09OSldWclRfSGxVbW5rLWQyMnUtbE1DY3ZsMVAzUGtrQ2dfT2hCX2FrZkJjdVBiODdMNXQyS0ZOSC1CZzJaeFlRMDloR2Z3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b2568f9df43f",
-      "title": "Makanan sarapan pagi yang menggalakkan kesihatan hati",
-      "published": "2026-12-16T07:21:21+00:00",
-      "summary": "Makanan sarapan pagi yang menggalakkan kesihatan hati&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LU3NLQjVCQWtIV2dMdmR0cld0Qk56a1A4cnRqY28xNXB1NHVsWHpIYUlTcXBxdFBSQ3owRGFyMG00Y2FFR1hFVTJlcS1zN3U1TFBzaTQzdVZXMEFOUGZKR0hSUGVVY0k?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "819843fdb01b",
       "title": "Amerika Syarikat meluluskan ujian darah untuk membantu mengesan tanda-tanda awal kanser.",
       "published": "2026-12-15T08:00:00+00:00",
@@ -747,97 +710,6 @@
           "keyword": "kanser"
         }
       ]
-    },
-    {
-      "id": "fcbfd458f475",
-      "title": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3NPclBqM1ZVTW5uMnNMWUgxZXV6LXVpSEtzcE5fN2RlUWdfQ0FUVGFlSWhreFdvS01iX0M3TTdKZ0R6UFotbkJKYk1HOVB5aUlHTmFJX0k5NW5vejdOMWVuSS0yalRxaEhfRFlITHluWmVYb2F2SG1taDVsbHZtWUFLSXFPT3FUZk1sMGR3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8ce63a261cf8",
-      "title": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMMnhNWWE0b2FSTHlFUUIwNU9aSXRON0c1cW1rb3l2QWZiSUV5eWFTeURseGZjdUJNQUVyYTFjWHVteGlhemJXOFJtaEhHU1VlczNYcENwZ1lBVVBmVmZLMG9nRE5DRmN4REZybWk5RzhtblRUM3pUWGItX0p3dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c3334808084f",
-      "title": "Panduan Keselamatan Suplemen Vitamin K2: Ubat Penipis Darah - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Panduan Keselamatan Suplemen Vitamin K2: Ubat Penipis Darah&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlFmdUNXY0pZZVc1X2NUekZFOHNIUmltZEh2OFVwcno4d1h4YUgzYVpYQmxLdVZYTTNSTUprM01CM21UR0FIaUdKWWU4WFhPc0NUM2lfODRuRmE0RERTMUlRV2NTVkdJQlF3M0Y5OGZnNjFGOGhMZzZVNHFZSDdKNFRDZkpSWHlJWl9rM3lIX0NuZ1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "04d9d11de07e",
-      "title": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHkyYTMtS0xvNHpYZndCZndYMG8yREtmeVJnYkNkTW5ESG5fZ2xKakdEaF8xdm13ZGs4MnJGRHdhc0lVclF5QUxYems2M1lJbG1xbGluME95TzBETGtvWmR4RUVYa2hKR2RCbkpKaF82dnBUREFQNC1KUXdOVVRqTHUyYlFpR2hZNURvOU9R?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cb3a1fb41e58",
-      "title": "Ujian Darah Biasa: Peraturan Puasa untuk Setiap Ujian - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Ujian Darah Biasa: Peraturan Puasa untuk Setiap Ujian&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zdlNkMHVBenAwYnJpTU00N05BX2RQTWVabHJoNllpWU0yRmQtdFdHNTEyWVNsNVRuZ3JxQWZ1eHBzWWU1MjNiX2dpcnBIc1J6SWplcFlSaEtqNlhMeDFwVFZsbmFMdEpFd1huSmtoOWRlRHhBNzlj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b032dae8a1c7",
-      "title": "Julat Normal untuk Fosfatase Alkali | Panduan ALP - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Julat Normal untuk Fosfatase Alkali | Panduan ALP&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaHBGc1NjdVlmN1drZzJpV3l0SEcxZldhWjZQazVfR3FvMWJXVlJTX3BhUVRudG8xQTVla0dZZTlYOVA1SGVxVjZrUGs5WEZHOFpTWjRTbUlBZmppYTFKVzRybm9hNTJLaDZZbkRRRFBFdF9EcTV0MC1SSEFZeTZNbnVraDZrMVlDTlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "98946e90f9eb",
-      "title": "Influenza bermusim boleh menyebabkan komplikasi jantung dan otak, mengancam nyawa.",
-      "published": "2026-12-14T07:23:37+00:00",
-      "summary": "Influenza bermusim boleh menyebabkan komplikasi jantung dan otak, mengancam nyawa.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczRMRHpCWHU1ZWVtMU8zeGtiTGMtX0w1ekU3OWZtN2x4UUpvWjYwUFBlN0xaWi1sck9uMWxXUHlKdVhnQ0pra0dYUjVRVlJ3MUd3cWRUNi1fVlpIdkN5ZjFUUkpiWWRUU3FQVkNqRDdybHoyUndMSzNpd295Z1FLMUxzN1lHNG8?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "fc0b602ca331",
@@ -1503,25 +1375,6 @@
       ]
     },
     {
-      "id": "c1a6004e1c98",
-      "title": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star",
-      "published": "2026-12-18T05:44:00+00:00",
-      "summary": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires&nbsp;&nbsp;The Star",
-      "sources": [
-        {
-          "name": "The Star",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES"
-        }
-      ]
-    },
-    {
       "id": "101fcb0729e8",
       "title": "PERANG TIMUR TENGAH: Harga minyak susut, namun serangan terhadap kapal cetus semula kebimbangan bekalan - BERITA Mediacorp",
       "published": "2026-12-18T03:39:26+00:00",
@@ -1575,48 +1428,6 @@
           "type": "indication",
           "name": "anxiety",
           "keyword": "Kebimbangan"
-        }
-      ]
-    },
-    {
-      "id": "ba2b3502fac2",
-      "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
-      "published": "2026-12-16T08:45:18+00:00",
-      "summary": "Seven families affected by fires, natural disasters receive aid&nbsp;&nbsp;Borneo Bulletin",
-      "sources": [
-        {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5"
-        },
-        {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPblhVbTdLQ29BQ21uZnc5RlRlcldmNHY4T3VVdFU4dEE4Yld0SzdQaFM4Y3pBcHZqSTVUZDJlU1pyMDJKV09ud2VIc2tlLTZqTFI4SlNjVHRrV3c0RmRQd19zZ1BrVERUSjNDREx2Y0c5X2dsMm9wbjVUV3N4VjlvMjEyQ3QwOWZuMHpvQ3JpSjVucVcybXZ1UzdDV1RyY1RneGRNb1RmN0k1SWdkenF2QW1JRm5idVBaQnRmMUtaWTFTM1ZPZGFrYg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES"
-        }
-      ]
-    },
-    {
-      "id": "c7f3f73af9c2",
-      "title": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka - Borneo Bulletin",
-      "published": "2026-12-14T01:00:57+00:00",
-      "summary": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka&nbsp;&nbsp;Borneo Bulletin",
-      "sources": [
-        {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzFNMEQtcVdPZEhVMk03alhuT2I3U1RzZlRtOTZ6Z01tR0ttdFBhckFnZVV2QkF0d002UUhGLS1nVU9XX29Mc2wwSUJuRWJQcDZNWlVjNUZHTWgwbUNWZWhvb2RadlRrV3FCank0WHktS3IwRG91UUFhYS1NTUhrZzVhT3ZSbUpXQW9Fd2hKaw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES"
         }
       ]
     },

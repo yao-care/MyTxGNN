@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T05:38:36.876529",
+  "fetched": "2026-12-20T11:08:41.826276",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 12,
+  "total_items": 11,
   "items": [
     {
       "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
@@ -110,23 +110,13 @@
       "keywords_matched": []
     },
     {
-      "title": "They help breast cancer survivors, now a Sarawak support group needs help of its own after burglars strike",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/20/they-help-breast-cancer-survivors-now-a-sarawak-support-group-needs-help-of-its-own-after-burglars-strike/247869",
+      "title": "Fresh out of jail and back in a white coat? Woman allegedly poses as doctor again at Serdang clinic",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/20/fresh-out-of-jail-and-back-in-a-white-coat-woman-allegedly-poses-as-doctor-again-at-serdang-clinic/247896",
       "source": "Malay Mail",
-      "published": "2026-12-20T02:39:00",
-      "summary": "KUCHING, Dec 20 — The Sarawak Breast Cancer Support Group (SBCSG) is appealing for public donations after its centre was...",
+      "published": "2026-12-20T06:14:00",
+      "summary": "KUALA LUMPUR, Dec 20 — A 30-year-old woman recently released from prison allegedly passed herself off as a doctor again,...",
       "keywords_matched": [
-        "cancer"
-      ]
-    },
-    {
-      "title": "The rising cost of staying covered: How medical bills and car repairs tested Malaysia’s insurers in 2026",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/20/the-rising-cost-of-staying-covered-how-medical-bills-and-car-repairs-tested-malaysias-insurers-in-2026/247866",
-      "source": "Malay Mail",
-      "published": "2026-12-20T02:28:00",
-      "summary": "KUALA LUMPUR, Dec 20 — Malaysia’s insurance sectors, comprising life and general insurance, navigated a challenging oper...",
-      "keywords_matched": [
-        "medical"
+        "doctor"
       ]
     }
   ]
