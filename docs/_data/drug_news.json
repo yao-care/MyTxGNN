@@ -135,12 +135,17 @@
     {
       "url": "/news/cefoperazone/",
       "title": "Berita berkaitan Cefoperazone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/gout/",
       "title": "Berita berkaitan gout",
       "count": 2
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Berita berkaitan penyakit meningokokus (meningococcal infection)",
+      "count": 1
     }
   ],
   "/drugs/chlordiazepoxide/": [

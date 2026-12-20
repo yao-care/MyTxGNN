@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T16:20:12.384925+00:00",
-  "count": 208,
+  "generated": "2026-12-20T20:19:22.792287+00:00",
+  "count": 209,
   "news": [
     {
       "id": "c3a45e300434",
@@ -28,6 +28,31 @@
               "slug": "streptokinase",
               "name": "Streptokinase",
               "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dc610b51028",
+      "title": "Penyakit meningokokus adalah berbahaya kerana simptom-simptomnya, seperti demam dan sakit kepala, mudah diabaikan.",
+      "published": "2026-12-19T13:20:20+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRkJudHBNSlpDVEtMRF95T2t0a01PZThHbGZRcDZrNTJmT0JOVlVTUlJHLVdsQW45dlFUUjdtVFluTUd0a0VPR2FLcC0tSk5rdHQxRWZFTldfem9ua2JMTVJyX0JjOUh5dllWSVR3VGRCbll0cDBLWDNuNVJlU01OU1Q4c0h3VXdBeUtyR1IwRTllZ040SWRhWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "penyakit meningokokus",
+          "related_drugs": [
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
             }
           ]
         }
