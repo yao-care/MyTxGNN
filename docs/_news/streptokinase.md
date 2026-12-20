@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Streptokinase. 5 indikasi diramal."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan Streptokinase
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Streptokinase?">
-<strong>Streptokinase</strong> kini mempunyai <strong>6 berita</strong> dan 5 indikasi diramal.
+<strong>Streptokinase</strong> kini mempunyai <strong>7 berita</strong> dan 5 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Streptokinase dengan berita k
 <p><a href="{{ '/drugs/streptokinase/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (7)
+
+### [Hospital Besar Tam Minh Duc mengemas kini pengetahuannya tentang pengimejan diagnostik, penyakit kardiovaskular dan diabetes.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlBxNnJoRG5HaUFMSFU3Wkp4YVNMdUNFUkJQWWFmakNlTWcwMVlCdHp3Tl9Gb2RUa2NvWlF3VHRaUy1Xcnk3bTFtTTNJRlRNUHZ4WHFtUnZoaGkwVlZwNGRnYm5RMzhNM2R6eE9hd2lOTVRSdml3cWN6RmlwNHppckhBTDhnVnJjMkY5MWxscUNMSVBUOGhSenR4bTBBTjJVc1VaV09kckx1c1BjeWhMTVNuS05PeFpkUkF2a3RMVDgzdHM1M0R6Mg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Penyakit kardiovaskular</span>
+
+<span class="news-basis">Kaitan: “Penyakit kardiovaskular” → indikasi ramalan “peripheral vascular disease” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlBxNnJoRG5HaUFMSFU3Wkp4YVNMdUNFUkJQWWFmakNlTWcwMVlCdHp3Tl9Gb2RUa2NvWlF3VHRaUy1Xcnk3bTFtTTNJRlRNUHZ4WHFtUnZoaGkwVlZwNGRnYm5RMzhNM2R6eE9hd2lOTVRSdml3cWN6RmlwNHppckhBTDhnVnJjMkY5MWxscUNMSVBUOGhSenR4bTBBTjJVc1VaV09kckx1c1BjeWhMTVNuS05PeFpkUkF2a3RMVDgzdHM1M0R6Mg?oc=5)
+
+---
 
 ### [Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5)
 

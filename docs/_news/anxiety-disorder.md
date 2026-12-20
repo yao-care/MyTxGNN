@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan gangguan kebimbangan (anxiety disorder)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang gangguan kebimbangan (anxiety disorder). 1 berita, 4 ubat berkaitan."
+description: "Berita kesihatan tentang gangguan kebimbangan (anxiety disorder). 1 berita, 6 ubat berkaitan."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan gangguan kebimbangan (anxiety disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan gangguan kebimbangan (anxiety disorder)?">
-<strong>gangguan kebimbangan (anxiety disorder)</strong> kini mempunyai <strong>1 berita</strong> dan 4 ubat berkaitan.
+<strong>gangguan kebimbangan (anxiety disorder)</strong> kini mempunyai <strong>1 berita</strong> dan 6 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">

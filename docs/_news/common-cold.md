@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan selesema (common cold)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang selesema (common cold). 17 berita, 4 ubat berkaitan."
+description: "Berita kesihatan tentang selesema (common cold). 18 berita, 4 ubat berkaitan."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan selesema (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan selesema (common cold)?">
-<strong>selesema (common cold)</strong> kini mempunyai <strong>17 berita</strong> dan 4 ubat berkaitan.
+<strong>selesema (common cold)</strong> kini mempunyai <strong>18 berita</strong> dan 4 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “selesema” dan me
 </ul>
 </div>
 
-## Berita berkaitan (17)
+## Berita berkaitan (18)
+
+### [Bilangan kes selesema semakin meningkat, dengan ramai pesakit memerlukan rawatan rapi.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFZuUlQzTXgyZ1Ywc3hTUVVvRHRXYTNiR2lIRVpEV01ReC1ORmMxY2ZBb2NsODJQcks0OUZIN1lnQXFGWHktcEd0QnI2eGhuU3lhUDZ6dEw0VVRDOFdvZ1FIdHhYUW9vTEdMVkJtM0RfVHRsYTVSQjdON2ZsRDZPU3YwWWhIYjBKWXR2V3RORTZKdDJCeFlraWU0aw?oc=5)
+
+2026-12-17
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFZuUlQzTXgyZ1Ywc3hTUVVvRHRXYTNiR2lIRVpEV01ReC1ORmMxY2ZBb2NsODJQcks0OUZIN1lnQXFGWHktcEd0QnI2eGhuU3lhUDZ6dEw0VVRDOFdvZ1FIdHhYUW9vTEdMVkJtM0RfVHRsYTVSQjdON2ZsRDZPU3YwWWhIYjBKWXR2V3RORTZKdDJCeFlraWU0aw?oc=5)
+
+---
 
 ### [Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5)
 

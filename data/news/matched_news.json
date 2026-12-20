@@ -1,30 +1,101 @@
 {
-  "last_updated": "2026-12-20T00:01:25.002343+00:00",
-  "total_count": 204,
-  "matched_count": 188,
+  "last_updated": "2026-12-20T11:10:20.394830+00:00",
+  "total_count": 225,
+  "matched_count": 207,
   "news": [
     {
-      "id": "94344a1026c9",
-      "title": "Three health workers, patient hurt in attack at Selangor hospital emergency unit",
-      "published": "2026-12-19T09:50:00+00:00",
-      "summary": "SHAH ALAM, Dec 19 — Three healthcare workers and a patient sustained minor injuries after being assaulted by a patient a...",
+      "id": "673c2c03c745",
+      "title": "Fresh out of jail and back in a white coat? Woman allegedly poses as doctor again at Serdang clinic",
+      "published": "2026-12-20T06:14:00+00:00",
+      "summary": "KUALA LUMPUR, Dec 20 — A 30-year-old woman recently released from prison allegedly passed herself off as a doctor again,...",
       "sources": [
         {
           "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/19/three-health-workers-patient-hurt-in-attack-at-selangor-hospital-emergency-unit/247823"
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/20/fresh-out-of-jail-and-back-in-a-white-coat-woman-allegedly-poses-as-doctor-again-at-serdang-clinic/247896"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "bcbd93c5c69c",
-      "title": "Fewer students, more clinics: What Sarawak’s 2025 education and health numbers show",
-      "published": "2026-12-19T09:08:00+00:00",
-      "summary": "KUCHING, Dec 19 — Sarawak recorded three additional schools last year, bringing the total to 1,504, although student enr...",
+      "id": "222c36d9db5d",
+      "title": "Two killed after car plunges into ditch - The Sun Malaysia",
+      "published": "2026-12-20T01:42:15+00:00",
+      "summary": "Two killed after car plunges into ditch&nbsp;&nbsp;The Sun Malaysia",
       "sources": [
         {
-          "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/19/fewer-students-more-clinics-what-sarawaks-2025-education-and-health-numbers-show/247813"
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUFuQWNGRjFBYl9WRjVZNUtxbURYY3BJTG9IZDQ2SzNfRHR6VDZpM3lsei12UWFGek5fUHFLZDlGczZGYXRMQU51SG5odmpHclEzYnlQVFpkOVA4RkFOMGdLMVk1dUtqNWFZcDhxbDdjeWxMaTIwUTRYNFVqOHJxUURwV2ZWVUdMT01iLXNnQWNlMUJCR0E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "64b6b02a5993",
+      "title": "1. 2,000 Lembah Pantai families receive 2027 school aid - The Sun Malaysia",
+      "published": "2026-12-19T08:43:23+00:00",
+      "summary": "1. 2,000 Lembah Pantai families receive 2027 school aid&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWxZcHpFbzJ5RkFjX21CdFhGaFVBWWhMVmtFeWtjOG9BOGlWSFZFQk9PU1hVN051U05nWFpNQW1fazFmbUFWWTFOVmI2andxcC0xYTR0ZUw2aVVxTHZvNENSRktQZGRFZUdlRXlIQVlSNV9GVXEtMWpqZjhON1ZPcA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8774fd9a23b5",
+      "title": "Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia",
+      "published": "2026-12-19T06:05:56+00:00",
+      "summary": "Fahmi fires back at calls to name those behind alleged backdoor plot&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
+        }
+      ]
+    },
+    {
+      "id": "28fbab377053",
+      "title": "Umno to stay in Unity Govt until term ends - Ahmad Zahid - The Sun Malaysia",
+      "published": "2026-12-19T05:57:11+00:00",
+      "summary": "Umno to stay in Unity Govt until term ends - Ahmad Zahid&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWVUszNlU4M18tZFh0V2tnUlZ3dHRWajNzUWZGN3NMSGhxY2JuUEM4a2NDLVllRlptNV9tYWhvWEFsUzEyMkYtQUx5WElhbGxZUFRkTGNJaXdJUG56LVA0UVN4OENDM1pVa1hUVU5FRlNjWkpRcWJnZlZab3E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b0c6154c7b15",
+      "title": "Government urged to adopt waste-to-energy after Kayu Madang fire - Daily Express Malaysia",
+      "published": "2026-12-19T04:46:02+00:00",
+      "summary": "Government urged to adopt waste-to-energy after Kayu Madang fire&nbsp;&nbsp;Daily Express Malaysia",
+      "sources": [
+        {
+          "name": "Daily Express Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQndGeFpVMEs5NXl6cUllVndtZkJ6ZDVXYW82MjhDLXZ1eXo1ZVluc0Z4aXhXeGVqMnh4OUN5ZU5veG1JSXdYbE9tTWplYjdpWngweEpWMkxXVm0tSEpnWWNSbWd3Y0RPN3dacWVJcHJXWlFvUHgzQTZQT2w3QkRXcXBHZ0dIUHJVYXdPVTQ1NW9uYnFZcFBPNnJaRDFyQ3JLQWtPQUFnNVBGcFZUVTlia1ZtS2hDLXFjaERwbVQ5N196ZUtsQzhZNnVMQnhTUnpsNXV5NjBQLUJiVWNzZGhj?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "34cc2480b983",
+      "title": "tags - Sinar Daily",
+      "published": "2026-12-19T02:33:05+00:00",
+      "summary": "tags&nbsp;&nbsp;Sinar Daily",
+      "sources": [
+        {
+          "name": "Sinar Daily",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUXpqeGFDM0tPeE9rVEtOOE5XdXlVazlkOUxGLXFqd3c3VmxSZklwZVkxQ2dNSzFJbmNfWFp6aEp6MTVCcmhTUFl0NTdyOU1CRUY1WWI3UVVKNXpaYjNMSUpNQ1hYeGM?oc=5"
         }
       ],
       "matched_keywords": []
@@ -82,6 +153,25 @@
       "matched_keywords": []
     },
     {
+      "id": "c1a6004e1c98",
+      "title": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star",
+      "published": "2026-12-18T05:44:00+00:00",
+      "summary": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires&nbsp;&nbsp;The Star",
+      "sources": [
+        {
+          "name": "The Star",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
+        }
+      ]
+    },
+    {
       "id": "1e346a9753bd",
       "title": "Dengue Vaccination Could Save Malaysia RM4 Billion Over 30 Years, Economic Model Suggests: AIG",
       "published": "2026-12-18T03:30:00+00:00",
@@ -119,44 +209,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "fc0b602ca331",
-      "title": "Suara serak yang berterusan: Tanda amaran kanser laring.",
-      "published": "2026-12-17T17:39:17+00:00",
-      "summary": "Suara serak yang berterusan: Tanda amaran kanser laring.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
-        }
-      ]
-    },
-    {
-      "id": "a05b1a43e7c9",
-      "title": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.",
-      "published": "2026-12-17T10:25:49+00:00",
-      "summary": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVlFrVUlnRWxkcF9FeUdtSlFIRzg3aXZBVmpZMjYxZ04yOE1YWmVTbFlFT1FCemNGamZpTExqcmQ3Wl9HQWxteGxvZjQ2NF95aU96d2NDXzlVdU11eHJJUjV0Z3pEOE5mTWp2akEzZVFwaUlLRTRZS19pLTRwSTlVcVFySjJqeEVlLU5FSE9OamJZS0J4WVRaeTUtVFRmcXlLVXAwU1Rublk?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
-        }
-      ]
     },
     {
       "id": "abc6cb7fd4c3",
@@ -198,53 +250,25 @@
       "matched_keywords": []
     },
     {
-      "id": "634d2109434e",
-      "title": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND.",
-      "published": "2026-12-16T23:21:45+00:00",
-      "summary": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ba2b3502fac2",
+      "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
+      "published": "2026-12-16T08:45:18+00:00",
+      "summary": "Seven families affected by fires, natural disasters receive aid&nbsp;&nbsp;Borneo Bulletin",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpBem1Ra2VCblpxRWRZcTF3V0dSTjlUQzlLV2pGSHFJRE5SUUkxRHVjTjQzX1NPRF9mSFJYcmh6Y2xnbk4wOWNHOEhFRXI2QjM1N3N4VnFHSzJoS1RFM0wyem5ieTFheGFWUmU0bE5EeGpVell4RTZJcFktUE44bDFHcmV0b3BiOWxmTFFRLWtVUTBlcjE1MVVsVG9UOXR1VXpUcG1xclk?oc=5"
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5"
+        },
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPblhVbTdLQ29BQ21uZnc5RlRlcldmNHY4T3VVdFU4dEE4Yld0SzdQaFM4Y3pBcHZqSTVUZDJlU1pyMDJKV09ud2VIc2tlLTZqTFI4SlNjVHRrV3c0RmRQd19zZ1BrVERUSjNDREx2Y0c5X2dsMm9wbjVUV3N4VjlvMjEyQ3QwOWZuMHpvQ3JpSjVucVcybXZ1UzdDV1RyY1RneGRNb1RmN0k1SWdkenF2QW1JRm5idVBaQnRmMUtaWTFTM1ZPZGFrYg?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
-        }
-      ]
-    },
-    {
-      "id": "0067644f2170",
-      "title": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas.",
-      "published": "2026-12-16T15:22:11+00:00",
-      "summary": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVkJBdkU1dWRua3V0R09YckhGZ0Z2ZExYZTVoOEM1VnlpYXlUdTY0US02U01rWXlaX2lJNmU0am5YRkFQeklhLVl5bENySGVIa2w5d0F2TDhqRkJYc25lMTQ5d1QzSkNLUHQ2LUJhekZEcndHNlVITW4ybzZZTnN4bkVyN0w2bGFkMThZ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c1ac41630df7",
-      "title": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada.",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURnp3bkVtWm03bmVLQUxsblo1RjY5RFZWci1LdU5wa0RQbERBTktBZEQxSWRpY3ZRQ1FENS00ZVFUU2pqWGY5V0ZGRlBxUWZXMUdUVGRvaUR3dzJDdFhvVXhOc2hkQ0lucHlLa0dZS1ZuSzVMSUMtZEtwZkhzdXVoTEk2dzFUMm9zYjlSLVRGR1RhanJBYVlTNGFLdw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumor malignan"
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
         }
       ]
     },
@@ -275,17 +299,493 @@
       "matched_keywords": []
     },
     {
-      "id": "f5a39fdeac63",
-      "title": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam.",
-      "published": "2026-12-14T01:43:04+00:00",
-      "summary": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c7f3f73af9c2",
+      "title": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka - Borneo Bulletin",
+      "published": "2026-12-14T01:00:57+00:00",
+      "summary": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka&nbsp;&nbsp;Borneo Bulletin",
+      "sources": [
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzFNMEQtcVdPZEhVMk03alhuT2I3U1RzZlRtOTZ6Z01tR0ttdFBhckFnZVV2QkF0d002UUhGLS1nVU9XX29Mc2wwSUJuRWJQcDZNWlVjNUZHTWgwbUNWZWhvb2RadlRrV3FCank0WHktS3IwRG91UUFhYS1NTUhrZzVhT3ZSbUpXQW9Fd2hKaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
+        }
+      ]
+    },
+    {
+      "id": "6274e033baed",
+      "title": "Pakar mengatakan kanser gastrousus peringkat awal boleh sembuh sepenuhnya.",
+      "published": "2026-12-20T05:08:17+00:00",
+      "summary": "Pakar mengatakan kanser gastrousus peringkat awal boleh sembuh sepenuhnya.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM01wMExzdDFFcXJGUzRHV0ZlSUlZSVFTbEtweFJvOWJzV284Y2FUZEw4bVNkZF80dlltS3VqOF9Ud1E3Z2VnV2g1aFI4VXNHWEZJTGc0XzBrRks4RENENFc2bVkzZTdTRFU2RThwYUhXdXNnU3V0NEtjWEl3d2pfOVNNUlV4NVpBdEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNG5NUFNQd1dyU0lOV0FmU3RLZDlVb2FVWlBQWGktU1lSRWV1dnBtd2hIc0l5NlNFcU5FZUx1TzRpdTRkTmtUcXZrQjgzTXdPRVBBQlUxVUt2OGY1elVOa0ZkSTNKV0tjQmtyVEFiNWxUbW9nWTVUQVF3SVBsTHd6V3IyNXExUklxLVk5cXJsZTBncWljeTBVZUFRRUMtVUdNd1E?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "28e13dac14bd",
+      "title": "Lebih 2,000 wanita kurang bernasib baik menerima pemeriksaan kanser percuma.",
+      "published": "2026-12-20T04:49:00+00:00",
+      "summary": "Lebih 2,000 wanita kurang bernasib baik menerima pemeriksaan kanser percuma.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORDZKS0FmUkpSSXdTanRCUTN2bER6T3BGbURJXzg1b2ZEbmJONURnblVGOE9Da04wV0tURjZpMWhBTWZvLTdDY3N2RmhiRzFkZk11LURNZS13Q2h4TmU5M01LLXBmc2w1WnpQb2FqdzQ4SWNCOVV1TEp4a3EwMHFabEYxaGRhOFM1dEE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "cb234d2bee8a",
+      "title": "Kekurangan adrenal akibat penyalahgunaan ubat tahan sakit.",
+      "published": "2026-12-20T03:51:21+00:00",
+      "summary": "Kekurangan adrenal akibat penyalahgunaan ubat tahan sakit.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zMzNMcmthN0duNG9hX1NfaGtLZk1YZ2t4R3RnV1k4c1dQUkhaSWJ0RGkwUzFFcjhuZklrX19aMW1sYTlaX3FHNWZEazJvY0d0UG9iTkJabUZMX1ZwSWl0aUdkT2ItREltcjh4bVQwYmpxQ2pURFJxM2dudm56Sm8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "adrenocortical insufficiency",
+          "keyword": "kekurangan adrenal"
+        }
+      ]
+    },
+    {
+      "id": "e889cd0dfd6c",
+      "title": "Bukan cuma satu hingga empat! Doktor kongsi mengenai kanser ‘stage 0’, peluang sembuh hampir 100 peratus",
+      "published": "2026-12-20T03:30:00+00:00",
+      "summary": "Bukan cuma satu hingga empat! Doktor kongsi mengenai kanser ‘stage 0’, peluang sembuh hampir 100 peratus&nbsp;&nbsp;mStar",
+      "sources": [
+        {
+          "name": "mStar",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaDBONl9VdHljZWNpT0JtSkJzYlQzRm4tSnpsMl91dHZqcEhZTkk5clp5MldJVEFwZnE4UkJoS2ZFMkNDNmFDalFGNGZuSndIUzJLemdOZ0dxUU1BbnBYQkkwdlZqRG03bVFJOG9UOG1IMDBIN0h4VUtuRk9XUjVLSkxXRWV0WnNsNTJJaFRWdWh3Y3QzU0dBam1WOVRncWRMYURmekJYdFpzTy1hWXowUVh5dHM4QVBBSnpNb2hjRTlaUXhHWnhReFcyVEN1Y3JIV0JXSHFMTVVjdklMUEZPbHlqSQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "38f12e92acdb",
+      "title": "They help breast cancer survivors, now a Sarawak support group needs help of its own after burglars strike",
+      "published": "2026-12-20T02:39:00+00:00",
+      "summary": "KUCHING, Dec 20 — The Sarawak Breast Cancer Support Group (SBCSG) is appealing for public donations after its centre was...",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/20/they-help-breast-cancer-survivors-now-a-sarawak-support-group-needs-help-of-its-own-after-burglars-strike/247869"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
+      "id": "7d925318f1b8",
+      "title": "Perubahan haid, perut kembung dan sakit ketika bersama? Awas, mungkin tanda kanser ginekologi | SinarPlus",
+      "published": "2026-12-20T01:23:00+00:00",
+      "summary": "Perubahan haid, perut kembung dan sakit ketika bersama? Awas, mungkin tanda kanser ginekologi | SinarPlus&nbsp;&nbsp;SinarPlus",
+      "sources": [
+        {
+          "name": "SinarPlus",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdGNwOVBmbTJJZS1BSGtHNHF3d1BfbHdFZ2c4X1BQcjUzamo4M3UyTXBiSjd1NUVKZTVnR0lVSC1mV1p2ajQ4NnVQZm1mMERVSnhpZDZ4aWxLRkw1c2d0S0VhUUhsTTJoeWl5M3FsdklJZkNkM0tNc1FkMEo1STlvY3VKdVJUdXpWRlBxVl9jWW1DRWpXOGxudkRrMFVxRkxMeG5aM3U0TlhfcVMxQ1Y3YkVRQmRaZk50X2JZNHdKZjdtT2pITGtFanJ4SDF0bzBXUEMzWERzVW1FVTl6OXpfZXA4ajZWcEZvakQwOUFiT2VmUVHSAWRBVV95cUxPZGV6Nk42SEVvWkJkdGZnc1BQbllSdkFYaXY3aEZmb1ZlaEoyRGNoc1BVbUotRVo5Y2tGVmZ5b1dVTzlaZkxTRW5LWFF2akpUcl9kV2NFTnVWUHRaLTJ1ZmZUQWQ3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "a139ba3c50fa",
+      "title": "Tulang belakang keluarga terlantar derita kanser usus, berat badan Siti Nur Aqila susut kepada 31 kilogram - Harian Metro",
+      "published": "2026-12-20T00:14:57+00:00",
+      "summary": "Tulang belakang keluarga terlantar derita kanser usus, berat badan Siti Nur Aqila susut kepada 31 kilogram&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMEFXTWVobWVGeG5ncDBPUEdoV2tselI3YWJXOTBwQVl3NWlYLWJjU21zUTZ4SlA3SzdIR2tlRVF1U2U1TXdVTmFEc0c5R1JEZThSR0QwUU0xa1hmdUE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "ba6c44ef5496",
+      "title": "Saringan kanser untuk lebih 2,000 wanita yang terdedah.",
+      "published": "2026-12-19T17:03:52+00:00",
+      "summary": "Saringan kanser untuk lebih 2,000 wanita yang terdedah.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94WnJfNUJyTzQyUUZISlJ5a1F1V2M3djFuZllTU2ZpS1M2dmt5T3NJV1QweElUZExINlFMMnVUOW9aNFF3cHpLSThnNnVsNnBtMTNZZ1dQd3llYjVQVXlSdmRFdnJqbXdIRVRsbkdHeG5QblJDWGRjZC1ORQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "bf05f072b214",
+      "title": "Apabila menjalani saringan kanser pertama mereka, ramai wanita hanya berharap untuk kekal sihat supaya mereka dapat menyara keluarga mereka.",
+      "published": "2026-12-19T15:46:55+00:00",
+      "summary": "Apabila menjalani saringan kanser pertama mereka, ramai wanita hanya berharap untuk kekal sihat supaya mereka dapat menyara keluarga mereka.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldpVUFsU1Q0eE9RZ0VlVkl1NEpXeFNhZmlJRGw0SUpCc0VoOC1JYmdZUktNUzF1SlBRbkRyb001b0hQcVpkVDRYSkpKX1g3WndxaU4xNGg2aTVHVklRNS0wd203VEZSZnc4MmRSS0sxYjRYcWlFWGk4YXRVa3dRdnRPSExKeDJFT1ZYWW1yaGlRbFJSVVJHcmJXWVd1dDR4amFXUw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "c3a45e300434",
+      "title": "Hospital Besar Tam Minh Duc mengemas kini pengetahuannya tentang pengimejan diagnostik, penyakit kardiovaskular dan diabetes.",
+      "published": "2026-12-19T15:39:30+00:00",
+      "summary": "Hospital Besar Tam Minh Duc mengemas kini pengetahuannya tentang pengimejan diagnostik, penyakit kardiovaskular dan diabetes.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlBxNnJoRG5HaUFMSFU3Wkp4YVNMdUNFUkJQWWFmakNlTWcwMVlCdHp3Tl9Gb2RUa2NvWlF3VHRaUy1Xcnk3bTFtTTNJRlRNUHZ4WHFtUnZoaGkwVlZwNGRnYm5RMzhNM2R6eE9hd2lOTVRSdml3cWN6RmlwNHppckhBTDhnVnJjMkY5MWxscUNMSVBUOGhSenR4bTBBTjJVc1VaV09kckx1c1BjeWhMTVNuS05PeFpkUkF2a3RMVDgzdHM1M0R6Mg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        },
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular"
+        }
+      ]
+    },
+    {
+      "id": "f6047f41a0bc",
+      "title": "Menyediakan 2,000 saringan kanser percuma untuk wanita yang kurang bernasib baik.",
+      "published": "2026-12-19T11:21:11+00:00",
+      "summary": "Menyediakan 2,000 saringan kanser percuma untuk wanita yang kurang bernasib baik.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjJ4dFM3U3V2WU1yWVZzZThJaE1YaWhQUEVlb2VRT2pqRmVxa2J5bDBWQ1hEZXVTNzY3S2I5dzAyZVlaYWpVSm9XZzEwRERUa3JCaFJxN0JKcndLRWZRR2JGeDB0MGV2N05xNXh2MEZDZ0N5NERzVzFJbEdWSS0zTjZSZ2NhUXY4cUZsdHZKZGhhc3YweXJENFhUcjBnYXRvTUE?oc=5"
+        },
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaUdkeURUeGFpcDZya1Z5SmNlS0ZBV0pKbnZHc2pJTlZMTkFFcTJ2TkJWb1hXRU10Vkd2UXVMY0JNeWZ3bW91dmk2NWJhejlmNnJDZGdYczVRWlpibnNiamhWMEhGOEd6bUpJRW5CR3FGUGpnQmN5NVUwU2ZMZTNqQ2Y5TG1MamF0eUx3bXIyMFY?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "e6269de5ebc4",
+      "title": "Menyediakan 2,010 pemeriksaan kanser percuma untuk membantu wanita yang kurang bernasib baik melindungi kesihatan mereka secara proaktif.",
+      "published": "2026-12-19T07:38:30+00:00",
+      "summary": "Menyediakan 2,010 pemeriksaan kanser percuma untuk membantu wanita yang kurang bernasib baik melindungi kesihatan mereka secara proaktif.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFdqN2NfQWZIT0RYemFhMjJxcHVqTC00a2d6dkpiaGJVeWJSa0Rxdy10SlV4M2ZONkt6clRJSWFqR2lfNkFmOS0wYTJqMW5VT3lrOFMwNGJ2NDhzRjZDYWRVLVpEWFVzZGI2UXdQSXF0RFdCS1VpMHJ0c280dUp4UWFSb1V1QnhhOFMtQ3NobUFubk9sZnFFeGJRTGZ3NnRZOEVmUlluaXlZMThjZnZqTHFLVQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "10b6656c89f2",
+      "title": "Kehilangan berat badan sebanyak 18 kg dalam masa beberapa bulan sahaja menyukarkan rawatan kanser.",
+      "published": "2026-12-19T06:26:30+00:00",
+      "summary": "Kehilangan berat badan sebanyak 18 kg dalam masa beberapa bulan sahaja menyukarkan rawatan kanser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG9UdWlJSS1iZzhfYVd5LWxGdVhGUm1LMWN4dXFNWV80bFh4eGJhRmJITUgwbkt4bUNEd1ZRUUowNVNPbzZDeE4wVEljZTJMZjVUVm15SHBPLTA3ZWhxYVhqS1VpazYzNWROV1VzUDNvUW4zQWo4b1RMclpKMDhLaGg1aXp2a3lta0t3ZmtvSU8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "ef55aa48c16c",
+      "title": "Sebanyak 2,010 pemeriksaan kanser percuma telah diberikan kepada wanita dalam keadaan sukar.",
+      "published": "2026-12-19T05:18:25+00:00",
+      "summary": "Sebanyak 2,010 pemeriksaan kanser percuma telah diberikan kepada wanita dalam keadaan sukar.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN2hGT0Vfd0JwRDg2MnZKYlBZSzRFTjdMdHRHQ2RvQUFQdURkT0ZDX0MzUUxiQ0lmMlAtMEVBU2FPVHFZV2MwOGp5ZGswcEhzeE1DUnV1X09LaUdqbnU5Q1llTTZCLUZFeFVQTFVOZjNpZnI5T2YtcUJDb1hoazVEeUlBbTNmQURqSklLa2o1YVdjbjhVV0tOSWxVV2h1eklnN0E?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "f03bf0863442",
+      "title": "Menyahkod mekanisme rintangan anti-hormon: Arah rawatan baharu untuk kanser payudara peringkat lanjut.",
+      "published": "2026-12-18T13:46:53+00:00",
+      "summary": "Menyahkod mekanisme rintangan anti-hormon: Arah rawatan baharu untuk kanser payudara peringkat lanjut.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObUVXbTFORDE5N25mRmpJUTQtMGgzU3h4cmVxOXhEU2JNQ0xpSjdoVUpTR2w0cDRHdkd0RFY4VEFqc0tOUUxxWVpHNWNHcmxnTVVacFlDQkpBNFc1Z2dSQ0N1OG9GQjB4RWFVOWUxYzFlWXktdkpoSGE2bmVKWnMwWUJYLURvWW5hUU9lUFRUQ09vWVhoRmtGMlpRcHF4UQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "ff5a80d3fc37",
+      "title": "Menderma lebih 2,210 saringan kanser kepada wanita yang kurang bernasib baik.",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "Menderma lebih 2,210 saringan kanser kepada wanita yang kurang bernasib baik.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzdFUTUtZjYtOWJaQlBwWlUzOTJmZ25aMHE0MkIxLWpVTmtzV3piVVNtM1FHWnJ2Y3V6VGIteWstLS1CbzkwQmNxcHNUMWptajAxQVFxN0pzaWJTRXJFcmJxMlhNOVFFUU5pSXBRNnlTb1F5aEF1azd5aDBRa2Y4MDFFWUhKeWNQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "26ab2440fe6e",
+      "title": "Bilangan kes selesema semakin meningkat, dengan ramai pesakit memerlukan rawatan rapi.",
+      "published": "2026-12-17T13:14:44+00:00",
+      "summary": "Bilangan kes selesema semakin meningkat, dengan ramai pesakit memerlukan rawatan rapi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFZuUlQzTXgyZ1Ywc3hTUVVvRHRXYTNiR2lIRVpEV01ReC1ORmMxY2ZBb2NsODJQcks0OUZIN1lnQXFGWHktcEd0QnI2eGhuU3lhUDZ6dEw0VVRDOFdvZ1FIdHhYUW9vTEdMVkJtM0RfVHRsYTVSQjdON2ZsRDZPU3YwWWhIYjBKWXR2V3RORTZKdDJCeFlraWU0aw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
+        }
+      ]
+    },
+    {
+      "id": "24d3419513d7",
+      "title": "Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal.",
+      "published": "2026-12-17T01:18:07+00:00",
+      "summary": "Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdWOWpPd2tLVWl5blJiOFVpaERJbVRoRjFWS0VNclBDTS1jQ2xJNUNEYmFIV1dsckFPa0ZrYUJwTVhVUXVuTmI4VGxob3FlQTBDR1hCYnh5ZXZ4RFhNNDNXZElpUDFmTndadWt3UDNuNjdYOGxpVHNQMGNoazMtMllfTlhHT0JmaEdPS21sV0lMTEE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout"
+        },
+        {
+          "type": "indication",
+          "name": "adrenocortical insufficiency",
+          "keyword": "kekurangan adrenal"
+        }
+      ]
+    },
+    {
+      "id": "fd437e670052",
+      "title": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.",
+      "published": "2026-12-16T11:47:11+00:00",
+      "summary": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
+        }
+      ]
+    },
+    {
+      "id": "819843fdb01b",
+      "title": "Amerika Syarikat meluluskan ujian darah untuk membantu mengesan tanda-tanda awal kanser.",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Amerika Syarikat meluluskan ujian darah untuk membantu mengesan tanda-tanda awal kanser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHZJU1REQkhydDg4bUE2clN0RUxFcjRzWFZlLUR3aG9yclFqSjZLbEFsWGZUZ2dlMzBreE9DcFhvQ3JseEVmcXFhMnEzQmY2cEFoVXJzVHhrbUJqQUhGQXF1LWRjVGNaNS1OQ2RaNVl6MzdUZ05rRElUb0xDeUNCdi1JUVVxMEU3QWJ4N2lUT0RpbmxqOWUwUg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "fc0b602ca331",
+      "title": "Suara serak yang berterusan: Tanda amaran kanser laring.",
+      "published": "2026-12-17T17:39:17+00:00",
+      "summary": "Suara serak yang berterusan: Tanda amaran kanser laring.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "a05b1a43e7c9",
+      "title": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.",
+      "published": "2026-12-17T10:25:49+00:00",
+      "summary": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVlFrVUlnRWxkcF9FeUdtSlFIRzg3aXZBVmpZMjYxZ04yOE1YWmVTbFlFT1FCemNGamZpTExqcmQ3Wl9HQWxteGxvZjQ2NF95aU96d2NDXzlVdU11eHJJUjV0Z3pEOE5mTWp2akEzZVFwaUlLRTRZS19pLTRwSTlVcVFySjJqeEVlLU5FSE9OamJZS0J4WVRaeTUtVFRmcXlLVXAwU1Rublk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "634d2109434e",
+      "title": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND.",
+      "published": "2026-12-16T23:21:45+00:00",
+      "summary": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpBem1Ra2VCblpxRWRZcTF3V0dSTjlUQzlLV2pGSHFJRE5SUUkxRHVjTjQzX1NPRF9mSFJYcmh6Y2xnbk4wOWNHOEhFRXI2QjM1N3N4VnFHSzJoS1RFM0wyem5ieTFheGFWUmU0bE5EeGpVell4RTZJcFktUE44bDFHcmV0b3BiOWxmTFFRLWtVUTBlcjE1MVVsVG9UOXR1VXpUcG1xclk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "c1ac41630df7",
+      "title": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada.",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURnp3bkVtWm03bmVLQUxsblo1RjY5RFZWci1LdU5wa0RQbERBTktBZEQxSWRpY3ZRQ1FENS00ZVFUU2pqWGY5V0ZGRlBxUWZXMUdUVGRvaUR3dzJDdFhvVXhOc2hkQ0lucHlLa0dZS1ZuSzVMSUMtZEtwZkhzdXVoTEk2dzFUMm9zYjlSLVRGR1RhanJBYVlTNGFLdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor malignan"
+        }
+      ]
     },
     {
       "id": "af02d3c31d5d",
@@ -446,25 +946,6 @@
           "type": "indication",
           "name": "anxiety",
           "keyword": "Kebimbangan"
-        }
-      ]
-    },
-    {
-      "id": "fd437e670052",
-      "title": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.",
-      "published": "2026-12-16T11:47:11+00:00",
-      "summary": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema"
         }
       ]
     },
@@ -894,25 +1375,6 @@
       ]
     },
     {
-      "id": "c1a6004e1c98",
-      "title": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star",
-      "published": "2026-12-18T05:44:00+00:00",
-      "summary": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires&nbsp;&nbsp;The Star",
-      "sources": [
-        {
-          "name": "The Star",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES"
-        }
-      ]
-    },
-    {
       "id": "101fcb0729e8",
       "title": "PERANG TIMUR TENGAH: Harga minyak susut, namun serangan terhadap kapal cetus semula kebimbangan bekalan - BERITA Mediacorp",
       "published": "2026-12-18T03:39:26+00:00",
@@ -970,48 +1432,6 @@
       ]
     },
     {
-      "id": "ba2b3502fac2",
-      "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
-      "published": "2026-12-16T08:45:18+00:00",
-      "summary": "Seven families affected by fires, natural disasters receive aid&nbsp;&nbsp;Borneo Bulletin",
-      "sources": [
-        {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5"
-        },
-        {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPblhVbTdLQ29BQ21uZnc5RlRlcldmNHY4T3VVdFU4dEE4Yld0SzdQaFM4Y3pBcHZqSTVUZDJlU1pyMDJKV09ud2VIc2tlLTZqTFI4SlNjVHRrV3c0RmRQd19zZ1BrVERUSjNDREx2Y0c5X2dsMm9wbjVUV3N4VjlvMjEyQ3QwOWZuMHpvQ3JpSjVucVcybXZ1UzdDV1RyY1RneGRNb1RmN0k1SWdkenF2QW1JRm5idVBaQnRmMUtaWTFTM1ZPZGFrYg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES"
-        }
-      ]
-    },
-    {
-      "id": "c7f3f73af9c2",
-      "title": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka - Borneo Bulletin",
-      "published": "2026-12-14T01:00:57+00:00",
-      "summary": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka&nbsp;&nbsp;Borneo Bulletin",
-      "sources": [
-        {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzFNMEQtcVdPZEhVMk03alhuT2I3U1RzZlRtOTZ6Z01tR0ttdFBhckFnZVV2QkF0d002UUhGLS1nVU9XX29Mc2wwSUJuRWJQcDZNWlVjNUZHTWgwbUNWZWhvb2RadlRrV3FCank0WHktS3IwRG91UUFhYS1NTUhrZzVhT3ZSbUpXQW9Fd2hKaw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES"
-        }
-      ]
-    },
-    {
       "id": "f4513a54882d",
       "title": "Esterase Leukosit dalam Urin: Jangkitan Saluran Kencing (UTI) atau Positif Palsu? - Kantesti - AI Blood Test Analyzer",
       "published": "2026-12-13T08:00:00+00:00",
@@ -1065,30 +1485,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "kanser"
-        }
-      ]
-    },
-    {
-      "id": "24d3419513d7",
-      "title": "Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal.",
-      "published": "2026-12-17T01:18:07+00:00",
-      "summary": "Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdWOWpPd2tLVWl5blJiOFVpaERJbVRoRjFWS0VNclBDTS1jQ2xJNUNEYmFIV1dsckFPa0ZrYUJwTVhVUXVuTmI4VGxob3FlQTBDR1hCYnh5ZXZ4RFhNNDNXZElpUDFmTndadWt3UDNuNjdYOGxpVHNQMGNoazMtMllfTlhHT0JmaEdPS21sV0lMTEE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "gout"
-        },
-        {
-          "type": "indication",
-          "name": "adrenocortical insufficiency",
-          "keyword": "kekurangan adrenal"
         }
       ]
     },

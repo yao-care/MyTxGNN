@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan insomnia"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang insomnia. 1 berita, 10 ubat berkaitan."
+description: "Berita kesihatan tentang insomnia. 1 berita, 12 ubat berkaitan."
 permalink: /news/insomnia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan insomnia
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan insomnia?">
-<strong>insomnia</strong> kini mempunyai <strong>1 berita</strong> dan 10 ubat berkaitan.
+<strong>insomnia</strong> kini mempunyai <strong>1 berita</strong> dan 12 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">

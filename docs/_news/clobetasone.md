@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clobetasone. 10 indikasi diramal."
 permalink: /news/clobetasone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan Clobetasone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clobetasone?">
-<strong>Clobetasone</strong> kini mempunyai <strong>1 berita</strong> dan 10 indikasi diramal.
+<strong>Clobetasone</strong> kini mempunyai <strong>2 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clobetasone dengan berita kes
 <p><a href="{{ '/drugs/clobetasone/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Kekurangan adrenal akibat penyalahgunaan ubat tahan sakit.](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zMzNMcmthN0duNG9hX1NfaGtLZk1YZ2t4R3RnV1k4c1dQUkhaSWJ0RGkwUzFFcjhuZklrX19aMW1sYTlaX3FHNWZEazJvY0d0UG9iTkJabUZMX1ZwSWl0aUdkT2ItREltcjh4bVQwYmpxQ2pURFJxM2dudm56Sm8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">kekurangan adrenal</span>
+
+<span class="news-basis">Kaitan: “kekurangan adrenal” → indikasi ramalan “adrenocortical insufficiency” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE4zMzNMcmthN0duNG9hX1NfaGtLZk1YZ2t4R3RnV1k4c1dQUkhaSWJ0RGkwUzFFcjhuZklrX19aMW1sYTlaX3FHNWZEazJvY0d0UG9iTkJabUZMX1ZwSWl0aUdkT2ItREltcjh4bVQwYmpxQ2pURFJxM2dudm56Sm8?oc=5)
+
+---
 
 ### [Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdWOWpPd2tLVWl5blJiOFVpaERJbVRoRjFWS0VNclBDTS1jQ2xJNUNEYmFIV1dsckFPa0ZrYUJwTVhVUXVuTmI4VGxob3FlQTBDR1hCYnh5ZXZ4RFhNNDNXZElpUDFmTndadWt3UDNuNjdYOGxpVHNQMGNoazMtMllfTlhHT0JmaEdPS21sV0lMTEE?oc=5)
 

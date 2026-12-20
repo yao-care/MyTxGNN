@@ -1,33 +1,14 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-20T00:00:26.503315+00:00",
-  "count": 8,
+  "fetched_at": "2026-12-20T11:08:50.307273+00:00",
+  "count": 12,
   "queries": [
-    "tumor berkaitan virus herpes manusia 8",
-    "tumor kelenjar air liur",
-    "tumor malignan",
-    "tumor payudara luminal A atau B",
-    "tumor rabdoid",
-    "ulser esofagus",
-    "ulser peptik",
-    "ulser peptik berlubang",
-    "ulser vulva",
-    "untut",
-    "urtikaria alergik",
-    "urtikaria papular",
-    "urtikaria sejuk",
-    "usus tersumbat",
-    "vaginitis atrofik",
-    "varis esofagus berdarah",
-    "venous insufficiency",
-    "virus imunodefisiensi simian",
-    "vulvar melanoma",
-    "wabak septisemik",
     "ADHD",
     "ADHD jenis kurang perhatian",
     "AIDS felin",
     "AIDS kucing",
     "ALCAPA",
+    "Adenokarsinoma mucinous rektum",
     "Adenokarsinoma mukinus rektum",
     "Adenokarsinoma sel jernih ovari",
     "Agorafobia",
@@ -43,14 +24,17 @@
     "Artritis reumatoid",
     "Atrofoderma vermikulata",
     "Benign prostatic hyperplasia",
+    "Blastoma pulmonari",
     "Blok berkas cabang",
     "Blok cabang berkas",
     "COVID jangka panjang",
     "Demam Mediterranean familial resesif autosom",
     "Demam paratifoid",
     "Dermatitis atopik yang degil",
+    "Dermatitis seboroik",
     "Dermatofibrosarkoma protuberans",
     "Dispepsia",
+    "Displasia akromesomelik jenis Hunter-Thompson",
     "Distal myopathy jenis Tateyama",
     "Empiema pleura",
     "Ensefalitis subakut Rasmussen",
@@ -58,92 +42,30 @@
     "Eritroderma iktiosiform kongenital",
     "FIRES",
     "Fibromatosis gingiva",
+    "Fibrosarkoma jantung",
+    "Gangguan Hiperaktiviti Kekurangan Perhatian",
     "Gangguan Hiperaktiviti Kurang Perhatian",
     "Gangguan afektif bipolar jenis mania",
     "Gangguan afektif bipolar manik",
     "Gangguan afektif major",
-    "Gangguan distimik"
+    "Gangguan distimik",
+    "Gangguan hipertensi",
+    "Gangguan kecemasan",
+    "Gangguan migrain",
+    "Gangguan obsesif-kompulsif",
+    "Gangguan pasca-bakteria",
+    "Gangguan pelepasan primer platelet",
+    "Gangguan pergerakan psikogenik",
+    "Halangan duodenum",
+    "Hamartoma kondroid",
+    "Hemofilia simptomatik pada pembawa wanita",
+    "Hemoglobinopati",
+    "Hiperamilasemia",
+    "Hiperkolesterolemia familial homozigot",
+    "Hipermobiliti tulang ekor"
   ],
-  "failed": 17,
+  "failed": 0,
   "news": [
-    {
-      "id": "fc0b602ca331",
-      "title": "Suara serak yang berterusan: Tanda amaran kanser laring. - Vietnam.vn",
-      "published": "2026-12-17T17:39:17+00:00",
-      "summary": "Suara serak yang berterusan: Tanda amaran kanser laring.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5"
-        }
-      ],
-      "query": "tumor malignan"
-    },
-    {
-      "id": "a05b1a43e7c9",
-      "title": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku. - Vietnam.vn",
-      "published": "2026-12-17T10:25:49+00:00",
-      "summary": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVlFrVUlnRWxkcF9FeUdtSlFIRzg3aXZBVmpZMjYxZ04yOE1YWmVTbFlFT1FCemNGamZpTExqcmQ3Wl9HQWxteGxvZjQ2NF95aU96d2NDXzlVdU11eHJJUjV0Z3pEOE5mTWp2akEzZVFwaUlLRTRZS19pLTRwSTlVcVFySjJqeEVlLU5FSE9OamJZS0J4WVRaeTUtVFRmcXlLVXAwU1Rublk?oc=5"
-        }
-      ],
-      "query": "tumor malignan"
-    },
-    {
-      "id": "634d2109434e",
-      "title": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND. - Vietnam.vn",
-      "published": "2026-12-16T23:21:45+00:00",
-      "summary": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpBem1Ra2VCblpxRWRZcTF3V0dSTjlUQzlLV2pGSHFJRE5SUUkxRHVjTjQzX1NPRF9mSFJYcmh6Y2xnbk4wOWNHOEhFRXI2QjM1N3N4VnFHSzJoS1RFM0wyem5ieTFheGFWUmU0bE5EeGpVell4RTZJcFktUE44bDFHcmV0b3BiOWxmTFFRLWtVUTBlcjE1MVVsVG9UOXR1VXpUcG1xclk?oc=5"
-        }
-      ],
-      "query": "tumor malignan"
-    },
-    {
-      "id": "0067644f2170",
-      "title": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas. - Vietnam.vn",
-      "published": "2026-12-16T15:22:11+00:00",
-      "summary": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVkJBdkU1dWRua3V0R09YckhGZ0Z2ZExYZTVoOEM1VnlpYXlUdTY0US02U01rWXlaX2lJNmU0am5YRkFQeklhLVl5bENySGVIa2w5d0F2TDhqRkJYc25lMTQ5d1QzSkNLUHQ2LUJhekZEcndHNlVITW4ybzZZTnN4bkVyN0w2bGFkMThZ?oc=5"
-        }
-      ],
-      "query": "tumor malignan"
-    },
-    {
-      "id": "c1ac41630df7",
-      "title": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada. - Vietnam.vn",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURnp3bkVtWm03bmVLQUxsblo1RjY5RFZWci1LdU5wa0RQbERBTktBZEQxSWRpY3ZRQ1FENS00ZVFUU2pqWGY5V0ZGRlBxUWZXMUdUVGRvaUR3dzJDdFhvVXhOc2hkQ0lucHlLa0dZS1ZuSzVMSUMtZEtwZkhzdXVoTEk2dzFUMm9zYjlSLVRGR1RhanJBYVlTNGFLdw?oc=5"
-        }
-      ],
-      "query": "tumor malignan"
-    },
-    {
-      "id": "f5a39fdeac63",
-      "title": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam. - Vietnam.vn",
-      "published": "2026-12-14T01:43:04+00:00",
-      "summary": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM01wMExzdDFFcXJGUzRHV0ZlSUlZSVFTbEtweFJvOWJzV284Y2FUZEw4bVNkZF80dlltS3VqOF9Ud1E3Z2VnV2g1aFI4VXNHWEZJTGc0XzBrRks4RENENFc2bVkzZTdTRFU2RThwYUhXdXNnU3V0NEtjWEl3d2pfOVNNUlV4NVpBdEE?oc=5"
-        }
-      ],
-      "query": "ulser peptik"
-    },
     {
       "id": "2f6ef682c9e5",
       "title": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030 - Majlis Keselamatan Negara (MKN)",
@@ -169,6 +91,136 @@
         }
       ],
       "query": "Artritis reumatoid"
+    },
+    {
+      "id": "222c36d9db5d",
+      "title": "Two killed after car plunges into ditch - The Sun Malaysia",
+      "published": "2026-12-20T01:42:15+00:00",
+      "summary": "Two killed after car plunges into ditch&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUFuQWNGRjFBYl9WRjVZNUtxbURYY3BJTG9IZDQ2SzNfRHR6VDZpM3lsei12UWFGek5fUHFLZDlGczZGYXRMQU51SG5odmpHclEzYnlQVFpkOVA4RkFOMGdLMVk1dUtqNWFZcDhxbDdjeWxMaTIwUTRYNFVqOHJxUURwV2ZWVUdMT01iLXNnQWNlMUJCR0E?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "64b6b02a5993",
+      "title": "1. 2,000 Lembah Pantai families receive 2027 school aid - The Sun Malaysia",
+      "published": "2026-12-19T08:43:23+00:00",
+      "summary": "1. 2,000 Lembah Pantai families receive 2027 school aid&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWxZcHpFbzJ5RkFjX21CdFhGaFVBWWhMVmtFeWtjOG9BOGlWSFZFQk9PU1hVN051U05nWFpNQW1fazFmbUFWWTFOVmI2andxcC0xYTR0ZUw2aVVxTHZvNENSRktQZGRFZUdlRXlIQVlSNV9GVXEtMWpqZjhON1ZPcA?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "8774fd9a23b5",
+      "title": "Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia",
+      "published": "2026-12-19T06:05:56+00:00",
+      "summary": "Fahmi fires back at calls to name those behind alleged backdoor plot&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "28fbab377053",
+      "title": "Umno to stay in Unity Govt until term ends - Ahmad Zahid - The Sun Malaysia",
+      "published": "2026-12-19T05:57:11+00:00",
+      "summary": "Umno to stay in Unity Govt until term ends - Ahmad Zahid&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWVUszNlU4M18tZFh0V2tnUlZ3dHRWajNzUWZGN3NMSGhxY2JuUEM4a2NDLVllRlptNV9tYWhvWEFsUzEyMkYtQUx5WElhbGxZUFRkTGNJaXdJUG56LVA0UVN4OENDM1pVa1hUVU5FRlNjWkpRcWJnZlZab3E?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "b0c6154c7b15",
+      "title": "Government urged to adopt waste-to-energy after Kayu Madang fire - Daily Express Malaysia",
+      "published": "2026-12-19T04:46:02+00:00",
+      "summary": "Government urged to adopt waste-to-energy after Kayu Madang fire&nbsp;&nbsp;Daily Express Malaysia",
+      "sources": [
+        {
+          "name": "Daily Express Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQndGeFpVMEs5NXl6cUllVndtZkJ6ZDVXYW82MjhDLXZ1eXo1ZVluc0Z4aXhXeGVqMnh4OUN5ZU5veG1JSXdYbE9tTWplYjdpWngweEpWMkxXVm0tSEpnWWNSbWd3Y0RPN3dacWVJcHJXWlFvUHgzQTZQT2w3QkRXcXBHZ0dIUHJVYXdPVTQ1NW9uYnFZcFBPNnJaRDFyQ3JLQWtPQUFnNVBGcFZUVTlia1ZtS2hDLXFjaERwbVQ5N196ZUtsQzhZNnVMQnhTUnpsNXV5NjBQLUJiVWNzZGhj?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "34cc2480b983",
+      "title": "tags - Sinar Daily",
+      "published": "2026-12-19T02:33:05+00:00",
+      "summary": "tags&nbsp;&nbsp;Sinar Daily",
+      "sources": [
+        {
+          "name": "Sinar Daily",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUXpqeGFDM0tPeE9rVEtOOE5XdXlVazlkOUxGLXFqd3c3VmxSZklwZVkxQ2dNSzFJbmNfWFp6aEp6MTVCcmhTUFl0NTdyOU1CRUY1WWI3UVVKNXpaYjNMSUpNQ1hYeGM?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "c1a6004e1c98",
+      "title": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star",
+      "published": "2026-12-18T05:44:00+00:00",
+      "summary": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires&nbsp;&nbsp;The Star",
+      "sources": [
+        {
+          "name": "The Star",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "ba2b3502fac2",
+      "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
+      "published": "2026-12-16T08:45:18+00:00",
+      "summary": "Seven families affected by fires, natural disasters receive aid&nbsp;&nbsp;Borneo Bulletin",
+      "sources": [
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "96a472cca166",
+      "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
+      "published": "2026-12-16T08:45:18+00:00",
+      "summary": "Seven families affected by fires, natural disasters receive aid&nbsp;&nbsp;Borneo Bulletin",
+      "sources": [
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPblhVbTdLQ29BQ21uZnc5RlRlcldmNHY4T3VVdFU4dEE4Yld0SzdQaFM4Y3pBcHZqSTVUZDJlU1pyMDJKV09ud2VIc2tlLTZqTFI4SlNjVHRrV3c0RmRQd19zZ1BrVERUSjNDREx2Y0c5X2dsMm9wbjVUV3N4VjlvMjEyQ3QwOWZuMHpvQ3JpSjVucVcybXZ1UzdDV1RyY1RneGRNb1RmN0k1SWdkenF2QW1JRm5idVBaQnRmMUtaWTFTM1ZPZGFrYg?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "c7f3f73af9c2",
+      "title": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka - Borneo Bulletin",
+      "published": "2026-12-14T01:00:57+00:00",
+      "summary": "Dalberto hat-trick fires DPMM FC to 4-3 win over Melaka&nbsp;&nbsp;Borneo Bulletin",
+      "sources": [
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzFNMEQtcVdPZEhVMk03alhuT2I3U1RzZlRtOTZ6Z01tR0ttdFBhckFnZVV2QkF0d002UUhGLS1nVU9XX29Mc2wwSUJuRWJQcDZNWlVjNUZHTWgwbUNWZWhvb2RadlRrV3FCank0WHktS3IwRG91UUFhYS1NTUhrZzVhT3ZSbUpXQW9Fd2hKaw?oc=5"
+        }
+      ],
+      "query": "FIRES"
     }
   ]
 }

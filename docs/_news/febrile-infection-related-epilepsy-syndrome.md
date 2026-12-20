@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 8 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 9 berita, 1 ubat berkaitan."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>8 berita</strong> dan 1 ubat berkaitan.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>9 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “FIRES” dan menye
 </ul>
 </div>
 
-## Berita berkaitan (8)
+## Berita berkaitan (9)
+
+### [Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia](https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5)
+
+2026-12-19
+
+Sumber: [The Sun Malaysia](https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5)
+
+---
 
 ### [Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5)
 

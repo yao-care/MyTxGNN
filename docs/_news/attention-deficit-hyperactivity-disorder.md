@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang ADHD (attention deficit-hyperactivity disorder). 3 berita, 10 ubat berkaitan."
+description: "Berita kesihatan tentang ADHD (attention deficit-hyperactivity disorder). 3 berita, 13 ubat berkaitan."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> kini mempunyai <strong>3 berita</strong> dan 10 ubat berkaitan.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> kini mempunyai <strong>3 berita</strong> dan 13 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">

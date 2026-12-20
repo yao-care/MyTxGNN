@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T00:00:22.665239",
+  "fetched": "2026-12-20T11:08:41.826276",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 12,
+  "total_items": 11,
   "items": [
     {
       "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
@@ -110,26 +110,13 @@
       "keywords_matched": []
     },
     {
-      "title": "Three health workers, patient hurt in attack at Selangor hospital emergency unit",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/19/three-health-workers-patient-hurt-in-attack-at-selangor-hospital-emergency-unit/247823",
+      "title": "Fresh out of jail and back in a white coat? Woman allegedly poses as doctor again at Serdang clinic",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/20/fresh-out-of-jail-and-back-in-a-white-coat-woman-allegedly-poses-as-doctor-again-at-serdang-clinic/247896",
       "source": "Malay Mail",
-      "published": "2026-12-19T09:50:00",
-      "summary": "SHAH ALAM, Dec 19 — Three healthcare workers and a patient sustained minor injuries after being assaulted by a patient a...",
+      "published": "2026-12-20T06:14:00",
+      "summary": "KUALA LUMPUR, Dec 20 — A 30-year-old woman recently released from prison allegedly passed herself off as a doctor again,...",
       "keywords_matched": [
-        "health",
-        "hospital",
-        "patient",
-        "hospital"
-      ]
-    },
-    {
-      "title": "Fewer students, more clinics: What Sarawak’s 2025 education and health numbers show",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/19/fewer-students-more-clinics-what-sarawaks-2025-education-and-health-numbers-show/247813",
-      "source": "Malay Mail",
-      "published": "2026-12-19T09:08:00",
-      "summary": "KUCHING, Dec 19 — Sarawak recorded three additional schools last year, bringing the total to 1,504, although student enr...",
-      "keywords_matched": [
-        "health"
+        "doctor"
       ]
     }
   ]
