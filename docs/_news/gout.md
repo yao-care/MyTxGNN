@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan gout"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang gout. 2 berita, 9 ubat berkaitan."
+description: "Berita kesihatan tentang gout. 2 berita, 10 ubat berkaitan."
 permalink: /news/gout/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan gout
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan gout?">
-<strong>gout</strong> kini mempunyai <strong>2 berita</strong> dan 9 ubat berkaitan.
+<strong>gout</strong> kini mempunyai <strong>2 berita</strong> dan 10 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">

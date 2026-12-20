@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T00:00:22.665239",
+  "fetched": "2026-12-20T05:38:36.876529",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -110,26 +110,23 @@
       "keywords_matched": []
     },
     {
-      "title": "Three health workers, patient hurt in attack at Selangor hospital emergency unit",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/19/three-health-workers-patient-hurt-in-attack-at-selangor-hospital-emergency-unit/247823",
+      "title": "They help breast cancer survivors, now a Sarawak support group needs help of its own after burglars strike",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/20/they-help-breast-cancer-survivors-now-a-sarawak-support-group-needs-help-of-its-own-after-burglars-strike/247869",
       "source": "Malay Mail",
-      "published": "2026-12-19T09:50:00",
-      "summary": "SHAH ALAM, Dec 19 — Three healthcare workers and a patient sustained minor injuries after being assaulted by a patient a...",
+      "published": "2026-12-20T02:39:00",
+      "summary": "KUCHING, Dec 20 — The Sarawak Breast Cancer Support Group (SBCSG) is appealing for public donations after its centre was...",
       "keywords_matched": [
-        "health",
-        "hospital",
-        "patient",
-        "hospital"
+        "cancer"
       ]
     },
     {
-      "title": "Fewer students, more clinics: What Sarawak’s 2025 education and health numbers show",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/19/fewer-students-more-clinics-what-sarawaks-2025-education-and-health-numbers-show/247813",
+      "title": "The rising cost of staying covered: How medical bills and car repairs tested Malaysia’s insurers in 2026",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/20/the-rising-cost-of-staying-covered-how-medical-bills-and-car-repairs-tested-malaysias-insurers-in-2026/247866",
       "source": "Malay Mail",
-      "published": "2026-12-19T09:08:00",
-      "summary": "KUCHING, Dec 19 — Sarawak recorded three additional schools last year, bringing the total to 1,504, although student enr...",
+      "published": "2026-12-20T02:28:00",
+      "summary": "KUALA LUMPUR, Dec 20 — Malaysia’s insurance sectors, comprising life and general insurance, navigated a challenging oper...",
       "keywords_matched": [
-        "health"
+        "medical"
       ]
     }
   ]

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan barah (cancer)"
+title: "Berita berkaitan kanser (cancer)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang barah (cancer). 50 berita, 21 ubat berkaitan."
+description: "Berita kesihatan tentang kanser (cancer). 50 berita, 22 ubat berkaitan."
 permalink: /news/cancer/
 last_modified_at: 2026-12-20
 ---
 
-# Berita berkaitan barah (cancer)
+# Berita berkaitan kanser (cancer)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan barah (cancer)?">
-<strong>barah (cancer)</strong> kini mempunyai <strong>50 berita</strong> dan 21 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan kanser (cancer)?">
+<strong>kanser (cancer)</strong> kini mempunyai <strong>50 berita</strong> dan 22 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “barah” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “kanser” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -47,6 +47,78 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “barah” dan menye
 
 ## Berita berkaitan (50)
 
+### [Pakar mengatakan kanser gastrousus peringkat awal boleh sembuh sepenuhnya.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNG5NUFNQd1dyU0lOV0FmU3RLZDlVb2FVWlBQWGktU1lSRWV1dnBtd2hIc0l5NlNFcU5FZUx1TzRpdTRkTmtUcXZrQjgzTXdPRVBBQlUxVUt2OGY1elVOa0ZkSTNKV0tjQmtyVEFiNWxUbW9nWTVUQVF3SVBsTHd6V3IyNXExUklxLVk5cXJsZTBncWljeTBVZUFRRUMtVUdNd1E?oc=5)
+
+2026-12-20
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNG5NUFNQd1dyU0lOV0FmU3RLZDlVb2FVWlBQWGktU1lSRWV1dnBtd2hIc0l5NlNFcU5FZUx1TzRpdTRkTmtUcXZrQjgzTXdPRVBBQlUxVUt2OGY1elVOa0ZkSTNKV0tjQmtyVEFiNWxUbW9nWTVUQVF3SVBsTHd6V3IyNXExUklxLVk5cXJsZTBncWljeTBVZUFRRUMtVUdNd1E?oc=5)
+
+---
+
+### [Lebih 2,000 wanita kurang bernasib baik menerima pemeriksaan kanser percuma.](https://news.google.com/rss/articles/CBMiigFBVV95cUxORDZKS0FmUkpSSXdTanRCUTN2bER6T3BGbURJXzg1b2ZEbmJONURnblVGOE9Da04wV0tURjZpMWhBTWZvLTdDY3N2RmhiRzFkZk11LURNZS13Q2h4TmU5M01LLXBmc2w1WnpQb2FqdzQ4SWNCOVV1TEp4a3EwMHFabEYxaGRhOFM1dEE?oc=5)
+
+2026-12-20
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxORDZKS0FmUkpSSXdTanRCUTN2bER6T3BGbURJXzg1b2ZEbmJONURnblVGOE9Da04wV0tURjZpMWhBTWZvLTdDY3N2RmhiRzFkZk11LURNZS13Q2h4TmU5M01LLXBmc2w1WnpQb2FqdzQ4SWNCOVV1TEp4a3EwMHFabEYxaGRhOFM1dEE?oc=5)
+
+---
+
+### [Bukan cuma satu hingga empat! Doktor kongsi mengenai kanser ‘stage 0’, peluang sembuh hampir 100 peratus](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaDBONl9VdHljZWNpT0JtSkJzYlQzRm4tSnpsMl91dHZqcEhZTkk5clp5MldJVEFwZnE4UkJoS2ZFMkNDNmFDalFGNGZuSndIUzJLemdOZ0dxUU1BbnBYQkkwdlZqRG03bVFJOG9UOG1IMDBIN0h4VUtuRk9XUjVLSkxXRWV0WnNsNTJJaFRWdWh3Y3QzU0dBam1WOVRncWRMYURmekJYdFpzTy1hWXowUVh5dHM4QVBBSnpNb2hjRTlaUXhHWnhReFcyVEN1Y3JIV0JXSHFMTVVjdklMUEZPbHlqSQ?oc=5)
+
+2026-12-20
+
+Sumber: [mStar](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaDBONl9VdHljZWNpT0JtSkJzYlQzRm4tSnpsMl91dHZqcEhZTkk5clp5MldJVEFwZnE4UkJoS2ZFMkNDNmFDalFGNGZuSndIUzJLemdOZ0dxUU1BbnBYQkkwdlZqRG03bVFJOG9UOG1IMDBIN0h4VUtuRk9XUjVLSkxXRWV0WnNsNTJJaFRWdWh3Y3QzU0dBam1WOVRncWRMYURmekJYdFpzTy1hWXowUVh5dHM4QVBBSnpNb2hjRTlaUXhHWnhReFcyVEN1Y3JIV0JXSHFMTVVjdklMUEZPbHlqSQ?oc=5)
+
+---
+
+### [They help breast cancer survivors, now a Sarawak support group needs help of its own after burglars strike](https://www.malaymail.com/news/malaysia/2026/12/20/they-help-breast-cancer-survivors-now-a-sarawak-support-group-needs-help-of-its-own-after-burglars-strike/247869)
+
+2026-12-20
+
+Sumber: [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/20/they-help-breast-cancer-survivors-now-a-sarawak-support-group-needs-help-of-its-own-after-burglars-strike/247869)
+
+---
+
+### [Perubahan haid, perut kembung dan sakit ketika bersama? Awas, mungkin tanda kanser ginekologi | SinarPlus](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdGNwOVBmbTJJZS1BSGtHNHF3d1BfbHdFZ2c4X1BQcjUzamo4M3UyTXBiSjd1NUVKZTVnR0lVSC1mV1p2ajQ4NnVQZm1mMERVSnhpZDZ4aWxLRkw1c2d0S0VhUUhsTTJoeWl5M3FsdklJZkNkM0tNc1FkMEo1STlvY3VKdVJUdXpWRlBxVl9jWW1DRWpXOGxudkRrMFVxRkxMeG5aM3U0TlhfcVMxQ1Y3YkVRQmRaZk50X2JZNHdKZjdtT2pITGtFanJ4SDF0bzBXUEMzWERzVW1FVTl6OXpfZXA4ajZWcEZvakQwOUFiT2VmUVHSAWRBVV95cUxPZGV6Nk42SEVvWkJkdGZnc1BQbllSdkFYaXY3aEZmb1ZlaEoyRGNoc1BVbUotRVo5Y2tGVmZ5b1dVTzlaZkxTRW5LWFF2akpUcl9kV2NFTnVWUHRaLTJ1ZmZUQWQ3?oc=5)
+
+2026-12-20
+
+Sumber: [SinarPlus](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdGNwOVBmbTJJZS1BSGtHNHF3d1BfbHdFZ2c4X1BQcjUzamo4M3UyTXBiSjd1NUVKZTVnR0lVSC1mV1p2ajQ4NnVQZm1mMERVSnhpZDZ4aWxLRkw1c2d0S0VhUUhsTTJoeWl5M3FsdklJZkNkM0tNc1FkMEo1STlvY3VKdVJUdXpWRlBxVl9jWW1DRWpXOGxudkRrMFVxRkxMeG5aM3U0TlhfcVMxQ1Y3YkVRQmRaZk50X2JZNHdKZjdtT2pITGtFanJ4SDF0bzBXUEMzWERzVW1FVTl6OXpfZXA4ajZWcEZvakQwOUFiT2VmUVHSAWRBVV95cUxPZGV6Nk42SEVvWkJkdGZnc1BQbllSdkFYaXY3aEZmb1ZlaEoyRGNoc1BVbUotRVo5Y2tGVmZ5b1dVTzlaZkxTRW5LWFF2akpUcl9kV2NFTnVWUHRaLTJ1ZmZUQWQ3?oc=5)
+
+---
+
+### [Tulang belakang keluarga terlantar derita kanser usus, berat badan Siti Nur Aqila susut kepada 31 kilogram - Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMEFXTWVobWVGeG5ncDBPUEdoV2tselI3YWJXOTBwQVl3NWlYLWJjU21zUTZ4SlA3SzdIR2tlRVF1U2U1TXdVTmFEc0c5R1JEZThSR0QwUU0xa1hmdUE?oc=5)
+
+2026-12-20
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMEFXTWVobWVGeG5ncDBPUEdoV2tselI3YWJXOTBwQVl3NWlYLWJjU21zUTZ4SlA3SzdIR2tlRVF1U2U1TXdVTmFEc0c5R1JEZThSR0QwUU0xa1hmdUE?oc=5)
+
+---
+
+### [Saringan kanser untuk lebih 2,000 wanita yang terdedah.](https://news.google.com/rss/articles/CBMie0FVX3lxTE94WnJfNUJyTzQyUUZISlJ5a1F1V2M3djFuZllTU2ZpS1M2dmt5T3NJV1QweElUZExINlFMMnVUOW9aNFF3cHpLSThnNnVsNnBtMTNZZ1dQd3llYjVQVXlSdmRFdnJqbXdIRVRsbkdHeG5QblJDWGRjZC1ORQ?oc=5)
+
+2026-12-19
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE94WnJfNUJyTzQyUUZISlJ5a1F1V2M3djFuZllTU2ZpS1M2dmt5T3NJV1QweElUZExINlFMMnVUOW9aNFF3cHpLSThnNnVsNnBtMTNZZ1dQd3llYjVQVXlSdmRFdnJqbXdIRVRsbkdHeG5QblJDWGRjZC1ORQ?oc=5)
+
+---
+
+### [Apabila menjalani saringan kanser pertama mereka, ramai wanita hanya berharap untuk kekal sihat supaya mereka dapat menyara keluarga mereka.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldpVUFsU1Q0eE9RZ0VlVkl1NEpXeFNhZmlJRGw0SUpCc0VoOC1JYmdZUktNUzF1SlBRbkRyb001b0hQcVpkVDRYSkpKX1g3WndxaU4xNGg2aTVHVklRNS0wd203VEZSZnc4MmRSS0sxYjRYcWlFWGk4YXRVa3dRdnRPSExKeDJFT1ZYWW1yaGlRbFJSVVJHcmJXWVd1dDR4amFXUw?oc=5)
+
+2026-12-19
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldpVUFsU1Q0eE9RZ0VlVkl1NEpXeFNhZmlJRGw0SUpCc0VoOC1JYmdZUktNUzF1SlBRbkRyb001b0hQcVpkVDRYSkpKX1g3WndxaU4xNGg2aTVHVklRNS0wd203VEZSZnc4MmRSS0sxYjRYcWlFWGk4YXRVa3dRdnRPSExKeDJFT1ZYWW1yaGlRbFJSVVJHcmJXWVd1dDR4amFXUw?oc=5)
+
+---
+
+### [Menyediakan 2,000 saringan kanser percuma untuk wanita yang kurang bernasib baik.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjJ4dFM3U3V2WU1yWVZzZThJaE1YaWhQUEVlb2VRT2pqRmVxa2J5bDBWQ1hEZXVTNzY3S2I5dzAyZVlaYWpVSm9XZzEwRERUa3JCaFJxN0JKcndLRWZRR2JGeDB0MGV2N05xNXh2MEZDZ0N5NERzVzFJbEdWSS0zTjZSZ2NhUXY4cUZsdHZKZGhhc3YweXJENFhUcjBnYXRvTUE?oc=5)
+
+2026-12-19
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjJ4dFM3U3V2WU1yWVZzZThJaE1YaWhQUEVlb2VRT2pqRmVxa2J5bDBWQ1hEZXVTNzY3S2I5dzAyZVlaYWpVSm9XZzEwRERUa3JCaFJxN0JKcndLRWZRR2JGeDB0MGV2N05xNXh2MEZDZ0N5NERzVzFJbEdWSS0zTjZSZ2NhUXY4cUZsdHZKZGhhc3YweXJENFhUcjBnYXRvTUE?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQaUdkeURUeGFpcDZya1Z5SmNlS0ZBV0pKbnZHc2pJTlZMTkFFcTJ2TkJWb1hXRU10Vkd2UXVMY0JNeWZ3bW91dmk2NWJhejlmNnJDZGdYczVRWlpibnNiamhWMEhGOEd6bUpJRW5CR3FGUGpnQmN5NVUwU2ZMZTNqQ2Y5TG1MamF0eUx3bXIyMFY?oc=5)
+
+---
+
 ### [Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5)
 
 2026-12-19
@@ -60,6 +132,46 @@ Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiW0FVX3lxT
 2026-12-19
 
 Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnJZRmU4SU53eEVKM180cXM4dUNiMDNDSTdjZmJ0VzRZSEI1eHloWjFmUUZSaDdMbHliWVE5Nm5IUTA4dHFldE55R1gxZ0R1X3lfRkJBQVp2UDR3eWpzUWR6QWpGMHplSGJOZXdyZWk5Vi1qdlZqcXJ0elg4MWlSdUo5N25Tcl9NQkRyNzJGdkdUbGVSeDF4S21wRG1vckFTXzVVbDV2N0I?oc=5)
+
+---
+
+### [Menyediakan 2,010 pemeriksaan kanser percuma untuk membantu wanita yang kurang bernasib baik melindungi kesihatan mereka secara proaktif.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFdqN2NfQWZIT0RYemFhMjJxcHVqTC00a2d6dkpiaGJVeWJSa0Rxdy10SlV4M2ZONkt6clRJSWFqR2lfNkFmOS0wYTJqMW5VT3lrOFMwNGJ2NDhzRjZDYWRVLVpEWFVzZGI2UXdQSXF0RFdCS1VpMHJ0c280dUp4UWFSb1V1QnhhOFMtQ3NobUFubk9sZnFFeGJRTGZ3NnRZOEVmUlluaXlZMThjZnZqTHFLVQ?oc=5)
+
+2026-12-19
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFdqN2NfQWZIT0RYemFhMjJxcHVqTC00a2d6dkpiaGJVeWJSa0Rxdy10SlV4M2ZONkt6clRJSWFqR2lfNkFmOS0wYTJqMW5VT3lrOFMwNGJ2NDhzRjZDYWRVLVpEWFVzZGI2UXdQSXF0RFdCS1VpMHJ0c280dUp4UWFSb1V1QnhhOFMtQ3NobUFubk9sZnFFeGJRTGZ3NnRZOEVmUlluaXlZMThjZnZqTHFLVQ?oc=5)
+
+---
+
+### [Kehilangan berat badan sebanyak 18 kg dalam masa beberapa bulan sahaja menyukarkan rawatan kanser.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG9UdWlJSS1iZzhfYVd5LWxGdVhGUm1LMWN4dXFNWV80bFh4eGJhRmJITUgwbkt4bUNEd1ZRUUowNVNPbzZDeE4wVEljZTJMZjVUVm15SHBPLTA3ZWhxYVhqS1VpazYzNWROV1VzUDNvUW4zQWo4b1RMclpKMDhLaGg1aXp2a3lta0t3ZmtvSU8?oc=5)
+
+2026-12-19
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG9UdWlJSS1iZzhfYVd5LWxGdVhGUm1LMWN4dXFNWV80bFh4eGJhRmJITUgwbkt4bUNEd1ZRUUowNVNPbzZDeE4wVEljZTJMZjVUVm15SHBPLTA3ZWhxYVhqS1VpazYzNWROV1VzUDNvUW4zQWo4b1RMclpKMDhLaGg1aXp2a3lta0t3ZmtvSU8?oc=5)
+
+---
+
+### [Sebanyak 2,010 pemeriksaan kanser percuma telah diberikan kepada wanita dalam keadaan sukar.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNN2hGT0Vfd0JwRDg2MnZKYlBZSzRFTjdMdHRHQ2RvQUFQdURkT0ZDX0MzUUxiQ0lmMlAtMEVBU2FPVHFZV2MwOGp5ZGswcEhzeE1DUnV1X09LaUdqbnU5Q1llTTZCLUZFeFVQTFVOZjNpZnI5T2YtcUJDb1hoazVEeUlBbTNmQURqSklLa2o1YVdjbjhVV0tOSWxVV2h1eklnN0E?oc=5)
+
+2026-12-19
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNN2hGT0Vfd0JwRDg2MnZKYlBZSzRFTjdMdHRHQ2RvQUFQdURkT0ZDX0MzUUxiQ0lmMlAtMEVBU2FPVHFZV2MwOGp5ZGswcEhzeE1DUnV1X09LaUdqbnU5Q1llTTZCLUZFeFVQTFVOZjNpZnI5T2YtcUJDb1hoazVEeUlBbTNmQURqSklLa2o1YVdjbjhVV0tOSWxVV2h1eklnN0E?oc=5)
+
+---
+
+### [Menyahkod mekanisme rintangan anti-hormon: Arah rawatan baharu untuk kanser payudara peringkat lanjut.](https://news.google.com/rss/articles/CBMingFBVV95cUxObUVXbTFORDE5N25mRmpJUTQtMGgzU3h4cmVxOXhEU2JNQ0xpSjdoVUpTR2w0cDRHdkd0RFY4VEFqc0tOUUxxWVpHNWNHcmxnTVVacFlDQkpBNFc1Z2dSQ0N1OG9GQjB4RWFVOWUxYzFlWXktdkpoSGE2bmVKWnMwWUJYLURvWW5hUU9lUFRUQ09vWVhoRmtGMlpRcHF4UQ?oc=5)
+
+2026-12-18
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxObUVXbTFORDE5N25mRmpJUTQtMGgzU3h4cmVxOXhEU2JNQ0xpSjdoVUpTR2w0cDRHdkd0RFY4VEFqc0tOUUxxWVpHNWNHcmxnTVVacFlDQkpBNFc1Z2dSQ0N1OG9GQjB4RWFVOWUxYzFlWXktdkpoSGE2bmVKWnMwWUJYLURvWW5hUU9lUFRUQ09vWVhoRmtGMlpRcHF4UQ?oc=5)
+
+---
+
+### [Menderma lebih 2,210 saringan kanser kepada wanita yang kurang bernasib baik.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzdFUTUtZjYtOWJaQlBwWlUzOTJmZ25aMHE0MkIxLWpVTmtzV3piVVNtM1FHWnJ2Y3V6VGIteWstLS1CbzkwQmNxcHNUMWptajAxQVFxN0pzaWJTRXJFcmJxMlhNOVFFUU5pSXBRNnlTb1F5aEF1azd5aDBRa2Y4MDFFWUhKeWNQ?oc=5)
+
+2026-12-18
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzdFUTUtZjYtOWJaQlBwWlUzOTJmZ25aMHE0MkIxLWpVTmtzV3piVVNtM1FHWnJ2Y3V6VGIteWstLS1CbzkwQmNxcHNUMWptajAxQVFxN0pzaWJTRXJFcmJxMlhNOVFFUU5pSXBRNnlTb1F5aEF1azd5aDBRa2Y4MDFFWUhKeWNQ?oc=5)
 
 ---
 
@@ -124,6 +236,14 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURn
 2026-12-15
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFByX0ZZb0Vud21ER2QwTmUtd3Q1M3VGLXJnVGJwYXFtNHVHTDFuNGh3VFJCbG5ST2V6SFFtellpb1dyVTJWUFNIdS04MzVnT1ZwQVEzX29QTHR2cFVjVXBtVlJZY1pBUno3cVhaVkF4THBzSWRH?oc=5)
+
+---
+
+### [Amerika Syarikat meluluskan ujian darah untuk membantu mengesan tanda-tanda awal kanser.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHZJU1REQkhydDg4bUE2clN0RUxFcjRzWFZlLUR3aG9yclFqSjZLbEFsWGZUZ2dlMzBreE9DcFhvQ3JseEVmcXFhMnEzQmY2cEFoVXJzVHhrbUJqQUhGQXF1LWRjVGNaNS1OQ2RaNVl6MzdUZ05rRElUb0xDeUNCdi1JUVVxMEU3QWJ4N2lUT0RpbmxqOWUwUg?oc=5)
+
+2026-12-15
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHZJU1REQkhydDg4bUE2clN0RUxFcjRzWFZlLUR3aG9yclFqSjZLbEFsWGZUZ2dlMzBreE9DcFhvQ3JseEVmcXFhMnEzQmY2cEFoVXJzVHhrbUJqQUhGQXF1LWRjVGNaNS1OQ2RaNVl6MzdUZ05rRElUb0xDeUNCdi1JUVVxMEU3QWJ4N2lUT0RpbmxqOWUwUg?oc=5)
 
 ---
 
@@ -324,126 +444,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVNRVz
 2026-12-09
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSE53dlZIQVlnMEJLY2J6Q3M2SjJrY0p6Y0pLa0JSTE9sQWl4NWVPeUdQdGg2VnRkMVdkTTlhQ1VmcTI4TTY0U3VXdjJsaHZ5M2RYRXdCUWt1akRZd21LZnJiWVFqRGxOZWFTcXpEbVdEWEJnMkhzV2FRVDZ5WmhNQzRRdUc0bllNR1Bha0huYWtqWU5JWkM3LXgtUVRzRFEwYnc?oc=5)
-
----
-
-### [KPJ Healthcare lancar pusat kanser di Johor, perluas rangkaian rawatan khusus - Traders Union](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEpFY3JxeDZiaDFReW5GR0tJYkhZRWZuUlV3VkNYdGFQenRGNnkyN2lMdWVyQXdxeXh2d2NtbURFdGZCUHdfbXhRdkxvWkNRWUpJMVRZVzZiRUZsZTA1UE5FWVVxWTBmVHJLdDhvLUQ5ZndQZ1V5WjFyd2ZINXpNRFNUbENJYU9JT2hheThyUFpTT3Jyb1FYbHFKeGVpSUVlcWc?oc=5)
-
-2026-12-09
-
-Sumber: [Traders Union](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEpFY3JxeDZiaDFReW5GR0tJYkhZRWZuUlV3VkNYdGFQenRGNnkyN2lMdWVyQXdxeXh2d2NtbURFdGZCUHdfbXhRdkxvWkNRWUpJMVRZVzZiRUZsZTA1UE5FWVVxWTBmVHJLdDhvLUQ5ZndQZ1V5WjFyd2ZINXpNRFNUbENJYU9JT2hheThyUFpTT3Jyb1FYbHFKeGVpSUVlcWc?oc=5)
-
----
-
-### [Kemas kini berita kesihatan 9 Disember: Amaran tentang risiko kanser hati pada penghidap hepatitis B kronik.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUJZdG9aUFNMbXBRSkl3VkFBeVNnc0pXd3ZDZTNEWjI2RGhfdGZWYy1GcnVObW5YMDlwcm83bVlOSDFqaXp6SElIdUFGYUtlU0RYVlZxM1pTZjNSOHA5eFZxbTVqMEJpSGV0NDFnZ3BaMkQ5Ynk4N3oxRnY0VklSTjRkY3VnenlhZHlKakYyZTFXSTFUekdoVjRFVHpJeHpzcUZzdFViMWhHUDNZVnc?oc=5)
-
-2026-12-09
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUJZdG9aUFNMbXBRSkl3VkFBeVNnc0pXd3ZDZTNEWjI2RGhfdGZWYy1GcnVObW5YMDlwcm83bVlOSDFqaXp6SElIdUFGYUtlU0RYVlZxM1pTZjNSOHA5eFZxbTVqMEJpSGV0NDFnZ3BaMkQ5Ynk4N3oxRnY0VklSTjRkY3VnenlhZHlKakYyZTFXSTFUekdoVjRFVHpJeHpzcUZzdFViMWhHUDNZVnc?oc=5)
-
----
-
-### [KPJ Healthcare lancar pusat kecemerlangan kanser pertama di JSH](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTk1na2VoclFVSzdQdS1GeGlMZzYxci1OZG9rdmJsdDdRcDY2SXhKU0g2UWdXMzhFV2ZkUHVmWS1WX3RvVk1zTERjTjJTb0pIRDZUZjZTVklpNk4tQThXTUp5LWstaGtYT2hOS3hsQkhXSnczLXl6ZVlCNzY0OEc0cFV5OGdaY08zaTkxOGJKM0txNFVtMW5zT2xIbHN1WXBodVV6d3pB?oc=5)
-
-2026-12-09
-
-Sumber: [MalaysiaGazette](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTk1na2VoclFVSzdQdS1GeGlMZzYxci1OZG9rdmJsdDdRcDY2SXhKU0g2UWdXMzhFV2ZkUHVmWS1WX3RvVk1zTERjTjJTb0pIRDZUZjZTVklpNk4tQThXTUp5LWstaGtYT2hOS3hsQkhXSnczLXl6ZVlCNzY0OEc0cFV5OGdaY08zaTkxOGJKM0txNFVtMW5zT2xIbHN1WXBodVV6d3pB?oc=5) · [Malaysia Tribune](https://news.google.com/rss/articles/CBMimwFBVV95cUxOalhqZnVMUW1wVnVRcC04NDJoZzJoXzNlN0t0RC1QVURtMDhrQURVYXY2Tm5tXzJ1TmZ5SG95WGIzVDI0cy1hYXpMTmtXcGlmN2laWFBMSkROOVpfOVd5amdZdjVUd2c0QXNtaW94SDRLNXJob0N2ekhUdGV0R0FudlA5T2t3dmtfS2xBZmU1S2FPTFRSUG95Tzh1QQ?oc=5)
-
----
-
-### [Lauk Semalam Punca Kanser Hati? Doktor Jelaskan Fakta Sebenar - Oh! Media](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUwtTG53aGh0Xy03VVY1MGpoTTR4cUlvNVVKelVqdlZRa0tEUzU2TEtwd0hDWGI2R2hONWJ2YnhSU1V1cUltSnM0amM3UEtKYVpLWWlISElIaFNMWkh0UlpRWExTbGRidk0tVW9uMWlQMFJ6RFg4S0dFZFFQcFVMTWVFU1VLYlpQdDNCZThFQXlpenM?oc=5)
-
-2026-12-07
-
-Sumber: [Oh! Media](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUwtTG53aGh0Xy03VVY1MGpoTTR4cUlvNVVKelVqdlZRa0tEUzU2TEtwd0hDWGI2R2hONWJ2YnhSU1V1cUltSnM0amM3UEtKYVpLWWlISElIaFNMWkh0UlpRWExTbGRidk0tVW9uMWlQMFJ6RFg4S0dFZFFQcFVMTWVFU1VLYlpQdDNCZThFQXlpenM?oc=5)
-
----
-
-### [Budak lelaki berusia 7 tahun yang menghidap kanser menjadi tangan ibunya dan mata neneknya.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVlLazJ6eUJKTUNSUFBVd1ZfMnF6cjNWeHB5SjZIa3NoMHNIWkRyRFJsZzh0cUZGSFk4WG93aEJqbWdBNmpMQk43aHM4bkFVWEpsTVZZeXZGVDI5X051YTN3eThDRjVpTkc5WlZqUGMtT0JLX1YwZ3U2VkZuQmRPcTZLb3pqOW9CSDRIaGJUQ09Rc28?oc=5)
-
-2026-12-07
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNaVlLazJ6eUJKTUNSUFBVd1ZfMnF6cjNWeHB5SjZIa3NoMHNIWkRyRFJsZzh0cUZGSFk4WG93aEJqbWdBNmpMQk43aHM4bkFVWEpsTVZZeXZGVDI5X051YTN3eThDRjVpTkc5WlZqUGMtT0JLX1YwZ3U2VkZuQmRPcTZLb3pqOW9CSDRIaGJUQ09Rc28?oc=5)
-
----
-
-### [Seorang penerima pemindahan buah pinggang menemui kanser daripada bintik ungu kecil di kukunya.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEo4SnBWLUNYT3g0WUFJaVkzUWNiUUN1OTltT2RQTFl4VnlvbFU0MkgtODEwSkV1anlIOHdtLXBvUWhfT0x5OE1MQWsyeWJyNTQxb3B0STZ5Wm1mVm96VTF1NWdDcllwS2djaFVucjhXRWJCLUJ5ZUpFODhMOWgyUUJtdzBpZlZNMkVRcGJ3?oc=5)
-
-2026-12-07
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEo4SnBWLUNYT3g0WUFJaVkzUWNiUUN1OTltT2RQTFl4VnlvbFU0MkgtODEwSkV1anlIOHdtLXBvUWhfT0x5OE1MQWsyeWJyNTQxb3B0STZ5Wm1mVm96VTF1NWdDcllwS2djaFVucjhXRWJCLUJ5ZUpFODhMOWgyUUJtdzBpZlZNMkVRcGJ3?oc=5)
-
----
-
-### [Lelaki itu mendapati dia menghidap kanser daripada lesi kecil di sekitar kukunya.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPek9NcGd0UHpJQ2w0bERmZlRqNWhENXlPNlRSNEduMDN2MWM3Z0V0U01MOVo3Z2VhNWV3enRpX0VoNkxmVFU2cGFxRW9DTThrNURTaUdMRzl3S05xWjIzbDhYc21OQWtjcVVPOHJkRE5lOVhpa1NBZ2VFVXJKMGt4aVl0SmpqeVlQQmxJMGpuaUdTdl9H?oc=5)
-
-2026-12-07
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPek9NcGd0UHpJQ2w0bERmZlRqNWhENXlPNlRSNEduMDN2MWM3Z0V0U01MOVo3Z2VhNWV3enRpX0VoNkxmVFU2cGFxRW9DTThrNURTaUdMRzl3S05xWjIzbDhYc21OQWtjcVVPOHJkRE5lOVhpa1NBZ2VFVXJKMGt4aVl0SmpqeVlQQmxJMGpuaUdTdl9H?oc=5)
-
----
-
-### [Kemas kini berita perubatan 7 Disember: Kanser kulit dikesan daripada lebam kecil di sekitar kuku.](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3NkdnNTellnSVNjOE5IMGN4SVRYdWN2QjI3X21RalRjSXhBNVNwVzdRTnJpbmkzdUlKR1hlc0pSWHQ5cFNScHJUb3JJZE9SUWNHMmRaQjhlY1phOXpMZVZOcUh5VGRRUnJYR3pIbnRTU1VuTHNsMGF6TjVwQU1RR2M2bU1lNUxtcnZScF9SWHZYY003d2p1amVaZzFWSXRU?oc=5)
-
-2026-12-07
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOY3NkdnNTellnSVNjOE5IMGN4SVRYdWN2QjI3X21RalRjSXhBNVNwVzdRTnJpbmkzdUlKR1hlc0pSWHQ5cFNScHJUb3JJZE9SUWNHMmRaQjhlY1phOXpMZVZOcUh5VGRRUnJYR3pIbnRTU1VuTHNsMGF6TjVwQU1RR2M2bU1lNUxtcnZScF9SWHZYY003d2p1amVaZzFWSXRU?oc=5)
-
----
-
-### [Seorang pemuda di Hanoi mendapati dia menghidap kanser akibat tompok ungu kemerahan di jarinya.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRVdUVGY2S2JTR19kQk9rTVE2VTJrQVBMMzA0M3YzNjhXU1pTOEVkQXhpb3hNRUxiSHBQWnYzVlp2LVRMcjlKSXNhdnNGeWFIMGNTbmJJX1QxSzhvdmVzYTJmdk9lWVJoR3FpZXJNNWxFMzdqaG1BUk5UQlc4NDZwZ1gtTHhoWExsYWgydENpWk4walRV?oc=5)
-
-2026-12-07
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRVdUVGY2S2JTR19kQk9rTVE2VTJrQVBMMzA0M3YzNjhXU1pTOEVkQXhpb3hNRUxiSHBQWnYzVlp2LVRMcjlKSXNhdnNGeWFIMGNTbmJJX1QxSzhvdmVzYTJmdk9lWVJoR3FpZXJNNWxFMzdqaG1BUk5UQlc4NDZwZ1gtTHhoWExsYWgydENpWk4walRV?oc=5)
-
----
-
-### [Ramai takut makan lauk semalam, bimbang kena kanser hati... Doktor tegur pihak suka takutkan mak-mak!](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYXZRSEE3SDYzYUhPbVF2WlBidzktaW5XX1VrWWp6ZDhJcUJVdnlqbjhWVWJnMFo0cEFlekhoZ0wtR015bW9jRjZ3TVJNMmhQZlQxUUcyRTJKNU5uU3ZRRTlaZmFWM1k3NzBtR1V1UFN0MXNMSWtIMWVCczJCeGpHR1c1ODVqNm1GeXJqMFRndTdIYnItVFU3LTEzMmpKSzR5NnF0Q2NhUF9yQldSVzdsQ3cyY1FKSGNSRndwUjllUzM2WnBNVDVKbHFtTHFER1V6NTVwbFVtbFJKb2FEd1E?oc=5)
-
-2026-12-07
-
-Sumber: [mStar](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYXZRSEE3SDYzYUhPbVF2WlBidzktaW5XX1VrWWp6ZDhJcUJVdnlqbjhWVWJnMFo0cEFlekhoZ0wtR015bW9jRjZ3TVJNMmhQZlQxUUcyRTJKNU5uU3ZRRTlaZmFWM1k3NzBtR1V1UFN0MXNMSWtIMWVCczJCeGpHR1c1ODVqNm1GeXJqMFRndTdIYnItVFU3LTEzMmpKSzR5NnF0Q2NhUF9yQldSVzdsQ3cyY1FKSGNSRndwUjllUzM2WnBNVDVKbHFtTHFER1V6NTVwbFVtbFJKb2FEd1E?oc=5)
-
----
-
-### [TikToker Vietnam Dan Thy Meninggal Dunia Pada Usia 23 Tahun Selepas Hampir Tujuh Bulan Melawan Kanser Darah](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUUQwYVNnSmJ1aXQ4cmlxQmdPVTBBTVpvUmlXOVQ1NzJkS1BHbk5GZlMyOHI1VlpTUjVBVm9wSUlHTEluSjYwLVhvLTloZE02VTJsQ1pxc3pNa2ZOX3Nac2F3QzkxRjdDTXVYb2VzSjVINWRoQ2JuV0ZfR3laQmFKZUExZWtpU1NyUDZlRGJXS2FaTzJzcG1XNm95R1F0QlBQVUtLUVlMd3hzVzdoSVNpMXAtNldaUQ?oc=5)
-
-2026-12-07
-
-Sumber: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUUQwYVNnSmJ1aXQ4cmlxQmdPVTBBTVpvUmlXOVQ1NzJkS1BHbk5GZlMyOHI1VlpTUjVBVm9wSUlHTEluSjYwLVhvLTloZE02VTJsQ1pxc3pNa2ZOX3Nac2F3QzkxRjdDTXVYb2VzSjVINWRoQ2JuV0ZfR3laQmFKZUExZWtpU1NyUDZlRGJXS2FaTzJzcG1XNm95R1F0QlBQVUtLUVlMd3hzVzdoSVNpMXAtNldaUQ?oc=5)
-
----
-
-### [Hampir 2,500 orang menyertai "Larian Berganti-ganti," berganding bahu untuk menyokong pesakit kanser.](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHF6TmdqdFFncnlnY1puY1BDd0wzZDFza19qcE1XbkVjcUhHNk1YX3B6UmFTQzlrM3RjNHZReGJUQ2NkZVpIMk83bkhYTmtsdDNUUWxZM1BGUFhIRW8zODNOYUladU9YTlFScFN1S2VkbHRPUXRJaGhXdEFXaGpXX09FQW5faS16T2tfWDg1bGxkRTU5X0dPTkVKdVdyZ1B3dl9kVVR0Z0JmZXR6dWdweA?oc=5)
-
-2026-12-07
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOHF6TmdqdFFncnlnY1puY1BDd0wzZDFza19qcE1XbkVjcUhHNk1YX3B6UmFTQzlrM3RjNHZReGJUQ2NkZVpIMk83bkhYTmtsdDNUUWxZM1BGUFhIRW8zODNOYUladU9YTlFScFN1S2VkbHRPUXRJaGhXdEFXaGpXX09FQW5faS16T2tfWDg1bGxkRTU5X0dPTkVKdVdyZ1B3dl9kVVR0Z0JmZXR6dWdweA?oc=5)
-
----
-
-### [Hepatitis B, kanser perut: Kemajuan baharu dalam rawatan.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdWUzRzI4XzJwMEFHSGZmN29HQktDVWl1dEdpSDZ6WVhRRmpEN0ZoWnNfUGc1VGdDajFiUkZ4M2V2S0J5X202NjFrWnlSQmFWcnUyU1BabXVjX1B0TGdwLWFlT20tRUR2Wld0QnNIeHU3bGQ1Z0hMbkx4ZE8xcVFnZVpOM1NfZFdhbzJsbC1UQQ?oc=5)
-
-2026-12-07
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdWUzRzI4XzJwMEFHSGZmN29HQktDVWl1dEdpSDZ6WVhRRmpEN0ZoWnNfUGc1VGdDajFiUkZ4M2V2S0J5X202NjFrWnlSQmFWcnUyU1BabXVjX1B0TGdwLWFlT20tRUR2Wld0QnNIeHU3bGQ1Z0hMbkx4ZE8xcVFnZVpOM1NfZFdhbzJsbC1UQQ?oc=5)
-
----
-
-### [Bandar Raya Ho Chi Minh: Lebih 3,000 orang menerima pemeriksaan kesihatan percuma dan saringan kanser gastrousus.](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVhlZGowQ0FTYjRiWElXendaTWphRzduaU1nNzAyVUZtSTl4eG1EVmszNGlIX3JfQ0tublNVZ2JIV3B3eUtmbmNZRUVNbUFwcXJRSGItTVdNQ1hYQ2czcnZoUGNGd3dLd0E5UXBVVS1sVUNyVWhWaURtazdNcGwxV19qUndFTEpWcFhROVJadW1kZzhNMXoyUWl1cWVscDRtNl9OMkNXeS1HWnpFcFRLTWtWck0?oc=5)
-
-2026-12-06
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVhlZGowQ0FTYjRiWElXendaTWphRzduaU1nNzAyVUZtSTl4eG1EVmszNGlIX3JfQ0tublNVZ2JIV3B3eUtmbmNZRUVNbUFwcXJRSGItTVdNQ1hYQ2czcnZoUGNGd3dLd0E5UXBVVS1sVUNyVWhWaURtazdNcGwxV19qUndFTEpWcFhROVJadW1kZzhNMXoyUWl1cWVscDRtNl9OMkNXeS1HWnpFcFRLTWtWck0?oc=5)
-
----
-
-### [Pesakit kanser yang berlari setiap hari dapat menakluki jarak 21km.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRk1jM0FNTXZMZ0hrYWR5aUxoMjd2SDVHeXhXUVpIa2NFQmlwb1ctSl83MktnTGNPRmdKVk9WYUJMUXU0UXV5eW5WQlNhMzExMTYzT204SkVDTzZ3VllXUVpIX0xOTGRBSkJzNXVNQ09lM1ROWkxKX3RhU0stU291WkZkLW1hclJoQzlhTlRR?oc=5)
-
-2026-12-06
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRk1jM0FNTXZMZ0hrYWR5aUxoMjd2SDVHeXhXUVpIa2NFQmlwb1ctSl83MktnTGNPRmdKVk9WYUJMUXU0UXV5eW5WQlNhMzExMTYzT204SkVDTzZ3VllXUVpIX0xOTGRBSkJzNXVNQ09lM1ROWkxKX3RhU0stU291WkZkLW1hclJoQzlhTlRR?oc=5)
 
 ---
 

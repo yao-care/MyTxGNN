@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan anafilaksis (anaphylaxis)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang anafilaksis (anaphylaxis). 1 berita, 6 ubat berkaitan."
+description: "Berita kesihatan tentang anafilaksis (anaphylaxis). 1 berita, 8 ubat berkaitan."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan anafilaksis (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan anafilaksis (anaphylaxis)?">
-<strong>anafilaksis (anaphylaxis)</strong> kini mempunyai <strong>1 berita</strong> dan 6 ubat berkaitan.
+<strong>anafilaksis (anaphylaxis)</strong> kini mempunyai <strong>1 berita</strong> dan 8 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">

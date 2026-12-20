@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan Kusta (leprosy)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang Kusta (leprosy). 3 berita, 7 ubat berkaitan."
+description: "Berita kesihatan tentang Kusta (leprosy). 3 berita, 8 ubat berkaitan."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan Kusta (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Kusta (leprosy)?">
-<strong>Kusta (leprosy)</strong> kini mempunyai <strong>3 berita</strong> dan 7 ubat berkaitan.
+<strong>Kusta (leprosy)</strong> kini mempunyai <strong>3 berita</strong> dan 8 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">

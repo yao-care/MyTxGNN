@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan Penyakit kardiovaskular (cardiovascular disease)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang Penyakit kardiovaskular (cardiovascular disease). 6 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang Penyakit kardiovaskular (cardiovascular disease). 7 berita, 2 ubat berkaitan."
 permalink: /news/cardiovascular-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan Penyakit kardiovaskular (cardiovascular disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Penyakit kardiovaskular (cardiovascular disease)?">
-<strong>Penyakit kardiovaskular (cardiovascular disease)</strong> kini mempunyai <strong>6 berita</strong> dan 2 ubat berkaitan.
+<strong>Penyakit kardiovaskular (cardiovascular disease)</strong> kini mempunyai <strong>7 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “Penyakit kardiovas
 </ul>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (7)
+
+### [Hospital Besar Tam Minh Duc mengemas kini pengetahuannya tentang pengimejan diagnostik, penyakit kardiovaskular dan diabetes.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlBxNnJoRG5HaUFMSFU3Wkp4YVNMdUNFUkJQWWFmakNlTWcwMVlCdHp3Tl9Gb2RUa2NvWlF3VHRaUy1Xcnk3bTFtTTNJRlRNUHZ4WHFtUnZoaGkwVlZwNGRnYm5RMzhNM2R6eE9hd2lOTVRSdml3cWN6RmlwNHppckhBTDhnVnJjMkY5MWxscUNMSVBUOGhSenR4bTBBTjJVc1VaV09kckx1c1BjeWhMTVNuS05PeFpkUkF2a3RMVDgzdHM1M0R6Mg?oc=5)
+
+2026-12-19
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlBxNnJoRG5HaUFMSFU3Wkp4YVNMdUNFUkJQWWFmakNlTWcwMVlCdHp3Tl9Gb2RUa2NvWlF3VHRaUy1Xcnk3bTFtTTNJRlRNUHZ4WHFtUnZoaGkwVlZwNGRnYm5RMzhNM2R6eE9hd2lOTVRSdml3cWN6RmlwNHppckhBTDhnVnJjMkY5MWxscUNMSVBUOGhSenR4bTBBTjJVc1VaV09kckx1c1BjeWhMTVNuS05PeFpkUkF2a3RMVDgzdHM1M0R6Mg?oc=5)
+
+---
 
 ### [Pemeriksaan dan konsultasi penyakit kardiovaskular percuma telah diberikan kepada hampir 2,200 orang.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWW5uWk1pb3hRcHR3U25EeVc4ZGJiOVhHaEtxaXBHR2pmclNUNTlGZDJpZy14QV9iMkpPTVR2SzJUeUpEbGJ5VUVabVpDSzliZFgwbDc1LUVUd1Q5anhmZ1ZzOEVxeGNLNGNlTWg4TEdDNWE0TzdDNUdfY0R0Q3g3QkMzZ1RYUkVLQklsTGdWVGZ5UVk?oc=5)
 

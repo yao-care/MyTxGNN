@@ -1,174 +1,629 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-20T00:00:26.503315+00:00",
-  "count": 8,
+  "fetched_at": "2026-12-20T05:38:45.399536+00:00",
+  "count": 43,
   "queries": [
-    "tumor berkaitan virus herpes manusia 8",
-    "tumor kelenjar air liur",
-    "tumor malignan",
-    "tumor payudara luminal A atau B",
-    "tumor rabdoid",
-    "ulser esofagus",
-    "ulser peptik",
-    "ulser peptik berlubang",
-    "ulser vulva",
-    "untut",
-    "urtikaria alergik",
-    "urtikaria papular",
-    "urtikaria sejuk",
-    "usus tersumbat",
-    "vaginitis atrofik",
-    "varis esofagus berdarah",
-    "venous insufficiency",
-    "virus imunodefisiensi simian",
-    "vulvar melanoma",
-    "wabak septisemik",
-    "ADHD",
-    "ADHD jenis kurang perhatian",
-    "AIDS felin",
-    "AIDS kucing",
-    "ALCAPA",
-    "Adenokarsinoma mukinus rektum",
-    "Adenokarsinoma sel jernih ovari",
-    "Agorafobia",
-    "Akrodermatitis kronik atrofikans",
-    "Alopesia",
-    "Alopesia areata",
-    "Amenorea",
-    "Anemia pramatang",
-    "Aneurisma septum interventrikular",
-    "Angina Prinzmetal",
-    "Arteriosklerosis intrakranial",
-    "Artritis bakteria",
-    "Artritis reumatoid",
-    "Atrofoderma vermikulata",
-    "Benign prostatic hyperplasia",
-    "Blok berkas cabang",
-    "Blok cabang berkas",
-    "COVID jangka panjang",
-    "Demam Mediterranean familial resesif autosom",
-    "Demam paratifoid",
-    "Dermatitis atopik yang degil",
-    "Dermatofibrosarkoma protuberans",
-    "Dispepsia",
-    "Distal myopathy jenis Tateyama",
-    "Empiema pleura",
-    "Ensefalitis subakut Rasmussen",
-    "Epiglotitis",
-    "Eritroderma iktiosiform kongenital",
-    "FIRES",
-    "Fibromatosis gingiva",
-    "Gangguan Hiperaktiviti Kurang Perhatian",
-    "Gangguan afektif bipolar jenis mania",
-    "Gangguan afektif bipolar manik",
-    "Gangguan afektif major",
-    "Gangguan distimik"
+    "jangkitan telinga tengah kronik",
+    "jangkitan virus hepatitis C",
+    "jangkitan yis",
+    "jangkitan yis faraj",
+    "jantung berlubang",
+    "jaundis obstruktif",
+    "kandidiasis",
+    "kandidiasis esofagus",
+    "kandidiasis mulut",
+    "kandidiasis oral",
+    "kandidiasis vulvovaginal",
+    "kanser",
+    "kanser kepala dan leher",
+    "kanser kulit melanoma",
+    "kanser metastatik",
+    "kanser ovari",
+    "kanser ovarium",
+    "kanser paru-paru sel kecil",
+    "kanser payudara HER2 positif",
+    "kanser payudara negatif reseptor progesteron",
+    "kanser payudara positif reseptor progesteron",
+    "kanser vulva",
+    "kardiomiopati",
+    "kardiomiopati alkohol",
+    "kardiomiopati hipertrofi",
+    "kardiomiopati hipertrofik",
+    "kardiomiopati sirotik",
+    "karsinoma pseudopapilari pepejal pankreas",
+    "karsinoma puting",
+    "karsinoma sel peralihan",
+    "karsinoma sel renal sel jernih",
+    "karsinosarkoma rahim",
+    "karsinosarkoma uterus",
+    "katarak diabetik",
+    "katarak kortikal",
+    "katarak matang",
+    "katarak nuklear",
+    "katarak senil",
+    "katarak warga emas",
+    "kecacatan septum jantung",
+    "kecederaan hati akibat ubat",
+    "kecelaruan bipolar",
+    "kegagalan jantung kongestif",
+    "kegagalan ovari pramatang",
+    "kegagalan pernafasan",
+    "kejutan anafilaktik",
+    "kekurangan adrenal",
+    "kekurangan faktor XI",
+    "kekurangan kalium",
+    "kekurangan kofaktor heparin 2",
+    "kekurangan piruvat kinase",
+    "kekurangan vitamin",
+    "kekurangan vitamin D",
+    "kekurangan vitamin D lapuk",
+    "kekurangan vitamin K pada bayi",
+    "kelenjar tiroid terlampau aktif",
+    "kemurungan neurotik",
+    "keratokonjunktivitis epidemik",
+    "keratokonjunktivitis epitelium punktat",
+    "keratopati neurotrofik"
   ],
-  "failed": 17,
+  "failed": 0,
   "news": [
     {
-      "id": "fc0b602ca331",
-      "title": "Suara serak yang berterusan: Tanda amaran kanser laring. - Vietnam.vn",
-      "published": "2026-12-17T17:39:17+00:00",
-      "summary": "Suara serak yang berterusan: Tanda amaran kanser laring.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6274e033baed",
+      "title": "Pakar mengatakan kanser gastrousus peringkat awal boleh sembuh sepenuhnya. - Vietnam.vn",
+      "published": "2026-12-20T05:08:17+00:00",
+      "summary": "Pakar mengatakan kanser gastrousus peringkat awal boleh sembuh sepenuhnya.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNG5NUFNQd1dyU0lOV0FmU3RLZDlVb2FVWlBQWGktU1lSRWV1dnBtd2hIc0l5NlNFcU5FZUx1TzRpdTRkTmtUcXZrQjgzTXdPRVBBQlUxVUt2OGY1elVOa0ZkSTNKV0tjQmtyVEFiNWxUbW9nWTVUQVF3SVBsTHd6V3IyNXExUklxLVk5cXJsZTBncWljeTBVZUFRRUMtVUdNd1E?oc=5"
         }
       ],
-      "query": "tumor malignan"
+      "query": "kanser"
     },
     {
-      "id": "a05b1a43e7c9",
-      "title": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku. - Vietnam.vn",
-      "published": "2026-12-17T10:25:49+00:00",
-      "summary": "Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.&nbsp;&nbsp;Vietnam.vn",
+      "id": "28e13dac14bd",
+      "title": "Lebih 2,000 wanita kurang bernasib baik menerima pemeriksaan kanser percuma. - Vietnam.vn",
+      "published": "2026-12-20T04:49:00+00:00",
+      "summary": "Lebih 2,000 wanita kurang bernasib baik menerima pemeriksaan kanser percuma.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVlFrVUlnRWxkcF9FeUdtSlFIRzg3aXZBVmpZMjYxZ04yOE1YWmVTbFlFT1FCemNGamZpTExqcmQ3Wl9HQWxteGxvZjQ2NF95aU96d2NDXzlVdU11eHJJUjV0Z3pEOE5mTWp2akEzZVFwaUlLRTRZS19pLTRwSTlVcVFySjJqeEVlLU5FSE9OamJZS0J4WVRaeTUtVFRmcXlLVXAwU1Rublk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORDZKS0FmUkpSSXdTanRCUTN2bER6T3BGbURJXzg1b2ZEbmJONURnblVGOE9Da04wV0tURjZpMWhBTWZvLTdDY3N2RmhiRzFkZk11LURNZS13Q2h4TmU5M01LLXBmc2w1WnpQb2FqdzQ4SWNCOVV1TEp4a3EwMHFabEYxaGRhOFM1dEE?oc=5"
         }
       ],
-      "query": "tumor malignan"
+      "query": "kanser"
     },
     {
-      "id": "634d2109434e",
-      "title": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND. - Vietnam.vn",
-      "published": "2026-12-16T23:21:45+00:00",
-      "summary": "Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e889cd0dfd6c",
+      "title": "Bukan cuma satu hingga empat! Doktor kongsi mengenai kanser ‘stage 0’, peluang sembuh hampir 100 peratus - mStar",
+      "published": "2026-12-20T03:30:00+00:00",
+      "summary": "Bukan cuma satu hingga empat! Doktor kongsi mengenai kanser ‘stage 0’, peluang sembuh hampir 100 peratus&nbsp;&nbsp;mStar",
+      "sources": [
+        {
+          "name": "mStar",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaDBONl9VdHljZWNpT0JtSkJzYlQzRm4tSnpsMl91dHZqcEhZTkk5clp5MldJVEFwZnE4UkJoS2ZFMkNDNmFDalFGNGZuSndIUzJLemdOZ0dxUU1BbnBYQkkwdlZqRG03bVFJOG9UOG1IMDBIN0h4VUtuRk9XUjVLSkxXRWV0WnNsNTJJaFRWdWh3Y3QzU0dBam1WOVRncWRMYURmekJYdFpzTy1hWXowUVh5dHM4QVBBSnpNb2hjRTlaUXhHWnhReFcyVEN1Y3JIV0JXSHFMTVVjdklMUEZPbHlqSQ?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "7d925318f1b8",
+      "title": "Perubahan haid, perut kembung dan sakit ketika bersama? Awas, mungkin tanda kanser ginekologi | SinarPlus - SinarPlus",
+      "published": "2026-12-20T01:23:00+00:00",
+      "summary": "Perubahan haid, perut kembung dan sakit ketika bersama? Awas, mungkin tanda kanser ginekologi | SinarPlus&nbsp;&nbsp;SinarPlus",
+      "sources": [
+        {
+          "name": "SinarPlus",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdGNwOVBmbTJJZS1BSGtHNHF3d1BfbHdFZ2c4X1BQcjUzamo4M3UyTXBiSjd1NUVKZTVnR0lVSC1mV1p2ajQ4NnVQZm1mMERVSnhpZDZ4aWxLRkw1c2d0S0VhUUhsTTJoeWl5M3FsdklJZkNkM0tNc1FkMEo1STlvY3VKdVJUdXpWRlBxVl9jWW1DRWpXOGxudkRrMFVxRkxMeG5aM3U0TlhfcVMxQ1Y3YkVRQmRaZk50X2JZNHdKZjdtT2pITGtFanJ4SDF0bzBXUEMzWERzVW1FVTl6OXpfZXA4ajZWcEZvakQwOUFiT2VmUVHSAWRBVV95cUxPZGV6Nk42SEVvWkJkdGZnc1BQbllSdkFYaXY3aEZmb1ZlaEoyRGNoc1BVbUotRVo5Y2tGVmZ5b1dVTzlaZkxTRW5LWFF2akpUcl9kV2NFTnVWUHRaLTJ1ZmZUQWQ3?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "7ad20bb17856",
+      "title": "Ujian getir buat Siti Nur Aqila - Berita Harian",
+      "published": "2026-12-20T00:33:30+00:00",
+      "summary": "Ujian getir buat Siti Nur Aqila&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT19UU09pdVpENURMMDdTb1ZTY2VWWlhpMDNjckthR05mTXRyeVhDS3c5T25Gd3NuSGppaDNzTEpuTHVkTFZqSktnQ1V2UDVKckJlNTV1dFRNSHZpanp5QVI4cVZ5YVVBR25jZHhoSTJUUDcwaEVQbV9NaVFMRHRVZWNyQWk1UUNKaDM3d052cWhGbVnSAZgBQVVfeXFMTkd5Q25KU05TX0lKMGY2S3hKTUV5QTJfU1lkUmlLM0Q4RmRRcThFMEhicnA2R1VpS3p6ckJ3TVdWaU82RUhvQko4RTQ3VE9qSnd0TFdDdUxySmdhRmxYYTF3MlZaMk9kMGkybEhNaTg2bGRKVWRoNk91YWR0bmd4MjIyQ2syZHdER1lCWlRYNVc5My13THJnc1c?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "a139ba3c50fa",
+      "title": "Tulang belakang keluarga terlantar derita kanser usus, berat badan Siti Nur Aqila susut kepada 31 kilogram - Harian Metro",
+      "published": "2026-12-20T00:14:57+00:00",
+      "summary": "Tulang belakang keluarga terlantar derita kanser usus, berat badan Siti Nur Aqila susut kepada 31 kilogram&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wMEFXTWVobWVGeG5ncDBPUEdoV2tselI3YWJXOTBwQVl3NWlYLWJjU21zUTZ4SlA3SzdIR2tlRVF1U2U1TXdVTmFEc0c5R1JEZThSR0QwUU0xa1hmdUE?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "fb0022de8afc",
+      "title": "Dana cukup, Hariz Raif bakal jalani pemindahan sumsum tulang - Utusan Malaysia",
+      "published": "2026-12-19T23:27:00+00:00",
+      "summary": "Dana cukup, Hariz Raif bakal jalani pemindahan sumsum tulang&nbsp;&nbsp;Utusan Malaysia",
+      "sources": [
+        {
+          "name": "Utusan Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbmNLcV9iUWN2bUstUlRfY3NWZ256cVBnUFF3MnVDdEs5T2RnTmpSVURzSzRCUmJWWENHWC1JM0R3SHo1cUZkZkZvOHNqbFlnaWwtcHllRURTc1pLMG1VSHhJdUtrdUlIYU5Ob21KWkVDc2lpREo4OVB1dlNXOVBJVDRMRUFjWFE1bmlvcXhPZlkwRXZIUUlhRjBjNERUVnZfSEJRei1R?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "ba6c44ef5496",
+      "title": "Saringan kanser untuk lebih 2,000 wanita yang terdedah. - Vietnam.vn",
+      "published": "2026-12-19T17:03:52+00:00",
+      "summary": "Saringan kanser untuk lebih 2,000 wanita yang terdedah.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpBem1Ra2VCblpxRWRZcTF3V0dSTjlUQzlLV2pGSHFJRE5SUUkxRHVjTjQzX1NPRF9mSFJYcmh6Y2xnbk4wOWNHOEhFRXI2QjM1N3N4VnFHSzJoS1RFM0wyem5ieTFheGFWUmU0bE5EeGpVell4RTZJcFktUE44bDFHcmV0b3BiOWxmTFFRLWtVUTBlcjE1MVVsVG9UOXR1VXpUcG1xclk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94WnJfNUJyTzQyUUZISlJ5a1F1V2M3djFuZllTU2ZpS1M2dmt5T3NJV1QweElUZExINlFMMnVUOW9aNFF3cHpLSThnNnVsNnBtMTNZZ1dQd3llYjVQVXlSdmRFdnJqbXdIRVRsbkdHeG5QblJDWGRjZC1ORQ?oc=5"
         }
       ],
-      "query": "tumor malignan"
+      "query": "kanser"
     },
     {
-      "id": "0067644f2170",
-      "title": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas. - Vietnam.vn",
-      "published": "2026-12-16T15:22:11+00:00",
-      "summary": "Seorang pelajar wanita berusia 17 tahun menghidap sarkoma buah pinggang yang jarang berlaku dengan trombosis yang meluas.&nbsp;&nbsp;Vietnam.vn",
+      "id": "bf05f072b214",
+      "title": "Apabila menjalani saringan kanser pertama mereka, ramai wanita hanya berharap untuk kekal sihat supaya mereka dapat menyara keluarga mereka. - Vietnam.vn",
+      "published": "2026-12-19T15:46:55+00:00",
+      "summary": "Apabila menjalani saringan kanser pertama mereka, ramai wanita hanya berharap untuk kekal sihat supaya mereka dapat menyara keluarga mereka.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVkJBdkU1dWRua3V0R09YckhGZ0Z2ZExYZTVoOEM1VnlpYXlUdTY0US02U01rWXlaX2lJNmU0am5YRkFQeklhLVl5bENySGVIa2w5d0F2TDhqRkJYc25lMTQ5d1QzSkNLUHQ2LUJhekZEcndHNlVITW4ybzZZTnN4bkVyN0w2bGFkMThZ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldpVUFsU1Q0eE9RZ0VlVkl1NEpXeFNhZmlJRGw0SUpCc0VoOC1JYmdZUktNUzF1SlBRbkRyb001b0hQcVpkVDRYSkpKX1g3WndxaU4xNGg2aTVHVklRNS0wd203VEZSZnc4MmRSS0sxYjRYcWlFWGk4YXRVa3dRdnRPSExKeDJFT1ZYWW1yaGlRbFJSVVJHcmJXWVd1dDR4amFXUw?oc=5"
         }
       ],
-      "query": "tumor malignan"
+      "query": "kanser"
     },
     {
-      "id": "c1ac41630df7",
-      "title": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada. - Vietnam.vn",
+      "id": "f6047f41a0bc",
+      "title": "Menyediakan 2,000 saringan kanser percuma untuk wanita yang kurang bernasib baik. - Vietnam.vn",
+      "published": "2026-12-19T14:42:46+00:00",
+      "summary": "Menyediakan 2,000 saringan kanser percuma untuk wanita yang kurang bernasib baik.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjJ4dFM3U3V2WU1yWVZzZThJaE1YaWhQUEVlb2VRT2pqRmVxa2J5bDBWQ1hEZXVTNzY3S2I5dzAyZVlaYWpVSm9XZzEwRERUa3JCaFJxN0JKcndLRWZRR2JGeDB0MGV2N05xNXh2MEZDZ0N5NERzVzFJbEdWSS0zTjZSZ2NhUXY4cUZsdHZKZGhhc3YweXJENFhUcjBnYXRvTUE?oc=5"
+        }
+      ],
+      "query": "kanser"
+    },
+    {
+      "id": "10b6656c89f2",
+      "title": "Kehilangan berat badan sebanyak 18 kg dalam masa beberapa bulan sahaja menyukarkan rawatan kanser. - Vietnam.vn",
+      "published": "2026-12-19T06:26:30+00:00",
+      "summary": "Kehilangan berat badan sebanyak 18 kg dalam masa beberapa bulan sahaja menyukarkan rawatan kanser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG9UdWlJSS1iZzhfYVd5LWxGdVhGUm1LMWN4dXFNWV80bFh4eGJhRmJITUgwbkt4bUNEd1ZRUUowNVNPbzZDeE4wVEljZTJMZjVUVm15SHBPLTA3ZWhxYVhqS1VpazYzNWROV1VzUDNvUW4zQWo4b1RMclpKMDhLaGg1aXp2a3lta0t3ZmtvSU8?oc=5"
+        }
+      ],
+      "query": "kanser kepala dan leher"
+    },
+    {
+      "id": "f03bf0863442",
+      "title": "Menyahkod mekanisme rintangan anti-hormon: Arah rawatan baharu untuk kanser payudara peringkat lanjut. - Vietnam.vn",
+      "published": "2026-12-18T13:46:53+00:00",
+      "summary": "Menyahkod mekanisme rintangan anti-hormon: Arah rawatan baharu untuk kanser payudara peringkat lanjut.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObUVXbTFORDE5N25mRmpJUTQtMGgzU3h4cmVxOXhEU2JNQ0xpSjdoVUpTR2w0cDRHdkd0RFY4VEFqc0tOUUxxWVpHNWNHcmxnTVVacFlDQkpBNFc1Z2dSQ0N1OG9GQjB4RWFVOWUxYzFlWXktdkpoSGE2bmVKWnMwWUJYLURvWW5hUU9lUFRUQ09vWVhoRmtGMlpRcHF4UQ?oc=5"
+        }
+      ],
+      "query": "kanser metastatik"
+    },
+    {
+      "id": "009095cb2f4e",
+      "title": "Menyediakan 2,010 saringan kanser percuma untuk wanita yang kurang bernasib baik. - Vietnam.vn",
+      "published": "2026-12-19T11:21:11+00:00",
+      "summary": "Menyediakan 2,010 saringan kanser percuma untuk wanita yang kurang bernasib baik.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaUdkeURUeGFpcDZya1Z5SmNlS0ZBV0pKbnZHc2pJTlZMTkFFcTJ2TkJWb1hXRU10Vkd2UXVMY0JNeWZ3bW91dmk2NWJhejlmNnJDZGdYczVRWlpibnNiamhWMEhGOEd6bUpJRW5CR3FGUGpnQmN5NVUwU2ZMZTNqQ2Y5TG1MamF0eUx3bXIyMFY?oc=5"
+        }
+      ],
+      "query": "kanser ovari"
+    },
+    {
+      "id": "e6269de5ebc4",
+      "title": "Menyediakan 2,010 pemeriksaan kanser percuma untuk membantu wanita yang kurang bernasib baik melindungi kesihatan mereka secara proaktif. - Vietnam.vn",
+      "published": "2026-12-19T07:38:30+00:00",
+      "summary": "Menyediakan 2,010 pemeriksaan kanser percuma untuk membantu wanita yang kurang bernasib baik melindungi kesihatan mereka secara proaktif.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFdqN2NfQWZIT0RYemFhMjJxcHVqTC00a2d6dkpiaGJVeWJSa0Rxdy10SlV4M2ZONkt6clRJSWFqR2lfNkFmOS0wYTJqMW5VT3lrOFMwNGJ2NDhzRjZDYWRVLVpEWFVzZGI2UXdQSXF0RFdCS1VpMHJ0c280dUp4UWFSb1V1QnhhOFMtQ3NobUFubk9sZnFFeGJRTGZ3NnRZOEVmUlluaXlZMThjZnZqTHFLVQ?oc=5"
+        }
+      ],
+      "query": "kanser ovari"
+    },
+    {
+      "id": "ef55aa48c16c",
+      "title": "Sebanyak 2,010 pemeriksaan kanser percuma telah diberikan kepada wanita dalam keadaan sukar. - Vietnam.vn",
+      "published": "2026-12-19T05:18:25+00:00",
+      "summary": "Sebanyak 2,010 pemeriksaan kanser percuma telah diberikan kepada wanita dalam keadaan sukar.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN2hGT0Vfd0JwRDg2MnZKYlBZSzRFTjdMdHRHQ2RvQUFQdURkT0ZDX0MzUUxiQ0lmMlAtMEVBU2FPVHFZV2MwOGp5ZGswcEhzeE1DUnV1X09LaUdqbnU5Q1llTTZCLUZFeFVQTFVOZjNpZnI5T2YtcUJDb1hoazVEeUlBbTNmQURqSklLa2o1YVdjbjhVV0tOSWxVV2h1eklnN0E?oc=5"
+        }
+      ],
+      "query": "kanser ovari"
+    },
+    {
+      "id": "ff5a80d3fc37",
+      "title": "Menderma lebih 2,210 saringan kanser kepada wanita yang kurang bernasib baik. - Vietnam.vn",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "Menderma lebih 2,210 saringan kanser kepada wanita yang kurang bernasib baik.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzdFUTUtZjYtOWJaQlBwWlUzOTJmZ25aMHE0MkIxLWpVTmtzV3piVVNtM1FHWnJ2Y3V6VGIteWstLS1CbzkwQmNxcHNUMWptajAxQVFxN0pzaWJTRXJFcmJxMlhNOVFFUU5pSXBRNnlTb1F5aEF1azd5aDBRa2Y4MDFFWUhKeWNQ?oc=5"
+        }
+      ],
+      "query": "kanser ovari"
+    },
+    {
+      "id": "819843fdb01b",
+      "title": "Amerika Syarikat meluluskan ujian darah untuk membantu mengesan tanda-tanda awal kanser. - Vietnam.vn",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Amerika Syarikat meluluskan ujian darah untuk membantu mengesan tanda-tanda awal kanser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHZJU1REQkhydDg4bUE2clN0RUxFcjRzWFZlLUR3aG9yclFqSjZLbEFsWGZUZ2dlMzBreE9DcFhvQ3JseEVmcXFhMnEzQmY2cEFoVXJzVHhrbUJqQUhGQXF1LWRjVGNaNS1OQ2RaNVl6MzdUZ05rRElUb0xDeUNCdi1JUVVxMEU3QWJ4N2lUT0RpbmxqOWUwUg?oc=5"
+        }
+      ],
+      "query": "kanser ovari"
+    },
+    {
+      "id": "fcbfd458f475",
+      "title": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3NPclBqM1ZVTW5uMnNMWUgxZXV6LXVpSEtzcE5fN2RlUWdfQ0FUVGFlSWhreFdvS01iX0M3TTdKZ0R6UFotbkJKYk1HOVB5aUlHTmFJX0k5NW5vejdOMWVuSS0yalRxaEhfRFlITHluWmVYb2F2SG1taDVsbHZtWUFLSXFPT3FUZk1sMGR3?oc=5"
+        }
+      ],
+      "query": "kecederaan hati akibat ubat"
+    },
+    {
+      "id": "d864c0818875",
+      "title": "Amaran: Virus RSV menyebabkan pneumonia dan kegagalan pernafasan yang teruk: Lebih 80% kanak-kanak mudah terdedah. - Vietnam.vn",
+      "published": "2026-12-19T23:42:47+00:00",
+      "summary": "Amaran: Virus RSV menyebabkan pneumonia dan kegagalan pernafasan yang teruk: Lebih 80% kanak-kanak mudah terdedah.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1dhTHJFVVREWU1mNUpZcGpTTjhpQUQyWnY0SU55NFFWVm50djY4LVRXZ21mUGg1WnBqcWVtXzhZTUdrVWNhY1ZIU1Q4SUVsMUYySm1jSDJKeGNUWklfZW5tUkVJc185TVo2MUFZV1U2TFFxbUdNeXJVM0pmd0JtMTl6aXQtazFndEg5bF9IVVJTY240dWNJ?oc=5"
+        }
+      ],
+      "query": "kegagalan pernafasan"
+    },
+    {
+      "id": "49fdaee1d5c2",
+      "title": "Jangkitan virus respiratori syncytial (RSV) dalam kalangan kanak-kanak kecil dan implikasinya yang memerlukan perhatian. - Vietnam.vn",
+      "published": "2026-12-19T14:33:50+00:00",
+      "summary": "Jangkitan virus respiratori syncytial (RSV) dalam kalangan kanak-kanak kecil dan implikasinya yang memerlukan perhatian.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUdVcXIxbEtkemRUOWpSRmxQTlUwNTU3ejYtZTRpNUw4clQzN3VNM2JsUnVVd2Y3QkFtY3dTN2ZoWG5zS1F2VVBtQzBjTUpVdGNMaEtjQUdGMFZYcDNTQzc3dC0wVEI5V3lJWnd4akd6WXBITU1TZk5Wd3lQbUNWczN0YVdiMzlXRGFsbXRIT3JkMzh3ck13ZGNGdHl5Y3hSUXc?oc=5"
+        }
+      ],
+      "query": "kegagalan pernafasan"
+    },
+    {
+      "id": "f3d6f4472c94",
+      "title": "Ambil langkah proaktif untuk mencegah penyakit dan melindungi kesihatan anda menjelang Tet. - Vietnam.vn",
+      "published": "2026-12-19T07:16:31+00:00",
+      "summary": "Ambil langkah proaktif untuk mencegah penyakit dan melindungi kesihatan anda menjelang Tet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdmhWNE5JeGhhb2lWeXpxS2taSHFWNmlwMWNNMDNBRExmc1k4bDRkaTRCYTVYWDd2anpocXpIZnFMTXduYmdNMjNyeURsUGJScDdpNGgwWTU4dG1qdFdhWjZWZ1pTNjNTdnRxLUdEZDZTQjdfZFFnTlNIbTBzYkV0cVB6S2ktbzQ?oc=5"
+        }
+      ],
+      "query": "kegagalan pernafasan"
+    },
+    {
+      "id": "58a6b7923c97",
+      "title": "RSV menimbulkan ancaman kepada bayi pramatang. - Vietnam.vn",
+      "published": "2026-12-18T13:46:49+00:00",
+      "summary": "RSV menimbulkan ancaman kepada bayi pramatang.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41LWIwZ3cwWTJRMTVDeXFMajhqTXB0ZFBUYW9zS2hZTFlCU1VadmlieDF0TXV3bzR6blZpY3dLVkFtUWphdzNiVVdwSlFMWWlzTGxiemFzNVdCMDRUbGtQMDE4QjVlemh3WDE0aW5uRUJWbjA?oc=5"
+        }
+      ],
+      "query": "kegagalan pernafasan"
+    },
+    {
+      "id": "4abca8fe9b99",
+      "title": "Influenza A boleh menyebabkan komplikasi yang berbahaya. - Vietnam.vn",
+      "published": "2026-12-17T15:23:50+00:00",
+      "summary": "Influenza A boleh menyebabkan komplikasi yang berbahaya.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80SFB1dEdvVHdUNEVVWkE5ZUE5LUZveHhkN0NDN2c1WEtCWms5bldQckJTZ21vc01hSUEtTUJqOEVHNDNwVDRabU5pRWc1TjN6VmlZZG1DQlpoejl0VkRGT3hmY1pWaWN4TlU1UDFFckQ?oc=5"
+        }
+      ],
+      "query": "kegagalan pernafasan"
+    },
+    {
+      "id": "26ab2440fe6e",
+      "title": "Bilangan kes selesema semakin meningkat, dengan ramai pesakit memerlukan rawatan rapi. - Vietnam.vn",
+      "published": "2026-12-17T13:14:44+00:00",
+      "summary": "Bilangan kes selesema semakin meningkat, dengan ramai pesakit memerlukan rawatan rapi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFZuUlQzTXgyZ1Ywc3hTUVVvRHRXYTNiR2lIRVpEV01ReC1ORmMxY2ZBb2NsODJQcks0OUZIN1lnQXFGWHktcEd0QnI2eGhuU3lhUDZ6dEw0VVRDOFdvZ1FIdHhYUW9vTEdMVkJtM0RfVHRsYTVSQjdON2ZsRDZPU3YwWWhIYjBKWXR2V3RORTZKdDJCeFlraWU0aw?oc=5"
+        }
+      ],
+      "query": "kegagalan pernafasan"
+    },
+    {
+      "id": "45a0cbcec606",
+      "title": "Berhati-hati dengan campak pada kanak-kanak kecil yang belum cukup umur untuk divaksin. - Vietnam.vn",
+      "published": "2026-12-17T06:03:23+00:00",
+      "summary": "Berhati-hati dengan campak pada kanak-kanak kecil yang belum cukup umur untuk divaksin.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPal9DRW5vbFBKdTNPa0tYY0hxU0ZYSTRhTGlaaUY3TU13SExkQVJBTC1taldyN2E2TFVNY1VpRFp3UmZEWFBmQjZESDBqb19Jd0JmSEQwLV9mOWhYRTdubFpkbGp0Nkd3YWJpSVZqMmpxTVNSTXVibXh1T0pxTGVjUU9SZXF1UQ?oc=5"
+        }
+      ],
+      "query": "kegagalan pernafasan"
+    },
+    {
+      "id": "fd437e670052",
+      "title": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun. - Vietnam.vn",
+      "published": "2026-12-16T11:47:11+00:00",
+      "summary": "Apa yang dianggap sebagai selesema biasa telah bertukar menjadi rawatan ECMO selama 38 hari untuk seorang budak lelaki berusia 6 tahun.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3NSNjRkQlFud1BDZmg5OFluMmdMbFZIZng4NEM0WjI0TUxrRGhaQl94ZDlXVU5ES1I1XzVHczNCWTZoLWxwSGs0dHZSd2RZU01ZRnI2VU54ZVR3aHdTeXRQV0VzUFVTQmhqbHVlSG92THdaY1FOVUU0WTI5aDcwVUhQQ0xjMXl2dC1aWVBnbTJsOXRpMWU0YkRB?oc=5"
+        }
+      ],
+      "query": "kegagalan pernafasan"
+    },
+    {
+      "id": "e0244ded29ee",
+      "title": "Lebih sebulan di bawah rawatan ECMO, seorang kanak-kanak berusia 6 tahun yang berada dalam keadaan kritikal akibat influenza A telah diselamatkan. - Vietnam.vn",
+      "published": "2026-12-16T07:21:22+00:00",
+      "summary": "Lebih sebulan di bawah rawatan ECMO, seorang kanak-kanak berusia 6 tahun yang berada dalam keadaan kritikal akibat influenza A telah diselamatkan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPek91VUxzX1ptbkJ3UWRqTlJnTHVxWWtTUjlHcFVEUnZjQjlKNzcyQkNLYWJHTVk2Yk9oZldtTVNTSFN3Z0xaaklIcnRsZjZyTFRYS09OSldWclRfSGxVbW5rLWQyMnUtbE1DY3ZsMVAzUGtrQ2dfT2hCX2FrZkJjdVBiODdMNXQyS0ZOSC1CZzJaeFlRMDloR2Z3?oc=5"
+        }
+      ],
+      "query": "kegagalan pernafasan"
+    },
+    {
+      "id": "98946e90f9eb",
+      "title": "Influenza bermusim boleh menyebabkan komplikasi jantung dan otak, mengancam nyawa. - Vietnam.vn",
+      "published": "2026-12-14T07:23:37+00:00",
+      "summary": "Influenza bermusim boleh menyebabkan komplikasi jantung dan otak, mengancam nyawa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczRMRHpCWHU1ZWVtMU8zeGtiTGMtX0w1ekU3OWZtN2x4UUpvWjYwUFBlN0xaWi1sck9uMWxXUHlKdVhnQ0pra0dYUjVRVlJ3MUd3cWRUNi1fVlpIdkN5ZjFUUkpiWWRUU3FQVkNqRDdybHoyUndMSzNpd295Z1FLMUxzN1lHNG8?oc=5"
+        }
+      ],
+      "query": "kegagalan pernafasan"
+    },
+    {
+      "id": "cb234d2bee8a",
+      "title": "Kekurangan adrenal akibat penyalahgunaan ubat tahan sakit. - Vietnam.vn",
+      "published": "2026-12-20T03:51:21+00:00",
+      "summary": "Kekurangan adrenal akibat penyalahgunaan ubat tahan sakit.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zMzNMcmthN0duNG9hX1NfaGtLZk1YZ2t4R3RnV1k4c1dQUkhaSWJ0RGkwUzFFcjhuZklrX19aMW1sYTlaX3FHNWZEazJvY0d0UG9iTkJabUZMX1ZwSWl0aUdkT2ItREltcjh4bVQwYmpxQ2pURFJxM2dudm56Sm8?oc=5"
+        }
+      ],
+      "query": "kekurangan adrenal"
+    },
+    {
+      "id": "bcffe50991dd",
+      "title": "Berhenti merokok: Sukar, tetapi sepenuhnya mungkin. - Vietnam.vn",
+      "published": "2026-12-20T03:51:20+00:00",
+      "summary": "Berhenti merokok: Sukar, tetapi sepenuhnya mungkin.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yalNjeWZWRDM2RXlkUzlXeXYzTEdOUjhKZFFOWS1sbGpNdWxfRGFXSDZXb3NDV3dyVFFuZmh4c01PdlBjRndGdFFobHNIQWdnZnJUTVg0RHBRVXhOVUVBdjVqUzhqdVlkWDloSGxtYlBfZVE?oc=5"
+        }
+      ],
+      "query": "kekurangan adrenal"
+    },
+    {
+      "id": "9d413a137c31",
+      "title": "3 tabiat pra-makan yang membantu mengawal gula darah dengan lebih baik - Vietnam.vn",
+      "published": "2026-12-19T18:45:21+00:00",
+      "summary": "3 tabiat pra-makan yang membantu mengawal gula darah dengan lebih baik&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMVpYVG9lM2R4bGQ2cnR4TWZkQ05oQXBmX3ZUM200bGdEeDYxWXZKV0I2U1JFaF9RWXRGS19iZzVtZHpwcU53WFRMbkJ0Q3lwcHJMaFdxTU43VkticWtlVGpJSUROc3dSTExCaFR4Sk1nNzJ6QWN2dk9CRjNQTUFiVm5DTnN3SWJyc3Rxdkx3?oc=5"
+        }
+      ],
+      "query": "kekurangan adrenal"
+    },
+    {
+      "id": "28e9056629c3",
+      "title": "Saringan pranatal dan bayi baru lahir: Pengesanan awal untuk mengurangkan beban penyakit. - Vietnam.vn",
+      "published": "2026-12-19T18:37:51+00:00",
+      "summary": "Saringan pranatal dan bayi baru lahir: Pengesanan awal untuk mengurangkan beban penyakit.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcDhTTXhQZ0RTRi1yZUMyLWhPUTNjR2pEdFJsZHN1d2d1RkF5dTZxMGJ5LU9BODdKZlpKREgyTm9TYkIwVm1Qa0xzWWQ4cnUzYmdlMkY0NXZJazBmZG9ZMEpYX08ydXJPeTBnV3EwNWs2Nkk5ams2YzFZRUtENnRoRXg3d2lGcDZnb0xwRXAxWXNDX0RLQm1UYV9R?oc=5"
+        }
+      ],
+      "query": "kekurangan adrenal"
+    },
+    {
+      "id": "8b1338681ba5",
+      "title": "Menyokong impian ibu bapa untuk keluarga tentera. - Vietnam.vn",
+      "published": "2026-12-19T18:37:48+00:00",
+      "summary": "Menyokong impian ibu bapa untuk keluarga tentera.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObDRGeWJleVdyU0Y3MkNRQnpOTFV5UmtRdlZQTVZKQmtQM0plMG5Peml2bnp0dzg5YlN4RERVYUZ1TGh6anlBRkxpakNKYWFzYmlVOXBxQWlRZFo2dEt2QWhPT0VSN3FTYmVSYnIwMHY4cXdKUVRSM2hudTBSd3NfaEFGZ3Q2U0J4bVpBVGpBdHQ3TFpo?oc=5"
+        }
+      ],
+      "query": "kekurangan adrenal"
+    },
+    {
+      "id": "c3a45e300434",
+      "title": "Hospital Besar Tam Minh Duc mengemas kini pengetahuannya tentang pengimejan diagnostik, penyakit kardiovaskular dan diabetes. - Vietnam.vn",
+      "published": "2026-12-19T15:39:30+00:00",
+      "summary": "Hospital Besar Tam Minh Duc mengemas kini pengetahuannya tentang pengimejan diagnostik, penyakit kardiovaskular dan diabetes.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlBxNnJoRG5HaUFMSFU3Wkp4YVNMdUNFUkJQWWFmakNlTWcwMVlCdHp3Tl9Gb2RUa2NvWlF3VHRaUy1Xcnk3bTFtTTNJRlRNUHZ4WHFtUnZoaGkwVlZwNGRnYm5RMzhNM2R6eE9hd2lOTVRSdml3cWN6RmlwNHppckhBTDhnVnJjMkY5MWxscUNMSVBUOGhSenR4bTBBTjJVc1VaV09kckx1c1BjeWhMTVNuS05PeFpkUkF2a3RMVDgzdHM1M0R6Mg?oc=5"
+        }
+      ],
+      "query": "kekurangan adrenal"
+    },
+    {
+      "id": "3006fab40195",
+      "title": "Menyokong keluarga tentera yang bergelut dengan ketidaksuburan untuk merealisasikan impian mereka menjadi ibu bapa. - Vietnam.vn",
+      "published": "2026-12-19T15:31:23+00:00",
+      "summary": "Menyokong keluarga tentera yang bergelut dengan ketidaksuburan untuk merealisasikan impian mereka menjadi ibu bapa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZXVRdHYtQjBVQlp4MWVlejVsdElObV9GMVUxSVN5QkNWZ2IwbTgyd0dGWUpYYjYxVHJZcDBXcm5kVzZCZVhHYkEyajByQkRLeVpmLXBoY0gySUpObE1CdUdBTDhUcGdfWmszd3hoTmx2SEFaVmFKSjRhU01neWRZU3UtNXo0SC12VFpoTTJFbkNmQnM3ZC1wNg?oc=5"
+        }
+      ],
+      "query": "kekurangan adrenal"
+    },
+    {
+      "id": "24d3419513d7",
+      "title": "Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal. - Vietnam.vn",
+      "published": "2026-12-17T01:18:07+00:00",
+      "summary": "Pesakit gout mengalami kecacatan sendi dan kekurangan adrenal akibat penggunaan ubat-ubatan yang tidak terkawal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeUdWOWpPd2tLVWl5blJiOFVpaERJbVRoRjFWS0VNclBDTS1jQ2xJNUNEYmFIV1dsckFPa0ZrYUJwTVhVUXVuTmI4VGxob3FlQTBDR1hCYnh5ZXZ4RFhNNDNXZElpUDFmTndadWt3UDNuNjdYOGxpVHNQMGNoazMtMllfTlhHT0JmaEdPS21sV0lMTEE?oc=5"
+        }
+      ],
+      "query": "kekurangan adrenal"
+    },
+    {
+      "id": "364b7d3978f3",
+      "title": "Adakah Fosfatase Alkali Tinggi Berbahaya? Paras dan Tanda Amaran - Kantesti - AI Blood Test Analyzer",
       "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Adakah Fosfatase Alkali Tinggi Berbahaya? Paras dan Tanda Amaran&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXVHY1hzakNKWExKVVBET2FqSUxqTkNkSkhKRXJzNVdpOEdWVkZ6RW56MFFGYTdjREhtcEJITldvS25DZnVPRmVhTVJpMVJhNTNMZEZiNmplQWY5aXoxSnREajVPXy1MMkxGMlhWZWFwSGpYbjFPLTRBN0dUSjk0S0xETXRUZmNjWGlSQURR?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "b2568f9df43f",
+      "title": "Makanan sarapan pagi yang menggalakkan kesihatan hati - Vietnam.vn",
+      "published": "2026-12-16T07:21:21+00:00",
+      "summary": "Makanan sarapan pagi yang menggalakkan kesihatan hati&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURnp3bkVtWm03bmVLQUxsblo1RjY5RFZWci1LdU5wa0RQbERBTktBZEQxSWRpY3ZRQ1FENS00ZVFUU2pqWGY5V0ZGRlBxUWZXMUdUVGRvaUR3dzJDdFhvVXhOc2hkQ0lucHlLa0dZS1ZuSzVMSUMtZEtwZkhzdXVoTEk2dzFUMm9zYjlSLVRGR1RhanJBYVlTNGFLdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LU3NLQjVCQWtIV2dMdmR0cld0Qk56a1A4cnRqY28xNXB1NHVsWHpIYUlTcXBxdFBSQ3owRGFyMG00Y2FFR1hFVTJlcS1zN3U1TFBzaTQzdVZXMEFOUGZKR0hSUGVVY0k?oc=5"
         }
       ],
-      "query": "tumor malignan"
+      "query": "kekurangan vitamin"
     },
     {
-      "id": "f5a39fdeac63",
-      "title": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam. - Vietnam.vn",
-      "published": "2026-12-14T01:43:04+00:00",
-      "summary": "Mari kita bekerjasama untuk membawa ubat kumpulan P-CAB yang inovatif ke Vietnam.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8ce63a261cf8",
+      "title": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Skistosit dalam Keputusan Ujian Darah: Panduan Kecemasan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM01wMExzdDFFcXJGUzRHV0ZlSUlZSVFTbEtweFJvOWJzV284Y2FUZEw4bVNkZF80dlltS3VqOF9Ud1E3Z2VnV2g1aFI4VXNHWEZJTGc0XzBrRks4RENENFc2bVkzZTdTRFU2RThwYUhXdXNnU3V0NEtjWEl3d2pfOVNNUlV4NVpBdEE?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMMnhNWWE0b2FSTHlFUUIwNU9aSXRON0c1cW1rb3l2QWZiSUV5eWFTeURseGZjdUJNQUVyYTFjWHVteGlhemJXOFJtaEhHU1VlczNYcENwZ1lBVVBmVmZLMG9nRE5DRmN4REZybWk5RzhtblRUM3pUWGItX0p3dw?oc=5"
         }
       ],
-      "query": "ulser peptik"
+      "query": "kekurangan vitamin"
     },
     {
-      "id": "2f6ef682c9e5",
-      "title": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030 - Majlis Keselamatan Negara (MKN)",
-      "published": "2026-12-15T02:56:35+00:00",
-      "summary": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030&nbsp;&nbsp;Majlis Keselamatan Negara (MKN)",
+      "id": "c3334808084f",
+      "title": "Panduan Keselamatan Suplemen Vitamin K2: Ubat Penipis Darah - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Panduan Keselamatan Suplemen Vitamin K2: Ubat Penipis Darah&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Majlis Keselamatan Negara (MKN)",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDZlNVE1V0pUU2ItYmdadTgxa291eVJDRFZrOWpZUTZqZElUNUU5Xy1TSmtacGJGLXdlQnJSdkdpb1EzV193cEc3ek44akllVjg0b2d2RUdFRUl5OXp2MVRvVFJwWm1KQmxENTlnWUVfMkhndWFwRi1oQW8tQVJEQnhuOVNranhodmFFQmUteTVCX2luQy1RYzlKQlFSUU85cUpjZWYwbHJSblhzWDhQNV9GbUl2UWlLcTVmT2hBLVBWNjU1TTVuU2JOMHFYeHBFX0tN?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlFmdUNXY0pZZVc1X2NUekZFOHNIUmltZEh2OFVwcno4d1h4YUgzYVpYQmxLdVZYTTNSTUprM01CM21UR0FIaUdKWWU4WFhPc0NUM2lfODRuRmE0RERTMUlRV2NTVkdJQlF3M0Y5OGZnNjFGOGhMZzZVNHFZSDdKNFRDZkpSWHlJWl9rM3lIX0NuZ1E?oc=5"
         }
       ],
-      "query": "Artritis reumatoid"
+      "query": "kekurangan vitamin"
     },
     {
-      "id": "e740ad30e73d",
-      "title": "Terapi di tengah lautan pasir Xinjiang | Sinar Harian - Sinar Harian",
-      "published": "2026-12-14T04:27:00+00:00",
-      "summary": "Terapi di tengah lautan pasir Xinjiang | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "id": "04d9d11de07e",
+      "title": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Polikromasia pada Apusan Darah: Maksud dan Langkah Seterusnya&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcEdWZktIZ3I0WElFQzNJYlRpOTJkMGt3MmE3LXZkbEtGVHpqQlR6am13UjRqckQ2WjR1aWdCUi1ibUV4bFJHcVJ0SlN6MzZUWVBrLUp1UFZ0OGlyVUZPcUpTQkRsb0l3T0Z5cGRzNGFfTzZIdExOcUtndjBYZGwweHNneVNTTVlZWlAtR09IYWZMWDR3Q1NOcTJtMXdGSm8teWcwTDBTNlYxbFhH0gFcQVVfeXFMUDE2MUR1Z2FtSjNpWDRmVWE1QmtXTEI5YlQ1MXdNSzZaSE1xZ1hpMlhURWRNRXp5QzJsem13MlBBbGM0WlNWUVBST2U0cFFMMVQ3VVFzYnZJQVU3Z1Q?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHkyYTMtS0xvNHpYZndCZndYMG8yREtmeVJnYkNkTW5ESG5fZ2xKakdEaF8xdm13ZGs4MnJGRHdhc0lVclF5QUxYems2M1lJbG1xbGluME95TzBETGtvWmR4RUVYa2hKR2RCbkpKaF82dnBUREFQNC1KUXdOVVRqTHUyYlFpR2hZNURvOU9R?oc=5"
         }
       ],
-      "query": "Artritis reumatoid"
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "cb3a1fb41e58",
+      "title": "Ujian Darah Biasa: Peraturan Puasa untuk Setiap Ujian - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Ujian Darah Biasa: Peraturan Puasa untuk Setiap Ujian&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zdlNkMHVBenAwYnJpTU00N05BX2RQTWVabHJoNllpWU0yRmQtdFdHNTEyWVNsNVRuZ3JxQWZ1eHBzWWU1MjNiX2dpcnBIc1J6SWplcFlSaEtqNlhMeDFwVFZsbmFMdEpFd1huSmtoOWRlRHhBNzlj?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
+    },
+    {
+      "id": "b032dae8a1c7",
+      "title": "Julat Normal untuk Fosfatase Alkali | Panduan ALP - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Julat Normal untuk Fosfatase Alkali | Panduan ALP&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaHBGc1NjdVlmN1drZzJpV3l0SEcxZldhWjZQazVfR3FvMWJXVlJTX3BhUVRudG8xQTVla0dZZTlYOVA1SGVxVjZrUGs5WEZHOFpTWjRTbUlBZmppYTFKVzRybm9hNTJLaDZZbkRRRFBFdF9EcTV0MC1SSEFZeTZNbnVraDZrMVlDTlE?oc=5"
+        }
+      ],
+      "query": "kekurangan vitamin"
     }
   ]
 }
