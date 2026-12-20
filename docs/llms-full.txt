@@ -14,17 +14,17 @@ Tahap bukti adalah dari L1 (bukti klinikal lebih kukuh) hingga L5 (ramalan model
 ## Data laman
 
 - Set data ubat: NPRA, data.gov.my Pharmaceutical Products (pendaftaran semasa dan pendaftaran yang dibatalkan) — https://storage.data.gov.my/healthcare/pharmaceutical_products.csv, https://storage.data.gov.my/healthcare/pharmaceutical_products_cancelled.csv
-- Tahap bukti bagi 777 laporan ubat: L1 13 · L2 32 · L3 18 · L4 37 · L5 641 · N/A 36 (N/A = Kegunaan diketahui sahaja (tiada ramalan baharu))
+- Tahap bukti bagi 908 laporan ubat: L1 17 · L2 32 · L3 23 · L4 38 · L5 759 · N/A 39 (N/A = Kegunaan diketahui sahaja (tiada ramalan baharu))
 <!-- site-data:end -->
 
 ## Kandungan utama
 
 - `/` Laporan Pengesahan Penggunaan Semula Ubat — Ramalan penggunaan semula ubat berkuasa AI untuk ubat yang diluluskan NPRA Malaysia menggunakan model TxGNN (pembelajaran mendalam).
 - `/drugs/` Senarai Ubat — Browse all drugs with drug repurposing predictions from MyTxGNN
-- `/evidence-high/` High Evidence (L1-L2) — 45 ubat pada tahap bukti L1–L2 di laman ini (Malaysia), cth. Acetylcysteine, Bendamustine Hydrochloride, Bupropion, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
+- `/evidence-high/` High Evidence (L1-L2) — 49 ubat pada tahap bukti L1–L2 di laman ini (Malaysia), cth. Acetylcysteine, Bendamustine Hydrochloride, Bupropion, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
 - `/clinical-trial-evidence/` Ubat dengan bukti ujian klinikal untuk indikasi baharu — Ubat berdaftar NPRA yang indikasi baharunya, diramalkan oleh TxGNN, mempunyai bukti ujian klinikal (L1-L2): indikasi, tahap bukti, ujian berdaftar.
-- `/evidence-medium/` Medium Evidence (L3) — 55 ubat pada tahap bukti L3–L4 di laman ini (Malaysia), cth. Acitretin, Alprazolam, Calcipotriol, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
-- `/evidence-low/` Low Evidence (L4-L5) — 641 ubat pada tahap bukti L5 di laman ini (Malaysia), cth. Ascorbic Acid, Cholecalciferol, Folic Acid, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
+- `/evidence-medium/` Medium Evidence (L3) — 61 ubat pada tahap bukti L3–L4 di laman ini (Malaysia), cth. Acitretin, Alprazolam, Calcipotriol, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
+- `/evidence-low/` Low Evidence (L4-L5) — 759 ubat pada tahap bukti L5 di laman ini (Malaysia), cth. Ascorbic Acid, Cholecalciferol, Folic Acid, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
 - `/methodology/` Metodologi — MyTxGNN prediction and validation methodology
 - `/guide/` Panduan Pengguna — Cara menggunakan platform ramalan penggunaan semula ubat MyTxGNN
 - `/sources/` Data Sources — Data sources used in MyTxGNN drug repurposing predictions

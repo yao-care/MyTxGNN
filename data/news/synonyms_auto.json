@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "synonyms": {
     "achlorhydria": {
       "terms": [
@@ -42,6 +42,14 @@
       ],
       "sources": {
         "displasia akromesomelik jenis Campailla Martinelli": "page"
+      }
+    },
+    "acromesomelic dysplasia, hunter-thompson type": {
+      "terms": [
+        "Displasia akromesomelik jenis Hunter-Thompson"
+      ],
+      "sources": {
+        "Displasia akromesomelik jenis Hunter-Thompson": "page"
       }
     },
     "acute contagious conjunctivitis": {
@@ -310,12 +318,14 @@
       "terms": [
         "Gangguan Hiperaktiviti Kurang Perhatian",
         "ADHD",
-        "gangguan defisit perhatian dan hiperaktiviti"
+        "gangguan defisit perhatian dan hiperaktiviti",
+        "Gangguan Hiperaktiviti Kekurangan Perhatian"
       ],
       "sources": {
         "Gangguan Hiperaktiviti Kurang Perhatian": "page",
         "ADHD": "llm",
-        "gangguan defisit perhatian dan hiperaktiviti": "llm"
+        "gangguan defisit perhatian dan hiperaktiviti": "llm",
+        "Gangguan Hiperaktiviti Kekurangan Perhatian": "page"
       }
     },
     "atypical coarctation of aorta": {
@@ -370,10 +380,12 @@
     },
     "benign paroxysmal torticollis of infancy": {
       "terms": [
-        "Tortikolis paroksismal jinak pada bayi"
+        "Tortikolis paroksismal jinak pada bayi",
+        "Tortikolis paroksismal jinak zaman bayi"
       ],
       "sources": {
-        "Tortikolis paroksismal jinak pada bayi": "page"
+        "Tortikolis paroksismal jinak pada bayi": "page",
+        "Tortikolis paroksismal jinak zaman bayi": "page"
       }
     },
     "benign prostatic hyperplasia": {
@@ -444,6 +456,14 @@
       ],
       "sources": {
         "Rabdomiosarkoma embrionil jenis botrioid pada faraj": "page"
+      }
+    },
+    "brachydactyly-syndactyly syndrome": {
+      "terms": [
+        "Sindrom brakidaktili-sindaktili"
+      ],
+      "sources": {
+        "Sindrom brakidaktili-sindaktili": "page"
       }
     },
     "brachyolmia-amelogenesis imperfecta syndrome": {
@@ -818,6 +838,14 @@
         "ketuat biasa": "llm"
       }
     },
+    "congenital disorder of glycosylation with defective fucosylation": {
+      "terms": [
+        "gangguan kongenital glikosilasi dengan fukosilasi cacat"
+      ],
+      "sources": {
+        "gangguan kongenital glikosilasi dengan fukosilasi cacat": "page"
+      }
+    },
     "congenital ichthyosiform erythroderma": {
       "terms": [
         "Eritroderma iktiosiform kongenital"
@@ -1008,10 +1036,12 @@
     },
     "diffuse scleroderma": {
       "terms": [
-        "skleroderma meresap"
+        "skleroderma meresap",
+        "Sklerosis sistemik meresap"
       ],
       "sources": {
-        "skleroderma meresap": "page"
+        "skleroderma meresap": "page",
+        "Sklerosis sistemik meresap": "page"
       }
     },
     "disease": {
@@ -1044,7 +1074,12 @@
         "vulvar melanoma",
         "erectile dysfunction",
         "venous insufficiency",
-        "hypersplenism"
+        "hypersplenism",
+        "rhabdomyosarcoma",
+        "duodenal ulcer",
+        "acne",
+        "urinary tract infection",
+        "Pleural empyema"
       ],
       "sources": {
         "obsolete neurogenic bladder": "page",
@@ -1075,7 +1110,12 @@
         "vulvar melanoma": "page",
         "erectile dysfunction": "page",
         "venous insufficiency": "page",
-        "hypersplenism": "page"
+        "hypersplenism": "page",
+        "rhabdomyosarcoma": "page",
+        "duodenal ulcer": "page",
+        "acne": "page",
+        "urinary tract infection": "page",
+        "Pleural empyema": "page"
       }
     },
     "disease of orbital region": {
@@ -1128,12 +1168,14 @@
       "terms": [
         "sekatan duodenum",
         "sumbatan duodenum",
-        "Halangan duodenum"
+        "Halangan duodenum",
+        "Penyumbatan duodenum"
       ],
       "sources": {
         "sekatan duodenum": "page",
         "sumbatan duodenum": "page",
-        "Halangan duodenum": "page"
+        "Halangan duodenum": "page",
+        "Penyumbatan duodenum": "page"
       }
     },
     "duodenal ulcer": {
@@ -1352,10 +1394,12 @@
     },
     "familial visceral myopathy": {
       "terms": [
-        "Miopati visera familial"
+        "Miopati visera familial",
+        "Miopati viseral keluarga"
       ],
       "sources": {
-        "Miopati visera familial": "page"
+        "Miopati visera familial": "page",
+        "Miopati viseral keluarga": "page"
       }
     },
     "fascioliasis": {
@@ -1389,13 +1433,15 @@
         "Sindrom kekurangan imun diperoleh kucing",
         "AIDS felin",
         "AIDS kucing",
-        "Sindrom imunodefisiensi diperoleh kucing"
+        "Sindrom imunodefisiensi diperoleh kucing",
+        "Sindrom kekurangan imun kucing yang diperoleh"
       ],
       "sources": {
         "Sindrom kekurangan imun diperoleh kucing": "page",
         "AIDS felin": "page",
         "AIDS kucing": "llm",
-        "Sindrom imunodefisiensi diperoleh kucing": "page"
+        "Sindrom imunodefisiensi diperoleh kucing": "page",
+        "Sindrom kekurangan imun kucing yang diperoleh": "page"
       }
     },
     "female breast carcinoma": {
@@ -1562,6 +1608,14 @@
       ],
       "sources": {
         "gangguan sakit kepala": "page"
+      }
+    },
+    "heart fibrosarcoma": {
+      "terms": [
+        "Fibrosarkoma jantung"
+      ],
+      "sources": {
+        "Fibrosarkoma jantung": "page"
       }
     },
     "heart septal defect": {
@@ -2582,10 +2636,12 @@
     },
     "nephrogenic syndrome of inappropriate antidiuresis": {
       "terms": [
-        "Sindrom antidiuresis tidak wajar nefrogenik"
+        "Sindrom antidiuresis tidak wajar nefrogenik",
+        "Sindrom antidiuresis tak wajar nefrogenik"
       ],
       "sources": {
-        "Sindrom antidiuresis tidak wajar nefrogenik": "page"
+        "Sindrom antidiuresis tidak wajar nefrogenik": "page",
+        "Sindrom antidiuresis tak wajar nefrogenik": "page"
       }
     },
     "nephrolithiasis": {
@@ -3066,12 +3122,14 @@
       "terms": [
         "Mieloma sel plasma",
         "mieloma berganda",
-        "multiple myeloma"
+        "multiple myeloma",
+        "Myeloma sel plasma"
       ],
       "sources": {
         "Mieloma sel plasma": "page",
         "mieloma berganda": "llm",
-        "multiple myeloma": "llm"
+        "multiple myeloma": "llm",
+        "Myeloma sel plasma": "page"
       }
     },
     "plasmodium falciparum malaria": {
@@ -3114,10 +3172,12 @@
     },
     "polyclonal hyperviscosity syndrome": {
       "terms": [
-        "Sindrom hiperkelikatan poliklonal"
+        "Sindrom hiperkelikatan poliklonal",
+        "Sindrom hiperviskositi poliklonal"
       ],
       "sources": {
-        "Sindrom hiperkelikatan poliklonal": "page"
+        "Sindrom hiperkelikatan poliklonal": "page",
+        "Sindrom hiperviskositi poliklonal": "page"
       }
     },
     "polyp of vocal cord": {
@@ -3408,6 +3468,14 @@
         "Malformasi arteriovenus pulmonari": "page"
       }
     },
+    "pulmonary blastoma": {
+      "terms": [
+        "Blastoma pulmonari"
+      ],
+      "sources": {
+        "Blastoma pulmonari": "page"
+      }
+    },
     "pulmonary hypertension": {
       "terms": [
         "hipertensi pulmonari",
@@ -3510,10 +3578,12 @@
     },
     "rectum mucinous adenocarcinoma": {
       "terms": [
-        "Adenokarsinoma mukinus rektum"
+        "Adenokarsinoma mukinus rektum",
+        "Adenokarsinoma mucinous rektum"
       ],
       "sources": {
-        "Adenokarsinoma mukinus rektum": "page"
+        "Adenokarsinoma mukinus rektum": "page",
+        "Adenokarsinoma mucinous rektum": "page"
       }
     },
     "relapsing-remitting multiple sclerosis": {
@@ -3699,11 +3769,13 @@
     "seborrheic dermatitis": {
       "terms": [
         "dermatitis seborea",
-        "dermatitis seboreik"
+        "dermatitis seboreik",
+        "Dermatitis seboroik"
       ],
       "sources": {
         "dermatitis seborea": "llm",
-        "dermatitis seboreik": "llm"
+        "dermatitis seboreik": "llm",
+        "Dermatitis seboroik": "page"
       }
     },
     "seborrheic keratosis": {
@@ -3758,10 +3830,12 @@
     },
     "severe nonproliferative diabetic retinopathy": {
       "terms": [
-        "Retinopati diabetes non-proliferatif teruk"
+        "Retinopati diabetes non-proliferatif teruk",
+        "Retinopati diabetik bukan proliferatif teruk"
       ],
       "sources": {
-        "Retinopati diabetes non-proliferatif teruk": "page"
+        "Retinopati diabetes non-proliferatif teruk": "page",
+        "Retinopati diabetik bukan proliferatif teruk": "page"
       }
     },
     "severe pre-eclampsia": {
@@ -3902,6 +3976,14 @@
         "radang tendon": "llm"
       }
     },
+    "tetanic cataract": {
+      "terms": [
+        "Katarak tetanik"
+      ],
+      "sources": {
+        "Katarak tetanik": "page"
+      }
+    },
     "thrombocytopenia": {
       "terms": [
         "trombositopenia",
@@ -4026,10 +4108,12 @@
     },
     "trigeminal nerve neoplasm": {
       "terms": [
-        "Neoplasma saraf trigeminal"
+        "Neoplasma saraf trigeminal",
+        "tumor saraf trigeminal"
       ],
       "sources": {
-        "Neoplasma saraf trigeminal": "page"
+        "Neoplasma saraf trigeminal": "page",
+        "tumor saraf trigeminal": "page"
       }
     },
     "trigeminal neuralgia": {
@@ -4371,6 +4455,10 @@
       "Dermatitis atopik": "同一個詞指到 2 個預測病名（['atopic eczema', 'dermatitis, atopic']）",
       "ekzema atopik": "同一個詞指到 2 個預測病名（['atopic eczema', 'dermatitis, atopic']）"
     },
+    "disease": {
+      "gastroparesis": "同一個詞指到 2 個預測病名（['disease', 'gastroparesis']）",
+      "insomnia": "同一個詞指到 3 個預測病名（['disease', 'insomnia', 'sleep disorder, initiating and maintaining sleep']）"
+    },
     "epulis": {
       "epulis": "跟英文標準名相同（已是比對鍵）"
     },
@@ -4387,7 +4475,7 @@
       "gastroduodenitis": "跟英文標準名相同（已是比對鍵）"
     },
     "gastroparesis": {
-      "gastroparesis": "跟英文標準名相同（已是比對鍵）"
+      "gastroparesis": "跟英文標準名相同（已是比對鍵）；同一個詞指到 2 個預測病名（['disease', 'gastroparesis']）"
     },
     "gaze palsy, familial horizontal, with progressive scoliosis": {
       "Palsi pandangan mendatar familial dengan skoliosis progresif": "長度不在 4～60 字或超過 6 個詞"
@@ -4402,7 +4490,8 @@
       "gout": "跟英文標準名相同（已是比對鍵）"
     },
     "granulomatous disease, chronic, autosomal recessive": {
-      "Penyakit granulomatus kronik, autosomal resesif": "含標點（不是單一說法）"
+      "Penyakit granulomatus kronik, autosomal resesif": "含標點（不是單一說法）",
+      "Penyakit granuloma kronik, resesif autosomal": "含標點（不是單一說法）"
     },
     "heart disease": {
       "penyakit jantung": "通用大類或太泛的詞",
@@ -4415,7 +4504,7 @@
       "HIV": "長度不在 4～60 字或超過 6 個詞"
     },
     "insomnia": {
-      "insomnia": "跟英文標準名相同（已是比對鍵）；同一個詞指到 2 個預測病名（['insomnia', 'sleep disorder, initiating and maintaining sleep']）",
+      "insomnia": "跟英文標準名相同（已是比對鍵）；同一個詞指到 3 個預測病名（['disease', 'insomnia', 'sleep disorder, initiating and maintaining sleep']）",
       "sukar tidur": "同一個詞指到 2 個預測病名（['insomnia', 'sleep disorder, initiating and maintaining sleep']）"
     },
     "irritable bowel syndrome": {
@@ -4495,7 +4584,8 @@
       "Rintangan terhadap hormon tiroid akibat mutasi pada reseptor hormon tiroid beta": "長度不在 4～60 字或超過 6 個詞"
     },
     "retinal dystrophy with or without extraocular anomalies": {
-      "Distrofi retina dengan atau tanpa anomali ekstraokular": "長度不在 4～60 字或超過 6 個詞"
+      "Distrofi retina dengan atau tanpa anomali ekstraokular": "長度不在 4～60 字或超過 6 個詞",
+      "distrofi retina dengan atau tanpa anomali luar mata": "長度不在 4～60 字或超過 6 個詞"
     },
     "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis": {
       "Artritis poliartikular juvenil idiopatik positif faktor reumatoid": "長度不在 4～60 字或超過 6 個詞"
@@ -4512,7 +4602,7 @@
     },
     "sleep disorder, initiating and maintaining sleep": {
       "Gangguan tidur, memulakan dan mengekalkan tidur": "含標點（不是單一說法）",
-      "insomnia": "同一個詞指到 2 個預測病名（['insomnia', 'sleep disorder, initiating and maintaining sleep']）",
+      "insomnia": "同一個詞指到 3 個預測病名（['disease', 'insomnia', 'sleep disorder, initiating and maintaining sleep']）",
       "sukar tidur": "同一個詞指到 2 個預測病名（['insomnia', 'sleep disorder, initiating and maintaining sleep']）"
     },
     "stroke disorder": {

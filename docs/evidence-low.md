@@ -4,7 +4,7 @@ title: Low Evidence (L4-L5)
 parent: Laporan Ubat
 nav_order: 3
 has_children: true
-description: "641 ubat pada tahap bukti L5 di laman ini (Malaysia), cth. Ascorbic Acid, Cholecalciferol, Folic Acid, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat."
+description: "759 ubat pada tahap bukti L5 di laman ini (Malaysia), cth. Ascorbic Acid, Cholecalciferol, Folic Acid, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat."
 permalink: /evidence-low/
 ---
 

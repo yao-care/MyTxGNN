@@ -6,9 +6,9 @@
   "name": "MyTxGNNFHIRServer",
   "title": "Laporan Penggunaan Semula Ubat MyTxGNN - Pelayan FHIR",
   "status": "active",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "publisher": "MyTxGNN Project",
-  "description": "Malaysia drug repurposing predictions using TxGNN. Contains 776 drugs and 4244 predicted indications.",
+  "description": "Malaysia drug repurposing predictions using TxGNN. Contains 839 drugs and 4725 predicted indications.",
   "kind": "instance",
   "fhirVersion": "4.0.1",
   "format": [
@@ -43,15 +43,15 @@
       "extension": [
         {
           "url": "MedicationKnowledge",
-          "valueInteger": 776
+          "valueInteger": 839
         },
         {
           "url": "ClinicalUseDefinition",
-          "valueInteger": 4244
+          "valueInteger": 4725
         },
         {
           "url": "countedAt",
-          "valueDate": "2026-12-19"
+          "valueDate": "2026-12-20"
         }
       ]
     }

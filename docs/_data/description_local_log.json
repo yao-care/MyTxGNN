@@ -386,6 +386,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "cabotegravir_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "calcifediol": {
       "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -395,6 +400,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "calcipotriol_monohydrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "calcitriol": {
       "tail": "Di Malaysia, pendaftaran NPRA: 7 (sah: 7)",
@@ -410,6 +420,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "calcium_pantothenate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 272 (sah: 259)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "candesartan_cilexetil": {
       "tail": "Di Malaysia, pendaftaran NPRA: 13 (sah: 13)",
@@ -446,6 +461,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "cefoperazone_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 9 (sah: 8)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "ceftazidime": {
       "tail": "Di Malaysia, pendaftaran NPRA: 11 (sah: 11)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -456,10 +476,25 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-12-01"
     },
+    "ceftriaxone_disodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "ceftriaxone_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 27 (sah: 23)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "cefuroxime": {
       "tail": "Di Malaysia, pendaftaran NPRA: 39 (sah: 39)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "cefuroxime_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 13 (sah: 13)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "cetrorelix": {
       "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 3)",
@@ -506,6 +541,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "cilastatin_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 5)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "cimetidine": {
       "tail": "Di Malaysia, pendaftaran NPRA: 21 (sah: 21)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -521,20 +561,55 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "ciprofloxacin_hcl": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 5)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "ciprofloxacin_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 28 (sah: 26)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "ciprofloxacin_lactate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "cisatracurium": {
       "tail": "Di Malaysia, pendaftaran NPRA: 4 (sah: 4)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "cisatracurium_besylate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 4 (sah: 4)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "citalopram": {
       "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-24"
     },
+    "citalopram_hydrobromide": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "citric_acid": {
       "tail": "Di Malaysia, pendaftaran NPRA: 29 (sah: 29)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "citric_acid_anhydrous": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 24 (sah: 24)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "citric_acid_monohydrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 24 (sah: 24)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "cladribine": {
       "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
@@ -556,6 +631,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "clobetasone_butyrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 3)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "clofarabine": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -571,6 +651,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "clomipramine_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "clonazepam": {
       "tail": "Di Malaysia, pendaftaran NPRA: 4 (sah: 4)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -580,6 +665,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "clonidine_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "clotrimazole": {
       "tail": "Di Malaysia, pendaftaran NPRA: 67 (sah: 65)",
@@ -621,6 +711,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "d-biotin": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 89 (sah: 87)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "dabigatran_etexilate": {
       "tail": "Di Malaysia, pendaftaran NPRA: 15 (sah: 15)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -656,6 +751,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "daunorubicin_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "deferiprone": {
       "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -675,6 +775,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 9 (sah: 7)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "desmopressin_acetate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 7 (sah: 5)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "desonide": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
@@ -776,6 +881,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "doxorubicin_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 8 (sah: 7)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "duloxetine": {
       "tail": "Di Malaysia, pendaftaran NPRA: 18 (sah: 16)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -851,6 +961,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "entecavir_monohydrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 15 (sah: 15)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "enzalutamide": {
       "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 5)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -870,6 +985,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-24"
+    },
+    "ergometrine_maleate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "eribulin": {
       "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
@@ -951,6 +1071,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "ferrous_sulfate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 13 (sah: 13)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "filgrastim": {
       "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -976,6 +1101,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "fludarabine_phosphate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "fluocinolone_acetonide": {
       "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 3)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -986,6 +1116,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "fluorescein_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "fluorometholone": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -995,6 +1130,16 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 7 (sah: 5)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "fluoxetine_hcl": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "fluoxetine_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 3)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "flurbiprofen": {
       "tail": "Di Malaysia, pendaftaran NPRA: 4 (sah: 4)",
@@ -1015,6 +1160,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "fluvoxamine_maleate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "folic_acid": {
       "tail": "Di Malaysia, pendaftaran NPRA: 530 (sah: 518)",
@@ -1045,6 +1195,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "gemcitabine_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 16 (sah: 16)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "gilteritinib": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
@@ -1146,6 +1301,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "imatinib_mesylate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 22 (sah: 22)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "imiglucerase": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -1156,6 +1316,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "imipenem_monohydrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 5)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "imiquimod": {
       "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -1165,6 +1330,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "inclisiran_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "indacaterol": {
       "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
@@ -1261,6 +1431,61 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "l-alanine": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 5)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "l-arginine": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 91 (sah: 86)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "l-histidine": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 5)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "l-isoleucine": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 19 (sah: 18)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "l-methionine": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 20 (sah: 19)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "l-phenylalanine": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 10 (sah: 10)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "l-serine": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 4 (sah: 4)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "l-threonine": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 10 (sah: 10)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "l-tryptophan": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 4 (sah: 4)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "l-tyrosine": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 5)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "l-valine": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 19 (sah: 18)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "lacosamide": {
       "tail": "Di Malaysia, pendaftaran NPRA: 7 (sah: 7)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -1340,6 +1565,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 57 (sah: 55)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "lidocaine_hcl": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 21 (sah: 21)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "lincomycin_hydrochloride": {
       "tail": "Di Malaysia, pendaftaran NPRA: 20 (sah: 20)",
@@ -1441,6 +1671,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "meropenem_trihydrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 25 (sah: 25)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "mesalazine": {
       "tail": "Di Malaysia, pendaftaran NPRA: 17 (sah: 17)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -1451,25 +1686,55 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "methotrexate_disodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "methylene_blue": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "methylphenidate_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 9 (sah: 9)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "methylprednisolone": {
       "tail": "Di Malaysia, pendaftaran NPRA: 7 (sah: 7)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "methylprednisolone_acetate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "miconazole": {
       "tail": "Di Malaysia, pendaftaran NPRA: 43 (sah: 42)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "miconazole_nitrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 41 (sah: 40)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "midazolam": {
       "tail": "Di Malaysia, pendaftaran NPRA: 15 (sah: 15)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "midazolam_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "midazolam_maleate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 3)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "milrinone": {
       "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
@@ -1511,6 +1776,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "moxifloxacin_hcl": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 19 (sah: 19)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "moxonidine": {
       "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 3)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -1521,10 +1791,25 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "mupirocin_calcium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "naproxen_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 13 (sah: 13)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "nefopam": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "nefopam_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "nepafenac": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
@@ -1561,6 +1846,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "noradrenaline_tartrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "norelgestromin": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -1581,6 +1871,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "octreotide_acetate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 3)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "ofloxacin": {
       "tail": "Di Malaysia, pendaftaran NPRA: 15 (sah: 14)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -1596,6 +1891,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "omeprazole_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 7 (sah: 7)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "orlistat": {
       "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -1605,6 +1905,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "oteracil_potassium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "oxcarbazepine": {
       "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
@@ -1626,10 +1931,20 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "palonosetron_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 4 (sah: 4)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "pantoprazole": {
       "tail": "Di Malaysia, pendaftaran NPRA: 31 (sah: 29)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-12-01"
+    },
+    "pantoprazole_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 29 (sah: 27)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "pantothenic_acid": {
       "tail": "Di Malaysia, pendaftaran NPRA: 19 (sah: 19)",
@@ -1676,10 +1991,20 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "phentermine_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "phenylalanine": {
       "tail": "Di Malaysia, pendaftaran NPRA: 37 (sah: 33)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-24"
+    },
+    "phenytoin_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 5)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "pimecrolimus": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
@@ -1695,6 +2020,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "piperacillin_sodium": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 4)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "pirfenidone": {
       "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 2)",
@@ -1751,6 +2081,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "potassium_phosphate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 7 (sah: 7)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "prednisolone_acetate": {
       "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -1760,6 +2095,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 5)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "prilocaine_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "procaine_benzylpenicillin": {
       "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 3)",
@@ -1780,6 +2120,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "prucalopride_succinate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "pyrazinamide": {
       "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 5)",
@@ -1806,6 +2151,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "ranitidine_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 5 (sah: 4)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "ranolazine": {
       "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 3)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -1830,6 +2180,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 9 (sah: 9)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "rifampin": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "rilpivirine": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
@@ -1926,15 +2281,35 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "sodium_acetate_trihydrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 24 (sah: 20)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "sodium_citrate": {
       "tail": "Di Malaysia, pendaftaran NPRA: 36 (sah: 36)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-24"
     },
+    "sodium_citrate_anhydrous": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 25 (sah: 25)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
+    "sodium_citrate_dihydrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 29 (sah: 29)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "sodium_fluoride": {
       "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 3)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "sodium_lactate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 49 (sah: 49)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "sofosbuvir": {
       "tail": "Di Malaysia, pendaftaran NPRA: 6 (sah: 6)",
@@ -1991,10 +2366,20 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "tacrolimus_monohydrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 16 (sah: 16)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "tadalafil": {
       "tail": "Di Malaysia, pendaftaran NPRA: 29 (sah: 27)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "tamoxifen_citrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "tegafur": {
       "tail": "Di Malaysia, pendaftaran NPRA: 3 (sah: 3)",
@@ -2041,6 +2426,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "tipiracil_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "tocilizumab": {
       "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -2060,6 +2450,11 @@
       "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "topotecan_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "trabectedin": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
@@ -2101,10 +2496,20 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-12-01"
     },
+    "triamcinolone_acetonide": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 47 (sah: 43)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "trifarotene": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
+    },
+    "triptorelin_acetate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "tropicamide": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 1)",
@@ -2161,6 +2566,11 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "vancomycin_hydrochloride": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 7 (sah: 7)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "velpatasvir": {
       "tail": "Di Malaysia, pendaftaran NPRA: 2 (sah: 2)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
@@ -2186,15 +2596,30 @@
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-19"
     },
+    "vinorelbine_tartrate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 8 (sah: 6)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "vitamin_a": {
       "tail": "Di Malaysia, pendaftaran NPRA: 176 (sah: 166)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-11-24"
     },
+    "vitamin_a_acetate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 18 (sah: 16)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
+    },
     "vitamin_e": {
       "tail": "Di Malaysia, pendaftaran NPRA: 251 (sah: 228)",
       "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
       "date": "2026-12-14"
+    },
+    "vonoprazan_fumarate": {
+      "tail": "Di Malaysia, pendaftaran NPRA: 4 (sah: 4)",
+      "original": "Indikasi asal: Tidak direkodkan dalam data tempatan",
+      "date": "2026-12-20"
     },
     "zanamivir": {
       "tail": "Di Malaysia, pendaftaran NPRA: 1 (sah: 0)",
@@ -5665,6 +6090,601 @@
       "date": "2026-12-14",
       "from": "\"Vitamin E: indikasi baharu diramal Inborn disorder of bilirubin metabolism (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 251 (sah: 229)\"",
       "to": "\"Vitamin E: indikasi baharu diramal Inborn disorder of bilirubin metabolism (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 251 (sah: 228)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cabotegravir_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Cabotegravir Sodium: indikasi baharu diramal Artritis reumatoid (rheumatoid arthritis) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Cabotegravir Sodium: indikasi baharu diramal Artritis reumatoid (rheumatoid arthritis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/calcipotriol_monohydrate.md",
+      "date": "2026-12-20",
+      "from": "\"Calcipotriol Monohydrate: indikasi baharu diramal keratosis seboreik (seborrheic keratosis) (tahap bukti L3). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Calcipotriol Monohydrate: indikasi baharu diramal keratosis seboreik (seborrheic keratosis) (tahap bukti L3). Di Malaysia, pendaftaran NPRA: 6 (sah: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/calcium_pantothenate.md",
+      "date": "2026-12-20",
+      "from": "\"Calcium Pantothenate: indikasi baharu diramal Kekurangan protrombin kongenital (congenital prothrombin deficiency) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Calcium Pantothenate: indikasi baharu diramal Kekurangan protrombin kongenital (congenital prothrombin deficiency) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 272 (sah: 259)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cefoperazone_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Cefoperazone Sodium: indikasi baharu diramal Kolangitis sklerosis (sclerosing cholangitis) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Cefoperazone Sodium: indikasi baharu diramal Kolangitis sklerosis (sclerosing cholangitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 9 (sah: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftriaxone_disodium.md",
+      "date": "2026-12-20",
+      "from": "\"Ceftriaxone Disodium: indikasi baharu diramal Sindrom hiperviskositi poliklonal (polyclonal hyperviscosity syndrome) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Ceftriaxone Disodium: indikasi baharu diramal Sindrom hiperviskositi poliklonal (polyclonal hyperviscosity syndrome) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftriaxone_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Ceftriaxone Sodium: indikasi baharu diramal Sindrom hiperkelikatan poliklonal (polyclonal hyperviscosity syndrome) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Ceftriaxone Sodium: indikasi baharu diramal Sindrom hiperkelikatan poliklonal (polyclonal hyperviscosity syndrome) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 27 (sah: 23)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cefuroxime_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Cefuroxime Sodium: indikasi baharu diramal Sindrom hiperkelikatan poliklonal (polyclonal hyperviscosity syndrome) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Cefuroxime Sodium: indikasi baharu diramal Sindrom hiperkelikatan poliklonal (polyclonal hyperviscosity syndrome) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 13 (sah: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Cilastatin Sodium: indikasi baharu diramal Jangkitan Staphylococcus aureus (staphylococcus aureus infection) (tahap bukti L4). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Cilastatin Sodium: indikasi baharu diramal Jangkitan Staphylococcus aureus (staphylococcus aureus infection) (tahap bukti L4). Di Malaysia, pendaftaran NPRA: 5 (sah: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ciprofloxacin_hcl.md",
+      "date": "2026-12-20",
+      "from": "\"Ciprofloxacin Hcl: indikasi baharu diramal Skleroderma meresap (diffuse scleroderma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Ciprofloxacin Hcl: indikasi baharu diramal Skleroderma meresap (diffuse scleroderma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 5 (sah: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ciprofloxacin_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Ciprofloxacin Hydrochloride: indikasi baharu diramal Sklerosis sistemik meresap (diffuse scleroderma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Ciprofloxacin Hydrochloride: indikasi baharu diramal Sklerosis sistemik meresap (diffuse scleroderma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 28 (sah: 26)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ciprofloxacin_lactate.md",
+      "date": "2026-12-20",
+      "from": "\"Ciprofloxacin Lactate: indikasi baharu diramal Skleroderma meresap (diffuse scleroderma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Ciprofloxacin Lactate: indikasi baharu diramal Skleroderma meresap (diffuse scleroderma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cisatracurium_besylate.md",
+      "date": "2026-12-20",
+      "from": "\"Cisatracurium Besylate: indikasi baharu diramal Sindrom cauda equina (cauda equina syndrome) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Cisatracurium Besylate: indikasi baharu diramal Sindrom cauda equina (cauda equina syndrome) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 4 (sah: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/citalopram_hydrobromide.md",
+      "date": "2026-12-20",
+      "from": "\"Citalopram Hydrobromide: indikasi baharu diramal Gangguan Obsesif-Kompulsif (obsessive-compulsive disorder) (tahap bukti L1). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Citalopram Hydrobromide: indikasi baharu diramal Gangguan Obsesif-Kompulsif (obsessive-compulsive disorder) (tahap bukti L1). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/citric_acid_anhydrous.md",
+      "date": "2026-12-20",
+      "from": "\"Citric Acid Anhydrous: indikasi baharu diramal penyakit perut (stomach disease) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Citric Acid Anhydrous: indikasi baharu diramal penyakit perut (stomach disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 24 (sah: 24)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/citric_acid_monohydrate.md",
+      "date": "2026-12-20",
+      "from": "\"Citric Acid Monohydrate: indikasi baharu diramal Penyakit perut (stomach disease) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Citric Acid Monohydrate: indikasi baharu diramal Penyakit perut (stomach disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 24 (sah: 24)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clobetasone_butyrate.md",
+      "date": "2026-12-20",
+      "from": "\"Clobetasone Butyrate: indikasi baharu diramal limfoma sel-T kutaneus primer (primary cutaneous T-cell lymphoma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Clobetasone Butyrate: indikasi baharu diramal limfoma sel-T kutaneus primer (primary cutaneous T-cell lymphoma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 3 (sah: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clomipramine_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Clomipramine Hydrochloride: indikasi baharu diramal Gangguan kebimbangan (anxiety disorder) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Clomipramine Hydrochloride: indikasi baharu diramal Gangguan kebimbangan (anxiety disorder) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/clonidine_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Clonidine Hydrochloride: indikasi baharu diramal Sindrom faciodigitogenital (faciodigitogenital syndrome) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Clonidine Hydrochloride: indikasi baharu diramal Sindrom faciodigitogenital (faciodigitogenital syndrome) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/d-biotin.md",
+      "date": "2026-12-20",
+      "from": "\"D-Biotin: indikasi baharu diramal Dispepsia (dyspepsia) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"D-Biotin: indikasi baharu diramal Dispepsia (dyspepsia) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 89 (sah: 87)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/daunorubicin_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Daunorubicin Hydrochloride: indikasi baharu diramal Limfoma Hodgkin (Hodgkins lymphoma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Daunorubicin Hydrochloride: indikasi baharu diramal Limfoma Hodgkin (Hodgkins lymphoma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/desmopressin_acetate.md",
+      "date": "2026-12-20",
+      "from": "\"Desmopressin Acetate: indikasi baharu diramal Kekurangan protrombin kongenital (congenital prothrombin deficiency) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Desmopressin Acetate: indikasi baharu diramal Kekurangan protrombin kongenital (congenital prothrombin deficiency) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 7 (sah: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/doxorubicin_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Doxorubicin Hydrochloride: indikasi baharu diramal Sarkoma Ewing (Ewing sarcoma) (tahap bukti L1). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Doxorubicin Hydrochloride: indikasi baharu diramal Sarkoma Ewing (Ewing sarcoma) (tahap bukti L1). Di Malaysia, pendaftaran NPRA: 8 (sah: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/entecavir_monohydrate.md",
+      "date": "2026-12-20",
+      "from": "\"Entecavir Monohydrate: indikasi baharu diramal Jangkitan virus hepatitis C kronik (chronic hepatitis C virus infection) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Entecavir Monohydrate: indikasi baharu diramal Jangkitan virus hepatitis C kronik (chronic hepatitis C virus infection) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 15 (sah: 15)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ergometrine_maleate.md",
+      "date": "2026-12-20",
+      "from": "\"Ergometrine Maleate: indikasi baharu diramal Hipertrikosis (hypertrichosis (disease)) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Ergometrine Maleate: indikasi baharu diramal Hipertrikosis (hypertrichosis (disease)) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ferrous_sulfate.md",
+      "date": "2026-12-20",
+      "from": "\"Ferrous Sulfate: indikasi baharu diramal Vitamin B12- and folate-independent constitutional megaloblastic anemia (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Ferrous Sulfate: indikasi baharu diramal Vitamin B12- and folate-independent constitutional megaloblastic anemia (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 13 (sah: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fludarabine_phosphate.md",
+      "date": "2026-12-20",
+      "from": "\"Fludarabine Phosphate: indikasi baharu diramal Myeloma sel plasma (plasma cell myeloma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Fludarabine Phosphate: indikasi baharu diramal Myeloma sel plasma (plasma cell myeloma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fluorescein_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Fluorescein Sodium: indikasi baharu diramal Angina Prinzmetal (Prinzmetal angina) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Fluorescein Sodium: indikasi baharu diramal Angina Prinzmetal (Prinzmetal angina) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fluoxetine_hcl.md",
+      "date": "2026-12-20",
+      "from": "\"Fluoxetine Hcl: indikasi baharu diramal Gangguan personaliti skizotipal (schizotypal personality disorder) (tahap bukti L3). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Fluoxetine Hcl: indikasi baharu diramal Gangguan personaliti skizotipal (schizotypal personality disorder) (tahap bukti L3). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fluoxetine_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Fluoxetine Hydrochloride: indikasi baharu diramal Gangguan personaliti skizotipal (schizotypal personality disorder) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Fluoxetine Hydrochloride: indikasi baharu diramal Gangguan personaliti skizotipal (schizotypal personality disorder) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 5 (sah: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/fluvoxamine_maleate.md",
+      "date": "2026-12-20",
+      "from": "\"Fluvoxamine Maleate: indikasi baharu diramal Gangguan personaliti skizoid (schizoid personality disorder) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Fluvoxamine Maleate: indikasi baharu diramal Gangguan personaliti skizoid (schizoid personality disorder) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 6 (sah: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/gemcitabine_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Gemcitabine Hydrochloride: indikasi baharu diramal Adenokarsinoma mucinous rektum (rectum mucinous adenocarcinoma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Gemcitabine Hydrochloride: indikasi baharu diramal Adenokarsinoma mucinous rektum (rectum mucinous adenocarcinoma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 16 (sah: 16)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imatinib_mesylate.md",
+      "date": "2026-12-20",
+      "from": "\"Imatinib Mesylate: indikasi baharu diramal Fibrosarkoma jantung (heart fibrosarcoma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Imatinib Mesylate: indikasi baharu diramal Fibrosarkoma jantung (heart fibrosarcoma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 22 (sah: 22)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipenem_monohydrate.md",
+      "date": "2026-12-20",
+      "from": "\"Imipenem Monohydrate: indikasi baharu diramal Skleroderma meresap (diffuse scleroderma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Imipenem Monohydrate: indikasi baharu diramal Skleroderma meresap (diffuse scleroderma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 5 (sah: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/inclisiran_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Inclisiran Sodium: indikasi baharu diramal Potassium deficiency disease (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Inclisiran Sodium: indikasi baharu diramal Potassium deficiency disease (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-alanine.md",
+      "date": "2026-12-20",
+      "from": "\"L-Alanine: indikasi baharu diramal gastroparesis (gastroparesis (disease)) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"L-Alanine: indikasi baharu diramal gastroparesis (gastroparesis (disease)) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 5 (sah: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine.md",
+      "date": "2026-12-20",
+      "from": "\"L-Arginine: indikasi baharu diramal Gastroparesis (gastroparesis (disease)) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"L-Arginine: indikasi baharu diramal Gastroparesis (gastroparesis (disease)) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 91 (sah: 86)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-histidine.md",
+      "date": "2026-12-20",
+      "from": "\"L-Histidine: indikasi baharu diramal gastroparesis (gastroparesis (disease)) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"L-Histidine: indikasi baharu diramal gastroparesis (gastroparesis (disease)) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 5 (sah: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-isoleucine.md",
+      "date": "2026-12-20",
+      "from": "\"L-Isoleucine: indikasi baharu diramal Gastroparesis (gastroparesis (disease)) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"L-Isoleucine: indikasi baharu diramal Gastroparesis (gastroparesis (disease)) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 19 (sah: 18)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-methionine.md",
+      "date": "2026-12-20",
+      "from": "\"L-Methionine: indikasi baharu diramal jerawat (acne (disease)) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"L-Methionine: indikasi baharu diramal jerawat (acne (disease)) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 20 (sah: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-phenylalanine.md",
+      "date": "2026-12-20",
+      "from": "\"L-Phenylalanine: indikasi baharu diramal kolangitis sklerosis (sclerosing cholangitis) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"L-Phenylalanine: indikasi baharu diramal kolangitis sklerosis (sclerosing cholangitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 10 (sah: 10)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-serine.md",
+      "date": "2026-12-20",
+      "from": "\"L-Serine: indikasi baharu diramal Miopati viseral keluarga (familial visceral myopathy) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"L-Serine: indikasi baharu diramal Miopati viseral keluarga (familial visceral myopathy) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 4 (sah: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-threonine.md",
+      "date": "2026-12-20",
+      "from": "\"L-Threonine: indikasi baharu diramal Gastroparesis (gastroparesis (disease)) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"L-Threonine: indikasi baharu diramal Gastroparesis (gastroparesis (disease)) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 10 (sah: 10)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tryptophan.md",
+      "date": "2026-12-20",
+      "from": "\"L-Tryptophan: indikasi baharu diramal Sindrom kaki gelisah (restless legs syndrome) (tahap bukti L3). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"L-Tryptophan: indikasi baharu diramal Sindrom kaki gelisah (restless legs syndrome) (tahap bukti L3). Di Malaysia, pendaftaran NPRA: 4 (sah: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-tyrosine.md",
+      "date": "2026-12-20",
+      "from": "\"L-Tyrosine: indikasi baharu diramal Sindrom cauda equina (cauda equina syndrome) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"L-Tyrosine: indikasi baharu diramal Sindrom cauda equina (cauda equina syndrome) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 5 (sah: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-valine.md",
+      "date": "2026-12-20",
+      "from": "\"L-Valine: indikasi baharu diramal Kolangitis sklerosis (sclerosing cholangitis) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"L-Valine: indikasi baharu diramal Kolangitis sklerosis (sclerosing cholangitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 19 (sah: 18)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lidocaine_hcl.md",
+      "date": "2026-12-20",
+      "from": "\"Lidocaine Hcl: indikasi baharu diramal Punctate epithelial keratoconjunctivitis (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Lidocaine Hcl: indikasi baharu diramal Punctate epithelial keratoconjunctivitis (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 21 (sah: 21)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-20",
+      "from": "\"Meropenem Trihydrate: indikasi baharu diramal Artritis bakteria (bacterial arthritis) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Meropenem Trihydrate: indikasi baharu diramal Artritis bakteria (bacterial arthritis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 25 (sah: 25)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methotrexate_disodium.md",
+      "date": "2026-12-20",
+      "from": "\"Methotrexate Disodium: indikasi baharu diramal Blastoma pulmonari (pulmonary blastoma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Methotrexate Disodium: indikasi baharu diramal Blastoma pulmonari (pulmonary blastoma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methylphenidate_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Methylphenidate Hydrochloride: indikasi baharu diramal Sindrom faciodigitogenital (faciodigitogenital syndrome) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Methylphenidate Hydrochloride: indikasi baharu diramal Sindrom faciodigitogenital (faciodigitogenital syndrome) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 9 (sah: 9)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methylprednisolone_acetate.md",
+      "date": "2026-12-20",
+      "from": "\"Methylprednisolone Acetate: indikasi baharu diramal Alopesia musinosa (alopecia mucinosa) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Methylprednisolone Acetate: indikasi baharu diramal Alopesia musinosa (alopecia mucinosa) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/miconazole_nitrate.md",
+      "date": "2026-12-20",
+      "from": "\"Miconazole Nitrate: indikasi baharu diramal Jerawat (acne (disease)) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Miconazole Nitrate: indikasi baharu diramal Jerawat (acne (disease)) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 41 (sah: 40)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/midazolam_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Midazolam Hydrochloride: indikasi baharu diramal insomnia (insomnia (disease)) (tahap bukti L3). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Midazolam Hydrochloride: indikasi baharu diramal insomnia (insomnia (disease)) (tahap bukti L3). Di Malaysia, pendaftaran NPRA: 6 (sah: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/midazolam_maleate.md",
+      "date": "2026-12-20",
+      "from": "\"Midazolam Maleate: indikasi baharu diramal Insomnia (insomnia (disease)) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Midazolam Maleate: indikasi baharu diramal Insomnia (insomnia (disease)) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 3 (sah: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/moxifloxacin_hcl.md",
+      "date": "2026-12-20",
+      "from": "\"Moxifloxacin Hcl: indikasi baharu diramal Hiperamilasemia (hyperamylasemia) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Moxifloxacin Hcl: indikasi baharu diramal Hiperamilasemia (hyperamylasemia) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 19 (sah: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/mupirocin_calcium.md",
+      "date": "2026-12-20",
+      "from": "\"Mupirocin Calcium: indikasi baharu diramal Pleural empyema (disease) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Mupirocin Calcium: indikasi baharu diramal Pleural empyema (disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/naproxen_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Naproxen Sodium: indikasi baharu diramal Sindrom brakidaktili-sindaktili (brachydactyly-syndactyly syndrome) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Naproxen Sodium: indikasi baharu diramal Sindrom brakidaktili-sindaktili (brachydactyly-syndactyly syndrome) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 13 (sah: 13)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/nefopam_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Nefopam Hydrochloride: indikasi baharu diramal Katarak tetanik (tetanic cataract) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Nefopam Hydrochloride: indikasi baharu diramal Katarak tetanik (tetanic cataract) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/noradrenaline_tartrate.md",
+      "date": "2026-12-20",
+      "from": "\"Noradrenaline Tartrate: indikasi baharu diramal Penyakit paru obstruktif (obstructive lung disease) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Noradrenaline Tartrate: indikasi baharu diramal Penyakit paru obstruktif (obstructive lung disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 3 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/octreotide_acetate.md",
+      "date": "2026-12-20",
+      "from": "\"Octreotide Acetate: indikasi baharu diramal Keratosis folikel songsang vulva (vulvar inverted follicular keratosis) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Octreotide Acetate: indikasi baharu diramal Keratosis folikel songsang vulva (vulvar inverted follicular keratosis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 3 (sah: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/omeprazole_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Omeprazole Sodium: indikasi baharu diramal halangan duodenum (duodenal obstruction) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Omeprazole Sodium: indikasi baharu diramal halangan duodenum (duodenal obstruction) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 7 (sah: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/oteracil_potassium.md",
+      "date": "2026-12-20",
+      "from": "\"Oteracil Potassium: indikasi baharu diramal Adenoma vilus sekum (cecum villous adenoma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Oteracil Potassium: indikasi baharu diramal Adenoma vilus sekum (cecum villous adenoma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/palonosetron_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Palonosetron Hydrochloride: indikasi baharu diramal Gangguan migrain (migraine disorder) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Palonosetron Hydrochloride: indikasi baharu diramal Gangguan migrain (migraine disorder) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 4 (sah: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/pantoprazole_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Pantoprazole Sodium: indikasi baharu diramal Penyumbatan duodenum (duodenal obstruction) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Pantoprazole Sodium: indikasi baharu diramal Penyumbatan duodenum (duodenal obstruction) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 29 (sah: 27)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phentermine_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Phentermine Hydrochloride: indikasi baharu diramal hipervitaminosis (hypervitaminosis) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Phentermine Hydrochloride: indikasi baharu diramal hipervitaminosis (hypervitaminosis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenytoin_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Phenytoin Sodium: indikasi baharu diramal tumor saraf trigeminal (trigeminal nerve neoplasm) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Phenytoin Sodium: indikasi baharu diramal tumor saraf trigeminal (trigeminal nerve neoplasm) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 5 (sah: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/piperacillin_sodium.md",
+      "date": "2026-12-20",
+      "from": "\"Piperacillin Sodium: indikasi baharu diramal Rheumatoid arthritis (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Piperacillin Sodium: indikasi baharu diramal Rheumatoid arthritis (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 6 (sah: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/potassium_phosphate.md",
+      "date": "2026-12-20",
+      "from": "\"Potassium Phosphate: indikasi baharu diramal Gangguan hipertensi (hypertensive disorder) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Potassium Phosphate: indikasi baharu diramal Gangguan hipertensi (hypertensive disorder) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 7 (sah: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/prilocaine_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Prilocaine Hydrochloride: indikasi baharu diramal Konjunktivitis papilari (papillary conjunctivitis) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Prilocaine Hydrochloride: indikasi baharu diramal Konjunktivitis papilari (papillary conjunctivitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/prucalopride_succinate.md",
+      "date": "2026-12-20",
+      "from": "\"Prucalopride Succinate: indikasi baharu diramal hipoalfalipoproteinemia (hypoalphalipoproteinemia) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Prucalopride Succinate: indikasi baharu diramal hipoalfalipoproteinemia (hypoalphalipoproteinemia) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ranitidine_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Ranitidine Hydrochloride: indikasi baharu diramal Perforasi ulser peptik (peptic ulcer perforation) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Ranitidine Hydrochloride: indikasi baharu diramal Perforasi ulser peptik (peptic ulcer perforation) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 5 (sah: 4)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rifampin.md",
+      "date": "2026-12-20",
+      "from": "\"Rifampin: indikasi baharu diramal Konjunktivitis (conjunctivitis) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Rifampin: indikasi baharu diramal Konjunktivitis (conjunctivitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium_acetate_trihydrate.md",
+      "date": "2026-12-20",
+      "from": "\"Sodium Acetate Trihydrate: indikasi baharu diramal Kekurangan protrombin kongenital (congenital prothrombin deficiency) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Sodium Acetate Trihydrate: indikasi baharu diramal Kekurangan protrombin kongenital (congenital prothrombin deficiency) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 24 (sah: 20)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium_citrate_anhydrous.md",
+      "date": "2026-12-20",
+      "from": "\"Sodium Citrate Anhydrous: indikasi baharu diramal Konjunktivitis papilari (papillary conjunctivitis) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Sodium Citrate Anhydrous: indikasi baharu diramal Konjunktivitis papilari (papillary conjunctivitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 25 (sah: 25)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium_citrate_dihydrate.md",
+      "date": "2026-12-20",
+      "from": "\"Sodium Citrate Dihydrate: indikasi baharu diramal Konjunktivitis papilari (papillary conjunctivitis) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Sodium Citrate Dihydrate: indikasi baharu diramal Konjunktivitis papilari (papillary conjunctivitis) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 29 (sah: 29)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium_lactate.md",
+      "date": "2026-12-20",
+      "from": "\"Sodium Lactate: indikasi baharu diramal Kekurangan protrombin kongenital (congenital prothrombin deficiency) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Sodium Lactate: indikasi baharu diramal Kekurangan protrombin kongenital (congenital prothrombin deficiency) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 49 (sah: 49)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tacrolimus_monohydrate.md",
+      "date": "2026-12-20",
+      "from": "\"Tacrolimus Monohydrate: indikasi baharu diramal Dermatitis seboroik (seborrheic dermatitis) (tahap bukti L1). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Tacrolimus Monohydrate: indikasi baharu diramal Dermatitis seboroik (seborrheic dermatitis) (tahap bukti L1). Di Malaysia, pendaftaran NPRA: 16 (sah: 16)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tamoxifen_citrate.md",
+      "date": "2026-12-20",
+      "from": "\"Tamoxifen Citrate: indikasi baharu diramal Penyakit Paget payudara (mammary Paget disease) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Tamoxifen Citrate: indikasi baharu diramal Penyakit Paget payudara (mammary Paget disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 1 (sah: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tipiracil_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Tipiracil Hydrochloride: indikasi baharu diramal Adenoma vilus sekum (cecum villous adenoma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Tipiracil Hydrochloride: indikasi baharu diramal Adenoma vilus sekum (cecum villous adenoma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/topotecan_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Topotecan Hydrochloride: indikasi baharu diramal Karsinoma payudara wanita (female breast carcinoma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Topotecan Hydrochloride: indikasi baharu diramal Karsinoma payudara wanita (female breast carcinoma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/triamcinolone_acetonide.md",
+      "date": "2026-12-20",
+      "from": "\"Triamcinolone Acetonide: indikasi baharu diramal Alopesia musinosa (alopecia mucinosa) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Triamcinolone Acetonide: indikasi baharu diramal Alopesia musinosa (alopecia mucinosa) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 47 (sah: 43)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/triptorelin_acetate.md",
+      "date": "2026-12-20",
+      "from": "\"Triptorelin Acetate: indikasi baharu diramal Hipertrikosis (hypertrichosis (disease)) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Triptorelin Acetate: indikasi baharu diramal Hipertrikosis (hypertrichosis (disease)) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vancomycin_hydrochloride.md",
+      "date": "2026-12-20",
+      "from": "\"Vancomycin Hydrochloride: indikasi baharu diramal Skleroderma meresap (diffuse scleroderma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Vancomycin Hydrochloride: indikasi baharu diramal Skleroderma meresap (diffuse scleroderma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 7 (sah: 7)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vinorelbine_tartrate.md",
+      "date": "2026-12-20",
+      "from": "\"Vinorelbine Tartrate: indikasi baharu diramal Sarkoma Ewing (Ewing sarcoma) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Vinorelbine Tartrate: indikasi baharu diramal Sarkoma Ewing (Ewing sarcoma) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 8 (sah: 6)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vitamin_a_acetate.md",
+      "date": "2026-12-20",
+      "from": "\"Vitamin A Acetate: indikasi baharu diramal Kekurangan protrombin kongenital (congenital prothrombin deficiency) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Vitamin A Acetate: indikasi baharu diramal Kekurangan protrombin kongenital (congenital prothrombin deficiency) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 18 (sah: 16)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/vonoprazan_fumarate.md",
+      "date": "2026-12-20",
+      "from": "\"Vonoprazan Fumarate: indikasi baharu diramal Perforasi ulser peptik (peptic ulcer perforation) (tahap bukti L5). Indikasi asal: Tidak direkodkan dalam data tempatan\"",
+      "to": "\"Vonoprazan Fumarate: indikasi baharu diramal Perforasi ulser peptik (peptic ulcer perforation) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 4 (sah: 4)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
