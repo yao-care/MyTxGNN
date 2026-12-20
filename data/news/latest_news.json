@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T11:08:41.826276",
+  "fetched": "2026-12-20T16:18:43.105835",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 10,
   "items": [
     {
       "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
@@ -108,16 +108,6 @@
       "published": "2026-12-17T07:00:00",
       "summary": "As the months went by, it became increasingly difficult to shake off the impression that the Madani government was paying lip service to a vape and e-cigarette ban. At least KJ made a serious attempt to introduce a generational ban on both tobacco and vape. The post Madani’s Vape Legacy appeared first on CodeBlue .",
       "keywords_matched": []
-    },
-    {
-      "title": "Fresh out of jail and back in a white coat? Woman allegedly poses as doctor again at Serdang clinic",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/20/fresh-out-of-jail-and-back-in-a-white-coat-woman-allegedly-poses-as-doctor-again-at-serdang-clinic/247896",
-      "source": "Malay Mail",
-      "published": "2026-12-20T06:14:00",
-      "summary": "KUALA LUMPUR, Dec 20 — A 30-year-old woman recently released from prison allegedly passed herself off as a doctor again,...",
-      "keywords_matched": [
-        "doctor"
-      ]
     }
   ]
 }
