@@ -42,6 +42,16 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clofarabine dengan berita kes
 
 ## Berita berkaitan (50)
 
+### [Disahkan menghidap kanser hati tanpa diduga walaupun fungsi hati normal.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2xQbHJNY3h2SWdWX0ttd3FoOTlCZjktTGtNS3J3Q3hvZ0ZLVWRDSGRYWk9BYlhQaUp4TW9IaXV5bTZuUVpXaDhwbGtSckNURFpheU5HZDZGamJrTDNDRGtSRjlNQS0wSGlJem4yUy1SYmRXb1dGSHp3SkZFVkRvdjBaTlFCelN1NFdEWmtvM0U3Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2xQbHJNY3h2SWdWX0ttd3FoOTlCZjktTGtNS3J3Q3hvZ0ZLVWRDSGRYWk9BYlhQaUp4TW9IaXV5bTZuUVpXaDhwbGtSckNURFpheU5HZDZGamJrTDNDRGtSRjlNQS0wSGlJem4yUy1SYmRXb1dGSHp3SkZFVkRvdjBaTlFCelN1NFdEWmtvM0U3Zw?oc=5)
+
+---
+
 ### [Pakar mengatakan kanser gastrousus peringkat awal boleh sembuh sepenuhnya.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPNG5NUFNQd1dyU0lOV0FmU3RLZDlVb2FVWlBQWGktU1lSRWV1dnBtd2hIc0l5NlNFcU5FZUx1TzRpdTRkTmtUcXZrQjgzTXdPRVBBQlUxVUt2OGY1elVOa0ZkSTNKV0tjQmtyVEFiNWxUbW9nWTVUQVF3SVBsTHd6V3IyNXExUklxLVk5cXJsZTBncWljeTBVZUFRRUMtVUdNd1E?oc=5)
 
 2026-12-20 <span class="news-indication-tag">kanser</span>
@@ -529,16 +539,6 @@ Sumber: [懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzYmtvQ1F
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVNRVzBsNVExMWNsVTNIdXVrSVRsWFIyYjVNZFBXY3NPd1pFNm9yRUhTRHE3MzhaTFg2QlhLZTJ6Rm0tVEdnbm81ajlrOWx0MU9mN2pidkFZV0ZXVTVOdFM4WFdQVDVTVUY1aGl2dU5qZERFa1lFaDVlZ0g0ekxzaVcwZmVUNllIV3FCRUFscnVCTGFBeEpIdmsyMHlLcS1PSllrWkRHaENrOEhLbm44?oc=5)
-
----
-
-### [Wakil dari Da Nang: Kita tidak sepatutnya menunggu sehingga pesakit kanser mencapai peringkat terminal sebelum memberikan sokongan.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSE53dlZIQVlnMEJLY2J6Q3M2SjJrY0p6Y0pLa0JSTE9sQWl4NWVPeUdQdGg2VnRkMVdkTTlhQ1VmcTI4TTY0U3VXdjJsaHZ5M2RYRXdCUWt1akRZd21LZnJiWVFqRGxOZWFTcXpEbVdEWEJnMkhzV2FRVDZ5WmhNQzRRdUc0bllNR1Bha0huYWtqWU5JWkM3LXgtUVRzRFEwYnc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSE53dlZIQVlnMEJLY2J6Q3M2SjJrY0p6Y0pLa0JSTE9sQWl4NWVPeUdQdGg2VnRkMVdkTTlhQ1VmcTI4TTY0U3VXdjJsaHZ5M2RYRXdCUWt1akRZd21LZnJiWVFqRGxOZWFTcXpEbVdEWEJnMkhzV2FRVDZ5WmhNQzRRdUc0bllNR1Bha0huYWtqWU5JWkM3LXgtUVRzRFEwYnc?oc=5)
 
 ---
 

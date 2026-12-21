@@ -3,7 +3,7 @@ layout: default
 title: "Berita berkaitan Kebimbangan (anxiety)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang Kebimbangan (anxiety). 23 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang Kebimbangan (anxiety). 24 berita, 2 ubat berkaitan."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-21
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Kebimbangan (anxiety)?">
-<strong>Kebimbangan (anxiety)</strong> kini mempunyai <strong>23 berita</strong> dan 2 ubat berkaitan.
+<strong>Kebimbangan (anxiety)</strong> kini mempunyai <strong>24 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “Kebimbangan” dan
 </ul>
 </div>
 
-## Berita berkaitan (23)
+## Berita berkaitan (24)
 
 ### [Isu Keselamatan Perbankan Dalam Talian Cetus Kebimbangan Dalam Kalangan Rakyat Malaysia](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2toaEJ3MW9Ka0J6eTU2eTFmS3FiaVF2OUt1TkNuUERyTmx1cC1CU1pkSmlUWVpkbk4yYWVscVk3NlhBaTVjOV83UWZXZVcwQlhrRWdnbWRSWEJ2c0tCRE9xRWwzNURFenNUS0JSZEE1c3duMlNnTFNETlpiTGc1eUh2VVRlQjVMdk1FMF95RDdOblU1OEwtSkVUbWxLaHFWQ0o0RXVvdVhMc0V4YlNPSFFDRUQ4ZndpX0EyblZfYw?oc=5)
 
@@ -85,6 +85,14 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNamo2Uk
 2026-12-18
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3hYY0tCclQ5LVU2QnJZNG1mbDlnYXNGdzJHSkxXMmpBVnpiQ2lueGxhUjJGYmFyZHQyN0d1UWM4b1VJOXNhQ0FXR3BDU05CVllNdFNtV3hJZThDeDBESkV0T1BXdmQ2LTBBbkhxa2lWU1VEcEtDajdrRzVsenZkbXo0RDlkdkpfdGlaVnRmN3hBZE13QkE3YkVuZ1dZVWlCekpJ?oc=5)
+
+---
+
+### [Kebimbangan tentang keracunan alkohol semasa musim akhir tahun - Bahagian akhir: Mencegah keracunan alkohol: Lebih daripada sekadar amaran diperlukan.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTZGdlhOZmZwTTRKaTI4MTRnMEVHOG1yOF9UWHRxQ05tY2pXWFRvNTNMY1UzcXROdGxlZzhiOWpEZW1uTjlqT04wdk50LTJwTkdQblpPMnNCWTRzdWUwamFSbldWN012azV2ZFBnbWY4QUlTTTJSaDRFVW5COXd5aHVZV3ZkSWRyejF2aUowWHlQSUpNYS1KTkE2SDIwSXJEOUpwYW5QWlRVSDVwUHNycnFNQnJaV21ZMkhaZU1HVVNzUQ?oc=5)
+
+2026-12-18
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTZGdlhOZmZwTTRKaTI4MTRnMEVHOG1yOF9UWHRxQ05tY2pXWFRvNTNMY1UzcXROdGxlZzhiOWpEZW1uTjlqT04wdk50LTJwTkdQblpPMnNCWTRzdWUwamFSbldWN012azV2ZFBnbWY4QUlTTTJSaDRFVW5COXd5aHVZV3ZkSWRyejF2aUowWHlQSUpNYS1KTkE2SDIwSXJEOUpwYW5QWlRVSDVwUHNycnFNQnJaV21ZMkhaZU1HVVNzUQ?oc=5)
 
 ---
 
