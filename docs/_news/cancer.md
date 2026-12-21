@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan tentang kanser (cancer). 50 berita, 22 ubat berkaitan."
 permalink: /news/cancer/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Berita berkaitan kanser (cancer)
@@ -123,7 +123,7 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjJ4dF
 
 2026-12-19
 
-Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5)
+Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5) · [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEtsejRNVzRNdzRfZTJnNlBWMXR2YnVDRlpNUzFaeUxfQ0duajQ5RnpNT3Jpc25RZVl4ZzJ1XzRBaGU0b1JtZVlhbkNEamRzcEdMaXhLQ2FhaTQ5eExCUW11WGFWMHlxeDdaN3dteFdleHp0MDAwVHQ5b1pHRW96aVo2eF9iclF1cExDdEZVcWdWd1lRSnkzZW80MFBZZmhORERPdEJIdWxuc3FYWTNxcUJnbmROY0RoY016WFJJTmItb0NjZXZXa2NZOA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan masalah jantung (heart disease)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang masalah jantung (heart disease). 11 berita, 3 ubat berkaitan."
+description: "Berita kesihatan tentang masalah jantung (heart disease). 12 berita, 3 ubat berkaitan."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Berita berkaitan masalah jantung (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan masalah jantung (heart disease)?">
-<strong>masalah jantung (heart disease)</strong> kini mempunyai <strong>11 berita</strong> dan 3 ubat berkaitan.
+<strong>masalah jantung (heart disease)</strong> kini mempunyai <strong>12 berita</strong> dan 3 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “masalah jantung”
 </ul>
 </div>
 
-## Berita berkaitan (11)
+## Berita berkaitan (12)
 
 ### [Takut jarum sejak kecil, Hilal Azman kuat semangat rawat masalah jantung - Suria FM](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalhNT2NDSnNuRHhQTS1uVUdiR3pPajVqdkJKZmI1bmVQMmhXN2pjWkU4VjdqMmE1cDF1cUZNS1R3ZHZaUnpGYjZyTzRZdG4yU3hzM2FEdFpLQ0NHN2lfSlJCa3FHQ2U2bnQtUi00bGFVSmE4eDRGWWozZ0IwS1JadXdNN1VNYjYwUFBSVlFqQXI0cHhUb0RmRFU1bE1ZeTRnUnhZb1FQd1I?oc=5)
 
 2026-12-18
 
 Sumber: [Suria FM](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalhNT2NDSnNuRHhQTS1uVUdiR3pPajVqdkJKZmI1bmVQMmhXN2pjWkU4VjdqMmE1cDF1cUZNS1R3ZHZaUnpGYjZyTzRZdG4yU3hzM2FEdFpLQ0NHN2lfSlJCa3FHQ2U2bnQtUi00bGFVSmE4eDRGWWozZ0IwS1JadXdNN1VNYjYwUFBSVlFqQXI0cHhUb0RmRFU1bE1ZeTRnUnhZb1FQd1I?oc=5)
+
+---
+
+### [Takut jarum sejak kecil, Hilal Azman kuat semangat rawat masalah jantung](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGh1X2lqM0phbjVTSF9YQ1Fwc1RFNnAwbFBXZXFhbTA4c1Eyc2dOQjFyMW9Lc3ZqMGVBUk16aGhPY1BoVkRKTE1jcldZd1J5aDNGSS1aZ2lpMW43Z09oSkxKa1hFeDR5TkQyLVQ3T3pqSk5vVjF5ci1SVndfS1cyWE9mVWFwYmNGQ1RwdVQ3a0xKdjltMnNDT0dFNl9MdGJHRmRzRlZ5am9jTndlZG5pejJiVDhydlZZQjE4THVNZkJjVFk?oc=5)
+
+2026-12-18
+
+Sumber: [mStar](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGh1X2lqM0phbjVTSF9YQ1Fwc1RFNnAwbFBXZXFhbTA4c1Eyc2dOQjFyMW9Lc3ZqMGVBUk16aGhPY1BoVkRKTE1jcldZd1J5aDNGSS1aZ2lpMW43Z09oSkxKa1hFeDR5TkQyLVQ3T3pqSk5vVjF5ci1SVndfS1cyWE9mVWFwYmNGQ1RwdVQ3a0xKdjltMnNDT0dFNl9MdGJHRmRzRlZ5am9jTndlZG5pejJiVDhydlZZQjE4THVNZkJjVFk?oc=5)
 
 ---
 

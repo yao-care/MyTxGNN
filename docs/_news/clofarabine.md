@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clofarabine. 8 indikasi diramal."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Berita berkaitan Clofarabine
@@ -138,7 +138,7 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjJ4dF
 
 <span class="news-basis">Kaitan: “barah” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
 
-Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5)
+Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5) · [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEtsejRNVzRNdzRfZTJnNlBWMXR2YnVDRlpNUzFaeUxfQ0duajQ5RnpNT3Jpc25RZVl4ZzJ1XzRBaGU0b1JtZVlhbkNEamRzcEdMaXhLQ2FhaTQ5eExCUW11WGFWMHlxeDdaN3dteFdleHp0MDAwVHQ5b1pHRW96aVo2eF9iclF1cExDdEZVcWdWd1lRSnkzZW80MFBZZmhORERPdEJIdWxuc3FYWTNxcUJnbmROY0RoY016WFJJTmItb0NjZXZXa2NZOA?oc=5)
 
 ---
 

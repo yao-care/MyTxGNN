@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T23:50:21.785638",
+  "fetched": "2026-12-21T06:18:21.622927",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -9,6 +9,39 @@
   ],
   "total_items": 10,
   "items": [
+    {
+      "title": "The Architecture Of Health: Rethinking Financial Sustainability In Malaysia’s Universal Health Care Model (Part 3)",
+      "url": "https://codeblue.galencentre.org/2026/12/rethinking-financial-sustainability-in-malaysias-universal-health-care-model-part-3/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-21T06:00:00",
+      "summary": "The state must transition from a passive regulator to an active investor, building robust public pension schemes, expanding universal health care subsidies, and funding state-backed, high-quality care. The post The Architecture Of Health: Rethinking Financial Sustainability In Malaysia’s Universal Health Care Model (Part 3) appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health"
+      ]
+    },
+    {
+      "title": "Severe Doctor Shortages In Tuaran And Beaufort Hospitals",
+      "url": "https://codeblue.galencentre.org/2026/12/severe-doctor-shortages-in-tuaran-and-beaufort-hospitals/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-21T03:40:00",
+      "summary": "Severe doctor shortages are reported in Tuaran Hospital and Beaufort Hospital. Tuaran Hospital only has 20 doctors, half of what it used to have. Doctors in Beaufort Hospital's O&G and surgical departments are on-call EOD or for up to six straight days. The post Severe Doctor Shortages In Tuaran And Beaufort Hospitals appeared first on CodeBlue .",
+      "keywords_matched": [
+        "hospital",
+        "doctor",
+        "hospital"
+      ]
+    },
+    {
+      "title": "Metformin Downgraded In New US Guidelines For Type 2 Diabetes",
+      "url": "https://codeblue.galencentre.org/2026/12/metformin-downgraded-in-new-us-guidelines-for-type-2-diabetes/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-21T02:00:00",
+      "summary": "After decades of dominance, metformin has been downgraded to third-line therapy in ADA's 2027 standards of care that say SGLT2 inhibitors and GLP-1 RAs should be \"considered first\" for type 2 diabetes because of their benefits in preventing CVD and CKD. The post Metformin Downgraded In New US Guidelines For Type 2 Diabetes appeared first on CodeBlue .",
+      "keywords_matched": [
+        "therapy",
+        "diabetes"
+      ]
+    },
     {
       "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
       "url": "https://codeblue.galencentre.org/2026/12/a-national-health-fund-financing-health-care-reform-without-increasing-the-governments-financial-burden-dr-mohamed-rafick-khan/",
@@ -79,35 +112,6 @@
         "health",
         "doctor"
       ]
-    },
-    {
-      "title": "Set Firm Date For Nationwide Vape Ban — MMA",
-      "url": "https://codeblue.galencentre.org/2026/12/set-firm-date-for-nationwide-vape-ban-mma/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-17T09:41:24",
-      "summary": "The cost of further delays will be measured not only in the health of our younger generation but also in rising expenditure, preventable diseases, and additional pressure on an already overstretched health care system. The post Set Firm Date For Nationwide Vape Ban — MMA appeared first on CodeBlue .",
-      "keywords_matched": [
-        "health",
-        "disease"
-      ]
-    },
-    {
-      "title": "From National Heroes To National Liabilities: How Quickly They Have Forgotten Us — Subspecialist",
-      "url": "https://codeblue.galencentre.org/2026/12/from-national-heroes-to-national-liabilities-how-quickly-they-have-forgotten-us-subspecialist/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-17T08:15:00",
-      "summary": "Throughout 2026, Malaysian public service doctors have been treated to a remarkable series of statements and administrative decisions. It is understandable that those who have never walked in our shoes may struggle to appreciate what we endure. The post From National Heroes To National Liabilities: How Quickly They Have Forgotten Us — Subspecialist appeared first on CodeBlue .",
-      "keywords_matched": [
-        "doctor"
-      ]
-    },
-    {
-      "title": "Madani’s Vape Legacy",
-      "url": "https://codeblue.galencentre.org/2026/12/madanis-vape-legacy/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-17T07:00:00",
-      "summary": "As the months went by, it became increasingly difficult to shake off the impression that the Madani government was paying lip service to a vape and e-cigarette ban. At least KJ made a serious attempt to introduce a generational ban on both tobacco and vape. The post Madani’s Vape Legacy appeared first on CodeBlue .",
-      "keywords_matched": []
     }
   ]
 }

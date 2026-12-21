@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Iohexol. 2 indikasi diramal."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Berita berkaitan Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Iohexol?">
-<strong>Iohexol</strong> kini mempunyai <strong>22 berita</strong> dan 2 indikasi diramal.
+<strong>Iohexol</strong> kini mempunyai <strong>24 berita</strong> dan 2 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Iohexol dengan berita kesihat
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (22)
+## Berita berkaitan (24)
+
+### [Isu Keselamatan Perbankan Dalam Talian Cetus Kebimbangan Dalam Kalangan Rakyat Malaysia](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2toaEJ3MW9Ka0J6eTU2eTFmS3FiaVF2OUt1TkNuUERyTmx1cC1CU1pkSmlUWVpkbk4yYWVscVk3NlhBaTVjOV83UWZXZVcwQlhrRWdnbWRSWEJ2c0tCRE9xRWwzNURFenNUS0JSZEE1c3duMlNnTFNETlpiTGc1eUh2VVRlQjVMdk1FMF95RDdOblU1OEwtSkVUbWxLaHFWQ0o0RXVvdVhMc0V4YlNPSFFDRUQ4ZndpX0EyblZfYw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [says.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2toaEJ3MW9Ka0J6eTU2eTFmS3FiaVF2OUt1TkNuUERyTmx1cC1CU1pkSmlUWVpkbk4yYWVscVk3NlhBaTVjOV83UWZXZVcwQlhrRWdnbWRSWEJ2c0tCRE9xRWwzNURFenNUS0JSZEE1c3duMlNnTFNETlpiTGc1eUh2VVRlQjVMdk1FMF95RDdOblU1OEwtSkVUbWxLaHFWQ0o0RXVvdVhMc0V4YlNPSFFDRUQ4ZndpX0EyblZfYw?oc=5)
+
+---
+
+### [Orang ramai luah kebimbangan tahap keselamatan perbankan dalam talian - Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYTY3ZjRJYkxkb1N6UXlsN21SV2xDTTVjMkNIcWY1RFBVN0wzWE5VWjV4ZDFWcUZ3b3JtM0dVbUY5S0FBeGdHWEJycUljT2NVTnFySFZrckc3Wm1zTGk3R1haTkVVZ3NwaWwtMWgxUkZGNjhJS1M4NWx1YzhuRTZfWDlTRDFLbUpfUE43SlNaODBrcndmei1ORXNyckdkUnZxZFhZcks3a3JpbWtLQWM5NUJhYS1yX1cwalpBZNIBwgFBVV95cUxOWi1VVlVlSzBLbExuWmRFOWY1TTBrc0NwaGJlX2NFa0UybXdCVnJubmFlRU5CTUFfVGR3RVg0LWR4d2luQWxYdXZwMHdnVmg5d2hGTWZBZVVLNEhkS2ctTnNyUW5BdUQ0VXdCSFljZ2RESWdJdUNuWElTM0NFeno3RmhnVnR3RzhMUWxnYU5xNy1mSm5xdEhmMldlbDNRNk9HT0t1SDE3WWdaeVNfNzBwc0xlTEx1cERqN2dnN0lHdkp6Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYTY3ZjRJYkxkb1N6UXlsN21SV2xDTTVjMkNIcWY1RFBVN0wzWE5VWjV4ZDFWcUZ3b3JtM0dVbUY5S0FBeGdHWEJycUljT2NVTnFySFZrckc3Wm1zTGk3R1haTkVVZ3NwaWwtMWgxUkZGNjhJS1M4NWx1YzhuRTZfWDlTRDFLbUpfUE43SlNaODBrcndmei1ORXNyckdkUnZxZFhZcks3a3JpbWtLQWM5NUJhYS1yX1cwalpBZNIBwgFBVV95cUxOWi1VVlVlSzBLbExuWmRFOWY1TTBrc0NwaGJlX2NFa0UybXdCVnJubmFlRU5CTUFfVGR3RVg0LWR4d2luQWxYdXZwMHdnVmg5d2hGTWZBZVVLNEhkS2ctTnNyUW5BdUQ0VXdCSFljZ2RESWdJdUNuWElTM0NFeno3RmhnVnR3RzhMUWxnYU5xNy1mSm5xdEhmMldlbDNRNk9HT0t1SDE3WWdaeVNfNzBwc0xlTEx1cERqN2dnN0lHdkp6Zw?oc=5)
+
+---
 
 ### [Penggunaan AI syarikat penerbangan cetus kebimbangan - Astro Awani](https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0VZOHpZZExmZ3dmQ2dSOFhjWHl6MTk5NXpkNHo1UmIwM1Y0U0pRa0ZJenZyTDNHS0NnQTdocENFVmlPUS0wQk1kY0xnd25sQ09iUTgweTlwSUQzLS15RC1rNUVSQWhtdGtac0V1UG1KV08zR3RNS3EwbkppWS1HUFJSUmlLVlF5cVluSFFn?oc=5)
 
