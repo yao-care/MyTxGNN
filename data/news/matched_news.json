@@ -1,34 +1,8 @@
 {
-  "last_updated": "2026-12-22T12:06:40.782246+00:00",
-  "total_count": 260,
+  "last_updated": "2026-12-22T19:39:04.976979+00:00",
+  "total_count": 237,
   "matched_count": 220,
   "news": [
-    {
-      "id": "9bb3fa772c7a",
-      "title": "Wanita parah ditetak suami guna parang | Sinar Harian - Sinar Harian",
-      "published": "2026-12-22T11:33:22+00:00",
-      "summary": "Wanita parah ditetak suami guna parang | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNURZN3J5NEN1MG9lMy01eXQxRVJQakVwM1FvQ1hXWHdiN0VNQm5KQWZGbUlkSFlqejZhV1BFY0ZreW9WNEZxY3NEVDdRRHhJeWZvU2tQeVlCRGVlWGI4TmxUdDhrNzlEbFd1Z3V4NWliWnNCYk5nNThzZEd5QUg0T3RXcUpMbUlSQ29nTDhhNXRwbEt1bkl1MHZDUHc3aHPSAVxBVV95cUxNeVRFSjNRTjBFSlJoM2tWN2JscFc4U0lTekNCQUxqMWItMWhNS3FHd01OcHJGb3hwTFNlQTlVQk10UFNmUUxvQlN6YXZCcEJJVVZhS1VlcnJucFpHQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7ea36c96b881",
-      "title": "Sofia, Sloane buru tiket ke undian utama Terbuka Australia - Harian Metro",
-      "published": "2026-12-22T11:14:56+00:00",
-      "summary": "Sofia, Sloane buru tiket ke undian utama Terbuka Australia&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGdvMVdOYnc3Sl81WE5aRDE1cFhWZEVnaktvWWtHSnZTeExsSGI0LTFyR1B3WTBwRVRzcGI3MmFFaE9jSWlwTmVqQl9TanpIYVZuSE4zaEFFODd3c1MxZlVQNnB4VDM1RGpiQ0hxa0lyT0gzdkZ4UVE5eTNCVW55dndwd3AtbVdKc1NjOHBUWmZwQkFrSTZLZ2kwUUxFZlhBNXNnWGxFR2lnQ1ZNbmpB0gG0AUFVX3lxTE5FelFlOTV2Zk9JX2hiTDdtYURKVG1PWTBSUy1LRURVODU2SGdjTkFNQV9zalgweXJDUE05QzZ4UnVyeEloTjgzQTRyazNtWFBJaXYtM2syY0hpX2hzQkR2LTVIR0Y2dkk3Y3duUGI4U2ZQS095Wl9oQXpqR21zN01NWndIc3hRRmZmQ0VzQXBSUTdxZTJPUHRaMjVVQ1JUWnMxVXZ6VnhOS2NkMEZPaDZXejhlTA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
     {
       "id": "f4f52f606f4a",
       "title": "Female Circumcision In Malaysia: Respect Religious Differences, Uphold Medical Ethics, And Protect Our Children — Dr Syed Abdul Khaliq",
@@ -38,32 +12,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/female-circumcision-in-malaysia-respect-religious-differences-uphold-medical-ethics-and-protect-our-children-dr-syed-abdul-khaliq/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "788048c2dae7",
-      "title": "Kemalangan kenderaan dan motosikal, seorang wanita cedera",
-      "published": "2026-12-22T08:38:32+00:00",
-      "summary": "Kemalangan kenderaan dan motosikal, seorang wanita cedera&nbsp;&nbsp;https://utusansarawak.com.my/",
-      "sources": [
-        {
-          "name": "https://utusansarawak.com.my/",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcjNBUEJHQUpjcThtRXZJenZQQnd0YjEzeXhmQ0hiTG5jVFVuLU04YmFaRC0xTVNWMDFpTXdCUWxmcVRLNWlBVUJXZzBrZFpKV2lSZDRSdi0ydGVpbWo0QmZiVUQzZWtKWnRZT2o4NGJzLTR2SnNkcWJfU0c1TGdhd0otOHVSN1JYODNYbDhWOA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "893cccaa4c83",
-      "title": "Warga emas 70 tahun cedera ditimpa kayu di Rumah Panjang Kerabai, Ulu Rimbas",
-      "published": "2026-12-22T08:27:25+00:00",
-      "summary": "Warga emas 70 tahun cedera ditimpa kayu di Rumah Panjang Kerabai, Ulu Rimbas&nbsp;&nbsp;https://utusansarawak.com.my/",
-      "sources": [
-        {
-          "name": "https://utusansarawak.com.my/",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeXJyN1laRktoMndmZVRoMVBYNGtEb3paZTA2THE1SU9zNTN0WDhaeTBOS3JPNWw5WDhQUGFQbW1nR284UWwxQ0JsazFFZ0pyR1JqNUtwQW9zT0xwTmlDRFhGM19rRG9kUFVmU2lIbkhoaWhNSjBydENUOHQ5RkF2d2ZYZWtaaFdvOFZLaFhFWkotV094YVAtQ3Zwd1JoLXRuMEFFUHpaWm0?oc=5"
         }
       ],
       "matched_keywords": []
@@ -82,19 +30,6 @@
       "matched_keywords": []
     },
     {
-      "id": "e7e24ec736af",
-      "title": "Takiyuddin cedera ringan, terlibat kemalangan motosikal di Bukit Tagar - Malaysia Tribune",
-      "published": "2026-12-22T08:13:40+00:00",
-      "summary": "Takiyuddin cedera ringan, terlibat kemalangan motosikal di Bukit Tagar&nbsp;&nbsp;Malaysia Tribune",
-      "sources": [
-        {
-          "name": "Malaysia Tribune",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWszWHJYY2hXUmttV2JsZ013Y1VfWVp2WjdNVTJqSUp2UFJ1NVRjMFhnMGFSV1FKNVNCWUwyRXZDbHlNT2xyWkRDUDRCc1laWERqbGUtTS1oa2tNc0Z4R2dnM1NVTEZUQjdObE1oOS1vaDZ1VVdLRUNZdWJPM2RTMUlNa1BlMnhKb2tfUW9UNlhTcW4tUkNXTGxzeHVHdE50?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "5248c7b02b06",
       "title": "KPKM Mulls Compulsory myGAP Certification As Pesticide Residue Violations Rise",
       "published": "2026-12-22T08:00:00+00:00",
@@ -108,19 +43,6 @@
       "matched_keywords": []
     },
     {
-      "id": "aa22fb8ec5aa",
-      "title": "Takiyuddin cedera ringan dalam kemalangan motosikal - Kosmo Online",
-      "published": "2026-12-22T07:53:00+00:00",
-      "summary": "Takiyuddin cedera ringan dalam kemalangan motosikal&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2RNT0RUc1VGMXd6eDBNSHpoX01TWjhmQV9IbmtWRDR5a1ZwM3VGaWRHTjFTSGJTMlBsUmdjTW9jTXRRVzVITnY4ZVRxU055WTUzczRaMmp6QXZEOThLdTR3dXZLQWpnTE9rR283R2RQeHI3TmdhcmZTbDZ3YWlSYkswSzFqak42aVBCYlVvNzdYUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "46cdacfb7817",
       "title": "The Architecture Of Health: Beyond Voluntary Insurance And Mandatory Taxes: Forging Malaysia’s Health Care Middle Path (Part 4)",
       "published": "2026-12-22T06:00:00+00:00",
@@ -129,32 +51,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/the-architecture-of-health-beyond-voluntary-insurance-and-mandatory-taxes-forging-malaysias-health-care-middle-path-part-4/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a1b3e7bc1158",
-      "title": "Beberapa bahagian usus pecah, saluran darah utama koyak selepas kemalangan mesin pemotong bata.",
-      "published": "2026-12-22T05:30:36+00:00",
-      "summary": "Beberapa bahagian usus pecah, saluran darah utama koyak selepas kemalangan mesin pemotong bata.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEtEQmJKRlkwRWF0R0NXaGI2SnJWUWZ2cWdaMnFvQ3BQZkVmdHdmOFd5aEpEbExyZlZzbmJfbVhnM2hEUGZldVJNckZ1MmI4ZWxMU0pqWHV3VHFHbWhOVTlEYWk2aWF1bzhPUzdOTnRFNlhMaEFLX0pnVFdKVVZULW9hMWFWbWZWbFZLQnNHZkg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f7f1b50843d6",
-      "title": "Wanita cedera ringan dalam kemalangan kendiri di Jalan Lanang",
-      "published": "2026-12-22T04:13:41+00:00",
-      "summary": "Wanita cedera ringan dalam kemalangan kendiri di Jalan Lanang&nbsp;&nbsp;https://utusansarawak.com.my/",
-      "sources": [
-        {
-          "name": "https://utusansarawak.com.my/",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZHB3ODA4cUstajIzMjJqb2lkbDVzQ2N4R1FLc2Fhb091RUs2Z2VkQlFXQ19uR2pYaXBjZG1USG4waThoTG12aDU5Um83eUxkdC0yRnlrbHFzTmdxLWI2RE1BbTFNLTFfeTZQdjZROXIyRFZZT2RMSjhHRHEtMXdRZ05pdEJuNy15VEZGUEhuZUF5OGY2cHc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -186,105 +82,27 @@
       "matched_keywords": []
     },
     {
-      "id": "1366484db7b6",
-      "title": "Tubuh lumpuh impian utuh - Harian Metro",
-      "published": "2026-12-21T22:45:19+00:00",
-      "summary": "Tubuh lumpuh impian utuh&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBidVQ2QkpiTlRScVliZ3dCNXBRVXhqSHZnZGNsdUVLZFVZMk5Xd1FwRVp1SXBtOUJKNWxLM0hXeGhJVFc3Ym16TlVaNnd6SzRURnRVUXduU3E4em9sOVpuZF9NT2lBNGpVUDM4QmtxUTA4cWo5TGdqQURTNVrSAYIBQVVfeXFMUGtUZHRReVZJaGJ3WmZMbUZ2aUd2aWR6dUJ2bTdrMzJhdVhfRV9PSjlNempvQW1DY2tESW5fMVMwTWFFNzZacWQ5YTlzTGZMcjBycHZTd2w5c2ZHT2Q2M2ZZOFp6SXRpVTB2WkV3VDdjUDBub2UtdXc4T1RDVV82cEszQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "10a51dbac618",
-      "title": "Kedua-dua petarung itu berbalas tumbukan, mengakibatkan kecederaan bersama, dan kedua-duanya rebah ke tanah seperti dalam filem aksi.",
-      "published": "2026-12-21T16:37:16+00:00",
-      "summary": "Kedua-dua petarung itu berbalas tumbukan, mengakibatkan kecederaan bersama, dan kedua-duanya rebah ke tanah seperti dalam filem aksi.&nbsp;&nbsp;Vietnam.vn",
+      "id": "570c2ab0a780",
+      "title": "6 kumpulan orang yang paling terdedah kepada bahaya semasa cuaca sejuk yang teruk.",
+      "published": "2026-12-21T11:41:44+00:00",
+      "summary": "6 kumpulan orang yang paling terdedah kepada bahaya semasa cuaca sejuk yang teruk.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdXVtSW1yUVFZXzM0dy1EanZmOEs0OFZWbjJfTWVNSUN6SmhhU3Ryamk4cGN4ZlpnckMyQlp2Qk1PRjROb1V6TWlaOTVKcmhqZzBCX3FKQW5mYkFaTXVXa0RoV2NabjhqeDdfUFdsQ09fcUQtUEhoMDE2dXJJVERTTldNUm5NZlJqSVU2cWpiSXZEVi1VdmRCMzZmZHZpdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEgtcEk3R3o4cDgtUTNRdHNVYnZPODRvVEJiN1kteHg1TU1hU2tHLUZHb1AwRjRvc09YNzlRWUpyWXpDbWVkMjhHR0xrQlNaZm1MVzZDQnVxYmZaZDBvWklKSHZ0a2g2V2U0NDRmVzRGODk4LXlsQy1FeC1MQmI5RF9hOE1pZms?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "b471d4aee93a",
-      "title": "Jabatan Polis Wilayah Dong Thap menganjurkan program derma darah sukarela.",
-      "published": "2026-12-21T13:35:52+00:00",
-      "summary": "Jabatan Polis Wilayah Dong Thap menganjurkan program derma darah sukarela.&nbsp;&nbsp;Vietnam.vn",
+      "id": "49b8f7b7e430",
+      "title": "Kes kematian Audrey Fang: Pendakwa Sepanyol mohon hukuman penjara 23 tahun terhadap Mitchell Ong - BERITA Mediacorp",
+      "published": "2026-12-21T09:26:48+00:00",
+      "summary": "Kes kematian Audrey Fang: Pendakwa Sepanyol mohon hukuman penjara 23 tahun terhadap Mitchell Ong&nbsp;&nbsp;BERITA Mediacorp",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLS1aS3MtS09sblBhajF0QTNsWnBzNFRoTUJhbDgxRnVQWHlGUGdPcC1ZblZPc3ZlNUgxUFdidXNrUExsNVNaLXI1SWNERzl0eFZxQ3dEWlp2eWZwV2J1X0xpZjZYMDQ5SmVqczlwNmFjNGJtM3NTVHV0SExYcnJYYjdXMzV0eUU1UGhlRWt5R1puRmla?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ed933ee17290",
-      "title": "Keganasan mediastinum yang jarang ditemui ditemui semasa sakit dada yang berterusan",
-      "published": "2026-12-21T12:17:08+00:00",
-      "summary": "Keganasan mediastinum yang jarang ditemui ditemui semasa sakit dada yang berterusan&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXhTNDhLVko3RjRsZGp2Yi03MU9wYzJDQmdrdTdCbVhMMHYxN2hPY1JsOUQxMlcwYWtGUzZkWjZrUWdodVZ4aTJ4VEJuczRINUFXN05QbUk5WU5MSjh4anRwUE5lN0NvUXoxNlh3c3NDMU1LQWZLQlJWNHNzOEFXQ0oyeEs4Z2ZEd3h4ZGZEUG5ESFhoS2ljRlFpMA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4c56d1411f81",
-      "title": "Wartawan derita penyakit CML terima sumbangan Tabung Kasih@HAWANA - Malaysia Tribune",
-      "published": "2026-12-21T11:04:10+00:00",
-      "summary": "Wartawan derita penyakit CML terima sumbangan Tabung Kasih@HAWANA&nbsp;&nbsp;Malaysia Tribune",
-      "sources": [
-        {
-          "name": "Malaysia Tribune",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPejdlNVl5Umxtc09fWXB5YXMzYndkajl1RHN5ZkxtUi1NdzZudzRNdXUxS3F1dm1OQ3FBbjhzOFZfWjZ5UXpjRE95XzBCT3psYy1nN3N1emd4N0ZxZ2pYVUtJZ1UyRmMzZGh5c1l4TXltM0FWWW9ZdE52MVFPN2hqS1c5eWdtMnVsSGQwVVZsQmhCSWRBNlhwNFVn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e5999140c564",
-      "title": "China: Perkhidmatan untuk menyokong pelajar yang tidak hadir ke sekolah buat sementara waktu sedang berkembang pesat.",
-      "published": "2026-12-21T10:52:48+00:00",
-      "summary": "China: Perkhidmatan untuk menyokong pelajar yang tidak hadir ke sekolah buat sementara waktu sedang berkembang pesat.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejREWWZULTN6d1h0ZE5vY0d5Ukd0dk1FdkRmNVZBODgwem9ZRnA5aF84aF9DVGgxZ2otdHZ3d2tTTkp0V1AzV09BVFFydEhFa0x5WHdZcjVDVzIta0ExODhtSFd5aGhvX0JrUmRmS1VKMmt4ZzJOLUF6WUpyMEFxV1d0emJSUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a7e5059f767a",
-      "title": "Rawatan kecemasan telah diberikan kepada pesakit asing yang menghidap infarksi miokardium akut, yang nyawanya berada dalam bahaya kritikal.",
-      "published": "2026-12-21T10:41:40+00:00",
-      "summary": "Rawatan kecemasan telah diberikan kepada pesakit asing yang menghidap infarksi miokardium akut, yang nyawanya berada dalam bahaya kritikal.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWdkdndxZDhxN3k1NVhkeFlNeEttYnpXRVNGZ3pWTWxUQl9YNUJJNzdDTlVESnFhWWlmQTdub2RSVmhHUHU1cWNLUUpDQkE4VjdFelotTjUtN2NsMlpzZDBKU21Dc004eldieG1BOGppRVFCVXlZc2xFWXVYNms1LTFmUnhadmktQ3BTZkRIYVdvZjZPUHFOS3F3Ung5RjdKRVAyWUFJSXEzZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9e5ddb2265f0",
-      "title": "Kementerian Kesihatan telah mengeluarkan garis panduan terkini mengenai pemantauan jangkitan aliran darah yang diperoleh di hospital.",
-      "published": "2026-12-21T10:36:12+00:00",
-      "summary": "Kementerian Kesihatan telah mengeluarkan garis panduan terkini mengenai pemantauan jangkitan aliran darah yang diperoleh di hospital.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVhpdVBjRGF5TlRGTHFMU05zejNaM0k2OWRBeVRrTVpoWU91OXVpaFVscUhHcTNRcDM3Tmxvejgtd1RkT2ZVOVZJSHhYck93M3ZyNmFMZC1NNXdydS1LWG03NHFRTVJFQjdya3FlaXlTQmdKVDBKYVJkazhiWjZtYVpoZjJ3UTNSeE1QLThoaldqUlZmNVhscHZpc0c4ejZRNWNj?oc=5"
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY253NnlDSTlMSmFSYXhYSHRSYnFCZ1l6eVpTcGJpR0otR0EzajhSWHgydlVaYWZDcXNJZkNQNkI5U1Y2dFZvN0NKQWtwY3dYajhkdGJKNllWR3RGWEVGYmRQLUZfWnlNTkZOYWVQRHFlZW5nZmx2WUFtMHNmcG4wRjJkS3hxcG9KSkRzX0FrazY4NGdiVTh1TzNCcFJQY2dIMWVjOTlXQi1rY2dueUpzUWk1N1RJMnd5ZDhaa2RXVE5DT2FXMnpPSzZBeUN5WHFGS1AxRUUzMVc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -303,19 +121,6 @@
       "matched_keywords": []
     },
     {
-      "id": "7410e6ded45d",
-      "title": "Menjelang 2027, 86 piawaian Vietnam dalam sektor penjagaan kesihatan akan dibangunkan.",
-      "published": "2026-12-21T06:15:03+00:00",
-      "summary": "Menjelang 2027, 86 piawaian Vietnam dalam sektor penjagaan kesihatan akan dibangunkan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWxwOEN3U3JMbXpaRDBRQTlkbU9sdTJ3RldMaHdydHdnZEJEZjM3eFI1eVdfV0c2S1Mta241c3NEeFprUVdpZnRndDg4alhqZXZjcG1FYUU1SC1ONjlPUHVLZEVMNjZGNVQ2em9xMU4xVWVkVkRuMWZURUdZZHJzelNoYUxab1hEbko3UFZLVjR5REU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "617bb8560bae",
       "title": "The Architecture Of Health: Rethinking Financial Sustainability In Malaysia’s Universal Health Care Model (Part 3)",
       "published": "2026-12-21T06:00:00+00:00",
@@ -324,19 +129,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/rethinking-financial-sustainability-in-malaysias-universal-health-care-model-part-3/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9f5a3a6a73da",
-      "title": "Kemas kini berita perubatan, 21 Disember: Teknik Artisse untuk merawat aneurisma serebrum digunakan buat kali pertama di Vietnam.",
-      "published": "2026-12-21T04:33:15+00:00",
-      "summary": "Kemas kini berita perubatan, 21 Disember: Teknik Artisse untuk merawat aneurisma serebrum digunakan buat kali pertama di Vietnam.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWlPbG1jbTcyMGlVRXdhbTBVMTdDMmlDUERZUEhRc2xkU1Q0VW1yWDJGMXFjaEJ6a1RxLXhiU3FrWHV4cXVOa0xhWmlQMDRDcnlVMWlsRklkMDYxelNnNjN6dUJXVGh4UkFwOU5FNDFnMUM1VG5vMDVRNXJUQlFkdUVjazVWaERvUUd5U1h3aUNuTG9EaFUxRDduQm4tSVNkVG9oNE5TUmp1MzBkTVNqVEtjd2ZPaXA0OXVNN3psMkNtZkpv?oc=5"
         }
       ],
       "matched_keywords": []
@@ -374,27 +166,121 @@
       ]
     },
     {
-      "id": "fd0bd27a8b11",
-      "title": "Seorang budak lelaki berusia 15 tahun perlu menjalani dialisis seumur hidup; tiga tabiat \"maut\"nya telah membuatkan ibu bapanya tergamam.",
-      "published": "2026-12-20T22:52:31+00:00",
-      "summary": "Seorang budak lelaki berusia 15 tahun perlu menjalani dialisis seumur hidup; tiga tabiat \"maut\"nya telah membuatkan ibu bapanya tergamam.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9b39547c469f",
+      "title": "Seorang bapa tanpa pamrih menyelamatkan orang lain, dan soalan yang menyayat hati daripada anaknya yang berusia 8 tahun.",
+      "published": "2026-12-20T08:00:00+00:00",
+      "summary": "Seorang bapa tanpa pamrih menyelamatkan orang lain, dan soalan yang menyayat hati daripada anaknya yang berusia 8 tahun.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUd1Mk9pcEZ0TTNRUzZHZEdpaHFoN2xDdWRlX2txQmZ4NTd0ZEh2RWxRaFdISlUtX1l2NUtuM3h1d1VRNGtUTHBwSDRiWDI2WS1YdnBTQXJ5S2V6djZGa2NFeXJKQ0RDOC02OEM3ZU41MjNLcTRoYkJJZHRkWmwySE92UGNnamVLc25CVGRpOVhWYmxVRi0tOFZPQlktMTNpZ3BuNDY0NXVoZEQ2eHk0MWVsOEoxNEdp?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQnk5U1JZZXlWVzhPLUdzX3R5WVZaWFVpdGlGSzBoSFkyNEU3Y3FPeXZtOHBVcGVVSUJpRkpxdVdHVy1yb3c4RFNPaU5Ld2NMa1pTTVNWaDNYSkR0QktkelpPYXpKZmswNlU3OTYzZkVVOUg0OU9vLV8zMnVTelJPLUYtR0ZXR2d6WnY1V09hbnI0bnVkMVZNbQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "0a71eca8ec18",
-      "title": "Pencegahan dan kawalan proaktif penyakit berjangkit dan HIV/AIDS.",
-      "published": "2026-12-20T20:08:09+00:00",
-      "summary": "Pencegahan dan kawalan proaktif penyakit berjangkit dan HIV/AIDS.&nbsp;&nbsp;Vietnam.vn",
+      "id": "67a4ca996a0f",
+      "title": "Bangun dengan lelehan kuning dan melekit di mata anda: Tanda penyakit berjangkit yang boleh merebak ke seluruh keluarga.",
+      "published": "2026-12-19T23:42:47+00:00",
+      "summary": "Bangun dengan lelehan kuning dan melekit di mata anda: Tanda penyakit berjangkit yang boleh merebak ke seluruh keluarga.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM2RNLTR3cXBrVEJPTThtTWNlSEItQy01ZlVqd3ZWUXlmUFNCYkRaU2g4UzVxSGRxd0hndUxGRjBnbkh5YWVMUXJ1MWw3VUlBSEQ2MlhMNE9GeTduSEdvVzIyMTRESzNGZno5WnE4ZFlJd29YZUZwQmVJU2dTc1FEWldn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHNFbS1mRkxwbjM4Z3NoVkdXQ1R3TTBwRkZqRFNlWFVyM1BFVl9yTmhUaS02UGhJVDl5dHVySnlXek1rNFNVR2JGamVuS2t4bHhlb0FHLTJyemNraEVsU2NOVzNzRHE4dUtXenhjWFFVTzZOTUVQQ0ZkSHMycE9IZ1NlUUlhOE9NdDVianptN1BjLXRsQ0JJNmRR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fc2caa550498",
+      "title": "AWANI Ringkas: Ancaman Influenza A dan COVID-19 - Astro Awani",
+      "published": "2026-12-19T04:55:27+00:00",
+      "summary": "AWANI Ringkas: Ancaman Influenza A dan COVID-19&nbsp;&nbsp;Astro Awani",
+      "sources": [
+        {
+          "name": "Astro Awani",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTBXQThkR3UtUkdXTEpmU2FLa21Oa1VUc2lZUk00MUpPMW5lMDF0a1RqbzhwZEM4LTRSYnUwd3pqUUkwOEVYNXJ0cHpYMWdIM2tSbWVHamMycGRaNFBMYnAwaDJxRVpnYjlaSlAzNHVoV3B5MVluay1XSUF2NVh5X014cWtmN0RWZTR3Um1BX3ZQRmlPaERoWUlFaU5jTldnUTFz?oc=5"
+        },
+        {
+          "name": "Astro Awani",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczVTUUVlSV92dWw4WkdLZ1FxWVNpblk4M0tYaUVPQWVvSXdTdEtjUDhPb3dmNGZvZzRLdmdVT1h3WS1zSDBCam1adHptY0MtN0dtTThVSElpcnBQVnVyeWNWbVZaRGE2RldoU2FhbV9zZkF5eXVhMVhBRVhROFBNNjd5YjhBWmJzbld3bXlPLXZHNjF3QnhiRklQWW9FV1ZvQmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "38145b9002ef",
+      "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "The NHF offers Malaysia an opportunity to reform health care financing, improve efficiency, and mobilise new capital without immediately imposing additional financial obligations on taxpayers or the government. The post A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/a-national-health-fund-financing-health-care-reform-without-increasing-the-governments-financial-burden-dr-mohamed-rafick-khan/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e515f8a4a214",
+      "title": "Asap tembakau memberi kesan kepada mata.",
+      "published": "2026-12-18T00:55:28+00:00",
+      "summary": "Asap tembakau memberi kesan kepada mata.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wR1lDMVlpdjl3SXgwTDVNaGMwS0c5N1NjandXeEhIc0sxZFRHVElEQkR1NE45aHpMMU04NVg1UG1fdnBicGs2a1o3UjBHSFZiVlc5Z1VzS0hTQ05xYnZVbTU5OFBuTFM3b0E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "34c9b066d3bd",
+      "title": "Bhutan diiktiraf bebas malaria selepas enam dekad - Buletin TV3",
+      "published": "2026-12-16T23:12:56+00:00",
+      "summary": "Bhutan diiktiraf bebas malaria selepas enam dekad&nbsp;&nbsp;Buletin TV3",
+      "sources": [
+        {
+          "name": "Buletin TV3",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2FHZ0oxNnphVlZTWVoxRkUwdkV4cVlFZzY5WkpLRnYyVGZZMmdQbXNwajUwanFrSWlqRHMxczdtcDhlam1rVGNPVl83NFhfek1POTEwbG9ReFRYb2NOd21LUWVQNkxRRGpDcWY3SEU3MGpyQUM2LVF5MWR1MHN3bXhRWjBCNnZrajNNMnR3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria"
+        }
+      ]
+    },
+    {
+      "id": "de36610aeee0",
+      "title": "Bhutan diiktiraf negara bebas malaria oleh WHO - Portal Berita RTM",
+      "published": "2026-12-16T10:57:32+00:00",
+      "summary": "Bhutan diiktiraf negara bebas malaria oleh WHO&nbsp;&nbsp;Portal Berita RTM",
+      "sources": [
+        {
+          "name": "Portal Berita RTM",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria"
+        }
+      ]
+    },
+    {
+      "id": "07dc89bc3f55",
+      "title": "Kesihatan global akan mencapai banyak pencapaian positif pada tahun 2026.",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Kesihatan global akan mencapai banyak pencapaian positif pada tahun 2026.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRm9lUlMySkZacUx3czU3RWdrTG5rWTlNUWxyeUJDYWNOUXVFSU9hRnlheHl0dDBLMjdEN1ZLTmRrcE0xbW5uTzVkUlBETTIzTFVEY2FqWTFiRlE2MlZhQWpQamEtTUdzTHlwd2NlRzd3WXBDU2VoSjhocHZQX3YzV2pzcHJ4dXNG?oc=5"
         }
       ],
       "matched_keywords": []
@@ -419,45 +305,6 @@
       ]
     },
     {
-      "id": "383503ffb6b6",
-      "title": "Troponin ng/L kepada ng/mL: Tukar dan Bandingkan Keputusan - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-20T02:44:31+00:00",
-      "summary": "Troponin ng/L kepada ng/mL: Tukar dan Bandingkan Keputusan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUEl4STVNUkwzTTd3bHg0ZlMxSnZERWozektHMlZ5dDNweVNkT0Z1WW51M3lMRXhIcktaWjJvaG8zRW1mNVh0QUJzTVBFci01TzMzS045RkEyeGRrel92eVE1M3dNV3Q4NU80OUQ4Q1lFUVZTc3NGUk1yVlVsUTVtWldKc1VtaEQ1dUtWZ1VoNncteDE5UVJaQThoT0pLZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "67a4ca996a0f",
-      "title": "Bangun dengan lelehan kuning dan melekit di mata anda: Tanda penyakit berjangkit yang boleh merebak ke seluruh keluarga.",
-      "published": "2026-12-19T23:42:47+00:00",
-      "summary": "Bangun dengan lelehan kuning dan melekit di mata anda: Tanda penyakit berjangkit yang boleh merebak ke seluruh keluarga.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHNFbS1mRkxwbjM4Z3NoVkdXQ1R3TTBwRkZqRFNlWFVyM1BFVl9yTmhUaS02UGhJVDl5dHVySnlXek1rNFNVR2JGamVuS2t4bHhlb0FHLTJyemNraEVsU2NOVzNzRHE4dUtXenhjWFFVTzZOTUVQQ0ZkSHMycE9IZ1NlUUlhOE9NdDVianptN1BjLXRsQ0JJNmRR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "81319de06600",
-      "title": "Bilangan jangkitan HIV baharu di Hai Phong telah menurun.",
-      "published": "2026-12-19T15:39:30+00:00",
-      "summary": "Bilangan jangkitan HIV baharu di Hai Phong telah menurun.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZYkpLek8yVExZVDRQcVJvdlM0Q1VESTFrWGxhUUxCNFRWN1QxdE42OS1mYXZPLXUxRUppQnRDR0IzellfNkkyZVBkRk9EaDNjdnk0Q3BVeTBJd1o0Q2ZVNm9JUUNSV3g0azQ5YzNmdFJ1QQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "13f55203ad87",
       "title": "Ramai orang memerlukan pemindahan hati kerana mereka memandang rendah risiko hepatitis B.",
       "published": "2026-12-19T14:07:03+00:00",
@@ -477,19 +324,6 @@
       ]
     },
     {
-      "id": "c86e0791137d",
-      "title": "Hospital Universiti Perubatan dan Farmasi Can Tho, dengan kapasiti 1,000 katil, akan memulakan pembinaan fasa 1 pada tahun 2027.",
-      "published": "2026-12-19T12:57:04+00:00",
-      "summary": "Hospital Universiti Perubatan dan Farmasi Can Tho, dengan kapasiti 1,000 katil, akan memulakan pembinaan fasa 1 pada tahun 2027.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMzJMcU5fUUdXLU03Tm9GU2tKVDJTbVJNeTQwZkxXVjZUd3ROM3JZSzFScS1USWxsSkdYem1vOEJFT1FiZVo2YkpfZWNJbTU2enQ2T1hwZVNRaXpMWGoyUDBQU2JwOS1oUXpvSmJiZ1VVcHdheEFDOXMzcXNYcUI1ZlR6Q2gtMFpxX19RODdnWURxWDRiNGluTE9BLWFvRU1sNEt6Skd1LXN3cVlFbzhYNDVDUnQwcWpyTVpN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "1244c45319dc",
       "title": "Ujian darah baharu membantu mengesan 89% kes kanser kolorektal.",
       "published": "2026-12-19T11:21:30+00:00",
@@ -507,97 +341,6 @@
           "keyword": "kanser"
         }
       ]
-    },
-    {
-      "id": "613d5a370aa5",
-      "title": "Jabatan Insurans Sosial wilayah Lao Cai telah meminta peruntukan bajet tambahan hampir 184 bilion VND untuk pemeriksaan dan rawatan perubatan insurans kesihatan.",
-      "published": "2026-12-18T09:54:20+00:00",
-      "summary": "Jabatan Insurans Sosial wilayah Lao Cai telah meminta peruntukan bajet tambahan hampir 184 bilion VND untuk pemeriksaan dan rawatan perubatan insurans kesihatan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV29fYlJteG5KRlRBVWxPSzRfVkNjTU1YSUd5dWJVMFJ5eFJwV0FicjVPcGZENUp2TjdUSi1PbjJBRVBCX3dscmhJU3FCYlI3RXRCbnBQR0VyNFhUaEUzNjVXOGpVV0c0UmEtaXotVjZDZmFzaEVrV19CX2RvV1gzbkdxOS0wa25id0JjY1JGa1owNDRMM01kZkNhSTFXY0lyaE85djJsWDE2akk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "38145b9002ef",
-      "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "The NHF offers Malaysia an opportunity to reform health care financing, improve efficiency, and mobilise new capital without immediately imposing additional financial obligations on taxpayers or the government. The post A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/a-national-health-fund-financing-health-care-reform-without-increasing-the-governments-financial-burden-dr-mohamed-rafick-khan/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5ae681a291c0",
-      "title": "Tonton program nasihat 'Ensefalitis Jepun: Peringatan Zaman Persekolahan'",
-      "published": "2026-12-18T07:35:14+00:00",
-      "summary": "Tonton program nasihat 'Ensefalitis Jepun: Peringatan Zaman Persekolahan'&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc29aSWk3X19xejdsT1MxcVp2Z2ZVZzBVZjZjZmVhVVJkWmp0cjUtUTJvdE9kOEJfTVhfWmRYM3ctWkpjcTZWWFhjdk9ySFpoZ0RYdFRLanFoNmZhcVZpV0g0SDdnWFU5UHF5STJ2LXE3VkJCRU5QalZfUW9ubWxiRFRiUjRxQXJETWxCbmE3V1VfNlNvOTBzYV9kSQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d425511aaa88",
-      "title": "10 Berita Sains Paling Menarik 2026",
-      "published": "2026-12-18T07:08:50+00:00",
-      "summary": "10 Berita Sains Paling Menarik 2026&nbsp;&nbsp;Amanz",
-      "sources": [
-        {
-          "name": "Amanz",
-          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5PenJrVUJ4djQwcVZiVHNReV9US1ROa1Z3YlpvSnZfMV9yRWNxQ3NsVWVJd1dneVB5WTVMZ19YNGQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "680569f7efed",
-      "title": "Akses Perkhidmatan Kesihatan Kunci Mengakhiri AIDS Menjelang 2030 - Unit Komunikasi Awam Sarawak (UKAS)",
-      "published": "2026-12-18T03:24:54+00:00",
-      "summary": "Akses Perkhidmatan Kesihatan Kunci Mengakhiri AIDS Menjelang 2030&nbsp;&nbsp;Unit Komunikasi Awam Sarawak (UKAS)",
-      "sources": [
-        {
-          "name": "Unit Komunikasi Awam Sarawak (UKAS)",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1WkVidFQtTEYtTVVoUmlvbWFNOUdZY0tCN3cxSnp0akRHclFYb1MwdGdCRGg1Qk04bk5HY1R4RkZ6V2xFSEJfLWdZaWl0dU54Rk1QZjZUSEE3d2R3c3Itck55d3I0dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "61b2b447d346",
-      "title": "Carta Warna Urin: Punca Setiap Warna pada 2026 - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "Carta Warna Urin: Punca Setiap Warna pada 2026&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXJGQlpESVpITFh1ZW1BWGx6b3FlUXhiSTkzdGEzZURQd2swMG9CMUhkMzlTZGxLakhKN3d5bVJQcnhiSVA4TUhrajNMY3RINGlfTjV4b0FINnlCVkJYMXl2RXBzc05EUEtCS2lRYnlfTnJ4bVVIc1BzMzNnNEgtZFVRT1dSenRHZDNlV0twaHo?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d4099d97959d",
-      "title": "Jabatan Logistik Polis Wilayah Quang Ngai telah menyelaras penganjuran Program Sukarelawan Musim Sejuk 2026.",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Jabatan Logistik Polis Wilayah Quang Ngai telah menyelaras penganjuran Program Sukarelawan Musim Sejuk 2026.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFBTMnRlcExSRWw2NmJQUG4tWGM0WjJsMzZiVURKNjFNNmROVVJUZy00eWIwLUlUV2NmcUtDZjNtZWlWMGc1NF9sdDh5VWs1ejJPY20tTG1FemZIdDBsdHE4UEN2cHBQNTlwSm8takxBN3Z1SkdWN084ZWJIRU9WM3Rqb3RYMzhWSmp5d0IxY0Vyc2ZNalRPS2xNYTNrN01XNl9uMnJjb0xiNU5aanNtbFRGMHFTU2dodGc2Q2RxRzM?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "5c8553908009",
@@ -966,25 +709,6 @@
           "type": "indication",
           "name": "anxiety",
           "keyword": "anxiety"
-        }
-      ]
-    },
-    {
-      "id": "de36610aeee0",
-      "title": "Bhutan diiktiraf negara bebas malaria oleh WHO - Portal Berita RTM",
-      "published": "2026-12-16T10:57:32+00:00",
-      "summary": "Bhutan diiktiraf negara bebas malaria oleh WHO&nbsp;&nbsp;Portal Berita RTM",
-      "sources": [
-        {
-          "name": "Portal Berita RTM",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria"
         }
       ]
     },
@@ -1762,25 +1486,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNODlvRDJfUjZsTVNGMlB2a3h3WnpKZVREc1lXbnNxNTZENkRmM0xEQWNwdkVLdW5GS2owU2lSYkk3cjAyb1k5RUMzWUY2dzVibDVITXhRVG9QZ0J2MFNGWWtsZnhYc3ZzQ2czbjNidEVoMERXUURDdUlXREJ5bHFSVFZfVnB5S1ozUnRVTmNVRDVkRUh1dmRPTEgyZVRwdlpKM1FCMGp5NWVhVUJNdVhWSWNB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria"
-        }
-      ]
-    },
-    {
-      "id": "34c9b066d3bd",
-      "title": "Bhutan diiktiraf bebas malaria selepas enam dekad - Buletin TV3",
-      "published": "2026-12-16T23:12:56+00:00",
-      "summary": "Bhutan diiktiraf bebas malaria selepas enam dekad&nbsp;&nbsp;Buletin TV3",
-      "sources": [
-        {
-          "name": "Buletin TV3",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2FHZ0oxNnphVlZTWVoxRkUwdkV4cVlFZzY5WkpLRnYyVGZZMmdQbXNwajUwanFrSWlqRHMxczdtcDhlam1rVGNPVl83NFhfek1POTEwbG9ReFRYb2NOd21LUWVQNkxRRGpDcWY3SEU3MGpyQUM2LVF5MWR1MHN3bXhRWjBCNnZrajNNMnR3?oc=5"
         }
       ],
       "matched_keywords": [

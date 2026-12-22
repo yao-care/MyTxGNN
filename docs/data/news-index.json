@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T12:06:40.840786+00:00",
+  "generated": "2026-12-22T19:39:05.174444+00:00",
   "count": 220,
   "news": [
     {
@@ -18,6 +18,56 @@
           "name": "diabetes mellitus",
           "keyword": "diabetes",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "34c9b066d3bd",
+      "title": "Bhutan diiktiraf bebas malaria selepas enam dekad - Buletin TV3",
+      "published": "2026-12-16T23:12:56+00:00",
+      "sources": [
+        {
+          "name": "Buletin TV3",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2FHZ0oxNnphVlZTWVoxRkUwdkV4cVlFZzY5WkpLRnYyVGZZMmdQbXNwajUwanFrSWlqRHMxczdtcDhlam1rVGNPVl83NFhfek1POTEwbG9ReFRYb2NOd21LUWVQNkxRRGpDcWY3SEU3MGpyQUM2LVF5MWR1MHN3bXhRWjBCNnZrajNNMnR3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de36610aeee0",
+      "title": "Bhutan diiktiraf negara bebas malaria oleh WHO - Portal Berita RTM",
+      "published": "2026-12-16T10:57:32+00:00",
+      "sources": [
+        {
+          "name": "Portal Berita RTM",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
         }
       ]
     },
@@ -1117,31 +1167,6 @@
               "slug": "iohexol",
               "name": "Iohexol",
               "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de36610aeee0",
-      "title": "Bhutan diiktiraf negara bebas malaria oleh WHO - Portal Berita RTM",
-      "published": "2026-12-16T10:57:32+00:00",
-      "sources": [
-        {
-          "name": "Portal Berita RTM",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
             }
           ]
         }
@@ -3732,31 +3757,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNODlvRDJfUjZsTVNGMlB2a3h3WnpKZVREc1lXbnNxNTZENkRmM0xEQWNwdkVLdW5GS2owU2lSYkk3cjAyb1k5RUMzWUY2dzVibDVITXhRVG9QZ0J2MFNGWWtsZnhYc3ZzQ2czbjNidEVoMERXUURDdUlXREJ5bHFSVFZfVnB5S1ozUnRVTmNVRDVkRUh1dmRPTEgyZVRwdlpKM1FCMGp5NWVhVUJNdVhWSWNB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malaria",
-          "keyword": "malaria",
-          "related_drugs": [
-            {
-              "slug": "clofazimine",
-              "name": "Clofazimine",
-              "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "34c9b066d3bd",
-      "title": "Bhutan diiktiraf bebas malaria selepas enam dekad - Buletin TV3",
-      "published": "2026-12-16T23:12:56+00:00",
-      "sources": [
-        {
-          "name": "Buletin TV3",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2FHZ0oxNnphVlZTWVoxRkUwdkV4cVlFZzY5WkpLRnYyVGZZMmdQbXNwajUwanFrSWlqRHMxczdtcDhlam1rVGNPVl83NFhfek1POTEwbG9ReFRYb2NOd21LUWVQNkxRRGpDcWY3SEU3MGpyQUM2LVF5MWR1MHN3bXhRWjBCNnZrajNNMnR3?oc=5"
         }
       ],
       "keywords": [
