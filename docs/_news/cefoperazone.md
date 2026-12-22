@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Cefoperazone. 9 indikasi diramal."
 permalink: /news/cefoperazone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Berita berkaitan Cefoperazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Cefoperazone?">
-<strong>Cefoperazone</strong> kini mempunyai <strong>2 berita</strong> dan 9 indikasi diramal.
+<strong>Cefoperazone</strong> kini mempunyai <strong>3 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Cefoperazone dengan berita ke
 <li>brachydactyly-syndactyly syndrome</li>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 <li>bronkitis (bronchitis)</li>
-<li>meningococcal infection</li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 penyakit meningokokus</span></li>
 <li>Otitis media berjangkit (infectious otitis media)</li>
 <li>IgG4-related sclerosing cholangitis</li>
 </ul></li>
@@ -41,7 +41,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Cefoperazone dengan berita ke
 <p><a href="{{ '/drugs/cefoperazone/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Penyakit meningokokus adalah berbahaya kerana simptom-simptomnya, seperti demam dan sakit kepala, mudah diabaikan.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQRkJudHBNSlpDVEtMRF95T2t0a01PZThHbGZRcDZrNTJmT0JOVlVTUlJHLVdsQW45dlFUUjdtVFluTUd0a0VPR2FLcC0tSk5rdHQxRWZFTldfem9ua2JMTVJyX0JjOUh5dllWSVR3VGRCbll0cDBLWDNuNVJlU01OU1Q4c0h3VXdBeUtyR1IwRTllZ040SWRhWQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">penyakit meningokokus</span>
+
+<span class="news-basis">Kaitan: “penyakit meningokokus” → indikasi ramalan “meningococcal infection” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQRkJudHBNSlpDVEtMRF95T2t0a01PZThHbGZRcDZrNTJmT0JOVlVTUlJHLVdsQW45dlFUUjdtVFluTUd0a0VPR2FLcC0tSk5rdHQxRWZFTldfem9ua2JMTVJyX0JjOUh5dllWSVR3VGRCbll0cDBLWDNuNVJlU01OU1Q4c0h3VXdBeUtyR1IwRTllZ040SWRhWQ?oc=5)
+
+---
 
 ### [Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5)
 

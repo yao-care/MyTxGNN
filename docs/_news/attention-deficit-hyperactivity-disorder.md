@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang ADHD (attention deficit-hyperactivity disorder). 3 berita, 13 ubat berkaitan."
+description: "Berita kesihatan tentang ADHD (attention deficit-hyperactivity disorder). 4 berita, 13 ubat berkaitan."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Berita berkaitan ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> kini mempunyai <strong>3 berita</strong> dan 13 ubat berkaitan.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> kini mempunyai <strong>4 berita</strong> dan 13 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “ADHD” dan menyen
 </ul>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (4)
+
+### [Hazeman Huzir Didiagnosis ADHD Dan GAD, Minta Jangan Kaitkan Masalah Mental Dengan Iman Lemah - “Hidup Macam Ini Penat”](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdndnS1lQcWV0cGlHMHdyRzdnRDRTWGs2VzlwZk5mVHVFTDEtWGxGVjNMWFgtT2gwcDY5SVlaREpWSWFmaE1jVG9Bak5sdmRkVkpGb2doVGJpZWZyZ0lyelVyVmhTZXJGcVpHeTBidTFEeGpjYVg2ZHgyVlVpVm8teUNrN1ZnSnMzVkJ2Ynhvbl9UdEdtb2RqdmctNnFWOW1CUzRYamowTkgyZmRlYnpMWFhFcmlqRk9US2pvZjRyQWxLNmM?oc=5)
+
+2026-12-22
+
+Sumber: [Gempak](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdndnS1lQcWV0cGlHMHdyRzdnRDRTWGs2VzlwZk5mVHVFTDEtWGxGVjNMWFgtT2gwcDY5SVlaREpWSWFmaE1jVG9Bak5sdmRkVkpGb2doVGJpZWZyZ0lyelVyVmhTZXJGcVpHeTBidTFEeGpjYVg2ZHgyVlVpVm8teUNrN1ZnSnMzVkJ2Ynhvbl9UdEdtb2RqdmctNnFWOW1CUzRYamowTkgyZmRlYnpMWFhFcmlqRk9US2pvZjRyQWxLNmM?oc=5)
+
+---
 
 ### [Murung ketika hamil tingkat risiko ADHD anak - Berita Harian](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRy1KRjRGV0RtcDY4SHFWTFRUUkd2RjhuV2RjLXBqd0QxOXVacWJOQ2pEQ3hib2MwdHBMQkUteHVDQXBxdllyWGt4WnVmYkRLUF96ajFjMFRWbDBKdXoyY2xyVmpjT01sa05ueEd4cmxET3hoRnVEYjM4VlN3TGdTakJOaDh1eGZZcWFxdXJtMFlCZ1FvYVoyUtIBngFBVV95cUxQa0EtRnIxeTBMSUI2cWp1N09KTHJwWTRKdmtYYmZqaFk5YzVIQjV0SV92Q1NGOW1iYUxJbjd4S2VpU0dnX3g2amJGS1hWY0hfSC1JR212czZzbjVEVjk3ZVhoY2lpaDhqck95d2FJeS1tUTlWNENDRVJtUWUtS25vZkQwRlktWDlUR3c1czNNRzJRS3V5T2lwZDRzZHQ4QQ?oc=5)
 

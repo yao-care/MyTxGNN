@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 9 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 10 berita, 1 ubat berkaitan."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>9 berita</strong> dan 1 ubat berkaitan.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>10 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “FIRES” dan menye
 </ul>
 </div>
 
-## Berita berkaitan (9)
+## Berita berkaitan (10)
+
+### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeTIzaVNrMC1wR1lxVDhYX1MyT3I5cV9fVERVcmdfblNEY1pTdHA0SGdNQ1VGOXNQSUZCWjcwckN6YXAxQURXV3ZObDdZSnEwNkRBVWR4RFdWVUF5eHpqUXJLMWMxbDlLWlhuVXNjOHV4Qmlmako3Z29XUjRvNHR2ZU5nc0xvNHpySldtU3hfYTFRYVRaY3paWTVDTldnNHpHal9DQkRKNU9ncFFiV0lzTUtBYw?oc=5)
+
+2026-12-21
+
+Sumber: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeTIzaVNrMC1wR1lxVDhYX1MyT3I5cV9fVERVcmdfblNEY1pTdHA0SGdNQ1VGOXNQSUZCWjcwckN6YXAxQURXV3ZObDdZSnEwNkRBVWR4RFdWVUF5eHpqUXJLMWMxbDlLWlhuVXNjOHV4Qmlmako3Z29XUjRvNHR2ZU5nc0xvNHpySldtU3hfYTFRYVRaY3paWTVDTldnNHpHal9DQkRKNU9ncFFiV0lzTUtBYw?oc=5)
+
+---
 
 ### [Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia](https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5)
 
@@ -52,7 +60,7 @@ Sumber: [The Star](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNu
 
 2026-12-16
 
-Sumber: [Borneo Bulletin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5) · [Borneo Bulletin](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPblhVbTdLQ29BQ21uZnc5RlRlcldmNHY4T3VVdFU4dEE4Yld0SzdQaFM4Y3pBcHZqSTVUZDJlU1pyMDJKV09ud2VIc2tlLTZqTFI4SlNjVHRrV3c0RmRQd19zZ1BrVERUSjNDREx2Y0c5X2dsMm9wbjVUV3N4VjlvMjEyQ3QwOWZuMHpvQ3JpSjVucVcybXZ1UzdDV1RyY1RneGRNb1RmN0k1SWdkenF2QW1JRm5idVBaQnRmMUtaWTFTM1ZPZGFrYg?oc=5)
+Sumber: [Borneo Bulletin](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5)
 
 ---
 

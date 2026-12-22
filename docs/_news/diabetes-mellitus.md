@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan diabetes (diabetes mellitus)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang diabetes (diabetes mellitus). 10 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang diabetes (diabetes mellitus). 11 berita, 2 ubat berkaitan."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Berita berkaitan diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>10 berita</strong> dan 2 ubat berkaitan.
+<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>11 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “diabetes” dan me
 </ul>
 </div>
 
-## Berita berkaitan (10)
+## Berita berkaitan (11)
+
+### [Metformin Downgraded In New US Guidelines For Type 2 Diabetes](https://codeblue.galencentre.org/2026/12/metformin-downgraded-in-new-us-guidelines-for-type-2-diabetes/)
+
+2026-12-21
+
+Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/metformin-downgraded-in-new-us-guidelines-for-type-2-diabetes/)
+
+---
 
 ### [Hospital Besar Tam Minh Duc mengemas kini pengetahuannya tentang pengimejan diagnostik, penyakit kardiovaskular dan diabetes.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlBxNnJoRG5HaUFMSFU3Wkp4YVNMdUNFUkJQWWFmakNlTWcwMVlCdHp3Tl9Gb2RUa2NvWlF3VHRaUy1Xcnk3bTFtTTNJRlRNUHZ4WHFtUnZoaGkwVlZwNGRnYm5RMzhNM2R6eE9hd2lOTVRSdml3cWN6RmlwNHppckhBTDhnVnJjMkY5MWxscUNMSVBUOGhSenR4bTBBTjJVc1VaV09kckx1c1BjeWhMTVNuS05PeFpkUkF2a3RMVDgzdHM1M0R6Mg?oc=5)
 

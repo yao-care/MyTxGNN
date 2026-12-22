@@ -3,12 +3,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Berita berkaitan Acarbose",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Berita berkaitan diabetes (diabetes mellitus)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/alprazolam/": [
@@ -75,12 +75,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Berita berkaitan Baclofen",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/bicalutamide/": [
@@ -99,12 +99,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Berita berkaitan Bupropion",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/carbamazepine/": [
@@ -135,12 +135,17 @@
     {
       "url": "/news/cefoperazone/",
       "title": "Berita berkaitan Cefoperazone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/gout/",
       "title": "Berita berkaitan gout",
       "count": 2
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Berita berkaitan penyakit meningokokus (meningococcal infection)",
+      "count": 1
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -159,12 +164,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Berita berkaitan Clobazam",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/clobetasone/": [
@@ -207,12 +212,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Berita berkaitan Clomipramine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -236,12 +241,12 @@
     {
       "url": "/news/clozapine/",
       "title": "Berita berkaitan Clozapine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -313,12 +318,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Berita berkaitan Diazepam",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/insomnia/",
@@ -342,12 +347,12 @@
     {
       "url": "/news/doxofylline/",
       "title": "Berita berkaitan Doxofylline",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/heart-disease/",
       "title": "Berita berkaitan masalah jantung (heart disease)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/doxorubicin/": [
@@ -402,12 +407,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Berita berkaitan Felodipine",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/heart-disease/",
       "title": "Berita berkaitan masalah jantung (heart disease)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/fludarabine/": [
@@ -517,12 +522,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Berita berkaitan Iohexol",
-      "count": 22
+      "count": 25
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/insomnia/",
@@ -570,12 +575,12 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Berita berkaitan Ledipasvir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -599,12 +604,12 @@
     {
       "url": "/news/lisinopril/",
       "title": "Berita berkaitan Lisinopril",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/heart-disease/",
       "title": "Berita berkaitan masalah jantung (heart disease)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -623,12 +628,12 @@
     {
       "url": "/news/methylphenidate/",
       "title": "Berita berkaitan Methylphenidate",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/midazolam/": [
@@ -707,12 +712,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Berita berkaitan Pregabalin",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 21
+      "count": 24
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -765,12 +770,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Berita berkaitan Ropinirole",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/roxithromycin/": [
@@ -806,12 +811,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Berita berkaitan Sofosbuvir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -907,12 +912,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Berita berkaitan Velpatasvir",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Berita berkaitan hepatitis B (hepatitis b virus infection)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/vinblastine/": [

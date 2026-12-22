@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-20T04:00:24.463764",
+  "last_check": "2026-12-22T05:53:52.973693",
   "seen_pmids": {
     "Abemaciclib": [
       "42858629",
@@ -9576,6 +9576,12 @@
     ],
     "L-Tyrosine": [
       "43178118"
+    ],
+    "Warfarin Sodium": [
+      "43217312"
+    ],
+    "Ribociclib Succinate": [
+      "43218051"
     ]
   }
 }
