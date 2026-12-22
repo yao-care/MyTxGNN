@@ -51,6 +51,7 @@ Model TxGNN meramalkan ubat ini mungkin berkesan untuk **keabnormalan rembesan g
 | Skor Ramalan TxGNN | 0.9944 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 3) |
+| Bilangan Pendaftaran | 3 (sah: 2) |
 | Keputusan yang Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

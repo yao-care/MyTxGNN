@@ -42,6 +42,7 @@ Tahap bukti: **N/A** | Indikasi diramal: **0**
 |------|------|
 | Indikasi Asal | Tidak direkodkan dalam data tempatan |
 | Status Pasaran Malaysia | Dipasarkan (pendaftaran sah: 5 daripada 5) |
+| Bilangan Pendaftaran | 5 (sah: 5) |
 
 ## Maklumat Pasaran di Malaysia
 

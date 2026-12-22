@@ -51,6 +51,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **Epiglotitis (epiglottitis)**,
 | Skor Ramalan TxGNN | 0.9990 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 5 daripada 5) |
+| Bilangan Pendaftaran | 5 (sah: 5) |
 | Keputusan yang Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

@@ -50,6 +50,7 @@ Enoxaparin sodium ialah heparin berat molekul rendah yang berfungsi sebagai anti
 | Skor Ramalan TxGNN | 0.9958 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 15 daripada 15) |
+| Bilangan Pendaftaran | 15 (sah: 15) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

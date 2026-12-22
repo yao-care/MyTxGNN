@@ -50,6 +50,7 @@ Donepezil HCL ialah perencat asetilkolinesterase yang telah didaftarkan di Malay
 | Skor Ramalan TxGNN | 0.9923 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 14 daripada 16) |
+| Bilangan Pendaftaran | 16 (sah: 14) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

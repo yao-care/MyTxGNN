@@ -50,6 +50,7 @@ Metformin hydrochloride ialah ubat golongan biguanida yang berfungsi mengurangka
 | Skor Ramalan TxGNN | 0.9945 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 118 daripada 118) |
+| Bilangan Pendaftaran | 118 (sah: 118) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

@@ -34,13 +34,14 @@ Tahap bukti: **L5** | Indikasi diramal: **3**
 
 </div>
 
-## Tenofovir Alafenamide Fumarate: Sindrom imunodefisiensi diperoleh kucing (feline acquired immunodeficiency syndrome)
-{: .text-alpha }
-
-Nota: Pelaporan ini menggunakan ramalan pertama dalam data yang dikompil, iaitu sindrom imunodefisiensi diperoleh kucing (feline acquired immunodeficiency syndrome), sebagai ramalan utama. Tajuk di atas mesti sepadan dengan ramalan utama tersebut; oleh itu tajuk yang betul ialah seperti di bawah.
-
 ## Tenofovir Alafenamide Fumarate: Perencat transkriptase balik nukleotida → Sindrom imunodefisiensi diperoleh kucing (feline acquired immunodeficiency syndrome)
 {: .text-alpha }
+
+<!-- review:begin my-fix-20261222-tenofovir_alafenamide_fumarate-1 -->
+
+> **Pembetulan semakan (2026-12-22)**: Asalnya dinyatakan: "## Tenofovir Alafenamide Fumarate: Sindrom imunodefisiensi diperoleh kucing (feline acquired immunodeficiency syndrome) / {: .text-alpha } / Nota: Pelaporan ini menggunakan ramalan pertama dalam data yang dikompil, iaitu sindrom imunodefisiensi diperoleh kucing (feline acquired immunodeficiency syndrome), sebagai ramalan utama. Tajuk di atas mesti sepadan dengan ramalan utama tersebut; oleh itu tajuk yang betul ialah seperti di bawah." Dipadam: tajuk laporan yang salah dan nota pembetulan daripada penjana laporan; tajuk yang betul kekal di bawah. Kandungan ramalan tidak diubah. Sumber: [TxGNN 藥師報告產線（本站頁面）](https://mytxgnn.yao.care/drugs/tenofovir-alafenamide-fumarate/).
+
+<!-- review:end my-fix-20261222-tenofovir_alafenamide_fumarate-1 -->
 
 ## Ringkasan Satu Ayat
 
@@ -57,6 +58,7 @@ tetapi setakat ini **tiada ujian klinikal** dan **tiada penerbitan** yang secara
 | Skor Ramalan TxGNN | 0.9989 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 6 daripada 7) |
+| Bilangan Pendaftaran | 7 (sah: 6) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?
@@ -112,11 +114,12 @@ Ramalan ini hanya berasaskan model (L5) tanpa sebarang ujian klinikal atau liter
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
+| 2026-12-22 | Dipadam: tajuk laporan bertindih | Dibetulkan | [TxGNN 藥師報告產線（本站頁面）](https://mytxgnn.yao.care/drugs/tenofovir-alafenamide-fumarate/) |
 
 <!-- review:end log -->
 

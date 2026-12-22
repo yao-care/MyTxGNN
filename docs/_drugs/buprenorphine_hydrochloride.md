@@ -50,6 +50,7 @@ Buprenorphine hydrochloride ialah ubat opioid dengan tindakan agonis separa rese
 | Skor Ramalan TxGNN | 0.9941 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 8 daripada 9) |
+| Bilangan Pendaftaran | 9 (sah: 8) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

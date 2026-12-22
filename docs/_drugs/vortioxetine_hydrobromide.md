@@ -54,6 +54,7 @@ tetapi setakat ini hanya terdapat **1 penerbitan** (laporan kes/ulasan) dan **ti
 | Skor Ramalan TxGNN | 0.9924 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 4 daripada 4) |
+| Bilangan Pendaftaran | 4 (sah: 4) |
 | Keputusan Disyorkan | Hold |
 
 ---

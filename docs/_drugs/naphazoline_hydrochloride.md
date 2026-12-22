@@ -50,6 +50,7 @@ Naphazoline hydrochloride ialah agonis reseptor alfa-adrenergik yang digunakan s
 | Skor Ramalan TxGNN | 0.9983 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
+| Bilangan Pendaftaran | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

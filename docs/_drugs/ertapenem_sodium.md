@@ -52,6 +52,7 @@ Data yang dikumpulkan untuk laporan ini tidak mengandungi sebarang percubaan kli
 | Skor Ramalan TxGNN | 0.9972 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 3 daripada 3) |
+| Bilangan Pendaftaran | 3 (sah: 3) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

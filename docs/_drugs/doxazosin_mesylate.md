@@ -50,6 +50,7 @@ Doxazosin mesylate ialah penyekat reseptor alfa-1 adrenergik terpilih. Model TxG
 | Skor Ramalan TxGNN | 0.9920 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 6 daripada 6) |
+| Bilangan Pendaftaran | 6 (sah: 6) |
 | Keputusan yang Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

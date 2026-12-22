@@ -54,6 +54,7 @@ Setakat ini tiada percubaan klinikal berdaftar, dan hanya **7 penerbitan** dijum
 | Skor Ramalan TxGNN | 0.9975 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 53 daripada 55; status tidak dapat disahkan: 1) |
+| Bilangan Pendaftaran | 55 (sah: 53; status tidak dapat disahkan: 1) |
 | Keputusan yang Disyorkan | Hold |
 
 ---

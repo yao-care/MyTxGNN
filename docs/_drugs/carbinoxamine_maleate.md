@@ -52,6 +52,7 @@ Carbinoxamine maleate ialah antihistamin H1 generasi pertama yang mempunyai kesa
 | Skor Ramalan TxGNN | 0.9988 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 3) |
+| Bilangan Pendaftaran | 3 (sah: 2) |
 | Keputusan yang Disyorkan | Hold (Tahan) |
 
 ---

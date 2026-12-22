@@ -50,6 +50,7 @@ Itopride hydrochloride ialah ubat prokinetik yang bertindak pada motiliti salura
 | Skor Ramalan TxGNN | 0.9990 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 4 daripada 4) |
+| Bilangan Pendaftaran | 4 (sah: 4) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

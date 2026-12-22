@@ -52,6 +52,7 @@ Oxytetracycline hydrochloride ialah antibiotik daripada kumpulan tetrasiklin yan
 | Skor Ramalan TxGNN | 0.9961 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 14 daripada 14) |
+| Bilangan Pendaftaran | 14 (sah: 14) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

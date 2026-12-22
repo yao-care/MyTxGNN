@@ -50,6 +50,7 @@ Carbenoxolone sodium ialah derivatif asid glisirretinik yang telah digunakan unt
 | Skor Ramalan TxGNN | 1.0000 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
+| Bilangan Pendaftaran | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

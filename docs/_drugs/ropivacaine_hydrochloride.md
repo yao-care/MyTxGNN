@@ -50,6 +50,7 @@ Ropivacaine hydrochloride ialah anestetik tempatan jenis amida yang bertindak la
 | Skor Ramalan TxGNN | 0.9965 |
 | Tahap Bukti | L3 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 3 daripada 3) |
+| Bilangan Pendaftaran | 3 (sah: 3) |
 | Keputusan Disyorkan | Proceed with Guardrails |
 
 ## Mengapa Ramalan Ini Munasabah?

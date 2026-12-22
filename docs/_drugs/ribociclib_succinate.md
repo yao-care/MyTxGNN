@@ -52,6 +52,7 @@ Ribociclib succinate ialah perencat kinase bersandar siklin 4/6 (CDK4/6) yang me
 | Skor Ramalan TxGNN | 0.9935 |
 | Tahap Bukti | L4 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
+| Bilangan Pendaftaran | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold |
 
 ---

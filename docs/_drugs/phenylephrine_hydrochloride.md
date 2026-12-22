@@ -50,6 +50,7 @@ Fenilefrin hidroklorida ialah agonis reseptor alfa-1 adrenergik yang telah didaf
 | Skor Ramalan TxGNN | 0.9997 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 18 daripada 18) |
+| Bilangan Pendaftaran | 18 (sah: 18) |
 | Keputusan yang Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

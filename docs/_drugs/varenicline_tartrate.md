@@ -54,6 +54,7 @@ tetapi pada masa ini **tiada percubaan klinikal** dan **tiada kajian yang meneli
 | Skor Ramalan TxGNN | 0.9992 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Tidak dipasarkan (tiada pendaftaran semasa: 2 daripada 2 dibatalkan, tamat tempoh atau tidak lagi tersenarai dalam daftar NPRA) |
+| Bilangan Pendaftaran | 2 (sah: 0) |
 | Keputusan Disyorkan | Hold |
 
 ---

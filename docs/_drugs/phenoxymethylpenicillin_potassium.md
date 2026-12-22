@@ -50,6 +50,7 @@ Phenoxymethylpenicillin potassium (penisilin V) ialah antibiotik beta-laktam ora
 | Skor Ramalan TxGNN | 0.9990 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
+| Bilangan Pendaftaran | 2 (sah: 2) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

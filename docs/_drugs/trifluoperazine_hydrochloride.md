@@ -50,6 +50,7 @@ Trifluoperazine hydrochloride ialah antipsikotik daripada kumpulan fenotiazin. M
 | Skor Ramalan TxGNN | 0.9951 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
+| Bilangan Pendaftaran | 1 (sah: 1) |
 | Keputusan yang Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

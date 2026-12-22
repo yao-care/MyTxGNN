@@ -50,6 +50,7 @@ Heparin sodium ialah ubat antikoagulan yang berdaftar di Malaysia. Model TxGNN m
 | Skor Ramalan TxGNN | 0.9929 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 7 daripada 7) |
+| Bilangan Pendaftaran | 7 (sah: 7) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

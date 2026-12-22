@@ -54,6 +54,7 @@ Setakat ini **tiada kajian klinikal** dan **tiada penerbitan** yang menyokong ra
 | Skor Ramalan TxGNN | 0.9997 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 3 daripada 3) |
+| Bilangan Pendaftaran | 3 (sah: 3) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

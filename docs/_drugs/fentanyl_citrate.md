@@ -52,6 +52,7 @@ Fentanyl citrate ialah ubat opioid yang tersedia dalam bentuk suntikan dan table
 | Skor Ramalan TxGNN | 0.9946 |
 | Tahap Bukti | L5 |
 | Status Pasaran Malaysia | Dipasarkan (pendaftaran sah: 10 daripada 10) |
+| Bilangan Pendaftaran | 10 (sah: 10) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

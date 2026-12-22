@@ -50,6 +50,7 @@ Fexofenadine HCl ialah antihistamin generasi kedua yang bertindak menyekat resep
 | Skor Ramalan TxGNN | 0.9985 |
 | Tahap Bukti | L5 |
 | Status Pasaran Malaysia | Dipasarkan (pendaftaran sah: 4 daripada 4) |
+| Bilangan Pendaftaran | 4 (sah: 4) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

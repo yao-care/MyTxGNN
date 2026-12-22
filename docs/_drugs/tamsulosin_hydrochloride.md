@@ -52,6 +52,7 @@ Tamsulosin hidroklorida ialah antagonis reseptor adrenergik alfa-1A/1D yang tela
 | Skor Ramalan TxGNN | 1.0000 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 11 daripada 11) |
+| Bilangan Pendaftaran | 11 (sah: 11) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

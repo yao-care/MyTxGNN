@@ -52,6 +52,7 @@ dengan **13 percubaan klinikal** dan **20 penerbitan** dalam data yang dikumpulk
 | Skor Ramalan TxGNN | 0.9974 |
 | Tahap Bukti | L2 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 4 daripada 4) |
+| Bilangan Pendaftaran | 4 (sah: 4) |
 | Keputusan Disyorkan | Teruskan dengan Langkah Kawalan (Proceed with Guardrails) |
 
 ## Mengapa Ramalan Ini Munasabah?

@@ -52,6 +52,7 @@ Pazopanib hydrochloride ialah perencat tirosin kinase berbilang sasaran yang men
 | Skor Ramalan TxGNN | 0.9959 |
 | Tahap Bukti | L2 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 6 daripada 6) |
+| Bilangan Pendaftaran | 6 (sah: 6) |
 | Keputusan Disyorkan | Proceed with Guardrails |
 
 ---

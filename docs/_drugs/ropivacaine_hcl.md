@@ -54,6 +54,7 @@ dengan **2 ujian klinikal** dan **3 penerbitan** yang berkaitan setakat ini. Buk
 | Skor Ramalan TxGNN | 0.9965 |
 | Tahap Bukti | L3 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
+| Bilangan Pendaftaran | 2 (sah: 2) |
 | Keputusan Disyorkan | Proceed with Guardrails |
 
 ---

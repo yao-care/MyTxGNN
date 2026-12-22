@@ -21,11 +21,11 @@
   "items_current": 14988
  },
  "reviews": {
-  "records": 1154,
+  "records": 1156,
   "pages": 746,
   "public_pages_with_records": 681,
   "by_action": {
-   "correct": 441,
+   "correct": 443,
    "mechanism": 713
   }
  },
@@ -222,6 +222,18 @@
  },
  "recent_reviews": [
   {
+   "t": "Tenofovir Alafenamide Fumarate",
+   "u": "/drugs/tenofovir-alafenamide-fumarate/",
+   "s": "Dipadam: tajuk laporan bertindih",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Prochlorperazine Maleate",
+   "u": "/drugs/prochlorperazine-maleate/",
+   "s": "Dipadam: tajuk laporan bertindih",
+   "d": "2026-12-22"
+  },
+  {
    "t": "Vitamin A",
    "u": "/drugs/vitamin-a/",
    "s": "„Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di…",
@@ -351,18 +363,6 @@
    "t": "Potassium Chloride",
    "u": "/drugs/potassium-chloride/",
    "s": "„Semuanya berstatus sah dan tiada yang dibatalkan.“ → Status semasa setiap pendaftaran terdapat dalam…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Pitavastatin",
-   "u": "/drugs/pitavastatin/",
-   "s": "„Ketiga-tiga pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Phenytoin",
-   "u": "/drugs/phenytoin/",
-   "s": "„Kesemua 5 lesen ialah produk bahan tunggal dengan status sah.“ → Lesen dalam jadual di atas ialah produk…",
    "d": "2026-12-01"
   }
  ],

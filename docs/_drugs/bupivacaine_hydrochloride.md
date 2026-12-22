@@ -52,6 +52,7 @@ Bupivacaine hydrochloride ialah ubat bius setempat jenis amida yang menyekat sal
 | Skor Ramalan TxGNN | 0.9923 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 10 daripada 10) |
+| Bilangan Pendaftaran | 10 (sah: 10) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

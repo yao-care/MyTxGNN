@@ -50,6 +50,7 @@ Granisetron hidroklorida ialah antagonis reseptor 5-HT3 terpilih. Model TxGNN me
 | Skor Ramalan TxGNN | 0.9962 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 13 daripada 13) |
+| Bilangan Pendaftaran | 13 (sah: 13) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

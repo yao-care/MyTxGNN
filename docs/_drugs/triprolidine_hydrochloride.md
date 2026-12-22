@@ -51,6 +51,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **penyakit rongga hidung (nasal
 | Skor Ramalan TxGNN | 0.9983 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 26 daripada 27; status tidak dapat disahkan: 1) |
+| Bilangan Pendaftaran | 27 (sah: 26; status tidak dapat disahkan: 1) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

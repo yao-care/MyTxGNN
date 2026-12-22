@@ -52,6 +52,7 @@ Esomeprazole magnesium ialah perencat pam proton yang menekan rembesan asid gast
 | Skor Ramalan TxGNN | 0.9945 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 19 daripada 19) |
+| Bilangan Pendaftaran | 19 (sah: 19) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

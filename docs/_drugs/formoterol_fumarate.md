@@ -50,6 +50,7 @@ Formoterol fumarate ialah agonis beta-2 adrenergik bertindak panjang yang diguna
 | Skor Ramalan TxGNN | 0.9992 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 17 daripada 18) |
+| Bilangan Pendaftaran | 18 (sah: 17) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

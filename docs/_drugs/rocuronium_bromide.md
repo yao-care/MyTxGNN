@@ -52,6 +52,7 @@ Rocuronium bromide ialah agen penyekat neuromuskular yang digunakan dalam aneste
 | Skor Ramalan TxGNN | 0.9990 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 8 daripada 8) |
+| Bilangan Pendaftaran | 8 (sah: 8) |
 | Keputusan Disyorkan | Hold |
 
 ---

@@ -50,6 +50,7 @@ Quetiapine fumarate ialah ubat antipsikotik atipikal yang bertindak terutamanya 
 | Skor Ramalan TxGNN | 0.9957 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 28 daripada 28) |
+| Bilangan Pendaftaran | 28 (sah: 28) |
 | Keputusan yang Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

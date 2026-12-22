@@ -54,6 +54,7 @@ Rosuvastatin kalsium ialah ubat statin yang menurunkan kolesterol dengan merenca
 | Skor Ramalan TxGNN | 0.9954 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 71 daripada 71) |
+| Bilangan Pendaftaran | 71 (sah: 71) |
 | Keputusan Disyorkan | Proceed with Guardrails (Teruskan dengan Langkah Perlindungan) |
 
 ---

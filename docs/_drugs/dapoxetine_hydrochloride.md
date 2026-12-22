@@ -51,6 +51,7 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **gangguan migrain (migraine di
 | Skor Ramalan TxGNN | 0.9934 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
+| Bilangan Pendaftaran | 2 (sah: 2) |
 | Keputusan yang Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

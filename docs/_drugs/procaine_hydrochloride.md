@@ -52,6 +52,7 @@ Procaine hydrochloride ialah ubat bius tempatan jenis ester. Model TxGNN meramal
 | Skor Ramalan TxGNN | 0.9950 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
+| Bilangan Pendaftaran | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---

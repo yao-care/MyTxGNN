@@ -50,6 +50,7 @@ L-Lysine acetate ialah asid amino penting yang digunakan sebagai komponen dalam 
 | Skor Ramalan TxGNN | 0.9977 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 3 daripada 3) |
+| Bilangan Pendaftaran | 3 (sah: 3) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

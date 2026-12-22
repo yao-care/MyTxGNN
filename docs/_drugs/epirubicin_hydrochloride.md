@@ -54,6 +54,7 @@ tetapi **tiada satu pun ujian klinikal** dan hanya **bukti literatur tidak langs
 | Skor Ramalan TxGNN | 0.9971 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 6 daripada 7) |
+| Bilangan Pendaftaran | 7 (sah: 6) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---

@@ -34,15 +34,14 @@ Tahap bukti: **L5** | Indikasi diramal: **10**
 
 </div>
 
-## Prochlorperazine Maleate: distrofi retina dengan atau tanpa anomali luar mata (retinal dystrophy with or without extraocular anomalies)
-{: .text-alpha }
-
-> **Nota:** Ramalan utama dalam laporan ini ialah entri pertama dalam senarai ramalan, iaitu distrofi retina dengan atau tanpa anomali luar mata (retinal dystrophy with or without extraocular anomalies). Tajuk di atas mengikut format yang ditetapkan, tetapi untuk ketepatan, semua butiran ramalan utama di bawah merujuk kepada entri pertama tersebut.
-
-Sebenarnya tajuk di atas tersasar daripada peraturan. Versi yang betul ialah:
-
 ## Prochlorperazine Maleate: antagonis reseptor dopamin D2 (fenotiazin) → distrofi retina dengan atau tanpa anomali luar mata (retinal dystrophy with or without extraocular anomalies)
 {: .text-alpha }
+
+<!-- review:begin my-fix-20261222-prochlorperazine_maleate-1 -->
+
+> **Pembetulan semakan (2026-12-22)**: Asalnya dinyatakan: "## Prochlorperazine Maleate: distrofi retina dengan atau tanpa anomali luar mata (retinal dystrophy with or without extraocular anomalies) / {: .text-alpha } / > **Nota:** Ramalan utama dalam laporan ini ialah entri pertama dalam senarai ramalan, iaitu distrofi retina dengan atau tanpa anomali luar mata (retinal dystrophy with or without extraocular anomalies). Tajuk di atas mengikut format yang ditetapkan, tetapi untuk ketepatan, semua butiran ramalan utama di bawah merujuk kepada entri pertama tersebut. / Sebenarnya tajuk di atas tersasar daripada peraturan. Versi yang betul ialah:" Dipadam: tajuk laporan yang salah dan nota pembetulan daripada penjana laporan; tajuk yang betul kekal di bawah. Kandungan ramalan tidak diubah. Sumber: [TxGNN 藥師報告產線（本站頁面）](https://mytxgnn.yao.care/drugs/prochlorperazine-maleate/).
+
+<!-- review:end my-fix-20261222-prochlorperazine_maleate-1 -->
 
 ## Ringkasan Satu Ayat
 
@@ -109,12 +108,13 @@ Ramalan ini hanya bersandarkan skor model yang tinggi. Tiada ujian klinikal, tia
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-20 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL728 (prochlorperazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL728) |
 | 2026-12-20 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL728 (prochlorperazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL728) |
+| 2026-12-22 | Dipadam: tajuk laporan bertindih | Dibetulkan | [TxGNN 藥師報告產線（本站頁面）](https://mytxgnn.yao.care/drugs/prochlorperazine-maleate/) |
 
 <!-- review:end log -->
 

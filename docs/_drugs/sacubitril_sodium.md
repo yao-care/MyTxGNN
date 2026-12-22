@@ -50,6 +50,7 @@ Sacubitril sodium ialah perencat neprilisin yang digunakan dalam kombinasi denga
 | Skor Ramalan TxGNN | 0.9958 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 3 daripada 3) |
+| Bilangan Pendaftaran | 3 (sah: 3) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

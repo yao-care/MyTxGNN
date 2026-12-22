@@ -50,6 +50,7 @@ Losartan potassium ialah penyekat reseptor angiotensin II jenis 1 (AT1) yang did
 | Skor Ramalan TxGNN | 0.9973 |
 | Tahap Bukti | L4 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 42 daripada 42) |
+| Bilangan Pendaftaran | 42 (sah: 42) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

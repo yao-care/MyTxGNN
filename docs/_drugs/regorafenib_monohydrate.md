@@ -52,6 +52,7 @@ Regorafenib monohidrat ialah perencat multi-kinase oral yang menyasarkan laluan 
 | Skor Ramalan TxGNN | 0.9976 |
 | Tahap Bukti | L2 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
+| Bilangan Pendaftaran | 2 (sah: 2) |
 | Keputusan Disyorkan | Proceed with Guardrails (Teruskan dengan Langkah Berjaga-jaga) |
 
 ---

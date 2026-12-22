@@ -52,6 +52,7 @@ Cetirizine hydrochloride ialah antihistamin generasi kedua yang menyekat resepto
 | Skor Ramalan TxGNN | 0.9977 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 13 daripada 13) |
+| Bilangan Pendaftaran | 13 (sah: 13) |
 | Keputusan Disyorkan | Hold |
 
 ---

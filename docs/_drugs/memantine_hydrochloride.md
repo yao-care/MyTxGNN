@@ -50,6 +50,7 @@ Memantine hydrochloride ialah antagonis reseptor NMDA yang sudah dipasarkan di M
 | Skor Ramalan TxGNN | 0.9954 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 9 daripada 9) |
+| Bilangan Pendaftaran | 9 (sah: 9) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

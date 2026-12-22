@@ -50,6 +50,7 @@ Dorzolamide HCl ialah perencat karbonik anhidrase topikal yang digunakan dalam b
 | Skor Ramalan TxGNN | 0.9995 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 7 daripada 8) |
+| Bilangan Pendaftaran | 8 (sah: 7) |
 | Keputusan yang Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

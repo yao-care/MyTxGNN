@@ -50,6 +50,7 @@ Metoclopramide hydrochloride ialah ubat prokinetik gastrousus yang sudah didafta
 | Skor Ramalan TxGNN | 0.9990 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 16 daripada 17) |
+| Bilangan Pendaftaran | 17 (sah: 16) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

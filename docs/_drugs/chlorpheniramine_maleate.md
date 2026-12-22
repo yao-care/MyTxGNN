@@ -52,6 +52,7 @@ tetapi bukti setakat ini hanya terdiri daripada **8 penerbitan** (kebanyakannya 
 | Skor Ramalan TxGNN | 0.9953 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 55 daripada 55) |
+| Bilangan Pendaftaran | 55 (sah: 55) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

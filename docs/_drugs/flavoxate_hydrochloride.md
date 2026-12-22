@@ -50,6 +50,7 @@ Flavoxate hydrochloride ialah ubat pelega otot licin yang digunakan untuk gejala
 | Skor Ramalan TxGNN | 0.9975 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
+| Bilangan Pendaftaran | 2 (sah: 2) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

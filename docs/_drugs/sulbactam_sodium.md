@@ -50,6 +50,7 @@ Sulbactam sodium ialah perencat beta-laktamase yang digunakan bersama antibiotik
 | Skor Ramalan TxGNN | 0.9979 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 11 daripada 12) |
+| Bilangan Pendaftaran | 12 (sah: 11) |
 | Keputusan Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?

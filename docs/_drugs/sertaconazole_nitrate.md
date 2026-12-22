@@ -50,6 +50,7 @@ Sertaconazole nitrate ialah ubat antikulat daripada kumpulan imidazol yang digun
 | Skor Ramalan TxGNN | 0.9959 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
+| Bilangan Pendaftaran | 2 (sah: 2) |
 | Keputusan yang Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

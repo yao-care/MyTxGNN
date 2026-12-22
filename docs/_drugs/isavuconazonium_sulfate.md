@@ -50,6 +50,7 @@ Isavukonazonium sulfat ialah prodrug kepada isavukonazol, sejenis antikulat tria
 | Skor Ramalan TxGNN | 0.9956 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 1) |
+| Bilangan Pendaftaran | 1 (sah: 1) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ## Mengapa Ramalan Ini Munasabah?

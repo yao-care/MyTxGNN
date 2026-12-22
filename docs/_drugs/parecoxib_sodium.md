@@ -52,6 +52,7 @@ Parecoxib Sodium ialah prodrug kepada valdecoxib, iaitu perencat siklooksigenase
 | Skor Ramalan TxGNN | 0.9955 |
 | Tahap Bukti | L3 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 10 daripada 10) |
+| Bilangan Pendaftaran | 10 (sah: 10) |
 | Keputusan Disyorkan | Hold |
 
 ---

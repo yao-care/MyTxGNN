@@ -52,6 +52,7 @@ Flecainide acetate ialah ubat antiaritmia penyekat saluran natrium (Nav1.5) kela
 | Skor Ramalan TxGNN | 0.9991 |
 | Tahap Bukti | L5 |
 | Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
+| Bilangan Pendaftaran | 2 (sah: 2) |
 | Keputusan Disyorkan | Hold |
 
 ---

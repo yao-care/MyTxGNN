@@ -34273,6 +34273,46 @@
       ],
       "checked": "2026-12-20",
       "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+    },
+    {
+      "id": "my-fix-20261222-prochlorperazine_maleate-1",
+      "drug": "prochlorperazine_maleate",
+      "file": "prochlorperazine_maleate.md",
+      "action": "correct",
+      "claim": "## Prochlorperazine Maleate: distrofi retina dengan atau tanpa anomali luar mata (retinal dystrophy with or without extraocular anomalies)\n{: .text-alpha }\n\n> **Nota:** Ramalan utama dalam laporan ini ialah entri pertama dalam senarai ramalan, iaitu distrofi retina dengan atau tanpa anomali luar mata (retinal dystrophy with or without extraocular anomalies). Tajuk di atas mengikut format yang ditetapkan, tetapi untuk ketepatan, semua butiran ramalan utama di bawah merujuk kepada entri pertama tersebut.\n\nSebenarnya tajuk di atas tersasar daripada peraturan. Versi yang betul ialah:",
+      "replacement": "",
+      "note": "Dipadam: tajuk laporan yang salah dan nota pembetulan daripada penjana laporan; tajuk yang betul kekal di bawah. Kandungan ramalan tidak diubah.",
+      "finding": "一頁 2 份報告標題（AI 自我更正留下的錯誤標題與說明），刪掉錯誤標題與說明，保留正確標題；模型預測內容不動",
+      "sources": [
+        {
+          "title": "TxGNN 藥師報告產線（本站頁面）",
+          "url": "https://mytxgnn.yao.care/drugs/prochlorperazine-maleate/",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22",
+      "summary": "Dipadam: tajuk laporan bertindih",
+      "anchor": "## Prochlorperazine Maleate: antagonis reseptor dopamin D2 (fenotiazin) → distrofi retina dengan atau tanpa anomali luar mata (retinal dystrophy with or without extraocular anomalies)"
+    },
+    {
+      "id": "my-fix-20261222-tenofovir_alafenamide_fumarate-1",
+      "drug": "tenofovir_alafenamide_fumarate",
+      "file": "tenofovir_alafenamide_fumarate.md",
+      "action": "correct",
+      "claim": "## Tenofovir Alafenamide Fumarate: Sindrom imunodefisiensi diperoleh kucing (feline acquired immunodeficiency syndrome)\n{: .text-alpha }\n\nNota: Pelaporan ini menggunakan ramalan pertama dalam data yang dikompil, iaitu sindrom imunodefisiensi diperoleh kucing (feline acquired immunodeficiency syndrome), sebagai ramalan utama. Tajuk di atas mesti sepadan dengan ramalan utama tersebut; oleh itu tajuk yang betul ialah seperti di bawah.",
+      "replacement": "",
+      "note": "Dipadam: tajuk laporan yang salah dan nota pembetulan daripada penjana laporan; tajuk yang betul kekal di bawah. Kandungan ramalan tidak diubah.",
+      "finding": "一頁 2 份報告標題（AI 自我更正留下的錯誤標題與說明），刪掉錯誤標題與說明，保留正確標題；模型預測內容不動",
+      "sources": [
+        {
+          "title": "TxGNN 藥師報告產線（本站頁面）",
+          "url": "https://mytxgnn.yao.care/drugs/tenofovir-alafenamide-fumarate/",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "checked": "2026-12-22",
+      "summary": "Dipadam: tajuk laporan bertindih",
+      "anchor": "## Tenofovir Alafenamide Fumarate: Perencat transkriptase balik nukleotida → Sindrom imunodefisiensi diperoleh kucing (feline acquired immunodeficiency syndrome)"
     }
   ]
 }
