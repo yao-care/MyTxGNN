@@ -21,10 +21,10 @@ Tahap bukti adalah dari L1 (bukti klinikal lebih kukuh) hingga L5 (ramalan model
 
 - `/` Laporan Pengesahan Penggunaan Semula Ubat — Ramalan penggunaan semula ubat berkuasa AI untuk ubat yang diluluskan NPRA Malaysia menggunakan model TxGNN (pembelajaran mendalam).
 - `/drugs/` Senarai Ubat — Browse all drugs with drug repurposing predictions from MyTxGNN
-- `/evidence-high/` High Evidence (L1-L2) — 48 ubat pada tahap bukti L1–L2 di laman ini (Malaysia), cth. Acetylcysteine, Bendamustine Hydrochloride, Bupropion, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
+- `/evidence-high/` High Evidence (L1-L2) — 46 ubat pada tahap bukti L1–L2 di laman ini (Malaysia), cth. Acetylcysteine, Bendamustine Hydrochloride, Bupropion, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
 - `/clinical-trial-evidence/` Ubat dengan bukti ujian klinikal untuk indikasi baharu — Ubat berdaftar NPRA yang indikasi baharunya, diramalkan oleh TxGNN, mempunyai bukti ujian klinikal (L1-L2): indikasi, tahap bukti, ujian berdaftar.
-- `/evidence-medium/` Medium Evidence (L3) — 61 ubat pada tahap bukti L3–L4 di laman ini (Malaysia), cth. Acitretin, Alprazolam, Calcipotriol, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
-- `/evidence-low/` Low Evidence (L4-L5) — 691 ubat pada tahap bukti L5 di laman ini (Malaysia), cth. Ascorbic Acid, Cholecalciferol, Folic Acid, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
+- `/evidence-medium/` Medium Evidence (L3) — 58 ubat pada tahap bukti L3–L4 di laman ini (Malaysia), cth. Acitretin, Alprazolam, Calcipotriol, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
+- `/evidence-low/` Low Evidence (L4-L5) — 679 ubat pada tahap bukti L5 di laman ini (Malaysia), cth. Ascorbic Acid, Cholecalciferol, Folic Acid, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat.
 - `/methodology/` Metodologi — MyTxGNN prediction and validation methodology
 - `/guide/` Panduan Pengguna — Cara menggunakan platform ramalan penggunaan semula ubat MyTxGNN
 - `/sources/` Data Sources — Data sources used in MyTxGNN drug repurposing predictions
