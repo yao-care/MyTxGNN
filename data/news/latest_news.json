@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T04:12:31.020169",
+  "fetched": "2026-12-22T11:40:27.360965",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,36 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 10,
+  "total_items": 11,
   "items": [
+    {
+      "title": "Female Circumcision In Malaysia: Respect Religious Differences, Uphold Medical Ethics, And Protect Our Children — Dr Syed Abdul Khaliq",
+      "url": "https://codeblue.galencentre.org/2026/12/female-circumcision-in-malaysia-respect-religious-differences-uphold-medical-ethics-and-protect-our-children-dr-syed-abdul-khaliq/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-22T08:45:14",
+      "summary": "Female circumcision exists within a complex religious, cultural and medical landscape. MMC must exercise its regulatory responsibilities with due regard for religious sensitivities, just as religious authorities must consider contemporary medical evidence. The post Female Circumcision In Malaysia: Respect Religious Differences, Uphold Medical Ethics, And Protect Our Children — Dr Syed Abdul Khaliq appeared first on CodeBlue .",
+      "keywords_matched": [
+        "medical"
+      ]
+    },
+    {
+      "title": "KPKM Mulls Compulsory myGAP Certification As Pesticide Residue Violations Rise",
+      "url": "https://codeblue.galencentre.org/2026/12/kpkm-mulls-compulsory-mygap-certification-as-pesticide-residue-violations-rise/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-22T08:00:00",
+      "summary": "The Agriculture Ministry is considering making myGAP certification compulsory for farmers after the rate of pesticide residue violations in local vegetables rose from 9% in 2023 to 14.1% in the first half of 2026. The certification is currently voluntary. The post KPKM Mulls Compulsory myGAP Certification As Pesticide Residue Violations Rise appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
+    {
+      "title": "The Architecture Of Health: Beyond Voluntary Insurance And Mandatory Taxes: Forging Malaysia’s Health Care Middle Path (Part 4)",
+      "url": "https://codeblue.galencentre.org/2026/12/the-architecture-of-health-beyond-voluntary-insurance-and-mandatory-taxes-forging-malaysias-health-care-middle-path-part-4/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-22T06:00:00",
+      "summary": "Health care is neither a luxury commodity nor an endless fiscal handout, but a shared national investment. The post The Architecture Of Health: Beyond Voluntary Insurance And Mandatory Taxes: Forging Malaysia’s Health Care Middle Path (Part 4) appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health"
+      ]
+    },
     {
       "title": "Open Letter: Is This How MOH Speaks Of Its Doctors? — Dr Timothy Cheng",
       "url": "https://codeblue.galencentre.org/2026/12/open-letter-is-this-how-moh-speaks-of-its-doctors-dr-timothy-cheng/",
@@ -85,33 +113,14 @@
       ]
     },
     {
-      "title": "NPRA Received 15 Reports On Generic Spinal Anaesthetic Drug: MOH",
-      "url": "https://codeblue.galencentre.org/2026/12/npra-received-15-reports-on-generic-spinal-anaesthetic-drug-moh/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-18T07:29:14",
-      "summary": "MOH says NPRA received 15 reports on Bupispine, a generic spinal anaesthetic, from July to Nov 17, 2026. As yet, the reported incidents don't establish product/batch defects but NPRA may recommend appropriate actions if significant concerns are identified. The post NPRA Received 15 Reports On Generic Spinal Anaesthetic Drug: MOH appeared first on CodeBlue .",
+      "title": "Bukit Aman: More raids possible after Tawau swoop on syndicate accused of smuggling drugs through RMAF bases",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/22/bukit-aman-more-raids-possible-after-tawau-swoop-on-syndicate-accused-of-smuggling-drugs-through-rmaf-bases/248114",
+      "source": "Malay Mail",
+      "published": "2026-12-22T08:24:00",
+      "summary": "KUALA LUMPUR, Dec 22  Police raided a house in Tawau, Sabah, believed to belong to a key figure in a drug smuggling...",
       "keywords_matched": [
         "drug"
       ]
-    },
-    {
-      "title": "Experts Want National Stroke Registry To Cover More Hospitals, Track Long-Term Outcomes",
-      "url": "https://codeblue.galencentre.org/2026/12/experts-want-national-stroke-registry-to-cover-more-hospitals-track-long-term-outcomes/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-18T05:55:00",
-      "summary": "National Stroke Registry (NSR) leaders want wider hospital participation, better follow-up, and more indicators to determine whether stroke care is timely and equitable nationwide, saying NSR may be missing at least half of Malaysia’s actual stroke cases. The post Experts Want National Stroke Registry To Cover More Hospitals, Track Long-Term Outcomes appeared first on CodeBlue .",
-      "keywords_matched": [
-        "hospital",
-        "hospital"
-      ]
-    },
-    {
-      "title": "Malaysia Goes Against Eight Asean Countries That Have Banned Vapes, Says Seatca",
-      "url": "https://codeblue.galencentre.org/2026/12/malaysia-goes-against-eight-asean-countries-that-have-banned-vapes-says-seatca/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-18T05:52:59",
-      "summary": "The Southeast Asia Tobacco Control Alliance (Seatca) says Malaysia is going against eight Asean countries that banned vapes by renewing its liquid nicotine exemption. The group says Malaysia squandered a second chance to protect children from nicotine addiction. The post Malaysia Goes Against Eight Asean Countries That Have Banned Vapes, Says Seatca appeared first on CodeBlue .",
-      "keywords_matched": []
     }
   ]
 }

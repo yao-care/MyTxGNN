@@ -3,7 +3,7 @@ layout: default
 title: "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang ADHD (attention deficit-hyperactivity disorder). 4 berita, 13 ubat berkaitan."
+description: "Berita kesihatan tentang ADHD (attention deficit-hyperactivity disorder). 5 berita, 12 ubat berkaitan."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> kini mempunyai <strong>4 berita</strong> dan 13 ubat berkaitan.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> kini mempunyai <strong>5 berita</strong> dan 12 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “ADHD” dan menyen
 </ul>
 </div>
 
-## Berita berkaitan (4)
+## Berita berkaitan (5)
+
+### [[VIDEO] Hazeman Huzir Dedah Hidap ADHD & GAD – ‘Aku Cuma Nak Sihat Macam Orang Lain’](https://news.google.com/rss/articles/CBMingFBVV95cUxPZE85SDFaM2IwZmJUeVA4WlVGdm5KZ0t4Z1dMdHYwRUFYMFVWOEctSm1nN0poMXBuNGNrRmRpY3pmQ0thcTJyMXhQX2NhTU1pcGgxLWY5M2E0YnVlNVlDM3JKZDlaODJDbWQwcDJndkxPdnFxWXpnUE9heGhKSzRkWXVGRWV5Si1xc1V3emJQNWRpRkw5OElqS0NHRFBqZ9IBsANBVV95cUxQNDI3eXNMalNRdjJjc2xtcEk4S3V6dm84Vi1meDU1a2I5cTBIazNKelg3d1FaeHZxOEVXQkF6YVBCXzl0bUdZeXUzQ3g2ZWJzWEZjYXRDOW14NVBicnpNLTByeDN2MXEtOGhha2p0VndnZFNhSDBkeXdhdm0zUWctWXFYVGRDRFM5NGpiRXFRd09Xbk0tOXJUOVVVNGFsY2w3WmNJSEc0Q1FVYlJDbFJDaXZpY3FCMHFXaEtpY3dlZDZjLUs1WWJ6ZUhXbkZidXl1a09YZVdJd3pTQVl2RGdXNGJELUtoMmhXb1lqVHNLV05jdjFUd2JNTzVIdmlzVFZ0NDFzWDdCTmhSSERYeHQ1N0s0MGltb1M3LTJYQS1aTEVhT2VyUFNNS3JaZnpXVk03V04wY0tJUG9fRUF0Z2UzS0F6ZE55TWJNZ3dBNmt0b1JtNTlPLVdKbWdoYVZuWnBPWFk4OTJCZkwtdE1YX3k5azZ2UlN3WmVOTG1sSElDU2pmaFlIOVdTWHRNc2kyeEs4ZExvQW1GcGZCY1ozTXJMejZPY1VpYmMzcEYzVnNOWW4?oc=5)
+
+2026-12-22
+
+Sumber: [OHBULAN!](https://news.google.com/rss/articles/CBMingFBVV95cUxPZE85SDFaM2IwZmJUeVA4WlVGdm5KZ0t4Z1dMdHYwRUFYMFVWOEctSm1nN0poMXBuNGNrRmRpY3pmQ0thcTJyMXhQX2NhTU1pcGgxLWY5M2E0YnVlNVlDM3JKZDlaODJDbWQwcDJndkxPdnFxWXpnUE9heGhKSzRkWXVGRWV5Si1xc1V3emJQNWRpRkw5OElqS0NHRFBqZ9IBsANBVV95cUxQNDI3eXNMalNRdjJjc2xtcEk4S3V6dm84Vi1meDU1a2I5cTBIazNKelg3d1FaeHZxOEVXQkF6YVBCXzl0bUdZeXUzQ3g2ZWJzWEZjYXRDOW14NVBicnpNLTByeDN2MXEtOGhha2p0VndnZFNhSDBkeXdhdm0zUWctWXFYVGRDRFM5NGpiRXFRd09Xbk0tOXJUOVVVNGFsY2w3WmNJSEc0Q1FVYlJDbFJDaXZpY3FCMHFXaEtpY3dlZDZjLUs1WWJ6ZUhXbkZidXl1a09YZVdJd3pTQVl2RGdXNGJELUtoMmhXb1lqVHNLV05jdjFUd2JNTzVIdmlzVFZ0NDFzWDdCTmhSSERYeHQ1N0s0MGltb1M3LTJYQS1aTEVhT2VyUFNNS3JaZnpXVk03V04wY0tJUG9fRUF0Z2UzS0F6ZE55TWJNZ3dBNmt0b1JtNTlPLVdKbWdoYVZuWnBPWFk4OTJCZkwtdE1YX3k5azZ2UlN3WmVOTG1sSElDU2pmaFlIOVdTWHRNc2kyeEs4ZExvQW1GcGZCY1ozTXJMejZPY1VpYmMzcEYzVnNOWW4?oc=5)
+
+---
 
 ### [Hazeman Huzir Didiagnosis ADHD Dan GAD, Minta Jangan Kaitkan Masalah Mental Dengan Iman Lemah - “Hidup Macam Ini Penat”](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdndnS1lQcWV0cGlHMHdyRzdnRDRTWGs2VzlwZk5mVHVFTDEtWGxGVjNMWFgtT2gwcDY5SVlaREpWSWFmaE1jVG9Bak5sdmRkVkpGb2doVGJpZWZyZ0lyelVyVmhTZXJGcVpHeTBidTFEeGpjYVg2ZHgyVlVpVm8teUNrN1ZnSnMzVkJ2Ynhvbl9UdEdtb2RqdmctNnFWOW1CUzRYamowTkgyZmRlYnpMWFhFcmlqRk9US2pvZjRyQWxLNmM?oc=5)
 
