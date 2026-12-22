@@ -3,6 +3,7 @@ layout: default
 title: Fluoxetine
 parent: Medium Evidence (L3)
 nav_order: 366
+drugbank_id: DB00472
 evidence_level: L3
 indication_count: 8
 monitor_inn: "Fluoxetine"

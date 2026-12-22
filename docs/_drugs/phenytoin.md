@@ -3,6 +3,7 @@ layout: default
 title: Phenytoin
 parent: Low Evidence (L4-L5)
 nav_order: 572
+drugbank_id: DB00252
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Phenytoin"

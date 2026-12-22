@@ -3,6 +3,7 @@ layout: default
 title: Tipiracil
 parent: Low Evidence (L4-L5)
 nav_order: 685
+drugbank_id: DB09343
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Tipiracil"

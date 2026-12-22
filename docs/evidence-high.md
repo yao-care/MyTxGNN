@@ -4,7 +4,7 @@ title: High Evidence (L1-L2)
 parent: Laporan Ubat
 nav_order: 1
 has_children: true
-description: "46 ubat pada tahap bukti L1–L2 di laman ini (Malaysia), cth. Acetylcysteine, Bendamustine Hydrochloride, Bupropion, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat."
+description: "45 ubat pada tahap bukti L1–L2 di laman ini (Malaysia), cth. Acetylcysteine, Bendamustine Hydrochloride, Bupropion, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat."
 permalink: /evidence-high/
 ---
 

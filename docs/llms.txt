@@ -13,7 +13,7 @@
 ## Data laman
 
 - Set data ubat: NPRA, data.gov.my Pharmaceutical Products (pendaftaran semasa dan pendaftaran yang dibatalkan) — https://storage.data.gov.my/healthcare/pharmaceutical_products.csv, https://storage.data.gov.my/healthcare/pharmaceutical_products_cancelled.csv
-- Tahap bukti bagi 822 laporan ubat: L1 14 · L2 32 · L3 20 · L4 38 · L5 679 · N/A 39 (N/A = Kegunaan diketahui sahaja (tiada ramalan baharu))
+- Tahap bukti bagi 783 laporan ubat: L1 13 · L2 32 · L3 18 · L4 37 · L5 646 · N/A 37 (N/A = Kegunaan diketahui sahaja (tiada ramalan baharu))
 <!-- site-data:end -->
 
 ## Halaman utama

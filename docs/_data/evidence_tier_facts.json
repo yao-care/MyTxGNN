@@ -1,12 +1,12 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 46,
+  "count": 45,
   "by_level": {
-   "L1": 14,
+   "L1": 13,
    "L2": 32
   },
-  "with_current": 45,
+  "with_current": 44,
   "none_current": 1,
   "without_data": 0,
   "with_reviews": 43,
@@ -98,17 +98,6 @@
     "r": 2,
     "rs": "Dipadam: \"Terdapat 8 pendaftaran produk doxorubicin yang sah di Malaysia, semuanya produk bahan tunggal\"",
     "x": 0
-   },
-   {
-    "t": "Doxorubicin Hydrochloride",
-    "u": "/drugs/doxorubicin-hydrochloride/",
-    "l": "L1",
-    "i": "Sarkoma Ewing",
-    "lt": 8,
-    "lv": 7,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Fludarabine",
@@ -534,15 +523,15 @@
   }
  },
  "medium": {
-  "count": 58,
+  "count": 55,
   "by_level": {
-   "L3": 20,
-   "L4": 38
+   "L3": 18,
+   "L4": 37
   },
-  "with_current": 58,
+  "with_current": 55,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 48,
+  "with_reviews": 46,
   "rows": [
    {
     "t": "Acitretin",
@@ -633,17 +622,6 @@
     "x": 0
    },
    {
-    "t": "Fluoxetine Hcl",
-    "u": "/drugs/fluoxetine-hcl/",
-    "l": "L3",
-    "i": "Gangguan personaliti skizotipal",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Magnesium Sulfate",
     "u": "/drugs/magnesium-sulfate/",
     "l": "L3",
@@ -719,17 +697,6 @@
     "r": 2,
     "rs": "Dipadam: \"dan tiada lesen ropinirole di Malaysia dalam data yang dikumpulkan\"",
     "x": 0
-   },
-   {
-    "t": "Ropinirole Hydrochloride",
-    "u": "/drugs/ropinirole-hydrochloride/",
-    "l": "L3",
-    "i": "Gangguan Hiperaktiviti Kekurangan Perhatian",
-    "lt": 4,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ropivacaine Hcl",
@@ -829,17 +796,6 @@
     "r": 2,
     "rs": "Dipadam: \"tidak didaftarkan di Malaysia dan\"",
     "x": 0
-   },
-   {
-    "t": "Cilastatin Sodium",
-    "u": "/drugs/cilastatin-sodium/",
-    "l": "L4",
-    "i": "Jangkitan Staphylococcus aureus",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
-    "x": null
    },
    {
     "t": "Cyclosporine",
@@ -1194,14 +1150,14 @@
   }
  },
  "low": {
-  "count": 679,
+  "count": 646,
   "by_level": {
-   "L5": 679
+   "L5": 646
   },
-  "with_current": 675,
+  "with_current": 642,
   "none_current": 4,
   "without_data": 0,
-  "with_reviews": 586,
+  "with_reviews": 563,
   "rows": [
    {
     "t": "Ascorbic Acid",
@@ -1455,17 +1411,6 @@
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
-   },
-   {
-    "t": "Diclofenac Sodium",
-    "u": "/drugs/diclofenac-sodium/",
-    "l": "L5",
-    "i": "hypotrichosis simplex of the scalp",
-    "lt": 69,
-    "lv": 66,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Clotrimazole",
@@ -1864,17 +1809,6 @@
     "x": 0
    },
    {
-    "t": "Dextromethorphan Hydrobromide",
-    "u": "/drugs/dextromethorphan-hydrobromide/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 35,
-    "lv": 35,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Budesonide",
     "u": "/drugs/budesonide/",
     "l": "L5",
@@ -1917,17 +1851,6 @@
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
-   },
-   {
-    "t": "Tramadol Hydrochloride",
-    "u": "/drugs/tramadol-hydrochloride/",
-    "l": "L5",
-    "i": "Displasia akromesomelik jenis Hunter-Thompson",
-    "lt": 35,
-    "lv": 34,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
    },
    {
     "t": "Calcium Lactate",
@@ -2227,17 +2150,6 @@
     "x": 0
    },
    {
-    "t": "Meropenem Trihydrate",
-    "u": "/drugs/meropenem-trihydrate/",
-    "l": "L5",
-    "i": "Artritis bakteria",
-    "lt": 25,
-    "lv": 25,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Bacitracin",
     "u": "/drugs/bacitracin/",
     "l": "L5",
@@ -2324,17 +2236,6 @@
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
-   },
-   {
-    "t": "Imatinib Mesylate",
-    "u": "/drugs/imatinib-mesylate/",
-    "l": "L5",
-    "i": "Fibrosarkoma jantung",
-    "lt": 22,
-    "lv": 22,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
    },
    {
     "t": "Insulin Human",
@@ -2555,17 +2456,6 @@
     "r": 0,
     "rs": "",
     "x": 0
-   },
-   {
-    "t": "Doxycycline Hydrochloride",
-    "u": "/drugs/doxycycline-hydrochloride/",
-    "l": "L5",
-    "i": "keratokonjunktivitis epitelium berpunktum",
-    "lt": 19,
-    "lv": 19,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
    },
    {
     "t": "Empagliflozin",
@@ -2832,17 +2722,6 @@
     "x": 0
    },
    {
-    "t": "Vitamin A Acetate",
-    "u": "/drugs/vitamin-a-acetate/",
-    "l": "L5",
-    "i": "Kekurangan protrombin kongenital",
-    "lt": 18,
-    "lv": 16,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Capecitabine",
     "u": "/drugs/capecitabine/",
     "l": "L5",
@@ -2874,17 +2753,6 @@
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
-   },
-   {
-    "t": "Duloxetine Hydrochloride",
-    "u": "/drugs/duloxetine-hydrochloride/",
-    "l": "L5",
-    "i": "Tortikolis paroksismal jinak zaman bayi",
-    "lt": 17,
-    "lv": 15,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
    },
    {
     "t": "Enoxaparin Sodium",
@@ -3094,17 +2962,6 @@
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
-   },
-   {
-    "t": "Cefuroxime Sodium",
-    "u": "/drugs/cefuroxime-sodium/",
-    "l": "L5",
-    "i": "Sindrom hiperkelikatan poliklonal",
-    "lt": 13,
-    "lv": 13,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
    },
    {
     "t": "Cetirizine Hydrochloride",
@@ -3701,17 +3558,6 @@
     "x": 0
    },
    {
-    "t": "Cefoperazone Sodium",
-    "u": "/drugs/cefoperazone-sodium/",
-    "l": "L5",
-    "i": "Kolangitis sklerosis",
-    "lt": 9,
-    "lv": 8,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
-    "x": null
-   },
-   {
     "t": "Clindamycin Hydrochloride",
     "u": "/drugs/clindamycin-hydrochloride/",
     "l": "L5",
@@ -4130,17 +3976,6 @@
     "x": 0
    },
    {
-    "t": "Vancomycin Hydrochloride",
-    "u": "/drugs/vancomycin-hydrochloride/",
-    "l": "L5",
-    "i": "Skleroderma meresap",
-    "lt": 7,
-    "lv": 7,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Abacavir Sulfate",
     "u": "/drugs/abacavir-sulfate/",
     "l": "L5",
@@ -4273,17 +4108,6 @@
     "x": 0
    },
    {
-    "t": "Diclofenac Potassium",
-    "u": "/drugs/diclofenac-potassium/",
-    "l": "L5",
-    "i": "hypotrichosis simplex of the scalp",
-    "lt": 6,
-    "lv": 6,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Dienogest",
     "u": "/drugs/dienogest/",
     "l": "L5",
@@ -4359,17 +4183,6 @@
     "r": 2,
     "rs": "„Kesemua enam lesen ialah produk bahan tunggal dan berstatus sah.“ → Lesen dalam jadual di atas ialah produk…",
     "x": 0
-   },
-   {
-    "t": "Fluvoxamine Maleate",
-    "u": "/drugs/fluvoxamine-maleate/",
-    "l": "L5",
-    "i": "Gangguan personaliti skizoid",
-    "lt": 6,
-    "lv": 6,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Griseofulvin",
@@ -4779,17 +4592,6 @@
     "x": 0
    },
    {
-    "t": "Phenytoin Sodium",
-    "u": "/drugs/phenytoin-sodium/",
-    "l": "L5",
-    "i": "tumor saraf trigeminal",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Pitavastatin",
     "u": "/drugs/pitavastatin/",
     "l": "L5",
@@ -4801,17 +4603,6 @@
     "x": 0
    },
    {
-    "t": "Pitavastatin Calcium",
-    "u": "/drugs/pitavastatin-calcium/",
-    "l": "L5",
-    "i": "cholesterol-ester transfer protein deficiency",
-    "lt": 5,
-    "lv": 5,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Prilocaine",
     "u": "/drugs/prilocaine/",
     "l": "L5",
@@ -4821,17 +4612,6 @@
     "r": 0,
     "rs": "",
     "x": 0
-   },
-   {
-    "t": "Prochlorperazine Maleate",
-    "u": "/drugs/prochlorperazine-maleate/",
-    "l": "L5",
-    "i": "distrofi retina dengan atau tanpa anomali luar mata",
-    "lt": 5,
-    "lv": 5,
-    "r": 3,
-    "rs": "Dipadam: tajuk laporan bertindih",
-    "x": null
    },
    {
     "t": "Pyrazinamide",
@@ -4909,17 +4689,6 @@
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
-   },
-   {
-    "t": "Zinc Acetate Dihydrate",
-    "u": "/drugs/zinc-acetate-dihydrate/",
-    "l": "L5",
-    "i": "Retinopati diabetik bukan proliferatif teruk",
-    "lt": 5,
-    "lv": 5,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Albutrepenonacog Alfa",
@@ -5362,17 +5131,6 @@
     "x": 0
    },
    {
-    "t": "Vonoprazan Fumarate",
-    "u": "/drugs/vonoprazan-fumarate/",
-    "l": "L5",
-    "i": "Perforasi ulser peptik",
-    "lt": 4,
-    "lv": 4,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Vortioxetine Hydrobromide",
     "u": "/drugs/vortioxetine-hydrobromide/",
     "l": "L5",
@@ -5668,17 +5426,6 @@
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
-   },
-   {
-    "t": "Fluoxetine Hydrochloride",
-    "u": "/drugs/fluoxetine-hydrochloride/",
-    "l": "L5",
-    "i": "Gangguan personaliti skizotipal",
-    "lt": 5,
-    "lv": 3,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
    },
    {
     "t": "Galantamine Hydrobromide",
@@ -6209,17 +5956,6 @@
     "x": 0
    },
    {
-    "t": "Bromocriptine Mesylate",
-    "u": "/drugs/bromocriptine-mesylate/",
-    "l": "L5",
-    "i": "gangguan kongenital glikosilasi dengan fukosilasi cacat",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Cabotegravir",
     "u": "/drugs/cabotegravir/",
     "l": "L5",
@@ -6308,17 +6044,6 @@
     "x": 0
    },
    {
-    "t": "Clomipramine Hydrochloride",
-    "u": "/drugs/clomipramine-hydrochloride/",
-    "l": "L5",
-    "i": "Gangguan kebimbangan",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Corifollitropin Alfa",
     "u": "/drugs/corifollitropin-alfa/",
     "l": "L5",
@@ -6383,17 +6108,6 @@
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
-   },
-   {
-    "t": "Daunorubicin Hydrochloride",
-    "u": "/drugs/daunorubicin-hydrochloride/",
-    "l": "L5",
-    "i": "Limfoma Hodgkin",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
    },
    {
     "t": "Degarelix",
@@ -6546,17 +6260,6 @@
     "lt": 2,
     "lv": 2,
     "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
-    "t": "Fludarabine Phosphate",
-    "u": "/drugs/fludarabine-phosphate/",
-    "l": "L5",
-    "i": "Myeloma sel plasma",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": null
    },
@@ -6935,17 +6638,6 @@
     "x": 0
    },
    {
-    "t": "Prucalopride Succinate",
-    "u": "/drugs/prucalopride-succinate/",
-    "l": "L5",
-    "i": "hipoalfalipoproteinemia",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Pseudoephedrine Sulfate",
     "u": "/drugs/pseudoephedrine-sulfate/",
     "l": "L5",
@@ -7089,17 +6781,6 @@
     "x": 0
    },
    {
-    "t": "Tipiracil Hydrochloride",
-    "u": "/drugs/tipiracil-hydrochloride/",
-    "l": "L5",
-    "i": "Adenoma vilus sekum",
-    "lt": 2,
-    "lv": 2,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Tocilizumab",
     "u": "/drugs/tocilizumab/",
     "l": "L5",
@@ -7120,28 +6801,6 @@
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
-   },
-   {
-    "t": "Topotecan Hydrochloride",
-    "u": "/drugs/topotecan-hydrochloride/",
-    "l": "L5",
-    "i": "Karsinoma payudara wanita",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
-    "t": "Triptorelin Acetate",
-    "u": "/drugs/triptorelin-acetate/",
-    "l": "L5",
-    "i": "Hipertrikosis",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
    },
    {
     "t": "Vasopressin",
@@ -7285,17 +6944,6 @@
     "r": 2,
     "rs": "„Status keseluruhan: dipasarkan. Terdapat 1 pendaftaran yang sah (produk tunggal), tiada ya…“ → Pendaftaran…",
     "x": 0
-   },
-   {
-    "t": "Bedaquiline Fumarate",
-    "u": "/drugs/bedaquiline-fumarate/",
-    "l": "L5",
-    "i": "vulvovaginal candidiasis",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Belimumab",
@@ -7496,17 +7144,6 @@
     "x": 0
    },
    {
-    "t": "Clonidine Hydrochloride",
-    "u": "/drugs/clonidine-hydrochloride/",
-    "l": "L5",
-    "i": "Sindrom faciodigitogenital",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Cyclophosphamide",
     "u": "/drugs/cyclophosphamide/",
     "l": "L5",
@@ -7650,17 +7287,6 @@
     "x": 0
    },
    {
-    "t": "Ergometrine Maleate",
-    "u": "/drugs/ergometrine-maleate/",
-    "l": "L5",
-    "i": "Hipertrikosis",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Esketamine Hydrochloride",
     "u": "/drugs/esketamine-hydrochloride/",
     "l": "L5",
@@ -7714,17 +7340,6 @@
     "r": 2,
     "rs": "Dipadam: \"Selain itu, ia tidak mempunyai pendaftaran di Malaysia\"",
     "x": 0
-   },
-   {
-    "t": "Fluorescein Sodium",
-    "u": "/drugs/fluorescein-sodium/",
-    "l": "L5",
-    "i": "Angina Prinzmetal",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Fluorometholone",
@@ -8211,17 +7826,6 @@
     "x": null
    },
    {
-    "t": "Prochlorperazine Mesylate",
-    "u": "/drugs/prochlorperazine-mesylate/",
-    "l": "L5",
-    "i": "Distrofi retina dengan atau tanpa anomali luar mata",
-    "lt": 1,
-    "lv": 1,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Propylene Glycol",
     "u": "/drugs/propylene-glycol/",
     "l": "L5",
@@ -8484,17 +8088,6 @@
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
-   },
-   {
-    "t": "Tamoxifen Citrate",
-    "u": "/drugs/tamoxifen-citrate/",
-    "l": "L5",
-    "i": "Penyakit Paget payudara",
-    "lt": 1,
-    "lv": 1,
-    "r": 2,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
    },
    {
     "t": "Thyrotropin Alfa",

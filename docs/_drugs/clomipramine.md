@@ -3,6 +3,7 @@ layout: default
 title: Clomipramine
 parent: High Evidence (L1-L2)
 nav_order: 235
+drugbank_id: DB01242
 evidence_level: L1
 indication_count: 8
 monitor_inn: "Clomipramine"

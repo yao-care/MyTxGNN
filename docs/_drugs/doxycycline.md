@@ -3,6 +3,7 @@ layout: default
 title: Doxycycline
 parent: Low Evidence (L4-L5)
 nav_order: 308
+drugbank_id: DB00254
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Doxycycline"

@@ -3,6 +3,7 @@ layout: default
 title: Cefoperazone
 parent: Low Evidence (L4-L5)
 nav_order: 203
+drugbank_id: DB01329
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Cefoperazone"

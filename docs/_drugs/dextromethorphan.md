@@ -3,6 +3,7 @@ layout: default
 title: Dextromethorphan
 parent: Low Evidence (L4-L5)
 nav_order: 275
+drugbank_id: DB00514
 evidence_level: L5
 indication_count: 5
 last_modified_at: 2026-11-24

@@ -3,6 +3,7 @@ layout: default
 title: Duloxetine
 parent: Low Evidence (L4-L5)
 nav_order: 309
+drugbank_id: DB00476
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Duloxetine"

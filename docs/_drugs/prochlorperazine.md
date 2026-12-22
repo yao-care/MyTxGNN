@@ -3,6 +3,7 @@ layout: default
 title: Prochlorperazine
 parent: Low Evidence (L4-L5)
 nav_order: 602
+drugbank_id: DB00433
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Prochlorperazine"

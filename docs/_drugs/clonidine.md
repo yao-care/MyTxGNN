@@ -3,6 +3,7 @@ layout: default
 title: Clonidine
 parent: Low Evidence (L4-L5)
 nav_order: 237
+drugbank_id: DB00575
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Clonidine"

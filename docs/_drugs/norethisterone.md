@@ -8,6 +8,7 @@ monitor_inn: "NORETHISTERONE"
 description: "Norethisterone: kegunaan diketahui dan status pasaran di Malaysia; kini tiada calon indikasi baharu"
 predicted_indications: []
 indication_count: 0
+drugbank_id: DB00717
 evidence_level: N/A
 ---
 

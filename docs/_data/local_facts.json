@@ -1,37 +1,37 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 822,
+ "drugs_total": 783,
  "level_counts": {
-  "L1": 14,
+  "L1": 13,
   "L2": 32,
-  "L3": 20,
-  "L4": 38,
-  "L5": 679
+  "L3": 18,
+  "L4": 37,
+  "L5": 646
  },
- "level_na": 39,
- "public_pages": 822,
+ "level_na": 37,
+ "public_pages": 783,
  "licence_snapshot": "my_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 822,
-  "drugs_with_current": 817,
+  "drugs_with_data": 783,
+  "drugs_with_current": 778,
   "drugs_none_current": 5,
   "drugs_without_data": 0,
   "drugs_partial": 0,
-  "items_total": 15490,
-  "items_current": 14988
+  "items_total": 15131,
+  "items_current": 14643
  },
  "reviews": {
   "records": 1156,
   "pages": 746,
-  "public_pages_with_records": 681,
+  "public_pages_with_records": 656,
   "by_action": {
    "correct": 443,
    "mechanism": 713
   }
  },
  "fhir": {
-  "medication_knowledge": 818,
-  "clinical_use_definition": 4573
+  "medication_knowledge": 781,
+  "clinical_use_definition": 4263
  },
  "top_licensed": [
   {
@@ -228,12 +228,6 @@
    "d": "2026-12-22"
   },
   {
-   "t": "Prochlorperazine Maleate",
-   "u": "/drugs/prochlorperazine-maleate/",
-   "s": "Dipadam: tajuk laporan bertindih",
-   "d": "2026-12-22"
-  },
-  {
    "t": "Vitamin A",
    "u": "/drugs/vitamin-a/",
    "s": "„Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di…",
@@ -364,6 +358,12 @@
    "u": "/drugs/potassium-chloride/",
    "s": "„Semuanya berstatus sah dan tiada yang dibatalkan.“ → Status semasa setiap pendaftaran terdapat dalam…",
    "d": "2026-12-01"
+  },
+  {
+   "t": "Pitavastatin",
+   "u": "/drugs/pitavastatin/",
+   "s": "„Ketiga-tiga pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah…",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
@@ -417,29 +417,29 @@
   }
  ],
  "files": {
-  "search_index": 822,
-  "drugs_json": 822
+  "search_index": 783,
+  "drugs_json": 783
  },
  "by_level": {
   "L1": {
-   "n": 14,
-   "current": 14
+   "n": 13,
+   "current": 13
   },
   "L2": {
    "n": 32,
    "current": 31
   },
   "L3": {
-   "n": 20,
-   "current": 20
+   "n": 18,
+   "current": 18
   },
   "L4": {
-   "n": 38,
-   "current": 38
+   "n": 37,
+   "current": 37
   },
   "L5": {
-   "n": 679,
-   "current": 675
+   "n": 646,
+   "current": 642
   }
  },
  "cross": {

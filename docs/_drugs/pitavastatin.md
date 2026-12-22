@@ -3,6 +3,7 @@ layout: default
 title: Pitavastatin
 parent: Low Evidence (L4-L5)
 nav_order: 582
+drugbank_id: DB08860
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Pitavastatin"

@@ -3,6 +3,7 @@ layout: default
 title: Triptorelin
 parent: Low Evidence (L4-L5)
 nav_order: 704
+drugbank_id: DB06825
 evidence_level: L4
 indication_count: 9
 last_modified_at: 2026-11-24

@@ -3,6 +3,7 @@ layout: default
 title: Prucalopride
 parent: Low Evidence (L4-L5)
 nav_order: 608
+drugbank_id: DB06480
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-24

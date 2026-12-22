@@ -19,7 +19,7 @@ Ramalan penggunaan semula ubat untuk ubat yang diluluskan NPRA (Malaysia) menggu
 
 | Item | Bilangan |
 |------|------|
-| **Laporan ubat** | 822 |
+| **Laporan ubat** | 783 |
 | **Jumlah ramalan** | 19,982,488 |
 | **Ubat unik** | 1,061 |
 | **Petunjuk unik** | 17,041 |

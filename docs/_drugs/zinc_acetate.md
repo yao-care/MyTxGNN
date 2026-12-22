@@ -3,6 +3,7 @@ layout: default
 title: Zinc Acetate
 parent: Low Evidence (L4-L5)
 nav_order: 733
+drugbank_id: DB14487
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Zinc acetate"

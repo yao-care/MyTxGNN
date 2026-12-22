@@ -3,6 +3,7 @@ layout: default
 title: Fluvoxamine
 parent: Low Evidence (L4-L5)
 nav_order: 373
+drugbank_id: DB00176
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Fluvoxamine"

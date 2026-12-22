@@ -3,6 +3,7 @@ layout: default
 title: Meropenem
 parent: Low Evidence (L4-L5)
 nav_order: 495
+drugbank_id: DB00760
 evidence_level: L5
 indication_count: 7
 monitor_inn: "Meropenem"

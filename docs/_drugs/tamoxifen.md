@@ -3,6 +3,7 @@ layout: default
 title: Tamoxifen
 parent: Low Evidence (L4-L5)
 nav_order: 667
+drugbank_id: DB00675
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Tamoxifen"

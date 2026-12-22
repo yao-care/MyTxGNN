@@ -3,6 +3,7 @@ layout: default
 title: Diclofenac
 parent: Low Evidence (L4-L5)
 nav_order: 284
+drugbank_id: DB00586
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Diclofenac"

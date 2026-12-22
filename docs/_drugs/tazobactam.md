@@ -3,6 +3,7 @@ layout: default
 title: Tazobactam
 parent: Kegunaan diketahui sahaja (tiada ramalan baharu)
 nav_order: 668
+drugbank_id: DB01606
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-24

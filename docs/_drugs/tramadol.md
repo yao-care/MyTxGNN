@@ -3,6 +3,7 @@ layout: default
 title: Tramadol
 parent: Low Evidence (L4-L5)
 nav_order: 693
+drugbank_id: DB00193
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Tramadol"
