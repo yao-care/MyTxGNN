@@ -1,200 +1,343 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-22T19:37:52.296611+00:00",
-  "count": 10,
+  "fetched_at": "2026-12-22T23:57:24.653980+00:00",
+  "count": 21,
   "queries": [
-    "long COVID",
-    "lumpuh berkala",
-    "lumpuh berkala hipokalemia",
-    "malaria",
-    "malaria falciparum",
-    "malformasi pernafasan",
-    "mania bipolar",
-    "masalah jantung",
-    "mata kering",
-    "mata merah",
-    "megaloblastic anemia",
-    "melankolia",
-    "meningitis kriptokokus",
-    "meningokokemia",
-    "menopaus pramatang",
-    "mesotelioma epitelioid",
-    "mesotelioma peritoneum",
-    "miasis luka",
-    "mielitis",
-    "mieloma berganda",
-    "mikosis fungoides",
-    "miositis",
-    "miositis badan inklusi",
-    "misetoma",
-    "multifocal atrial tachycardia",
-    "multiple myeloma",
-    "nefrolitiasis",
-    "nefropati diabetik",
-    "nekrosis lemak payudara",
-    "neoplasia endokrin berbilang",
-    "neoplasma sista",
-    "neuralgia trigeminal",
-    "neurosis",
-    "neutropenia kongenital teruk",
-    "nevus Ito",
-    "nokardiosis",
-    "obesiti monogenik",
-    "obsolete hypertelorism",
-    "obsolete neurogenic bladder",
-    "obstruksi usus",
-    "okronosis",
-    "osteodistrofi renal",
-    "osteoporosis selepas menopaus",
-    "osteoradionekrosis mandibel",
-    "otitis eksterna",
-    "otitis media efusi",
-    "otitis media kronik",
-    "otitis media supuratif",
-    "panau",
-    "panuveitis",
-    "papilitis optik",
-    "paranasal sinus neoplasm",
-    "paratifoid",
-    "payudara fibrosistik",
-    "pembesaran prostat benigna",
-    "pemisahan vitreus",
-    "pendarahan dalam otak",
-    "pendarahan intraserebrum",
-    "pendarahan varis esofagus",
-    "penyakit Addison"
+    "tumor malignan",
+    "tumor payudara luminal A atau B",
+    "tumor rabdoid",
+    "tumor saraf trigeminal",
+    "ulser esofagus",
+    "ulser peptik",
+    "ulser peptik berlubang",
+    "ulser vulva",
+    "untut",
+    "urinary tract infection",
+    "urtikaria alergik",
+    "urtikaria papular",
+    "urtikaria sejuk",
+    "usus tersumbat",
+    "vaginitis atrofik",
+    "varis esofagus berdarah",
+    "venous insufficiency",
+    "virus imunodefisiensi simian",
+    "vulvar melanoma",
+    "wabak septisemik",
+    "ADHD",
+    "ADHD jenis kurang perhatian",
+    "AIDS felin",
+    "AIDS kucing",
+    "ALCAPA",
+    "Adenokarsinoma mucinous rektum",
+    "Adenokarsinoma mukinus rektum",
+    "Adenokarsinoma sel jernih ovari",
+    "Agorafobia",
+    "Akrodermatitis kronik atrofikans",
+    "Alopesia",
+    "Alopesia areata",
+    "Amenorea",
+    "Anemia pramatang",
+    "Aneurisma septum interventrikular",
+    "Angina Prinzmetal",
+    "Arteriosklerosis intrakranial",
+    "Artritis bakteria",
+    "Artritis reumatoid",
+    "Atrofoderma vermikulata",
+    "Benign prostatic hyperplasia",
+    "Blastoma pulmonari",
+    "Blok berkas cabang",
+    "Blok cabang berkas",
+    "COVID jangka panjang",
+    "Demam Mediterranean familial resesif autosom",
+    "Demam paratifoid",
+    "Dermatitis atopik yang degil",
+    "Dermatitis seboroik",
+    "Dermatofibrosarkoma protuberans",
+    "Dispepsia",
+    "Displasia akromesomelik jenis Hunter-Thompson",
+    "Distal myopathy jenis Tateyama",
+    "Empiema pleura",
+    "Ensefalitis subakut Rasmussen",
+    "Epiglotitis",
+    "Eritroderma iktiosiform kongenital",
+    "FIRES",
+    "Fibromatosis gingiva",
+    "Fibrosarkoma jantung"
   ],
   "failed": 1,
   "news": [
     {
-      "id": "fc2caa550498",
-      "title": "AWANI Ringkas: Ancaman Influenza A dan COVID-19 - Astro Awani",
-      "published": "2026-12-19T04:55:27+00:00",
-      "summary": "AWANI Ringkas: Ancaman Influenza A dan COVID-19&nbsp;&nbsp;Astro Awani",
-      "sources": [
-        {
-          "name": "Astro Awani",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTBXQThkR3UtUkdXTEpmU2FLa21Oa1VUc2lZUk00MUpPMW5lMDF0a1RqbzhwZEM4LTRSYnUwd3pqUUkwOEVYNXJ0cHpYMWdIM2tSbWVHamMycGRaNFBMYnAwaDJxRVpnYjlaSlAzNHVoV3B5MVluay1XSUF2NVh5X014cWtmN0RWZTR3Um1BX3ZQRmlPaERoWUlFaU5jTldnUTFz?oc=5"
-        }
-      ],
-      "query": "long COVID"
-    },
-    {
-      "id": "0338c9e21d81",
-      "title": "AWANI Ringkas: Ancaman Infuenza A dan COVID-19 - Astro Awani",
-      "published": "2026-12-19T04:55:27+00:00",
-      "summary": "AWANI Ringkas: Ancaman Infuenza A dan COVID-19&nbsp;&nbsp;Astro Awani",
-      "sources": [
-        {
-          "name": "Astro Awani",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczVTUUVlSV92dWw4WkdLZ1FxWVNpblk4M0tYaUVPQWVvSXdTdEtjUDhPb3dmNGZvZzRLdmdVT1h3WS1zSDBCam1adHptY0MtN0dtTThVSElpcnBQVnVyeWNWbVZaRGE2RldoU2FhbV9zZkF5eXVhMVhBRVhROFBNNjd5YjhBWmJzbld3bXlPLXZHNjF3QnhiRklQWW9FV1ZvQmc?oc=5"
-        }
-      ],
-      "query": "long COVID"
-    },
-    {
-      "id": "34c9b066d3bd",
-      "title": "Bhutan diiktiraf bebas malaria selepas enam dekad - Buletin TV3",
-      "published": "2026-12-16T23:12:56+00:00",
-      "summary": "Bhutan diiktiraf bebas malaria selepas enam dekad&nbsp;&nbsp;Buletin TV3",
-      "sources": [
-        {
-          "name": "Buletin TV3",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2FHZ0oxNnphVlZTWVoxRkUwdkV4cVlFZzY5WkpLRnYyVGZZMmdQbXNwajUwanFrSWlqRHMxczdtcDhlam1rVGNPVl83NFhfek1POTEwbG9ReFRYb2NOd21LUWVQNkxRRGpDcWY3SEU3MGpyQUM2LVF5MWR1MHN3bXhRWjBCNnZrajNNMnR3?oc=5"
-        }
-      ],
-      "query": "malaria"
-    },
-    {
-      "id": "de36610aeee0",
-      "title": "Bhutan diiktiraf negara bebas malaria oleh WHO - Portal Berita RTM",
-      "published": "2026-12-16T10:57:32+00:00",
-      "summary": "Bhutan diiktiraf negara bebas malaria oleh WHO&nbsp;&nbsp;Portal Berita RTM",
-      "sources": [
-        {
-          "name": "Portal Berita RTM",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSk9aVXk5SGItZlZGSmQtUUlBZTY3MGtWcVJrMEpuMjM3Y3NqanhqNlNnUXJ4SWlxSU9ydWY1Umd4MDBWaV9LYVVpWFVTbUMxX0lXOXpIYktSMEN0R3JmcHN3cGlaeE1xbXRYVHFGY3pYaHNkcG5HdG5BcUt0Y0VaTU4wd0x6NFp1NGNDenlrUnBmYkQ1VGhsaVFYY2RQeFRhVEM2WG5uZHBabnNVNE9ZTXZoM2FUaGxkQ3c?oc=5"
-        }
-      ],
-      "query": "malaria"
-    },
-    {
-      "id": "07dc89bc3f55",
-      "title": "Kesihatan global akan mencapai banyak pencapaian positif pada tahun 2026. - Vietnam.vn",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Kesihatan global akan mencapai banyak pencapaian positif pada tahun 2026.&nbsp;&nbsp;Vietnam.vn",
+      "id": "31277e3377ef",
+      "title": "Pelakon Kim Nha sedang menghadapi tumor otaknya dengan cara yang positif. - Vietnam.vn",
+      "published": "2026-12-22T13:18:13+00:00",
+      "summary": "Pelakon Kim Nha sedang menghadapi tumor otaknya dengan cara yang positif.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRm9lUlMySkZacUx3czU3RWdrTG5rWTlNUWxyeUJDYWNOUXVFSU9hRnlheHl0dDBLMjdEN1ZLTmRrcE0xbW5uTzVkUlBETTIzTFVEY2FqWTFiRlE2MlZhQWpQamEtTUdzTHlwd2NlRzd3WXBDU2VoSjhocHZQX3YzV2pzcHJ4dXNG?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcFludndBeDhYZWRkM2pueEtBc3JWelJYNXhnMUxuUVZwenV2b1dRXzY4eUw5Y19wWGFQOGF4UmxGbUVmYW9OWVcwOWp1dDBrVExfX2UxTHZ4TWppTGJxTU1ueW1ibFoxZnM4ZWhVX01tNVdEM2NHVjdLdmw5YzhKbUplRUE2R216dTQyVk9n?oc=5"
         }
       ],
-      "query": "malaria"
+      "query": "tumor malignan"
     },
     {
-      "id": "570c2ab0a780",
-      "title": "6 kumpulan orang yang paling terdedah kepada bahaya semasa cuaca sejuk yang teruk. - Vietnam.vn",
-      "published": "2026-12-21T11:41:44+00:00",
-      "summary": "6 kumpulan orang yang paling terdedah kepada bahaya semasa cuaca sejuk yang teruk.&nbsp;&nbsp;Vietnam.vn",
+      "id": "dc3f5de6ed0d",
+      "title": "Kim Nha menghidap tumor otak. - Vietnam.vn",
+      "published": "2026-12-22T02:38:20+00:00",
+      "summary": "Kim Nha menghidap tumor otak.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEgtcEk3R3o4cDgtUTNRdHNVYnZPODRvVEJiN1kteHg1TU1hU2tHLUZHb1AwRjRvc09YNzlRWUpyWXpDbWVkMjhHR0xrQlNaZm1MVzZDQnVxYmZaZDBvWklKSHZ0a2g2V2U0NDRmVzRGODk4LXlsQy1FeC1MQmI5RF9hOE1pZms?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4Y3NYM3JHRlNwZ21VV3QyWkRRbW9wLWV4ZjVONDhZSXE5TzhySk90Nk0wVzFvVENOTTlLdklyTlJxYmxyczA3S3B2T1FDMWpkcUxBb1Jn?oc=5"
         }
       ],
-      "query": "mata kering"
+      "query": "tumor malignan"
     },
     {
-      "id": "e515f8a4a214",
-      "title": "Asap tembakau memberi kesan kepada mata. - Vietnam.vn",
-      "published": "2026-12-18T00:55:28+00:00",
-      "summary": "Asap tembakau memberi kesan kepada mata.&nbsp;&nbsp;Vietnam.vn",
+      "id": "50dc53cf0b48",
+      "title": "Pelakon Kim Nha mengatakan dia menghidap tumor otak. - Vietnam.vn",
+      "published": "2026-12-22T00:17:48+00:00",
+      "summary": "Pelakon Kim Nha mengatakan dia menghidap tumor otak.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wR1lDMVlpdjl3SXgwTDVNaGMwS0c5N1NjandXeEhIc0sxZFRHVElEQkR1NE45aHpMMU04NVg1UG1fdnBicGs2a1o3UjBHSFZiVlc5Z1VzS0hTQ05xYnZVbTU5OFBuTFM3b0E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TNEZDZ24ySE56LTY2amtFTVRtVldSUWMyUzhTdGszZHdPUG5OOHdrZElEcURBS0NCMThvQ2JYcUlXMktZNEl2WkJCeFNvUGd0TkRQc1NmXzdMVTJWdXNHN28wdUlDNGc?oc=5"
         }
       ],
-      "query": "mata kering"
+      "query": "tumor malignan"
     },
     {
-      "id": "9b39547c469f",
-      "title": "Seorang bapa tanpa pamrih menyelamatkan orang lain, dan soalan yang menyayat hati daripada anaknya yang berusia 8 tahun. - Vietnam.vn",
-      "published": "2026-12-20T08:00:00+00:00",
-      "summary": "Seorang bapa tanpa pamrih menyelamatkan orang lain, dan soalan yang menyayat hati daripada anaknya yang berusia 8 tahun.&nbsp;&nbsp;Vietnam.vn",
+      "id": "66b985274844",
+      "title": "Kelompok kes kanser tulang yang jarang ditemui pada kanak-kanak ditemui di AS - Vietnam.vn",
+      "published": "2026-12-21T08:38:12+00:00",
+      "summary": "Kelompok kes kanser tulang yang jarang ditemui pada kanak-kanak ditemui di AS&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQnk5U1JZZXlWVzhPLUdzX3R5WVZaWFVpdGlGSzBoSFkyNEU3Y3FPeXZtOHBVcGVVSUJpRkpxdVdHVy1yb3c4RFNPaU5Ld2NMa1pTTVNWaDNYSkR0QktkelpPYXpKZmswNlU3OTYzZkVVOUg0OU9vLV8zMnVTelJPLUYtR0ZXR2d6WnY1V09hbnI0bnVkMVZNbQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHcybnZMU2NHRzN5eDNjUzdSeFdiQzdJMlNJOWdqUWc1NzBYOEt2ZmwwMVdVQzVkaFU1bkNkenBLcm1RY2V2VFhjWWZWcEJMT3BLS1IteG1DQXVSc19MQkNOaXdpYy1KaWNtSjk3dkdyM0xKdTk4QjA1ZWhQdXdIYTVwZkc0QQ?oc=5"
         }
       ],
-      "query": "mata merah"
+      "query": "tumor malignan"
     },
     {
-      "id": "67a4ca996a0f",
-      "title": "Bangun dengan lelehan kuning dan melekit di mata anda: Tanda penyakit berjangkit yang boleh merebak ke seluruh keluarga. - Vietnam.vn",
-      "published": "2026-12-19T23:42:47+00:00",
-      "summary": "Bangun dengan lelehan kuning dan melekit di mata anda: Tanda penyakit berjangkit yang boleh merebak ke seluruh keluarga.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9f5a3a6a73da",
+      "title": "Kemas kini berita perubatan, 21 Disember: Teknik Artisse untuk merawat aneurisma serebrum digunakan buat kali pertama di Vietnam. - Vietnam.vn",
+      "published": "2026-12-21T04:33:15+00:00",
+      "summary": "Kemas kini berita perubatan, 21 Disember: Teknik Artisse untuk merawat aneurisma serebrum digunakan buat kali pertama di Vietnam.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHNFbS1mRkxwbjM4Z3NoVkdXQ1R3TTBwRkZqRFNlWFVyM1BFVl9yTmhUaS02UGhJVDl5dHVySnlXek1rNFNVR2JGamVuS2t4bHhlb0FHLTJyemNraEVsU2NOVzNzRHE4dUtXenhjWFFVTzZOTUVQQ0ZkSHMycE9IZ1NlUUlhOE9NdDVianptN1BjLXRsQ0JJNmRR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWlPbG1jbTcyMGlVRXdhbTBVMTdDMmlDUERZUEhRc2xkU1Q0VW1yWDJGMXFjaEJ6a1RxLXhiU3FrWHV4cXVOa0xhWmlQMDRDcnlVMWlsRklkMDYxelNnNjN6dUJXVGh4UkFwOU5FNDFnMUM1VG5vMDVRNXJUQlFkdUVjazVWaERvUUd5U1h3aUNuTG9EaFUxRDduQm4tSVNkVG9oNE5TUmp1MzBkTVNqVEtjd2ZPaXA0OXVNN3psMkNtZkpv?oc=5"
         }
       ],
-      "query": "mata merah"
+      "query": "tumor malignan"
     },
     {
-      "id": "49b8f7b7e430",
-      "title": "Kes kematian Audrey Fang: Pendakwa Sepanyol mohon hukuman penjara 23 tahun terhadap Mitchell Ong - BERITA Mediacorp",
-      "published": "2026-12-21T09:26:48+00:00",
-      "summary": "Kes kematian Audrey Fang: Pendakwa Sepanyol mohon hukuman penjara 23 tahun terhadap Mitchell Ong&nbsp;&nbsp;BERITA Mediacorp",
+      "id": "576ddc530265",
+      "title": "Memadamkan siri hidangan suci - Vietnam.vn",
+      "published": "2026-12-22T05:06:59+00:00",
+      "summary": "Memadamkan siri hidangan suci&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY253NnlDSTlMSmFSYXhYSHRSYnFCZ1l6eVpTcGJpR0otR0EzajhSWHgydlVaYWZDcXNJZkNQNkI5U1Y2dFZvN0NKQWtwY3dYajhkdGJKNllWR3RGWEVGYmRQLUZfWnlNTkZOYWVQRHFlZW5nZmx2WUFtMHNmcG4wRjJkS3hxcG9KSkRzX0FrazY4NGdiVTh1TzNCcFJQY2dIMWVjOTlXQi1rY2dueUpzUWk1N1RJMnd5ZDhaa2RXVE5DT2FXMnpPSzZBeUN5WHFGS1AxRUUzMVc?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RS2l1OUZaSkt3bU9UQ0o0bnhZX3VpTHhpWUc1QVZXV1A3enpnazhMdnUwaXhEUE1zZm9uUTd6VkxvNU84N2RUZWQyOEdUQnBjeldQTDNZd0JtZw?oc=5"
         }
       ],
-      "query": "pendarahan dalam otak"
+      "query": "ulser peptik"
+    },
+    {
+      "id": "5bafab232c89",
+      "title": "Advanced Vascular Centre proposes community talks on varicose veins - DagangNews",
+      "published": "2026-12-22T07:18:29+00:00",
+      "summary": "Advanced Vascular Centre proposes community talks on varicose veins&nbsp;&nbsp;DagangNews",
+      "sources": [
+        {
+          "name": "DagangNews",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzJPbnJnVHpDeEZIOGFfVGdVbFNiVUE0aW5iajJXb1V3QlJCczNyejRGSjA4YkRCWnlCTXV0aHh3TkU3U1Y0SzhaRGw3UDNsT3J6Y0t6QVBuaG95ZmV1cVJubXBZdWRobmprbE9RTTdsb1p1X3BoNmtrbzZWNkVXZXpvUnJqT1ZRR2JUc1lFb1pRRVhRMTN5aEhKdnFqSjBFMGxyV082TmlvRVU3cjIzTHhuVQ?oc=5"
+        }
+      ],
+      "query": "venous insufficiency"
+    },
+    {
+      "id": "5c8553908009",
+      "title": "[VIDEO] Hazeman Huzir Dedah Hidap ADHD & GAD – ‘Aku Cuma Nak Sihat Macam Orang Lain’ - OHBULAN!",
+      "published": "2026-12-22T05:40:35+00:00",
+      "summary": "[VIDEO] Hazeman Huzir Dedah Hidap ADHD & GAD – ‘Aku Cuma Nak Sihat Macam Orang Lain’&nbsp;&nbsp;OHBULAN!",
+      "sources": [
+        {
+          "name": "OHBULAN!",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZE85SDFaM2IwZmJUeVA4WlVGdm5KZ0t4Z1dMdHYwRUFYMFVWOEctSm1nN0poMXBuNGNrRmRpY3pmQ0thcTJyMXhQX2NhTU1pcGgxLWY5M2E0YnVlNVlDM3JKZDlaODJDbWQwcDJndkxPdnFxWXpnUE9heGhKSzRkWXVGRWV5Si1xc1V3emJQNWRpRkw5OElqS0NHRFBqZ9IBsANBVV95cUxQNDI3eXNMalNRdjJjc2xtcEk4S3V6dm84Vi1meDU1a2I5cTBIazNKelg3d1FaeHZxOEVXQkF6YVBCXzl0bUdZeXUzQ3g2ZWJzWEZjYXRDOW14NVBicnpNLTByeDN2MXEtOGhha2p0VndnZFNhSDBkeXdhdm0zUWctWXFYVGRDRFM5NGpiRXFRd09Xbk0tOXJUOVVVNGFsY2w3WmNJSEc0Q1FVYlJDbFJDaXZpY3FCMHFXaEtpY3dlZDZjLUs1WWJ6ZUhXbkZidXl1a09YZVdJd3pTQVl2RGdXNGJELUtoMmhXb1lqVHNLV05jdjFUd2JNTzVIdmlzVFZ0NDFzWDdCTmhSSERYeHQ1N0s0MGltb1M3LTJYQS1aTEVhT2VyUFNNS3JaZnpXVk03V04wY0tJUG9fRUF0Z2UzS0F6ZE55TWJNZ3dBNmt0b1JtNTlPLVdKbWdoYVZuWnBPWFk4OTJCZkwtdE1YX3k5azZ2UlN3WmVOTG1sSElDU2pmaFlIOVdTWHRNc2kyeEs4ZExvQW1GcGZCY1ozTXJMejZPY1VpYmMzcEYzVnNOWW4?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "17fc18574bc6",
+      "title": "Hazeman Huzir Didiagnosis ADHD Dan GAD, Minta Jangan Kaitkan Masalah Mental Dengan Iman Lemah - “Hidup Macam Ini Penat” - Gempak",
+      "published": "2026-12-22T02:33:25+00:00",
+      "summary": "Hazeman Huzir Didiagnosis ADHD Dan GAD, Minta Jangan Kaitkan Masalah Mental Dengan Iman Lemah - “Hidup Macam Ini Penat”&nbsp;&nbsp;Gempak",
+      "sources": [
+        {
+          "name": "Gempak",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdndnS1lQcWV0cGlHMHdyRzdnRDRTWGs2VzlwZk5mVHVFTDEtWGxGVjNMWFgtT2gwcDY5SVlaREpWSWFmaE1jVG9Bak5sdmRkVkpGb2doVGJpZWZyZ0lyelVyVmhTZXJGcVpHeTBidTFEeGpjYVg2ZHgyVlVpVm8teUNrN1ZnSnMzVkJ2Ynhvbl9UdEdtb2RqdmctNnFWOW1CUzRYamowTkgyZmRlYnpMWFhFcmlqRk9US2pvZjRyQWxLNmM?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "d66942a861d3",
+      "title": "Ceddy Ang Anggap Individu Berwajah Menarik Lebih Mudah Dimaafkan – ‘Bakat Tak Seberapa, Tapi ..’ - OHBULAN!",
+      "published": "2026-12-21T04:24:30+00:00",
+      "summary": "Ceddy Ang Anggap Individu Berwajah Menarik Lebih Mudah Dimaafkan – ‘Bakat Tak Seberapa, Tapi ..’&nbsp;&nbsp;OHBULAN!",
+      "sources": [
+        {
+          "name": "OHBULAN!",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT25VX191YnZ4dXhhN1RvQVVjbGJvR2JuWVBsMXlrS1JpQ0RrQWppZlNYSlM3TVBZbk9wYy1FWVVqRDZGWWJBeG9MSlc4QXRTM0gxajJWQ3ljYldHYTRQSkdSMURsOGJBek9MUnhOMFFabk93RXFKQm9VUUswdlBNQjc4OFpRaEJYaVFUa21kZ01GYXpFcVB0bE5jeDY5c0dhVXB4WWJWeENZQ09PN3fSAbYBQVVfeXFMT3pQTnc1aFZtRzFWOHhjdXdZUEsyR0g4M2w2ODhpNXVodjVXaTl4UlppMmpxc1NXcXRDMzlxTlFGdUJxemVlMl96Z2ZOSHZodkhxRXdwVGctOGw5OXZuNGIydjEzN0pyODZnd3pVYlRBb1RnZllTUTBYYXJHQzZtcjlSLW5kSGtzZHBCTWpzSXJtdExuMGNmRlFLSHRiS0tzZFZhNVFlVzhhMDZ3OFNIWHh5Tm5EUnc?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "675b4963d174",
+      "title": "Pelakon Terkenal Hadir Ke Kondominium Selepas Anak Ditahan Berkhalwat - OHBULAN!",
+      "published": "2026-12-16T04:30:29+00:00",
+      "summary": "Pelakon Terkenal Hadir Ke Kondominium Selepas Anak Ditahan Berkhalwat&nbsp;&nbsp;OHBULAN!",
+      "sources": [
+        {
+          "name": "OHBULAN!",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSE1FZDVWSU9mR1gyU1FCWUNxNk80WDljeUxXSFdkZ21PUTYzay1abzlsOGNVUGl3WXp2UmJqMkdkQ3FzTmJaNjZ1NU1hSzNUZmp4YUVYVmtjcDJJdWZUT2N6b2ZSZk9YS01mYmlVQnJLZXpjbmpha0ZLT21rdjBqa1JQd1lJUUdETHdwM0JwMXpMc2Fs0gGcAUFVX3lxTE10WnRhSTZsbkRnQUFCMl9IejdGeTQ1OXdHclVIbHBsQ0x3ZTVTQThzdWg1MlZOSzM5M1dMTnRGak92OHRyZWNrS1dHVHk1YVhkVHVmZ1JjTzlsVExxaF9rbkFDQkZkd1BUci1ubUUwaElxMVpVZzdwVWxpbzkyYzd4ZUhyakN1akFGNnFBdzJ2V2p6bE55ZmlZLWZlRg?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "c46642f6adce",
+      "title": "Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory - OneFootball",
+      "published": "2026-12-22T05:24:15+00:00",
+      "summary": "Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory&nbsp;&nbsp;OneFootball",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVjVzR4cm56WnppUnpkakpsdWxfbWY0UjhKeWxRdHc0eUpLZ1YzOC1ZRjUxdDZVb0cwNW9vVXVqYnF3OWkxTGJLbXNHTVc0QWZQNE5kanllRWRVSy12cDQxY3VMeGx3T1VNM0ZOM3U3M0pNdk5EMmNwdWFsOW1sMUZmYWJUZ1k2c0pnc3NhN1d4R0NpOEhlMnkxNWZDZ0ctVXNaYkRVSHlOZG5oalMyMmtCcDNYZWN1cWc?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "c04b11093b9e",
+      "title": "Kayu Madang: RM14.6 Million a Year if Tipping Fee Is RM50 per Tonne - TV Sabah News",
+      "published": "2026-12-21T02:08:34+00:00",
+      "summary": "Kayu Madang: RM14.6 Million a Year if Tipping Fee Is RM50 per Tonne&nbsp;&nbsp;TV Sabah News",
+      "sources": [
+        {
+          "name": "TV Sabah News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmJIdFFLQ25tajZDVGNscTA0TmRPNGpJbmcyMlA2TlNSSVF4dUFuOXdFelU4dzdXdUZXSlNfSWQyXzR0MVZFRlNTOXcxWHh0UWZUSkxjZFA1eFF6OHRqMXZ4V0tieXlIQllkMlJQTk50ZVhrMWd0MXcteWgyLXJIVjlaV0ltWjd4cVIwcHl2UlV1X3J5ZVE?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "64b6b02a5993",
+      "title": "1. 2,000 Lembah Pantai families receive 2027 school aid - The Sun Malaysia",
+      "published": "2026-12-19T08:43:23+00:00",
+      "summary": "1. 2,000 Lembah Pantai families receive 2027 school aid&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWxZcHpFbzJ5RkFjX21CdFhGaFVBWWhMVmtFeWtjOG9BOGlWSFZFQk9PU1hVN051U05nWFpNQW1fazFmbUFWWTFOVmI2andxcC0xYTR0ZUw2aVVxTHZvNENSRktQZGRFZUdlRXlIQVlSNV9GVXEtMWpqZjhON1ZPcA?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "8d630d330f27",
+      "title": "Only courts have power to punish corruption offenders: Fahmi - The Sun Malaysia",
+      "published": "2026-12-19T06:29:58+00:00",
+      "summary": "Only courts have power to punish corruption offenders: Fahmi&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PNm5KeWNMeVVSemNRYUVUZ2VDdG1zSXFSRkNJaXJiWkVYbWlGVFJSSkFYWGRMbnhoY3lDZXIySUtLODRiQzhzclpjQ240eUVfUnJKUDdsZnlvMzh0dDQ2RDNmQWZpbWZRSE1xcjZYQ2poM25pSlZ5YW01bW9lUQ?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "8774fd9a23b5",
+      "title": "Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia",
+      "published": "2026-12-19T06:05:56+00:00",
+      "summary": "Fahmi fires back at calls to name those behind alleged backdoor plot&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "28fbab377053",
+      "title": "Umno to stay in Unity Govt until term ends - Ahmad Zahid - The Sun Malaysia",
+      "published": "2026-12-19T05:57:11+00:00",
+      "summary": "Umno to stay in Unity Govt until term ends - Ahmad Zahid&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWVUszNlU4M18tZFh0V2tnUlZ3dHRWajNzUWZGN3NMSGhxY2JuUEM4a2NDLVllRlptNV9tYWhvWEFsUzEyMkYtQUx5WElhbGxZUFRkTGNJaXdJUG56LVA0UVN4OENDM1pVa1hUVU5FRlNjWkpRcWJnZlZab3E?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "34cc2480b983",
+      "title": "tags - Sinar Daily",
+      "published": "2026-12-19T02:33:05+00:00",
+      "summary": "tags&nbsp;&nbsp;Sinar Daily",
+      "sources": [
+        {
+          "name": "Sinar Daily",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUXpqeGFDM0tPeE9rVEtOOE5XdXlVazlkOUxGLXFqd3c3VmxSZklwZVkxQ2dNSzFJbmNfWFp6aEp6MTVCcmhTUFl0NTdyOU1CRUY1WWI3UVVKNXpaYjNMSUpNQ1hYeGM?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "03d74797baf4",
+      "title": "Sabah, Sarawak support bolsters Unity government stability - The Sun Malaysia",
+      "published": "2026-12-18T06:32:38+00:00",
+      "summary": "Sabah, Sarawak support bolsters Unity government stability&nbsp;&nbsp;The Sun Malaysia",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KSWpTZ0x0R2FIWDVlQXpzOTJ6N2VvdUVmc2czaEhNcGVSNUx3Nm5aQ3Z4Vk5YLURFUXN1ZTJCbGoxbnlhSU8xLXZJNHZZSU5BZWxTekcxNzVuRWVoeGdXcXMtN2hzVmM1dEpHSGR4LXZ0Z2ZWYktvdGp6bEQ?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "b5d375a4e5a4",
+      "title": "Government urged to adopt waste-to-energy after Kayu Madang fire - Daily Express Malaysia",
+      "published": "2026-12-18T04:04:03+00:00",
+      "summary": "Government urged to adopt waste-to-energy after Kayu Madang fire&nbsp;&nbsp;Daily Express Malaysia",
+      "sources": [
+        {
+          "name": "Daily Express Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0lvdkhqSGNHVjJyeV9ialBhT2VJMDJzRnktRU5LZVplcjZJdXh1ZmR3a0p5ejBEcEszNHdOUlRmSEowRmtCTk0zWk8zcXozaVZtU21ZMUZxNkhRVDVRSEVoQ2lVdUNrdGxBRFFSUUI5Z0N1aEtWTkUyZVJPN3hQVG4wQzhiaWFCaE5mb1dSeFFzZWdLQkJ0b0h4QTc4Z25YZmlTc1U1blF2bzZFZ2c?oc=5"
+        }
+      ],
+      "query": "FIRES"
+    },
+    {
+      "id": "ba2b3502fac2",
+      "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
+      "published": "2026-12-16T08:45:18+00:00",
+      "summary": "Seven families affected by fires, natural disasters receive aid&nbsp;&nbsp;Borneo Bulletin",
+      "sources": [
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5"
+        }
+      ],
+      "query": "FIRES"
     }
   ]
 }

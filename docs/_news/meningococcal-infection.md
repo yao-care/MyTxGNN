@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan penyakit meningokokus (meningococcal infection)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang penyakit meningokokus (meningococcal infection). 1 berita, 3 ubat berkaitan."
+description: "Berita kesihatan tentang penyakit meningokokus (meningococcal infection). 1 berita, 2 ubat berkaitan."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Berita berkaitan penyakit meningokokus (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan penyakit meningokokus (meningococcal infection)?">
-<strong>penyakit meningokokus (meningococcal infection)</strong> kini mempunyai <strong>1 berita</strong> dan 3 ubat berkaitan.
+<strong>penyakit meningokokus (meningococcal infection)</strong> kini mempunyai <strong>1 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">

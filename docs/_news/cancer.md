@@ -3,7 +3,7 @@ layout: default
 title: "Berita berkaitan kanser (cancer)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang kanser (cancer). 50 berita, 22 ubat berkaitan."
+description: "Berita kesihatan tentang kanser (cancer). 50 berita, 21 ubat berkaitan."
 permalink: /news/cancer/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan kanser (cancer)?">
-<strong>kanser (cancer)</strong> kini mempunyai <strong>50 berita</strong> dan 22 ubat berkaitan.
+<strong>kanser (cancer)</strong> kini mempunyai <strong>50 berita</strong> dan 21 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -46,6 +46,14 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “kanser” dan meny
 </div>
 
 ## Berita berkaitan (50)
+
+### [Kelompok kes kanser tulang yang jarang ditemui pada kanak-kanak ditemui di AS](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHcybnZMU2NHRzN5eDNjUzdSeFdiQzdJMlNJOWdqUWc1NzBYOEt2ZmwwMVdVQzVkaFU1bkNkenBLcm1RY2V2VFhjWWZWcEJMT3BLS1IteG1DQXVSc19MQkNOaXdpYy1KaWNtSjk3dkdyM0xKdTk4QjA1ZWhQdXdIYTVwZkc0QQ?oc=5)
+
+2026-12-21
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHcybnZMU2NHRzN5eDNjUzdSeFdiQzdJMlNJOWdqUWc1NzBYOEt2ZmwwMVdVQzVkaFU1bkNkenBLcm1RY2V2VFhjWWZWcEJMT3BLS1IteG1DQXVSc19MQkNOaXdpYy1KaWNtSjk3dkdyM0xKdTk4QjA1ZWhQdXdIYTVwZkc0QQ?oc=5)
+
+---
 
 ### [Disahkan menghidap kanser hati tanpa diduga walaupun fungsi hati normal.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2xQbHJNY3h2SWdWX0ttd3FoOTlCZjktTGtNS3J3Q3hvZ0ZLVWRDSGRYWk9BYlhQaUp4TW9IaXV5bTZuUVpXaDhwbGtSckNURFpheU5HZDZGamJrTDNDRGtSRjlNQS0wSGlJem4yUy1SYmRXb1dGSHp3SkZFVkRvdjBaTlFCelN1NFdEWmtvM0U3Zw?oc=5)
 
@@ -436,14 +444,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUhxY2
 2026-12-09
 
 Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRExyMU81XzNUejlsWHFLS2lWWEpYWExDNGZESFpZSVRVVjhiRndTWEtUUTlqRXFnbnZ6THh3QmZlRksybmF2aTBuWFNWdGFUVnlXY3JocVR0SUNTNE5JY1ZpSklWcHhPR0wzUkxCNjlFRE0tUnFfeGtiRFY4UVJ0RExVRTZQd0RGN3pHNlVmYUdSTk91aEgwTnlsclVhVGtfWFJIb0VFVFJPVVRYRU1kOWtR0gGyAUFVX3lxTE9ETHIxTzVfM1R6OWxYcUtLaVZYSlhYTEM0ZkRIWllJVFVWOGJGd1NYS1RROWpFcWdudnpMeHdCZmVGSzJuYXZpMG5YU1Z0YVRWeVdjcmhxVHRJQ1M0TkljVmlKSVZweE9HTDNSTEI2OUVETS1ScV94a2JEVjhRUnRETFVFNlB3REY3ekc2VWZhR1JOT3VoSDBOeWxyVWFUa19YUkhvRUVUUk9VVFhFTWQ5a1E?oc=5)
-
----
-
-### [Philippe Clement: Saya disahkan menghidap kanser pankreas dan akan menjalani kemoterapi](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzYmtvQ1FfVFFod21qbWZwaFhpR3hxbVVRQVVwSFhZN3F4NXNhYXhxbXotdmthcVgzeTY5MkNfV01MZk9SeE5tTlVvOHJVRUtvVkcxSUNwdw?oc=5)
-
-2026-12-09
-
-Sumber: [懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzYmtvQ1FfVFFod21qbWZwaFhpR3hxbVVRQVVwSFhZN3F4NXNhYXhxbXotdmthcVgzeTY5MkNfV01MZk9SeE5tTlVvOHJVRUtvVkcxSUNwdw?oc=5)
 
 ---
 
