@@ -177,6 +177,7 @@
         "AuTxGNN",
         "CHTxGNN",
         "CaTxGNN",
+        "EuTxGNN",
         "HkTxGNN",
         "KrTxGNN",
         "UkTxGNN"
@@ -1091,6 +1092,7 @@
         "InTxGNN",
         "JpTxGNN",
         "KrTxGNN",
+        "SgTxGNN",
         "UkTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
