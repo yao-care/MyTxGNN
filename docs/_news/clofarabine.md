@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clofarabine. 8 indikasi diramal."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Berita berkaitan Clofarabine
@@ -129,6 +129,16 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE94WnJfNU
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldpVUFsU1Q0eE9RZ0VlVkl1NEpXeFNhZmlJRGw0SUpCc0VoOC1JYmdZUktNUzF1SlBRbkRyb001b0hQcVpkVDRYSkpKX1g3WndxaU4xNGg2aTVHVklRNS0wd203VEZSZnc4MmRSS0sxYjRYcWlFWGk4YXRVa3dRdnRPSExKeDJFT1ZYWW1yaGlRbFJSVVJHcmJXWVd1dDR4amFXUw?oc=5)
+
+---
+
+### [Ujian darah baharu membantu mengesan 89% kes kanser kolorektal.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWRRZEpmc3dqQ3FxRTJOYlJWSnRYS1JWa1FFeEdYMUxpVndxbVlNVEg2RjRMNXpUamZuWkdFWnlMU2M2SUtpS2J4b3MtT3Zjck9yY3VaYnNWS1huYXhuMHhRZG45eUFLVDJVUUdWLUNseHVRZVhFa3p4cFU2YWNSVWF1d3c3YS1vaVI3Z215M1VyeEIzazZEU1E2VzM?oc=5)
+
+2026-12-19 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWRRZEpmc3dqQ3FxRTJOYlJWSnRYS1JWa1FFeEdYMUxpVndxbVlNVEg2RjRMNXpUamZuWkdFWnlMU2M2SUtpS2J4b3MtT3Zjck9yY3VaYnNWS1huYXhuMHhRZG45eUFLVDJVUUdWLUNseHVRZVhFa3p4cFU2YWNSVWF1d3c3YS1vaVI3Z215M1VyeEIzazZEU1E2VzM?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRExy
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
 
 Sumber: [懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzYmtvQ1FfVFFod21qbWZwaFhpR3hxbVVRQVVwSFhZN3F4NXNhYXhxbXotdmthcVgzeTY5MkNfV01MZk9SeE5tTlVvOHJVRUtvVkcxSUNwdw?oc=5)
-
----
-
-### [Kementerian dan agensi kerajaan telah mengadakan mesyuarat bagi membincangkan rancangan untuk membina sebuah hospital khusus bagi merawat kanser kanak-kanak.](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVNRVzBsNVExMWNsVTNIdXVrSVRsWFIyYjVNZFBXY3NPd1pFNm9yRUhTRHE3MzhaTFg2QlhLZTJ6Rm0tVEdnbm81ajlrOWx0MU9mN2pidkFZV0ZXVTVOdFM4WFdQVDVTVUY1aGl2dU5qZERFa1lFaDVlZ0g0ekxzaVcwZmVUNllIV3FCRUFscnVCTGFBeEpIdmsyMHlLcS1PSllrWkRHaENrOEhLbm44?oc=5)
-
-2026-12-09 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbVNRVzBsNVExMWNsVTNIdXVrSVRsWFIyYjVNZFBXY3NPd1pFNm9yRUhTRHE3MzhaTFg2QlhLZTJ6Rm0tVEdnbm81ajlrOWx0MU9mN2pidkFZV0ZXVTVOdFM4WFdQVDVTVUY1aGl2dU5qZERFa1lFaDVlZ0g0ekxzaVcwZmVUNllIV3FCRUFscnVCTGFBeEpIdmsyMHlLcS1PSllrWkRHaENrOEhLbm44?oc=5)
 
 ---
 

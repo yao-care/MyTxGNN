@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-22T11:41:39.966928+00:00",
-  "total_count": 237,
-  "matched_count": 219,
+  "last_updated": "2026-12-22T12:06:40.782246+00:00",
+  "total_count": 260,
+  "matched_count": 220,
   "news": [
+    {
+      "id": "9bb3fa772c7a",
+      "title": "Wanita parah ditetak suami guna parang | Sinar Harian - Sinar Harian",
+      "published": "2026-12-22T11:33:22+00:00",
+      "summary": "Wanita parah ditetak suami guna parang | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNURZN3J5NEN1MG9lMy01eXQxRVJQakVwM1FvQ1hXWHdiN0VNQm5KQWZGbUlkSFlqejZhV1BFY0ZreW9WNEZxY3NEVDdRRHhJeWZvU2tQeVlCRGVlWGI4TmxUdDhrNzlEbFd1Z3V4NWliWnNCYk5nNThzZEd5QUg0T3RXcUpMbUlSQ29nTDhhNXRwbEt1bkl1MHZDUHc3aHPSAVxBVV95cUxNeVRFSjNRTjBFSlJoM2tWN2JscFc4U0lTekNCQUxqMWItMWhNS3FHd01OcHJGb3hwTFNlQTlVQk10UFNmUUxvQlN6YXZCcEJJVVZhS1VlcnJucFpHQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7ea36c96b881",
+      "title": "Sofia, Sloane buru tiket ke undian utama Terbuka Australia - Harian Metro",
+      "published": "2026-12-22T11:14:56+00:00",
+      "summary": "Sofia, Sloane buru tiket ke undian utama Terbuka Australia&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGdvMVdOYnc3Sl81WE5aRDE1cFhWZEVnaktvWWtHSnZTeExsSGI0LTFyR1B3WTBwRVRzcGI3MmFFaE9jSWlwTmVqQl9TanpIYVZuSE4zaEFFODd3c1MxZlVQNnB4VDM1RGpiQ0hxa0lyT0gzdkZ4UVE5eTNCVW55dndwd3AtbVdKc1NjOHBUWmZwQkFrSTZLZ2kwUUxFZlhBNXNnWGxFR2lnQ1ZNbmpB0gG0AUFVX3lxTE5FelFlOTV2Zk9JX2hiTDdtYURKVG1PWTBSUy1LRURVODU2SGdjTkFNQV9zalgweXJDUE05QzZ4UnVyeEloTjgzQTRyazNtWFBJaXYtM2syY0hpX2hzQkR2LTVIR0Y2dkk3Y3duUGI4U2ZQS095Wl9oQXpqR21zN01NWndIc3hRRmZmQ0VzQXBSUTdxZTJPUHRaMjVVQ1JUWnMxVXZ6VnhOS2NkMEZPaDZXejhlTA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "f4f52f606f4a",
       "title": "Female Circumcision In Malaysia: Respect Religious Differences, Uphold Medical Ethics, And Protect Our Children — Dr Syed Abdul Khaliq",
@@ -12,6 +38,32 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/female-circumcision-in-malaysia-respect-religious-differences-uphold-medical-ethics-and-protect-our-children-dr-syed-abdul-khaliq/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "788048c2dae7",
+      "title": "Kemalangan kenderaan dan motosikal, seorang wanita cedera",
+      "published": "2026-12-22T08:38:32+00:00",
+      "summary": "Kemalangan kenderaan dan motosikal, seorang wanita cedera&nbsp;&nbsp;https://utusansarawak.com.my/",
+      "sources": [
+        {
+          "name": "https://utusansarawak.com.my/",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcjNBUEJHQUpjcThtRXZJenZQQnd0YjEzeXhmQ0hiTG5jVFVuLU04YmFaRC0xTVNWMDFpTXdCUWxmcVRLNWlBVUJXZzBrZFpKV2lSZDRSdi0ydGVpbWo0QmZiVUQzZWtKWnRZT2o4NGJzLTR2SnNkcWJfU0c1TGdhd0otOHVSN1JYODNYbDhWOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "893cccaa4c83",
+      "title": "Warga emas 70 tahun cedera ditimpa kayu di Rumah Panjang Kerabai, Ulu Rimbas",
+      "published": "2026-12-22T08:27:25+00:00",
+      "summary": "Warga emas 70 tahun cedera ditimpa kayu di Rumah Panjang Kerabai, Ulu Rimbas&nbsp;&nbsp;https://utusansarawak.com.my/",
+      "sources": [
+        {
+          "name": "https://utusansarawak.com.my/",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeXJyN1laRktoMndmZVRoMVBYNGtEb3paZTA2THE1SU9zNTN0WDhaeTBOS3JPNWw5WDhQUGFQbW1nR284UWwxQ0JsazFFZ0pyR1JqNUtwQW9zT0xwTmlDRFhGM19rRG9kUFVmU2lIbkhoaWhNSjBydENUOHQ5RkF2d2ZYZWtaaFdvOFZLaFhFWkotV094YVAtQ3Zwd1JoLXRuMEFFUHpaWm0?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,6 +82,19 @@
       "matched_keywords": []
     },
     {
+      "id": "e7e24ec736af",
+      "title": "Takiyuddin cedera ringan, terlibat kemalangan motosikal di Bukit Tagar - Malaysia Tribune",
+      "published": "2026-12-22T08:13:40+00:00",
+      "summary": "Takiyuddin cedera ringan, terlibat kemalangan motosikal di Bukit Tagar&nbsp;&nbsp;Malaysia Tribune",
+      "sources": [
+        {
+          "name": "Malaysia Tribune",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWszWHJYY2hXUmttV2JsZ013Y1VfWVp2WjdNVTJqSUp2UFJ1NVRjMFhnMGFSV1FKNVNCWUwyRXZDbHlNT2xyWkRDUDRCc1laWERqbGUtTS1oa2tNc0Z4R2dnM1NVTEZUQjdObE1oOS1vaDZ1VVdLRUNZdWJPM2RTMUlNa1BlMnhKb2tfUW9UNlhTcW4tUkNXTGxzeHVHdE50?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "5248c7b02b06",
       "title": "KPKM Mulls Compulsory myGAP Certification As Pesticide Residue Violations Rise",
       "published": "2026-12-22T08:00:00+00:00",
@@ -43,14 +108,14 @@
       "matched_keywords": []
     },
     {
-      "id": "5bafab232c89",
-      "title": "Advanced Vascular Centre proposes community talks on varicose veins",
-      "published": "2026-12-22T07:18:29+00:00",
-      "summary": "Advanced Vascular Centre proposes community talks on varicose veins&nbsp;&nbsp;DagangNews",
+      "id": "aa22fb8ec5aa",
+      "title": "Takiyuddin cedera ringan dalam kemalangan motosikal - Kosmo Online",
+      "published": "2026-12-22T07:53:00+00:00",
+      "summary": "Takiyuddin cedera ringan dalam kemalangan motosikal&nbsp;&nbsp;Kosmo Online",
       "sources": [
         {
-          "name": "DagangNews",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbzJPbnJnVHpDeEZIOGFfVGdVbFNiVUE0aW5iajJXb1V3QlJCczNyejRGSjA4YkRCWnlCTXV0aHh3TkU3U1Y0SzhaRGw3UDNsT3J6Y0t6QVBuaG95ZmV1cVJubXBZdWRobmprbE9RTTdsb1p1X3BoNmtrbzZWNkVXZXpvUnJqT1ZRR2JUc1lFb1pRRVhRMTN5aEhKdnFqSjBFMGxyV082TmlvRVU3cjIzTHhuVQ?oc=5"
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2RNT0RUc1VGMXd6eDBNSHpoX01TWjhmQV9IbmtWRDR5a1ZwM3VGaWRHTjFTSGJTMlBsUmdjTW9jTXRRVzVITnY4ZVRxU055WTUzczRaMmp6QXZEOThLdTR3dXZLQWpnTE9rR283R2RQeHI3TmdhcmZTbDZ3YWlSYkswSzFqak42aVBCYlVvNzdYUQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -64,6 +129,472 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/the-architecture-of-health-beyond-voluntary-insurance-and-mandatory-taxes-forging-malaysias-health-care-middle-path-part-4/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a1b3e7bc1158",
+      "title": "Beberapa bahagian usus pecah, saluran darah utama koyak selepas kemalangan mesin pemotong bata.",
+      "published": "2026-12-22T05:30:36+00:00",
+      "summary": "Beberapa bahagian usus pecah, saluran darah utama koyak selepas kemalangan mesin pemotong bata.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOEtEQmJKRlkwRWF0R0NXaGI2SnJWUWZ2cWdaMnFvQ3BQZkVmdHdmOFd5aEpEbExyZlZzbmJfbVhnM2hEUGZldVJNckZ1MmI4ZWxMU0pqWHV3VHFHbWhOVTlEYWk2aWF1bzhPUzdOTnRFNlhMaEFLX0pnVFdKVVZULW9hMWFWbWZWbFZLQnNHZkg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f7f1b50843d6",
+      "title": "Wanita cedera ringan dalam kemalangan kendiri di Jalan Lanang",
+      "published": "2026-12-22T04:13:41+00:00",
+      "summary": "Wanita cedera ringan dalam kemalangan kendiri di Jalan Lanang&nbsp;&nbsp;https://utusansarawak.com.my/",
+      "sources": [
+        {
+          "name": "https://utusansarawak.com.my/",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZHB3ODA4cUstajIzMjJqb2lkbDVzQ2N4R1FLc2Fhb091RUs2Z2VkQlFXQ19uR2pYaXBjZG1USG4waThoTG12aDU5Um83eUxkdC0yRnlrbHFzTmdxLWI2RE1BbTFNLTFfeTZQdjZROXIyRFZZT2RMSjhHRHEtMXdRZ05pdEJuNy15VEZGUEhuZUF5OGY2cHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ed01431eee15",
+      "title": "Open Letter: Is This How MOH Speaks Of Its Doctors? — Dr Timothy Cheng",
+      "published": "2026-12-22T03:30:00+00:00",
+      "summary": "This isn't about doctors vs PTDs. I've worked with good PTDs who understand hospitals and fight hard for staff. This is an attitude problem. It is the instinct at the top of MOH to defend the system to Parliament rather than the people who keep it running. The post Open Letter: Is This How MOH Speaks Of Its Doctors? — Dr Timothy Cheng appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/open-letter-is-this-how-moh-speaks-of-its-doctors-dr-timothy-cheng/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b26aba4efad9",
+      "title": "MMC Prohibits Doctors From Performing Female Circumcision",
+      "published": "2026-12-22T01:35:00+00:00",
+      "summary": "The Malaysian Medical Council has prohibited doctors from performing female circumcision, described similarly as female genital mutilation or cutting, saying it's not a medical procedure, has no health benefits, and complications have been reported. The post MMC Prohibits Doctors From Performing Female Circumcision appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/mmc-prohibits-doctors-from-performing-female-circumcision/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1366484db7b6",
+      "title": "Tubuh lumpuh impian utuh - Harian Metro",
+      "published": "2026-12-21T22:45:19+00:00",
+      "summary": "Tubuh lumpuh impian utuh&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBidVQ2QkpiTlRScVliZ3dCNXBRVXhqSHZnZGNsdUVLZFVZMk5Xd1FwRVp1SXBtOUJKNWxLM0hXeGhJVFc3Ym16TlVaNnd6SzRURnRVUXduU3E4em9sOVpuZF9NT2lBNGpVUDM4QmtxUTA4cWo5TGdqQURTNVrSAYIBQVVfeXFMUGtUZHRReVZJaGJ3WmZMbUZ2aUd2aWR6dUJ2bTdrMzJhdVhfRV9PSjlNempvQW1DY2tESW5fMVMwTWFFNzZacWQ5YTlzTGZMcjBycHZTd2w5c2ZHT2Q2M2ZZOFp6SXRpVTB2WkV3VDdjUDBub2UtdXc4T1RDVV82cEszQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "10a51dbac618",
+      "title": "Kedua-dua petarung itu berbalas tumbukan, mengakibatkan kecederaan bersama, dan kedua-duanya rebah ke tanah seperti dalam filem aksi.",
+      "published": "2026-12-21T16:37:16+00:00",
+      "summary": "Kedua-dua petarung itu berbalas tumbukan, mengakibatkan kecederaan bersama, dan kedua-duanya rebah ke tanah seperti dalam filem aksi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdXVtSW1yUVFZXzM0dy1EanZmOEs0OFZWbjJfTWVNSUN6SmhhU3Ryamk4cGN4ZlpnckMyQlp2Qk1PRjROb1V6TWlaOTVKcmhqZzBCX3FKQW5mYkFaTXVXa0RoV2NabjhqeDdfUFdsQ09fcUQtUEhoMDE2dXJJVERTTldNUm5NZlJqSVU2cWpiSXZEVi1VdmRCMzZmZHZpdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b471d4aee93a",
+      "title": "Jabatan Polis Wilayah Dong Thap menganjurkan program derma darah sukarela.",
+      "published": "2026-12-21T13:35:52+00:00",
+      "summary": "Jabatan Polis Wilayah Dong Thap menganjurkan program derma darah sukarela.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLS1aS3MtS09sblBhajF0QTNsWnBzNFRoTUJhbDgxRnVQWHlGUGdPcC1ZblZPc3ZlNUgxUFdidXNrUExsNVNaLXI1SWNERzl0eFZxQ3dEWlp2eWZwV2J1X0xpZjZYMDQ5SmVqczlwNmFjNGJtM3NTVHV0SExYcnJYYjdXMzV0eUU1UGhlRWt5R1puRmla?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ed933ee17290",
+      "title": "Keganasan mediastinum yang jarang ditemui ditemui semasa sakit dada yang berterusan",
+      "published": "2026-12-21T12:17:08+00:00",
+      "summary": "Keganasan mediastinum yang jarang ditemui ditemui semasa sakit dada yang berterusan&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXhTNDhLVko3RjRsZGp2Yi03MU9wYzJDQmdrdTdCbVhMMHYxN2hPY1JsOUQxMlcwYWtGUzZkWjZrUWdodVZ4aTJ4VEJuczRINUFXN05QbUk5WU5MSjh4anRwUE5lN0NvUXoxNlh3c3NDMU1LQWZLQlJWNHNzOEFXQ0oyeEs4Z2ZEd3h4ZGZEUG5ESFhoS2ljRlFpMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4c56d1411f81",
+      "title": "Wartawan derita penyakit CML terima sumbangan Tabung Kasih@HAWANA - Malaysia Tribune",
+      "published": "2026-12-21T11:04:10+00:00",
+      "summary": "Wartawan derita penyakit CML terima sumbangan Tabung Kasih@HAWANA&nbsp;&nbsp;Malaysia Tribune",
+      "sources": [
+        {
+          "name": "Malaysia Tribune",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPejdlNVl5Umxtc09fWXB5YXMzYndkajl1RHN5ZkxtUi1NdzZudzRNdXUxS3F1dm1OQ3FBbjhzOFZfWjZ5UXpjRE95XzBCT3psYy1nN3N1emd4N0ZxZ2pYVUtJZ1UyRmMzZGh5c1l4TXltM0FWWW9ZdE52MVFPN2hqS1c5eWdtMnVsSGQwVVZsQmhCSWRBNlhwNFVn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e5999140c564",
+      "title": "China: Perkhidmatan untuk menyokong pelajar yang tidak hadir ke sekolah buat sementara waktu sedang berkembang pesat.",
+      "published": "2026-12-21T10:52:48+00:00",
+      "summary": "China: Perkhidmatan untuk menyokong pelajar yang tidak hadir ke sekolah buat sementara waktu sedang berkembang pesat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejREWWZULTN6d1h0ZE5vY0d5Ukd0dk1FdkRmNVZBODgwem9ZRnA5aF84aF9DVGgxZ2otdHZ3d2tTTkp0V1AzV09BVFFydEhFa0x5WHdZcjVDVzIta0ExODhtSFd5aGhvX0JrUmRmS1VKMmt4ZzJOLUF6WUpyMEFxV1d0emJSUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a7e5059f767a",
+      "title": "Rawatan kecemasan telah diberikan kepada pesakit asing yang menghidap infarksi miokardium akut, yang nyawanya berada dalam bahaya kritikal.",
+      "published": "2026-12-21T10:41:40+00:00",
+      "summary": "Rawatan kecemasan telah diberikan kepada pesakit asing yang menghidap infarksi miokardium akut, yang nyawanya berada dalam bahaya kritikal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWdkdndxZDhxN3k1NVhkeFlNeEttYnpXRVNGZ3pWTWxUQl9YNUJJNzdDTlVESnFhWWlmQTdub2RSVmhHUHU1cWNLUUpDQkE4VjdFelotTjUtN2NsMlpzZDBKU21Dc004eldieG1BOGppRVFCVXlZc2xFWXVYNms1LTFmUnhadmktQ3BTZkRIYVdvZjZPUHFOS3F3Ung5RjdKRVAyWUFJSXEzZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9e5ddb2265f0",
+      "title": "Kementerian Kesihatan telah mengeluarkan garis panduan terkini mengenai pemantauan jangkitan aliran darah yang diperoleh di hospital.",
+      "published": "2026-12-21T10:36:12+00:00",
+      "summary": "Kementerian Kesihatan telah mengeluarkan garis panduan terkini mengenai pemantauan jangkitan aliran darah yang diperoleh di hospital.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVhpdVBjRGF5TlRGTHFMU05zejNaM0k2OWRBeVRrTVpoWU91OXVpaFVscUhHcTNRcDM3Tmxvejgtd1RkT2ZVOVZJSHhYck93M3ZyNmFMZC1NNXdydS1LWG03NHFRTVJFQjdya3FlaXlTQmdKVDBKYVJkazhiWjZtYVpoZjJ3UTNSeE1QLThoaldqUlZmNVhscHZpc0c4ejZRNWNj?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "01157d156d13",
+      "title": "Why Have We Shut The Door To Early Intervention For Children With Disabilities? — Dr Amar-Singh HSS, Prof Dr Toh Teck-Hock, Wong Hui-Min & NECIC",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "We appeal to the government to restore full access for young children with disabilities and their families. The post Why Have We Shut The Door To Early Intervention For Children With Disabilities? — Dr Amar-Singh HSS, Prof Dr Toh Teck-Hock, Wong Hui-Min & NECIC appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/why-have-we-shut-the-door-to-early-intervention-for-children-with-disabilities-dr-amar-singh-hss-prof-dr-toh-teck-hock-wong-hui-min-necic/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7410e6ded45d",
+      "title": "Menjelang 2027, 86 piawaian Vietnam dalam sektor penjagaan kesihatan akan dibangunkan.",
+      "published": "2026-12-21T06:15:03+00:00",
+      "summary": "Menjelang 2027, 86 piawaian Vietnam dalam sektor penjagaan kesihatan akan dibangunkan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWxwOEN3U3JMbXpaRDBRQTlkbU9sdTJ3RldMaHdydHdnZEJEZjM3eFI1eVdfV0c2S1Mta241c3NEeFprUVdpZnRndDg4alhqZXZjcG1FYUU1SC1ONjlPUHVLZEVMNjZGNVQ2em9xMU4xVWVkVkRuMWZURUdZZHJzelNoYUxab1hEbko3UFZLVjR5REU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "617bb8560bae",
+      "title": "The Architecture Of Health: Rethinking Financial Sustainability In Malaysia’s Universal Health Care Model (Part 3)",
+      "published": "2026-12-21T06:00:00+00:00",
+      "summary": "The state must transition from a passive regulator to an active investor, building robust public pension schemes, expanding universal health care subsidies, and funding state-backed, high-quality care. The post The Architecture Of Health: Rethinking Financial Sustainability In Malaysia’s Universal Health Care Model (Part 3) appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/rethinking-financial-sustainability-in-malaysias-universal-health-care-model-part-3/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9f5a3a6a73da",
+      "title": "Kemas kini berita perubatan, 21 Disember: Teknik Artisse untuk merawat aneurisma serebrum digunakan buat kali pertama di Vietnam.",
+      "published": "2026-12-21T04:33:15+00:00",
+      "summary": "Kemas kini berita perubatan, 21 Disember: Teknik Artisse untuk merawat aneurisma serebrum digunakan buat kali pertama di Vietnam.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWlPbG1jbTcyMGlVRXdhbTBVMTdDMmlDUERZUEhRc2xkU1Q0VW1yWDJGMXFjaEJ6a1RxLXhiU3FrWHV4cXVOa0xhWmlQMDRDcnlVMWlsRklkMDYxelNnNjN6dUJXVGh4UkFwOU5FNDFnMUM1VG5vMDVRNXJUQlFkdUVjazVWaERvUUd5U1h3aUNuTG9EaFUxRDduQm4tSVNkVG9oNE5TUmp1MzBkTVNqVEtjd2ZPaXA0OXVNN3psMkNtZkpv?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fcedb1578003",
+      "title": "Severe Doctor Shortages In Tuaran And Beaufort Hospitals",
+      "published": "2026-12-21T03:40:00+00:00",
+      "summary": "Severe doctor shortages are reported in Tuaran Hospital and Beaufort Hospital. Tuaran Hospital only has 20 doctors, half of what it used to have. Doctors in Beaufort Hospital's O&G and surgical departments are on-call EOD or for up to six straight days. The post Severe Doctor Shortages In Tuaran And Beaufort Hospitals appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/severe-doctor-shortages-in-tuaran-and-beaufort-hospitals/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5bf443467a5d",
+      "title": "Metformin Downgraded In New US Guidelines For Type 2 Diabetes",
+      "published": "2026-12-21T02:00:00+00:00",
+      "summary": "After decades of dominance, metformin has been downgraded to third-line therapy in ADA's 2027 standards of care that say SGLT2 inhibitors and GLP-1 RAs should be \"considered first\" for type 2 diabetes because of their benefits in preventing CVD and CKD. The post Metformin Downgraded In New US Guidelines For Type 2 Diabetes appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/metformin-downgraded-in-new-us-guidelines-for-type-2-diabetes/"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        }
+      ]
+    },
+    {
+      "id": "fd0bd27a8b11",
+      "title": "Seorang budak lelaki berusia 15 tahun perlu menjalani dialisis seumur hidup; tiga tabiat \"maut\"nya telah membuatkan ibu bapanya tergamam.",
+      "published": "2026-12-20T22:52:31+00:00",
+      "summary": "Seorang budak lelaki berusia 15 tahun perlu menjalani dialisis seumur hidup; tiga tabiat \"maut\"nya telah membuatkan ibu bapanya tergamam.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUd1Mk9pcEZ0TTNRUzZHZEdpaHFoN2xDdWRlX2txQmZ4NTd0ZEh2RWxRaFdISlUtX1l2NUtuM3h1d1VRNGtUTHBwSDRiWDI2WS1YdnBTQXJ5S2V6djZGa2NFeXJKQ0RDOC02OEM3ZU41MjNLcTRoYkJJZHRkWmwySE92UGNnamVLc25CVGRpOVhWYmxVRi0tOFZPQlktMTNpZ3BuNDY0NXVoZEQ2eHk0MWVsOEoxNEdp?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0a71eca8ec18",
+      "title": "Pencegahan dan kawalan proaktif penyakit berjangkit dan HIV/AIDS.",
+      "published": "2026-12-20T20:08:09+00:00",
+      "summary": "Pencegahan dan kawalan proaktif penyakit berjangkit dan HIV/AIDS.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM2RNLTR3cXBrVEJPTThtTWNlSEItQy01ZlVqd3ZWUXlmUFNCYkRaU2g4UzVxSGRxd0hndUxGRjBnbkh5YWVMUXJ1MWw3VUlBSEQ2MlhMNE9GeTduSEdvVzIyMTRESzNGZno5WnE4ZFlJd29YZUZwQmVJU2dTc1FEWldn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3e19cc8a7f98",
+      "title": "Disahkan menghidap kanser hati tanpa diduga walaupun fungsi hati normal.",
+      "published": "2026-12-20T13:11:55+00:00",
+      "summary": "Disahkan menghidap kanser hati tanpa diduga walaupun fungsi hati normal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2xQbHJNY3h2SWdWX0ttd3FoOTlCZjktTGtNS3J3Q3hvZ0ZLVWRDSGRYWk9BYlhQaUp4TW9IaXV5bTZuUVpXaDhwbGtSckNURFpheU5HZDZGamJrTDNDRGtSRjlNQS0wSGlJem4yUy1SYmRXb1dGSHp3SkZFVkRvdjBaTlFCelN1NFdEWmtvM0U3Zw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "383503ffb6b6",
+      "title": "Troponin ng/L kepada ng/mL: Tukar dan Bandingkan Keputusan - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-20T02:44:31+00:00",
+      "summary": "Troponin ng/L kepada ng/mL: Tukar dan Bandingkan Keputusan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUEl4STVNUkwzTTd3bHg0ZlMxSnZERWozektHMlZ5dDNweVNkT0Z1WW51M3lMRXhIcktaWjJvaG8zRW1mNVh0QUJzTVBFci01TzMzS045RkEyeGRrel92eVE1M3dNV3Q4NU80OUQ4Q1lFUVZTc3NGUk1yVlVsUTVtWldKc1VtaEQ1dUtWZ1VoNncteDE5UVJaQThoT0pLZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "67a4ca996a0f",
+      "title": "Bangun dengan lelehan kuning dan melekit di mata anda: Tanda penyakit berjangkit yang boleh merebak ke seluruh keluarga.",
+      "published": "2026-12-19T23:42:47+00:00",
+      "summary": "Bangun dengan lelehan kuning dan melekit di mata anda: Tanda penyakit berjangkit yang boleh merebak ke seluruh keluarga.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHNFbS1mRkxwbjM4Z3NoVkdXQ1R3TTBwRkZqRFNlWFVyM1BFVl9yTmhUaS02UGhJVDl5dHVySnlXek1rNFNVR2JGamVuS2t4bHhlb0FHLTJyemNraEVsU2NOVzNzRHE4dUtXenhjWFFVTzZOTUVQQ0ZkSHMycE9IZ1NlUUlhOE9NdDVianptN1BjLXRsQ0JJNmRR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "81319de06600",
+      "title": "Bilangan jangkitan HIV baharu di Hai Phong telah menurun.",
+      "published": "2026-12-19T15:39:30+00:00",
+      "summary": "Bilangan jangkitan HIV baharu di Hai Phong telah menurun.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZYkpLek8yVExZVDRQcVJvdlM0Q1VESTFrWGxhUUxCNFRWN1QxdE42OS1mYXZPLXUxRUppQnRDR0IzellfNkkyZVBkRk9EaDNjdnk0Q3BVeTBJd1o0Q2ZVNm9JUUNSV3g0azQ5YzNmdFJ1QQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "13f55203ad87",
+      "title": "Ramai orang memerlukan pemindahan hati kerana mereka memandang rendah risiko hepatitis B.",
+      "published": "2026-12-19T14:07:03+00:00",
+      "summary": "Ramai orang memerlukan pemindahan hati kerana mereka memandang rendah risiko hepatitis B.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmRoSGJwUXU4ZnYwcnNvU3pzOU00OUhIcERoV1puSV9GWk95aEwweHNNSTNuVmkwd1hFMEZoT0NNS25JMGZlcHoxZm54dnFmTkg3M2lVNC12WUVENjBmNTlvdFlfTFVHU0JqcXpfNUluUlNYU3ZFZWpVbzg3OTBoNjFScHk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitis B"
+        }
+      ]
+    },
+    {
+      "id": "c86e0791137d",
+      "title": "Hospital Universiti Perubatan dan Farmasi Can Tho, dengan kapasiti 1,000 katil, akan memulakan pembinaan fasa 1 pada tahun 2027.",
+      "published": "2026-12-19T12:57:04+00:00",
+      "summary": "Hospital Universiti Perubatan dan Farmasi Can Tho, dengan kapasiti 1,000 katil, akan memulakan pembinaan fasa 1 pada tahun 2027.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMzJMcU5fUUdXLU03Tm9GU2tKVDJTbVJNeTQwZkxXVjZUd3ROM3JZSzFScS1USWxsSkdYem1vOEJFT1FiZVo2YkpfZWNJbTU2enQ2T1hwZVNRaXpMWGoyUDBQU2JwOS1oUXpvSmJiZ1VVcHdheEFDOXMzcXNYcUI1ZlR6Q2gtMFpxX19RODdnWURxWDRiNGluTE9BLWFvRU1sNEt6Skd1LXN3cVlFbzhYNDVDUnQwcWpyTVpN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1244c45319dc",
+      "title": "Ujian darah baharu membantu mengesan 89% kes kanser kolorektal.",
+      "published": "2026-12-19T11:21:30+00:00",
+      "summary": "Ujian darah baharu membantu mengesan 89% kes kanser kolorektal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWRRZEpmc3dqQ3FxRTJOYlJWSnRYS1JWa1FFeEdYMUxpVndxbVlNVEg2RjRMNXpUamZuWkdFWnlMU2M2SUtpS2J4b3MtT3Zjck9yY3VaYnNWS1huYXhuMHhRZG45eUFLVDJVUUdWLUNseHVRZVhFa3p4cFU2YWNSVWF1d3c3YS1vaVI3Z215M1VyeEIzazZEU1E2VzM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "613d5a370aa5",
+      "title": "Jabatan Insurans Sosial wilayah Lao Cai telah meminta peruntukan bajet tambahan hampir 184 bilion VND untuk pemeriksaan dan rawatan perubatan insurans kesihatan.",
+      "published": "2026-12-18T09:54:20+00:00",
+      "summary": "Jabatan Insurans Sosial wilayah Lao Cai telah meminta peruntukan bajet tambahan hampir 184 bilion VND untuk pemeriksaan dan rawatan perubatan insurans kesihatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV29fYlJteG5KRlRBVWxPSzRfVkNjTU1YSUd5dWJVMFJ5eFJwV0FicjVPcGZENUp2TjdUSi1PbjJBRVBCX3dscmhJU3FCYlI3RXRCbnBQR0VyNFhUaEUzNjVXOGpVV0c0UmEtaXotVjZDZmFzaEVrV19CX2RvV1gzbkdxOS0wa25id0JjY1JGa1owNDRMM01kZkNhSTFXY0lyaE85djJsWDE2akk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "38145b9002ef",
+      "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
+      "published": "2026-12-18T08:00:00+00:00",
+      "summary": "The NHF offers Malaysia an opportunity to reform health care financing, improve efficiency, and mobilise new capital without immediately imposing additional financial obligations on taxpayers or the government. The post A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/a-national-health-fund-financing-health-care-reform-without-increasing-the-governments-financial-burden-dr-mohamed-rafick-khan/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5ae681a291c0",
+      "title": "Tonton program nasihat 'Ensefalitis Jepun: Peringatan Zaman Persekolahan'",
+      "published": "2026-12-18T07:35:14+00:00",
+      "summary": "Tonton program nasihat 'Ensefalitis Jepun: Peringatan Zaman Persekolahan'&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc29aSWk3X19xejdsT1MxcVp2Z2ZVZzBVZjZjZmVhVVJkWmp0cjUtUTJvdE9kOEJfTVhfWmRYM3ctWkpjcTZWWFhjdk9ySFpoZ0RYdFRLanFoNmZhcVZpV0g0SDdnWFU5UHF5STJ2LXE3VkJCRU5QalZfUW9ubWxiRFRiUjRxQXJETWxCbmE3V1VfNlNvOTBzYV9kSQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d425511aaa88",
+      "title": "10 Berita Sains Paling Menarik 2026",
+      "published": "2026-12-18T07:08:50+00:00",
+      "summary": "10 Berita Sains Paling Menarik 2026&nbsp;&nbsp;Amanz",
+      "sources": [
+        {
+          "name": "Amanz",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5PenJrVUJ4djQwcVZiVHNReV9US1ROa1Z3YlpvSnZfMV9yRWNxQ3NsVWVJd1dneVB5WTVMZ19YNGQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "680569f7efed",
+      "title": "Akses Perkhidmatan Kesihatan Kunci Mengakhiri AIDS Menjelang 2030 - Unit Komunikasi Awam Sarawak (UKAS)",
+      "published": "2026-12-18T03:24:54+00:00",
+      "summary": "Akses Perkhidmatan Kesihatan Kunci Mengakhiri AIDS Menjelang 2030&nbsp;&nbsp;Unit Komunikasi Awam Sarawak (UKAS)",
+      "sources": [
+        {
+          "name": "Unit Komunikasi Awam Sarawak (UKAS)",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1WkVidFQtTEYtTVVoUmlvbWFNOUdZY0tCN3cxSnp0akRHclFYb1MwdGdCRGg1Qk04bk5HY1R4RkZ6V2xFSEJfLWdZaWl0dU54Rk1QZjZUSEE3d2R3c3Itck55d3I0dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "61b2b447d346",
+      "title": "Carta Warna Urin: Punca Setiap Warna pada 2026 - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Carta Warna Urin: Punca Setiap Warna pada 2026&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXJGQlpESVpITFh1ZW1BWGx6b3FlUXhiSTkzdGEzZURQd2swMG9CMUhkMzlTZGxLakhKN3d5bVJQcnhiSVA4TUhrajNMY3RINGlfTjV4b0FINnlCVkJYMXl2RXBzc05EUEtCS2lRYnlfTnJ4bVVIc1BzMzNnNEgtZFVRT1dSenRHZDNlV0twaHo?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d4099d97959d",
+      "title": "Jabatan Logistik Polis Wilayah Quang Ngai telah menyelaras penganjuran Program Sukarelawan Musim Sejuk 2026.",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Jabatan Logistik Polis Wilayah Quang Ngai telah menyelaras penganjuran Program Sukarelawan Musim Sejuk 2026.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFBTMnRlcExSRWw2NmJQUG4tWGM0WjJsMzZiVURKNjFNNmROVVJUZy00eWIwLUlUV2NmcUtDZjNtZWlWMGc1NF9sdDh5VWs1ejJPY20tTG1FemZIdDBsdHE4UEN2cHBQNTlwSm8takxBN3Z1SkdWN084ZWJIRU9WM3Rqb3RYMzhWSmp5d0IxY0Vyc2ZNalRPS2xNYTNrN01XNl9uMnJjb0xiNU5aanNtbFRGMHFTU2dodGc2Q2RxRzM?oc=5"
         }
       ],
       "matched_keywords": []
@@ -107,19 +638,6 @@
       ]
     },
     {
-      "id": "ed01431eee15",
-      "title": "Open Letter: Is This How MOH Speaks Of Its Doctors? — Dr Timothy Cheng",
-      "published": "2026-12-22T03:30:00+00:00",
-      "summary": "This isn't about doctors vs PTDs. I've worked with good PTDs who understand hospitals and fight hard for staff. This is an attitude problem. It is the instinct at the top of MOH to defend the system to Parliament rather than the people who keep it running. The post Open Letter: Is This How MOH Speaks Of Its Doctors? — Dr Timothy Cheng appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/open-letter-is-this-how-moh-speaks-of-its-doctors-dr-timothy-cheng/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "17fc18574bc6",
       "title": "Hazeman Huzir Didiagnosis ADHD Dan GAD, Minta Jangan Kaitkan Masalah Mental Dengan Iman Lemah - “Hidup Macam Ini Penat”",
       "published": "2026-12-22T02:33:25+00:00",
@@ -137,129 +655,6 @@
           "keyword": "ADHD"
         }
       ]
-    },
-    {
-      "id": "b26aba4efad9",
-      "title": "MMC Prohibits Doctors From Performing Female Circumcision",
-      "published": "2026-12-22T01:35:00+00:00",
-      "summary": "The Malaysian Medical Council has prohibited doctors from performing female circumcision, described similarly as female genital mutilation or cutting, saying it's not a medical procedure, has no health benefits, and complications have been reported. The post MMC Prohibits Doctors From Performing Female Circumcision appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/mmc-prohibits-doctors-from-performing-female-circumcision/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "01157d156d13",
-      "title": "Why Have We Shut The Door To Early Intervention For Children With Disabilities? — Dr Amar-Singh HSS, Prof Dr Toh Teck-Hock, Wong Hui-Min & NECIC",
-      "published": "2026-12-21T08:00:00+00:00",
-      "summary": "We appeal to the government to restore full access for young children with disabilities and their families. The post Why Have We Shut The Door To Early Intervention For Children With Disabilities? — Dr Amar-Singh HSS, Prof Dr Toh Teck-Hock, Wong Hui-Min & NECIC appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/why-have-we-shut-the-door-to-early-intervention-for-children-with-disabilities-dr-amar-singh-hss-prof-dr-toh-teck-hock-wong-hui-min-necic/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "617bb8560bae",
-      "title": "The Architecture Of Health: Rethinking Financial Sustainability In Malaysia’s Universal Health Care Model (Part 3)",
-      "published": "2026-12-21T06:00:00+00:00",
-      "summary": "The state must transition from a passive regulator to an active investor, building robust public pension schemes, expanding universal health care subsidies, and funding state-backed, high-quality care. The post The Architecture Of Health: Rethinking Financial Sustainability In Malaysia’s Universal Health Care Model (Part 3) appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/rethinking-financial-sustainability-in-malaysias-universal-health-care-model-part-3/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d66942a861d3",
-      "title": "Ceddy Ang Anggap Individu Berwajah Menarik Lebih Mudah Dimaafkan – ‘Bakat Tak Seberapa, Tapi ..’",
-      "published": "2026-12-21T04:24:30+00:00",
-      "summary": "Ceddy Ang Anggap Individu Berwajah Menarik Lebih Mudah Dimaafkan – ‘Bakat Tak Seberapa, Tapi ..’&nbsp;&nbsp;OHBULAN!",
-      "sources": [
-        {
-          "name": "OHBULAN!",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT25VX191YnZ4dXhhN1RvQVVjbGJvR2JuWVBsMXlrS1JpQ0RrQWppZlNYSlM3TVBZbk9wYy1FWVVqRDZGWWJBeG9MSlc4QXRTM0gxajJWQ3ljYldHYTRQSkdSMURsOGJBek9MUnhOMFFabk93RXFKQm9VUUswdlBNQjc4OFpRaEJYaVFUa21kZ01GYXpFcVB0bE5jeDY5c0dhVXB4WWJWeENZQ09PN3fSAbYBQVVfeXFMT3pQTnc1aFZtRzFWOHhjdXdZUEsyR0g4M2w2ODhpNXVodjVXaTl4UlppMmpxc1NXcXRDMzlxTlFGdUJxemVlMl96Z2ZOSHZodkhxRXdwVGctOGw5OXZuNGIydjEzN0pyODZnd3pVYlRBb1RnZllTUTBYYXJHQzZtcjlSLW5kSGtzZHBCTWpzSXJtdExuMGNmRlFLSHRiS0tzZFZhNVFlVzhhMDZ3OFNIWHh5Tm5EUnc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fcedb1578003",
-      "title": "Severe Doctor Shortages In Tuaran And Beaufort Hospitals",
-      "published": "2026-12-21T03:40:00+00:00",
-      "summary": "Severe doctor shortages are reported in Tuaran Hospital and Beaufort Hospital. Tuaran Hospital only has 20 doctors, half of what it used to have. Doctors in Beaufort Hospital's O&G and surgical departments are on-call EOD or for up to six straight days. The post Severe Doctor Shortages In Tuaran And Beaufort Hospitals appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/severe-doctor-shortages-in-tuaran-and-beaufort-hospitals/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c04b11093b9e",
-      "title": "Kayu Madang: RM14.6 Million a Year if Tipping Fee Is RM50 per Tonne - TV Sabah News",
-      "published": "2026-12-21T02:08:34+00:00",
-      "summary": "Kayu Madang: RM14.6 Million a Year if Tipping Fee Is RM50 per Tonne&nbsp;&nbsp;TV Sabah News",
-      "sources": [
-        {
-          "name": "TV Sabah News",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmJIdFFLQ25tajZDVGNscTA0TmRPNGpJbmcyMlA2TlNSSVF4dUFuOXdFelU4dzdXdUZXSlNfSWQyXzR0MVZFRlNTOXcxWHh0UWZUSkxjZFA1eFF6OHRqMXZ4V0tieXlIQllkMlJQTk50ZVhrMWd0MXcteWgyLXJIVjlaV0ltWjd4cVIwcHl2UlV1X3J5ZVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5bf443467a5d",
-      "title": "Metformin Downgraded In New US Guidelines For Type 2 Diabetes",
-      "published": "2026-12-21T02:00:00+00:00",
-      "summary": "After decades of dominance, metformin has been downgraded to third-line therapy in ADA's 2027 standards of care that say SGLT2 inhibitors and GLP-1 RAs should be \"considered first\" for type 2 diabetes because of their benefits in preventing CVD and CKD. The post Metformin Downgraded In New US Guidelines For Type 2 Diabetes appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/metformin-downgraded-in-new-us-guidelines-for-type-2-diabetes/"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes"
-        }
-      ]
-    },
-    {
-      "id": "222c36d9db5d",
-      "title": "Two killed after car plunges into ditch - The Sun Malaysia",
-      "published": "2026-12-20T01:42:15+00:00",
-      "summary": "Two killed after car plunges into ditch&nbsp;&nbsp;The Sun Malaysia",
-      "sources": [
-        {
-          "name": "The Sun Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUFuQWNGRjFBYl9WRjVZNUtxbURYY3BJTG9IZDQ2SzNfRHR6VDZpM3lsei12UWFGek5fUHFLZDlGczZGYXRMQU51SG5odmpHclEzYnlQVFpkOVA4RkFOMGdLMVk1dUtqNWFZcDhxbDdjeWxMaTIwUTRYNFVqOHJxUURwV2ZWVUdMT01iLXNnQWNlMUJCR0E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "64b6b02a5993",
-      "title": "1. 2,000 Lembah Pantai families receive 2027 school aid - The Sun Malaysia",
-      "published": "2026-12-19T08:43:23+00:00",
-      "summary": "1. 2,000 Lembah Pantai families receive 2027 school aid&nbsp;&nbsp;The Sun Malaysia",
-      "sources": [
-        {
-          "name": "The Sun Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWxZcHpFbzJ5RkFjX21CdFhGaFVBWWhMVmtFeWtjOG9BOGlWSFZFQk9PU1hVN051U05nWFpNQW1fazFmbUFWWTFOVmI2andxcC0xYTR0ZUw2aVVxTHZvNENSRktQZGRFZUdlRXlIQVlSNV9GVXEtMWpqZjhON1ZPcA?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "8774fd9a23b5",
@@ -281,45 +676,6 @@
       ]
     },
     {
-      "id": "28fbab377053",
-      "title": "Umno to stay in Unity Govt until term ends - Ahmad Zahid - The Sun Malaysia",
-      "published": "2026-12-19T05:57:11+00:00",
-      "summary": "Umno to stay in Unity Govt until term ends - Ahmad Zahid&nbsp;&nbsp;The Sun Malaysia",
-      "sources": [
-        {
-          "name": "The Sun Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWVUszNlU4M18tZFh0V2tnUlZ3dHRWajNzUWZGN3NMSGhxY2JuUEM4a2NDLVllRlptNV9tYWhvWEFsUzEyMkYtQUx5WElhbGxZUFRkTGNJaXdJUG56LVA0UVN4OENDM1pVa1hUVU5FRlNjWkpRcWJnZlZab3E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "34cc2480b983",
-      "title": "tags - Sinar Daily",
-      "published": "2026-12-19T02:33:05+00:00",
-      "summary": "tags&nbsp;&nbsp;Sinar Daily",
-      "sources": [
-        {
-          "name": "Sinar Daily",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUXpqeGFDM0tPeE9rVEtOOE5XdXlVazlkOUxGLXFqd3c3VmxSZklwZVkxQ2dNSzFJbmNfWFp6aEp6MTVCcmhTUFl0NTdyOU1CRUY1WWI3UVVKNXpaYjNMSUpNQ1hYeGM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "38145b9002ef",
-      "title": "A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "The NHF offers Malaysia an opportunity to reform health care financing, improve efficiency, and mobilise new capital without immediately imposing additional financial obligations on taxpayers or the government. The post A National Health Fund: Financing Health Care Reform Without Increasing The Government’s Financial Burden — Dr Mohamed Rafick Khan appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/a-national-health-fund-financing-health-care-reform-without-increasing-the-governments-financial-burden-dr-mohamed-rafick-khan/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "c1a6004e1c98",
       "title": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star",
       "published": "2026-12-18T05:44:00+00:00",
@@ -339,19 +695,6 @@
       ]
     },
     {
-      "id": "b5d375a4e5a4",
-      "title": "Government urged to adopt waste-to-energy after Kayu Madang fire - Daily Express Malaysia",
-      "published": "2026-12-18T04:04:03+00:00",
-      "summary": "Government urged to adopt waste-to-energy after Kayu Madang fire&nbsp;&nbsp;Daily Express Malaysia",
-      "sources": [
-        {
-          "name": "Daily Express Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0lvdkhqSGNHVjJyeV9ialBhT2VJMDJzRnktRU5LZVplcjZJdXh1ZmR3a0p5ejBEcEszNHdOUlRmSEowRmtCTk0zWk8zcXozaVZtU21ZMUZxNkhRVDVRSEVoQ2lVdUNrdGxBRFFSUUI5Z0N1aEtWTkUyZVJPN3hQVG4wQzhiaWFCaE5mb1dSeFFzZWdLQkJ0b0h4QTc4Z25YZmlTc1U1blF2bzZFZ2c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "ba2b3502fac2",
       "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
       "published": "2026-12-16T08:45:18+00:00",
@@ -367,44 +710,6 @@
           "type": "indication",
           "name": "febrile infection-related epilepsy syndrome",
           "keyword": "FIRES"
-        }
-      ]
-    },
-    {
-      "id": "3e19cc8a7f98",
-      "title": "Disahkan menghidap kanser hati tanpa diduga walaupun fungsi hati normal.",
-      "published": "2026-12-20T13:11:55+00:00",
-      "summary": "Disahkan menghidap kanser hati tanpa diduga walaupun fungsi hati normal.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2xQbHJNY3h2SWdWX0ttd3FoOTlCZjktTGtNS3J3Q3hvZ0ZLVWRDSGRYWk9BYlhQaUp4TW9IaXV5bTZuUVpXaDhwbGtSckNURFpheU5HZDZGamJrTDNDRGtSRjlNQS0wSGlJem4yUy1SYmRXb1dGSHp3SkZFVkRvdjBaTlFCelN1NFdEWmtvM0U3Zw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
-        }
-      ]
-    },
-    {
-      "id": "13f55203ad87",
-      "title": "Ramai orang memerlukan pemindahan hati kerana mereka memandang rendah risiko hepatitis B.",
-      "published": "2026-12-19T14:07:03+00:00",
-      "summary": "Ramai orang memerlukan pemindahan hati kerana mereka memandang rendah risiko hepatitis B.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmRoSGJwUXU4ZnYwcnNvU3pzOU00OUhIcERoV1puSV9GWk95aEwweHNNSTNuVmkwd1hFMEZoT0NNS25JMGZlcHoxZm54dnFmTkg3M2lVNC12WUVENjBmNTlvdFlfTFVHU0JqcXpfNUluUlNYU3ZFZWpVbzg3OTBoNjFScHk?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "hepatitis B"
         }
       ]
     },
