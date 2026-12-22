@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "ketorolac",
-        "display": "DB00465"
+        "code": "DB00465",
+        "display": "Ketorolac"
       }
     ]
   },

@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "mitomycin",
-        "display": "DB00305"
+        "code": "DB00305",
+        "display": "Mitomycin"
       }
     ]
   },

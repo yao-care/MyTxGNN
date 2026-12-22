@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "pentamidine",
-        "display": "DB00738"
+        "code": "DB00738",
+        "display": "Pentamidine"
       }
     ]
   },

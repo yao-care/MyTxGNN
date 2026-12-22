@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "vinblastine",
-        "display": "DB00570"
+        "code": "DB00570",
+        "display": "Vinblastine"
       }
     ]
   },

@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "goserelin",
-        "display": "DB00014"
+        "code": "DB00014",
+        "display": "Goserelin"
       }
     ]
   },

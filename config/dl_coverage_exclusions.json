@@ -1,0 +1,6 @@
+{
+  "note": "2026-12-19：check_dl_coverage.py 改成「沒有頁面的證據包也檢查」之後，這些證據包的 resolve_dl_drug 對到的不是同一個藥，不補預測、不產頁面。每筆附理由。",
+  "exclusions": {
+    "sodium_lactate": "DL 對到 Sodium acetate（DB09395）；sodium lactate 是另一個成分，之前誤產頁面，2026-12-22 撤下"
+  }
+}

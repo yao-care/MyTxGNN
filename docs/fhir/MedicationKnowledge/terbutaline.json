@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "terbutaline",
-        "display": "DB00871"
+        "code": "DB00871",
+        "display": "Terbutaline"
       }
     ]
   },

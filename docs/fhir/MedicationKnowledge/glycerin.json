@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "glycerin",
-        "display": "DB09462"
+        "code": "DB09462",
+        "display": "Glycerin"
       }
     ]
   },

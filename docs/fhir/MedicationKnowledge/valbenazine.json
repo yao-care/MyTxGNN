@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "valbenazine",
-        "display": "DB11915"
+        "code": "DB11915",
+        "display": "Valbenazine"
       }
     ]
   },

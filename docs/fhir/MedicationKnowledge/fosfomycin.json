@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "fosfomycin",
-        "display": "DB00828"
+        "code": "DB00828",
+        "display": "Fosfomycin"
       }
     ]
   },

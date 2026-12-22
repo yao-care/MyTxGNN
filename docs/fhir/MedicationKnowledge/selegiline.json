@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "selegiline",
-        "display": "DB01037"
+        "code": "DB01037",
+        "display": "Selegiline"
       }
     ]
   },

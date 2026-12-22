@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "loxoprofen",
-        "display": "DB09212"
+        "code": "DB09212",
+        "display": "Loxoprofen"
       }
     ]
   },

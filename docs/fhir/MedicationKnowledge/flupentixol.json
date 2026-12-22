@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "flupentixol",
-        "display": "DB00875"
+        "code": "DB00875",
+        "display": "Flupentixol"
       }
     ]
   },

@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "framycetin",
-        "display": "DB00452"
+        "code": "DB00452",
+        "display": "Framycetin"
       }
     ]
   },

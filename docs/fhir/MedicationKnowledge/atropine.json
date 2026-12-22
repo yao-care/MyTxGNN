@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "atropine",
-        "display": "DB00572"
+        "code": "DB00572",
+        "display": "Atropine"
       }
     ]
   },

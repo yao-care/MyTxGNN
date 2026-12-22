@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "pemetrexed",
-        "display": "DB00642"
+        "code": "DB00642",
+        "display": "Pemetrexed"
       }
     ]
   },

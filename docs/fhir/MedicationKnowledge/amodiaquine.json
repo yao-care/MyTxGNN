@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "amodiaquine",
-        "display": "DB00613"
+        "code": "DB00613",
+        "display": "Amodiaquine"
       }
     ]
   },

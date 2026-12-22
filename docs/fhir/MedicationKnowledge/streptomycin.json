@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "streptomycin",
-        "display": "DB01082"
+        "code": "DB01082",
+        "display": "Streptomycin"
       }
     ]
   },

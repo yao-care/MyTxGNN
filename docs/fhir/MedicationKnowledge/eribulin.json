@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "eribulin",
-        "display": "DB08871"
+        "code": "DB08871",
+        "display": "Eribulin"
       }
     ]
   },

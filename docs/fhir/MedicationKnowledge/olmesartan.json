@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "olmesartan",
-        "display": "DB00275"
+        "code": "DB00275",
+        "display": "Olmesartan"
       }
     ]
   },

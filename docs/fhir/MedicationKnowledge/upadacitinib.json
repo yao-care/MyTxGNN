@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "upadacitinib",
-        "display": "DB15091"
+        "code": "DB15091",
+        "display": "Upadacitinib"
       }
     ]
   },

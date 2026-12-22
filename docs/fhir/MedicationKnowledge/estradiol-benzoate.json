@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "estradiol-benzoate",
-        "display": "DB13953"
+        "code": "DB13953",
+        "display": "Estradiol Benzoate"
       }
     ]
   },

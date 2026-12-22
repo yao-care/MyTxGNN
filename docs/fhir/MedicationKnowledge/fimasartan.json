@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "fimasartan",
-        "display": "DB09279"
+        "code": "DB09279",
+        "display": "Fimasartan"
       }
     ]
   },

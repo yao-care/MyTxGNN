@@ -4,7 +4,7 @@ title: Medium Evidence (L3)
 parent: Laporan Ubat
 nav_order: 2
 has_children: true
-description: "61 ubat pada tahap bukti L3–L4 di laman ini (Malaysia), cth. Acitretin, Alprazolam, Calcipotriol, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat."
+description: "58 ubat pada tahap bukti L3–L4 di laman ini (Malaysia), cth. Acitretin, Alprazolam, Calcipotriol, dengan indikasi ramalan utama, pendaftaran NPRA dan log semakan bagi setiap ubat."
 permalink: /evidence-medium/
 ---
 

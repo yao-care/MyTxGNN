@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "prothrombin",
-        "display": "DB11311"
+        "code": "DB11311",
+        "display": "Prothrombin"
       }
     ]
   },

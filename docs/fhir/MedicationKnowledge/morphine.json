@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "morphine",
-        "display": "DB00295"
+        "code": "DB00295",
+        "display": "Morphine"
       }
     ]
   },

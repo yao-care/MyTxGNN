@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "sorafenib",
-        "display": "DB00398"
+        "code": "DB00398",
+        "display": "Sorafenib"
       }
     ]
   },

@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "ademetionine",
-        "display": "DB00118"
+        "code": "DB00118",
+        "display": "Ademetionine"
       }
     ]
   },

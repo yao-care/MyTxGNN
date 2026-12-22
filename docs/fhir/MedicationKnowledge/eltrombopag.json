@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "eltrombopag",
-        "display": "DB06210"
+        "code": "DB06210",
+        "display": "Eltrombopag"
       }
     ]
   },

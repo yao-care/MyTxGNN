@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "niraparib",
-        "display": "DB11793"
+        "code": "DB11793",
+        "display": "Niraparib"
       }
     ]
   },

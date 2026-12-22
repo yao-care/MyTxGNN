@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "amikacin",
-        "display": "DB00479"
+        "code": "DB00479",
+        "display": "Amikacin"
       }
     ]
   },

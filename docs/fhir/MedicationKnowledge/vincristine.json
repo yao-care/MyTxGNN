@@ -6,8 +6,8 @@
     "coding": [
       {
         "system": "https://www.drugbank.ca",
-        "code": "vincristine",
-        "display": "DB00541"
+        "code": "DB00541",
+        "display": "Vincristine"
       }
     ]
   },
