@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 10 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 11 berita, 1 ubat berkaitan."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>10 berita</strong> dan 1 ubat berkaitan.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>11 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “FIRES” dan menye
 </ul>
 </div>
 
-## Berita berkaitan (10)
+## Berita berkaitan (11)
+
+### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVjVzR4cm56WnppUnpkakpsdWxfbWY0UjhKeWxRdHc0eUpLZ1YzOC1ZRjUxdDZVb0cwNW9vVXVqYnF3OWkxTGJLbXNHTVc0QWZQNE5kanllRWRVSy12cDQxY3VMeGx3T1VNM0ZOM3U3M0pNdk5EMmNwdWFsOW1sMUZmYWJUZ1k2c0pnc3NhN1d4R0NpOEhlMnkxNWZDZ0ctVXNaYkRVSHlOZG5oalMyMmtCcDNYZWN1cWc?oc=5)
+
+2026-12-22
+
+Sumber: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVjVzR4cm56WnppUnpkakpsdWxfbWY0UjhKeWxRdHc0eUpLZ1YzOC1ZRjUxdDZVb0cwNW9vVXVqYnF3OWkxTGJLbXNHTVc0QWZQNE5kanllRWRVSy12cDQxY3VMeGx3T1VNM0ZOM3U3M0pNdk5EMmNwdWFsOW1sMUZmYWJUZ1k2c0pnc3NhN1d4R0NpOEhlMnkxNWZDZ0ctVXNaYkRVSHlOZG5oalMyMmtCcDNYZWN1cWc?oc=5)
+
+---
 
 ### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeTIzaVNrMC1wR1lxVDhYX1MyT3I5cV9fVERVcmdfblNEY1pTdHA0SGdNQ1VGOXNQSUZCWjcwckN6YXAxQURXV3ZObDdZSnEwNkRBVWR4RFdWVUF5eHpqUXJLMWMxbDlLWlhuVXNjOHV4Qmlmako3Z29XUjRvNHR2ZU5nc0xvNHpySldtU3hfYTFRYVRaY3paWTVDTldnNHpHal9DQkRKNU9ncFFiV0lzTUtBYw?oc=5)
 

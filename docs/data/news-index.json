@@ -1,11 +1,86 @@
 {
-  "generated": "2026-12-22T04:14:01.787016+00:00",
-  "count": 217,
+  "generated": "2026-12-22T11:41:40.188375+00:00",
+  "count": 219,
   "news": [
+    {
+      "id": "5c8553908009",
+      "title": "[VIDEO] Hazeman Huzir Dedah Hidap ADHD & GAD – ‘Aku Cuma Nak Sihat Macam Orang Lain’",
+      "published": "2026-12-22T05:40:35+00:00",
+      "sources": [
+        {
+          "name": "OHBULAN!",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZE85SDFaM2IwZmJUeVA4WlVGdm5KZ0t4Z1dMdHYwRUFYMFVWOEctSm1nN0poMXBuNGNrRmRpY3pmQ0thcTJyMXhQX2NhTU1pcGgxLWY5M2E0YnVlNVlDM3JKZDlaODJDbWQwcDJndkxPdnFxWXpnUE9heGhKSzRkWXVGRWV5Si1xc1V3emJQNWRpRkw5OElqS0NHRFBqZ9IBsANBVV95cUxQNDI3eXNMalNRdjJjc2xtcEk4S3V6dm84Vi1meDU1a2I5cTBIazNKelg3d1FaeHZxOEVXQkF6YVBCXzl0bUdZeXUzQ3g2ZWJzWEZjYXRDOW14NVBicnpNLTByeDN2MXEtOGhha2p0VndnZFNhSDBkeXdhdm0zUWctWXFYVGRDRFM5NGpiRXFRd09Xbk0tOXJUOVVVNGFsY2w3WmNJSEc0Q1FVYlJDbFJDaXZpY3FCMHFXaEtpY3dlZDZjLUs1WWJ6ZUhXbkZidXl1a09YZVdJd3pTQVl2RGdXNGJELUtoMmhXb1lqVHNLV05jdjFUd2JNTzVIdmlzVFZ0NDFzWDdCTmhSSERYeHQ1N0s0MGltb1M3LTJYQS1aTEVhT2VyUFNNS3JaZnpXVk03V04wY0tJUG9fRUF0Z2UzS0F6ZE55TWJNZ3dBNmt0b1JtNTlPLVdKbWdoYVZuWnBPWFk4OTJCZkwtdE1YX3k5azZ2UlN3WmVOTG1sSElDU2pmaFlIOVdTWHRNc2kyeEs4ZExvQW1GcGZCY1ozTXJMejZPY1VpYmMzcEYzVnNOWW4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c46642f6adce",
+      "title": "Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory",
+      "published": "2026-12-22T05:24:15+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVjVzR4cm56WnppUnpkakpsdWxfbWY0UjhKeWxRdHc0eUpLZ1YzOC1ZRjUxdDZVb0cwNW9vVXVqYnF3OWkxTGJLbXNHTVc0QWZQNE5kanllRWRVSy12cDQxY3VMeGx3T1VNM0ZOM3U3M0pNdk5EMmNwdWFsOW1sMUZmYWJUZ1k2c0pnc3NhN1d4R0NpOEhlMnkxNWZDZ0ctVXNaYkRVSHlOZG5oalMyMmtCcDNYZWN1cWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "17fc18574bc6",
       "title": "Hazeman Huzir Didiagnosis ADHD Dan GAD, Minta Jangan Kaitkan Masalah Mental Dengan Iman Lemah - “Hidup Macam Ini Penat”",
-      "published": "2026-12-22T02:33:10+00:00",
+      "published": "2026-12-22T02:33:25+00:00",
       "sources": [
         {
           "name": "Gempak",
@@ -68,6 +143,81 @@
           "name": "diabetes mellitus",
           "keyword": "diabetes",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8774fd9a23b5",
+      "title": "Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia",
+      "published": "2026-12-19T06:05:56+00:00",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1a6004e1c98",
+      "title": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star",
+      "published": "2026-12-18T05:44:00+00:00",
+      "sources": [
+        {
+          "name": "The Star",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba2b3502fac2",
+      "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
+      "published": "2026-12-16T08:45:18+00:00",
+      "sources": [
+        {
+          "name": "Borneo Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
         }
       ]
     },
@@ -449,81 +599,6 @@
         {
           "name": "OneFootball",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeTIzaVNrMC1wR1lxVDhYX1MyT3I5cV9fVERVcmdfblNEY1pTdHA0SGdNQ1VGOXNQSUZCWjcwckN6YXAxQURXV3ZObDdZSnEwNkRBVWR4RFdWVUF5eHpqUXJLMWMxbDlLWlhuVXNjOHV4Qmlmako3Z29XUjRvNHR2ZU5nc0xvNHpySldtU3hfYTFRYVRaY3paWTVDTldnNHpHal9DQkRKNU9ncFFiV0lzTUtBYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8774fd9a23b5",
-      "title": "Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia",
-      "published": "2026-12-19T06:05:56+00:00",
-      "sources": [
-        {
-          "name": "The Sun Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c1a6004e1c98",
-      "title": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star",
-      "published": "2026-12-18T05:44:00+00:00",
-      "sources": [
-        {
-          "name": "The Star",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ba2b3502fac2",
-      "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
-      "published": "2026-12-16T08:45:18+00:00",
-      "sources": [
-        {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5"
         }
       ],
       "keywords": [

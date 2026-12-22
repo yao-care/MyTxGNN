@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clobazam. 10 indikasi diramal."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Berita berkaitan Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clobazam?">
-<strong>Clobazam</strong> kini mempunyai <strong>10 berita</strong> dan 10 indikasi diramal.
+<strong>Clobazam</strong> kini mempunyai <strong>11 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clobazam dengan berita kesiha
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (10)
+## Berita berkaitan (11)
+
+### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVjVzR4cm56WnppUnpkakpsdWxfbWY0UjhKeWxRdHc0eUpLZ1YzOC1ZRjUxdDZVb0cwNW9vVXVqYnF3OWkxTGJLbXNHTVc0QWZQNE5kanllRWRVSy12cDQxY3VMeGx3T1VNM0ZOM3U3M0pNdk5EMmNwdWFsOW1sMUZmYWJUZ1k2c0pnc3NhN1d4R0NpOEhlMnkxNWZDZ0ctVXNaYkRVSHlOZG5oalMyMmtCcDNYZWN1cWc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Kaitan: “FIRES” → indikasi ramalan “Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)” (L5)</span>
+
+Sumber: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVjVzR4cm56WnppUnpkakpsdWxfbWY0UjhKeWxRdHc0eUpLZ1YzOC1ZRjUxdDZVb0cwNW9vVXVqYnF3OWkxTGJLbXNHTVc0QWZQNE5kanllRWRVSy12cDQxY3VMeGx3T1VNM0ZOM3U3M0pNdk5EMmNwdWFsOW1sMUZmYWJUZ1k2c0pnc3NhN1d4R0NpOEhlMnkxNWZDZ0ctVXNaYkRVSHlOZG5oalMyMmtCcDNYZWN1cWc?oc=5)
+
+---
 
 ### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeTIzaVNrMC1wR1lxVDhYX1MyT3I5cV9fVERVcmdfblNEY1pTdHA0SGdNQ1VGOXNQSUZCWjcwckN6YXAxQURXV3ZObDdZSnEwNkRBVWR4RFdWVUF5eHpqUXJLMWMxbDlLWlhuVXNjOHV4Qmlmako3Z29XUjRvNHR2ZU5nc0xvNHpySldtU3hfYTFRYVRaY3paWTVDTldnNHpHal9DQkRKNU9ncFFiV0lzTUtBYw?oc=5)
 

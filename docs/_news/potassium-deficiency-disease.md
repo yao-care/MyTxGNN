@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan hipokalemia (potassium deficiency disease)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang hipokalemia (potassium deficiency disease). 1 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang hipokalemia (potassium deficiency disease). 1 berita, 1 ubat berkaitan."
 permalink: /news/potassium-deficiency-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Berita berkaitan hipokalemia (potassium deficiency disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan hipokalemia (potassium deficiency disease)?">
-<strong>hipokalemia (potassium deficiency disease)</strong> kini mempunyai <strong>1 berita</strong> dan 2 ubat berkaitan.
+<strong>hipokalemia (potassium deficiency disease)</strong> kini mempunyai <strong>1 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">

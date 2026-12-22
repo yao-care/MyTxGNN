@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan kekurangan adrenal (adrenocortical insufficiency)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang kekurangan adrenal (adrenocortical insufficiency). 2 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang kekurangan adrenal (adrenocortical insufficiency). 2 berita, 1 ubat berkaitan."
 permalink: /news/adrenocortical-insufficiency/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Berita berkaitan kekurangan adrenal (adrenocortical insufficiency)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan kekurangan adrenal (adrenocortical insufficiency)?">
-<strong>kekurangan adrenal (adrenocortical insufficiency)</strong> kini mempunyai <strong>2 berita</strong> dan 2 ubat berkaitan.
+<strong>kekurangan adrenal (adrenocortical insufficiency)</strong> kini mempunyai <strong>2 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
