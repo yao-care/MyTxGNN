@@ -1,213 +1,226 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-21T23:15:17.357603+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-22T04:12:38.216939+00:00",
+  "count": 12,
   "queries": [
-    "untut",
-    "urinary tract infection",
-    "urtikaria alergik",
-    "urtikaria papular",
-    "urtikaria sejuk",
-    "usus tersumbat",
-    "vaginitis atrofik",
-    "varis esofagus berdarah",
-    "venous insufficiency",
-    "virus imunodefisiensi simian",
-    "vulvar melanoma",
-    "wabak septisemik",
-    "ADHD",
-    "ADHD jenis kurang perhatian",
-    "AIDS felin",
-    "AIDS kucing",
-    "ALCAPA",
-    "Adenokarsinoma mucinous rektum",
-    "Adenokarsinoma mukinus rektum",
-    "Adenokarsinoma sel jernih ovari",
-    "Agorafobia",
-    "Akrodermatitis kronik atrofikans",
-    "Alopesia",
-    "Alopesia areata",
-    "Amenorea",
-    "Anemia pramatang",
-    "Aneurisma septum interventrikular",
-    "Angina Prinzmetal",
-    "Arteriosklerosis intrakranial",
-    "Artritis bakteria",
-    "Artritis reumatoid",
-    "Atrofoderma vermikulata",
-    "Benign prostatic hyperplasia",
-    "Blastoma pulmonari",
-    "Blok berkas cabang",
-    "Blok cabang berkas",
-    "COVID jangka panjang",
-    "Demam Mediterranean familial resesif autosom",
-    "Demam paratifoid",
-    "Dermatitis atopik yang degil",
-    "Dermatitis seboroik",
-    "Dermatofibrosarkoma protuberans",
-    "Dispepsia",
-    "Displasia akromesomelik jenis Hunter-Thompson",
-    "Distal myopathy jenis Tateyama",
-    "Empiema pleura",
-    "Ensefalitis subakut Rasmussen",
-    "Epiglotitis",
-    "Eritroderma iktiosiform kongenital",
-    "FIRES",
-    "Fibromatosis gingiva",
-    "Fibrosarkoma jantung",
-    "Gangguan Hiperaktiviti Kekurangan Perhatian",
-    "Gangguan Hiperaktiviti Kurang Perhatian",
-    "Gangguan afektif bipolar jenis mania",
-    "Gangguan afektif bipolar manik",
-    "Gangguan afektif major",
-    "Gangguan distimik",
-    "Gangguan hipertensi",
-    "Gangguan kecemasan"
+    "endomiometritis",
+    "ensefalitis Rasmussen",
+    "ensefalopati Wernicke",
+    "epidermolisis bulosa junctional",
+    "erectile dysfunction",
+    "eritroblastosis fetalis",
+    "exanthem",
+    "faringitis",
+    "fasioliasis",
+    "fenomena Raynaud",
+    "fibromialgia",
+    "fobia",
+    "gamopati monoklonal",
+    "gangguan bipolar",
+    "gangguan defisit perhatian dan hiperaktiviti",
+    "gangguan fobia",
+    "gangguan kebimbangan",
+    "gangguan keresahan",
+    "gangguan kitaran urea",
+    "gangguan kongenital glikosilasi dengan fukosilasi cacat",
+    "gangguan neurotik",
+    "gangguan personaliti bergantung",
+    "gangguan personaliti narsisistik",
+    "gangguan personaliti paranoid",
+    "gangguan personaliti skizoid",
+    "gangguan personaliti skizotipal",
+    "gangguan psikotik",
+    "gangguan sakit kepala",
+    "gangguan skizofreniform",
+    "gangguan tik kronik",
+    "ganglioneuroblastoma",
+    "gingivitis kronik",
+    "glaukoma",
+    "glaukoma herediti primer",
+    "glaukoma neovaskular",
+    "glaukoma traumatik",
+    "goiter endemik",
+    "hemangioendotelioma",
+    "hematopoiesis kitaran",
+    "hemofilia",
+    "hemofilia C",
+    "hepatitis A",
+    "hepatitis B",
+    "hepatitis B kronik",
+    "hepatitis C",
+    "hepatitis C kronik",
+    "hepatitis E",
+    "hiatus hernia",
+    "hiperlipidemia gabungan keluarga",
+    "hiperoksaluria primer",
+    "hipertensi arteri pulmonari",
+    "hipertensi pulmonari",
+    "hipertermia malignan akibat senaman",
+    "hipertiroidisme",
+    "hipokalemia",
+    "hipotensi",
+    "hipotrikosis simpleks kulit kepala",
+    "histrionic personality disorder",
+    "hydranencephaly",
+    "hyperphosphatemia"
   ],
   "failed": 2,
   "news": [
     {
-      "id": "2f6ef682c9e5",
-      "title": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030 - Majlis Keselamatan Negara (MKN)",
-      "published": "2026-12-15T02:56:35+00:00",
-      "summary": "MENDEPANI ANCAMAN JENAYAH SIBER: TANGGUNGJAWAB RAKYAT DALAM MEREALISASIKAN ASPIRASI DKN 20262030&nbsp;&nbsp;Majlis Keselamatan Negara (MKN)",
+      "id": "fc0b602ca331",
+      "title": "Suara serak yang berterusan: Tanda amaran kanser laring. - Vietnam.vn",
+      "published": "2026-12-17T17:39:17+00:00",
+      "summary": "Suara serak yang berterusan: Tanda amaran kanser laring.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Majlis Keselamatan Negara (MKN)",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcDZlNVE1V0pUU2ItYmdadTgxa291eVJDRFZrOWpZUTZqZElUNUU5Xy1TSmtacGJGLXdlQnJSdkdpb1EzV193cEc3ek44akllVjg0b2d2RUdFRUl5OXp2MVRvVFJwWm1KQmxENTlnWUVfMkhndWFwRi1oQW8tQVJEQnhuOVNranhodmFFQmUteTVCX2luQy1RYzlKQlFSUU85cUpjZWYwbHJSblhzWDhQNV9GbUl2UWlLcTVmT2hBLVBWNjU1TTVuU2JOMHFYeHBFX0tN?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5"
         }
       ],
-      "query": "Artritis reumatoid"
+      "query": "faringitis"
     },
     {
-      "id": "e0edb7acdfe4",
-      "title": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd - OneFootball",
-      "published": "2026-12-21T08:47:04+00:00",
-      "summary": "Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd&nbsp;&nbsp;OneFootball",
+      "id": "17fc18574bc6",
+      "title": "Hazeman Huzir Didiagnosis ADHD Dan GAD, Minta Jangan Kaitkan Masalah Mental Dengan Iman Lemah - “Hidup Macam Ini Penat” - Gempak",
+      "published": "2026-12-22T02:33:10+00:00",
+      "summary": "Hazeman Huzir Didiagnosis ADHD Dan GAD, Minta Jangan Kaitkan Masalah Mental Dengan Iman Lemah - “Hidup Macam Ini Penat”&nbsp;&nbsp;Gempak",
       "sources": [
         {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeTIzaVNrMC1wR1lxVDhYX1MyT3I5cV9fVERVcmdfblNEY1pTdHA0SGdNQ1VGOXNQSUZCWjcwckN6YXAxQURXV3ZObDdZSnEwNkRBVWR4RFdWVUF5eHpqUXJLMWMxbDlLWlhuVXNjOHV4Qmlmako3Z29XUjRvNHR2ZU5nc0xvNHpySldtU3hfYTFRYVRaY3paWTVDTldnNHpHal9DQkRKNU9ncFFiV0lzTUtBYw?oc=5"
+          "name": "Gempak",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdndnS1lQcWV0cGlHMHdyRzdnRDRTWGs2VzlwZk5mVHVFTDEtWGxGVjNMWFgtT2gwcDY5SVlaREpWSWFmaE1jVG9Bak5sdmRkVkpGb2doVGJpZWZyZ0lyelVyVmhTZXJGcVpHeTBidTFEeGpjYVg2ZHgyVlVpVm8teUNrN1ZnSnMzVkJ2Ynhvbl9UdEdtb2RqdmctNnFWOW1CUzRYamowTkgyZmRlYnpMWFhFcmlqRk9US2pvZjRyQWxLNmM?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "gangguan kebimbangan"
     },
     {
-      "id": "c04b11093b9e",
-      "title": "Kayu Madang: RM14.6 Million a Year if Tipping Fee Is RM50 per Tonne - TV Sabah News",
-      "published": "2026-12-21T02:08:34+00:00",
-      "summary": "Kayu Madang: RM14.6 Million a Year if Tipping Fee Is RM50 per Tonne&nbsp;&nbsp;TV Sabah News",
+      "id": "9060ce7e0005",
+      "title": "Orang dewasa yang berjalan dalam keadaan tidur: Jangan memandang rendah risiko jatuh, kemalangan dan masalah kesihatan mental. - Vietnam.vn",
+      "published": "2026-12-20T07:46:44+00:00",
+      "summary": "Orang dewasa yang berjalan dalam keadaan tidur: Jangan memandang rendah risiko jatuh, kemalangan dan masalah kesihatan mental.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "TV Sabah News",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmJIdFFLQ25tajZDVGNscTA0TmRPNGpJbmcyMlA2TlNSSVF4dUFuOXdFelU4dzdXdUZXSlNfSWQyXzR0MVZFRlNTOXcxWHh0UWZUSkxjZFA1eFF6OHRqMXZ4V0tieXlIQllkMlJQTk50ZVhrMWd0MXcteWgyLXJIVjlaV0ltWjd4cVIwcHl2UlV1X3J5ZVE?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN0Rod0kwZmx2blozaHlxcjN2QXF2T3huangzRkplUzZjVk1WLU9Wd3NHRTd1d1RSV1ZEeE44SEhUYWg3czZKRnZEMG9HQ2xmNHNnbXZHT29iVzN6Y2h2c2FPMEdDT0U0SWdLNm5qbWE0Y1JkZ05oY2stdFcxNy1PLWZXeC1zZFNIRk9YSlBTVm94OXVHd0NXYg?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "gangguan kebimbangan"
     },
     {
-      "id": "222c36d9db5d",
-      "title": "Two killed after car plunges into ditch - The Sun Malaysia",
-      "published": "2026-12-20T01:42:15+00:00",
-      "summary": "Two killed after car plunges into ditch&nbsp;&nbsp;The Sun Malaysia",
+      "id": "3e19cc8a7f98",
+      "title": "Disahkan menghidap kanser hati tanpa diduga walaupun fungsi hati normal. - Vietnam.vn",
+      "published": "2026-12-20T13:11:55+00:00",
+      "summary": "Disahkan menghidap kanser hati tanpa diduga walaupun fungsi hati normal.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "The Sun Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUFuQWNGRjFBYl9WRjVZNUtxbURYY3BJTG9IZDQ2SzNfRHR6VDZpM3lsei12UWFGek5fUHFLZDlGczZGYXRMQU51SG5odmpHclEzYnlQVFpkOVA4RkFOMGdLMVk1dUtqNWFZcDhxbDdjeWxMaTIwUTRYNFVqOHJxUURwV2ZWVUdMT01iLXNnQWNlMUJCR0E?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2xQbHJNY3h2SWdWX0ttd3FoOTlCZjktTGtNS3J3Q3hvZ0ZLVWRDSGRYWk9BYlhQaUp4TW9IaXV5bTZuUVpXaDhwbGtSckNURFpheU5HZDZGamJrTDNDRGtSRjlNQS0wSGlJem4yUy1SYmRXb1dGSHp3SkZFVkRvdjBaTlFCelN1NFdEWmtvM0U3Zw?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "hepatitis B"
     },
     {
-      "id": "64b6b02a5993",
-      "title": "1. 2,000 Lembah Pantai families receive 2027 school aid - The Sun Malaysia",
-      "published": "2026-12-19T08:43:23+00:00",
-      "summary": "1. 2,000 Lembah Pantai families receive 2027 school aid&nbsp;&nbsp;The Sun Malaysia",
+      "id": "13f55203ad87",
+      "title": "Ramai orang memerlukan pemindahan hati kerana mereka memandang rendah risiko hepatitis B. - Vietnam.vn",
+      "published": "2026-12-19T14:07:03+00:00",
+      "summary": "Ramai orang memerlukan pemindahan hati kerana mereka memandang rendah risiko hepatitis B.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "The Sun Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWxZcHpFbzJ5RkFjX21CdFhGaFVBWWhMVmtFeWtjOG9BOGlWSFZFQk9PU1hVN051U05nWFpNQW1fazFmbUFWWTFOVmI2andxcC0xYTR0ZUw2aVVxTHZvNENSRktQZGRFZUdlRXlIQVlSNV9GVXEtMWpqZjhON1ZPcA?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmRoSGJwUXU4ZnYwcnNvU3pzOU00OUhIcERoV1puSV9GWk95aEwweHNNSTNuVmkwd1hFMEZoT0NNS25JMGZlcHoxZm54dnFmTkg3M2lVNC12WUVENjBmNTlvdFlfTFVHU0JqcXpfNUluUlNYU3ZFZWpVbzg3OTBoNjFScHk?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "hepatitis B"
     },
     {
-      "id": "8774fd9a23b5",
-      "title": "Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia",
-      "published": "2026-12-19T06:05:56+00:00",
-      "summary": "Fahmi fires back at calls to name those behind alleged backdoor plot&nbsp;&nbsp;The Sun Malaysia",
+      "id": "263cd2086e09",
+      "title": "Menghidupkan rekod kesihatan. - Vietnam.vn",
+      "published": "2026-12-18T04:57:11+00:00",
+      "summary": "Menghidupkan rekod kesihatan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "The Sun Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16ZG9iX09ZSVI3OXk3QmJ4bXJFQnNFeHktbjEwckJVRWRreFUtRGNLRHNyRDRqZ08xbUdJMjdpQVpqZFNKV2x1YV9FREQybHVVR1RGa3E3THY1NjdWNDVmY1BEUU0tSFQ4LWc?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "hepatitis B"
     },
     {
-      "id": "28fbab377053",
-      "title": "Umno to stay in Unity Govt until term ends - Ahmad Zahid - The Sun Malaysia",
-      "published": "2026-12-19T05:57:11+00:00",
-      "summary": "Umno to stay in Unity Govt until term ends - Ahmad Zahid&nbsp;&nbsp;The Sun Malaysia",
+      "id": "75d1411554e5",
+      "title": "Hospital Gia An 115 menandatangani perjanjian dengan Siemens Healthineers, mengembangkan kapasitinya untuk rawatan kanser peringkat lanjut. - Vietnam.vn",
+      "published": "2026-12-18T04:56:53+00:00",
+      "summary": "Hospital Gia An 115 menandatangani perjanjian dengan Siemens Healthineers, mengembangkan kapasitinya untuk rawatan kanser peringkat lanjut.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "The Sun Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWVUszNlU4M18tZFh0V2tnUlZ3dHRWajNzUWZGN3NMSGhxY2JuUEM4a2NDLVllRlptNV9tYWhvWEFsUzEyMkYtQUx5WElhbGxZUFRkTGNJaXdJUG56LVA0UVN4OENDM1pVa1hUVU5FRlNjWkpRcWJnZlZab3E?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVZSVDhpTmtCeFlUanNJbjNKYXh3MmJnZXJxRTNEWFdyQTI5NzVJcncwUzFEZGVBWEI5dmplMkMwT2N6QmRNSUVIbDFYMzJqeUtIOHhtVkt2RFZsdkNkbUhhYzBhM29CWkJJaWVMTGFGdHlKNENNNmh4ZzhBR1hwQml2WkZsczZmbUtrUEcySXJSc05JLW5sZURDekN1S0oyNENjbVgtUzc3QkZfQUlqa1RFd0twMHhkQTJGMWkzMXpDdw?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "hepatitis B"
     },
     {
-      "id": "34cc2480b983",
-      "title": "tags - Sinar Daily",
-      "published": "2026-12-19T02:33:05+00:00",
-      "summary": "tags&nbsp;&nbsp;Sinar Daily",
+      "id": "f8993bf7e6b4",
+      "title": "Jangan biarkan beban itu kekal di bahu pesakit selama-lamanya. - Vietnam.vn",
+      "published": "2026-12-18T02:22:07+00:00",
+      "summary": "Jangan biarkan beban itu kekal di bahu pesakit selama-lamanya.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Sinar Daily",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TUXpqeGFDM0tPeE9rVEtOOE5XdXlVazlkOUxGLXFqd3c3VmxSZklwZVkxQ2dNSzFJbmNfWFp6aEp6MTVCcmhTUFl0NTdyOU1CRUY1WWI3UVVKNXpaYjNMSUpNQ1hYeGM?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SN3NGclltTllOSjV1Z3JscDRSeFNpTk5fNHVJbXp2eEhYUjlIZWM4aEdkMkhSWDEzNHdudzNzTGV5WTFpRl9Qdk1jWXpWYnBMNGdfaHh6TGczX1IyYzZuZm9rUzFDY3N5RXl6V2R3N1ZDNTNGMC1B?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "hepatitis B"
     },
     {
-      "id": "c1a6004e1c98",
-      "title": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires - The Star",
-      "published": "2026-12-18T05:44:00+00:00",
-      "summary": "Warisan urges waste-to-energy solution to recurring Kayu Madang landfill fires&nbsp;&nbsp;The Star",
+      "id": "1447066546a2",
+      "title": "Patutkah wanita hamil yang menghidap HIV, sifilis dan hepatitis B menamatkan kehamilan mereka? - Vietnam.vn",
+      "published": "2026-12-18T00:30:42+00:00",
+      "summary": "Patutkah wanita hamil yang menghidap HIV, sifilis dan hepatitis B menamatkan kehamilan mereka?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "The Star",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmQ0LTNuSllkYy1mTnRXNjFtajc1Rk9od2Y5T25pcGwzN0tacURxNkx1LVRpSnhMZTdyXzV1WEJhdmpwU0o1THZValdJM0FVQWRJM19RQ2FtWFZYODhsZ2JVR2F3WUZLeW8yWFJsWjRMUUR0eXdMZWh3cUExSGlCUHh2MVV4LXFsREl0ZF9Na0NvWlF3bUhSSjZlZkY0bjNGbDNDLXZwWXR4ODhIaS1IR2Fqanc5NWdnTmtrRE1xZDExaFE0Y0RR?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2pBRkx3LTVJZDN3MTNkZnAtSnZFV0dQdno0bmVvZzZYUTMxSUFLSG9jTUFlUE1pVTY0MzRNT2J6ekJkSHlCaUlwMTVkaVMtMFJfcU16ZkwwSVY1a0pKTVliSXlWSGllUGtJYmdyakVxTXhIU0hvemdUTVY5U2lGbFpWS0NHUXlPN1pnLTRyZTk0dmFL?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "hepatitis B"
     },
     {
-      "id": "b5d375a4e5a4",
-      "title": "Government urged to adopt waste-to-energy after Kayu Madang fire - Daily Express Malaysia",
-      "published": "2026-12-18T04:04:03+00:00",
-      "summary": "Government urged to adopt waste-to-energy after Kayu Madang fire&nbsp;&nbsp;Daily Express Malaysia",
+      "id": "fcbfd458f475",
+      "title": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Apakah Maksud ALT? Keputusan Enzim Hati Dijelaskan&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Daily Express Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0lvdkhqSGNHVjJyeV9ialBhT2VJMDJzRnktRU5LZVplcjZJdXh1ZmR3a0p5ejBEcEszNHdOUlRmSEowRmtCTk0zWk8zcXozaVZtU21ZMUZxNkhRVDVRSEVoQ2lVdUNrdGxBRFFSUUI5Z0N1aEtWTkUyZVJPN3hQVG4wQzhiaWFCaE5mb1dSeFFzZWdLQkJ0b0h4QTc4Z25YZmlTc1U1blF2bzZFZ2c?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3NPclBqM1ZVTW5uMnNMWUgxZXV6LXVpSEtzcE5fN2RlUWdfQ0FUVGFlSWhreFdvS01iX0M3TTdKZ0R6UFotbkJKYk1HOVB5aUlHTmFJX0k5NW5vejdOMWVuSS0yalRxaEhfRFlITHluWmVYb2F2SG1taDVsbHZtWUFLSXFPT3FUZk1sMGR3?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "hepatitis B"
     },
     {
-      "id": "ba2b3502fac2",
-      "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
-      "published": "2026-12-16T08:45:18+00:00",
-      "summary": "Seven families affected by fires, natural disasters receive aid&nbsp;&nbsp;Borneo Bulletin",
+      "id": "b971baa7bc96",
+      "title": "Ujian Darah Jurang Gamma: Maksud, Punca dan Langkah Seterusnya - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Ujian Darah Jurang Gamma: Maksud, Punca dan Langkah Seterusnya&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmxCYVllTHE1c0YtbzNZVXI3X2tRN1FlOVFrUkZ6dVpKSUhYUHk1WGU2QjdVbVpIaVFoWEplbFVDUWVPbEJmSm90VVhEYmtxWjFaVlRJY1h2QXU4eTFsTHVibE1Md193bm10aEdpQlNTRldDRHRWaUpMX1N4R09LYVpCTWxCUnVOMTNNY1pPaE95LWoyQVA5RQ?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc3VvbW4xRzUtaWFUdy1CWUh2QjFxTHBvVWVaeU9UaFNhS2NxeEdaNG5xWlJGTFh3aDlsT1h5ZkYzdVRtenpBZEVzaVozdDhQdlZYcU8wY1NLRVFHQ2xLcjZYNnZDNWk0OWZWOXZaLWFsWG44dnN0b1dvMVdmdVFjek5JMFhKdXFybEUzVVFB?oc=5"
         }
       ],
-      "query": "FIRES"
+      "query": "hepatitis C"
+    },
+    {
+      "id": "231ec853c04b",
+      "title": "Intervensi yang berjaya dalam kes kompleks pelbagai kecacatan septum atrium. - Vietnam.vn",
+      "published": "2026-12-19T03:49:01+00:00",
+      "summary": "Intervensi yang berjaya dalam kes kompleks pelbagai kecacatan septum atrium.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNclVGMlNidTluMS02dmplR3QwbzdNaEpQUDFUMGJEazhlV3h4UzFtWVpDSnZtVGp1bHNNclRqcGxTeGhmM3BSdHM1RkIzWWhsb2owSGFqU3U3ZGgxa1ZJSnJvaUF1MU9BRzlJOUdDa2dRaF9hUTR1VVY2bXItQ2x3OXpPX2tPcDJnaGc?oc=5"
+        }
+      ],
+      "query": "hipertensi pulmonari"
     }
   ]
 }

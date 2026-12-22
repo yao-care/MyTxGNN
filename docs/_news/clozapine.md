@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clozapine. 9 indikasi diramal."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Berita berkaitan Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clozapine?">
-<strong>Clozapine</strong> kini mempunyai <strong>3 berita</strong> dan 9 indikasi diramal.
+<strong>Clozapine</strong> kini mempunyai <strong>4 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clozapine dengan berita kesih
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (4)
+
+### [Hazeman Huzir Didiagnosis ADHD Dan GAD, Minta Jangan Kaitkan Masalah Mental Dengan Iman Lemah - “Hidup Macam Ini Penat”](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdndnS1lQcWV0cGlHMHdyRzdnRDRTWGs2VzlwZk5mVHVFTDEtWGxGVjNMWFgtT2gwcDY5SVlaREpWSWFmaE1jVG9Bak5sdmRkVkpGb2doVGJpZWZyZ0lyelVyVmhTZXJGcVpHeTBidTFEeGpjYVg2ZHgyVlVpVm8teUNrN1ZnSnMzVkJ2Ynhvbl9UdEdtb2RqdmctNnFWOW1CUzRYamowTkgyZmRlYnpMWFhFcmlqRk9US2pvZjRyQWxLNmM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Kaitan: “ADHD” → indikasi ramalan “Gangguan Hiperaktiviti Kurang Perhatian (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Sumber: [Gempak](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdndnS1lQcWV0cGlHMHdyRzdnRDRTWGs2VzlwZk5mVHVFTDEtWGxGVjNMWFgtT2gwcDY5SVlaREpWSWFmaE1jVG9Bak5sdmRkVkpGb2doVGJpZWZyZ0lyelVyVmhTZXJGcVpHeTBidTFEeGpjYVg2ZHgyVlVpVm8teUNrN1ZnSnMzVkJ2Ynhvbl9UdEdtb2RqdmctNnFWOW1CUzRYamowTkgyZmRlYnpMWFhFcmlqRk9US2pvZjRyQWxLNmM?oc=5)
+
+---
 
 ### [Murung ketika hamil tingkat risiko ADHD anak - Berita Harian](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRy1KRjRGV0RtcDY4SHFWTFRUUkd2RjhuV2RjLXBqd0QxOXVacWJOQ2pEQ3hib2MwdHBMQkUteHVDQXBxdllyWGt4WnVmYkRLUF96ajFjMFRWbDBKdXoyY2xyVmpjT01sa05ueEd4cmxET3hoRnVEYjM4VlN3TGdTakJOaDh1eGZZcWFxdXJtMFlCZ1FvYVoyUtIBngFBVV95cUxQa0EtRnIxeTBMSUI2cWp1N09KTHJwWTRKdmtYYmZqaFk5YzVIQjV0SV92Q1NGOW1iYUxJbjd4S2VpU0dnX3g2amJGS1hWY0hfSC1JR212czZzbjVEVjk3ZVhoY2lpaDhqck95d2FJeS1tUTlWNENDRVJtUWUtS25vZkQwRlktWDlUR3c1czNNRzJRS3V5T2lwZDRzZHQ4QQ?oc=5)
 

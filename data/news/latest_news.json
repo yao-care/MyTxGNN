@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-21T23:15:10.709138",
+  "fetched": "2026-12-22T04:12:31.020169",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -9,6 +9,30 @@
   ],
   "total_items": 10,
   "items": [
+    {
+      "title": "Open Letter: Is This How MOH Speaks Of Its Doctors? — Dr Timothy Cheng",
+      "url": "https://codeblue.galencentre.org/2026/12/open-letter-is-this-how-moh-speaks-of-its-doctors-dr-timothy-cheng/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-22T03:30:00",
+      "summary": "This isn't about doctors vs PTDs. I've worked with good PTDs who understand hospitals and fight hard for staff. This is an attitude problem. It is the instinct at the top of MOH to defend the system to Parliament rather than the people who keep it running. The post Open Letter: Is This How MOH Speaks Of Its Doctors? — Dr Timothy Cheng appeared first on CodeBlue .",
+      "keywords_matched": [
+        "hospital",
+        "doctor",
+        "hospital"
+      ]
+    },
+    {
+      "title": "MMC Prohibits Doctors From Performing Female Circumcision",
+      "url": "https://codeblue.galencentre.org/2026/12/mmc-prohibits-doctors-from-performing-female-circumcision/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-22T01:35:00",
+      "summary": "The Malaysian Medical Council has prohibited doctors from performing female circumcision, described similarly as female genital mutilation or cutting, saying it's not a medical procedure, has no health benefits, and complications have been reported. The post MMC Prohibits Doctors From Performing Female Circumcision appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "medical",
+        "doctor"
+      ]
+    },
     {
       "title": "Why Have We Shut The Door To Early Intervention For Children With Disabilities? — Dr Amar-Singh HSS, Prof Dr Toh Teck-Hock, Wong Hui-Min & NECIC",
       "url": "https://codeblue.galencentre.org/2026/12/why-have-we-shut-the-door-to-early-intervention-for-children-with-disabilities-dr-amar-singh-hss-prof-dr-toh-teck-hock-wong-hui-min-necic/",
@@ -88,27 +112,6 @@
       "published": "2026-12-18T05:52:59",
       "summary": "The Southeast Asia Tobacco Control Alliance (Seatca) says Malaysia is going against eight Asean countries that banned vapes by renewing its liquid nicotine exemption. The group says Malaysia squandered a second chance to protect children from nicotine addiction. The post Malaysia Goes Against Eight Asean Countries That Have Banned Vapes, Says Seatca appeared first on CodeBlue .",
       "keywords_matched": []
-    },
-    {
-      "title": "Dengue Vaccination Could Save Malaysia RM4 Billion Over 30 Years, Economic Model Suggests: AIG",
-      "url": "https://codeblue.galencentre.org/2026/12/dengue-vaccination-could-save-malaysia-rm4-billion-over-30-years-economic-model-suggests-aig/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-18T03:30:00",
-      "summary": "Malaysia’s new Adult Immunisation Guidelines (AIG) say routine dengue vaccination can reduce symptomatic cases and hospitalisations, resulting in RM4 billion potential savings over 30 years from 2025. MOH’s latest CPG recommends dengue vaccination may be considered in all adults. The post Dengue Vaccination Could Save Malaysia RM4 Billion Over 30 Years, Economic Model Suggests: AIG appeared first on CodeBlue .",
-      "keywords_matched": [
-        "hospital",
-        "hospital"
-      ]
-    },
-    {
-      "title": "Open Letter To MOH, JPA, And Government — Specialist",
-      "url": "https://codeblue.galencentre.org/2026/12/open-letter-to-moh-jpa-and-government-specialist/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-18T03:00:00",
-      "summary": "If doctors are genuinely as privileged as the parliamentary explanation appears to suggest, a comprehensive, transparent, and independently scrutinised analysis should present absolutely no difficulty. The post Open Letter To MOH, JPA, And Government — Specialist appeared first on CodeBlue .",
-      "keywords_matched": [
-        "doctor"
-      ]
     }
   ]
 }
