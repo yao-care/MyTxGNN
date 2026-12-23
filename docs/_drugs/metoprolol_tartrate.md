@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB00264
 monitor_inn: "Metoprolol"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension with unclear multifactorial mechanism", "pulmonary hypertension owing to lung disease and/or hypoxia", "Braddock syndrome", "chronic pulmonary heart disease", "trichotillomania"]
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 description: "Metoprolol Tartrate: indikasi baharu diramal Penyakit buah pinggang hipertensi malignan (malignant hypertensive renal disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 10 (sah: 9)"
 ---
 
@@ -53,8 +53,8 @@ tetapi **belum terdapat sebarang ujian klinikal atau penerbitan** yang menyokong
 | Indikasi Baharu yang Diramalkan | Penyakit buah pinggang hipertensi malignan (malignant hypertensive renal disease) |
 | Skor Ramalan TxGNN | 0.9991 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 9 daripada 10) |
-| Bilangan Pendaftaran | 10 (sah: 9) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 8 daripada 10; status tidak dapat disahkan: 1) |
+| Bilangan Pendaftaran | 10 (sah: 8; status tidak dapat disahkan: 1) |
 | Keputusan Disyorkan | Hold |
 
 ---

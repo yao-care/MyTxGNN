@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00152
 monitor_inn: "Thiamine"
 predicted_indications: ["resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "primary hereditary glaucoma", "open-angle glaucoma"]
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 description: "Thiamine Hydrochloride: indikasi baharu diramal Rintangan hormon tiroid akibat mutasi pada reseptor hormon tiroid beta (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta) (tahap bukti L5)."
 ---
 
@@ -53,8 +53,8 @@ tetapi **tiada sebarang percubaan klinikal dan tiada sebarang penerbitan** dalam
 | Indikasi Baharu yang Diramalkan | Rintangan hormon tiroid akibat mutasi pada reseptor hormon tiroid beta (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta) |
 | Skor Ramalan TxGNN | 0.9943 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 319 daripada 325) |
-| Bilangan Pendaftaran | 325 (sah: 319) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 317 daripada 325; status tidak dapat disahkan: 1) |
+| Bilangan Pendaftaran | 325 (sah: 317; status tidak dapat disahkan: 1) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ---
@@ -81,7 +81,7 @@ Pada masa ini tiada literatur berkaitan yang tersedia.
 
 ## Maklumat Pasaran di Malaysia
 
-Data yang dihimpunkan menunjukkan sebanyak 325 lesen direkodkan, dengan 4 lesen produk tunggal yang sah, 315 lesen produk kombinasi yang sah dan 6 lesen yang dibatalkan. Status pasaran: dipasarkan. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+Data yang dihimpunkan menunjukkan sebanyak 325 lesen direkodkan, dengan 4 lesen produk tunggal yang sah, 313 lesen produk kombinasi yang sah dan 7 lesen yang dibatalkan. Status pasaran: dipasarkan. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
 
 Produk tunggal tiamina yang sah:
 

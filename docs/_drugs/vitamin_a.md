@@ -8,8 +8,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Vitamin A"
 predicted_indications: ["congenital prothrombin deficiency", "biotin metabolic disease", "non-syndromic esophageal malformation", "injury", "cell proliferation disorder", "segmental odontomaxillary dysplasia", "perinatal disease", "florid cemento-osseous dysplasia", "disease by subcellular system affected", "radiation or chemically induced disorder"]
-last_modified_at: 2026-12-01
-description: "Vitamin A: indikasi baharu diramal Congenital prothrombin deficiency (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 176 (sah: 166)"
+last_modified_at: 2026-12-23
+description: "Vitamin A: indikasi baharu diramal Congenital prothrombin deficiency (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 176 (sah: 164)"
 ---
 
 # Vitamin A
@@ -51,9 +51,9 @@ Vitamin A ialah mikronutrien larut lemak yang dalam data Malaysia dijumpai terut
 | Indikasi Baharu Diramalkan | Congenital prothrombin deficiency |
 | Skor Ramalan TxGNN | 0.9997 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 166 daripada 176) |
-| Bilangan Pendaftaran | 176 (sah: 166) |
-| Bilangan Kelulusan | 176 (sah: 166) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 164 daripada 176; status tidak dapat disahkan: 1) |
+| Bilangan Pendaftaran | 176 (sah: 164; status tidak dapat disahkan: 1) |
+| Bilangan Kelulusan | 176 (sah: 164; status tidak dapat disahkan: 1) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 *Catatan tahap bukti:* Tiada kajian yang dipetik mengkaji "penyakit perinatal" sebagai penyakit itu sendiri. Percubaan NCT01115478 mengkaji malaria dalam kehamilan, manakala kajian Cochrane mengenai BPD hanya meliputi satu subset sempit. Oleh itu tahap bukti ditetapkan pada L5 mengikut peraturan siling bukti, walaupun analisis dalaman data menandakan L1 untuk subset BPD.

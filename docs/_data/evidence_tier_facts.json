@@ -468,7 +468,7 @@
     "l": "L2",
     "i": "Jangkitan virus hepatitis B",
     "lt": 6,
-    "lv": 6,
+    "lv": 5,
     "r": 0,
     "rs": "",
     "x": 0
@@ -781,7 +781,7 @@
     "l": "L4",
     "i": "Alopesia musinosa",
     "lt": 98,
-    "lv": 97,
+    "lv": 96,
     "r": 2,
     "rs": "Bilangan pendaftaran: “Semua 97 lesen yang direkodkan berstatus sah. Daripadanya, 44 ialah pr” → “Lesen yang…",
     "x": 0
@@ -1034,7 +1034,7 @@
     "l": "L4",
     "i": "Penyakit rongga hidung",
     "lt": 140,
-    "lv": 137,
+    "lv": 136,
     "r": 0,
     "rs": "",
     "x": 0
@@ -1111,7 +1111,7 @@
     "l": "L4",
     "i": "Jangkitan virus hepatitis B",
     "lt": 2,
-    "lv": 2,
+    "lv": 1,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
     "x": 0
@@ -1165,7 +1165,7 @@
     "l": "L5",
     "i": "Malformasi esofagus tidak sindromik",
     "lt": 1245,
-    "lv": 1196,
+    "lv": 1192,
     "r": 2,
     "rs": "Dipadam: \"Butiran setiap pendaftaran (nombor kebenaran, nama produk, bentuk dos) tidak disenaraikan dalam…",
     "x": 0
@@ -1176,7 +1176,7 @@
     "l": "L5",
     "i": "Displasia akromesomelik jenis Campailla Martinelli",
     "lt": 924,
-    "lv": 901,
+    "lv": 899,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL",
     "x": 0
@@ -1187,7 +1187,7 @@
     "l": "L5",
     "i": "biotin metabolic disease",
     "lt": 530,
-    "lv": 518,
+    "lv": 516,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
@@ -1198,7 +1198,7 @@
     "l": "L5",
     "i": "biotin metabolic disease",
     "lt": 486,
-    "lv": 468,
+    "lv": 466,
     "r": 2,
     "rs": "Bilangan pendaftaran: “Jumlah pendaftaran ialah 428, termasuk 415 produk kombinasi” → “Kebanyakan pendaftaran…",
     "x": 0
@@ -1220,7 +1220,7 @@
     "l": "L5",
     "i": "Rintangan hormon tiroid akibat mutasi pada reseptor hormon tiroid beta",
     "lt": 325,
-    "lv": 319,
+    "lv": 317,
     "r": 0,
     "rs": "",
     "x": null
@@ -1242,7 +1242,7 @@
     "l": "L5",
     "i": "inborn disorder of bilirubin metabolism",
     "lt": 251,
-    "lv": 228,
+    "lv": 226,
     "r": 2,
     "rs": "Bilangan pendaftaran: “Vitamin E didaftarkan dalam 245 produk (semuanya sah).” → “Vitamin E didaftarkan dalam…",
     "x": 0
@@ -1270,25 +1270,25 @@
     "x": null
    },
    {
-    "t": "Vitamin A",
-    "u": "/drugs/vitamin-a/",
-    "l": "L5",
-    "i": "congenital prothrombin deficiency",
-    "lt": 176,
-    "lv": 166,
-    "r": 2,
-    "rs": "„Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di…",
-    "x": 0
-   },
-   {
     "t": "Ferrous Fumarate",
     "u": "/drugs/ferrous-fumarate/",
     "l": "L5",
     "i": "Malformasi esofagus bukan sindromik",
     "lt": 170,
-    "lv": 165,
+    "lv": 164,
     "r": 0,
     "rs": "",
+    "x": 0
+   },
+   {
+    "t": "Vitamin A",
+    "u": "/drugs/vitamin-a/",
+    "l": "L5",
+    "i": "congenital prothrombin deficiency",
+    "lt": 176,
+    "lv": 164,
+    "r": 2,
+    "rs": "„Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di…",
     "x": 0
    },
    {
@@ -1297,7 +1297,7 @@
     "l": "L5",
     "i": "Anemia pramatang",
     "lt": 152,
-    "lv": 146,
+    "lv": 145,
     "r": 2,
     "rs": "Dipadam: \"dan produk ini tidak berdaftar di Malaysia\"",
     "x": 0
@@ -1385,7 +1385,7 @@
     "l": "L5",
     "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
     "lt": 79,
-    "lv": 77,
+    "lv": 76,
     "r": 2,
     "rs": "Bilangan pendaftaran: “Sebanyak 80 lesen direkodkan, kesemuanya sah (30 produk bahan tunggal ” → “Lesen yang…",
     "x": 0
@@ -1578,17 +1578,6 @@
     "x": 0
    },
    {
-    "t": "Dextromethorphan",
-    "u": "/drugs/dextromethorphan/",
-    "l": "L5",
-    "i": "Penyakit rongga hidung",
-    "lt": 45,
-    "lv": 45,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": 0
-   },
-   {
     "t": "Glycine",
     "u": "/drugs/glycine/",
     "l": "L5",
@@ -1630,6 +1619,17 @@
     "lv": 44,
     "r": 2,
     "rs": "Dipadam: \"Azithromycin mempunyai 45 pendaftaran yang sah di Malaysia (semuanya produk bahan tunggal), dan…",
+    "x": 0
+   },
+   {
+    "t": "Dextromethorphan",
+    "u": "/drugs/dextromethorphan/",
+    "l": "L5",
+    "i": "Penyakit rongga hidung",
+    "lt": 45,
+    "lv": 44,
+    "r": 1,
+    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
    },
    {
@@ -1820,17 +1820,6 @@
     "x": 0
    },
    {
-    "t": "Magnesium Carbonate",
-    "u": "/drugs/magnesium-carbonate/",
-    "l": "L5",
-    "i": "gastroduodenitis",
-    "lt": 34,
-    "lv": 34,
-    "r": 0,
-    "rs": "",
-    "x": 0
-   },
-   {
     "t": "Threonine",
     "u": "/drugs/threonine/",
     "l": "L5",
@@ -1872,6 +1861,17 @@
     "lv": 33,
     "r": 1,
     "rs": "Bilangan pendaftaran: “Banyak daripada 32 pendaftaran ialah” → “Banyak pendaftaran ialah”",
+    "x": 0
+   },
+   {
+    "t": "Magnesium Carbonate",
+    "u": "/drugs/magnesium-carbonate/",
+    "l": "L5",
+    "i": "gastroduodenitis",
+    "lt": 34,
+    "lv": 33,
+    "r": 0,
+    "rs": "",
     "x": 0
    },
    {
@@ -2172,17 +2172,6 @@
     "x": 0
    },
    {
-    "t": "Desloratadine",
-    "u": "/drugs/desloratadine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 23,
-    "lv": 23,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": 0
-   },
-   {
     "t": "Guaifenesin",
     "u": "/drugs/guaifenesin/",
     "l": "L5",
@@ -2216,6 +2205,17 @@
     "x": 0
    },
    {
+    "t": "Desloratadine",
+    "u": "/drugs/desloratadine/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 23,
+    "lv": 22,
+    "r": 1,
+    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "x": 0
+   },
+   {
     "t": "Econazole Nitrate",
     "u": "/drugs/econazole-nitrate/",
     "l": "L5",
@@ -2231,17 +2231,6 @@
     "u": "/drugs/imatinib/",
     "l": "L5",
     "i": "heart fibrosarcoma",
-    "lt": 22,
-    "lv": 22,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": 0
-   },
-   {
-    "t": "Insulin Human",
-    "u": "/drugs/insulin-human/",
-    "l": "L5",
-    "i": "autoimmune oophoritis",
     "lt": 22,
     "lv": 22,
     "r": 1,
@@ -2590,6 +2579,17 @@
     "x": null
    },
    {
+    "t": "Insulin Human",
+    "u": "/drugs/insulin-human/",
+    "l": "L5",
+    "i": "autoimmune oophoritis",
+    "lt": 22,
+    "lv": 17,
+    "r": 1,
+    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "x": 0
+   },
+   {
     "t": "Latanoprost",
     "u": "/drugs/latanoprost/",
     "l": "L5",
@@ -2865,17 +2865,6 @@
     "x": 0
    },
    {
-    "t": "Ergocalciferol",
-    "u": "/drugs/ergocalciferol/",
-    "l": "L5",
-    "i": "Displasia akromesomelik jenis Campailla Martinelli",
-    "lt": 17,
-    "lv": 14,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": 0
-   },
-   {
     "t": "Fenofibrate",
     "u": "/drugs/fenofibrate/",
     "l": "L5",
@@ -2991,6 +2980,17 @@
     "l": "L5",
     "i": "Sindrom imunodefisiensi dapatan kucing",
     "lt": 14,
+    "lv": 13,
+    "r": 1,
+    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "x": 0
+   },
+   {
+    "t": "Ergocalciferol",
+    "u": "/drugs/ergocalciferol/",
+    "l": "L5",
+    "i": "Displasia akromesomelik jenis Campailla Martinelli",
+    "lt": 17,
     "lv": 13,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
@@ -3481,17 +3481,6 @@
     "x": null
    },
    {
-    "t": "Metoprolol Tartrate",
-    "u": "/drugs/metoprolol-tartrate/",
-    "l": "L5",
-    "i": "Penyakit buah pinggang hipertensi malignan",
-    "lt": 10,
-    "lv": 9,
-    "r": 1,
-    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
-    "x": null
-   },
-   {
     "t": "Propranolol Hydrochloride",
     "u": "/drugs/propranolol-hydrochloride/",
     "l": "L5",
@@ -3602,28 +3591,6 @@
     "x": 0
    },
    {
-    "t": "Etanercept",
-    "u": "/drugs/etanercept/",
-    "l": "L5",
-    "i": "hypermobility of coccyx",
-    "lt": 8,
-    "lv": 8,
-    "r": 1,
-    "rs": "Dipadam: \"Selain itu, produk ini tidak berdaftar di Malaysia\"",
-    "x": 0
-   },
-   {
-    "t": "Ferrous Gluconate",
-    "u": "/drugs/ferrous-gluconate/",
-    "l": "L5",
-    "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
-    "lt": 8,
-    "lv": 8,
-    "r": 1,
-    "rs": "Dipadam: \"Ubat ini juga tidak berdaftar di Malaysia, dan\"",
-    "x": 0
-   },
-   {
     "t": "Finasteride",
     "u": "/drugs/finasteride/",
     "l": "L5",
@@ -3655,6 +3622,17 @@
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
     "x": 0
+   },
+   {
+    "t": "Metoprolol Tartrate",
+    "u": "/drugs/metoprolol-tartrate/",
+    "l": "L5",
+    "i": "Penyakit buah pinggang hipertensi malignan",
+    "lt": 10,
+    "lv": 8,
+    "r": 1,
+    "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "x": null
    },
    {
     "t": "Nilotinib Hydrochloride",
@@ -3811,14 +3789,14 @@
     "x": null
    },
    {
-    "t": "Glycerin",
-    "u": "/drugs/glycerin/",
+    "t": "Ferrous Gluconate",
+    "u": "/drugs/ferrous-gluconate/",
     "l": "L5",
-    "i": "Sindrom cauda equina",
-    "lt": 9,
+    "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
+    "lt": 8,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Dipadam: \"Ubat ini juga tidak berdaftar di Malaysia, dan\"",
     "x": 0
    },
    {
@@ -4185,6 +4163,17 @@
     "x": 0
    },
    {
+    "t": "Glycerin",
+    "u": "/drugs/glycerin/",
+    "l": "L5",
+    "i": "Sindrom cauda equina",
+    "lt": 9,
+    "lv": 6,
+    "r": 0,
+    "rs": "",
+    "x": 0
+   },
+   {
     "t": "Griseofulvin",
     "u": "/drugs/griseofulvin/",
     "l": "L5",
@@ -4424,6 +4413,17 @@
     "lv": 5,
     "r": 1,
     "rs": "Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS",
+    "x": 0
+   },
+   {
+    "t": "Etanercept",
+    "u": "/drugs/etanercept/",
+    "l": "L5",
+    "i": "hypermobility of coccyx",
+    "lt": 8,
+    "lv": 5,
+    "r": 1,
+    "rs": "Dipadam: \"Selain itu, produk ini tidak berdaftar di Malaysia\"",
     "x": 0
    },
    {
@@ -5472,17 +5472,6 @@
     "x": 0
    },
    {
-    "t": "Insulin Detemir",
-    "u": "/drugs/insulin-detemir/",
-    "l": "L5",
-    "i": "autoimmune oophoritis",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Dipadam: \"Oleh itu, jadual pendaftaran tidak dipaparkan.\"",
-    "x": 0
-   },
-   {
     "t": "Insulin Lispro",
     "u": "/drugs/insulin-lispro/",
     "l": "L5",
@@ -6371,6 +6360,17 @@
     "lv": 2,
     "r": 2,
     "rs": "Dipadam: \"dan produk tidak berdaftar di Malaysia\"",
+    "x": 0
+   },
+   {
+    "t": "Insulin Detemir",
+    "u": "/drugs/insulin-detemir/",
+    "l": "L5",
+    "i": "autoimmune oophoritis",
+    "lt": 3,
+    "lv": 2,
+    "r": 2,
+    "rs": "Dipadam: \"Oleh itu, jadual pendaftaran tidak dipaparkan.\"",
     "x": 0
    },
    {

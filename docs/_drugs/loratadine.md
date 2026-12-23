@@ -5,7 +5,7 @@ parent: Kegunaan diketahui sahaja (tiada ramalan baharu)
 nav_order: 475
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Loratadine: kegunaan diketahui dan status pasaran di Malaysia; kini tiada calon indikasi baharu"
 predicted_indications: []
 ---
@@ -47,8 +47,8 @@ Semua calon yang dihasilkan oleh model TxGNN untuk Loratadine (skor ≥ 0.99) ia
 | Indikasi baharu yang diramalkan | Tiada (semua calon model yang boleh dijejaki ialah kegunaan yang diketahui) |
 | Kegunaan diketahui dalam calon model | 1 |
 | Tahap bukti | Tidak berkenaan |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 56 daripada 56) |
-| Bilangan Pendaftaran | 56 (sah: 56) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 55 daripada 56) |
+| Bilangan Pendaftaran | 56 (sah: 55) |
 
 ## Kegunaan diketahui dalam calon model
 
@@ -81,7 +81,7 @@ Semua calon yang dihasilkan oleh model TxGNN untuk Loratadine (skor ≥ 0.99) ia
 | MAL06091440AZ | Allerpid Tablet | Kombinasi | KIREEN PHARMACEUTICAL SDN. BHD. | Sah (pendaftaran bersyarat) |
 | MAL20014224AZ | PHARMANIAGA LORATADINE TABLET 10MG | Bahan tunggal | PHARMANIAGA MANUFACTURING BERHAD | Sah |
 | MAL20014527AZ | LORATYN-10 | Bahan tunggal | HOVID BERHAD | Sah |
-| MAL21126003AZ | Actilor Syrup 2.5 mg/ 5 ml | Bahan tunggal | MEDISPEC (M) SDN. BHD. | Sah |
+| MAL21126003AZ | Actilor Syrup 2.5 mg/ 5 ml | Bahan tunggal | MEDISPEC (M) SDN. BHD. | Tamat tempoh (tiada dalam daftar semasa NPRA) |
 | MAL22036019AZ | HP-DESLORATADINE 5MG FILM-COATED TABLETS | Bahan tunggal | MEDISPEC (M) SDN. BHD. | Sah |
 | MAL20020366AZ | LORADYNE TABLET | Bahan tunggal | PRIME PHARMACEUTICAL SDN. BHD. | Sah |
 | MAL22046026AZ | Xynoz Tablet 5mg | Bahan tunggal | INSPIRAPHARMA SDN. BHD. | Sah |

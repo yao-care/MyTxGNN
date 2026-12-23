@@ -5,10 +5,10 @@ parent: Low Evidence (L4-L5)
 nav_order: 721
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "VELPATASVIR"
 predicted_indications: ["hepatitis B virus infection", "hepatitis E virus infection", "hepatitis A virus infection", "hepatitis, viral, animal", "Omsk hemorrhagic fever", "Kyasanur forest disease", "HIV infectious disease", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-description: "Velpatasvir: indikasi baharu diramal Jangkitan virus hepatitis B (hepatitis B virus infection) (tahap bukti L4). Di Malaysia, pendaftaran NPRA: 2 (sah: 2)"
+description: "Velpatasvir: indikasi baharu diramal Jangkitan virus hepatitis B (hepatitis B virus infection) (tahap bukti L4). Di Malaysia, pendaftaran NPRA: 2 (sah: 1)"
 ---
 
 # Velpatasvir
@@ -52,8 +52,8 @@ Namun, **5 ujian klinikal** dan **20 penerbitan** yang dikumpulkan hampir semuan
 | Indikasi Baharu yang Diramalkan | Jangkitan virus hepatitis B (hepatitis B virus infection) |
 | Skor Ramalan TxGNN | 0.9987 |
 | Tahap Bukti | L4 (tiada RCT Fasa 3 atau Fasa 2/3 yang menyokong indikasi baharu; hubungan mekanistik tidak disokong) |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 2) |
-| Bilangan Pendaftaran | 2 (sah: 2) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 1 daripada 2; status tidak dapat disahkan: 1) |
+| Bilangan Pendaftaran | 2 (sah: 1; status tidak dapat disahkan: 1) |
 | Keputusan yang Disyorkan | Hold (Tangguh) |
 
 ---
@@ -103,8 +103,8 @@ Tiada satu pun daripada penerbitan ini menunjukkan keberkesanan velpatasvir terh
 
 | No. Pendaftaran | Nama Produk (NPRA, bahasa asal) | Jenis | Pemegang Pendaftaran | Status |
 |------|------|------|------|------|
-| MAL18046002AZ | Epclusa (sofosbuvir 400mg/ velpatasvir 100mg) Film-Coated Tablets | Kombinasi | Gilead Sciences Malaysia Sdn. Bhd. | Sah |
 | MAL20096010AZ | MyHep ALL (Sofosbuvir and Velpatasvir Film Coated Tablets 400mg/100mg) | Kombinasi | MYLAN HEALTHCARE SDN. BHD. | Sah |
+| MAL18046002AZ | Epclusa (sofosbuvir 400mg/ velpatasvir 100mg) Film-Coated Tablets | Kombinasi | Gilead Sciences Malaysia Sdn. Bhd. | Status tidak dapat disahkan |
 
 <!-- licenses:end -->
 

@@ -5,10 +5,10 @@ parent: High Evidence (L1-L2)
 nav_order: 653
 evidence_level: L2
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "SOFOSBUVIR"
 predicted_indications: ["hepatitis B virus infection", "hepatitis E virus infection", "hepatitis, viral, animal", "hepatitis A virus infection", "Omsk hemorrhagic fever", "chronic hepatitis B virus infection", "Kyasanur forest disease", "HIV infectious disease"]
-description: "Sofosbuvir: indikasi baharu diramal Jangkitan virus hepatitis B (hepatitis B virus infection) (tahap bukti L2). Di Malaysia, pendaftaran NPRA: 6 (sah: 6)"
+description: "Sofosbuvir: indikasi baharu diramal Jangkitan virus hepatitis B (hepatitis B virus infection) (tahap bukti L2). Di Malaysia, pendaftaran NPRA: 6 (sah: 5)"
 ---
 
 # Sofosbuvir
@@ -51,8 +51,8 @@ Model TxGNN meramalkan ia mungkin berkesan untuk **jangkitan virus hepatitis B**
 | Indikasi Baharu yang Diramalkan | Jangkitan virus hepatitis B (hepatitis B virus infection) |
 | Skor Ramalan TxGNN | 0.9977 |
 | Tahap Bukti | L2 (mengikut data yang dikumpulkan; dalam praktik, relevannya terhadap HBV hanya tidak langsung) |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 6 daripada 6) |
-| Bilangan Pendaftaran | 6 (sah: 6) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 5 daripada 6; status tidak dapat disahkan: 1) |
+| Bilangan Pendaftaran | 6 (sah: 5; status tidak dapat disahkan: 1) |
 | Keputusan yang Disyorkan | Hold |
 
 ---
@@ -111,8 +111,8 @@ Bahagian ini tidak berkaitan kerana sofosbuvir bukan ubat antineoplastik.
 | MAL19036029AZ | VIRSO Sofosbuvir Tablets 400mg | Bahan tunggal | UNIMED SDN. BHD. | Sah |
 | MAL19106007AZ | SOFOVIR (SOFOSBUVIR TABLETS 400MG) | Bahan tunggal | SYNERRV SDN BHD | Sah |
 | MAL20096017AZ | GRATEZIANO 400 MG FILM COATED TABLET | Bahan tunggal | PHARMANIAGA LOGISTICS SDN. BHD. | Sah |
-| MAL18046002AZ | Epclusa (sofosbuvir 400mg/ velpatasvir 100mg) Film-Coated Tablets | Kombinasi | Gilead Sciences Malaysia Sdn. Bhd. | Sah |
 | MAL20096010AZ | MyHep ALL (Sofosbuvir and Velpatasvir Film Coated Tablets 400mg/100mg) | Kombinasi | MYLAN HEALTHCARE SDN. BHD. | Sah |
+| MAL20116010AZ | VIRPAS - Ledipasvir & Sofosbuvir Tablets 90mg/400mg | Kombinasi | UNIMED SDN. BHD. | Sah |
 
 Jadual di atas menyenaraikan 5 daripada 6 pendaftaran NPRA bagi ubat ini.
 

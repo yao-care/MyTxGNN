@@ -5,10 +5,10 @@ parent: Low Evidence (L4-L5)
 nav_order: 735
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "Zinc gluconate"
 predicted_indications: ["anemia of prematurity", "injury", "cell proliferation disorder", "perinatal disease", "florid cemento-osseous dysplasia", "segmental odontomaxillary dysplasia", "radiation or chemically induced disorder", "disease by subcellular system affected", "iatrogenic disease", "regional odontodysplasia"]
-description: "Zinc Gluconate: indikasi baharu diramal Anemia pramatang (anemia of prematurity) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 152 (sah: 146)"
+description: "Zinc Gluconate: indikasi baharu diramal Anemia pramatang (anemia of prematurity) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 152 (sah: 145)"
 ---
 
 # Zinc Gluconate
@@ -52,8 +52,8 @@ Ramalan ini masih pada tahap model semata-mata dan bimbang tentang keselamatan, 
 | Indikasi Baharu yang Diramalkan | Anemia pramatang (anemia of prematurity) |
 | Skor Ramalan TxGNN | 0.9994 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 146 daripada 152) |
-| Bilangan Pendaftaran | 152 (sah: 146) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 145 daripada 152) |
+| Bilangan Pendaftaran | 152 (sah: 145) |
 | Keputusan Disyorkan | Hold |
 
 ---

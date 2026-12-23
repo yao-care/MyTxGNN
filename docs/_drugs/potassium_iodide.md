@@ -5,10 +5,10 @@ parent: Low Evidence (L4-L5)
 nav_order: 594
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "POTASSIUM IODIDE"
 predicted_indications: ["nasal cavity disease"]
-description: "Potassium Iodide: indikasi baharu diramal Penyakit rongga hidung (nasal cavity disease) (tahap bukti L4). Di Malaysia, pendaftaran NPRA: 140 (sah: 137)"
+description: "Potassium Iodide: indikasi baharu diramal Penyakit rongga hidung (nasal cavity disease) (tahap bukti L4). Di Malaysia, pendaftaran NPRA: 140 (sah: 136)"
 ---
 
 # Potassium Iodide
@@ -52,8 +52,8 @@ tetapi setakat ini hanya terdapat **0 ujian klinikal** dan **4 penerbitan** (kes
 | Indikasi Baharu yang Diramalkan | Penyakit rongga hidung (nasal cavity disease) |
 | Skor Ramalan TxGNN | 0.9995 |
 | Tahap Bukti | L4 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 137 daripada 140) |
-| Bilangan Pendaftaran | 140 (sah: 137) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 136 daripada 140) |
+| Bilangan Pendaftaran | 140 (sah: 136) |
 | Keputusan Disyorkan | Hold |
 
 ---

@@ -7,8 +7,8 @@ evidence_level: L4
 indication_count: 7
 monitor_inn: "Betamethasone"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions"]
-last_modified_at: 2026-11-24
-description: "Betamethasone: indikasi baharu diramal Alopesia musinosa (alopecia mucinosa) (tahap bukti L4). Di Malaysia, pendaftaran NPRA: 98 (sah: 97)"
+last_modified_at: 2026-12-23
+description: "Betamethasone: indikasi baharu diramal Alopesia musinosa (alopecia mucinosa) (tahap bukti L4). Di Malaysia, pendaftaran NPRA: 98 (sah: 96)"
 ---
 
 # Betamethasone
@@ -48,8 +48,8 @@ Betamethasone ialah ubat kortikosteroid (glukokortikoid) yang telah dipasarkan d
 | Indikasi Baharu yang Diramalkan | Alopesia musinosa (alopecia mucinosa) |
 | Skor Ramalan TxGNN | 0.9997 |
 | Tahap Bukti | L4 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 97 daripada 98) |
-| Bilangan Pendaftaran | 98 (sah: 97) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 96 daripada 98; status tidak dapat disahkan: 1) |
+| Bilangan Pendaftaran | 98 (sah: 96; status tidak dapat disahkan: 1) |
 | Keputusan Disyorkan | Tahan |
 
 ## Mengapa Ramalan Ini Munasabah?

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Folic Acid"
 predicted_indications: ["biotin metabolic disease"]
-last_modified_at: 2026-12-02
-description: "Folic Acid: indikasi baharu diramal Biotin metabolic disease (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 530 (sah: 518)"
+last_modified_at: 2026-12-23
+description: "Folic Acid: indikasi baharu diramal Biotin metabolic disease (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 530 (sah: 516)"
 ---
 
 # Folic Acid
@@ -48,8 +48,8 @@ Asid folik ialah vitamin B yang digunakan untuk merawat kekurangan vitamin dan b
 | Indikasi Baharu yang Diramalkan | Biotin metabolic disease |
 | Skor Ramalan TxGNN | 0.9949 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 518 daripada 530) |
-| Bilangan Pendaftaran | 530 (sah: 518) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 516 daripada 530; status tidak dapat disahkan: 1) |
+| Bilangan Pendaftaran | 530 (sah: 516; status tidak dapat disahkan: 1) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?

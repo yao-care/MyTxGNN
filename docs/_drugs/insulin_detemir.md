@@ -5,10 +5,10 @@ parent: Low Evidence (L4-L5)
 nav_order: 419
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "INSULIN DETEMIR"
 predicted_indications: ["autoimmune oophoritis", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy"]
-description: "Insulin Detemir: indikasi baharu diramal Autoimmune oophoritis (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 3 (sah: 3)"
+description: "Insulin Detemir: indikasi baharu diramal Autoimmune oophoritis (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 3 (sah: 2)"
 ---
 
 # Insulin Detemir
@@ -52,8 +52,8 @@ dengan **38 ujian klinikal** dan **20 penerbitan** yang menyokong arah ini. Perl
 | Indikasi Baharu yang Diramalkan | Autoimmune oophoritis |
 | Skor Ramalan TxGNN | 0.9967 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 3 daripada 3) |
-| Bilangan Pendaftaran | 3 (sah: 3) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 2 daripada 3) |
+| Bilangan Pendaftaran | 3 (sah: 2) |
 | Keputusan Disyorkan | Proceed with Guardrails (Teruskan dengan Pagar Pengadang) |
 
 ---
@@ -110,7 +110,7 @@ Berikut ialah 10 ujian yang paling relevan (daripada 38 ujian yang ditemui).
 |------|------|------|------|------|
 | MAL16045063ASZ | Levemir FlexPen 100U/ML Solution for injection in a prefilled pen | Bahan tunggal | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | Sah |
 | MAL20061574AZ | LEVEMIR FLEXPEN 100U/ML, 3ML | Bahan tunggal | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | Sah |
-| MAL21066010ASZ | Levemir FlexPen 100 U/ml Solution for Injection in Pre-filled Pen | Bahan tunggal | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | Sah (pendaftaran bersyarat) |
+| MAL21066010ASZ | Levemir FlexPen 100 U/ml Solution for Injection in Pre-filled Pen | Bahan tunggal | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | Tamat tempoh (tiada dalam daftar semasa NPRA) |
 
 <!-- licenses:end -->
 
