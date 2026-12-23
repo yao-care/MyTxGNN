@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan anafilaksis (anaphylaxis)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang anafilaksis (anaphylaxis). 1 berita, 6 ubat berkaitan."
+description: "Berita kesihatan tentang anafilaksis (anaphylaxis). 2 berita, 6 ubat berkaitan."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Berita berkaitan anafilaksis (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan anafilaksis (anaphylaxis)?">
-<strong>anafilaksis (anaphylaxis)</strong> kini mempunyai <strong>1 berita</strong> dan 6 ubat berkaitan.
+<strong>anafilaksis (anaphylaxis)</strong> kini mempunyai <strong>2 berita</strong> dan 6 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “anafilaksis” dan
 </ul>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.](https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhpSjUwZTJxSzIwYkpxVWFrLUV1aGw1TXRNcDZjcEY1UEpCTk5HeTdVSncxNGNESklneHNZcGpZNk9uRy1ZR1I4aVJMQjJfRnY2WnZYaEdiOER4dmVUOE5idFRtdURCay14dE5VWU1MMHNqMllmYTRwSzlVbnZRT2Mwakw0RFJUV0FZYU9GRzdvUXEta0lSTW0wT3U0Zw?oc=5)
+
+2026-12-23
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhpSjUwZTJxSzIwYkpxVWFrLUV1aGw1TXRNcDZjcEY1UEpCTk5HeTdVSncxNGNESklneHNZcGpZNk9uRy1ZR1I4aVJMQjJfRnY2WnZYaEdiOER4dmVUOE5idFRtdURCay14dE5VWU1MMHNqMllmYTRwSzlVbnZRT2Mwakw0RFJUV0FZYU9GRzdvUXEta0lSTW0wT3U0Zw?oc=5)
+
+---
 
 ### [Jangan memandang rendah kegatalan selepas mengambil ubat; risiko kejutan anafilaksis mengancam nyawa.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS281bHhBaWtpazgyU1ZkdjRWLUxrb0VWb3ZuMmotUDJ4ZXZ4eWNHSGstcEZpUk5Rc2EzSC1zajhXajJDVGRfSm9NQmJqZ0lvdGRZdXlrLXZfYnI5V1lTclluU3pSR244bVRYWExkTEVtWTdmRGljQTh4akV0Mm1Rb1Z2dW1QOVpwN0Rkc24zUWFtbU8xZ281NkVaUjNCN0NS?oc=5)
 

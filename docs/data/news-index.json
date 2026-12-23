@@ -1,7 +1,77 @@
 {
-  "generated": "2026-12-23T14:21:20.971319+00:00",
-  "count": 222,
+  "generated": "2026-12-23T20:12:35.815570+00:00",
+  "count": 224,
   "news": [
+    {
+      "id": "ee6948c970f2",
+      "title": "Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.",
+      "published": "2026-12-23T14:25:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhpSjUwZTJxSzIwYkpxVWFrLUV1aGw1TXRNcDZjcEY1UEpCTk5HeTdVSncxNGNESklneHNZcGpZNk9uRy1ZR1I4aVJMQjJfRnY2WnZYaEdiOER4dmVUOE5idFRtdURCay14dE5VWU1MMHNqMllmYTRwSzlVbnZRT2Mwakw0RFJUV0FZYU9GRzdvUXEta0lSTW0wT3U0Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaksis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "nonivamide",
+              "name": "Nonivamide",
+              "url": "/drugs/nonivamide/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a95bc7a35986",
+      "title": "Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam.",
+      "published": "2026-12-21T12:14:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODREV0NEbkhQOVctcTEzNlY5Sl8xNFllVlNPUjBGbzRsY3hSOG5acThPTFcxTGFWeV9GN0ZZREN6aDkyNjJXS3FVbTR4WWZVTlpQaWV1SjRieDRlNngtVjhicElDa29tSklyZXI1eFl4WTJDaC1wWVQxWWhNdDRPWTIzcG9PcHo5RHZkWHI1dkdDQlZVSVlPRXNrSm8zdDJ2ZHhMWkRQRWZlb3VxZzdNc3JXSWNUY09DVU5aOXJwaTJJVmxjbWV2OQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "penyakit jantung",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "66b985274844",
       "title": "Kelompok kes kanser tulang yang jarang ditemui pada kanak-kanak ditemui di AS",

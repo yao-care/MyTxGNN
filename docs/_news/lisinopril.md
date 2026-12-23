@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Lisinopril. 6 indikasi diramal."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Berita berkaitan Lisinopril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Lisinopril?">
-<strong>Lisinopril</strong> kini mempunyai <strong>12 berita</strong> dan 6 indikasi diramal.
+<strong>Lisinopril</strong> kini mempunyai <strong>13 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Lisinopril dengan berita kesi
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (12)
+## Berita berkaitan (13)
+
+### [Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODREV0NEbkhQOVctcTEzNlY5Sl8xNFllVlNPUjBGbzRsY3hSOG5acThPTFcxTGFWeV9GN0ZZREN6aDkyNjJXS3FVbTR4WWZVTlpQaWV1SjRieDRlNngtVjhicElDa29tSklyZXI1eFl4WTJDaC1wWVQxWWhNdDRPWTIzcG9PcHo5RHZkWHI1dkdDQlZVSVlPRXNrSm8zdDJ2ZHhMWkRQRWZlb3VxZzdNc3JXSWNUY09DVU5aOXJwaTJJVmxjbWV2OQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">penyakit jantung</span>
+
+<span class="news-basis">Kaitan: “penyakit jantung” → indikasi ramalan “chronic pulmonary heart disease” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODREV0NEbkhQOVctcTEzNlY5Sl8xNFllVlNPUjBGbzRsY3hSOG5acThPTFcxTGFWeV9GN0ZZREN6aDkyNjJXS3FVbTR4WWZVTlpQaWV1SjRieDRlNngtVjhicElDa29tSklyZXI1eFl4WTJDaC1wWVQxWWhNdDRPWTIzcG9PcHo5RHZkWHI1dkdDQlZVSVlPRXNrSm8zdDJ2ZHhMWkRQRWZlb3VxZzdNc3JXSWNUY09DVU5aOXJwaTJJVmxjbWV2OQ?oc=5)
+
+---
 
 ### [Takut jarum sejak kecil, Hilal Azman kuat semangat rawat masalah jantung - Suria FM](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNalhNT2NDSnNuRHhQTS1uVUdiR3pPajVqdkJKZmI1bmVQMmhXN2pjWkU4VjdqMmE1cDF1cUZNS1R3ZHZaUnpGYjZyTzRZdG4yU3hzM2FEdFpLQ0NHN2lfSlJCa3FHQ2U2bnQtUi00bGFVSmE4eDRGWWozZ0IwS1JadXdNN1VNYjYwUFBSVlFqQXI0cHhUb0RmRFU1bE1ZeTRnUnhZb1FQd1I?oc=5)
 

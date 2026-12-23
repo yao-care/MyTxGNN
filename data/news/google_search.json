@@ -1,96 +1,330 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-23T14:20:08.360666+00:00",
-  "count": 2,
+  "fetched_at": "2026-12-23T20:11:24.820245+00:00",
+  "count": 20,
   "queries": [
-    "Penyakit simpanan lisosom dengan penglibatan rangka",
-    "Penyakit trombotik",
-    "Penyumbatan duodenum",
-    "Pleural empyema",
-    "Pneumosistosis",
-    "Polio bulbar",
-    "Porfiria hepatik",
-    "Preeklampsia",
-    "Prionopati sensitif-protease berubah-ubah",
-    "Rabdomiosarkoma",
-    "Rabdomiosarkoma embrionil jenis botrioid pada faraj",
-    "Radang paru-paru streptokokus",
-    "Refluks duodenogastrik",
-    "Retinopati diabetes non-proliferatif teruk",
-    "Retinopati diabetik bukan proliferatif teruk",
-    "Sarkoma Ewing",
-    "Sindrom Hurler",
-    "Sindrom Laubry-Pezzi",
-    "Sindrom Ohdo dan varian",
-    "Sindrom Ohdo dan variannya",
-    "Sindrom Plummer-Vinson",
-    "Sindrom Richter",
-    "Sindrom Sanfilippo",
-    "Sindrom Scheie",
-    "Sindrom Tourette",
-    "Sindrom anggota kaku fokal",
-    "Sindrom antidiuresis tak wajar nefrogenik",
-    "Sindrom antidiuresis tidak wajar nefrogenik",
-    "Sindrom brakidaktili-sindaktili",
-    "Sindrom brakiolmia-amelogenesis imperfekta",
-    "Sindrom cauda equina",
-    "Sindrom displasia rizomelik-mikroftalmia kolobomatus",
-    "Sindrom epilepsi berkaitan jangkitan demam",
-    "Sindrom hiperkelikatan poliklonal",
-    "Sindrom hiperviskositi poliklonal",
-    "Sindrom imunodefisiensi diperoleh kucing",
-    "Sindrom kaki resah",
-    "Sindrom kekurangan imun diperoleh kucing",
-    "Sindrom kekurangan imun kucing yang diperoleh",
-    "Sindrom mielodisplastik",
-    "Sindrom sakit miofasial",
-    "Sindrom seperti isotretinoin",
-    "Sindrom usus rengsa",
-    "Sklerosis sistemik meresap",
-    "Takikardia ventrikel polimorfik katekolaminergik",
-    "Tortikolis paroksismal jinak pada bayi",
-    "Tortikolis paroksismal jinak zaman bayi",
-    "Tuberkulosis ureter",
-    "Tumor sel epitelioid perivaskular korpus uteri",
-    "Ulser duodenum",
-    "Uretritis Ureaplasma",
-    "Uretritis gonokokus",
-    "Vaskulitis pasca-jangkitan",
-    "Zink plasma meningkat",
-    "abses payudara",
-    "acne",
-    "adenokarsinoma gaster dan poliposis proksimal gaster",
-    "adenokarsinoma janin paru-paru berdiferensiasi baik",
-    "adenoma vilus sekum",
-    "adenosis payudara"
+    "paratifoid",
+    "payudara fibrosistik",
+    "pembesaran prostat benigna",
+    "pemisahan vitreus",
+    "pendarahan dalam otak",
+    "pendarahan intraserebrum",
+    "pendarahan varis esofagus",
+    "penyakit Addison",
+    "penyakit Dupuytren",
+    "penyakit Hansen",
+    "penyakit Kummell",
+    "penyakit Ledderhose",
+    "penyakit Lyme",
+    "penyakit Paget tulang",
+    "penyakit Raynaud",
+    "penyakit arteri periferi",
+    "penyakit autoimun sistem saraf periferi",
+    "penyakit buah pinggang diabetik",
+    "penyakit gout",
+    "penyakit hemolitik bayi baru lahir",
+    "penyakit hidatid",
+    "penyakit hutan Kyasanur",
+    "penyakit iatrogenik",
+    "penyakit jantung",
+    "penyakit jantung koronari",
+    "penyakit kaki gajah",
+    "penyakit kawasan orbit",
+    "penyakit meningokokus",
+    "penyakit paru-paru obstruktif",
+    "penyakit pendarahan bayi baru lahir",
+    "penyakit perut",
+    "penyakit rongga hidung",
+    "penyakit salur darah",
+    "penyakit serebrovaskular",
+    "penyakit tulang belakang",
+    "penyakit ulser peptik",
+    "penyakit urat vena",
+    "penyakit vaskular",
+    "penyakit vaskular periferi",
+    "penyakit vena",
+    "penyakit veno-oklusif hati",
+    "penyakit von Willebrand jenis platelet",
+    "penyakit von Willebrand palsu",
+    "penyalahgunaan barbiturat",
+    "penyalahgunaan halusinogen",
+    "penyempitan arteri koronari",
+    "perforasi ulser peptik",
+    "pergantungan nikotin",
+    "perikoronitis",
+    "pielitis",
+    "pielonefritis",
+    "pielonefritis xantogranulomatosa",
+    "pilorospasma",
+    "pitiriasis versikolor",
+    "plag septisemik",
+    "platelet rendah",
+    "pneumonia streptokokus",
+    "polimikrogiria parieto-oksipital parasagital bilateral",
+    "polip dubur",
+    "polip endometrium"
   ],
   "failed": 2,
   "news": [
     {
-      "id": "66b985274844",
-      "title": "Kelompok kes kanser tulang yang jarang ditemui pada kanak-kanak ditemui di AS - Vietnam.vn",
-      "published": "2026-12-21T08:38:12+00:00",
-      "summary": "Kelompok kes kanser tulang yang jarang ditemui pada kanak-kanak ditemui di AS&nbsp;&nbsp;Vietnam.vn",
+      "id": "49b8f7b7e430",
+      "title": "Kes kematian Audrey Fang: Pendakwa Sepanyol mohon hukuman penjara 23 tahun terhadap Mitchell Ong - BERITA Mediacorp",
+      "published": "2026-12-21T09:26:48+00:00",
+      "summary": "Kes kematian Audrey Fang: Pendakwa Sepanyol mohon hukuman penjara 23 tahun terhadap Mitchell Ong&nbsp;&nbsp;BERITA Mediacorp",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY253NnlDSTlMSmFSYXhYSHRSYnFCZ1l6eVpTcGJpR0otR0EzajhSWHgydlVaYWZDcXNJZkNQNkI5U1Y2dFZvN0NKQWtwY3dYajhkdGJKNllWR3RGWEVGYmRQLUZfWnlNTkZOYWVQRHFlZW5nZmx2WUFtMHNmcG4wRjJkS3hxcG9KSkRzX0FrazY4NGdiVTh1TzNCcFJQY2dIMWVjOTlXQi1rY2dueUpzUWk1N1RJMnd5ZDhaa2RXVE5DT2FXMnpPSzZBeUN5WHFGS1AxRUUzMVc?oc=5"
+        }
+      ],
+      "query": "pendarahan dalam otak"
+    },
+    {
+      "id": "ee6948c970f2",
+      "title": "Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun. - Vietnam.vn",
+      "published": "2026-12-23T14:25:00+00:00",
+      "summary": "Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHcybnZMU2NHRzN5eDNjUzdSeFdiQzdJMlNJOWdqUWc1NzBYOEt2ZmwwMVdVQzVkaFU1bkNkenBLcm1RY2V2VFhjWWZWcEJMT3BLS1IteG1DQXVSc19MQkNOaXdpYy1KaWNtSjk3dkdyM0xKdTk4QjA1ZWhQdXdIYTVwZkc0QQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhpSjUwZTJxSzIwYkpxVWFrLUV1aGw1TXRNcDZjcEY1UEpCTk5HeTdVSncxNGNESklneHNZcGpZNk9uRy1ZR1I4aVJMQjJfRnY2WnZYaEdiOER4dmVUOE5idFRtdURCay14dE5VWU1MMHNqMllmYTRwSzlVbnZRT2Mwakw0RFJUV0FZYU9GRzdvUXEta0lSTW0wT3U0Zw?oc=5"
         }
       ],
-      "query": "Sarkoma Ewing"
+      "query": "penyakit Raynaud"
     },
     {
-      "id": "2918bb5d99b5",
-      "title": "10 Berita Sains Paling Menarik & Berjaya Yang Mewarnai Tahun 2026 - Budiey",
-      "published": "2026-12-20T22:46:06+00:00",
-      "summary": "10 Berita Sains Paling Menarik & Berjaya Yang Mewarnai Tahun 2026&nbsp;&nbsp;Budiey",
+      "id": "a95bc7a35986",
+      "title": "Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam. - Vietnam.vn",
+      "published": "2026-12-21T12:14:39+00:00",
+      "summary": "Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Budiey",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN3ROcFZrYXdhQzNRVThkckZPOHNVOEhDQUR1a2JUYXc0OVJHZmE5U0VxSzJMMEdJODJaNnU5cmUxc1BvVG1ONnl1VEF0NS1qR21PX3ZvUnVoN1JWWVc0X2tJQVRXSVFxRXdPZFAyb1NZaVotXzl6bWVKeGlhVGJGdVBXLVdJUW5ETUFGX2FfUG8?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODREV0NEbkhQOVctcTEzNlY5Sl8xNFllVlNPUjBGbzRsY3hSOG5acThPTFcxTGFWeV9GN0ZZREN6aDkyNjJXS3FVbTR4WWZVTlpQaWV1SjRieDRlNngtVjhicElDa29tSklyZXI1eFl4WTJDaC1wWVQxWWhNdDRPWTIzcG9PcHo5RHZkWHI1dkdDQlZVSVlPRXNrSm8zdDJ2ZHhMWkRQRWZlb3VxZzdNc3JXSWNUY09DVU5aOXJwaTJJVmxjbWV2OQ?oc=5"
         }
       ],
-      "query": "Sindrom mielodisplastik"
+      "query": "penyakit jantung"
+    },
+    {
+      "id": "7125140761d0",
+      "title": "Dhaka bandar kedua paling tercemar di dunia, kualiti udara sangat tidak sihat - Harian Metro",
+      "published": "2026-12-21T05:13:29+00:00",
+      "summary": "Dhaka bandar kedua paling tercemar di dunia, kualiti udara sangat tidak sihat&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd1VrN202M2hRSnJKUlVlMHR2NGZ0Q1p2SVZhS21uSWpBenVYNHMwemhrY3Z2dm9PemRKb1BVTERJaWU3WGdHNHQ3aUwxMGRjaXE1ZWVRMG9JVE9lZkktN2FJWl9RY1ByamxFb1FodXJleEdMNFFSTmNnQjNDUkF0MElVTzNxZEdrNU1CN3d5UkpkWWNpdmpoenpDTnpBcWc2X1M0ekdCWnM0ZVZfS01iWVVmZVNLa19mT0dBMEJqWERSampjQ2tHc1g0cHdXeFNhREktctIBxwFBVV95cUxNWEF0U0FGZ2l0TTNpLVlHWUN4aTc4M3Y4azU4MklFSThOODU0ZE1vMXR3eTBOX0g2VGRvamNNZVV3MHRtckN1c3RRZXNFYzJzb1BhZWNJVy1VRXlsanc5OThZbkllSk1aLTY3aDdXLVpUYVVxR1YtTjFtMWt4T2ZELXUwZ01CYko5OHZ5MjBYejdTZDd5bl9CVnJBSkdpUjVxZjFsRnVHTVR5Q0xuZGNJWkpKV2FZSG9nR0tWZFZOTUxyWnA5YlZ3?oc=5"
+        }
+      ],
+      "query": "penyakit jantung"
+    },
+    {
+      "id": "0e7ebfbe0d46",
+      "title": "Cuaca sejuk yang teruk: Meningkatkan risiko strok. - Vietnam.vn",
+      "published": "2026-12-21T01:43:22+00:00",
+      "summary": "Cuaca sejuk yang teruk: Meningkatkan risiko strok.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKNVZSN3ZWZDllM3Q5OGVaVHlaS3BBYmtMSkMxWmo5TDljSkFpeER6eHJETE9ZcVhhUlJmUG9wQnVWaEZ6WW9TcmRrRlRiQ29DRHVpS3htMXpNT1QtaEJfYk5CQ3ZLUXh6eEhqMnI4STBFd3ly?oc=5"
+        }
+      ],
+      "query": "penyakit jantung"
+    },
+    {
+      "id": "d77249442124",
+      "title": "Campur tangan janin - berjuang untuk hidup di dalam rahim: Jarum yang menembusi laluan. - Vietnam.vn",
+      "published": "2026-12-20T23:23:18+00:00",
+      "summary": "Campur tangan janin - berjuang untuk hidup di dalam rahim: Jarum yang menembusi laluan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVZ5N0xfdGx5RzZnU2I3X3g2VXZNZ3FGWUlnMnpCeUhFZ1pvQWlIaUdyQ1BVXzR2bTZ5T3Aydkp5VUw5XzlURk5tS05DOEVsMW4wb3NPM0JVUGY1Ti1qczFqX3Y3aXMyVUg0QUdMcTc0OHVBZFRmdkw4blBSMkFsNHRvelVNcDRlSVpLUmNqUTY5YlVkejJPbThhd1FFZVE?oc=5"
+        }
+      ],
+      "query": "penyakit jantung"
+    },
+    {
+      "id": "7714a104d06f",
+      "title": "'Hati untukmu': 17 Tahun Memberi Harapan kepada Hati Kanak-kanak - Vietnam.vn",
+      "published": "2026-12-19T14:33:37+00:00",
+      "summary": "'Hati untukmu': 17 Tahun Memberi Harapan kepada Hati Kanak-kanak&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUHJyWnI0STZsNTNLcEJETGJ4R09VQmhRRktPbXlGU1dpcmgyMVdwaU0tajlmbElLZEktaFhUV2tSVkpUNUY4NE1tU0JfMkxoNlRfOUsyYW9PTVdnMWFCTFQ4eHBQRGxvcVVwMXFIUzNXRnBSYXBqOGlOZ2xnLURmQVU3Ui0xeVlMLXFyanh1X211RUF0QXl5ZA?oc=5"
+        }
+      ],
+      "query": "penyakit jantung"
+    },
+    {
+      "id": "231ec853c04b",
+      "title": "Intervensi yang berjaya dalam kes kompleks pelbagai kecacatan septum atrium. - Vietnam.vn",
+      "published": "2026-12-19T03:49:01+00:00",
+      "summary": "Intervensi yang berjaya dalam kes kompleks pelbagai kecacatan septum atrium.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNclVGMlNidTluMS02dmplR3QwbzdNaEpQUDFUMGJEazhlV3h4UzFtWVpDSnZtVGp1bHNNclRqcGxTeGhmM3BSdHM1RkIzWWhsb2owSGFqU3U3ZGgxa1ZJSnJvaUF1MU9BRzlJOUdDa2dRaF9hUTR1VVY2bXItQ2x3OXpPX2tPcDJnaGc?oc=5"
+        }
+      ],
+      "query": "penyakit jantung"
+    },
+    {
+      "id": "60ae7b19c7e9",
+      "title": "Apalah 'dosa' pelari di KL? - Harian Metro",
+      "published": "2026-12-18T21:59:18+00:00",
+      "summary": "Apalah 'dosa' pelari di KL?&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUGdRNDUyNV9CNE80V3J0SWdSMEMwTzhGSXBIaEp5U1VPeHY4WkotUHRhRzZvMVVyM01TMzc5STNVTWJKRGhWTXFnYnFkOEx4TTdhSHZBbjdYaGFYeTcwZVVZWHJ5SzJJVWpjWUY2eDltbnNHSjFIWk90WTVFS0wwdUFHWjfSAYQBQVVfeXFMTVBnUTQ1MjVfQjRPNFdydElnUjBDME84RklwSGhKeVNVT3h2OFpKLVB0YUc2bzFVcjNNUzM3OUkzVU1iSkRoVk1xZ2JxZDhMeE03YUh2QW43WGhhWHk3MGVVWVhyeUsySVVqY1lGNng5bW5zR0oxSFpPdFk1RUtMMHVBR1o3?oc=5"
+        }
+      ],
+      "query": "penyakit jantung"
+    },
+    {
+      "id": "8228f9e46509",
+      "title": "Pasangan warga emas itu sakit dan memerlukan bantuan. - Vietnam.vn",
+      "published": "2026-12-17T13:01:35+00:00",
+      "summary": "Pasangan warga emas itu sakit dan memerlukan bantuan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIWGRVcXJ0MDJVWm1nTHFnVXp2VkpqTkZvSHJvczV4V0gxeC1nVEMxaWRwd2p4YXk0XzU5cXlIWnJ6bkJVMksxUzlqMXBPZ2hKa1FaWExDeGlBMDVveGhRV3RLeGtFQ21zZ2hQWUlB?oc=5"
+        }
+      ],
+      "query": "penyakit jantung"
+    },
+    {
+      "id": "2d6ca72c4328",
+      "title": "Kes seludup dadah guna aset TUDM: Devid Udin direman enam hari - Harian Metro",
+      "published": "2026-12-17T04:41:35+00:00",
+      "summary": "Kes seludup dadah guna aset TUDM: Devid Udin direman enam hari&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT2JiN1ZmRktDbWpYLUtJNzJfOEpvVF8xa0JZSE1ZT3dzRk10VXhwaEhaaEhwWWtyd3hKYlEwT2Q4M3ZsRVFzUW9KbzF0dzRMamtWVWJnZXRuNDVaQmowdUNkVU5PN1VFWU5UTXdVRXZoakJiWWJQcGUtVEVpeENhcXRyQ2UyaTNrMC1GSHpQRXBSaFlCRlpSVHgyUWJaS0hNQUtzOGszZjNBa1V5X3poLVZwbW5nOEZiTG5zblFjTEPSAbMBQVVfeXFMUG12aGlhcVpuTWQzbmVUVUNnR2o0T01RajlBMHZLOXNaemNQRGR5cy1fcXVyWW5NaE0zZEc0dFZHVERSelZRbElCSVNfV29BdXZuSWt3bWdYTzNkbUtMQlFfRmVIRVZQbzZSYzZ2R19ac2VKVlp1Q3BSaklFY2w1NFc0REtfcUtRQ0RqMU1IWFhMUjNhTm96aWNOVURUY2thRkRhMldYMDhSLWFWZlFmR3hSREk?oc=5"
+        }
+      ],
+      "query": "penyakit jantung"
+    },
+    {
+      "id": "2b9970032471",
+      "title": "Kaki seorang budak lelaki berusia 17 tahun membengkak secara luar biasa selepas digigit nyamuk. - Vietnam.vn",
+      "published": "2026-12-22T20:44:57+00:00",
+      "summary": "Kaki seorang budak lelaki berusia 17 tahun membengkak secara luar biasa selepas digigit nyamuk.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSUV6aHZqaDBUdmI0d1J1N2szVHRCNFpHemFibW5wMzJ3cklfWFFjc0tNUXllUVpSblNNbEQ3a0ptTEtMOXhNWmVSMl96Nm5WTlI5b2g2NGcyZDJsOVZHMy04M1JaZmhNLW1lMVpMZWE0bElxcE5iUW9DZWNnUXhWZVJ0UkhfRVFDVENXdEZJUmd2QQ?oc=5"
+        }
+      ],
+      "query": "penyakit kaki gajah"
+    },
+    {
+      "id": "bf46c4c4caa7",
+      "title": "‘Bapa saya seorang yang luar biasa’ – Alex Yoong - Kosmo Online",
+      "published": "2026-12-17T11:18:00+00:00",
+      "summary": "‘Bapa saya seorang yang luar biasa’ – Alex Yoong&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUlFNzlVUXFhMm9tYWMxWHlaa2JsYktOa1liMDAtcGp1SGlQOVFCQ0NoVG9QMHNFNExJR1c0bk15QVQ3anpRUTNSdHpXN3B3dGZWbWZkWTc0NEhWVlAtLWVnRTlfZ0JTLXEtbUhKV0NZRnFJdzEwSmdtd082eWU1QUNOMEUtb2ZrUGNqUjEtR0MxUmxvU3l3RA?oc=5"
+        }
+      ],
+      "query": "penyakit paru-paru obstruktif"
+    },
+    {
+      "id": "d9bbde135e5e",
+      "title": "Pemergian bapa tinggalkan kesan mendalam buat Alex Yoong - Berita Harian",
+      "published": "2026-12-17T10:45:00+00:00",
+      "summary": "Pemergian bapa tinggalkan kesan mendalam buat Alex Yoong&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0lEV09nOEpuUWNQaFdJOWdXZkxUQWQ5aHVmOERXUzgzNXp0QU5uckVrSGdlRk11dUFQVG1mT1VTUmxkLUwyYjBIRTR3YjMwTVNpQmQ2TFZvVWJoSlVvWm9EVHdodjZNWW5fMUQ5cTFyeTN5YVBJVXYyVG1jdnh5SUFlOXdKVXFo?oc=5"
+        }
+      ],
+      "query": "penyakit paru-paru obstruktif"
+    },
+    {
+      "id": "1429beedf6e7",
+      "title": "'Apa saja boleh dicapai' - Harian Metro",
+      "published": "2026-12-17T10:06:24+00:00",
+      "summary": "'Apa saja boleh dicapai'&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0lqOVdFcXZyVHJ5dmNMSjFSdTZQQkl3d3NlY2FHSlotM2tjZUM4N0lYSjFGMlI5NExmWjUtUUpkdXJfUDdBLXpERTRNMElmT3ZnR084TUZ0S1prdEIzbE80d3daS0lmWlNSNHJDUWlvdlRyczBmS2RqSkdZN1NDT0lFZnpJWFZ00gGOAUFVX3lxTE9nenZvaTJ2YzBEYmNNeDUydGE2cWpfTU5hQUluaDUybzhVQnRNSV9hMTQyWmJHMFJXMGlKdmJOQVA2b0FkY01Sdno4MWRpSXRFMkFfWjBoX0xSSUVrT0hscG9FWC11cHI1bTFYSmU1dU16S00xYzlBZ2VhZVpxU2pxMmxNZnNiZTNYd3pNMGc?oc=5"
+        }
+      ],
+      "query": "penyakit paru-paru obstruktif"
+    },
+    {
+      "id": "f2510ab03201",
+      "title": "Tabiat harian dari perspektif saintifik. - Vietnam.vn",
+      "published": "2026-12-19T16:28:29+00:00",
+      "summary": "Tabiat harian dari perspektif saintifik.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6T1RxSFZEdk5BWHVsSV8ySzNNclFEUV84VVFfcXp4UlNROVExdnI1QVpFTk84Y0RVNEFFR2paTjRVSXcwbUZnWUw4YTNzdVpmaXhfVjg5d0FzN2FtZ3RTZDJYMDZkNzQxV2g1aEV0VzRlT0tETU5VOXlieW4?oc=5"
+        }
+      ],
+      "query": "penyakit perut"
+    },
+    {
+      "id": "3b93be268d02",
+      "title": "Seorang pelajar lelaki yang mengalami sakit perut selama 3 minggu semasa belajar untuk peperiksaan mengalami perut berlubang. - Vietnam.vn",
+      "published": "2026-12-23T16:50:25+00:00",
+      "summary": "Seorang pelajar lelaki yang mengalami sakit perut selama 3 minggu semasa belajar untuk peperiksaan mengalami perut berlubang.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORUZkSVcxQmxyaGQ2RU4tT2RNTUtzc2dDS3RiSTlUMzhSa3NodUdQbHJlREZZZkZYMG5ZMVpvLWdjT2M4Q3dic3l2QWRvS2JObDgxb2dYM2ZleGdvNGVCYl90TDh4dllfZ2hMSFJZV1ZjanFHNjdhY3IwVW1wZVZFMjRWc0NWWl8zNGc?oc=5"
+        }
+      ],
+      "query": "penyakit ulser peptik"
+    },
+    {
+      "id": "a6b0870036b9",
+      "title": "Dengan suhu yang semakin menurun, doktor memberi amaran tentang 5 prinsip untuk melindungi kesihatan kardiovaskular dan mencegah strok. - Vietnam.vn",
+      "published": "2026-12-20T07:46:44+00:00",
+      "summary": "Dengan suhu yang semakin menurun, doktor memberi amaran tentang 5 prinsip untuk melindungi kesihatan kardiovaskular dan mencegah strok.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV2I0Q1A0ajVDQnkwdF9DbkFCTDB3TlNubERfeDIwZzRWampTczF5bmd1ejVKSFYxZi1FZ0hJVllkVG9uNndkSEpCTGZRc0FaNHZTa2JUSVN0V0RmR3NUNzdnWVBuX1BfaElhLWZGM2I2QWxncHdzaHJONW1PbWVUTUwxRGVYREdFaklXd1pWZ1dUaVp2T0pDTEJpRGhOcGJOanE4cA?oc=5"
+        }
+      ],
+      "query": "penyakit vaskular"
+    },
+    {
+      "id": "67eab866b28b",
+      "title": "Untuk kekal awet muda, wanita bukan sahaja perlu fokus pada penjagaan kulit; mereka harus memberi perhatian kepada empat faktor ini. - Vietnam.vn",
+      "published": "2026-12-19T06:59:54+00:00",
+      "summary": "Untuk kekal awet muda, wanita bukan sahaja perlu fokus pada penjagaan kulit; mereka harus memberi perhatian kepada empat faktor ini.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3BnUmRzS0lEWGZuMks0V29icTJGdXJOallVZXkwNml4c1VsNGswNmREQ0Q3NzFrZENvTHA4SDdoSUdQcGxld19HUkNSQjRhNFNNb2lMRFZ4M1NPTk10bkpLVm9qZDY4emZYdVBiZEd2LUo4UkZUeWd4MVBxZXlYVmcwSjE1VHd4RlhHanFn?oc=5"
+        }
+      ],
+      "query": "penyakit vaskular"
+    },
+    {
+      "id": "ab088eb6ba5b",
+      "title": "Lebih 20,000 prosedur radiologi intervensi akan dijalankan di Hospital Bach Mai pada tahun 2026. - Vietnam.vn",
+      "published": "2026-12-18T15:37:22+00:00",
+      "summary": "Lebih 20,000 prosedur radiologi intervensi akan dijalankan di Hospital Bach Mai pada tahun 2026.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0NwUUdRUUlLbUtlLU9feHhCdlFxb1V2d3ctRFNCRDVpcjh5ekdld3VuOWJZalR1ZTVzZ1l6cWtKTEdzTnpmdmdwTWMzX0dWTVBWR0c1cnZ5bXlQQ0hRTHhLaFltN0hBUDl2ZGszcDVDUHVfbUh0OUJ4d1RaODdPSDJGVnNwRV94Ujg5c3pGSDFOZVJhbDRVdm5xTUk3M2M?oc=5"
+        }
+      ],
+      "query": "penyakit vaskular"
     }
   ]
 }
