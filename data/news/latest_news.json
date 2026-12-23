@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T06:32:15.572966",
+  "fetched": "2026-12-23T14:20:02.646543",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,27 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 12,
   "items": [
+    {
+      "title": "Review MMC Prohibition Against Female Circumcision, Says I-Medik",
+      "url": "https://codeblue.galencentre.org/2026/12/review-mmc-prohibition-against-female-circumcision-says-i-medik/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-23T07:48:00",
+      "summary": "Without providing scientific evidence on the health benefits of female circumcision, I-Medik calls for a review of MMC's prohibition against doctors from performing the procedure, saying the review process should involve fatwa institutions. The post Review MMC Prohibition Against Female Circumcision, Says I-Medik appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "doctor"
+      ]
+    },
+    {
+      "title": "Over 91,000 Hectares Of Idle Agricultural Land In Peninsula, Labuan: Minister",
+      "url": "https://codeblue.galencentre.org/2026/12/over-91000-hectares-of-idle-agricultural-land-in-peninsula-labuan-minister/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-23T07:40:00",
+      "summary": "More than 91,000 hectares of idle agricultural land are recorded in Peninsular Malaysia and Labuan, but only 10,367 hectares have been brought back into production since 2007. The post Over 91,000 Hectares Of Idle Agricultural Land In Peninsula, Labuan: Minister appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
     {
       "title": "MOH Opens Permanent UF10 Route For Contract Pharmacists",
       "url": "https://codeblue.galencentre.org/2026/12/moh-opens-permanent-uf10-route-for-contract-pharmacists/",
@@ -89,37 +108,27 @@
       ]
     },
     {
-      "title": "Open Letter: Is This How MOH Speaks Of Its Doctors? — Dr Timothy Cheng",
-      "url": "https://codeblue.galencentre.org/2026/12/open-letter-is-this-how-moh-speaks-of-its-doctors-dr-timothy-cheng/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-22T03:30:00",
-      "summary": "This isn't about doctors vs PTDs. I've worked with good PTDs who understand hospitals and fight hard for staff. This is an attitude problem. It is the instinct at the top of MOH to defend the system to Parliament rather than the people who keep it running. The post Open Letter: Is This How MOH Speaks Of Its Doctors? — Dr Timothy Cheng appeared first on CodeBlue .",
+      "title": "Quick-thinking Hospital Raja Permaisuri Bainun guards foil man’s bid to abduct 13-year-old girl in Ipoh",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/23/quick-thinking-hospital-raja-permaisuri-bainun-guards-foil-mans-bid-to-abduct-13-year-old-girl-in-ipoh/248229",
+      "source": "Malay Mail",
+      "published": "2026-12-23T07:42:00",
+      "summary": "IPOH, Dec 23 — The alertness of two female assistant chief security guards at Hospital Raja Permaisuri Bainun (HRPB) her...",
       "keywords_matched": [
         "hospital",
-        "doctor",
         "hospital"
       ]
     },
     {
-      "title": "MMC Prohibits Doctors From Performing Female Circumcision",
-      "url": "https://codeblue.galencentre.org/2026/12/mmc-prohibits-doctors-from-performing-female-circumcision/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-22T01:35:00",
-      "summary": "The Malaysian Medical Council has prohibited doctors from performing female circumcision, described similarly as female genital mutilation or cutting, saying it's not a medical procedure, has no health benefits, and complications have been reported. The post MMC Prohibits Doctors From Performing Female Circumcision appeared first on CodeBlue .",
+      "title": "Penang Health Dept sets up probe after patient dies in hospital fall",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/23/penang-health-dept-sets-up-probe-after-patient-dies-in-hospital-fall/248221",
+      "source": "Malay Mail",
+      "published": "2026-12-23T06:51:00",
+      "summary": "GEORGE TOWN, Dec 23 — The Penang Health Department (JKNPP) will set up a committee to investigate an incident in which a...",
       "keywords_matched": [
         "health",
-        "medical",
-        "doctor"
-      ]
-    },
-    {
-      "title": "From billions lost to leaked exams: What happened in Malaysia’s biggest court trials of 2026?",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/23/from-billions-lost-to-leaked-exams-what-happened-in-malaysias-biggest-court-trials-of-2026/248177",
-      "source": "Malay Mail",
-      "published": "2026-12-23T02:39:00",
-      "summary": "KUALA LUMPUR, Dec 23 — High-profile court cases involving politicians, senior government officials and military personne...",
-      "keywords_matched": [
-        "trial"
+        "hospital",
+        "patient",
+        "hospital"
       ]
     }
   ]
