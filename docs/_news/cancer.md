@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan tentang kanser (cancer). 50 berita, 21 ubat berkaitan."
 permalink: /news/cancer/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Berita berkaitan kanser (cancer)
@@ -46,6 +46,14 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “kanser” dan meny
 </div>
 
 ## Berita berkaitan (50)
+
+### [Kanser serviks boleh dicegah – Jangan menangguhkan penjagaan diri selama-lamanya.](https://news.google.com/rss/articles/CBMitgFBVV95cUxOamlnWnZYYk5ZYTI1S0YyQUdocm12U0dPM1QzU1JHSUd3dWUxenlFM0hRVjEySmY4bV9XX1lQRjE5VHJzS3hSZnhxMldxUmx3djNRUW5YMWY4a0NHUHhXMEFtNWxjdktkZVJuLWdKM09JVkpSS19fa0p6azB2dXNzUnNRMHdtRmtnNkVqUTVSSFB4TTF5cUFzTllHVkNiQU1KWnNyWXB6d3huUzdiQTFUcmh4Zzhndw?oc=5)
+
+2026-12-21
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOamlnWnZYYk5ZYTI1S0YyQUdocm12U0dPM1QzU1JHSUd3dWUxenlFM0hRVjEySmY4bV9XX1lQRjE5VHJzS3hSZnhxMldxUmx3djNRUW5YMWY4a0NHUHhXMEFtNWxjdktkZVJuLWdKM09JVkpSS19fa0p6azB2dXNzUnNRMHdtRmtnNkVqUTVSSFB4TTF5cUFzTllHVkNiQU1KWnNyWXB6d3huUzdiQTFUcmh4Zzhndw?oc=5)
+
+---
 
 ### [Kelompok kes kanser tulang yang jarang ditemui pada kanak-kanak ditemui di AS](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHcybnZMU2NHRzN5eDNjUzdSeFdiQzdJMlNJOWdqUWc1NzBYOEt2ZmwwMVdVQzVkaFU1bkNkenBLcm1RY2V2VFhjWWZWcEJMT3BLS1IteG1DQXVSc19MQkNOaXdpYy1KaWNtSjk3dkdyM0xKdTk4QjA1ZWhQdXdIYTVwZkc0QQ?oc=5)
 
@@ -143,11 +151,11 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjJ4dF
 
 ---
 
-### [Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5)
+### [Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEtsejRNVzRNdzRfZTJnNlBWMXR2YnVDRlpNUzFaeUxfQ0duajQ5RnpNT3Jpc25RZVl4ZzJ1XzRBaGU0b1JtZVlhbkNEamRzcEdMaXhLQ2FhaTQ5eExCUW11WGFWMHlxeDdaN3dteFdleHp0MDAwVHQ5b1pHRW96aVo2eF9iclF1cExDdEZVcWdWd1lRSnkzZW80MFBZZmhORERPdEJIdWxuc3FYWTNxcUJnbmROY0RoY016WFJJTmItb0NjZXZXa2NZOA?oc=5)
 
 2026-12-19
 
-Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iRmFEOE50MndKZU53VGY1cHlVTGJnOEFCYmFjdXJNakRGZERad05rNTJlOWkxdXAtRmwtdEJaSHl0UzJqYjR1dHNmV2JMS3BMX0tLRTgwQjRfVmc?oc=5) · [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEtsejRNVzRNdzRfZTJnNlBWMXR2YnVDRlpNUzFaeUxfQ0duajQ5RnpNT3Jpc25RZVl4ZzJ1XzRBaGU0b1JtZVlhbkNEamRzcEdMaXhLQ2FhaTQ5eExCUW11WGFWMHlxeDdaN3dteFdleHp0MDAwVHQ5b1pHRW96aVo2eF9iclF1cExDdEZVcWdWd1lRSnkzZW80MFBZZmhORERPdEJIdWxuc3FYWTNxcUJnbmROY0RoY016WFJJTmItb0NjZXZXa2NZOA?oc=5)
+Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEtsejRNVzRNdzRfZTJnNlBWMXR2YnVDRlpNUzFaeUxfQ0duajQ5RnpNT3Jpc25RZVl4ZzJ1XzRBaGU0b1JtZVlhbkNEamRzcEdMaXhLQ2FhaTQ5eExCUW11WGFWMHlxeDdaN3dteFdleHp0MDAwVHQ5b1pHRW96aVo2eF9iclF1cExDdEZVcWdWd1lRSnkzZW80MFBZZmhORERPdEJIdWxuc3FYWTNxcUJnbmROY0RoY016WFJJTmItb0NjZXZXa2NZOA?oc=5)
 
 ---
 
@@ -436,14 +444,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTFQOV
 2026-12-10
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUhxY2gzMnZ2Q05ISW00Y1hicGlYNjhIenEyOW9qNDkyS3BjRlNNVlptRkdoak9WRG9xczkyam80bDJ5cWp3QUI3OEZfRTlkUHFDSzlMTllUaXRvcmF3SV80M2I1VDY2VHZRZEJ0clAtczZpNDhyRzgxY0FhWk9wRno5b2RpWFduVmtYSVpDcjRaWGhYOGl2Wjk1VHBsbHFuZDdNckp3WUNhWlZha3FJQUd0eG01N3BSYTd1TkNjNUh2QQ?oc=5)
-
----
-
-### [Pengendali Norwich City disahkan menghidap kanser - Harian Metro](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRExyMU81XzNUejlsWHFLS2lWWEpYWExDNGZESFpZSVRVVjhiRndTWEtUUTlqRXFnbnZ6THh3QmZlRksybmF2aTBuWFNWdGFUVnlXY3JocVR0SUNTNE5JY1ZpSklWcHhPR0wzUkxCNjlFRE0tUnFfeGtiRFY4UVJ0RExVRTZQd0RGN3pHNlVmYUdSTk91aEgwTnlsclVhVGtfWFJIb0VFVFJPVVRYRU1kOWtR0gGyAUFVX3lxTE9ETHIxTzVfM1R6OWxYcUtLaVZYSlhYTEM0ZkRIWllJVFVWOGJGd1NYS1RROWpFcWdudnpMeHdCZmVGSzJuYXZpMG5YU1Z0YVRWeVdjcmhxVHRJQ1M0TkljVmlKSVZweE9HTDNSTEI2OUVETS1ScV94a2JEVjhRUnRETFVFNlB3REY3ekc2VWZhR1JOT3VoSDBOeWxyVWFUa19YUkhvRUVUUk9VVFhFTWQ5a1E?oc=5)
-
-2026-12-09
-
-Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMisgFBVV95cUxPRExyMU81XzNUejlsWHFLS2lWWEpYWExDNGZESFpZSVRVVjhiRndTWEtUUTlqRXFnbnZ6THh3QmZlRksybmF2aTBuWFNWdGFUVnlXY3JocVR0SUNTNE5JY1ZpSklWcHhPR0wzUkxCNjlFRE0tUnFfeGtiRFY4UVJ0RExVRTZQd0RGN3pHNlVmYUdSTk91aEgwTnlsclVhVGtfWFJIb0VFVFJPVVRYRU1kOWtR0gGyAUFVX3lxTE9ETHIxTzVfM1R6OWxYcUtLaVZYSlhYTEM0ZkRIWllJVFVWOGJGd1NYS1RROWpFcWdudnpMeHdCZmVGSzJuYXZpMG5YU1Z0YVRWeVdjcmhxVHRJQ1M0TkljVmlKSVZweE9HTDNSTEI2OUVETS1ScV94a2JEVjhRUnRETFVFNlB3REY3ekc2VWZhR1JOT3VoSDBOeWxyVWFUa19YUkhvRUVUUk9VVFhFTWQ5a1E?oc=5)
 
 ---
 
