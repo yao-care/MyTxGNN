@@ -1,1 +1,1 @@
-2026-12-22 重跑：12-21 排程失敗（checker 非 0／下載逾時），原因已處理（重複頁轉址、母藥頁 FHIR 找回、checker P4 跳過查核紀錄表）
+2026-12-23 重跑：12-22 排程 checker 非 0（P1/P2/P3 大量），原因是 12-19 批次補收的證據包當時還沒推回 Release；12-22 下午已用 data-overlay 推進 Release，當晚 full_check 全站 checker 0。此次重跑驗證。
