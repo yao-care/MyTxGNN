@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Velpatasvir. 10 indikasi diramal."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan Velpatasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Velpatasvir?">
-<strong>Velpatasvir</strong> kini mempunyai <strong>6 berita</strong> dan 10 indikasi diramal.
+<strong>Velpatasvir</strong> kini mempunyai <strong>7 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Velpatasvir dengan berita kes
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (7)
+
+### [Jangkitan HIV lebih rumit di selatan, dan laluan penularan telah berubah.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkY2elQ1WTlROHhqQWN1ZWZCQVZPR0NQRk0zYzctMkhnTWtnLVFBMVFqTHlHX1daNV9ETERmSmhlMzBrLV9FUnFWckZzY3QwbVNpWTV0Z3FtbnB5TndBaFRjX0xPOEhKRVFjNWFLcXZwSFZhNFlfZ1lKNUlwMHdBZVo5TTNPbWVyVjJxVF81dlA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Jangkitan HIV</span>
+
+<span class="news-basis">Kaitan: “Jangkitan HIV” → indikasi ramalan “Jangkitan HIV (HIV infectious disease)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkY2elQ1WTlROHhqQWN1ZWZCQVZPR0NQRk0zYzctMkhnTWtnLVFBMVFqTHlHX1daNV9ETERmSmhlMzBrLV9FUnFWckZzY3QwbVNpWTV0Z3FtbnB5TndBaFRjX0xPOEhKRVFjNWFLcXZwSFZhNFlfZ1lKNUlwMHdBZVo5TTNPbWVyVjJxVF81dlA?oc=5)
+
+---
 
 ### [Ramai orang memerlukan pemindahan hati kerana mereka memandang rendah risiko hepatitis B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmRoSGJwUXU4ZnYwcnNvU3pzOU00OUhIcERoV1puSV9GWk95aEwweHNNSTNuVmkwd1hFMEZoT0NNS25JMGZlcHoxZm54dnFmTkg3M2lVNC12WUVENjBmNTlvdFlfTFVHU0JqcXpfNUluUlNYU3ZFZWpVbzg3OTBoNjFScHk?oc=5)
 

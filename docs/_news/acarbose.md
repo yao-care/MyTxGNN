@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Acarbose. 9 indikasi diramal."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan Acarbose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Acarbose?">
-<strong>Acarbose</strong> kini mempunyai <strong>11 berita</strong> dan 9 indikasi diramal.
+<strong>Acarbose</strong> kini mempunyai <strong>12 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Acarbose dengan berita kesiha
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (11)
+## Berita berkaitan (12)
+
+### [Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">batu karang</span>
+
+<span class="news-basis">Kaitan: “diabetes” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5)
+
+---
 
 ### [Metformin Downgraded In New US Guidelines For Type 2 Diabetes](https://codeblue.galencentre.org/2026/12/metformin-downgraded-in-new-us-guidelines-for-type-2-diabetes/)
 

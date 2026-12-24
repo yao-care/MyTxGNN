@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Carbocisteine. 1 indikasi diramal."
 permalink: /news/carbocisteine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan Carbocisteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Carbocisteine?">
-<strong>Carbocisteine</strong> kini mempunyai <strong>2 berita</strong> dan 1 indikasi diramal.
+<strong>Carbocisteine</strong> kini mempunyai <strong>3 berita</strong> dan 1 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Carbocisteine dengan berita k
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Punca utama serangan gout akut pada akhir tahun.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1RzZGs0b3pfV21TckswazNRX1hhdnVPMWRrSHhuRlRxYXd1eTgwbURkUUZXeEFBaWJNRzlueGJYeHI2RFNXVDBrc3Q0d2E4VkJXbTZJWmR2clhkV2Rpd2RCWWgzUXcwWWVIV00taUJxdVlTbHdPSVRiVkZxUXBYU1ZGcE5fblJzNWYwQjhB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Kaitan: “gout” → indikasi ramalan “gout” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1RzZGs0b3pfV21TckswazNRX1hhdnVPMWRrSHhuRlRxYXd1eTgwbURkUUZXeEFBaWJNRzlueGJYeHI2RFNXVDBrc3Q0d2E4VkJXbTZJWmR2clhkV2Rpd2RCWWgzUXcwWWVIV00taUJxdVlTbHdPSVRiVkZxUXBYU1ZGcE5fblJzNWYwQjhB?oc=5)
+
+---
 
 ### [Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5)
 

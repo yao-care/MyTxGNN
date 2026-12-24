@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan asma (asthma)"
+title: "Berita berkaitan sesak nafas (asthma)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang asma (asthma). 2 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang sesak nafas (asthma). 3 berita, 2 ubat berkaitan."
 permalink: /news/asthma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-24
 ---
 
-# Berita berkaitan asma (asthma)
+# Berita berkaitan sesak nafas (asthma)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan asma (asthma)?">
-<strong>asma (asthma)</strong> kini mempunyai <strong>2 berita</strong> dan 2 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan sesak nafas (asthma)?">
+<strong>sesak nafas (asthma)</strong> kini mempunyai <strong>3 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “asma” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “sesak nafas” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “asma” dan menyen
 </ul>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Nghe An: Kakitangan perubatan pengawal sempadan meredah hujan untuk meredah hutan sejauh 10km bagi menyelamatkan seorang budak lelaki yang mengalami sesak nafas.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOY3FpVjhERHcwRjk4VVF5dkpzS0NQVDY1YjA3VjlCUDB1aTdqXzhEYjVLaDVzWmJDZGlSOXRqM1d6ZnRwa0pEVmEwU1lzbm94QTZMUXlBeTE4Y0Y3cTQ5blgwVkZfTkFCYVBUblRpNURUMVRYdTFWNG02Rm95Q20xYTJkWFFwSTdRNkktSk1xb3ZqWVNpQWhDSDIwWVBYRDNmMFhTcTVMNA?oc=5)
+
+2026-12-19
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOY3FpVjhERHcwRjk4VVF5dkpzS0NQVDY1YjA3VjlCUDB1aTdqXzhEYjVLaDVzWmJDZGlSOXRqM1d6ZnRwa0pEVmEwU1lzbm94QTZMUXlBeTE4Y0Y3cTQ5blgwVkZfTkFCYVBUblRpNURUMVRYdTFWNG02Rm95Q20xYTJkWFFwSTdRNkktSk1xb3ZqWVNpQWhDSDIwWVBYRDNmMFhTcTVMNA?oc=5)
+
+---
 
 ### [Melaksanakan pencegahan dan pengurusan di "titik sentuh komuniti" membantu mengurangkan kadar kematian akibat asma.](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1JEMm9pWkFUR2Q2ZXllcmNhZFRuUXVfTVVWRERxUjROd2JLQkJPLXM2RVBXSE8wdzdleTFlLXNvRzdHUG1oUU9uTzloSjFLWERYUGtvLVVJTk81MXJCM0k4dUk4V0NMNzNWQ1oxV0NFcDVSMzFmVnhqMEUtbWxFQi1yaVh0MUJOZmZRVlNWSTFUaGVqTmN0NGh0aGdBTEJJSHdRUWVrcG9adnVFYTdGd2ZFeEIyS0FNYUlzNGs3RFNVdG8?oc=5)
 

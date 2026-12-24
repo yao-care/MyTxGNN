@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Indacaterol. 10 indikasi diramal."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Berita berkaitan Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Indacaterol?">
-<strong>Indacaterol</strong> kini mempunyai <strong>1 berita</strong> dan 10 indikasi diramal.
+<strong>Indacaterol</strong> kini mempunyai <strong>2 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Indacaterol dengan berita kes
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.](https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhpSjUwZTJxSzIwYkpxVWFrLUV1aGw1TXRNcDZjcEY1UEpCTk5HeTdVSncxNGNESklneHNZcGpZNk9uRy1ZR1I4aVJMQjJfRnY2WnZYaEdiOER4dmVUOE5idFRtdURCay14dE5VWU1MMHNqMllmYTRwSzlVbnZRT2Mwakw0RFJUV0FZYU9GRzdvUXEta0lSTW0wT3U0Zw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anafilaksis</span>
+
+<span class="news-basis">Kaitan: “anafilaksis” → indikasi ramalan “anaphylaxis” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhpSjUwZTJxSzIwYkpxVWFrLUV1aGw1TXRNcDZjcEY1UEpCTk5HeTdVSncxNGNESklneHNZcGpZNk9uRy1ZR1I4aVJMQjJfRnY2WnZYaEdiOER4dmVUOE5idFRtdURCay14dE5VWU1MMHNqMllmYTRwSzlVbnZRT2Mwakw0RFJUV0FZYU9GRzdvUXEta0lSTW0wT3U0Zw?oc=5)
+
+---
 
 ### [Jangan memandang rendah kegatalan selepas mengambil ubat; risiko kejutan anafilaksis mengancam nyawa.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS281bHhBaWtpazgyU1ZkdjRWLUxrb0VWb3ZuMmotUDJ4ZXZ4eWNHSGstcEZpUk5Rc2EzSC1zajhXajJDVGRfSm9NQmJqZ0lvdGRZdXlrLXZfYnI5V1lTclluU3pSR244bVRYWExkTEVtWTdmRGljQTh4akV0Mm1Rb1Z2dW1QOVpwN0Rkc24zUWFtbU8xZ281NkVaUjNCN0NS?oc=5)
 

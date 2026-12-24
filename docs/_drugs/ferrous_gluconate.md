@@ -5,10 +5,10 @@ parent: Low Evidence (L4-L5)
 nav_order: 356
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "FERROUS GLUCONATE"
 predicted_indications: ["vitamin B12- and folate-independent constitutional megaloblastic anemia", "non-syndromic esophageal malformation", "biotin metabolic disease", "vitamin deficiency disorder"]
-description: "Ferrous Gluconate: indikasi baharu diramal Vitamin B12- and folate-independent constitutional megaloblastic anemia (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 8 (sah: 8)"
+description: "Ferrous Gluconate: indikasi baharu diramal Vitamin B12- and folate-independent constitutional megaloblastic anemia (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 8 (sah: 7)"
 ---
 
 # Ferrous Gluconate
@@ -52,8 +52,8 @@ tetapi pada masa ini **tiada percubaan klinikal** dan **tiada penerbitan** yang 
 | Indikasi Baharu yang Diramalkan | Vitamin B12- and folate-independent constitutional megaloblastic anemia |
 | Skor Ramalan TxGNN | 0.9994 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 8 daripada 8) |
-| Bilangan Pendaftaran | 8 (sah: 8) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 7 daripada 8) |
+| Bilangan Pendaftaran | 8 (sah: 7) |
 | Keputusan Disyorkan | Hold |
 
 ---
@@ -109,7 +109,7 @@ Data yang disusun turut mengandungi ramalan lain dengan bukti yang lebih lemah:
 | MAL19911002X | SANGOBION COMPLETE CAPSULE | Kombinasi | PROCTER & GAMBLE (MALAYSIA ) SDN.BHD. | Sah (pendaftaran bersyarat) |
 | MAL21126038NC | Novophane L-Cysteine Plus Capsule | Kombinasi | NEOASIA (M) SDN. BHD. | Sah |
 | MAL21126056NC | Excelife Kids Multivitamin & Minerals Effervescent Tablet (Blackcurrant Flavour) | Kombinasi | E HEALTH SDN. BHD. | Sah |
-| MAL21126058NC | NH KID'S MULTIVITAMIN PLUS EFFERVESCENT TABLET (BLACKCURRANT FLAVOUR) | Kombinasi | HERBALCEUTICAL (M) SDN. BHD. | Sah |
+| MAL22016076NC | guardian ESSENTIALS MULTIVITAMINS MINERALS EFFERVESCENT TABLETS (PASSIONFRUIT FLAVOUR) | Kombinasi | GUARDIAN HEALTH AND BEAUTY SDN. BHD. | Sah |
 
 Jadual di atas menyenaraikan 5 daripada 8 pendaftaran NPRA bagi ubat ini.
 

@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Lactulose. 8 indikasi diramal."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Lactulose?">
-<strong>Lactulose</strong> kini mempunyai <strong>9 berita</strong> dan 8 indikasi diramal.
+<strong>Lactulose</strong> kini mempunyai <strong>11 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Lactulose dengan berita kesih
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (9)
+## Berita berkaitan (11)
+
+### [Taiwan: Kegemparan yang disebabkan oleh "pokok Krismas" yang diperbuat daripada 3,000 batu karang hempedu daripada seorang pesakit.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTFCQUVqX2xrN09wNnlnVVAzaFdmZ3kwVk02RG0ya3Uzc0ptb3dFeU1QTDdxYWR4QUNRUW1oODgxeEUxdVNOQm1tTlYzdzcwRXAzX1JkZGQ1bExHeDBwQ294bTMwd2hRUXpIa3BNa3VLOUc4Z3lobVdtZzJWM3JJcEZSNmtvRmhhY1hXNEJYaE8xTWVNd2wxaw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">batu karang</span>
+
+<span class="news-basis">Kaitan: “batu karang” → indikasi ramalan “nephrolithiasis” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTFCQUVqX2xrN09wNnlnVVAzaFdmZ3kwVk02RG0ya3Uzc0ptb3dFeU1QTDdxYWR4QUNRUW1oODgxeEUxdVNOQm1tTlYzdzcwRXAzX1JkZGQ1bExHeDBwQ294bTMwd2hRUXpIa3BNa3VLOUc4Z3lobVdtZzJWM3JJcEZSNmtvRmhhY1hXNEJYaE8xTWVNd2wxaw?oc=5)
+
+---
+
+### [Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">batu karang</span>
+
+<span class="news-basis">Kaitan: “batu karang” → indikasi ramalan “nephrolithiasis” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5)
+
+---
 
 ### [Adam Lee Disahkan Ada Dua Batu Karang, Terpaksa Jalani Pembedahan – ‘Sakit Perut Ingat Gastrik’](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXc5cFh5WVd1UGpQTDV4Zk1DTlZIRnBITG93eDhHem1jaHNmY3VCbG1RQS1NS29ReHU4S3dnbzFVMnFsZ2ZWOFFJc0R5NzVfeTR6LUkyVmJGUXhtTGRSMUtUanBJR2R0V3FqQTRuN3FFbjd2X0NVampEQS1PbktvWnhiRGt6VjRJMmtCS3JENXpNTmN4SVAxVy1fbjFCSEFwMDl5NmNkZ21sSExDVUZHQtIBuAFBVV95cUxPLUVJcWxYOEdFNzZ4bHJSWFVRMWVodjduaEhkcWZTWHNhWmxUSWpUR0swUzV0RE0wYXA1M3NndHp6eG0tam9JSG1RMzBwM3J6UTg4YlFMcHo5dTNmMWp0SGF3bS1nM0ZLdVpGcl9iS3NnbjZkUmhXZEhjTTl5ZThzV1RCYkV4ZGlEd1JEUjRrUmx2bEY3NFF0Mk1MQ2xySTNySW9qTUpVVnlmZ1dBSkxjaWQzOXp3QjJT?oc=5)
 

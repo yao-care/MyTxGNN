@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "AFLIBERCEPT"
 predicted_indications: ["esotropia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Aflibercept: indikasi baharu diramal Esotropia (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 8 (sah: 8)"
 ---
 
@@ -86,7 +86,7 @@ Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadua
 |------|------|------|------|------|
 | MAL13035065AZ | EYLEA 40MG/ML SOLUTION FOR INJECTION IN VIAL | Bahan tunggal | BAYER CO. (MALAYSIA) SDN. BHD. | Sah (pendaftaran bersyarat) |
 | MAL13035066ACZ | EYLEA 40MG/ML SOLUTION FOR INJECTION IN PREFILLED SYRINGE | Bahan tunggal | BAYER CO. (MALAYSIA) SDN. BHD. | Sah (pendaftaran bersyarat) |
-| MAL14075033AZ | Zaltrap 25mg/ml Concentrate for Solution for Infusion | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah |
+| MAL14075033AZ | Zaltrap 25mg/ml Concentrate for Solution for Infusion | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah (kini disenaraikan sebagai MAL14075033ARZ) |
 | MAL24126015ACZ | Yesafili 40mg/mL solution for injection in a vial | Bahan tunggal | BIOCON SDN BHD | Sah |
 | MAL25086006ACRZ | Eylea 114.3 mg/ml Solution for Injection | Bahan tunggal | BAYER CO. (MALAYSIA) SDN. BHD. | Sah |
 

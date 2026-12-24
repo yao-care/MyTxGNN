@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Insulin Human"
 predicted_indications: ["autoimmune oophoritis", "focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "pancreatic agenesis", "idiopathic localized lipodystrophy"]
-last_modified_at: 2026-12-01
-description: "Insulin Human: indikasi baharu diramal Autoimmune oophoritis (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 22 (sah: 22)"
+last_modified_at: 2026-12-23
+description: "Insulin Human: indikasi baharu diramal Autoimmune oophoritis (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 22 (sah: 17)"
 ---
 
 # Insulin Human
@@ -48,9 +48,9 @@ Insulin Human ialah hormon pengganti yang digunakan untuk merawat diabetes melli
 | Indikasi Baharu yang Diramalkan | Autoimmune oophoritis |
 | Skor Ramalan TxGNN | 0.9984 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 22 daripada 22) |
-| Bilangan Pendaftaran | 22 (sah: 22) |
-| Bilangan Kelulusan | 22 (sah: 22) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 17 daripada 22; status tidak dapat disahkan: 3) |
+| Bilangan Pendaftaran | 22 (sah: 17; status tidak dapat disahkan: 3) |
+| Bilangan Kelulusan | 22 (sah: 17; status tidak dapat disahkan: 3) |
 | Keputusan yang Disyorkan | Hold |
 
 ## Mengapa Ramalan Ini Munasabah?
@@ -77,8 +77,8 @@ Teks indikasi yang diluluskan dan bentuk dos tidak tersedia dalam data. Lima pen
 
 | No. Pendaftaran | Nama Produk (NPRA, bahasa asal) | Jenis | Pemegang Pendaftaran | Status |
 |------|------|------|------|------|
-| MAL21066008ASZ | Mixtard 30 FlexPen 100 IU/ml Suspension for Injection in Pre-filled Pen | Bahan tunggal | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | Sah (pendaftaran bersyarat) |
-| MAL21066007ASZ | Actrapid FlexPen 100 IU/ml Solution for Injection in Pre-filled Pen | Bahan tunggal | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | Sah |
+| MAL21066008ASZ | Mixtard 30 FlexPen 100 IU/ml Suspension for Injection in Pre-filled Pen | Bahan tunggal | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | Tamat tempoh (tiada dalam daftar semasa NPRA) |
+| MAL21066007ASZ | Actrapid FlexPen 100 IU/ml Solution for Injection in Pre-filled Pen | Bahan tunggal | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | Tamat tempoh (tiada dalam daftar semasa NPRA) |
 | MAL17107007ASZ | Actrapid 100 IU/ml Solution for Injection in Vial | Bahan tunggal | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | Sah |
 | MAL17107008ASZ | Insulatard 100 IU/ml Suspension for Injection in Vial | Bahan tunggal | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | Sah |
 | MAL14015110AZ | INSUGEN-R (Regular) Insulin Injection, Soluble 100IU/mL | Bahan tunggal | BIOCON SDN BHD | Sah |

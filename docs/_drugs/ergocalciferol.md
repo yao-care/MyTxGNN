@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Ergocalciferol"
 predicted_indications: ["acromesomelic dysplasia, Campailla Martinelli type", "renal tubular acidosis", "craniofacial conodysplasia", "renal osteodystrophy", "calcium-alkali syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Ergocalciferol: indikasi baharu diramal Displasia akromesomelik jenis Campailla Martinelli (acromesomelic dysplasia, Campailla Martinelli type) (tahap bukti L5)."
 ---
 
@@ -48,8 +48,8 @@ Ergocalciferol ialah vitamin D2, sejenis vitamin larut lemak yang digunakan untu
 | Indikasi Baharu yang Diramalkan | Displasia akromesomelik jenis Campailla Martinelli (acromesomelic dysplasia, Campailla Martinelli type) |
 | Skor Ramalan TxGNN | 0.9983 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 14 daripada 17) |
-| Bilangan Pendaftaran | 17 (sah: 14) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 13 daripada 17; status tidak dapat disahkan: 1) |
+| Bilangan Pendaftaran | 17 (sah: 13; status tidak dapat disahkan: 1) |
 | Keputusan Disyorkan | Hold (Tangguh) |
 
 ## Mengapa Ramalan Ini Munasabah?
@@ -78,7 +78,7 @@ Jadual di atas menyenaraikan 5 daripada 17 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
-Sebanyak 14 lesen berstatus sah dan 3 lesen dibatalkan. Senarai di atas hanya menunjukkan lima lesen utama.
+Sebanyak 13 lesen berstatus sah dan 3 lesen dibatalkan. Senarai di atas hanya menunjukkan lima lesen utama.
 
 ## Pertimbangan Keselamatan
 

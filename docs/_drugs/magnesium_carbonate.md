@@ -5,10 +5,10 @@ parent: Low Evidence (L4-L5)
 nav_order: 481
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "MAGNESIUM CARBONATE"
 predicted_indications: ["gastroduodenitis", "gastroparesis (disease)", "stomach disease", "duodenal obstruction"]
-description: "Magnesium Carbonate: indikasi baharu diramal Gastroduodenitis (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 34 (sah: 34)"
+description: "Magnesium Carbonate: indikasi baharu diramal Gastroduodenitis (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 34 (sah: 33)"
 ---
 
 # Magnesium Carbonate
@@ -52,8 +52,8 @@ Pada masa ini terdapat **0 percubaan klinikal** dan **1 penerbitan** (kajian in 
 | Indikasi Baharu Diramalkan | Gastroduodenitis |
 | Skor Ramalan TxGNN | 0.9994 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 34 daripada 34) |
-| Bilangan Pendaftaran | 34 (sah: 34) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 33 daripada 34) |
+| Bilangan Pendaftaran | 34 (sah: 33) |
 | Keputusan Disyorkan | Hold |
 
 ---

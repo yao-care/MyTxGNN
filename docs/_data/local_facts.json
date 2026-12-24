@@ -18,7 +18,7 @@
   "drugs_without_data": 0,
   "drugs_partial": 0,
   "items_total": 15131,
-  "items_current": 14643
+  "items_current": 14602
  },
  "reviews": {
   "records": 1156,
@@ -39,7 +39,7 @@
    "u": "/drugs/ascorbic-acid/",
    "l": "L5",
    "lt": 1245,
-   "lv": 1196,
+   "lv": 1192,
    "r": 2,
    "i": "Malformasi esofagus tidak sindromik"
   },
@@ -48,7 +48,7 @@
    "u": "/drugs/cholecalciferol/",
    "l": "L5",
    "lt": 924,
-   "lv": 901,
+   "lv": 899,
    "r": 1,
    "i": "Displasia akromesomelik jenis Campailla Martinelli"
   },
@@ -57,7 +57,7 @@
    "u": "/drugs/folic-acid/",
    "l": "L5",
    "lt": 530,
-   "lv": 518,
+   "lv": 516,
    "r": 1,
    "i": "biotin metabolic disease"
   },
@@ -66,7 +66,7 @@
    "u": "/drugs/cyanocobalamin/",
    "l": "L5",
    "lt": 486,
-   "lv": 468,
+   "lv": 466,
    "r": 2,
    "i": "biotin metabolic disease"
   },
@@ -75,7 +75,7 @@
    "u": "/drugs/calcium-carbonate/",
    "l": "N/A",
    "lt": 378,
-   "lv": 365,
+   "lv": 364,
    "r": 0,
    "i": ""
   },
@@ -93,7 +93,7 @@
    "u": "/drugs/thiamine-hydrochloride/",
    "l": "L5",
    "lt": 325,
-   "lv": 319,
+   "lv": 317,
    "r": 0,
    "i": "Rintangan hormon tiroid akibat mutasi pada reseptor hormon tiroid beta"
   },

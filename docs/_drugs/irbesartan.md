@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "Irbesartan"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Irbesartan: indikasi baharu diramal Penyakit buah pinggang hipertensif malignan (malignant hypertensive renal disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 47 (sah: 46)"
 ---
 
@@ -78,8 +78,8 @@ Teks indikasi yang diluluskan tidak tersedia dalam data yang dikumpulkan. Lima k
 
 | No. Pendaftaran | Nama Produk (NPRA, bahasa asal) | Jenis | Pemegang Pendaftaran | Status |
 |------|------|------|------|------|
-| MAL19990972AZ | APROVEL 300MG FILM-COATED TABLET | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah |
-| MAL19990971AZ | APROVEL 150MG FILM-COATED TABLETS | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah |
+| MAL19990972AZ | APROVEL 300MG FILM-COATED TABLET | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah (kini disenaraikan sebagai MAL19990972ARZ) |
+| MAL19990971AZ | APROVEL 150MG FILM-COATED TABLETS | Bahan tunggal | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | Sah (kini disenaraikan sebagai MAL19990971ARZ) |
 | MAL20016135AZ | IRBEMAC 150MG TABLET (IRBESARTAN) | Bahan tunggal | SYNERRV SDN BHD | Sah |
 | MAL20016136AZ | IRBEMAC 300MG TABLET (IRBESARTAN) | Bahan tunggal | SYNERRV SDN BHD | Sah |
 | MAL12075073AZ | Irbel Tablets 150 mg | Bahan tunggal | RANBAXY (MALAYSIA) SDN. BHD. | Sah |

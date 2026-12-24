@@ -6,10 +6,10 @@ nav_order: 275
 drugbank_id: DB00514
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "DEXTROMETHORPHAN"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
-description: "Dextromethorphan: indikasi baharu diramal Penyakit rongga hidung (nasal cavity disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 45 (sah: 45)"
+description: "Dextromethorphan: indikasi baharu diramal Penyakit rongga hidung (nasal cavity disease) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 45 (sah: 44)"
 ---
 
 # Dextromethorphan
@@ -53,8 +53,8 @@ tetapi pada masa ini **tiada percubaan klinikal** dan **tiada penerbitan** yang 
 | Indikasi Baharu yang Diramalkan | Penyakit rongga hidung (nasal cavity disease) |
 | Skor Ramalan TxGNN | 0.9998 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 45 daripada 45) |
-| Bilangan Pendaftaran | 45 (sah: 45) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 44 daripada 45) |
+| Bilangan Pendaftaran | 45 (sah: 44) |
 | Keputusan Disyorkan | Hold |
 
 ---

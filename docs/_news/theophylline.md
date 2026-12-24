@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Theophylline. 6 indikasi diramal."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Theophylline?">
-<strong>Theophylline</strong> kini mempunyai <strong>2 berita</strong> dan 6 indikasi diramal.
+<strong>Theophylline</strong> kini mempunyai <strong>3 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Theophylline dengan berita ke
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Nghe An: Kakitangan perubatan pengawal sempadan meredah hujan untuk meredah hutan sejauh 10km bagi menyelamatkan seorang budak lelaki yang mengalami sesak nafas.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOY3FpVjhERHcwRjk4VVF5dkpzS0NQVDY1YjA3VjlCUDB1aTdqXzhEYjVLaDVzWmJDZGlSOXRqM1d6ZnRwa0pEVmEwU1lzbm94QTZMUXlBeTE4Y0Y3cTQ5blgwVkZfTkFCYVBUblRpNURUMVRYdTFWNG02Rm95Q20xYTJkWFFwSTdRNkktSk1xb3ZqWVNpQWhDSDIwWVBYRDNmMFhTcTVMNA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">sesak nafas</span>
+
+<span class="news-basis">Kaitan: “sesak nafas” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOY3FpVjhERHcwRjk4VVF5dkpzS0NQVDY1YjA3VjlCUDB1aTdqXzhEYjVLaDVzWmJDZGlSOXRqM1d6ZnRwa0pEVmEwU1lzbm94QTZMUXlBeTE4Y0Y3cTQ5blgwVkZfTkFCYVBUblRpNURUMVRYdTFWNG02Rm95Q20xYTJkWFFwSTdRNkktSk1xb3ZqWVNpQWhDSDIwWVBYRDNmMFhTcTVMNA?oc=5)
+
+---
 
 ### [Melaksanakan pencegahan dan pengurusan di "titik sentuh komuniti" membantu mengurangkan kadar kematian akibat asma.](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1JEMm9pWkFUR2Q2ZXllcmNhZFRuUXVfTVVWRERxUjROd2JLQkJPLXM2RVBXSE8wdzdleTFlLXNvRzdHUG1oUU9uTzloSjFLWERYUGtvLVVJTk81MXJCM0k4dUk4V0NMNzNWQ1oxV0NFcDVSMzFmVnhqMEUtbWxFQi1yaVh0MUJOZmZRVlNWSTFUaGVqTmN0NGh0aGdBTEJJSHdRUWVrcG9adnVFYTdGd2ZFeEIyS0FNYUlzNGs3RFNVdG8?oc=5)
 

@@ -5,10 +5,10 @@ parent: Low Evidence (L4-L5)
 nav_order: 390
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "glycerin"
 predicted_indications: ["cauda equina syndrome", "open-angle glaucoma", "primary hereditary glaucoma", "alopecia", "congenital hypotrichosis milia", "irritable bowel syndrome", "hypotrichosis simplex of the scalp", "diffuse alopecia areata", "migraine disorder", "migraine with brainstem aura"]
-description: "Glycerin: indikasi baharu diramal Sindrom cauda equina (cauda equina syndrome) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 9 (sah: 7)"
+description: "Glycerin: indikasi baharu diramal Sindrom cauda equina (cauda equina syndrome) (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 9 (sah: 6)"
 ---
 
 # Glycerin
@@ -52,8 +52,8 @@ tetapi pada masa ini **tiada percubaan klinikal** dan **tiada penerbitan** yang 
 | Indikasi Baharu yang Diramalkan | Sindrom cauda equina (cauda equina syndrome) |
 | Skor Ramalan TxGNN | 0.9960 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 7 daripada 9) |
-| Bilangan Pendaftaran | 9 (sah: 7) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 6 daripada 9) |
+| Bilangan Pendaftaran | 9 (sah: 6) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---
@@ -98,7 +98,7 @@ Pada masa ini tiada literatur berkaitan yang tersedia untuk sindrom cauda equina
 
 | No. Pendaftaran | Nama Produk (NPRA, bahasa asal) | Jenis | Pemegang Pendaftaran | Status |
 |------|------|------|------|------|
-| MAL20001123X | THREE RIFLES PURE GLYCERINE | Bahan tunggal | CHONG PARK PHARMACEUTICAL SDN BHD | Sah (pendaftaran bersyarat) |
+| MAL20001123X | THREE RIFLES PURE GLYCERINE | Bahan tunggal | CHONG PARK PHARMACEUTICAL SDN BHD | Tamat tempoh (tiada dalam daftar semasa NPRA) |
 | MAL06011891XC | HLP RAVEN ENEMA | Kombinasi | SEW CHEONG CORPORATION SDN BHD | Sah |
 | MAL17106100X | WINLAXIT Disposable Enema | Kombinasi | WINWA MEDICAL SDN. BHD. | Sah |
 | MAL19910319X | ROYCE ENEMA | Kombinasi | ROYCE PHARMA MANUFACTURING SDN. BHD. | Sah |

@@ -5,10 +5,10 @@ parent: Low Evidence (L4-L5)
 nav_order: 338
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "ETANERCEPT"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-description: "Etanercept: indikasi baharu diramal Hypermobility of coccyx (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 8 (sah: 8)"
+description: "Etanercept: indikasi baharu diramal Hypermobility of coccyx (tahap bukti L5). Di Malaysia, pendaftaran NPRA: 8 (sah: 5)"
 ---
 
 # Etanercept
@@ -51,8 +51,8 @@ Bukti sokongan adalah sangat lemah.
 | Indikasi Baharu Diramal | Hypermobility of coccyx |
 | Skor Ramalan TxGNN | 0.9963 |
 | Tahap Bukti | L5 |
-| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 8 daripada 8) |
-| Bilangan Pendaftaran | 8 (sah: 8) |
+| Status Pasaran di Malaysia | Dipasarkan (pendaftaran sah: 5 daripada 8) |
+| Bilangan Pendaftaran | 8 (sah: 5) |
 | Keputusan Disyorkan | Hold (Tahan) |
 
 ---
@@ -98,9 +98,9 @@ Walau bagaimanapun, **arah kesan masih tidak pasti**. Literatur melaporkan vasku
 |------|------|------|------|------|
 | MAL20071720ARZ | ENBREL 25MG SOLUTION FOR INJECTION IN A PRE-FILLED SYRINGE | Bahan tunggal | PFIZER (MALAYSIA) SDN. BHD. | Sah (pendaftaran bersyarat) |
 | MAL20071721ARZ | ENBREL 50MG SOLUTION FOR INJECTION IN A PRE-FILLED SYRINGE | Bahan tunggal | PFIZER (MALAYSIA) SDN. BHD. | Sah (pendaftaran bersyarat) |
-| MAL21126014AZ | Eucept 25 mg / 0.5 mL Solution for Injection in Pre-filled Syringe | Bahan tunggal | ABBOTT LABORATORIES (M) SDN. BHD. | Sah |
-| MAL21126015AZ | Eucept 50 mg / mL Solution for Injection in Pre-filled Syringe | Bahan tunggal | ABBOTT LABORATORIES (M) SDN. BHD. | Sah |
-| MAL21126016AZ | Eucept 50 mg / mL Autoinjector in Pre-Filled Syringe | Bahan tunggal | ABBOTT LABORATORIES (M) SDN. BHD. | Sah |
+| MAL23026007AZ | NEPEXTO 25mg/0.5ml Solution for Injection (Pre-filled Syringe) | Bahan tunggal | BIOCON SDN BHD | Sah |
+| MAL23026008AZ | NEPEXTO 50mg/ml Solution for Injection (Pre-Filled Syringe) | Bahan tunggal | BIOCON SDN BHD | Sah |
+| MAL25096007ACZ | NEPEXTO 50mg/ml Solution for Injection in Pre-Filled Pen | Bahan tunggal | BIOCON SDN BHD | Sah |
 
 Jadual di atas menyenaraikan 5 daripada 8 pendaftaran NPRA bagi ubat ini.
 

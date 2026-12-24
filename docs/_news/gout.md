@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan gout"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang gout. 2 berita, 9 ubat berkaitan."
+description: "Berita kesihatan tentang gout. 3 berita, 9 ubat berkaitan."
 permalink: /news/gout/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan gout
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan gout?">
-<strong>gout</strong> kini mempunyai <strong>2 berita</strong> dan 9 ubat berkaitan.
+<strong>gout</strong> kini mempunyai <strong>3 berita</strong> dan 9 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “gout” dan menyen
 </ul>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Punca utama serangan gout akut pada akhir tahun.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1RzZGs0b3pfV21TckswazNRX1hhdnVPMWRrSHhuRlRxYXd1eTgwbURkUUZXeEFBaWJNRzlueGJYeHI2RFNXVDBrc3Q0d2E4VkJXbTZJWmR2clhkV2Rpd2RCWWgzUXcwWWVIV00taUJxdVlTbHdPSVRiVkZxUXBYU1ZGcE5fblJzNWYwQjhB?oc=5)
+
+2026-12-21
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1RzZGs0b3pfV21TckswazNRX1hhdnVPMWRrSHhuRlRxYXd1eTgwbURkUUZXeEFBaWJNRzlueGJYeHI2RFNXVDBrc3Q0d2E4VkJXbTZJWmR2clhkV2Rpd2RCWWgzUXcwWWVIV00taUJxdVlTbHdPSVRiVkZxUXBYU1ZGcE5fblJzNWYwQjhB?oc=5)
+
+---
 
 ### [Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5)
 
