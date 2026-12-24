@@ -1,7 +1,347 @@
 {
-  "generated": "2026-12-24T07:53:20.810743+00:00",
-  "count": 228,
+  "generated": "2026-12-24T15:56:53.906329+00:00",
+  "count": 233,
   "news": [
+    {
+      "id": "c10b65043cb1",
+      "title": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro",
+      "published": "2026-12-24T09:18:39+00:00",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERsNkU3OVp4eGpMWUR1aHJXUW5lNUlUc3FvcmFscGJkV1hLdUxnV000VXllZFVsbEhzbFp1aG9BMmpVSTBSazBvcXRGdnRfQzktVFUyMjlwUFg4VEpROXJVcUJreUM3Y2tudTcwbWc5bW5WOFFTVVdQVUh3cFBpeV83aEhkNTQxeEdfYnpxVW8tUVNjMkM0TW9IUlg2c3RFd3BEcURPTVlqSUhzb1NNM3RKaERrMlU1VkRtZ2Q2YVTSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecd26d08f471",
+      "title": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri - Harian Metro",
+      "published": "2026-12-24T04:33:35+00:00",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5"
+        },
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kYXBka1Z0SlVmbTNkMVhHVlJIM1JSSVBWTUFZeTZyZGtGTzZGR0FJN0RHWWd0dVZnTnNzcEJjaGJEU0xfb3hIX1dnOF9QQlA0Wmk4LURUN0pNOHJ2T3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee6948c970f2",
+      "title": "Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.",
+      "published": "2026-12-23T14:25:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhpSjUwZTJxSzIwYkpxVWFrLUV1aGw1TXRNcDZjcEY1UEpCTk5HeTdVSncxNGNESklneHNZcGpZNk9uRy1ZR1I4aVJMQjJfRnY2WnZYaEdiOER4dmVUOE5idFRtdURCay14dE5VWU1MMHNqMllmYTRwSzlVbnZRT2Mwakw0RFJUV0FZYU9GRzdvUXEta0lSTW0wT3U0Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaksis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "nonivamide",
+              "name": "Nonivamide",
+              "url": "/drugs/nonivamide/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be7494377c5c",
+      "title": "Taiwan: Kegemparan yang disebabkan oleh \"pokok Krismas\" yang diperbuat daripada 3,000 batu karang hempedu daripada seorang pesakit.",
+      "published": "2026-12-23T11:30:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTFCQUVqX2xrN09wNnlnVVAzaFdmZ3kwVk02RG0ya3Uzc0ptb3dFeU1QTDdxYWR4QUNRUW1oODgxeEUxdVNOQm1tTlYzdzcwRXAzX1JkZGQ1bExHeDBwQ294bTMwd2hRUXpIa3BNa3VLOUc4Z3lobVdtZzJWM3JJcEZSNmtvRmhhY1hXNEJYaE8xTWVNd2wxaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3fe4daba6e5",
+      "title": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?",
+      "published": "2026-12-22T08:30:49+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e270400fbc81",
+      "title": "Punca utama serangan gout akut pada akhir tahun.",
+      "published": "2026-12-21T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1RzZGs0b3pfV21TckswazNRX1hhdnVPMWRrSHhuRlRxYXd1eTgwbURkUUZXeEFBaWJNRzlueGJYeHI2RFNXVDBrc3Q0d2E4VkJXbTZJWmR2clhkV2Rpd2RCWWgzUXcwWWVIV00taUJxdVlTbHdPSVRiVkZxUXBYU1ZGcE5fblJzNWYwQjhB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d14703cb2532",
       "title": "Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin",
@@ -379,41 +719,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS281bHhBaWtpazgyU1ZkdjRWLUxrb0VWb3ZuMmotUDJ4ZXZ4eWNHSGstcEZpUk5Rc2EzSC1zajhXajJDVGRfSm9NQmJqZ0lvdGRZdXlrLXZfYnI5V1lTclluU3pSR244bVRYWExkTEVtWTdmRGljQTh4akV0Mm1Rb1Z2dW1QOVpwN0Rkc24zUWFtbU8xZ281NkVaUjNCN0NS?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaksis",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "nonivamide",
-              "name": "Nonivamide",
-              "url": "/drugs/nonivamide/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ee6948c970f2",
-      "title": "Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.",
-      "published": "2026-12-23T14:25:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhpSjUwZTJxSzIwYkpxVWFrLUV1aGw1TXRNcDZjcEY1UEpCTk5HeTdVSncxNGNESklneHNZcGpZNk9uRy1ZR1I4aVJMQjJfRnY2WnZYaEdiOER4dmVUOE5idFRtdURCay14dE5VWU1MMHNqMllmYTRwSzlVbnZRT2Mwakw0RFJUV0FZYU9GRzdvUXEta0lSTW0wT3U0Zw?oc=5"
         }
       ],
       "keywords": [

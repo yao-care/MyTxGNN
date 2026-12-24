@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clofarabine. 8 indikasi diramal."
 permalink: /news/clofarabine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan Clofarabine
@@ -41,6 +41,26 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clofarabine dengan berita kes
 </div>
 
 ## Berita berkaitan (50)
+
+### [Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERsNkU3OVp4eGpMWUR1aHJXUW5lNUlUc3FvcmFscGJkV1hLdUxnV000VXllZFVsbEhzbFp1aG9BMmpVSTBSazBvcXRGdnRfQzktVFUyMjlwUFg4VEpROXJVcUJreUM3Y2tudTcwbWc5bW5WOFFTVVdQVUh3cFBpeV83aEhkNTQxeEdfYnpxVW8tUVNjMkM0TW9IUlg2c3RFd3BEcURPTVlqSUhzb1NNM3RKaERrMlU1VkRtZ2Q2YVTSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">barah</span>
+
+<span class="news-basis">Kaitan: “barah” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERsNkU3OVp4eGpMWUR1aHJXUW5lNUlUc3FvcmFscGJkV1hLdUxnV000VXllZFVsbEhzbFp1aG9BMmpVSTBSazBvcXRGdnRfQzktVFUyMjlwUFg4VEpROXJVcUJreUM3Y2tudTcwbWc5bW5WOFFTVVdQVUh3cFBpeV83aEhkNTQxeEdfYnpxVW8tUVNjMkM0TW9IUlg2c3RFd3BEcURPTVlqSUhzb1NNM3RKaERrMlU1VkRtZ2Q2YVTSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5)
+
+---
+
+### [Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri - Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">barah</span>
+
+<span class="news-basis">Kaitan: “barah” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kYXBka1Z0SlVmbTNkMVhHVlJIM1JSSVBWTUFZeTZyZGtGTzZGR0FJN0RHWWd0dVZnTnNzcEJjaGJEU0xfb3hIX1dnOF9QQlA0Wmk4LURUN0pNOHJ2T3c?oc=5)
+
+---
 
 ### [Kanser serviks boleh dicegah – Jangan menangguhkan penjagaan diri selama-lamanya.](https://news.google.com/rss/articles/CBMitgFBVV95cUxOamlnWnZYYk5ZYTI1S0YyQUdocm12U0dPM1QzU1JHSUd3dWUxenlFM0hRVjEySmY4bV9XX1lQRjE5VHJzS3hSZnhxMldxUmx3djNRUW5YMWY4a0NHUHhXMEFtNWxjdktkZVJuLWdKM09JVkpSS19fa0p6azB2dXNzUnNRMHdtRmtnNkVqUTVSSFB4TTF5cUFzTllHVkNiQU1KWnNyWXB6d3huUzdiQTFUcmh4Zzhndw?oc=5)
 
@@ -519,26 +539,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUUxeG
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSG9DZ0thazJxWGlydDREMkpRME9BWW0wdTFNT1hoZWVwX2Z3V1RtNmJib2p1bkZkdHMtTTlfa0VBMWlLZ19XS2xFZF8ydmhYNFhoTzlFVUhzSnZHZlBBTjdaSVgyY3BKTWMwZnU5NkhKWDhqUTcxSW1DazY3bXJ3a2tNYlNLaGRMd2Y0ZElHTnc4SkZta1V2TjBwZV9HajdlMUxJUA?oc=5)
-
----
-
-### [Kementerian Kesihatan: Membangunkan rancangan untuk menubuhkan sebuah hospital khusus bagi merawat kanser kanak-kanak.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTFQOVZTcktONkJjZTZBVHEtaDZ1TWdDT0lHNDVQS1lxazhLTjhCSnF0MThnWkhUb3lEbG9xbFk2UGs0RkEwdFNNdWtidE9vSmxGX3pDRGtpV2VHS1NCNWlhT1dtZXZRU0h1blptVnRWcmZueGE2UEFZdGt5WEg0SGp4OExJd2M2Z1RERWw1SkNveTVZMThhbg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTFQOVZTcktONkJjZTZBVHEtaDZ1TWdDT0lHNDVQS1lxazhLTjhCSnF0MThnWkhUb3lEbG9xbFk2UGs0RkEwdFNNdWtidE9vSmxGX3pDRGtpV2VHS1NCNWlhT1dtZXZRU0h1blptVnRWcmZueGE2UEFZdGt5WEg0SGp4OExJd2M2Z1RERWw1SkNveTVZMThhbg?oc=5)
-
----
-
-### [Dengan sejarah keluarga yang menghidap kanser kolon, lelaki berusia 63 tahun itu menemui kansernya lebih awal hasil daripada amalan ini.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUhxY2gzMnZ2Q05ISW00Y1hicGlYNjhIenEyOW9qNDkyS3BjRlNNVlptRkdoak9WRG9xczkyam80bDJ5cWp3QUI3OEZfRTlkUHFDSzlMTllUaXRvcmF3SV80M2I1VDY2VHZRZEJ0clAtczZpNDhyRzgxY0FhWk9wRno5b2RpWFduVmtYSVpDcjRaWGhYOGl2Wjk1VHBsbHFuZDdNckp3WUNhWlZha3FJQUd0eG01N3BSYTd1TkNjNUh2QQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Leukemia mieloid (myeloid leukemia)” (L1)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUhxY2gzMnZ2Q05ISW00Y1hicGlYNjhIenEyOW9qNDkyS3BjRlNNVlptRkdoak9WRG9xczkyam80bDJ5cWp3QUI3OEZfRTlkUHFDSzlMTllUaXRvcmF3SV80M2I1VDY2VHZRZEJ0clAtczZpNDhyRzgxY0FhWk9wRno5b2RpWFduVmtYSVpDcjRaWGhYOGl2Wjk1VHBsbHFuZDdNckp3WUNhWlZha3FJQUd0eG01N3BSYTd1TkNjNUh2QQ?oc=5)
 
 ---
 

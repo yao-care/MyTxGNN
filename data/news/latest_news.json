@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24T07:51:40.178805",
+  "fetched": "2026-12-24T15:55:13.433721",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,19 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 12,
+  "total_items": 11,
   "items": [
+    {
+      "title": "Muslim Medical Group Admits Female Circumcision Has No Health Benefits",
+      "url": "https://codeblue.galencentre.org/2026/12/muslim-medical-group-admits-female-circumcision-has-no-health-benefits/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-24T12:06:37",
+      "summary": "Muslim medical group Papisma acknowledges that \"female circumcision, as a non-medically indicated procedure, has no established health benefits\", but calls for engagement between MMC, religious authorities, Muslim medical groups, specialists, and others. The post Muslim Medical Group Admits Female Circumcision Has No Health Benefits appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "medical"
+      ]
+    },
     {
       "title": "Government Targets Cutting Out-Of-Pocket Health Spending To 32% By 2030",
       "url": "https://codeblue.galencentre.org/2026/12/government-targets-cutting-out-of-pocket-health-spending-to-32-by-2030/",
@@ -96,34 +107,15 @@
       "keywords_matched": []
     },
     {
-      "title": "The Architecture Of Health:  A House Divided: Forging Malaysia’s Hybrid Health Care Future (Part 5)",
-      "url": "https://codeblue.galencentre.org/2026/12/the-architecture-of-health-a-house-divided-forging-malaysias-hybrid-health-care-future-part-5/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-23T05:30:00",
-      "summary": "Malaysia must transition toward a unified hybrid national health fund that blends universal tax-funded equity with predictable social health insurance contributions. The post The Architecture Of Health:  A House Divided: Forging Malaysia’s Hybrid Health Care Future (Part 5) appeared first on CodeBlue .",
-      "keywords_matched": [
-        "health"
-      ]
-    },
-    {
-      "title": "Five Taiwanese men charged in Johor over alleged scam involving impersonation of Chinese police",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/24/five-taiwanese-men-charged-in-johor-over-alleged-scam-involving-impersonation-of-chinese-police/248324",
+      "title": "Health Ministry urges public to check doctors’ status, clinics to tighten locum screening",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/24/health-ministry-urges-public-to-check-doctors-status-clinics-to-tighten-locum-screening/248368",
       "source": "Malay Mail",
-      "published": "2026-12-24T06:02:00",
-      "summary": "JOHOR BAHRU, Dec 24 — Five Taiwanese men claimed trial at the Magistrates’ Court here today on charges of conspiring to...",
+      "published": "2026-12-24T09:08:00",
+      "summary": "PUTRAJAYA, Dec 24 — Members of the public are advised to verify the registration status of medical practitioners through...",
       "keywords_matched": [
-        "trial"
-      ]
-    },
-    {
-      "title": "Man charged with trying to abduct girl, 13, at Ipoh hospital and possessing child sexual abuse material",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/24/man-charged-with-trying-to-abduct-girl-13-at-ipoh-hospital-and-possessing-child-sexual-abuse-material/248316",
-      "source": "Malay Mail",
-      "published": "2026-12-24T05:36:00",
-      "summary": "IPOH, Dec 24 — A 20-year-old man accused of attempting to abduct a 13-year-old girl at an Ipoh hospital appeared before...",
-      "keywords_matched": [
-        "hospital",
-        "hospital"
+        "health",
+        "medical",
+        "doctor"
       ]
     }
   ]

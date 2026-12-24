@@ -1,8 +1,53 @@
 {
-  "last_updated": "2026-12-24T07:53:20.609258+00:00",
-  "total_count": 259,
-  "matched_count": 228,
+  "last_updated": "2026-12-24T15:56:53.652183+00:00",
+  "total_count": 260,
+  "matched_count": 233,
   "news": [
+    {
+      "id": "9475c2932755",
+      "title": "Muslim Medical Group Admits Female Circumcision Has No Health Benefits",
+      "published": "2026-12-24T12:06:37+00:00",
+      "summary": "Muslim medical group Papisma acknowledges that \"female circumcision, as a non-medically indicated procedure, has no established health benefits\", but calls for engagement between MMC, religious authorities, Muslim medical groups, specialists, and others. The post Muslim Medical Group Admits Female Circumcision Has No Health Benefits appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/muslim-medical-group-admits-female-circumcision-has-no-health-benefits/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c10b65043cb1",
+      "title": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro",
+      "published": "2026-12-24T09:18:39+00:00",
+      "summary": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERsNkU3OVp4eGpMWUR1aHJXUW5lNUlUc3FvcmFscGJkV1hLdUxnV000VXllZFVsbEhzbFp1aG9BMmpVSTBSazBvcXRGdnRfQzktVFUyMjlwUFg4VEpROXJVcUJreUM3Y2tudTcwbWc5bW5WOFFTVVdQVUh3cFBpeV83aEhkNTQxeEdfYnpxVW8tUVNjMkM0TW9IUlg2c3RFd3BEcURPTVlqSUhzb1NNM3RKaERrMlU1VkRtZ2Q2YVTSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah"
+        }
+      ]
+    },
+    {
+      "id": "acaf961b5158",
+      "title": "Health Ministry urges public to check doctors’ status, clinics to tighten locum screening",
+      "published": "2026-12-24T09:08:00+00:00",
+      "summary": "PUTRAJAYA, Dec 24 — Members of the public are advised to verify the registration status of medical practitioners through...",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/24/health-ministry-urges-public-to-check-doctors-status-clinics-to-tighten-locum-screening/248368"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "37fb136692eb",
       "title": "Government Targets Cutting Out-Of-Pocket Health Spending To 32% By 2030",
@@ -30,19 +75,6 @@
       "matched_keywords": []
     },
     {
-      "id": "2d82484e014a",
-      "title": "Five Taiwanese men charged in Johor over alleged scam involving impersonation of Chinese police",
-      "published": "2026-12-24T06:02:00+00:00",
-      "summary": "JOHOR BAHRU, Dec 24 — Five Taiwanese men claimed trial at the Magistrates’ Court here today on charges of conspiring to...",
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/24/five-taiwanese-men-charged-in-johor-over-alleged-scam-involving-impersonation-of-chinese-police/248324"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "915d5cbd1fd9",
       "title": "Only 17 Of Malaysia’s 103 Cardiothoracic Surgeons Work In MOH: Minister",
       "published": "2026-12-24T05:45:00+00:00",
@@ -56,17 +88,27 @@
       "matched_keywords": []
     },
     {
-      "id": "dc09740d2fdb",
-      "title": "Man charged with trying to abduct girl, 13, at Ipoh hospital and possessing child sexual abuse material",
-      "published": "2026-12-24T05:36:00+00:00",
-      "summary": "IPOH, Dec 24 — A 20-year-old man accused of attempting to abduct a 13-year-old girl at an Ipoh hospital appeared before...",
+      "id": "ecd26d08f471",
+      "title": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri - Harian Metro",
+      "published": "2026-12-24T04:33:35+00:00",
+      "summary": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri&nbsp;&nbsp;Harian Metro",
       "sources": [
         {
-          "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/24/man-charged-with-trying-to-abduct-girl-13-at-ipoh-hospital-and-possessing-child-sexual-abuse-material/248316"
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5"
+        },
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kYXBka1Z0SlVmbTNkMVhHVlJIM1JSSVBWTUFZeTZyZGtGTzZGR0FJN0RHWWd0dVZnTnNzcEJjaGJEU0xfb3hIX1dnOF9QQlA0Wmk4LURUN0pNOHJ2T3c?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah"
+        }
+      ]
     },
     {
       "id": "c2a01b8aaf16",
@@ -108,79 +150,52 @@
       "matched_keywords": []
     },
     {
-      "id": "f63941daa85d",
-      "title": "Vaksin COVID-19 masih berkesan: WHO - BERITA Mediacorp",
-      "published": "2026-12-24T01:56:00+00:00",
-      "summary": "Vaksin COVID-19 masih berkesan: WHO&nbsp;&nbsp;BERITA Mediacorp",
-      "sources": [
-        {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPckhRRnZFYzY3dzJZMjZEOFZNSUl0N3ZuMVlPU0NsLUFZenpEX2ZPeERQZS00a2MxYXE1VjgySWNfendDLUF5eTZHT1FhekgwX19XNDlySDNkQXk5UmE4S0pMMjhsaTJ5VHJPMG9XRFp2cnloVExzYUpDN1BpSm1LTEF3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d6cb3e0e9ee4",
-      "title": "Kolam Renang Berbau Klorin Terlalu Kuat? Rupanya Ini Punca Yang Ramai Tak Tahu - Siakap Keli",
-      "published": "2026-12-24T00:15:28+00:00",
-      "summary": "Kolam Renang Berbau Klorin Terlalu Kuat? Rupanya Ini Punca Yang Ramai Tak Tahu&nbsp;&nbsp;Siakap Keli",
-      "sources": [
-        {
-          "name": "Siakap Keli",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wX3MySS12bnRwQVJKZ2I2Rkx1TDUyQlRvSXNSV2ZLSWo2a3F5NmJpWWdGaVp6VENpdnRJMkZmVDZFb01iOGlCT1Y1Q2xTaktlbXlJSnEtdFlEZkdQdkZwR29ablRZc0o4aTg0YTJ5TkpuRTJRWmEw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2d909f43131b",
-      "title": "WHO says Covid jabs still effective - NST Online",
-      "published": "2026-12-23T23:34:58+00:00",
-      "summary": "WHO says Covid jabs still effective&nbsp;&nbsp;NST Online",
-      "sources": [
-        {
-          "name": "NST Online",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQREJMS3BNZjVaalRWenVaZWllWlc3RWtYc0FiU0lGcWZjN1hDZFNOUDNGZnlfT2dROUhyT0hWdDNrRnM5RGRQajNfWE9vRXJSWl9iX3RyQzNvcGtma0VORHprOHVoS2dIaW5US3BDZlY4aEgzc2x4aEdHRkR1OFJHb293VDh5V1dxZDMwVTR4ONIBlAFBVV95cUxQT1REXzE4WlZIeUVDV1F0cnJBRlA4MFNQNl9xdkt1aDZEWkFVV3lhRi13eDlVbU9xNkNXVl9RZUNpRUxSR200UUhkdDJGbWtpVG9DRl9tNWp3RUpURkVySlZkdjZxMENqSUl3OThGdTJQTkV4cjROcHpIMVpmbnZDNGwzRzd4dThtZGdKMWdoY19ySmNf?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3f44c5f46645",
-      "title": "Tumpukan perhatian kepada penyediaan perkhidmatan penjagaan mata kepada pelajar.",
-      "published": "2026-12-23T16:21:38+00:00",
-      "summary": "Tumpukan perhatian kepada penyediaan perkhidmatan penjagaan mata kepada pelajar.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ee6948c970f2",
+      "title": "Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.",
+      "published": "2026-12-23T14:25:00+00:00",
+      "summary": "Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iamtnVlJhQnJwdFg1U1ljbDN5N2VSRGdTZVdGTlRoTTltcXZaa3hEQXAtTnQ2MmE2X2lMNkhhY1F5a0ZUN1F5bXNRS0ZORk9mdW1DUkpwbW4xdlhHdm1TcWprUkcxLXZZeXdRZFdsZEM1TFNmd0VFQVR0QWREZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhpSjUwZTJxSzIwYkpxVWFrLUV1aGw1TXRNcDZjcEY1UEpCTk5HeTdVSncxNGNESklneHNZcGpZNk9uRy1ZR1I4aVJMQjJfRnY2WnZYaEdiOER4dmVUOE5idFRtdURCay14dE5VWU1MMHNqMllmYTRwSzlVbnZRT2Mwakw0RFJUV0FZYU9GRzdvUXEta0lSTW0wT3U0Zw?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "030de49b06ce",
-      "title": "Bilal masjid mengaku tidak bersalah hina Anwar di Facebook - Malaysia Tribune",
-      "published": "2026-12-23T12:14:28+00:00",
-      "summary": "Bilal masjid mengaku tidak bersalah hina Anwar di Facebook&nbsp;&nbsp;Malaysia Tribune",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Malaysia Tribune",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb3dYeE92Zzh3RnFmWm53VTNZMU1WREkyMkVZU2o1STZ4d1BadDhDbWpnZFdCRDFlOS1RY3NLRG54YlVpVXcxMGpCUnoyNDNfX0hMR1d3bnN5LUdJb0JlcnJacUMwRnJJNjM4Yl9UcEpTVk5XcWxGdWptWEZCeDRJTHYyQjJXYjYwNmZ4OTQ4bUQ5UQ?oc=5"
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaksis"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
-      "id": "827c2982b9e3",
-      "title": "Apakah penyakit yang boleh dirawat dengan pemindahan sel stem hematopoietik?",
-      "published": "2026-12-23T08:50:13+00:00",
-      "summary": "Apakah penyakit yang boleh dirawat dengan pemindahan sel stem hematopoietik?&nbsp;&nbsp;Vietnam.vn",
+      "id": "be7494377c5c",
+      "title": "Taiwan: Kegemparan yang disebabkan oleh \"pokok Krismas\" yang diperbuat daripada 3,000 batu karang hempedu daripada seorang pesakit.",
+      "published": "2026-12-23T11:30:19+00:00",
+      "summary": "Taiwan: Kegemparan yang disebabkan oleh \"pokok Krismas\" yang diperbuat daripada 3,000 batu karang hempedu daripada seorang pesakit.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeXcyZHhIWDV1MlRxV0h2S05hRTBKUDVGUnctUlA1VEUtd0FVa2lpYXpteDVVWUhJRTIxYUtnV3A3TEs3MzlhUU5MZUZ0ZlB6a011Q21LZWFDamJoaDhGaW1rNWw4XzBpZS10dlo4SzF2M1FfTkVNcGhnLWZCRTczUGk0a0MwQzQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTFCQUVqX2xrN09wNnlnVVAzaFdmZ3kwVk02RG0ya3Uzc0ptb3dFeU1QTDdxYWR4QUNRUW1oODgxeEUxdVNOQm1tTlYzdzcwRXAzX1JkZGQ1bExHeDBwQ294bTMwd2hRUXpIa3BNa3VLOUc4Z3lobVdtZzJWM3JJcEZSNmtvRmhhY1hXNEJYaE8xTWVNd2wxaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang"
+        }
+      ]
+    },
+    {
+      "id": "3697b001da2d",
+      "title": "Seorang veteran perang wanita telah menghabiskan 15 tahun menanam bunga untuk memperingati rakan-rakan seperjuangannya yang gugur.",
+      "published": "2026-12-23T09:57:57+00:00",
+      "summary": "Seorang veteran perang wanita telah menghabiskan 15 tahun menanam bunga untuk memperingati rakan-rakan seperjuangannya yang gugur.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkZyQ3pSZ2c2cV9lSmhEeGYtek9oMUdHOGw4SERmMXJFQUhFekthLVJpTUFoY0wxOG8yRlctVm4yQVF4OURsZEF5cUl1bk5oRF9yNFgxOVlWbjlaWEY0a1RLdjg0dlBIWXFjQ21QaUtiMkppdEhzX0tTTHlBSG1UcWhLT050RFpzNVgxRFZQV2w?oc=5"
         }
       ],
       "matched_keywords": []
@@ -212,6 +227,19 @@
       "matched_keywords": []
     },
     {
+      "id": "568e4fe1cbe9",
+      "title": "DI SEBALIK UJIAN MASALAH KESIHATAN, MELAKA SAYANG RAKYAT HADIR MEMBAWA HARAPAN - Melaka Hari Ini",
+      "published": "2026-12-23T07:21:02+00:00",
+      "summary": "DI SEBALIK UJIAN MASALAH KESIHATAN, MELAKA SAYANG RAKYAT HADIR MEMBAWA HARAPAN&nbsp;&nbsp;Melaka Hari Ini",
+      "sources": [
+        {
+          "name": "Melaka Hari Ini",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnE0NGhMeGpoaDAybVpWSkFoNks3ZGppVWZkYmx5LUEtakJJS09DaWJ6YVg2SS1qcmk4WlQ0LWpBX0h2QWtzYmkzZnpPdXMtYm9XS0dtdDRBemwwSVNManhxc3kwSVFZUEd4d1NsSWVucmZ0ZUxLbmMteUZWcldKdlJOdFVNN0o2N0tBOTN6WUctSU9FM2k3b0JSTGRyWUtrZjdXSi1DN00xYzg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "cc5a8506e33e",
       "title": "MOH Opens Permanent UF10 Route For Contract Pharmacists",
       "published": "2026-12-23T05:55:14+00:00",
@@ -225,161 +253,213 @@
       "matched_keywords": []
     },
     {
-      "id": "be3ba051b315",
-      "title": "The Architecture Of Health:  A House Divided: Forging Malaysia’s Hybrid Health Care Future (Part 5)",
-      "published": "2026-12-23T05:30:00+00:00",
-      "summary": "Malaysia must transition toward a unified hybrid national health fund that blends universal tax-funded equity with predictable social health insurance contributions. The post The Architecture Of Health:  A House Divided: Forging Malaysia’s Hybrid Health Care Future (Part 5) appeared first on CodeBlue .",
+      "id": "10788fcb28f6",
+      "title": "Pas tidak campur kemelut politik, fokus persiapan PRU16 - Annuar Musa | Sinar Harian - Sinar Harian",
+      "published": "2026-12-23T03:33:00+00:00",
+      "summary": "Pas tidak campur kemelut politik, fokus persiapan PRU16 - Annuar Musa | Sinar Harian&nbsp;&nbsp;Sinar Harian",
       "sources": [
         {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/the-architecture-of-health-a-house-divided-forging-malaysias-hybrid-health-care-future-part-5/"
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm83WjFHdjhrYjNJOTZYbjJsVXNzRi1aTHdCUzRhR3pPNDYyN21rZHFPQXIwSmFuc1ZfTWxtTzdONWphWTdvdHNtLTcwbXdJSUw1U3F5YkVJbmI4aGQ4SGw4MlRQNlpwUmhfLXdzTWpNZkVPNElYRkE1UjEtVEVuMTBPSW5UWTlGMDV4cTVhYlIwYlFWVnNUM1RtNXotdkJBS0tnaDRXd2hZX3pwVGtKc3NuM0VwZnpWWkVxanNKOVNXdGZSWWxrdNIBXEFVX3lxTE5kcmF3elBrLXR1ak45eWJVbTNhemQ2N1diaDVSUllGcHN1enhhZW1PNnlRTzJwNnRhdHpBblhOUE8waExqSmdQRjRpWDd3R0ZhdGx6Q0ZEdjhrSkg2?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "1a1d52797557",
-      "title": "Indeks VN melantun semula daripada paras terendah 1,600 mata, saham sekuriti melonjak.",
-      "published": "2026-12-22T22:11:34+00:00",
-      "summary": "Indeks VN melantun semula daripada paras terendah 1,600 mata, saham sekuriti melonjak.&nbsp;&nbsp;Vietnam.vn",
+      "id": "038b69ec4f3f",
+      "title": "Siang jadi cleaner, malam jual karipap demi besarkan tiga anak | Sinar Harian - Sinar Harian",
+      "published": "2026-12-23T01:40:00+00:00",
+      "summary": "Siang jadi cleaner, malam jual karipap demi besarkan tiga anak | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbHljM3dDTHJLOHdxR2RCdkt3QnlmQk1TTnhVUnJsTTBjd21ZekFKS09GajJ0Y3BncTByeXpEYlFoVzNYNHc5eWF4U1RQX3MtSFdrSDR1UkJLWi1jN0xpWVA0d2J4dGpCR0NXZE9TVmxCNXdzc181SDBnR00wV0hqUU5DWm51TGQ3eWtQdktqR043XzVrbXpwMG1VN3o4ZlFDRkZ1cDlQbk1BbXNrUFdheURsQlQ3WkoyM242NHB4alVBWGPSAVxBVV95cUxQZXgzTUpVbDd6MmEyR3NuVVdaOXg0YmYxM196SmZsZTRKRFFBOUE4eko2SV9nZ2hwWTlUYVdtMk85c2xLWXNTWjZmdVRERXBDWmN4ZHhnRmVsdWpEMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1a82b8a9ba34",
+      "title": "‘Mama, tolong jangan tinggalkan Ariff’ - Kosmo Online",
+      "published": "2026-12-23T00:40:00+00:00",
+      "summary": "‘Mama, tolong jangan tinggalkan Ariff’&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYU0hfZDkxY0FNTDFfOWZsemtUTWowRU1LMGtsSUR4V19mb3FtLTcyb0h5SGRSWEVFWEN6TTdLV2JZSHI0dF9iSUllNjFwblFRRVYwYUkybWo2a1NjNUh5VHhNUzFfZWUzbklkY0tlQ05oeXQ0SkpPY2FKckY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b4f3f2cdd6c2",
+      "title": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun",
+      "published": "2026-12-22T20:25:09+00:00",
+      "summary": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXE1YllMTHg2VE1ESzdwQzJVcG9IRDhSOWRDWk5uNG55Z3VnVXlGSHJ2b0ZES0NDRVlta3lYYld1QkZBUVhyOXhoNUdFUGdYeWd5Zkh0UzFGNGpmRHpWbFQyaUt2T2IycXhYNzdyT1laOWJxX1EwR0hiUzR2TG5LZzNnLTRKck16?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b3fe4daba6e5",
+      "title": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?",
+      "published": "2026-12-22T08:30:49+00:00",
+      "summary": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdmtya0RRcXJsaEI1MXR0ZTJiMjM3YXViVjNtaDl0VHl1Tm41Q2NESEhVMl9HOUN3MWtKa3p6OGtqQ3FFN2x1NVVma29nUlBTbTFNQVZ5RnZUZ1Jlb1hWYk1abEZrRFkxcWVhQlpJYTJ4X3lFa3N0Rl9EdHhzd0J0dkJrS2QtZ2JNczdpbg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        },
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang"
+        }
+      ]
+    },
+    {
+      "id": "b446edb6c3f7",
+      "title": "Kemas kini mengenai situasi pesakit yang disyaki keracunan makanan di komune Duc Minh (wilayah Ha Tinh).",
+      "published": "2026-12-22T08:00:00+00:00",
+      "summary": "Kemas kini mengenai situasi pesakit yang disyaki keracunan makanan di komune Duc Minh (wilayah Ha Tinh).&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2p3aEVRM0phYUQ5aW53bTdqb21rT2VYeUZFR3UzR1hCYUhvdkIxdW9sVVVZWGdCLXRQTnI5QVdIUHlWSFh3YzY2YVVmRFB3MEZfMDFCbU9PRXl2S29TMGdQZHRCRTM3MTZ3QWZlRFdEN3otUUFmVEt5UTdTVnB6dExPTGVvdk5OX0V2NFU4anRnNUd2cUFtUEhYWW5ISWVPUFRz?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "319a2e9e1f2c",
-      "title": "Mahkamah arah lima pembesar adat bayar kos RM50,000 berserta permohonan maaf",
-      "published": "2026-12-22T10:06:39+00:00",
-      "summary": "Mahkamah arah lima pembesar adat bayar kos RM50,000 berserta permohonan maaf&nbsp;&nbsp;Newswav",
+      "id": "c87bed4f7ab5",
+      "title": "'Baki 50 sen kini jadi RM50,000. Terima kasih rakyat Malaysia' - Harian Metro",
+      "published": "2026-12-21T11:30:24+00:00",
+      "summary": "'Baki 50 sen kini jadi RM50,000. Terima kasih rakyat Malaysia'&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYjJQNG1mRTNBaklZSVdmTlZmdVgzUUVEbzAzOWs3aFRkelZKWVk0TVU4b1pUR3VLTDZZV2cwdUd2SU9uWXhxbW5tYTZmZXBqblJUQVRQNXVNTi1uVEp0R3ZBdGk1UGRSc0g4cG8weGR0TEVTWEhjWjVESjNaMEhISTNwQktnZEw1VEVsUGRCc3pCeWxaVVRpVF9SWDFRRTVoSGhZMlM5NGNCd9IBrwFBVV95cUxQWi04N2xreXB6RWc0RUowT0JrS0pVaHFMMmZFMHVyc25abm9HY3E5RFZjSWw4YTBsaXNOVFdjQ2FTaWR5M2F2SlhTOGJRZUZ5NkE3VDlGY2h5UWM4a2RaR1hvSGV6dzZNNmFjYXdQVVhKNUNPN0loamluMlA2djh2REdKWHFMMU0tei0zMGhTWG44T0ZPQUxGdTJhUXI4TnZlRm1sbHFJUmdQLVNKYjRN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e270400fbc81",
+      "title": "Punca utama serangan gout akut pada akhir tahun.",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "Punca utama serangan gout akut pada akhir tahun.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1RzZGs0b3pfV21TckswazNRX1hhdnVPMWRrSHhuRlRxYXd1eTgwbURkUUZXeEFBaWJNRzlueGJYeHI2RFNXVDBrc3Q0d2E4VkJXbTZJWmR2clhkV2Rpd2RCWWgzUXcwWWVIV00taUJxdVlTbHdPSVRiVkZxUXBYU1ZGcE5fblJzNWYwQjhB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout"
+        }
+      ]
+    },
+    {
+      "id": "92a68ee47e24",
+      "title": "Kim Kardashian tak lokek dengan staf, beri bonus dan hadiah mewah RM2.1 juta sempena Krismas",
+      "published": "2026-12-20T22:30:00+00:00",
+      "summary": "Kim Kardashian tak lokek dengan staf, beri bonus dan hadiah mewah RM2.1 juta sempena Krismas&nbsp;&nbsp;mStar",
+      "sources": [
+        {
+          "name": "mStar",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLTgyUjFKMmFVb1FjM2RQa21kWnpBYWNuTDg5VXhCWXpxNHF2UDhQanI3ZTlEWURydzdlYzVWVUhQWF9CYndlVlBnd2Y4MUpSd0RyZWVwT1ltYVM2aG1zRUNiNWZQVl9fdFcwU2gtdEtpanNib3lScFZSM2ZoUlQwWEFaVGxQUFlxWnNZeVp1Q21QUU15X2ctNDZIRHNORWZ1M1RvUmlMWF9KUTYta2lSaEZISVh0U3BIUVBoUXJ6UmNKZzNZZXl1bDMwZ25MbUYzejhjTXpOVWRld2N0cjR0VjhOUGEwUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "779c924e259a",
+      "title": "Influenza: Lapan kluster Direkodkan, Kadar Jangkitan Menurun Di Terengganu",
+      "published": "2026-12-20T22:07:54+00:00",
+      "summary": "Influenza: Lapan kluster Direkodkan, Kadar Jangkitan Menurun Di Terengganu&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnBxdFN4czNsN1dTcUt6NEpfYWNobWtKTktsYUxpdV9VQ0dRdnRhSk94bXFIT2hiN2xpbnpWdWFEcEgzWFRzV25jc1g5d0xlSHRBeFRyOXZpQVRGOVkyZGx2SXU0aUx4djBjOXQzdDl6ZzhLcGk3SHZHS3ZaaG5rTTVKRWRsSV84TDRLTmVtMm9Pdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d0255480d53b",
+      "title": "Penyelidikan dan aplikasi bahan dan teknologi baharu dalam pembinaan projek pertahanan negara.",
+      "published": "2026-12-20T16:49:22+00:00",
+      "summary": "Penyelidikan dan aplikasi bahan dan teknologi baharu dalam pembinaan projek pertahanan negara.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN09GdEVEeTl1Y2FFc2RtaElyckJMelNXOU9lRVQwdm9JQmRRclRvNmd1WHhxS2h2ZUJFUXRueXJDS2NoaDREcjNubWNBbkloaUhjNVNHbU9pMXVxLVpPd2hVUzZFeUticmd1MmpFbzdKXzRaVGJwaUo0RlpFYmpaUDgyMGVDcHVJNTdhb3ZlUjZnV2R1TFQwLTItbzdzeWd2SmhmV3JMeTk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a748bcc9b86e",
+      "title": "'Duit tinggal 50 sen, anak perlu dibawa ke hospital' - Harian Metro",
+      "published": "2026-12-20T09:11:52+00:00",
+      "summary": "'Duit tinggal 50 sen, anak perlu dibawa ke hospital'&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUkdUdFVacDJKd0RUQUp5dzByZTJ2ZFFyUHQwaGFRWnZjMk1oWnNWMjZVN1A4M2E1amZFSlpmeExtWGZKQncwYXZQMTZGWkJnR0xmdGpVV0JSNEo5ZmM0a0pXUFl1TlYtYm12bm0xZmFEVTR1ZS1iMkpnNW5YR1BaMERvV0dKQXJZenBIeW4wMU5qVmNFVFdCeElzeHlsZ3RLX05mY1FaQdIBpwFBVV95cUxOUkdUdFVacDJKd0RUQUp5dzByZTJ2ZFFyUHQwaGFRWnZjMk1oWnNWMjZVN1A4M2E1amZFSlpmeExtWGZKQncwYXZQMTZGWkJnR0xmdGpVV0JSNEo5ZmM0a0pXUFl1TlYtYm12bm0xZmFEVTR1ZS1iMkpnNW5YR1BaMERvV0dKQXJZenBIeW4wMU5qVmNFVFdCeElzeHlsZ3RLX05mY1FaQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "aa93159ec922",
+      "title": "Long Chau telah disenaraikan antara 'Tempat Bekerja Terbaik di Vietnam' dalam industri penjagaan kesihatan selama tiga tahun berturut-turut.",
+      "published": "2026-12-20T02:31:58+00:00",
+      "summary": "Long Chau telah disenaraikan antara 'Tempat Bekerja Terbaik di Vietnam' dalam industri penjagaan kesihatan selama tiga tahun berturut-turut.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFZZMzJTM19PbWIzTm50d2JubGI2bkV0WW84am95emRDeW1NVDR4SWpPbGlLcndELTAyZ3dTLTBqV0dZQkItNUN6b3ROSHpEX0dpWVE3LVRyb2NwLUxUaUV2dFdySDJwMHl4MmhKWVZObmJqSTBRSlNTNTRCbXFHTXBiNHFQWjBNczNPMC0yWE44d2R5ckxQSGsyV1pSOTdkckg2Y3hvVVNFZVZDQ3Bv?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "96c19db6fc74",
+      "title": "Hospital Besar Wilayah Thanh Hoa menerima Anugerah Berlian daripada Pertubuhan Strok Sedunia.",
+      "published": "2026-12-19T15:39:30+00:00",
+      "summary": "Hospital Besar Wilayah Thanh Hoa menerima Anugerah Berlian daripada Pertubuhan Strok Sedunia.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa19aZUNtQ1NMNklwVVBsckhqR3FQU1lENVNhNS00UWNFNUxic3V5Z3k2cGdNcXJBUm1BYXQ3bXdrdlU5TkY1ZnJueWVSWGpsR3JMaHFFVDVJZ0hmWnB3WTBLQlp0QU11Q2k4Ujh6TFZBUlhDUFg0TTc1eE9QS1VZVXhLRXhZc3FBbnExWXNId3FLSU9IbE5jdFFfVncyVEhTMUNHSmFlSms1MUVUWkJr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2eebac2e0ea9",
+      "title": "Umur 10 tahun sudah jual kuih di kampung, kini miliki jenama sendiri, Siti Nurhaliza suntik semangat buat usahawan",
+      "published": "2026-12-19T08:02:00+00:00",
+      "summary": "Umur 10 tahun sudah jual kuih di kampung, kini miliki jenama sendiri, Siti Nurhaliza suntik semangat buat usahawan&nbsp;&nbsp;Newswav",
       "sources": [
         {
           "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUjVIUzdFMzRSSjdlZ2N6T3VwZ1lzSmZFNUVqd0EtZHR1YU1uZ0UyMzNBZ1F6WEtXTWQwSXNyejYxYTk3Zk1fMlJVbFZxVk1Udm5ldzdwalM0NEhJV01TY2YtYW9WM3k4Z1VJOVh5Z1pUTmQ0SnlDT1huSU5kU2U3SkxjdEVvb0JWbHhEbDBkVndZRGtZNUtNOUs3YjF4OWxGV1NwVXZrTS1EOC14NGhLS2plTHRUNkU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0023a78dc8a2",
-      "title": "Ateynneil rebah sebelum meninggal dunia ketika menyolek rakan - Harian Metro",
-      "published": "2026-12-22T04:46:42+00:00",
-      "summary": "Ateynneil rebah sebelum meninggal dunia ketika menyolek rakan&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWpyOWhWT0d4WWZsVnZtTEp0Z3hwRkhOcklpa0Y0RHI1ZkR0V3RfOVBMZ0x0TTZ4Zzkwd3gzUVE3M0JIX0JyVDNZckp2S3I2ZWhOelRTd2pWR2ZHVGtHRWNVRUo3eHByYUxsV19QdzJjbndETkxob0ZZbG5kWmNXU3VSWlByU3Roa2R3Ni1wRllyR1M5alNxWmZ1Qk1udFduYngwWlVXdGNxdTBYUERxZER30gG3AUFVX3lxTE1VZ0hiUFBwRmNvVTZGVC1GN0MzUjRuNmowUFNvWWRIVnU1aXJsRzNOUnBzYzl6bjI5SE1jNUNJTXdhaVEyOTlMeUFHXzJ6cG0xYUtBeUhuQ0FwUDE5cF8xRHk5ck9mX1h2NkxTLXZ5UTB3WmNobGktaVc0Z05RR3N6OGtoTDk4Mklkdy11a1hoYlhfckhGU3lnMDlLNzYzUVNHdHpXWURaRGVvR0xxTkR1WFZIeUtPRQ?oc=5"
-        },
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDRFZGE1RnZEdGl5VUwtRVg4Zm1iYlpRQl9MOXJvR2tHUHUxNUpTNjJ4YjI3SGstckhMcjcxcmJ5QTRwWGRDZmpONzdISUlMMkxIdlEwampXWkF1YjczR3NWVWZfZS00eW1oMHdUM2lJbHEtSVpDTFVUYWpkZkJ3R2Zaakluajg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1abed8d61ac4",
-      "title": "Ebby Yus Dirawat Di HSIS Serdang Akibat Komplikasi Jantung Dan Buah Pinggang",
-      "published": "2026-12-21T23:04:18+00:00",
-      "summary": "Ebby Yus Dirawat Di HSIS Serdang Akibat Komplikasi Jantung Dan Buah Pinggang&nbsp;&nbsp;Budiey",
-      "sources": [
-        {
-          "name": "Budiey",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUV2d240Y1k4N0lQZFczVk5saWpEUWlneWxXYmppTlo0bjcwNTdaSjJjcUxJRmdodExDb3BoV1BGYkVEdnFySkwxcTFMcEhXNVYyYXpZLUhGdFByQkFVU1NHZnM0VzNRZWp0RlBVeG5HckI4UzFIaEE3aUVNWWNpMmI1bFRldi1JSHF6bmxyRGRTWDVMbElBSUFDM0tLZ21rcHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "972c3ae5b1b9",
-      "title": "Cabaran jaga anak OKU seorang diri - Harian Metro",
-      "published": "2026-12-21T22:15:24+00:00",
-      "summary": "Cabaran jaga anak OKU seorang diri&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVjNxV0w0b3htVnZFel9IVjhVNVBYaG16NTBtQUhsc2FpcGx5WjI5YjNHT3hGb3p5ak9nWGs0V3JVakNhVmJUaXFLUlZLVG1ONjVQM1R5eGc2eFRPZTc5YnpmbzRYdEZsOHhfUGhwRklxWVZLR2xUZGdGd1MwWjFZN3M3OWpsRnZnWF9GbzRB0gGTAUFVX3lxTE9Tc21YSklyQWpONndkTExaaElBWmhYSnZCQmZQTkhqSmt2Y2hIZU4wNm12QmlWbUM0OV9PcUcyT3ZqZWVGcENjY1ZULV9DeThyalQ5R21aanF2Y05OVm8tOWpuY056ZmJvWGsxQjBWYmVGRS12ZUl0VHQ1NzhhMHNfOHRqRk4xRmo4YWdmQWk1VU9ubw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "570c2ab0a780",
-      "title": "6 kumpulan orang yang paling terdedah kepada bahaya semasa cuaca sejuk yang teruk.",
-      "published": "2026-12-21T11:41:44+00:00",
-      "summary": "6 kumpulan orang yang paling terdedah kepada bahaya semasa cuaca sejuk yang teruk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEgtcEk3R3o4cDgtUTNRdHNVYnZPODRvVEJiN1kteHg1TU1hU2tHLUZHb1AwRjRvc09YNzlRWUpyWXpDbWVkMjhHR0xrQlNaZm1MVzZDQnVxYmZaZDBvWklKSHZ0a2g2V2U0NDRmVzRGODk4LXlsQy1FeC1MQmI5RF9hOE1pZms?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a318b269d053",
-      "title": "Jangkitan virus respiratori sinsitial boleh bawa maut - Utusan Borneo",
-      "published": "2026-12-21T10:52:59+00:00",
-      "summary": "Jangkitan virus respiratori sinsitial boleh bawa maut&nbsp;&nbsp;Utusan Borneo",
-      "sources": [
-        {
-          "name": "Utusan Borneo",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOGxFR2ZVZjVxYmZ6NFlOV0tOdWR6WXlhTTFKODRscERUamVPN1BPTy04aDdmeWZkZ1Qwd29aR3A3NzQ0cVJIU09jUW9JVWNKeWRFSzlXNktQSUxNY1d4SWJWOS1pYU9hLUx5dmhJTnRJMzdoUHA0aUJ1SkRaZmRmaERMRG5HX3NObFFFWHAxT0ZuSlk4Tm5TVXhPZG0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8b0a9198d96c",
-      "title": "Doktor Beri Amaran, Dakwa MotoGP Adelaide Berisiko Jejas Kesuburan Lelaki - Siakap Keli",
-      "published": "2026-12-21T00:35:54+00:00",
-      "summary": "Doktor Beri Amaran, Dakwa MotoGP Adelaide Berisiko Jejas Kesuburan Lelaki&nbsp;&nbsp;Siakap Keli",
-      "sources": [
-        {
-          "name": "Siakap Keli",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWmFWeVBkVnBMbUF3dXhQWlZHaGFJaThUWEVXUHotR3BHaE5Fa3haSUtQMDRCaS1JZ1p4c1FfbDQxQzEzNlZGTjNneVNJSkNWUThrTnc2X2pkN2RyWENfenQzRzVBVWlManJ6anFiV0FzLVdvajV1ZkVGa1ZZZEQ5V010NkF2ZENKSUtHTHlRRFRQblFVZXpWQ1NwVHBCYU9JVTdJSXV3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "62e7ebedb441",
-      "title": "20 Disember 2026: San Francisco antara bandar paling tercemar di dunia",
-      "published": "2026-12-20T14:28:51+00:00",
-      "summary": "20 Disember 2026: San Francisco antara bandar paling tercemar di dunia&nbsp;&nbsp;IQAir",
-      "sources": [
-        {
-          "name": "IQAir",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLUtOblI3Wkc3c1RyU0lmZmlJWTIwWlU2SENidmNQcUxyaXJKenpWMDB6OWpLYnpQZkN5OUFVYnh4dlJPeG5iYzcxZlpJSmhBU3NOa0FPM3dpcm5reVZGUHdSR0JCaGxleDNPUTlfcWZmTzdpa3c4WUdvV1p5MG11VG1WVC1BdXdLWXFuX1o1b0o1VXIycFBkOHl4N19hb2Z3QU55dg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9b39547c469f",
-      "title": "Seorang bapa tanpa pamrih menyelamatkan orang lain, dan soalan yang menyayat hati daripada anaknya yang berusia 8 tahun.",
-      "published": "2026-12-20T08:00:00+00:00",
-      "summary": "Seorang bapa tanpa pamrih menyelamatkan orang lain, dan soalan yang menyayat hati daripada anaknya yang berusia 8 tahun.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQnk5U1JZZXlWVzhPLUdzX3R5WVZaWFVpdGlGSzBoSFkyNEU3Y3FPeXZtOHBVcGVVSUJpRkpxdVdHVy1yb3c4RFNPaU5Ld2NMa1pTTVNWaDNYSkR0QktkelpPYXpKZmswNlU3OTYzZkVVOUg0OU9vLV8zMnVTelJPLUYtR0ZXR2d6WnY1V09hbnI0bnVkMVZNbQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d09f106c4f40",
-      "title": "Quick News & Shorts by Berita Harian",
-      "published": "2026-12-19T09:44:35+00:00",
-      "summary": "Quick News & Shorts by Berita Harian&nbsp;&nbsp;www.beritaharian.sg",
-      "sources": [
-        {
-          "name": "www.beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10ZzEyd1ZleTAzX3czdkllS0FpakZDbFRxdUp0QlBkaDRFcENVZk15U1ZrT1E5enlFNnY2X0c0NkdkbHF5OWNmeGw0QXVObnBybEVlaHVsQXR6YVU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb3p5WnAwSUJXVTBWc05hekZNajVGRFlIc1JMbUxhLU1JZnNQRTdwQTJMMVBZSGZxdy1STFc3UWx1OWJIb0pIUmZjNHllMThRcWdwbjNQVnhaZXoxN1R3dE5uU1dLZDdSV204TEdlS3hKel9MekU4SFFHTC1hWnpfYWZMTlZCcVdUZk5IRkZaUTEzMThWZW9hV2dOTS1KbGFYMXEyX1ppN2VFWnQ5Nno4TVAxbVJGNFU?oc=5"
         }
       ],
       "matched_keywords": []
@@ -404,31 +484,14 @@
       ]
     },
     {
-      "id": "fc2caa550498",
-      "title": "AWANI Ringkas: Ancaman Influenza A dan COVID-19 - Astro Awani",
-      "published": "2026-12-19T04:55:27+00:00",
-      "summary": "AWANI Ringkas: Ancaman Influenza A dan COVID-19&nbsp;&nbsp;Astro Awani",
+      "id": "c5347fd7d591",
+      "title": "\"Degupan Jantungnya Kadang-Kadang Tidak...\" - Isteri Hazama",
+      "published": "2026-12-18T02:30:00+00:00",
+      "summary": "\"Degupan Jantungnya Kadang-Kadang Tidak...\" - Isteri Hazama&nbsp;&nbsp;Newswav",
       "sources": [
         {
-          "name": "Astro Awani",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTBXQThkR3UtUkdXTEpmU2FLa21Oa1VUc2lZUk00MUpPMW5lMDF0a1RqbzhwZEM4LTRSYnUwd3pqUUkwOEVYNXJ0cHpYMWdIM2tSbWVHamMycGRaNFBMYnAwaDJxRVpnYjlaSlAzNHVoV3B5MVluay1XSUF2NVh5X014cWtmN0RWZTR3Um1BX3ZQRmlPaERoWUlFaU5jTldnUTFz?oc=5"
-        },
-        {
-          "name": "Astro Awani",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczVTUUVlSV92dWw4WkdLZ1FxWVNpblk4M0tYaUVPQWVvSXdTdEtjUDhPb3dmNGZvZzRLdmdVT1h3WS1zSDBCam1adHptY0MtN0dtTThVSElpcnBQVnVyeWNWbVZaRGE2RldoU2FhbV9zZkF5eXVhMVhBRVhROFBNNjd5YjhBWmJzbld3bXlPLXZHNjF3QnhiRklQWW9FV1ZvQmc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "94880fd7666a",
-      "title": "Persidangan saintifik mengenai integrasi Perubatan Tradisional dan Moden dalam rawatan Sindrom Kardiovaskular-Neuro-Metabolik.",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Persidangan saintifik mengenai integrasi Perubatan Tradisional dan Moden dalam rawatan Sindrom Kardiovaskular-Neuro-Metabolik.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTW9Uajd2dWZVZFB2REo4by1MbnY2azI0d0gtdURZemtFSHlaTGM1TGlxSi1oX19LckdKby16NGxDQmY3YkZiYXlJd2tLbFEzSjNwLVdDbl95dU9DVDMxYzh4d1g0bHR0MHAwYWVZSl96eU5MY3NOWWF5b3dWckloZEIwWF9ROTAtUGVLdnptMmNJRE54ZTM5WkRvQ0FJNVFPTGdxRFEwZzB0UWtZT0J4QlZZaGdBYnZMTWxKcTZMaG55Y2lIa0lwc2VPLWExVG4zM3ZqLQ?oc=5"
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYzRId2xXUnRzakVscTJJVzBkS2V0anV1OS1EQ0x1blhPS2VNZUxrZ25aejNZZ0tGNmJMQWxXVHowOUpiVDFQMURpTXlrbDJvT0JoMTZaTlJSTV9NSl85MDJPTWxqLWFST3JobW0wcFZhbXo0am10dW9CQ0JZclBXejRqYUVLRGdQS3c5djhhczM2RmhHRXBHLQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -575,25 +638,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS281bHhBaWtpazgyU1ZkdjRWLUxrb0VWb3ZuMmotUDJ4ZXZ4eWNHSGstcEZpUk5Rc2EzSC1zajhXajJDVGRfSm9NQmJqZ0lvdGRZdXlrLXZfYnI5V1lTclluU3pSR244bVRYWExkTEVtWTdmRGljQTh4akV0Mm1Rb1Z2dW1QOVpwN0Rkc24zUWFtbU8xZ281NkVaUjNCN0NS?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaksis"
-        }
-      ]
-    },
-    {
-      "id": "ee6948c970f2",
-      "title": "Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.",
-      "published": "2026-12-23T14:25:00+00:00",
-      "summary": "Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhpSjUwZTJxSzIwYkpxVWFrLUV1aGw1TXRNcDZjcEY1UEpCTk5HeTdVSncxNGNESklneHNZcGpZNk9uRy1ZR1I4aVJMQjJfRnY2WnZYaEdiOER4dmVUOE5idFRtdURCay14dE5VWU1MMHNqMllmYTRwSzlVbnZRT2Mwakw0RFJUV0FZYU9GRzdvUXEta0lSTW0wT3U0Zw?oc=5"
         }
       ],
       "matched_keywords": [
