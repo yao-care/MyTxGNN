@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-24T15:56:53.652183+00:00",
-  "total_count": 260,
-  "matched_count": 233,
+  "last_updated": "2026-12-24T21:32:11.245249+00:00",
+  "total_count": 280,
+  "matched_count": 241,
   "news": [
     {
       "id": "9475c2932755",
@@ -17,21 +17,21 @@
       "matched_keywords": []
     },
     {
-      "id": "c10b65043cb1",
-      "title": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro",
-      "published": "2026-12-24T09:18:39+00:00",
-      "summary": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah&nbsp;&nbsp;Harian Metro",
+      "id": "6be9d9f32ae8",
+      "title": "Wabak selesema bermusim meningkat, risiko penyebaran semasa cuti Tet: Pencegahan proaktif untuk mengelakkan pneumonia dan kegagalan pernafasan.",
+      "published": "2026-12-24T11:29:48+00:00",
+      "summary": "Wabak selesema bermusim meningkat, risiko penyebaran semasa cuti Tet: Pencegahan proaktif untuk mengelakkan pneumonia dan kegagalan pernafasan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERsNkU3OVp4eGpMWUR1aHJXUW5lNUlUc3FvcmFscGJkV1hLdUxnV000VXllZFVsbEhzbFp1aG9BMmpVSTBSazBvcXRGdnRfQzktVFUyMjlwUFg4VEpROXJVcUJreUM3Y2tudTcwbWc5bW5WOFFTVVdQVUh3cFBpeV83aEhkNTQxeEdfYnpxVW8tUVNjMkM0TW9IUlg2c3RFd3BEcURPTVlqSUhzb1NNM3RKaERrMlU1VkRtZ2Q2YVTSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFRDWXBUb05mVXo5Z2VzYXA4UkUzR0FucFlnME5oREFBV09LV0lXYlVfZ0t2S00wZkVseE9tY28zQV9HU1FzZ1drOXRsSlhheFlWT2hXME5pWnRoX2tzWjZDNkdpOVYyNFJQWGJFZjdmc3BRYWxLU2VQckdFVzdIckMzT284U2tFOXN2N2xnVnlSWDJwekQySHJtMzdFekI1cXBwY1NjM2VzQ09ER0o2NG5lVUNVekEyR2FHcW5zTQ?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "barah"
+          "name": "common cold",
+          "keyword": "selesema"
         }
       ]
     },
@@ -75,6 +75,38 @@
       "matched_keywords": []
     },
     {
+      "id": "4f6e0dec8e11",
+      "title": "Dengan peningkatan selesema bermusim, apakah gejala yang memerlukan lawatan ke hospital?",
+      "published": "2026-12-24T06:39:38+00:00",
+      "summary": "Dengan peningkatan selesema bermusim, apakah gejala yang memerlukan lawatan ke hospital?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uOGxCS0M0TUh3YTBkWEdMbGRtaFdScm54cWpQbWJ6cFhMelRyQXo2ekRfdnlqMk5yUVNwekpBTHFxckw2bzZNb29WSHBBZDQzTDlXYWJ6d0pSc2hVMDQ4RWk4RkNxNmRxeDBXdHZoQ2pSTjR3QlVj?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
+        }
+      ]
+    },
+    {
+      "id": "94feae43df3d",
+      "title": "Afonso Figueiredo Dikejarkan Ke Hospital Selepas Alami Serangan Jantung - Siakap Keli",
+      "published": "2026-12-24T06:19:48+00:00",
+      "summary": "Afonso Figueiredo Dikejarkan Ke Hospital Selepas Alami Serangan Jantung&nbsp;&nbsp;Siakap Keli",
+      "sources": [
+        {
+          "name": "Siakap Keli",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kMS1WekwxZHFqWGRWUmVJOHFXejl0Sk5pUkJnclNFZFF1VlIzLXJHOTZaNnpCbl9aNnlwaDI3WTQ0N2FlLVMyT3VtS2FOazRPRW9JQVZPRlBHQmlEWWNpQnZTdmtURGVUR1R2d19CU19udjVRTVVPQ2pqVE5mdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "915d5cbd1fd9",
       "title": "Only 17 Of Malaysia’s 103 Cardiothoracic Surgeons Work In MOH: Minister",
       "published": "2026-12-24T05:45:00+00:00",
@@ -86,6 +118,573 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "082066e0ee53",
+      "title": "Bayi lelaki berusia dua bulan diselamatkan selepas mengalami sista kongenital yang koyak dan dua serangan jantung.",
+      "published": "2026-12-24T05:34:03+00:00",
+      "summary": "Bayi lelaki berusia dua bulan diselamatkan selepas mengalami sista kongenital yang koyak dan dua serangan jantung.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3BGeHJoMF9TeUY2X0RRWG4zTTZtTG9qVDZoUXJlQXltN2ZDVU5Ndk42bGRlUDZRV2Fud1J6TzhrN2tUdzZ4Z19xakJWSGtLZ1U4ejhEdHlxdFotWTdOVkJGdTlqaEtLN2EtNUlwY3RVc2VvTzM3VDBGdVNVaXo0bUpDRnlvbHMyWHphUjZBVFk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b7495f706ee9",
+      "title": "Dengan suhu badan yang menurun mendadak, jangan pandang rendah tentang selesema.",
+      "published": "2026-12-24T04:03:59+00:00",
+      "summary": "Dengan suhu badan yang menurun mendadak, jangan pandang rendah tentang selesema.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaG9RN2swVE5mQnZBYnBYZnNQRG5hSmR3S0cxYmVuMHY1RXprVzFkX19QZ0FrcEkzcFd5WmVkazJUTm9pQWF4LUFtM0VzTTR3enBCMU4tWS1OX19CM1ZKeEVwb09zMDlpUFhKUWVkRzl6OXc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
+        }
+      ]
+    },
+    {
+      "id": "c2a01b8aaf16",
+      "title": "UNFPA-Unicef Programme Hails MMC’s Prohibition Against Female Circumcision",
+      "published": "2026-12-24T04:00:00+00:00",
+      "summary": "UNFPA-Unicef Joint Programme on the Elimination of Female Genital Mutilation hails MMC’s prohibition against female circumcision as a “milestone for medical ethics and girls’ rights in Malaysia\", saying there's \"no safe form\" of female genital mutilation. The post UNFPA-Unicef Programme Hails MMC’s Prohibition Against Female Circumcision appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/unfpa-unicef-programme-hails-mmcs-prohibition-against-female-circumcision/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ac97eba7bdc7",
+      "title": "Bekas pemain bola sepak Portugal rebah akibat serangan jantung ketika latihan - Malaysia Tribune",
+      "published": "2026-12-24T03:00:14+00:00",
+      "summary": "Bekas pemain bola sepak Portugal rebah akibat serangan jantung ketika latihan&nbsp;&nbsp;Malaysia Tribune",
+      "sources": [
+        {
+          "name": "Malaysia Tribune",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc1Q5UlhmVEpCMEdvVWw1N3ptS1NINWU2Njd1NkMyNUYxWWE5Z3RjeGs1MFdTVlRWMUlMTW1qN1NPQjVCcXZ0cHhVYUV6QkRTSTdvTUdFYVZtMnYtbC04NHJ6ajVxelh3NjMwaGhJMjRqXzFDWVZ0THFnM04zM1c2QzdUb0NWOTYwbWkzR01qYmM1NlREUk1vQnZqOVc3MW5RRDVzSnB5NTJ1WUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f463adae96d1",
+      "title": "Doctors Must Provide Non-Judgemental Care To LGBTIQA+ Patients: MMC",
+      "published": "2026-12-24T03:00:00+00:00",
+      "summary": "The Malaysian Medical Council requires doctors to provide non-judgemental care to LGBTIQA+ people in the best interest of the patient, saying this community experiences the same health problems as others and \"not everything is centred around their gender.\" The post Doctors Must Provide Non-Judgemental Care To LGBTIQA+ Patients: MMC appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/doctors-must-provide-non-judgemental-care-to-lgbtiqa-patients-mmc/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2dab33d809a3",
+      "title": "Wanita hamil di bawah umur 35 tahun tanpa sejarah keluarga yang luar biasa: Adakah mereka benar-benar termasuk dalam kumpulan \"berisiko rendah\"?",
+      "published": "2026-12-24T02:39:13+00:00",
+      "summary": "Wanita hamil di bawah umur 35 tahun tanpa sejarah keluarga yang luar biasa: Adakah mereka benar-benar termasuk dalam kumpulan \"berisiko rendah\"?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOE5EV1FFNVB1Z010ZXFRU09Ea09FUmloMXNkZklmTlN1OVN3TU5HamxiaUswWFhSLXlGbVJLRHZpOFQ4UEZQVUtpNy1ZbVV1LWVBQmpwbS1SVjEzQ2VmcUtzMEZLMXYyMmdTc3BEeGZTN1g3V3hxeFJYRE9TVU1xVFVDVlNscWpBRHlYaEp3dFVqeFozZjVHVW96b1dDaWw0TE4tTG1pQlBIN0NXYVFIWVBIRkM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "762f1a7c2443",
+      "title": "Cemas! Afonso Figueiredo dikejarkan ke hospital akibat serangan jantung ketika kendali latihan - Stadium Astro",
+      "published": "2026-12-24T02:12:00+00:00",
+      "summary": "Cemas! Afonso Figueiredo dikejarkan ke hospital akibat serangan jantung ketika kendali latihan&nbsp;&nbsp;Stadium Astro",
+      "sources": [
+        {
+          "name": "Stadium Astro",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYnphVjhRVWpsY0E2dGIyRmhwX0k2TTNGSkhwS05LbVhSQVI4bFVPOTJjbFVTSUo5aDFLMy0yYWZZa2tRLTQtbVp0YkZvYV9qTG9EbDZfZVI2cFltWS1aanBFX2psWFJjd25hbE1WN0ZnU3FLU1JBSkN1X2l0SENFNUlxbm1tVy1YdVZPZy1Tcy12SWtNeW12d0J5ZDRWVjY1R2NVMjVMakEyaU4wejZlazZxR3hKYXd5Sy1MeWNQNDB5Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c13aded8664b",
+      "title": "Suhakam Commends MMC’s Prohibition Against ‘Harmful’ Female Circumcision",
+      "published": "2026-12-24T02:00:00+00:00",
+      "summary": "Suhakam says MMC's prohibition against female genital cutting (FGC)/ circumcision protects women and children from \"harmful\" practices. It's timely as Malaysia is up for a follow-up review by the Cedaw Committee in Feb 2027 on its efforts to eliminate FGC. The post Suhakam Commends MMC’s Prohibition Against ‘Harmful’ Female Circumcision appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/suhakam-commends-mmcs-prohibition-against-harmful-female-circumcision/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4690124aa27c",
+      "title": "Bayi berusia dua bulan mengalami dua serangan jantung akibat sista paru-paru yang pecah.",
+      "published": "2026-12-24T00:51:26+00:00",
+      "summary": "Bayi berusia dua bulan mengalami dua serangan jantung akibat sista paru-paru yang pecah.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPelQzRGxWRndFZzVGWk1BRHhDNVZMOUlrbVIzVEJPbFRnTGE5dmttTFFaeWo4Vk1DQ194Qzc4SE9qYVhDWDBSLVdVYzJ1bHNNNmVlOUJqNmtNcC1XOXY2RjBCaUlsWXpYOFNsaXRTc0M3Vy1zbmN5aHZPenFRWGhTNFpQbUljZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4516e94eaad8",
+      "title": "Hanoi melaksanakan langkah-langkah pencegahan dan kawalan penyakit haiwan di bandar ini pada tahun 2027.",
+      "published": "2026-12-23T17:33:43+00:00",
+      "summary": "Hanoi melaksanakan langkah-langkah pencegahan dan kawalan penyakit haiwan di bandar ini pada tahun 2027.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMlVGRUhhaWotM1gzSGNITzV3dEsxT2ktazRvNmJ6YzNmRElIYXREbi1ScmgybFE4T3hCcmp0aURvSVNvOFdXaUdjWW1pVGRNTXItYk5IZEtLanJ2cHE4OTBzd1ktb2ZBaW43ZW52NmFqUFVyOUw2RDlBeXFtQlIxM2Vvb2RWa3Frb2prMzZzTzdaUUFHQXJDeVMzLU5tM0dTV3ptcEZpYi1pYngxZS1OeDlsclBjUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "234aa92bcdf1",
+      "title": "Influenza bermusim cenderung meningkat; cegah penyakit ini secara proaktif semasa musim akhir tahun.",
+      "published": "2026-12-23T16:20:08+00:00",
+      "summary": "Influenza bermusim cenderung meningkat; cegah penyakit ini secara proaktif semasa musim akhir tahun.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1lhQlRmSzE4WmFNdnUzYVJGdEhGMDkzaFZ0QkdOX1IxQXlBLUQyN2NrT3pMNEhJTmpqTERkT1kyTDF4VUNiMlZFWWppTTlXUEpIQUpzM3NkbUM5RERmcmNyczNOMTM4Z3l5UlZxMC1lSks1bjFHTFU3S2dqY2VKcGFsNnpicW5XMHBFX2ZlclU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7f66c702ae3f",
+      "title": "Hospital 19-8 menyelamatkan wanita hamil yang mengalami embolisme cecair amniotik dan serangan jantung secara dramatik.",
+      "published": "2026-12-23T15:10:28+00:00",
+      "summary": "Hospital 19-8 menyelamatkan wanita hamil yang mengalami embolisme cecair amniotik dan serangan jantung secara dramatik.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXFYck5TY0MtRk13SjhxaTdfc3FCcWdtMjlkSkZmWkVMdXJRLUpweUJ1aXhENWtkSHIydUpHS0FMeWhYWE5UU3M0NnhZTTFfTzB4cDhUZ2hmenhRVHJ3MUZyTmdLeTJaTFFFbi0xWThlQjc4d3dUMy1wZE9zQTl1eFdtcUtkMEE0dU9QNE12WUpvbnVPOVFqTHpua0JfN2M?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2b6062b261ed",
+      "title": "Kementerian Kesihatan memberi amaran bahawa selesema bermusim semakin meningkat: Siapakah yang berisiko mengalami gejala yang teruk, dan bilakah mereka harus pergi ke hospital?",
+      "published": "2026-12-23T13:05:50+00:00",
+      "summary": "Kementerian Kesihatan memberi amaran bahawa selesema bermusim semakin meningkat: Siapakah yang berisiko mengalami gejala yang teruk, dan bilakah mereka harus pergi ke hospital?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXpGalloXzhKUmxBXzlqZFFJelBzbXplNzZxazJjdVA0T1o2VFd1eU9EZ3NDeUZqYm8wUGtUelVIRG4wSTh0dm5SRzZYVXV4Z2dyRG0zQ3FFNWpIUElCTlVyYjU2LVYyVEZpMTJmWXFHd0xjRVh0R3MzVWQyNEtPUkk2UkVsSFRqOFp1MmVzY0RQcGtaVGw0R01XNWd2eDEwemthZ3lqYVA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
+        }
+      ]
+    },
+    {
+      "id": "b4fabffba2e5",
+      "title": "Bandar Raya Ho Chi Minh mengalami pagi yang sejuk dan petang yang panas: Bagaimana untuk mengelakkan diri daripada jatuh sakit?",
+      "published": "2026-12-23T09:11:59+00:00",
+      "summary": "Bandar Raya Ho Chi Minh mengalami pagi yang sejuk dan petang yang panas: Bagaimana untuk mengelakkan diri daripada jatuh sakit?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2QwTUdPVHdkc251Z0tacU1rVEVDampiSGRXVzV3VG5RVlprVUJNRzhuS0FETnFIMjR2NW8tQjFoeVdCaW1HMFZqQThrR0h2YUZZeExfT3hBZkc4bm91SlhnUnNxYk5ZM29yd095dWs0eURYMlVMMUlsaElvRi1nOWpIVWNndzFCNUNuVGR3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e4d207fff940",
+      "title": "Sianosis, kegagalan pernafasan, pneumotoraks, serangan jantung pada bayi berusia 2 bulan.",
+      "published": "2026-12-23T08:50:12+00:00",
+      "summary": "Sianosis, kegagalan pernafasan, pneumotoraks, serangan jantung pada bayi berusia 2 bulan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLU9Fd0R3NTFHYVk4ZkRtaVQ2SzN1ejkxSEFqbTk2Q3laSzBFcGt2bHhxMk5UWnk1UlNmancxNUhjUEpLeEFVYkZKZHVzVjVWNW01UzU4aXZmZTkzMldqX1N4VUxBaktzUjUwSXY4Mks0Y0p6d3hTZlpTc0x3cGUwcGdIaGFSOTZwQm9fVW0ya0ZMSUdL?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "449ec7f7fa44",
+      "title": "Review MMC Prohibition Against Female Circumcision, Says I",
+      "published": "2026-12-23T07:48:00+00:00",
+      "summary": "Without providing scientific evidence on the health benefits of female circumcision, I-Medik calls for a review of MMC's prohibition against doctors from performing the procedure, saying the review process should involve fatwa institutions. The post Review MMC Prohibition Against Female Circumcision, Says I-Medik appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/review-mmc-prohibition-against-female-circumcision-says-i-medik/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f447a1c188e3",
+      "title": "Over 91,000 Hectares Of Idle Agricultural Land In Peninsula, Labuan: Minister",
+      "published": "2026-12-23T07:40:00+00:00",
+      "summary": "More than 91,000 hectares of idle agricultural land are recorded in Peninsular Malaysia and Labuan, but only 10,367 hectares have been brought back into production since 2007. The post Over 91,000 Hectares Of Idle Agricultural Land In Peninsula, Labuan: Minister appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/over-91000-hectares-of-idle-agricultural-land-in-peninsula-labuan-minister/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cc5a8506e33e",
+      "title": "MOH Opens Permanent UF10 Route For Contract Pharmacists",
+      "published": "2026-12-23T05:55:14+00:00",
+      "summary": "Contract pharmacists can apply for permanent posts through a new Grade UF10 entry route from Q2 2027. MOH has 3,247 contract pharmacists and 352 reserve candidates awaiting permanent appointments. The post MOH Opens Permanent UF10 Route For Contract Pharmacists appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/moh-opens-permanent-uf10-route-for-contract-pharmacists/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bcf1b6048420",
+      "title": "Meningkatkan kapasiti ujian dadah di Selatan.",
+      "published": "2026-12-23T05:06:16+00:00",
+      "summary": "Meningkatkan kapasiti ujian dadah di Selatan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55SWFDWU9Kc2lUTjloN2Z5dnRtWlVVRzE1TWtrT1pacjZEYm1Beld4cEx1eWZkY202dHYya1R1YmZldXhwYkV4cnh6VEZkc1ZGUXdBWEk2SnVVWlk5WjhzczhNVmFLUksxRERyakt4U3ZFWng4QlVPUG9KMVBQS1k?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "014e97a37cb1",
+      "title": "Siberian Wellness tersenarai dalam senarai \"10 Produk Dipercayai Terbaik di Vietnam 2026\".",
+      "published": "2026-12-23T04:26:42+00:00",
+      "summary": "Siberian Wellness tersenarai dalam senarai \"10 Produk Dipercayai Terbaik di Vietnam 2026\".&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdno5RF81THAzazhJNTdWTUJacUtBUzJ1X25hcTZqZ2czOVRqWE9JdUticVZ2M0gzdTd3MFpOSDQ2ZjZBRGU3dGlGLW9FN3JTb2RIbE4xTGxrMlRWckxKWlFCX3VpeF8yZjlRMmdxNmZLR0I2WDBqdy13aS1wTXlJYm51TUF5ZzNEeUVLOF9VRQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9cbb519e8fe3",
+      "title": "Amaran tentang risiko wabak selesema bermusim semasa akhir tahun dan cuti Tet.",
+      "published": "2026-12-23T04:18:05+00:00",
+      "summary": "Amaran tentang risiko wabak selesema bermusim semasa akhir tahun dan cuti Tet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHFpT2Y0WXRUQ1dtRkUxUEllelhnOWtvTEtwQXE4dUJVVmpZUjNqWG5KWE9YcXlVMWVKeE43VVZ2RmQ1anp2ekVmby0wTWM2Y3gySXJBM3hRUk5HUndNQzNQTE15M1RSRXhaWHRpblpYSDAyOWlzV0FxVl8zTHFCQ2lXYTYtT3c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
+        }
+      ]
+    },
+    {
+      "id": "4eec2b8a6c2d",
+      "title": "Membasmi nyamuk dan larva nyamuk secara aktif di setiap isi rumah.",
+      "published": "2026-12-23T04:02:56+00:00",
+      "summary": "Membasmi nyamuk dan larva nyamuk secara aktif di setiap isi rumah.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83eXAxdmV4NW5GWlk0MmRjNEhrNUNSTXVVeExSZHl4WXJnVmJTb3ZzcGdSbXNYc0VtOVA3N256dFlKQVVWcGYzUzh4cVhHaVpqWlVrM29xdGRZa2hNTzE4bF9XT2ltZUZGNHhCdEp5cGM2TVRwcjU5M2l2WDF2Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "99793064b028",
+      "title": "Kejadian keracunan roti yang didakwa di Ha Tinh: Bilangan pesakit meningkat kepada 159.",
+      "published": "2026-12-22T05:21:55+00:00",
+      "summary": "Kejadian keracunan roti yang didakwa di Ha Tinh: Bilangan pesakit meningkat kepada 159.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnFjOEZjcWtKR25TZG9FV3lyS0tfd0pCNEVMTkszVGpsbUlmMDgtMnBfMy03VEdaa1RLNGpsRHppVEtkNUdaeElaMVUwTmNUZTBGcmp6WEE4ODVQbFB1SUR3SU9leW53ak5JYTY0Zjg3NE4wNGxQcUFEazBDOUhuejdtSjZYNldaOEl4WldsY0p4ZFNxWHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "53b929de49bc",
+      "title": "Streptococcus suis boleh membawa maut kepada orang yang sihat.",
+      "published": "2026-12-22T05:13:22+00:00",
+      "summary": "Streptococcus suis boleh membawa maut kepada orang yang sihat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdjlFV3RON09qMjdJLVBwQ3UtTmV4a0tmVElOS252Ti1hcTBrdW9kWXVFOC0xR3ZfQlJzLVNhdUNtR3drLVVEM3NNeG03M3JwMFpGb2ZkVzVNWE5kQ2xKRnBtRHYxN1RBMmwySi1RLVc0V0h5TXA4V0NOb0JyYlRCdg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0794f312628d",
+      "title": "Menjelaskan peraturan mengenai pemeriksaan keselamatan makanan bagi barangan import.",
+      "published": "2026-12-22T04:06:34+00:00",
+      "summary": "Menjelaskan peraturan mengenai pemeriksaan keselamatan makanan bagi barangan import.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWtiYVdaRFRjdlRnS3hLaXgtaEVIYk5EelRQSTdqaWlZRGVyeC15V2lOVTl4XzJvM1Z2Wkd1MjhIM0g4UzRKNV9zbjdTZHJxZHpKWEpvWHpMblB1WEFIc1l5VXV2R3hmMDI3ak56SXBmV19GOGNzN2NIU3YtOUVoZWRMOFA0a0tidTdqYUlpNS0wYmtLRXc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5201dbddacf9",
+      "title": "Meningkatkan akses kepada perkhidmatan penjagaan kesihatan di peringkat penjagaan primer.",
+      "published": "2026-12-22T03:40:57+00:00",
+      "summary": "Meningkatkan akses kepada perkhidmatan penjagaan kesihatan di peringkat penjagaan primer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xRlBZU1hJZGNoN0V6bWRJZmxmM1AzTnVUN3hLTnowLVpGS0JEaFJUUGFaVTN2RnY5MDhVQzJiSXZ3RERxS0tKaVhWbWhtcXFKQVRNY2p3QnpJNWg4eTJXTHV4ZENna2V3WFdXdFk0dzh5RDFvaDB4dWtISU1Rdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3f06873b4811",
+      "title": "- Adakah Anak Anda “Kekok” atau Mungkin Ia Tanda Masalah Neurologi?",
+      "published": "2026-12-22T02:32:00+00:00",
+      "summary": "- Adakah Anak Anda “Kekok” atau Mungkin Ia Tanda Masalah Neurologi?&nbsp;&nbsp;Bernama",
+      "sources": [
+        {
+          "name": "Bernama",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLa3NHcEJlT1ctM1NBbEdVelhzMFRMNmtWbm1ZUWFrR3dDVU5OS25UZVlIeUl1cHRoOGlmaVYycjlkSlZmMzZNREs3SXlpZWlGTDBUY3RKb0cyNG5lczgtT1hiWGk1LTd6?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "daa737bad9f2",
+      "title": "Penyakit mental bukan beban seumur hidup, berpotensi pulih - Pakar - Astro Awani",
+      "published": "2026-12-21T21:00:00+00:00",
+      "summary": "Penyakit mental bukan beban seumur hidup, berpotensi pulih - Pakar&nbsp;&nbsp;Astro Awani",
+      "sources": [
+        {
+          "name": "Astro Awani",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSWljelI3U0NLSEVNUHQyM1VXX3lTaG9ma2tWcTFpRzZLVEUyc203Z3BmT3FsRkd6dThBdVNSMzM5OUVGZkR2dm80WDY4X0lEeE5kdzlULVR0dm1tcEhJWkUzdXNVbHpfMkZYdG5VangxbF9nOGt3cDAtZ3FQT2hLcENBMDIteDZNQUNhM0o2SGFhd2xuVDdCVFU0Zmh6M0RBOENwWlI2ZFNlSkxLSUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "83b0e5c39442",
+      "title": "Sejenis biji benih yang biasa dimakan semasa Tet (Tahun Baru Vietnam) sebenarnya sangat baik untuk kesihatan kardiovaskular dan tahap gula dalam darah.",
+      "published": "2026-12-21T15:33:04+00:00",
+      "summary": "Sejenis biji benih yang biasa dimakan semasa Tet (Tahun Baru Vietnam) sebenarnya sangat baik untuk kesihatan kardiovaskular dan tahap gula dalam darah.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRmMtLXFOUlhXLXlHejY3RzFGZnoweG1tY0xwVjEwSWhkbndCMmxsUnFQenZkM1ptc205TWJRTEdfa05oN2NWYzl5TFRKYUc0SEVJem9URk5Wc1BIVmM2M1FXY1ZVb2Y0em9VXzhfQkF6U2ZJMlFGZlpUSml5M0FfeVhlVl9XalZLdjJ4NUozQ1Q1OXc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e20e5f88dc81",
+      "title": "Kemajuan ketara dalam rawatan kanser menjelang 2026",
+      "published": "2026-12-21T14:20:25+00:00",
+      "summary": "Kemajuan ketara dalam rawatan kanser menjelang 2026&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGZwMzhfb05WUTNsYXI0RFhwRnB6M3VOUDdRTlNXMElUVmF2N01fMmVBTEt2U3BUcmVxelBwY1FsaFFpVG5pY1NBVFFFdmdVS081aFR4MXhxbmZFc3VaNWgyeEhCX29jR3FNMmVNTU5OcmxJRlZDRnFEOWl6dnRMTGFhWTlIeVpyeXc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "6abbd070599b",
+      "title": "Jangan abai pendarahan dubur, kenali tanda buasir | Sinar Harian - Sinar Harian",
+      "published": "2026-12-21T01:36:00+00:00",
+      "summary": "Jangan abai pendarahan dubur, kenali tanda buasir | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRTJVYnRLSlJwZHc1T1lRam03YlVIbG00UEZSTUpCUk1Yck1tbHFrQjczMVhPUkw3ekJTUmRxOFdSRWNPcDFsOXRzQ2FjS1R4dFhiU0xCX19VVDV3V3lnMTZZUXAwY19vVlhzclpxOW9PSmZQTllsdTR6bVdRaGp5SDhvb3V3eVNtTW9EdnJmLVhuZ1NINENINjF4NmFHWl9hWEpmTE5icXNMMVptRWhV0gFcQVVfeXFMUEFvT2I2U0NqRWVZY2d0MGh4M3NVRXZzQ2xRQS1ySjVzMlMySGpvaW9NUWRZWlRRMWxKdjdLLTgtdEphbVpJMmdQZzdFVUFncGhEeDA3OWxjYkRXNU8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1ca57a51c33e",
+      "title": "Hospital Besar Bandar Can Tho melancarkan program untuk mengawal hipertensi dan diabetes.",
+      "published": "2026-12-21T01:29:30+00:00",
+      "summary": "Hospital Besar Bandar Can Tho melancarkan program untuk mengawal hipertensi dan diabetes.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2U4TFN3Z3haNkpBVVVyWHNESVlyQThTbjBXamJHLVF4ZGo2eW5xZk1UcjVtMUVDa25zd0h5UXVzeVRVSkdqeHk1eHd2UndvNlZTYmpGZjBaNVowWnQydmxHMnAxLXFYS1VPeFpIQTRmRVlCM1ZkZjhGNklSRVRNN1dxdTF2RzlRekFwcDJEOU1ZXzhDV0swVzFqOEZ6MWRMbUY4WE50V2ZpZ2pMbHpGa2hDc0UweGZVVWxN?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensi"
+        }
+      ]
+    },
+    {
+      "id": "02b4f411681f",
+      "title": "Hazama Ditahan Di Wad, Degupan Jantung Tidak Stabil Akibat Ubat Kolestrol",
+      "published": "2026-12-19T15:27:11+00:00",
+      "summary": "Hazama Ditahan Di Wad, Degupan Jantung Tidak Stabil Akibat Ubat Kolestrol&nbsp;&nbsp;Budiey",
+      "sources": [
+        {
+          "name": "Budiey",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTGV3emVyY0J3Q0xVQ19QVVNYU1BUMjQxOFcwVWFYN2x5UjdHUmlXWWFsMXl2Ymg4OUoxbXhBNjBacHFCbFZZUHRUR0R5VVE3bENUMElUalVqazhLeGkyT21tcWlJWlJkbkQ0NjNGdnJ1aDdpU3FaZ0UzdFFEYWNsMnNtbWpoMGRkQTRERExsU2lXZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "42b28a68d9bb",
+      "title": "Wilayah Ha Tinh sedang melaksanakan satu set penyelesaian komprehensif untuk mencegah dan mengawal penyakit pada ternakan dan unggas.",
+      "published": "2026-12-19T07:21:14+00:00",
+      "summary": "Wilayah Ha Tinh sedang melaksanakan satu set penyelesaian komprehensif untuk mencegah dan mengawal penyakit pada ternakan dan unggas.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHlPYWJnU0JyVlJyRV9LamdtamJrckNDTzdJZFktY2NMcUQxMkFmT1FRN05HRjJNNmlxVVpxS0E1NXotSTFhclFoSG1pSGJqc2JMeDJCZGdteUtISUJWSUx3dF8teV9EY3RsMlRyYk0yanJuNUpaVmtyQ2V3eGU2WHJLckxSWVFHdnR3ay04V3JYc2p6SFNiX2I5NjlEUUl6RmNYZFdLa3k?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6ed154c1cabc",
+      "title": "Vaksinasi - penyelesaian proaktif untuk mencegah influenza.",
+      "published": "2026-12-19T03:01:11+00:00",
+      "summary": "Vaksinasi - penyelesaian proaktif untuk mencegah influenza.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hRFg2X3pZRnVQbDVMMkhXUmVXZl9IXzkyQzlGN1JlVHRDTVctRjZ0N3E0dmhmQ3p0ZU82cXdRN3lQdThTNmIwdnhrRHRmQ3hTM0NIY3d5eWxpVDU1UzZSQnNQVjJIaTRFcUpya3FpNWdTUXh2NXNpcFRCVWY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0abb80f7b6db",
+      "title": "Selsema yang kerap: Puncanya lebih kompleks daripada yang anda sangkakan.",
+      "published": "2026-12-18T17:34:11+00:00",
+      "summary": "Selsema yang kerap: Puncanya lebih kompleks daripada yang anda sangkakan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelZXMEh5TDJCMjdLOFpqUVVfeUVuZjB5T0xGaDBuRW1PajdhR0ZZUDdBQ1NhRnE0RTlvcUZXZUFRMkhwclBXOTZEUkttZGhfaGpNU1c4Z2VFSmMwTWRrX0dLVWRJZlB6dVdZT0JmelBMVEViRU1nMDZaZkZMX1MtcXd0ME9ZNTNZ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b7c506b18d75",
+      "title": "Houthi Yaman mendakwa penguasaan wilayah baharu ketika pertempuran semakin sengit di sekitar Taiz",
+      "published": "2026-12-18T11:54:06+00:00",
+      "summary": "Houthi Yaman mendakwa penguasaan wilayah baharu ketika pertempuran semakin sengit di sekitar Taiz&nbsp;&nbsp;suaramerdeka.com.my",
+      "sources": [
+        {
+          "name": "suaramerdeka.com.my",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYmhTLTJEZlRqYUhiM3lneUk3cUNlVnJGY1QwbnJPYU1OckFqNnJlSzVZUnlCb1p3ZjlNam5FenNWcHNBTFBERXdqZ3pYbXVQZmFkQTJVZ201UlluSDVycEdxV2hLQzM0MEJMQXhtb2hvbXd0SWVlVGJvUW5EY1lPTUxOOHU3U0FkNkFFX21JWlFBMXp5dzMxbUJScnI3QVNoQXhWNlBJRi1ybEcxaVd6a2Zha0RIWXZOblFnY2tsQkVmVkt6?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "54e98badacb3",
+      "title": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam - Berita Harian",
+      "published": "2026-12-18T10:11:58+00:00",
+      "summary": "Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOX1lYeE80N00yWFpPcS00TXFnZUdCVzBHcnNjcTFCbEVGZmNwN0dzRFlCTFNUOHpnNEFFaEcwdkFSZnVXR05RdlBRUmZrOE9XTTFGUk1WU25WWVJKZ3JxTFFtaWNBMnZLMW1lR25lNklDSk11MGVjTndVYVdNRnZGaUwzZ1lwWHE1U0laVllQRjNhNDZjUHZ6RWNFUTNFVmVMb1pGdThHRTAxcWwyWFZyVVdqSE1aV283UW4yaDc4cmpUbk85MWVnR2VLcHFKVVB0X1VsVTlLVU05VWFaczJoRUFFRW1RakI5ajRtOUJqc1d4SkE0QVdOZVEyRW1lTlpONW1aRk1mLUdNUUdSSUxqYjZnV1FjaWZEUDhGTW8xV19BQnFCWHBtM3ZheDF1aWJCamlGYnUtM1dlUHloeENidUhYaDVXbzRId2psMEhaUVhBNTlHMkxackRFZEdiWEFnR2dsLXE0am40dklIT1BCNXpMUUlmakRIa3hIcHM2Z1B6ZzRJREJyY3pOSWxhdzlLQmxKRXJycVlBZWM1d2o5dF9CRERVcnNQb2YyaTlCYXlfVFZTWHlqTGZaY0Z2ZWtaZEpPeS1EQdIBwgFBVV95cUxPampwNk9LOXRLLTBGNDZSZ0lGWG00d1pRUmdkTFNmX3hfRDgwaHhxeG5GU2dMUjZFOFgzX2dxZUJzay10Yi1FZWpsMFM4S0pjcEo3RENmODZPZ0xiUTV4eHNxa0FuenBqSjVPUGw2VDJwR1RJaTNXbWRjMThyUnpVZ0RZZXVNSUhvbm1DaWRydWRUUHJQNG4zY0RrWkVzV2JKQWYxU1FaQ2FxcHFkSEwxb2w5SWRlODZDcVNrWE9fQ3BLZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "sakit jantung"
+        }
+      ]
+    },
+    {
+      "id": "eafd4d8603e8",
+      "title": "Lai Teik Kin masih bersama Nova MSC, terus pimpin perniagaan kesihatan selepas bersara daripada Lembaga Pengarah",
+      "published": "2026-12-18T03:57:00+00:00",
+      "summary": "Lai Teik Kin masih bersama Nova MSC, terus pimpin perniagaan kesihatan selepas bersara daripada Lembaga Pengarah&nbsp;&nbsp;DagangNews",
+      "sources": [
+        {
+          "name": "DagangNews",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZGV2aS1mWjhtY3doUmNBMmlZQUtLMTI2NWNRMnBmQ1lScDRxVG1MTklkSDZVT1hJdDN0OWl2YThvQWhRSWZQemNfN1ZTUFc2LXpSMGpSWmFLcHMtYTFCcmR5NC1nM0dMV1pvSVRQMEY0OWVxc2FBT0ctS1N2bENTcXlSaWtVbTZhMHIwWTV6Wll2RTBrVkJlSXBKRGdrN2lQRm94SEF1cWRMWmJhWE1MbFVXbGhOYWJnV3hCTS1JT3d4MEZzTGNwZTNET1RqbFRxaVYtUXlVZWp1bHBNV1I5YlhfWXVDUXlKSzA1eTJrckl0Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c10b65043cb1",
+      "title": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro",
+      "published": "2026-12-24T09:18:39+00:00",
+      "summary": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERsNkU3OVp4eGpMWUR1aHJXUW5lNUlUc3FvcmFscGJkV1hLdUxnV000VXllZFVsbEhzbFp1aG9BMmpVSTBSazBvcXRGdnRfQzktVFUyMjlwUFg4VEpROXJVcUJreUM3Y2tudTcwbWc5bW5WOFFTVVdQVUh3cFBpeV83aEhkNTQxeEdfYnpxVW8tUVNjMkM0TW9IUlg2c3RFd3BEcURPTVlqSUhzb1NNM3RKaERrMlU1VkRtZ2Q2YVTSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah"
+        }
+      ]
     },
     {
       "id": "ecd26d08f471",
@@ -109,45 +708,6 @@
           "keyword": "barah"
         }
       ]
-    },
-    {
-      "id": "c2a01b8aaf16",
-      "title": "UNFPA-Unicef Programme Hails MMC’s Prohibition Against Female Circumcision",
-      "published": "2026-12-24T04:00:00+00:00",
-      "summary": "UNFPA-Unicef Joint Programme on the Elimination of Female Genital Mutilation hails MMC’s prohibition against female circumcision as a “milestone for medical ethics and girls’ rights in Malaysia\", saying there's \"no safe form\" of female genital mutilation. The post UNFPA-Unicef Programme Hails MMC’s Prohibition Against Female Circumcision appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/unfpa-unicef-programme-hails-mmcs-prohibition-against-female-circumcision/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f463adae96d1",
-      "title": "Doctors Must Provide Non-Judgemental Care To LGBTIQA+ Patients: MMC",
-      "published": "2026-12-24T03:00:00+00:00",
-      "summary": "The Malaysian Medical Council requires doctors to provide non-judgemental care to LGBTIQA+ people in the best interest of the patient, saying this community experiences the same health problems as others and \"not everything is centred around their gender.\" The post Doctors Must Provide Non-Judgemental Care To LGBTIQA+ Patients: MMC appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/doctors-must-provide-non-judgemental-care-to-lgbtiqa-patients-mmc/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c13aded8664b",
-      "title": "Suhakam Commends MMC’s Prohibition Against ‘Harmful’ Female Circumcision",
-      "published": "2026-12-24T02:00:00+00:00",
-      "summary": "Suhakam says MMC's prohibition against female genital cutting (FGC)/ circumcision protects women and children from \"harmful\" practices. It's timely as Malaysia is up for a follow-up review by the Cedaw Committee in Feb 2027 on its efforts to eliminate FGC. The post Suhakam Commends MMC’s Prohibition Against ‘Harmful’ Female Circumcision appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/suhakam-commends-mmcs-prohibition-against-harmful-female-circumcision/"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "ee6948c970f2",
@@ -188,123 +748,6 @@
       ]
     },
     {
-      "id": "3697b001da2d",
-      "title": "Seorang veteran perang wanita telah menghabiskan 15 tahun menanam bunga untuk memperingati rakan-rakan seperjuangannya yang gugur.",
-      "published": "2026-12-23T09:57:57+00:00",
-      "summary": "Seorang veteran perang wanita telah menghabiskan 15 tahun menanam bunga untuk memperingati rakan-rakan seperjuangannya yang gugur.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkZyQ3pSZ2c2cV9lSmhEeGYtek9oMUdHOGw4SERmMXJFQUhFekthLVJpTUFoY0wxOG8yRlctVm4yQVF4OURsZEF5cUl1bk5oRF9yNFgxOVlWbjlaWEY0a1RLdjg0dlBIWXFjQ21QaUtiMkppdEhzX0tTTHlBSG1UcWhLT050RFpzNVgxRFZQV2w?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "449ec7f7fa44",
-      "title": "Review MMC Prohibition Against Female Circumcision, Says I",
-      "published": "2026-12-23T07:48:00+00:00",
-      "summary": "Without providing scientific evidence on the health benefits of female circumcision, I-Medik calls for a review of MMC's prohibition against doctors from performing the procedure, saying the review process should involve fatwa institutions. The post Review MMC Prohibition Against Female Circumcision, Says I-Medik appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/review-mmc-prohibition-against-female-circumcision-says-i-medik/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f447a1c188e3",
-      "title": "Over 91,000 Hectares Of Idle Agricultural Land In Peninsula, Labuan: Minister",
-      "published": "2026-12-23T07:40:00+00:00",
-      "summary": "More than 91,000 hectares of idle agricultural land are recorded in Peninsular Malaysia and Labuan, but only 10,367 hectares have been brought back into production since 2007. The post Over 91,000 Hectares Of Idle Agricultural Land In Peninsula, Labuan: Minister appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/over-91000-hectares-of-idle-agricultural-land-in-peninsula-labuan-minister/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "568e4fe1cbe9",
-      "title": "DI SEBALIK UJIAN MASALAH KESIHATAN, MELAKA SAYANG RAKYAT HADIR MEMBAWA HARAPAN - Melaka Hari Ini",
-      "published": "2026-12-23T07:21:02+00:00",
-      "summary": "DI SEBALIK UJIAN MASALAH KESIHATAN, MELAKA SAYANG RAKYAT HADIR MEMBAWA HARAPAN&nbsp;&nbsp;Melaka Hari Ini",
-      "sources": [
-        {
-          "name": "Melaka Hari Ini",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnE0NGhMeGpoaDAybVpWSkFoNks3ZGppVWZkYmx5LUEtakJJS09DaWJ6YVg2SS1qcmk4WlQ0LWpBX0h2QWtzYmkzZnpPdXMtYm9XS0dtdDRBemwwSVNManhxc3kwSVFZUEd4d1NsSWVucmZ0ZUxLbmMteUZWcldKdlJOdFVNN0o2N0tBOTN6WUctSU9FM2k3b0JSTGRyWUtrZjdXSi1DN00xYzg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cc5a8506e33e",
-      "title": "MOH Opens Permanent UF10 Route For Contract Pharmacists",
-      "published": "2026-12-23T05:55:14+00:00",
-      "summary": "Contract pharmacists can apply for permanent posts through a new Grade UF10 entry route from Q2 2027. MOH has 3,247 contract pharmacists and 352 reserve candidates awaiting permanent appointments. The post MOH Opens Permanent UF10 Route For Contract Pharmacists appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/moh-opens-permanent-uf10-route-for-contract-pharmacists/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "10788fcb28f6",
-      "title": "Pas tidak campur kemelut politik, fokus persiapan PRU16 - Annuar Musa | Sinar Harian - Sinar Harian",
-      "published": "2026-12-23T03:33:00+00:00",
-      "summary": "Pas tidak campur kemelut politik, fokus persiapan PRU16 - Annuar Musa | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm83WjFHdjhrYjNJOTZYbjJsVXNzRi1aTHdCUzRhR3pPNDYyN21rZHFPQXIwSmFuc1ZfTWxtTzdONWphWTdvdHNtLTcwbXdJSUw1U3F5YkVJbmI4aGQ4SGw4MlRQNlpwUmhfLXdzTWpNZkVPNElYRkE1UjEtVEVuMTBPSW5UWTlGMDV4cTVhYlIwYlFWVnNUM1RtNXotdkJBS0tnaDRXd2hZX3pwVGtKc3NuM0VwZnpWWkVxanNKOVNXdGZSWWxrdNIBXEFVX3lxTE5kcmF3elBrLXR1ak45eWJVbTNhemQ2N1diaDVSUllGcHN1enhhZW1PNnlRTzJwNnRhdHpBblhOUE8waExqSmdQRjRpWDd3R0ZhdGx6Q0ZEdjhrSkg2?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "038b69ec4f3f",
-      "title": "Siang jadi cleaner, malam jual karipap demi besarkan tiga anak | Sinar Harian - Sinar Harian",
-      "published": "2026-12-23T01:40:00+00:00",
-      "summary": "Siang jadi cleaner, malam jual karipap demi besarkan tiga anak | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbHljM3dDTHJLOHdxR2RCdkt3QnlmQk1TTnhVUnJsTTBjd21ZekFKS09GajJ0Y3BncTByeXpEYlFoVzNYNHc5eWF4U1RQX3MtSFdrSDR1UkJLWi1jN0xpWVA0d2J4dGpCR0NXZE9TVmxCNXdzc181SDBnR00wV0hqUU5DWm51TGQ3eWtQdktqR043XzVrbXpwMG1VN3o4ZlFDRkZ1cDlQbk1BbXNrUFdheURsQlQ3WkoyM242NHB4alVBWGPSAVxBVV95cUxQZXgzTUpVbDd6MmEyR3NuVVdaOXg0YmYxM196SmZsZTRKRFFBOUE4eko2SV9nZ2hwWTlUYVdtMk85c2xLWXNTWjZmdVRERXBDWmN4ZHhnRmVsdWpEMA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1a82b8a9ba34",
-      "title": "‘Mama, tolong jangan tinggalkan Ariff’ - Kosmo Online",
-      "published": "2026-12-23T00:40:00+00:00",
-      "summary": "‘Mama, tolong jangan tinggalkan Ariff’&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYU0hfZDkxY0FNTDFfOWZsemtUTWowRU1LMGtsSUR4V19mb3FtLTcyb0h5SGRSWEVFWEN6TTdLV2JZSHI0dF9iSUllNjFwblFRRVYwYUkybWo2a1NjNUh5VHhNUzFfZWUzbklkY0tlQ05oeXQ0SkpPY2FKckY?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b4f3f2cdd6c2",
-      "title": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun",
-      "published": "2026-12-22T20:25:09+00:00",
-      "summary": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXE1YllMTHg2VE1ESzdwQzJVcG9IRDhSOWRDWk5uNG55Z3VnVXlGSHJ2b0ZES0NDRVlta3lYYld1QkZBUVhyOXhoNUdFUGdYeWd5Zkh0UzFGNGpmRHpWbFQyaUt2T2IycXhYNzdyT1laOWJxX1EwR0hiUzR2TG5LZzNnLTRKck16?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "b3fe4daba6e5",
       "title": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?",
       "published": "2026-12-22T08:30:49+00:00",
@@ -329,32 +772,6 @@
       ]
     },
     {
-      "id": "b446edb6c3f7",
-      "title": "Kemas kini mengenai situasi pesakit yang disyaki keracunan makanan di komune Duc Minh (wilayah Ha Tinh).",
-      "published": "2026-12-22T08:00:00+00:00",
-      "summary": "Kemas kini mengenai situasi pesakit yang disyaki keracunan makanan di komune Duc Minh (wilayah Ha Tinh).&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2p3aEVRM0phYUQ5aW53bTdqb21rT2VYeUZFR3UzR1hCYUhvdkIxdW9sVVVZWGdCLXRQTnI5QVdIUHlWSFh3YzY2YVVmRFB3MEZfMDFCbU9PRXl2S29TMGdQZHRCRTM3MTZ3QWZlRFdEN3otUUFmVEt5UTdTVnB6dExPTGVvdk5OX0V2NFU4anRnNUd2cUFtUEhYWW5ISWVPUFRz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c87bed4f7ab5",
-      "title": "'Baki 50 sen kini jadi RM50,000. Terima kasih rakyat Malaysia' - Harian Metro",
-      "published": "2026-12-21T11:30:24+00:00",
-      "summary": "'Baki 50 sen kini jadi RM50,000. Terima kasih rakyat Malaysia'&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYjJQNG1mRTNBaklZSVdmTlZmdVgzUUVEbzAzOWs3aFRkelZKWVk0TVU4b1pUR3VLTDZZV2cwdUd2SU9uWXhxbW5tYTZmZXBqblJUQVRQNXVNTi1uVEp0R3ZBdGk1UGRSc0g4cG8weGR0TEVTWEhjWjVESjNaMEhISTNwQktnZEw1VEVsUGRCc3pCeWxaVVRpVF9SWDFRRTVoSGhZMlM5NGNCd9IBrwFBVV95cUxQWi04N2xreXB6RWc0RUowT0JrS0pVaHFMMmZFMHVyc25abm9HY3E5RFZjSWw4YTBsaXNOVFdjQ2FTaWR5M2F2SlhTOGJRZUZ5NkE3VDlGY2h5UWM4a2RaR1hvSGV6dzZNNmFjYXdQVVhKNUNPN0loamluMlA2djh2REdKWHFMMU0tei0zMGhTWG44T0ZPQUxGdTJhUXI4TnZlRm1sbHFJUmdQLVNKYjRN?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "e270400fbc81",
       "title": "Punca utama serangan gout akut pada akhir tahun.",
       "published": "2026-12-21T08:00:00+00:00",
@@ -374,97 +791,6 @@
       ]
     },
     {
-      "id": "92a68ee47e24",
-      "title": "Kim Kardashian tak lokek dengan staf, beri bonus dan hadiah mewah RM2.1 juta sempena Krismas",
-      "published": "2026-12-20T22:30:00+00:00",
-      "summary": "Kim Kardashian tak lokek dengan staf, beri bonus dan hadiah mewah RM2.1 juta sempena Krismas&nbsp;&nbsp;mStar",
-      "sources": [
-        {
-          "name": "mStar",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLTgyUjFKMmFVb1FjM2RQa21kWnpBYWNuTDg5VXhCWXpxNHF2UDhQanI3ZTlEWURydzdlYzVWVUhQWF9CYndlVlBnd2Y4MUpSd0RyZWVwT1ltYVM2aG1zRUNiNWZQVl9fdFcwU2gtdEtpanNib3lScFZSM2ZoUlQwWEFaVGxQUFlxWnNZeVp1Q21QUU15X2ctNDZIRHNORWZ1M1RvUmlMWF9KUTYta2lSaEZISVh0U3BIUVBoUXJ6UmNKZzNZZXl1bDMwZ25MbUYzejhjTXpOVWRld2N0cjR0VjhOUGEwUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "779c924e259a",
-      "title": "Influenza: Lapan kluster Direkodkan, Kadar Jangkitan Menurun Di Terengganu",
-      "published": "2026-12-20T22:07:54+00:00",
-      "summary": "Influenza: Lapan kluster Direkodkan, Kadar Jangkitan Menurun Di Terengganu&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnBxdFN4czNsN1dTcUt6NEpfYWNobWtKTktsYUxpdV9VQ0dRdnRhSk94bXFIT2hiN2xpbnpWdWFEcEgzWFRzV25jc1g5d0xlSHRBeFRyOXZpQVRGOVkyZGx2SXU0aUx4djBjOXQzdDl6ZzhLcGk3SHZHS3ZaaG5rTTVKRWRsSV84TDRLTmVtMm9Pdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d0255480d53b",
-      "title": "Penyelidikan dan aplikasi bahan dan teknologi baharu dalam pembinaan projek pertahanan negara.",
-      "published": "2026-12-20T16:49:22+00:00",
-      "summary": "Penyelidikan dan aplikasi bahan dan teknologi baharu dalam pembinaan projek pertahanan negara.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN09GdEVEeTl1Y2FFc2RtaElyckJMelNXOU9lRVQwdm9JQmRRclRvNmd1WHhxS2h2ZUJFUXRueXJDS2NoaDREcjNubWNBbkloaUhjNVNHbU9pMXVxLVpPd2hVUzZFeUticmd1MmpFbzdKXzRaVGJwaUo0RlpFYmpaUDgyMGVDcHVJNTdhb3ZlUjZnV2R1TFQwLTItbzdzeWd2SmhmV3JMeTk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a748bcc9b86e",
-      "title": "'Duit tinggal 50 sen, anak perlu dibawa ke hospital' - Harian Metro",
-      "published": "2026-12-20T09:11:52+00:00",
-      "summary": "'Duit tinggal 50 sen, anak perlu dibawa ke hospital'&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUkdUdFVacDJKd0RUQUp5dzByZTJ2ZFFyUHQwaGFRWnZjMk1oWnNWMjZVN1A4M2E1amZFSlpmeExtWGZKQncwYXZQMTZGWkJnR0xmdGpVV0JSNEo5ZmM0a0pXUFl1TlYtYm12bm0xZmFEVTR1ZS1iMkpnNW5YR1BaMERvV0dKQXJZenBIeW4wMU5qVmNFVFdCeElzeHlsZ3RLX05mY1FaQdIBpwFBVV95cUxOUkdUdFVacDJKd0RUQUp5dzByZTJ2ZFFyUHQwaGFRWnZjMk1oWnNWMjZVN1A4M2E1amZFSlpmeExtWGZKQncwYXZQMTZGWkJnR0xmdGpVV0JSNEo5ZmM0a0pXUFl1TlYtYm12bm0xZmFEVTR1ZS1iMkpnNW5YR1BaMERvV0dKQXJZenBIeW4wMU5qVmNFVFdCeElzeHlsZ3RLX05mY1FaQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "aa93159ec922",
-      "title": "Long Chau telah disenaraikan antara 'Tempat Bekerja Terbaik di Vietnam' dalam industri penjagaan kesihatan selama tiga tahun berturut-turut.",
-      "published": "2026-12-20T02:31:58+00:00",
-      "summary": "Long Chau telah disenaraikan antara 'Tempat Bekerja Terbaik di Vietnam' dalam industri penjagaan kesihatan selama tiga tahun berturut-turut.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFZZMzJTM19PbWIzTm50d2JubGI2bkV0WW84am95emRDeW1NVDR4SWpPbGlLcndELTAyZ3dTLTBqV0dZQkItNUN6b3ROSHpEX0dpWVE3LVRyb2NwLUxUaUV2dFdySDJwMHl4MmhKWVZObmJqSTBRSlNTNTRCbXFHTXBiNHFQWjBNczNPMC0yWE44d2R5ckxQSGsyV1pSOTdkckg2Y3hvVVNFZVZDQ3Bv?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "96c19db6fc74",
-      "title": "Hospital Besar Wilayah Thanh Hoa menerima Anugerah Berlian daripada Pertubuhan Strok Sedunia.",
-      "published": "2026-12-19T15:39:30+00:00",
-      "summary": "Hospital Besar Wilayah Thanh Hoa menerima Anugerah Berlian daripada Pertubuhan Strok Sedunia.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa19aZUNtQ1NMNklwVVBsckhqR3FQU1lENVNhNS00UWNFNUxic3V5Z3k2cGdNcXJBUm1BYXQ3bXdrdlU5TkY1ZnJueWVSWGpsR3JMaHFFVDVJZ0hmWnB3WTBLQlp0QU11Q2k4Ujh6TFZBUlhDUFg0TTc1eE9QS1VZVXhLRXhZc3FBbnExWXNId3FLSU9IbE5jdFFfVncyVEhTMUNHSmFlSms1MUVUWkJr?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2eebac2e0ea9",
-      "title": "Umur 10 tahun sudah jual kuih di kampung, kini miliki jenama sendiri, Siti Nurhaliza suntik semangat buat usahawan",
-      "published": "2026-12-19T08:02:00+00:00",
-      "summary": "Umur 10 tahun sudah jual kuih di kampung, kini miliki jenama sendiri, Siti Nurhaliza suntik semangat buat usahawan&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb3p5WnAwSUJXVTBWc05hekZNajVGRFlIc1JMbUxhLU1JZnNQRTdwQTJMMVBZSGZxdy1STFc3UWx1OWJIb0pIUmZjNHllMThRcWdwbjNQVnhaZXoxN1R3dE5uU1dLZDdSV204TEdlS3hKel9MekU4SFFHTC1hWnpfYWZMTlZCcVdUZk5IRkZaUTEzMThWZW9hV2dOTS1KbGFYMXEyX1ppN2VFWnQ5Nno4TVAxbVJGNFU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "d14703cb2532",
       "title": "Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin",
       "published": "2026-12-19T07:39:16+00:00",
@@ -482,19 +808,6 @@
           "keyword": "barah"
         }
       ]
-    },
-    {
-      "id": "c5347fd7d591",
-      "title": "\"Degupan Jantungnya Kadang-Kadang Tidak...\" - Isteri Hazama",
-      "published": "2026-12-18T02:30:00+00:00",
-      "summary": "\"Degupan Jantungnya Kadang-Kadang Tidak...\" - Isteri Hazama&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYzRId2xXUnRzakVscTJJVzBkS2V0anV1OS1EQ0x1blhPS2VNZUxrZ25aejNZZ0tGNmJMQWxXVHowOUpiVDFQMURpTXlrbDJvT0JoMTZaTlJSTV9NSl85MDJPTWxqLWFST3JobW0wcFZhbXo0am10dW9CQ0JZclBXejRqYUVLRGdQS3c5djhhczM2RmhHRXBHLQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "7ba8fb74dd3b",

@@ -72,6 +72,16 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxOamlnWn
 
 ---
 
+### [Kemajuan ketara dalam rawatan kanser menjelang 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGZwMzhfb05WUTNsYXI0RFhwRnB6M3VOUDdRTlNXMElUVmF2N01fMmVBTEt2U3BUcmVxelBwY1FsaFFpVG5pY1NBVFFFdmdVS081aFR4MXhxbmZFc3VaNWgyeEhCX29jR3FNMmVNTU5OcmxJRlZDRnFEOWl6dnRMTGFhWTlIeVpyeXc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGZwMzhfb05WUTNsYXI0RFhwRnB6M3VOUDdRTlNXMElUVmF2N01fMmVBTEt2U3BUcmVxelBwY1FsaFFpVG5pY1NBVFFFdmdVS081aFR4MXhxbmZFc3VaNWgyeEhCX29jR3FNMmVNTU5OcmxJRlZDRnFEOWl6dnRMTGFhWTlIeVpyeXc?oc=5)
+
+---
+
 ### [Kelompok kes kanser tulang yang jarang ditemui pada kanak-kanak ditemui di AS](https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHcybnZMU2NHRzN5eDNjUzdSeFdiQzdJMlNJOWdqUWc1NzBYOEt2ZmwwMVdVQzVkaFU1bkNkenBLcm1RY2V2VFhjWWZWcEJMT3BLS1IteG1DQXVSc19MQkNOaXdpYy1KaWNtSjk3dkdyM0xKdTk4QjA1ZWhQdXdIYTVwZkc0QQ?oc=5)
 
 2026-12-21 <span class="news-indication-tag">kanser</span>
@@ -529,16 +539,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3VCUH
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUUxeGt0alBvb1oyN1hzajhYa3NoSDRvdDZjeDNrZVZJS01ieURjWGh6ZDdubUtidFlhLUZ6ckRSM2pzUk1MVG5fdzNOVE9ENmZXN1VsS2hmMmpmOENjcTdZaTNlYXVRMldKc01tVVg0UUpxX0tNQndYMFJSSDYzeU1nc3FlbHVGODVNcHNGOGFYcU55TnNPQkhtNVh0cHM1MllsTlcwQnExVXN3ckcwLW5Oa3BNdFpS?oc=5)
-
----
-
-### [Australia: "The Pink Man" telah mengumpul dana untuk menyokong pesakit kanser selama lebih 20 tahun.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSG9DZ0thazJxWGlydDREMkpRME9BWW0wdTFNT1hoZWVwX2Z3V1RtNmJib2p1bkZkdHMtTTlfa0VBMWlLZ19XS2xFZF8ydmhYNFhoTzlFVUhzSnZHZlBBTjdaSVgyY3BKTWMwZnU5NkhKWDhqUTcxSW1DazY3bXJ3a2tNYlNLaGRMd2Y0ZElHTnc4SkZta1V2TjBwZV9HajdlMUxJUA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSG9DZ0thazJxWGlydDREMkpRME9BWW0wdTFNT1hoZWVwX2Z3V1RtNmJib2p1bkZkdHMtTTlfa0VBMWlLZ19XS2xFZF8ydmhYNFhoTzlFVUhzSnZHZlBBTjdaSVgyY3BKTWMwZnU5NkhKWDhqUTcxSW1DazY3bXJ3a2tNYlNLaGRMd2Y0ZElHTnc4SkZta1V2TjBwZV9HajdlMUxJUA?oc=5)
 
 ---
 

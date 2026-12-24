@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Lisinopril. 6 indikasi diramal."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan Lisinopril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Lisinopril?">
-<strong>Lisinopril</strong> kini mempunyai <strong>13 berita</strong> dan 6 indikasi diramal.
+<strong>Lisinopril</strong> kini mempunyai <strong>14 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Lisinopril dengan berita kesi
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (13)
+## Berita berkaitan (14)
 
 ### [Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODREV0NEbkhQOVctcTEzNlY5Sl8xNFllVlNPUjBGbzRsY3hSOG5acThPTFcxTGFWeV9GN0ZZREN6aDkyNjJXS3FVbTR4WWZVTlpQaWV1SjRieDRlNngtVjhicElDa29tSklyZXI1eFl4WTJDaC1wWVQxWWhNdDRPWTIzcG9PcHo5RHZkWHI1dkdDQlZVSVlPRXNrSm8zdDJ2ZHhMWkRQRWZlb3VxZzdNc3JXSWNUY09DVU5aOXJwaTJJVmxjbWV2OQ?oc=5)
 
@@ -47,6 +47,16 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Lisinopril dengan berita kesi
 <span class="news-basis">Kaitan: “penyakit jantung” → indikasi ramalan “chronic pulmonary heart disease” (L3)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODREV0NEbkhQOVctcTEzNlY5Sl8xNFllVlNPUjBGbzRsY3hSOG5acThPTFcxTGFWeV9GN0ZZREN6aDkyNjJXS3FVbTR4WWZVTlpQaWV1SjRieDRlNngtVjhicElDa29tSklyZXI1eFl4WTJDaC1wWVQxWWhNdDRPWTIzcG9PcHo5RHZkWHI1dkdDQlZVSVlPRXNrSm8zdDJ2ZHhMWkRQRWZlb3VxZzdNc3JXSWNUY09DVU5aOXJwaTJJVmxjbWV2OQ?oc=5)
+
+---
+
+### [Diserang sakit jantung ketika memandu, MPV terjunam ke lubang benam - Berita Harian](https://news.google.com/rss/articles/CBMixwNBVV95cUxOX1lYeE80N00yWFpPcS00TXFnZUdCVzBHcnNjcTFCbEVGZmNwN0dzRFlCTFNUOHpnNEFFaEcwdkFSZnVXR05RdlBRUmZrOE9XTTFGUk1WU25WWVJKZ3JxTFFtaWNBMnZLMW1lR25lNklDSk11MGVjTndVYVdNRnZGaUwzZ1lwWHE1U0laVllQRjNhNDZjUHZ6RWNFUTNFVmVMb1pGdThHRTAxcWwyWFZyVVdqSE1aV283UW4yaDc4cmpUbk85MWVnR2VLcHFKVVB0X1VsVTlLVU05VWFaczJoRUFFRW1RakI5ajRtOUJqc1d4SkE0QVdOZVEyRW1lTlpONW1aRk1mLUdNUUdSSUxqYjZnV1FjaWZEUDhGTW8xV19BQnFCWHBtM3ZheDF1aWJCamlGYnUtM1dlUHloeENidUhYaDVXbzRId2psMEhaUVhBNTlHMkxackRFZEdiWEFnR2dsLXE0am40dklIT1BCNXpMUUlmakRIa3hIcHM2Z1B6ZzRJREJyY3pOSWxhdzlLQmxKRXJycVlBZWM1d2o5dF9CRERVcnNQb2YyaTlCYXlfVFZTWHlqTGZaY0Z2ZWtaZEpPeS1EQdIBwgFBVV95cUxPampwNk9LOXRLLTBGNDZSZ0lGWG00d1pRUmdkTFNmX3hfRDgwaHhxeG5GU2dMUjZFOFgzX2dxZUJzay10Yi1FZWpsMFM4S0pjcEo3RENmODZPZ0xiUTV4eHNxa0FuenBqSjVPUGw2VDJwR1RJaTNXbWRjMThyUnpVZ0RZZXVNSUhvbm1DaWRydWRUUHJQNG4zY0RrWkVzV2JKQWYxU1FaQ2FxcHFkSEwxb2w5SWRlODZDcVNrWE9fQ3BLZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">sakit jantung</span>
+
+<span class="news-basis">Kaitan: “sakit jantung” → indikasi ramalan “chronic pulmonary heart disease” (L3)</span>
+
+Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMixwNBVV95cUxOX1lYeE80N00yWFpPcS00TXFnZUdCVzBHcnNjcTFCbEVGZmNwN0dzRFlCTFNUOHpnNEFFaEcwdkFSZnVXR05RdlBRUmZrOE9XTTFGUk1WU25WWVJKZ3JxTFFtaWNBMnZLMW1lR25lNklDSk11MGVjTndVYVdNRnZGaUwzZ1lwWHE1U0laVllQRjNhNDZjUHZ6RWNFUTNFVmVMb1pGdThHRTAxcWwyWFZyVVdqSE1aV283UW4yaDc4cmpUbk85MWVnR2VLcHFKVVB0X1VsVTlLVU05VWFaczJoRUFFRW1RakI5ajRtOUJqc1d4SkE0QVdOZVEyRW1lTlpONW1aRk1mLUdNUUdSSUxqYjZnV1FjaWZEUDhGTW8xV19BQnFCWHBtM3ZheDF1aWJCamlGYnUtM1dlUHloeENidUhYaDVXbzRId2psMEhaUVhBNTlHMkxackRFZEdiWEFnR2dsLXE0am40dklIT1BCNXpMUUlmakRIa3hIcHM2Z1B6ZzRJREJyY3pOSWxhdzlLQmxKRXJycVlBZWM1d2o5dF9CRERVcnNQb2YyaTlCYXlfVFZTWHlqTGZaY0Z2ZWtaZEpPeS1EQdIBwgFBVV95cUxPampwNk9LOXRLLTBGNDZSZ0lGWG00d1pRUmdkTFNmX3hfRDgwaHhxeG5GU2dMUjZFOFgzX2dxZUJzay10Yi1FZWpsMFM4S0pjcEo3RENmODZPZ0xiUTV4eHNxa0FuenBqSjVPUGw2VDJwR1RJaTNXbWRjMThyUnpVZ0RZZXVNSUhvbm1DaWRydWRUUHJQNG4zY0RrWkVzV2JKQWYxU1FaQ2FxcHFkSEwxb2w5SWRlODZDcVNrWE9fQ3BLZw?oc=5)
 
 ---
 

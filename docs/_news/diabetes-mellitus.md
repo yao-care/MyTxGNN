@@ -3,7 +3,7 @@ layout: default
 title: "Berita berkaitan diabetes (diabetes mellitus)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang diabetes (diabetes mellitus). 12 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang diabetes (diabetes mellitus). 13 berita, 2 ubat berkaitan."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>12 berita</strong> dan 2 ubat berkaitan.
+<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>13 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “diabetes” dan me
 </ul>
 </div>
 
-## Berita berkaitan (12)
+## Berita berkaitan (13)
 
 ### [Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5)
 
@@ -45,6 +45,14 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaX
 2026-12-21
 
 Sumber: [CodeBlue (Health News)](https://codeblue.galencentre.org/2026/12/metformin-downgraded-in-new-us-guidelines-for-type-2-diabetes/)
+
+---
+
+### [Hospital Besar Bandar Can Tho melancarkan program untuk mengawal hipertensi dan diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2U4TFN3Z3haNkpBVVVyWHNESVlyQThTbjBXamJHLVF4ZGo2eW5xZk1UcjVtMUVDa25zd0h5UXVzeVRVSkdqeHk1eHd2UndvNlZTYmpGZjBaNVowWnQydmxHMnAxLXFYS1VPeFpIQTRmRVlCM1ZkZjhGNklSRVRNN1dxdTF2RzlRekFwcDJEOU1ZXzhDV0swVzFqOEZ6MWRMbUY4WE50V2ZpZ2pMbHpGa2hDc0UweGZVVWxN?oc=5)
+
+2026-12-21
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2U4TFN3Z3haNkpBVVVyWHNESVlyQThTbjBXamJHLVF4ZGo2eW5xZk1UcjVtMUVDa25zd0h5UXVzeVRVSkdqeHk1eHd2UndvNlZTYmpGZjBaNVowWnQydmxHMnAxLXFYS1VPeFpIQTRmRVlCM1ZkZjhGNklSRVRNN1dxdTF2RzlRekFwcDJEOU1ZXzhDV0swVzFqOEZ6MWRMbUY4WE50V2ZpZ2pMbHpGa2hDc0UweGZVVWxN?oc=5)
 
 ---
 

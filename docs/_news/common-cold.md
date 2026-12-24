@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan selesema (common cold)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang selesema (common cold). 18 berita, 4 ubat berkaitan."
+description: "Berita kesihatan tentang selesema (common cold). 23 berita, 4 ubat berkaitan."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan selesema (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan selesema (common cold)?">
-<strong>selesema (common cold)</strong> kini mempunyai <strong>18 berita</strong> dan 4 ubat berkaitan.
+<strong>selesema (common cold)</strong> kini mempunyai <strong>23 berita</strong> dan 4 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “selesema” dan me
 </ul>
 </div>
 
-## Berita berkaitan (18)
+## Berita berkaitan (23)
+
+### [Wabak selesema bermusim meningkat, risiko penyebaran semasa cuti Tet: Pencegahan proaktif untuk mengelakkan pneumonia dan kegagalan pernafasan.](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFRDWXBUb05mVXo5Z2VzYXA4UkUzR0FucFlnME5oREFBV09LV0lXYlVfZ0t2S00wZkVseE9tY28zQV9HU1FzZ1drOXRsSlhheFlWT2hXME5pWnRoX2tzWjZDNkdpOVYyNFJQWGJFZjdmc3BRYWxLU2VQckdFVzdIckMzT284U2tFOXN2N2xnVnlSWDJwekQySHJtMzdFekI1cXBwY1NjM2VzQ09ER0o2NG5lVUNVekEyR2FHcW5zTQ?oc=5)
+
+2026-12-24
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFRDWXBUb05mVXo5Z2VzYXA4UkUzR0FucFlnME5oREFBV09LV0lXYlVfZ0t2S00wZkVseE9tY28zQV9HU1FzZ1drOXRsSlhheFlWT2hXME5pWnRoX2tzWjZDNkdpOVYyNFJQWGJFZjdmc3BRYWxLU2VQckdFVzdIckMzT284U2tFOXN2N2xnVnlSWDJwekQySHJtMzdFekI1cXBwY1NjM2VzQ09ER0o2NG5lVUNVekEyR2FHcW5zTQ?oc=5)
+
+---
+
+### [Dengan peningkatan selesema bermusim, apakah gejala yang memerlukan lawatan ke hospital?](https://news.google.com/rss/articles/CBMid0FVX3lxTE9uOGxCS0M0TUh3YTBkWEdMbGRtaFdScm54cWpQbWJ6cFhMelRyQXo2ekRfdnlqMk5yUVNwekpBTHFxckw2bzZNb29WSHBBZDQzTDlXYWJ6d0pSc2hVMDQ4RWk4RkNxNmRxeDBXdHZoQ2pSTjR3QlVj?oc=5)
+
+2026-12-24
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE9uOGxCS0M0TUh3YTBkWEdMbGRtaFdScm54cWpQbWJ6cFhMelRyQXo2ekRfdnlqMk5yUVNwekpBTHFxckw2bzZNb29WSHBBZDQzTDlXYWJ6d0pSc2hVMDQ4RWk4RkNxNmRxeDBXdHZoQ2pSTjR3QlVj?oc=5)
+
+---
+
+### [Dengan suhu badan yang menurun mendadak, jangan pandang rendah tentang selesema.](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaG9RN2swVE5mQnZBYnBYZnNQRG5hSmR3S0cxYmVuMHY1RXprVzFkX19QZ0FrcEkzcFd5WmVkazJUTm9pQWF4LUFtM0VzTTR3enBCMU4tWS1OX19CM1ZKeEVwb09zMDlpUFhKUWVkRzl6OXc?oc=5)
+
+2026-12-24
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vaG9RN2swVE5mQnZBYnBYZnNQRG5hSmR3S0cxYmVuMHY1RXprVzFkX19QZ0FrcEkzcFd5WmVkazJUTm9pQWF4LUFtM0VzTTR3enBCMU4tWS1OX19CM1ZKeEVwb09zMDlpUFhKUWVkRzl6OXc?oc=5)
+
+---
+
+### [Kementerian Kesihatan memberi amaran bahawa selesema bermusim semakin meningkat: Siapakah yang berisiko mengalami gejala yang teruk, dan bilakah mereka harus pergi ke hospital?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXpGalloXzhKUmxBXzlqZFFJelBzbXplNzZxazJjdVA0T1o2VFd1eU9EZ3NDeUZqYm8wUGtUelVIRG4wSTh0dm5SRzZYVXV4Z2dyRG0zQ3FFNWpIUElCTlVyYjU2LVYyVEZpMTJmWXFHd0xjRVh0R3MzVWQyNEtPUkk2UkVsSFRqOFp1MmVzY0RQcGtaVGw0R01XNWd2eDEwemthZ3lqYVA?oc=5)
+
+2026-12-23
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXpGalloXzhKUmxBXzlqZFFJelBzbXplNzZxazJjdVA0T1o2VFd1eU9EZ3NDeUZqYm8wUGtUelVIRG4wSTh0dm5SRzZYVXV4Z2dyRG0zQ3FFNWpIUElCTlVyYjU2LVYyVEZpMTJmWXFHd0xjRVh0R3MzVWQyNEtPUkk2UkVsSFRqOFp1MmVzY0RQcGtaVGw0R01XNWd2eDEwemthZ3lqYVA?oc=5)
+
+---
+
+### [Amaran tentang risiko wabak selesema bermusim semasa akhir tahun dan cuti Tet.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHFpT2Y0WXRUQ1dtRkUxUEllelhnOWtvTEtwQXE4dUJVVmpZUjNqWG5KWE9YcXlVMWVKeE43VVZ2RmQ1anp2ekVmby0wTWM2Y3gySXJBM3hRUk5HUndNQzNQTE15M1RSRXhaWHRpblpYSDAyOWlzV0FxVl8zTHFCQ2lXYTYtT3c?oc=5)
+
+2026-12-23
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHFpT2Y0WXRUQ1dtRkUxUEllelhnOWtvTEtwQXE4dUJVVmpZUjNqWG5KWE9YcXlVMWVKeE43VVZ2RmQ1anp2ekVmby0wTWM2Y3gySXJBM3hRUk5HUndNQzNQTE15M1RSRXhaWHRpblpYSDAyOWlzV0FxVl8zTHFCQ2lXYTYtT3c?oc=5)
+
+---
 
 ### [Bilangan kes selesema semakin meningkat, dengan ramai pesakit memerlukan rawatan rapi.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFZuUlQzTXgyZ1Ywc3hTUVVvRHRXYTNiR2lIRVpEV01ReC1ORmMxY2ZBb2NsODJQcks0OUZIN1lnQXFGWHktcEd0QnI2eGhuU3lhUDZ6dEw0VVRDOFdvZ1FIdHhYUW9vTEdMVkJtM0RfVHRsYTVSQjdON2ZsRDZPU3YwWWhIYjBKWXR2V3RORTZKdDJCeFlraWU0aw?oc=5)
 

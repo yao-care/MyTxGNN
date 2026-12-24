@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan hipertensi (hypertension)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang hipertensi (hypertension). 5 berita, 4 ubat berkaitan."
+description: "Berita kesihatan tentang hipertensi (hypertension). 6 berita, 4 ubat berkaitan."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan hipertensi (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan hipertensi (hypertension)?">
-<strong>hipertensi (hypertension)</strong> kini mempunyai <strong>5 berita</strong> dan 4 ubat berkaitan.
+<strong>hipertensi (hypertension)</strong> kini mempunyai <strong>6 berita</strong> dan 4 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “hipertensi” dan 
 </ul>
 </div>
 
-## Berita berkaitan (5)
+## Berita berkaitan (6)
+
+### [Hospital Besar Bandar Can Tho melancarkan program untuk mengawal hipertensi dan diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2U4TFN3Z3haNkpBVVVyWHNESVlyQThTbjBXamJHLVF4ZGo2eW5xZk1UcjVtMUVDa25zd0h5UXVzeVRVSkdqeHk1eHd2UndvNlZTYmpGZjBaNVowWnQydmxHMnAxLXFYS1VPeFpIQTRmRVlCM1ZkZjhGNklSRVRNN1dxdTF2RzlRekFwcDJEOU1ZXzhDV0swVzFqOEZ6MWRMbUY4WE50V2ZpZ2pMbHpGa2hDc0UweGZVVWxN?oc=5)
+
+2026-12-21
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2U4TFN3Z3haNkpBVVVyWHNESVlyQThTbjBXamJHLVF4ZGo2eW5xZk1UcjVtMUVDa25zd0h5UXVzeVRVSkdqeHk1eHd2UndvNlZTYmpGZjBaNVowWnQydmxHMnAxLXFYS1VPeFpIQTRmRVlCM1ZkZjhGNklSRVRNN1dxdTF2RzlRekFwcDJEOU1ZXzhDV0swVzFqOEZ6MWRMbUY4WE50V2ZpZ2pMbHpGa2hDc0UweGZVVWxN?oc=5)
+
+---
 
 ### [Pesakit hipertensi dan diabetes di Can Tho akan diuruskan di stesen kesihatan tempatan.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFVkU2JSU3hEWHdSYzJsUmlUcGIyYkI3OTVvdXNoVlNlN0ZKTWV3NFkyYWRyMWU0NFlBSE9YTXdzb3RPRG9zSGh2R1llc0NrUmhiY2FYVFVBRGdXMDRhQWg4QWRIQy1TQ0I5clltUmpHUi1sTUZOZXRSYmo3aG1mZUI1dzBXVG94eW5LUmxRZmlxaGRqaTJkMkRYLXhFT1JXbGhUMGwyNW8?oc=5)
 

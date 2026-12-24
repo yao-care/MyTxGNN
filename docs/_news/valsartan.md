@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Valsartan. 6 indikasi diramal."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Valsartan?">
-<strong>Valsartan</strong> kini mempunyai <strong>5 berita</strong> dan 6 indikasi diramal.
+<strong>Valsartan</strong> kini mempunyai <strong>6 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Valsartan dengan berita kesih
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (5)
+## Berita berkaitan (6)
+
+### [Hospital Besar Bandar Can Tho melancarkan program untuk mengawal hipertensi dan diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2U4TFN3Z3haNkpBVVVyWHNESVlyQThTbjBXamJHLVF4ZGo2eW5xZk1UcjVtMUVDa25zd0h5UXVzeVRVSkdqeHk1eHd2UndvNlZTYmpGZjBaNVowWnQydmxHMnAxLXFYS1VPeFpIQTRmRVlCM1ZkZjhGNklSRVRNN1dxdTF2RzlRekFwcDJEOU1ZXzhDV0swVzFqOEZ6MWRMbUY4WE50V2ZpZ2pMbHpGa2hDc0UweGZVVWxN?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hipertensi</span>
+
+<span class="news-basis">Kaitan: “hipertensi” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2U4TFN3Z3haNkpBVVVyWHNESVlyQThTbjBXamJHLVF4ZGo2eW5xZk1UcjVtMUVDa25zd0h5UXVzeVRVSkdqeHk1eHd2UndvNlZTYmpGZjBaNVowWnQydmxHMnAxLXFYS1VPeFpIQTRmRVlCM1ZkZjhGNklSRVRNN1dxdTF2RzlRekFwcDJEOU1ZXzhDV0swVzFqOEZ6MWRMbUY4WE50V2ZpZ2pMbHpGa2hDc0UweGZVVWxN?oc=5)
+
+---
 
 ### [Pesakit hipertensi dan diabetes di Can Tho akan diuruskan di stesen kesihatan tempatan.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFVkU2JSU3hEWHdSYzJsUmlUcGIyYkI3OTVvdXNoVlNlN0ZKTWV3NFkyYWRyMWU0NFlBSE9YTXdzb3RPRG9zSGh2R1llc0NrUmhiY2FYVFVBRGdXMDRhQWg4QWRIQy1TQ0I5clltUmpHUi1sTUZOZXRSYmo3aG1mZUI1dzBXVG94eW5LUmxRZmlxaGRqaTJkMkRYLXhFT1JXbGhUMGwyNW8?oc=5)
 
