@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Rivaroxaban. 4 indikasi diramal."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Rivaroxaban?">
-<strong>Rivaroxaban</strong> kini mempunyai <strong>2 berita</strong> dan 4 indikasi diramal.
+<strong>Rivaroxaban</strong> kini mempunyai <strong>3 berita</strong> dan 4 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Rivaroxaban dengan berita kes
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Jangkitan HIV lebih rumit di selatan, dan laluan penularan telah berubah.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkY2elQ1WTlROHhqQWN1ZWZCQVZPR0NQRk0zYzctMkhnTWtnLVFBMVFqTHlHX1daNV9ETERmSmhlMzBrLV9FUnFWckZzY3QwbVNpWTV0Z3FtbnB5TndBaFRjX0xPOEhKRVFjNWFLcXZwSFZhNFlfZ1lKNUlwMHdBZVo5TTNPbWVyVjJxVF81dlA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Jangkitan HIV</span>
+
+<span class="news-basis">Kaitan: “Jangkitan HIV” → indikasi ramalan “Jangkitan HIV (HIV infectious disease)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkY2elQ1WTlROHhqQWN1ZWZCQVZPR0NQRk0zYzctMkhnTWtnLVFBMVFqTHlHX1daNV9ETERmSmhlMzBrLV9FUnFWckZzY3QwbVNpWTV0Z3FtbnB5TndBaFRjX0xPOEhKRVFjNWFLcXZwSFZhNFlfZ1lKNUlwMHdBZVo5TTNPbWVyVjJxVF81dlA?oc=5)
+
+---
 
 ### [Menggabungkan perubatan tradisional dan moden dalam rawatan gout dan strok.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVhURjJaNlYzMDNFQ3RwMkZ3X0RHSHJSREJ3RFgwUUdydk5vdVlZc3FMbWZMaGJ2S3NjTEhJLS1BQ19uYkVZUGJqY1ZwbFRTRVAxWFlreW5JM1pUeFp0b09VUjRrOXczeGFubVAzY2R1UkRLTWNCNXBDbVpxaDc5MmlPdndrcGQ1cENwUE0za29ZTG8?oc=5)
 

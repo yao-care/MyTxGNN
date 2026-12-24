@@ -1,7 +1,276 @@
 {
-  "generated": "2026-12-23T20:12:35.815570+00:00",
-  "count": 224,
+  "generated": "2026-12-24T00:49:24.938666+00:00",
+  "count": 228,
   "news": [
+    {
+      "id": "78c521cb3628",
+      "title": "Saham Asia bergerak bercampur-campur apabila kebimbangan terhadap rang undang-undang cip mengimbangi pemulihan saham AI",
+      "published": "2026-12-23T04:27:39+00:00",
+      "sources": [
+        {
+          "name": "www.tmgm.com",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOei1YdDZqbGpSOFF1N1kzUUdFU1ZSdXhnSENDLWo2cmlEdmhZZkNaVW5NYXR5N1kwd3pUeHFDWEV5RmkyWVVaZ1JiMVBKV0tCT2ZZNndlY19EbkctenVMQ1lOZkdPTXpXMnNyS3ZWX1JIY2ZTTEhoSHJVU09mOWx1WHNnaVNqZTQtQUlKTjJpQW56V0RTVWk5MWM5eVVDMW54d1diVE4yaXdzbEt6SlhvS0dqVzdqR0N3Qm5GbXZHdzZEQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "Kebimbangan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c815b527109d",
+      "title": "Cip Amerika dalam Dron Iran: Kebimbangan Kawalan Eksport",
+      "published": "2026-12-23T04:05:15+00:00",
+      "sources": [
+        {
+          "name": "www.beritaharian.sg",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOTUzRERVT1Z2Z28yTlZsOUtQNFZ2UFg4WGVaaExicERsMGx5dnZTd1dvUWFpUW9Wd3ptYy1KSVlVTm1PS1ZGMDVBRW1idXVxLTdBekVLT0xST05MTHM3Z2x1WnZDWTZFa2xmOE5BNElISXFUZ096S2RTOWswUzU0TU9IYXBNZy0xUHlTZzJxaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "Kebimbangan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43a2fd37fae2",
+      "title": "Jangkitan HIV lebih rumit di selatan, dan laluan penularan telah berubah.",
+      "published": "2026-12-22T15:26:31+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkY2elQ1WTlROHhqQWN1ZWZCQVZPR0NQRk0zYzctMkhnTWtnLVFBMVFqTHlHX1daNV9ETERmSmhlMzBrLV9FUnFWckZzY3QwbVNpWTV0Z3FtbnB5TndBaFRjX0xPOEhKRVFjNWFLcXZwSFZhNFlfZ1lKNUlwMHdBZVo5TTNPbWVyVjJxVF81dlA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "Jangkitan HIV",
+          "related_drugs": [
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "eltrombopag",
+              "name": "Eltrombopag",
+              "url": "/drugs/eltrombopag/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pitavastatin",
+              "name": "Pitavastatin",
+              "url": "/drugs/pitavastatin/"
+            },
+            {
+              "slug": "prucalopride",
+              "name": "Prucalopride",
+              "url": "/drugs/prucalopride/"
+            },
+            {
+              "slug": "remdesivir",
+              "name": "Remdesivir",
+              "url": "/drugs/remdesivir/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13f55203ad87",
+      "title": "Ramai orang memerlukan pemindahan hati kerana mereka memandang rendah risiko hepatitis B.",
+      "published": "2026-12-19T14:07:03+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmRoSGJwUXU4ZnYwcnNvU3pzOU00OUhIcERoV1puSV9GWk95aEwweHNNSTNuVmkwd1hFMEZoT0NNS25JMGZlcHoxZm54dnFmTkg3M2lVNC12WUVENjBmNTlvdFlfTFVHU0JqcXpfNUluUlNYU3ZFZWpVbzg3OTBoNjFScHk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitis B",
+          "related_drugs": [
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "948cb4e8f99a",
+      "title": "Nghe An: Kakitangan perubatan pengawal sempadan meredah hujan untuk meredah hutan sejauh 10km bagi menyelamatkan seorang budak lelaki yang mengalami sesak nafas.",
+      "published": "2026-12-19T11:24:55+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY3FpVjhERHcwRjk4VVF5dkpzS0NQVDY1YjA3VjlCUDB1aTdqXzhEYjVLaDVzWmJDZGlSOXRqM1d6ZnRwa0pEVmEwU1lzbm94QTZMUXlBeTE4Y0Y3cTQ5blgwVkZfTkFCYVBUblRpNURUMVRYdTFWNG02Rm95Q20xYTJkWFFwSTdRNkktSk1xb3ZqWVNpQWhDSDIwWVBYRDNmMFhTcTVMNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "sesak nafas",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8774fd9a23b5",
+      "title": "Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia",
+      "published": "2026-12-19T06:05:56+00:00",
+      "sources": [
+        {
+          "name": "The Sun Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0088ea7ab241",
+      "title": "Jangan memandang rendah kegatalan selepas mengambil ubat; risiko kejutan anafilaksis mengancam nyawa.",
+      "published": "2026-12-18T11:44:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS281bHhBaWtpazgyU1ZkdjRWLUxrb0VWb3ZuMmotUDJ4ZXZ4eWNHSGstcEZpUk5Rc2EzSC1zajhXajJDVGRfSm9NQmJqZ0lvdGRZdXlrLXZfYnI5V1lTclluU3pSR244bVRYWExkTEVtWTdmRGljQTh4akV0Mm1Rb1Z2dW1QOVpwN0Rkc24zUWFtbU8xZ281NkVaUjNCN0NS?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafilaksis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "nonivamide",
+              "name": "Nonivamide",
+              "url": "/drugs/nonivamide/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ee6948c970f2",
       "title": "Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.",
@@ -842,31 +1111,6 @@
       ]
     },
     {
-      "id": "8774fd9a23b5",
-      "title": "Fahmi fires back at calls to name those behind alleged backdoor plot - The Sun Malaysia",
-      "published": "2026-12-19T06:05:56+00:00",
-      "sources": [
-        {
-          "name": "The Sun Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRQ2JtQ21pS0dlX0l2ajZHeGduRVBPUWREQWE5MTA2U0xnOGlVTk5rMDd1UWx5ams2NGtiNzBUalB4dF9lYkVuS0dTOXJDek5HY3pZSmZQalZyNUpjZmp0Y0JkLU50UXFzeXBjd3p4bWhYVy1rc2RsbzR2WQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ba2b3502fac2",
       "title": "Seven families affected by fires, natural disasters receive aid - Borneo Bulletin",
       "published": "2026-12-16T08:45:18+00:00",
@@ -1036,41 +1280,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "13f55203ad87",
-      "title": "Ramai orang memerlukan pemindahan hati kerana mereka memandang rendah risiko hepatitis B.",
-      "published": "2026-12-19T14:07:03+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmRoSGJwUXU4ZnYwcnNvU3pzOU00OUhIcERoV1puSV9GWk95aEwweHNNSTNuVmkwd1hFMEZoT0NNS25JMGZlcHoxZm54dnFmTkg3M2lVNC12WUVENjBmNTlvdFlfTFVHU0JqcXpfNUluUlNYU3ZFZWpVbzg3OTBoNjFScHk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis b virus infection",
-          "keyword": "hepatitis B",
-          "related_drugs": [
-            {
-              "slug": "ledipasvir",
-              "name": "Ledipasvir",
-              "url": "/drugs/ledipasvir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
             }
           ]
         }
@@ -3815,41 +4024,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0088ea7ab241",
-      "title": "Jangan memandang rendah kegatalan selepas mengambil ubat; risiko kejutan anafilaksis mengancam nyawa.",
-      "published": "2026-12-18T11:44:39+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS281bHhBaWtpazgyU1ZkdjRWLUxrb0VWb3ZuMmotUDJ4ZXZ4eWNHSGstcEZpUk5Rc2EzSC1zajhXajJDVGRfSm9NQmJqZ0lvdGRZdXlrLXZfYnI5V1lTclluU3pSR244bVRYWExkTEVtWTdmRGljQTh4akV0Mm1Rb1Z2dW1QOVpwN0Rkc24zUWFtbU8xZ281NkVaUjNCN0NS?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafilaksis",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "nonivamide",
-              "name": "Nonivamide",
-              "url": "/drugs/nonivamide/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }

@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T20:11:20.825565",
+  "fetched": "2026-12-24T00:47:45.078142",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 12,
+  "total_items": 11,
   "items": [
     {
       "title": "Review MMC Prohibition Against Female Circumcision, Says I-Medik",
@@ -108,27 +108,13 @@
       ]
     },
     {
-      "title": "Quick-thinking Hospital Raja Permaisuri Bainun guards foil man’s bid to abduct 13-year-old girl in Ipoh",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/23/quick-thinking-hospital-raja-permaisuri-bainun-guards-foil-mans-bid-to-abduct-13-year-old-girl-in-ipoh/248229",
+      "title": "Two cops arrested over 1kg syabu seizure in PJ, one claims colleague paid him to deliver drugs",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/24/two-cops-arrested-over-1kg-syabu-seizure-in-pj-one-claims-colleague-paid-him-to-deliver-drugs/248270",
       "source": "Malay Mail",
-      "published": "2026-12-23T07:42:00",
-      "summary": "IPOH, Dec 23 — The alertness of two female assistant chief security guards at Hospital Raja Permaisuri Bainun (HRPB) her...",
+      "published": "2026-12-24T00:07:00",
+      "summary": "KUALA LUMPUR, Dec 24 — Two policemen were arrested to assist in investigations following the discovery of one kilogramme...",
       "keywords_matched": [
-        "hospital",
-        "hospital"
-      ]
-    },
-    {
-      "title": "Penang Health Dept sets up probe after patient dies in hospital fall",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/23/penang-health-dept-sets-up-probe-after-patient-dies-in-hospital-fall/248221",
-      "source": "Malay Mail",
-      "published": "2026-12-23T06:51:00",
-      "summary": "GEORGE TOWN, Dec 23 — The Penang Health Department (JKNPP) will set up a committee to investigate an incident in which a...",
-      "keywords_matched": [
-        "health",
-        "hospital",
-        "patient",
-        "hospital"
+        "drug"
       ]
     }
   ]

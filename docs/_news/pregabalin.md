@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Pregabalin. 6 indikasi diramal."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Berita berkaitan Pregabalin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Pregabalin?">
-<strong>Pregabalin</strong> kini mempunyai <strong>24 berita</strong> dan 6 indikasi diramal.
+<strong>Pregabalin</strong> kini mempunyai <strong>26 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Pregabalin dengan berita kesi
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (24)
+## Berita berkaitan (26)
+
+### [Saham Asia bergerak bercampur-campur apabila kebimbangan terhadap rang undang-undang cip mengimbangi pemulihan saham AI](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOei1YdDZqbGpSOFF1N1kzUUdFU1ZSdXhnSENDLWo2cmlEdmhZZkNaVW5NYXR5N1kwd3pUeHFDWEV5RmkyWVVaZ1JiMVBKV0tCT2ZZNndlY19EbkctenVMQ1lOZkdPTXpXMnNyS3ZWX1JIY2ZTTEhoSHJVU09mOWx1WHNnaVNqZTQtQUlKTjJpQW56V0RTVWk5MWM5eVVDMW54d1diVE4yaXdzbEt6SlhvS0dqVzdqR0N3Qm5GbXZHdzZEQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [www.tmgm.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOei1YdDZqbGpSOFF1N1kzUUdFU1ZSdXhnSENDLWo2cmlEdmhZZkNaVW5NYXR5N1kwd3pUeHFDWEV5RmkyWVVaZ1JiMVBKV0tCT2ZZNndlY19EbkctenVMQ1lOZkdPTXpXMnNyS3ZWX1JIY2ZTTEhoSHJVU09mOWx1WHNnaVNqZTQtQUlKTjJpQW56V0RTVWk5MWM5eVVDMW54d1diVE4yaXdzbEt6SlhvS0dqVzdqR0N3Qm5GbXZHdzZEQQ?oc=5)
+
+---
+
+### [Cip Amerika dalam Dron Iran: Kebimbangan Kawalan Eksport](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOTUzRERVT1Z2Z28yTlZsOUtQNFZ2UFg4WGVaaExicERsMGx5dnZTd1dvUWFpUW9Wd3ptYy1KSVlVTm1PS1ZGMDVBRW1idXVxLTdBekVLT0xST05MTHM3Z2x1WnZDWTZFa2xmOE5BNElISXFUZ096S2RTOWswUzU0TU9IYXBNZy0xUHlTZzJxaw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOTUzRERVT1Z2Z28yTlZsOUtQNFZ2UFg4WGVaaExicERsMGx5dnZTd1dvUWFpUW9Wd3ptYy1KSVlVTm1PS1ZGMDVBRW1idXVxLTdBekVLT0xST05MTHM3Z2x1WnZDWTZFa2xmOE5BNElISXFUZ096S2RTOWswUzU0TU9IYXBNZy0xUHlTZzJxaw?oc=5)
+
+---
 
 ### [Isu Keselamatan Perbankan Dalam Talian Cetus Kebimbangan Dalam Kalangan Rakyat Malaysia](https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2toaEJ3MW9Ka0J6eTU2eTFmS3FiaVF2OUt1TkNuUERyTmx1cC1CU1pkSmlUWVpkbk4yYWVscVk3NlhBaTVjOV83UWZXZVcwQlhrRWdnbWRSWEJ2c0tCRE9xRWwzNURFenNUS0JSZEE1c3duMlNnTFNETlpiTGc1eUh2VVRlQjVMdk1FMF95RDdOblU1OEwtSkVUbWxLaHFWQ0o0RXVvdVhMc0V4YlNPSFFDRUQ4ZndpX0EyblZfYw?oc=5)
 
