@@ -1,7 +1,51 @@
 {
-  "generated": "2026-12-25T01:49:48.598676+00:00",
-  "count": 249,
+  "generated": "2026-12-25T08:09:07.769237+00:00",
+  "count": 251,
   "news": [
+    {
+      "id": "e7d918f65a9b",
+      "title": "Jenis darah dengan risiko penyakit kardiovaskular yang lebih rendah",
+      "published": "2026-12-25T03:23:27+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BblJ1aERkUDc0bVM3ckRvZjNFNzNNSFlIVXQ1dzB2SWJOZ0NJVlJkS1BjbmF0YzIxb2phcnJWZ1pMWlJCemI4Tmdid1BRazl6M2ZnTU1falVDMHh4c2xqaElRVXNSSW9ScFBRdFFVN3o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb6dc2fd0115",
+      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
+      "published": "2026-12-25T03:23:27+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "83614289985a",
       "title": "Mahkamah Belanda larang jualan kaca mata Meta di negara itu atas kebimbangan privasi - Astro Awani",

@@ -604,12 +604,12 @@
     {
       "url": "/news/guaiacol/",
       "title": "Berita berkaitan Guaiacol",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 23
+      "count": 24
     }
   ],
   "/drugs/hydroquinone/": [
@@ -1025,7 +1025,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/salbutamol/",
@@ -1076,12 +1076,12 @@
     {
       "url": "/news/streptokinase/",
       "title": "Berita berkaitan Streptokinase",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cardiovascular-disease/",
       "title": "Berita berkaitan Penyakit kardiovaskular (cardiovascular disease)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/sunitinib/": [
