@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Guaiacol. 1 indikasi diramal."
 permalink: /news/guaiacol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Berita berkaitan Guaiacol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Guaiacol?">
-<strong>Guaiacol</strong> kini mempunyai <strong>23 berita</strong> dan 1 indikasi diramal.
+<strong>Guaiacol</strong> kini mempunyai <strong>24 berita</strong> dan 1 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Guaiacol dengan berita kesiha
 <p><a href="{{ '/drugs/guaiacol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (23)
+## Berita berkaitan (24)
+
+### [Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.](https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">selesema</span>
+
+<span class="news-basis">Kaitan: “selesema” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5)
+
+---
 
 ### [Wabak selesema bermusim meningkat, risiko penyebaran semasa cuti Tet: Pencegahan proaktif untuk mengelakkan pneumonia dan kegagalan pernafasan.](https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFRDWXBUb05mVXo5Z2VzYXA4UkUzR0FucFlnME5oREFBV09LV0lXYlVfZ0t2S00wZkVseE9tY28zQV9HU1FzZ1drOXRsSlhheFlWT2hXME5pWnRoX2tzWjZDNkdpOVYyNFJQWGJFZjdmc3BRYWxLU2VQckdFVzdIckMzT284U2tFOXN2N2xnVnlSWDJwekQySHJtMzdFekI1cXBwY1NjM2VzQ09ER0o2NG5lVUNVekEyR2FHcW5zTQ?oc=5)
 
