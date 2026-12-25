@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Daptomycin. 9 indikasi diramal."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Berita berkaitan Daptomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Daptomycin?">
-<strong>Daptomycin</strong> kini mempunyai <strong>3 berita</strong> dan 9 indikasi diramal.
+<strong>Daptomycin</strong> kini mempunyai <strong>4 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Daptomycin dengan berita kesi
 <p><a href="{{ '/drugs/daptomycin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (4)
+
+### [Hospital Perubatan Tradisional Nghe An: Menggabungkan perubatan Timur dan Barat membantu pesakit osteoartritis lutut meningkatkan mobiliti.](https://news.google.com/rss/articles/CBMizAFBVV95cUxPYXVDckVnNHFOS0RsRHUxN0lhbHFUaFlmODF5LWRDZ2tBRHBoaDVxVU9aQlFmSVhXSGV6ZWw5N21mTnZFYkZkRnItbks1b1Bsei1lYXAyWXJSTUl4UUJIbUo3Y1B2MHJVNEJlNlFFdVhqYTg5ZmlldG45enJZU2thRWlkTW9md2lnVktwUlZ0elhVZlBrMVVzMkFnb3RtSHI4Q1QtRjZraXVjcXhNMjBWV01DR29Mek5QVkhlME1ISDRON0VIaTlMcnJrSEw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Osteoartritis</span>
+
+<span class="news-basis">Kaitan: “Osteoartritis” → indikasi ramalan “Osteoartritis (osteoarthritis)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMizAFBVV95cUxPYXVDckVnNHFOS0RsRHUxN0lhbHFUaFlmODF5LWRDZ2tBRHBoaDVxVU9aQlFmSVhXSGV6ZWw5N21mTnZFYkZkRnItbks1b1Bsei1lYXAyWXJSTUl4UUJIbUo3Y1B2MHJVNEJlNlFFdVhqYTg5ZmlldG45enJZU2thRWlkTW9md2lnVktwUlZ0elhVZlBrMVVzMkFnb3RtSHI4Q1QtRjZraXVjcXhNMjBWV01DR29Mek5QVkhlME1ISDRON0VIaTlMcnJrSEw?oc=5)
+
+---
 
 ### [Punca utama serangan gout akut pada akhir tahun.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1RzZGs0b3pfV21TckswazNRX1hhdnVPMWRrSHhuRlRxYXd1eTgwbURkUUZXeEFBaWJNRzlueGJYeHI2RFNXVDBrc3Q0d2E4VkJXbTZJWmR2clhkV2Rpd2RCWWgzUXcwWWVIV00taUJxdVlTbHdPSVRiVkZxUXBYU1ZGcE5fblJzNWYwQjhB?oc=5)
 

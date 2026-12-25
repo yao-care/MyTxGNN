@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Pregabalin. 6 indikasi diramal."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Berita berkaitan Pregabalin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Pregabalin?">
-<strong>Pregabalin</strong> kini mempunyai <strong>26 berita</strong> dan 6 indikasi diramal.
+<strong>Pregabalin</strong> kini mempunyai <strong>33 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,77 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Pregabalin dengan berita kesi
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (26)
+## Berita berkaitan (33)
+
+### [Mahkamah Belanda larang jualan kaca mata Meta di negara itu atas kebimbangan privasi - Astro Awani](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmk5SDYwbG5XMDB5YXNTTUFZVjl2MTA5V2Y1Uk5jQ2VwYk5FVFpTVEpYS1dOTGEzSHgyNmYtNklRYWF1eWpkblpHM0w5Uld3TURiMkhoSVRLaU1rbjlBQVg4c0ZWN3BmZmpiWGo1UXNsOEZ3UVBVNEF6UG5Db3RkOG03c1ByQ2pybnVaejkwOVVJYlZzdGhySXNiRi0zSWkxRG4wUTVrYnUxSC1XN1JIRFVNSklLbWQxdk5CQ2RjaHVnZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Astro Awani](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmk5SDYwbG5XMDB5YXNTTUFZVjl2MTA5V2Y1Uk5jQ2VwYk5FVFpTVEpYS1dOTGEzSHgyNmYtNklRYWF1eWpkblpHM0w5Uld3TURiMkhoSVRLaU1rbjlBQVg4c0ZWN3BmZmpiWGo1UXNsOEZ3UVBVNEF6UG5Db3RkOG03c1ByQ2pybnVaejkwOVVJYlZzdGhySXNiRi0zSWkxRG4wUTVrYnUxSC1XN1JIRFVNSklLbWQxdk5CQ2RjaHVnZw?oc=5)
+
+---
+
+### [Wilayah Thanh Hoa kekurangan hampir 5,000 guru, dan kebimbangan bahawa pengurangan selanjutnya hanya akan memburukkan lagi kekurangan tersebut.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnpMLWZQTWNfU19mcDdneUl4TjVwNEttZEU4eHAzRUtHcFRSVmxfYUVqeUstVGNuM1FHb0VWODdSUDQxam1UTzhRZEVvcjBhX0hUN1V3cW8tbDRkVHU3NVA5MldCa05lQWt0NHp5SE5mbTN4MzA5SzZULW1DUEltbHR0bUp0elFGd2FiOWZiRE5oN2VC?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnpMLWZQTWNfU19mcDdneUl4TjVwNEttZEU4eHAzRUtHcFRSVmxfYUVqeUstVGNuM1FHb0VWODdSUDQxam1UTzhRZEVvcjBhX0hUN1V3cW8tbDRkVHU3NVA5MldCa05lQWt0NHp5SE5mbTN4MzA5SzZULW1DUEltbHR0bUp0elFGd2FiOWZiRE5oN2VC?oc=5)
+
+---
+
+### [GAC CARE+ Dilancarkan Secara Rasmi di Thailand, Mentakrifkan Semula Mobiliti Tanpa Kebimbangan Sepanjang Kitar Hayat Kenderaan - PR Newswire](https://news.google.com/rss/articles/CBMikwJBVV95cUxPaFdUS3hNYVdLSzVEbE5DaXNhelNZREFfdXZPOWgyMVFCOTRFd0w5Tlh2N0lfWnBzbUE1SjlVaUF5TUFiSUxuZDlmNmlPT3hZOGdxVWVpUGtJRmJyQTNyMDQ2emUxTlJmQXFRR0dKQjdZVEd2TTVTeHJaOUdoTUp3M3c3cTFkNU9XS05YdEpUeDlLamJhU25pcnRkSy1CWDdkeXRLb0FpUFFuZS1FbTIybUkzMUNzdWZxOXFrRFV6YjR0S3JGWWpFeFJ3MGI5Y3BfVFNvdENPUUM5OW9ITktQS1YxTjM5MDRpMzR6SEdqX0FRbldaUzZmWWx6dnVZeUppSF9yOEttZHhldHR0Smozd2U3RQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [PR Newswire](https://news.google.com/rss/articles/CBMikwJBVV95cUxPaFdUS3hNYVdLSzVEbE5DaXNhelNZREFfdXZPOWgyMVFCOTRFd0w5Tlh2N0lfWnBzbUE1SjlVaUF5TUFiSUxuZDlmNmlPT3hZOGdxVWVpUGtJRmJyQTNyMDQ2emUxTlJmQXFRR0dKQjdZVEd2TTVTeHJaOUdoTUp3M3c3cTFkNU9XS05YdEpUeDlLamJhU25pcnRkSy1CWDdkeXRLb0FpUFFuZS1FbTIybUkzMUNzdWZxOXFrRFV6YjR0S3JGWWpFeFJ3MGI5Y3BfVFNvdENPUUM5OW9ITktQS1YxTjM5MDRpMzR6SEdqX0FRbldaUzZmWWx6dnVZeUppSF9yOEttZHhldHR0Smozd2U3RQ?oc=5)
+
+---
+
+### [Pembangunan senjata baharu Rusia menimbulkan kebimbangan khusus di Ukraine.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcE9EV0FyTlZMWnZmek44WnVNRUpyX1NxUEVfTXBaU0tmSXQzUW53RFEyR1FjNGFZMGE0OFRWa1htUUVkSVFybjQ4LWptSkVFenB3M3JQeThvNmtWMFQ2ak1DTElxUEFES0dEWjNjUGFySFo4aFIxeWFtbkFLZ1g5SW1SSE1BVGRGTGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcE9EV0FyTlZMWnZmek44WnVNRUpyX1NxUEVfTXBaU0tmSXQzUW53RFEyR1FjNGFZMGE0OFRWa1htUUVkSVFybjQ4LWptSkVFenB3M3JQeThvNmtWMFQ2ak1DTElxUEFES0dEWjNjUGFySFo4aFIxeWFtbkFLZ1g5SW1SSE1BVGRGTGc?oc=5)
+
+---
+
+### [Menteri Pendidikan dan Latihan bercakap tentang kebimbangan mudah ibu-ibu yang anak-anaknya memasuki darjah satu.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXhxUmRJeVFXdl84YnRpamNZOXp4THN6QVlqdWJqODhaWDBPVVAxTmFFUmhkMHNJWnhFanJHMVV3Y2g5TUpzbm5NQ0pneHE1c2doczE3ODRLa1owdUl5aXc0ZkVxSlpRcFQ3aVlaazlpZmU1b0VhWTdDbWNxNHpqc2FyN21TTGFiUjN0VmI0ZDVpSlJKd1ZQX2pR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXhxUmRJeVFXdl84YnRpamNZOXp4THN6QVlqdWJqODhaWDBPVVAxTmFFUmhkMHNJWnhFanJHMVV3Y2g5TUpzbm5NQ0pneHE1c2doczE3ODRLa1owdUl5aXc0ZkVxSlpRcFQ3aVlaazlpZmU1b0VhWTdDbWNxNHpqc2FyN21TTGFiUjN0VmI0ZDVpSlJKd1ZQX2pR?oc=5)
+
+---
+
+### [Harga minyak dunia kekal stabil di tengah-tengah kebimbangan mengenai kenaikan kos.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmM4OEl6UVZHMC05SFFNeDVlUF9KUjdLZlRabk9pYXpOeFBsUE5mNXBkakJsYWF6V0IybWN5anRRSWNOQlQ5RU04RlBGZTQwWmFxMXlkczlLMkRRbDM5VG04UHJTbzRCdHNYMmdTakZyTlBYcHdJNEI1dkdQWEx6R3h4aWZxaHdPX21uclZWQnhhYjZWSXRZ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmM4OEl6UVZHMC05SFFNeDVlUF9KUjdLZlRabk9pYXpOeFBsUE5mNXBkakJsYWF6V0IybWN5anRRSWNOQlQ5RU04RlBGZTQwWmFxMXlkczlLMkRRbDM5VG04UHJTbzRCdHNYMmdTakZyTlBYcHdJNEI1dkdQWEx6R3h4aWZxaHdPX21uclZWQnhhYjZWSXRZ?oc=5)
+
+---
+
+### [Kualiti infrastruktur pengangkutan: Satu kebimbangan berterusan!](https://news.google.com/rss/articles/CBMif0FVX3lxTE9mZGViXzlwS1hPR2REODViSkcxbnMzckZDUXh3ZS1IMERnTFI4eV9ZckJxajBuaVlqb1htOTVIYnkwemk1VGZxd1FRd0ZpdDB2NXh5a3N3R3h0RHVkQ3RuSHRObHNfZjlGQVVCUmRramZzWWNmRjVmdFRTbURuWU0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE9mZGViXzlwS1hPR2REODViSkcxbnMzckZDUXh3ZS1IMERnTFI4eV9ZckJxajBuaVlqb1htOTVIYnkwemk1VGZxd1FRd0ZpdDB2NXh5a3N3R3h0RHVkQ3RuSHRObHNfZjlGQVVCUmRramZzWWNmRjVmdFRTbURuWU0?oc=5)
+
+---
 
 ### [Saham Asia bergerak bercampur-campur apabila kebimbangan terhadap rang undang-undang cip mengimbangi pemulihan saham AI](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOei1YdDZqbGpSOFF1N1kzUUdFU1ZSdXhnSENDLWo2cmlEdmhZZkNaVW5NYXR5N1kwd3pUeHFDWEV5RmkyWVVaZ1JiMVBKV0tCT2ZZNndlY19EbkctenVMQ1lOZkdPTXpXMnNyS3ZWX1JIY2ZTTEhoSHJVU09mOWx1WHNnaVNqZTQtQUlKTjJpQW56V0RTVWk5MWM5eVVDMW54d1diVE4yaXdzbEt6SlhvS0dqVzdqR0N3Qm5GbXZHdzZEQQ?oc=5)
 

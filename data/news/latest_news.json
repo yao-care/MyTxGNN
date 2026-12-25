@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24T21:30:53.473505",
+  "fetched": "2026-12-25T01:48:21.082651",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 10,
   "items": [
     {
       "title": "Muslim Medical Group Admits Female Circumcision Has No Health Benefits",
@@ -105,18 +105,6 @@
       "published": "2026-12-23T05:55:14",
       "summary": "Contract pharmacists can apply for permanent posts through a new Grade UF10 entry route from Q2 2027. MOH has 3,247 contract pharmacists and 352 reserve candidates awaiting permanent appointments. The post MOH Opens Permanent UF10 Route For Contract Pharmacists appeared first on CodeBlue .",
       "keywords_matched": []
-    },
-    {
-      "title": "Health Ministry urges public to check doctors’ status, clinics to tighten locum screening",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/24/health-ministry-urges-public-to-check-doctors-status-clinics-to-tighten-locum-screening/248368",
-      "source": "Malay Mail",
-      "published": "2026-12-24T09:08:00",
-      "summary": "PUTRAJAYA, Dec 24 — Members of the public are advised to verify the registration status of medical practitioners through...",
-      "keywords_matched": [
-        "health",
-        "medical",
-        "doctor"
-      ]
     }
   ]
 }

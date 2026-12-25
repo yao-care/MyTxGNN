@@ -71,6 +71,18 @@
       "count": 50
     }
   ],
+  "/drugs/azathioprine/": [
+    {
+      "url": "/news/azathioprine/",
+      "title": "Berita berkaitan Azathioprine",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Berita berkaitan Osteoartritis (osteoarthritis)",
+      "count": 1
+    }
+  ],
   "/drugs/baclofen/": [
     {
       "url": "/news/baclofen/",
@@ -261,6 +273,18 @@
       "count": 1
     }
   ],
+  "/drugs/clopidogrel/": [
+    {
+      "url": "/news/clopidogrel/",
+      "title": "Berita berkaitan Clopidogrel",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Berita berkaitan Osteoartritis (osteoarthritis)",
+      "count": 1
+    }
+  ],
   "/drugs/clozapine/": [
     {
       "url": "/news/clozapine/",
@@ -318,12 +342,17 @@
     {
       "url": "/news/daptomycin/",
       "title": "Berita berkaitan Daptomycin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/gout/",
       "title": "Berita berkaitan gout",
       "count": 3
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Berita berkaitan Osteoartritis (osteoarthritis)",
+      "count": 1
     }
   ],
   "/drugs/dasatinib/": [
@@ -626,20 +655,44 @@
       "count": 2
     }
   ],
+  "/drugs/iodixanol/": [
+    {
+      "url": "/news/iodixanol/",
+      "title": "Berita berkaitan Iodixanol",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Berita berkaitan Osteoartritis (osteoarthritis)",
+      "count": 1
+    }
+  ],
   "/drugs/iohexol/": [
     {
       "url": "/news/iohexol/",
       "title": "Berita berkaitan Iohexol",
-      "count": 27
+      "count": 34
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 26
+      "count": 33
     },
     {
       "url": "/news/insomnia/",
       "title": "Berita berkaitan insomnia",
+      "count": 1
+    }
+  ],
+  "/drugs/iopromide/": [
+    {
+      "url": "/news/iopromide/",
+      "title": "Berita berkaitan Iopromide",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Berita berkaitan Osteoartritis (osteoarthritis)",
       "count": 1
     }
   ],
@@ -735,6 +788,18 @@
       "url": "/news/cancer/",
       "title": "Berita berkaitan barah (cancer)",
       "count": 50
+    }
+  ],
+  "/drugs/mesalazine/": [
+    {
+      "url": "/news/mesalazine/",
+      "title": "Berita berkaitan Mesalazine",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Berita berkaitan Osteoartritis (osteoarthritis)",
+      "count": 1
     }
   ],
   "/drugs/methylphenidate/": [
@@ -837,12 +902,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Berita berkaitan Pregabalin",
-      "count": 26
+      "count": 33
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 26
+      "count": 33
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -1064,6 +1129,18 @@
     {
       "url": "/news/vascular-disease/",
       "title": "Berita berkaitan penyakit vaskular (vascular disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/tretinoin/": [
+    {
+      "url": "/news/tretinoin/",
+      "title": "Berita berkaitan Tretinoin",
+      "count": 1
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "Berita berkaitan Osteoartritis (osteoarthritis)",
       "count": 1
     }
   ],
