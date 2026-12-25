@@ -1,239 +1,473 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-25T16:51:14.931119+00:00",
-  "count": 13,
+  "fetched_at": "2026-12-25T22:11:09.410665+00:00",
+  "count": 31,
   "queries": [
-    "conjunctivitis",
-    "croup",
-    "demam berdarah Omsk",
-    "demam kepialu",
-    "demam kura",
-    "demam paya",
-    "demam selesema",
-    "demam tifoid",
-    "demensia Lewy body",
-    "demensia badan Lewy",
-    "dermatitis kontak",
-    "dermatitis pekerjaan",
-    "dermatitis seborea",
-    "dermatitis seboreik",
-    "detasmen vitreus",
-    "diabetes insipidus nefrogenik",
-    "disentri amebik",
-    "disentri amuba",
-    "disfungsi ovari",
-    "disgerminoma ovari",
-    "displasia akromesomelik jenis Campailla Martinelli",
-    "distimia",
-    "duodenal ulcer",
-    "ekinokokosis",
-    "eksostosis",
-    "ektasia vaskular",
-    "ekzema kontak",
-    "empiema",
-    "endomiometritis",
-    "ensefalitis Rasmussen",
-    "ensefalopati Wernicke",
-    "epidermolisis bulosa junctional",
-    "erectile dysfunction",
-    "eritroblastosis fetalis",
-    "exanthem",
-    "faringitis",
-    "fasioliasis",
-    "fenomena Raynaud",
-    "fibromialgia",
-    "fobia",
-    "gamopati monoklonal",
-    "gangguan bipolar",
-    "gangguan defisit perhatian dan hiperaktiviti",
-    "gangguan fobia",
-    "gangguan kebimbangan",
-    "gangguan keresahan",
-    "gangguan kitaran urea",
-    "gangguan kongenital glikosilasi dengan fukosilasi cacat",
-    "gangguan neurotik",
-    "gangguan personaliti bergantung",
-    "gangguan personaliti narsisistik",
-    "gangguan personaliti paranoid",
-    "gangguan personaliti skizoid",
-    "gangguan personaliti skizotipal",
-    "gangguan psikotik",
-    "gangguan sakit kepala",
-    "gangguan skizofreniform",
-    "gangguan tik kronik",
-    "ganglioneuroblastoma",
-    "gingivitis kronik"
+    "serangan jantung",
+    "siatika",
+    "sindrom Aarskog",
+    "sindrom Lesch-Nyhan",
+    "sindrom Malan",
+    "sindrom May-Thurner",
+    "sindrom Ohdo",
+    "sindrom PAPA",
+    "sindrom Pendred",
+    "sindrom Phelan-McDermid",
+    "sindrom Potter",
+    "sindrom Sezary",
+    "sindrom Sjogren",
+    "sindrom WHIM",
+    "sindrom Wernicke-Korsakoff",
+    "sindrom faciodigitogenital",
+    "sindrom hepatopulmonari",
+    "sindrom kaki gelisah",
+    "sindrom kalsium-alkali",
+    "sindrom kanser payudara dan ovari keturunan",
+    "sindrom mata kering",
+    "sindrom mielodisplastik tidak terklasifikasi",
+    "sindrom mikrodelesi 16p11.2",
+    "sindrom mikroftalmia kolobomatus-displasia rizomelik",
+    "sindrom nefrotik",
+    "sindrom orang kaku",
+    "sindrom orang kaku klasik",
+    "sindrom progeria-ketinggian pendek-nevus berpigmen",
+    "sindrom sinus sakit",
+    "sindrom susu-alkali",
+    "sindrom takikardia ortostatik postural",
+    "sinusitis kronik",
+    "sirosis hati akibat hepatitis C",
+    "sista dermoid",
+    "sista duktus tiroglosal",
+    "sista odontogenik",
+    "sistinosis",
+    "skistosomiasis kencing",
+    "skizofrenia",
+    "skizofrenia rintang rawatan",
+    "skleroderma meresap",
+    "sklerosis berbilang",
+    "sklerosis berbilang berulang-remisi",
+    "sklerosis lateral amiotrofik",
+    "spondilitis ankilosis",
+    "spondilosis serviks",
+    "stenosis spinal lumbar",
+    "stenosis trakea",
+    "stenosis tulang belakang lumbar",
+    "strok batang otak",
+    "strok iskemia",
+    "subarachnoid hemorrhage",
+    "subjenis karsinoma payudara seakan-normal",
+    "sumbatan duodenum",
+    "sumbatan usus",
+    "tag kulit",
+    "takikardia ventrikel",
+    "takikardia ventrikular",
+    "talasemia beta sel sabit",
+    "tekanan darah rendah"
   ],
-  "failed": 4,
+  "failed": 0,
   "news": [
     {
-      "id": "779c924e259a",
-      "title": "Influenza: Lapan kluster Direkodkan, Kadar Jangkitan Menurun Di Terengganu - TRDI.my",
-      "published": "2026-12-20T22:07:54+00:00",
-      "summary": "Influenza: Lapan kluster Direkodkan, Kadar Jangkitan Menurun Di Terengganu&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnBxdFN4czNsN1dTcUt6NEpfYWNobWtKTktsYUxpdV9VQ0dRdnRhSk94bXFIT2hiN2xpbnpWdWFEcEgzWFRzV25jc1g5d0xlSHRBeFRyOXZpQVRGOVkyZGx2SXU0aUx4djBjOXQzdDl6ZzhLcGk3SHZHS3ZaaG5rTTVKRWRsSV84TDRLTmVtMm9Pdw?oc=5"
-        }
-      ],
-      "query": "demam selesema"
-    },
-    {
-      "id": "b4fabffba2e5",
-      "title": "Bandar Raya Ho Chi Minh mengalami pagi yang sejuk dan petang yang panas: Bagaimana untuk mengelakkan diri daripada jatuh sakit? - Vietnam.vn",
-      "published": "2026-12-23T09:11:59+00:00",
-      "summary": "Bandar Raya Ho Chi Minh mengalami pagi yang sejuk dan petang yang panas: Bagaimana untuk mengelakkan diri daripada jatuh sakit?&nbsp;&nbsp;Vietnam.vn",
+      "id": "f105767e2ec2",
+      "title": "Mengalami sakit dada yang teruk, lelaki berusia 60 tahun itu mengalami serangan jantung dalam perjalanan ke bilik kecemasan. - Vietnam.vn",
+      "published": "2026-12-24T06:50:23+00:00",
+      "summary": "Mengalami sakit dada yang teruk, lelaki berusia 60 tahun itu mengalami serangan jantung dalam perjalanan ke bilik kecemasan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2QwTUdPVHdkc251Z0tacU1rVEVDampiSGRXVzV3VG5RVlprVUJNRzhuS0FETnFIMjR2NW8tQjFoeVdCaW1HMFZqQThrR0h2YUZZeExfT3hBZkc4bm91SlhnUnNxYk5ZM29yd095dWs0eURYMlVMMUlsaElvRi1nOWpIVWNndzFCNUNuVGR3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYkZubnJRTnZ3bFE2UkRWZnhBMG8zUXlpcFVoWnpCMlZic083Ukxfd2dMY3FVMHktSWYyS2NJYVk4dFhqd0Fsa3JkSWVjeXp3UG9ObmdzaExad0VxajZ0M0ZLYWNTQVhJbHVyZ21oRVlNZHZYSmtSNlZPUlRRTFNDTGhzV0lGZU9WV1JVU1dIaUtqUl9FRnRBMS1nQXlDdw?oc=5"
         }
       ],
-      "query": "faringitis"
+      "query": "serangan jantung"
     },
     {
-      "id": "047566e7b84e",
-      "title": "Serie A: Pengulas Itali persoal Luis Henrique: Dia ada banyak kelemahan sebagai pemain - 懂球帝",
-      "published": "2026-12-22T14:29:00+00:00",
-      "summary": "Serie A: Pengulas Itali persoal Luis Henrique: Dia ada banyak kelemahan sebagai pemain&nbsp;&nbsp;懂球帝",
+      "id": "94feae43df3d",
+      "title": "Afonso Figueiredo Dikejarkan Ke Hospital Selepas Alami Serangan Jantung - Siakap Keli",
+      "published": "2026-12-24T06:19:48+00:00",
+      "summary": "Afonso Figueiredo Dikejarkan Ke Hospital Selepas Alami Serangan Jantung&nbsp;&nbsp;Siakap Keli",
       "sources": [
         {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkamxLUV9jdm9SWk9LT09xemwwV1R5dzV4VWhhbGoweWgwYWswMjFuVzE0WlhPSWtidEpMY0hkV3FBdWx6WDRpdFM5OE16Nm1UdXAwaHp5aw?oc=5"
+          "name": "Siakap Keli",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kMS1WekwxZHFqWGRWUmVJOHFXejl0Sk5pUkJnclNFZFF1VlIzLXJHOTZaNnpCbl9aNnlwaDI3WTQ0N2FlLVMyT3VtS2FOazRPRW9JQVZPRlBHQmlEWWNpQnZTdmtURGVUR1R2d19CU19udjVRTVVPQ2pqVE5mdw?oc=5"
         }
       ],
-      "query": "fobia"
+      "query": "serangan jantung"
     },
     {
-      "id": "3d940732a533",
-      "title": "Sky Sports: Beberapa kelab Liga Perdana Inggeris buat pertanyaan awal untuk Marcus Thuram - 懂球帝",
-      "published": "2026-12-22T12:59:00+00:00",
-      "summary": "Sky Sports: Beberapa kelab Liga Perdana Inggeris buat pertanyaan awal untuk Marcus Thuram&nbsp;&nbsp;懂球帝",
+      "id": "082066e0ee53",
+      "title": "Bayi lelaki berusia dua bulan diselamatkan selepas mengalami sista kongenital yang koyak dan dua serangan jantung. - Vietnam.vn",
+      "published": "2026-12-24T05:34:03+00:00",
+      "summary": "Bayi lelaki berusia dua bulan diselamatkan selepas mengalami sista kongenital yang koyak dan dua serangan jantung.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84SzU0MjdRMFE4MFFJVzcwWV9mYTJTekZ0WG12RUI0bms3RVdySGp6OXpGUzY3SllPU3lLS1FwU3UtWjFobnprN1RSZGVMQjBfM2NTR3o0aw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3BGeHJoMF9TeUY2X0RRWG4zTTZtTG9qVDZoUXJlQXltN2ZDVU5Ndk42bGRlUDZRV2Fud1J6TzhrN2tUdzZ4Z19xakJWSGtLZ1U4ejhEdHlxdFotWTdOVkJGdTlqaEtLN2EtNUlwY3RVc2VvTzM3VDBGdVNVaXo0bUpDRnlvbHMyWHphUjZBVFk?oc=5"
         }
       ],
-      "query": "fobia"
+      "query": "serangan jantung"
     },
     {
-      "id": "5caf818bb457",
-      "title": "Transfermarkt Jelaskan Kenaikan Nilai Pio Esposito: Rebut Peluang dan Buktikan Potensi Bersama Itali - 懂球帝",
-      "published": "2026-12-22T12:09:00+00:00",
-      "summary": "Transfermarkt Jelaskan Kenaikan Nilai Pio Esposito: Rebut Peluang dan Buktikan Potensi Bersama Itali&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmTm5ILWtXRmNOT2FxUmhLa3NUajlXOHdBSEllRlZxOEViZHc4NXNCWXdiTzR0RmgxQmgzM1RwR0p6enYxQjFrc3V6RVRMcXQ3OWEzM1psUQ?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "cdac91938462",
-      "title": "CEO Serie A: Inter dan Lazio terbaik setakat ini, bakal sajikan final hebat - 懂球帝",
-      "published": "2026-12-22T11:28:00+00:00",
-      "summary": "CEO Serie A: Inter dan Lazio terbaik setakat ini, bakal sajikan final hebat&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVUVhRnlGelc4cmV0TmFuS1hvZWVQRW1XQ1VLRXF3ZXdtUGdKTFRNS2gxdWJaRnF3dVRhTXlpRWE2b041a09MU2p6WUVKTEdXT2lBVFB4dw?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "8709d621bab9",
-      "title": "Chelsea bolos 27 gol dalam 15 perlawanan Liga Perdana Inggeris, tercicir di tangga bawah statistik pertahanan utama - 懂球帝",
-      "published": "2026-12-22T09:31:00+00:00",
-      "summary": "Chelsea bolos 27 gol dalam 15 perlawanan Liga Perdana Inggeris, tercicir di tangga bawah statistik pertahanan utama&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01SXVqMXBXZVJ1TDJIQmhIdms5Wmp3aHpkMUIwMVZxamJaWC1XUnRvSk5mYlVMOExzS21tUzV0cjF4b19fM3k5b0RfNmRmcVEzUkNtQkhPNA?oc=5"
-        }
-      ],
-      "query": "fobia"
-    },
-    {
-      "id": "3e01df2bc604",
-      "title": "Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar - Malaysia Tribune",
-      "published": "2026-12-24T18:04:28+00:00",
-      "summary": "Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar&nbsp;&nbsp;Malaysia Tribune",
+      "id": "ac97eba7bdc7",
+      "title": "Bekas pemain bola sepak Portugal rebah akibat serangan jantung ketika latihan - Malaysia Tribune",
+      "published": "2026-12-24T03:00:14+00:00",
+      "summary": "Bekas pemain bola sepak Portugal rebah akibat serangan jantung ketika latihan&nbsp;&nbsp;Malaysia Tribune",
       "sources": [
         {
           "name": "Malaysia Tribune",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3FiRWk3X3RPbEVjOGJjSTNLRGQ4VEM5YkNTbWY3bjVVbDhtU3FMQ1M1RjYxVU9vdUt2MWtoekhBUGpqN0gtX2tLYUVWQ0ZkM3JiRWJ4aFFGT1lEUV9wd192Ty0zcEk3aXZPRjUzWjhQc3BOdV9PRXY1MWloS0dWMlFTTGU1ZjhoakdwTmNub2VWMm8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc1Q5UlhmVEpCMEdvVWw1N3ptS1NINWU2Njd1NkMyNUYxWWE5Z3RjeGs1MFdTVlRWMUlMTW1qN1NPQjVCcXZ0cHhVYUV6QkRTSTdvTUdFYVZtMnYtbC04NHJ6ajVxelh3NjMwaGhJMjRqXzFDWVZ0THFnM04zM1c2QzdUb0NWOTYwbWkzR01qYmM1NlREUk1vQnZqOVc3MW5RRDVzSnB5NTJ1WUE?oc=5"
         }
       ],
-      "query": "gangguan bipolar"
+      "query": "serangan jantung"
     },
     {
-      "id": "1a82b8a9ba34",
-      "title": "‘Mama, tolong jangan tinggalkan Ariff’ - Kosmo Online",
-      "published": "2026-12-23T00:40:00+00:00",
-      "summary": "‘Mama, tolong jangan tinggalkan Ariff’&nbsp;&nbsp;Kosmo Online",
+      "id": "762f1a7c2443",
+      "title": "Cemas! Afonso Figueiredo dikejarkan ke hospital akibat serangan jantung ketika kendali latihan - Stadium Astro",
+      "published": "2026-12-24T02:12:00+00:00",
+      "summary": "Cemas! Afonso Figueiredo dikejarkan ke hospital akibat serangan jantung ketika kendali latihan&nbsp;&nbsp;Stadium Astro",
       "sources": [
         {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYU0hfZDkxY0FNTDFfOWZsemtUTWowRU1LMGtsSUR4V19mb3FtLTcyb0h5SGRSWEVFWEN6TTdLV2JZSHI0dF9iSUllNjFwblFRRVYwYUkybWo2a1NjNUh5VHhNUzFfZWUzbklkY0tlQ05oeXQ0SkpPY2FKckY?oc=5"
+          "name": "Stadium Astro",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYnphVjhRVWpsY0E2dGIyRmhwX0k2TTNGSkhwS05LbVhSQVI4bFVPOTJjbFVTSUo5aDFLMy0yYWZZa2tRLTQtbVp0YkZvYV9qTG9EbDZfZVI2cFltWS1aanBFX2psWFJjd25hbE1WN0ZnU3FLU1JBSkN1X2l0SENFNUlxbm1tVy1YdVZPZy1Tcy12SWtNeW12d0J5ZDRWVjY1R2NVMjVMakEyaU4wejZlazZxR3hKYXd5Sy1MeWNQNDB5Zw?oc=5"
         }
       ],
-      "query": "gangguan bipolar"
+      "query": "serangan jantung"
     },
     {
-      "id": "114dde192858",
-      "title": "Video Elfira Loy Kembali Tular, Pernah Alami GAD, Akui Pentingnya Ibu Cukup Rehat - Pa&Ma",
-      "published": "2026-12-23T04:04:27+00:00",
-      "summary": "Video Elfira Loy Kembali Tular, Pernah Alami GAD, Akui Pentingnya Ibu Cukup Rehat&nbsp;&nbsp;Pa&amp;Ma",
-      "sources": [
-        {
-          "name": "Pa&Ma",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLXhaVVBLVndha05XZktUOUlHRzhTTlJQeVhtUlIzckN6M3lWa1hEZmNoTnpvN3hoZzYzOTRvWnp3VHEyNUVtX1JfcnRtNFAtVVJuZl8tSEx6UFE5Uk5idXFTejVMMkdfU3VhYUt5Z1gxZFR3R19TWVhPelR2b3ZSSEFNSVRpZkZOcUxhdC1EWjFUeTZFZ1M2ZmJ5eHc1c0E4RGVobkRlRXVaUDQ?oc=5"
-        }
-      ],
-      "query": "gangguan kebimbangan"
-    },
-    {
-      "id": "87de5fa17d6f",
-      "title": "Insiden kejar-mengejar bas di CTE: Pakar gesa penilaian kesihatan mental lebih menyeluruh bagi pemandu vokasional - BERITA Mediacorp",
-      "published": "2026-12-24T15:52:05+00:00",
-      "summary": "Insiden kejar-mengejar bas di CTE: Pakar gesa penilaian kesihatan mental lebih menyeluruh bagi pemandu vokasional&nbsp;&nbsp;BERITA Mediacorp",
-      "sources": [
-        {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSERleU8zbnAyQ0RzaVV2eDNNa19UanNGQlpqa1ZzZkhtZ2lfbDBfV21pXzM4VnhqZXhGOHVDaHdZeTV5TU1RdzFndDBOUXJiWmpmNEJydTN0OFNMZDk3LTFEcWFNXzc4MlN6MmdWVlNUWER1VEw4ZXBDVXZKc2VUQ0QxQjRaaWlZUzhaWTBPU19vZGVPTkdvOV85ZldQMkR2MWJKODJTWG5nTjdZMHFWZE11VDN2T3BENm8xLUZVeHJ2R09YcjZyUmx3LXdPOFNmSjVlemlmOHlMb1hzQkVpeGRCY1NRSFpFenNRRmNjRQ?oc=5"
-        }
-      ],
-      "query": "gangguan keresahan"
-    },
-    {
-      "id": "e8d51c141b4e",
-      "title": "Kajian mendapati terdapat kaitan antara glukosa dan tekanan. - Vietnam.vn",
-      "published": "2026-12-23T08:50:13+00:00",
-      "summary": "Kajian mendapati terdapat kaitan antara glukosa dan tekanan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4690124aa27c",
+      "title": "Bayi berusia dua bulan mengalami dua serangan jantung akibat sista paru-paru yang pecah. - Vietnam.vn",
+      "published": "2026-12-24T00:51:26+00:00",
+      "summary": "Bayi berusia dua bulan mengalami dua serangan jantung akibat sista paru-paru yang pecah.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNck14dUtPU05kazVrZWxCN3N0eWNiMlpwdC0tTmlTU0d4cTA5dWU2MEpQSkdVY3NsYmhGRVlHNTlBQmJSTF82RnZmVkcycWg3TDZzaF8yYUFFb25FRjE2aHRUb1Y0S3Zpc1cyNXBuaV95ejdodlJHa2V4ZVdKdUszbzNjSHBvWHc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPelQzRGxWRndFZzVGWk1BRHhDNVZMOUlrbVIzVEJPbFRnTGE5dmttTFFaeWo4Vk1DQ194Qzc4SE9qYVhDWDBSLVdVYzJ1bHNNNmVlOUJqNmtNcC1XOXY2RjBCaUlsWXpYOFNsaXRTc0M3Vy1zbmN5aHZPenFRWGhTNFpQbUljZw?oc=5"
         }
       ],
-      "query": "gangguan keresahan"
+      "query": "serangan jantung"
     },
     {
-      "id": "dd43bb5815b4",
-      "title": "Bimbang tertuduh larikan diri, jaminan remaja Bangladesh digandakan kepada RM30,000 - Astro Awani",
-      "published": "2026-12-23T06:15:00+00:00",
-      "summary": "Bimbang tertuduh larikan diri, jaminan remaja Bangladesh digandakan kepada RM30,000&nbsp;&nbsp;Astro Awani",
+      "id": "e4d207fff940",
+      "title": "Sianosis, kegagalan pernafasan, pneumotoraks, serangan jantung pada bayi berusia 2 bulan. - Vietnam.vn",
+      "published": "2026-12-23T08:50:12+00:00",
+      "summary": "Sianosis, kegagalan pernafasan, pneumotoraks, serangan jantung pada bayi berusia 2 bulan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLU9Fd0R3NTFHYVk4ZkRtaVQ2SzN1ejkxSEFqbTk2Q3laSzBFcGt2bHhxMk5UWnk1UlNmancxNUhjUEpLeEFVYkZKZHVzVjVWNW01UzU4aXZmZTkzMldqX1N4VUxBaktzUjUwSXY4Mks0Y0p6d3hTZlpTc0x3cGUwcGdIaGFSOTZwQm9fVW0ya0ZMSUdL?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "02b4f411681f",
+      "title": "Hazama Ditahan Di Wad, Degupan Jantung Tidak Stabil Akibat Ubat Kolestrol - Budiey",
+      "published": "2026-12-19T15:27:11+00:00",
+      "summary": "Hazama Ditahan Di Wad, Degupan Jantung Tidak Stabil Akibat Ubat Kolestrol&nbsp;&nbsp;Budiey",
+      "sources": [
+        {
+          "name": "Budiey",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTGV3emVyY0J3Q0xVQ19QVVNYU1BUMjQxOFcwVWFYN2x5UjdHUmlXWWFsMXl2Ymg4OUoxbXhBNjBacHFCbFZZUHRUR0R5VVE3bENUMElUalVqazhLeGkyT21tcWlJWlJkbkQ0NjNGdnJ1aDdpU3FaZ0UzdFFEYWNsMnNtbWpoMGRkQTRERExsU2lXZw?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "3f06873b4811",
+      "title": "- Adakah Anak Anda “Kekok” atau Mungkin Ia Tanda Masalah Neurologi? - Bernama",
+      "published": "2026-12-22T02:32:00+00:00",
+      "summary": "- Adakah Anak Anda “Kekok” atau Mungkin Ia Tanda Masalah Neurologi?&nbsp;&nbsp;Bernama",
+      "sources": [
+        {
+          "name": "Bernama",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLa3NHcEJlT1ctM1NBbEdVelhzMFRMNmtWbm1ZUWFrR3dDVU5OS25UZVlIeUl1cHRoOGlmaVYycjlkSlZmMzZNREs3SXlpZWlGTDBUY3RKb0cyNG5lczgtT1hiWGk1LTd6?oc=5"
+        }
+      ],
+      "query": "sindrom Lesch-Nyhan"
+    },
+    {
+      "id": "6f1eff4e7db2",
+      "title": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat. - Vietnam.vn",
+      "published": "2026-12-23T22:22:06+00:00",
+      "summary": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5"
+        }
+      ],
+      "query": "sindrom kaki gelisah"
+    },
+    {
+      "id": "2dddbcb73a0a",
+      "title": "Selama lebih 40 tahun, doktor ini telah memelihara peranan suci keibuan bagi wanita. - Vietnam.vn",
+      "published": "2026-12-24T13:58:58+00:00",
+      "summary": "Selama lebih 40 tahun, doktor ini telah memelihara peranan suci keibuan bagi wanita.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ2FIU2U5blc0ZWc3djVMWEZQQ2VUWk82em1PSVhORGlGZTZ1Y2xwdmdCcmdjdGFmRFZITV9YeTFjZWFlMzF4VXBJaVprWXRxMUFIV055R1hPdGFUN0JVSmJBdEVoYlV6NlV0SDRLdXdOQVAwdE1uSXg2TUFfTjU2NmJVRXVsOGhJUVJ2SThjbw?oc=5"
+        }
+      ],
+      "query": "sista dermoid"
+    },
+    {
+      "id": "daa737bad9f2",
+      "title": "Penyakit mental bukan beban seumur hidup, berpotensi pulih - Pakar - Astro Awani",
+      "published": "2026-12-21T21:00:00+00:00",
+      "summary": "Penyakit mental bukan beban seumur hidup, berpotensi pulih - Pakar&nbsp;&nbsp;Astro Awani",
       "sources": [
         {
           "name": "Astro Awani",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1dBN1ZaU0FURF9RdThvNFplT0dyQ3MwRDM1MUhFN29NblB2OXVRaWdkei1CTUlJY3JiTVhLa3NjazI2dUVsRzNqa09TYTRXVUtIWXF3eGxLTEQyX1YzNGV1NE5oUlFjbzlKUFk1YUJ3bkdnemY0RHgtZFFqbGk5cGlYUnh2b3liX1lpcnZIY3M2RlRTS1hLQko0NkZqSmFEaTRlTXQtNERUZDJzZUs4eUlNb0l2QklKY0hvQTloekFqdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSWljelI3U0NLSEVNUHQyM1VXX3lTaG9ma2tWcTFpRzZLVEUyc203Z3BmT3FsRkd6dThBdVNSMzM5OUVGZkR2dm80WDY4X0lEeE5kdzlULVR0dm1tcEhJWkUzdXNVbHpfMkZYdG5VangxbF9nOGt3cDAtZ3FQT2hLcENBMDIteDZNQUNhM0o2SGFhd2xuVDdCVFU0Zmh6M0RBOENwWlI2ZFNlSkxLSUE?oc=5"
         }
       ],
-      "query": "gangguan keresahan"
+      "query": "skizofrenia"
+    },
+    {
+      "id": "dcf52513ab17",
+      "title": "Nikotin dari perspektif saintifik: Daripada aplikasinya dalam perubatan kepada dasar pengurusan berasaskan risiko di AS. - Vietnam.vn",
+      "published": "2026-12-21T17:33:58+00:00",
+      "summary": "Nikotin dari perspektif saintifik: Daripada aplikasinya dalam perubatan kepada dasar pengurusan berasaskan risiko di AS.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSGFmUFVCVlMyNTliYndMWWhWVmtnT2U3ei1GMC1oMWlwSGFmWFItSWU1WnNobmFxa1FnaGY4S0FCNUxUSTAxeEV1M3VBT2l3bHRwbzRic2xiXzVLQjVHcUgyeDNVbERCYWpyTnBFTkozT1ZuX3gwTnlEWlN0bUQxMWNzc29DdUFFVHo2bWoyRTFaNDBMcWFuUk1vcUYxRkRITjdTQV9ldWl2VFhCTVRxcUZ1RHFCZHBxdzUtM3o2Q2tyODNvbkFnRjROMmhvUEJY?oc=5"
+        }
+      ],
+      "query": "skizofrenia"
+    },
+    {
+      "id": "fb266dd3dc75",
+      "title": "Pelakon Bruce Willis secara beransur-ansur kehilangan keupayaannya untuk bercakap. - Vietnam.vn",
+      "published": "2026-12-25T02:54:30+00:00",
+      "summary": "Pelakon Bruce Willis secara beransur-ansur kehilangan keupayaannya untuk bercakap.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zOGtJQVJnUEtsTXVXaWxKQWtlRWhTWGdBV0pQbDBDU1doWlAtTHRJbFBkZnFuNWZ1X1hUR2dmc2JnaXhmNl9NQ1dnU3pXZmpFeExLRkZaN1R5MUVQd2dMeUloeUxfcDRJRTRkYmdRREt3RlpE?oc=5"
+        }
+      ],
+      "query": "sklerosis berbilang"
+    },
+    {
+      "id": "2bf6714dff91",
+      "title": "Pusat Perubatan Chau Phu menggunakan pengimbas CT 32 keping. - Vietnam.vn",
+      "published": "2026-12-25T14:28:56+00:00",
+      "summary": "Pusat Perubatan Chau Phu menggunakan pengimbas CT 32 keping.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOelNEUXdCZnF0blVyckR5VDBuU2JoaXI3RmZWRUFyVVhMaFdIWVNUc1RqdkRlRXlTeGVCOElRQlZIYUxqUGEtZFlrbms1X05ybHlEUnRvWk81RVozR3pKa01TanB1NjNoejNsdzhtY0tMN0oyR1F6bGdLNkJwZjc4ME9acF9zSlk0QUJ3?oc=5"
+        }
+      ],
+      "query": "strok iskemia"
+    },
+    {
+      "id": "fb6dc2fd0115",
+      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa. - Vietnam.vn",
+      "published": "2026-12-25T03:23:27+00:00",
+      "summary": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
+        }
+      ],
+      "query": "strok iskemia"
+    },
+    {
+      "id": "ef50aff32aaa",
+      "title": "Profesor Madya di Hospital Bach Mai memberi amaran tentang 5 penyakit berbahaya semasa musim sejuk. - Vietnam.vn",
+      "published": "2026-12-24T23:21:03+00:00",
+      "summary": "Profesor Madya di Hospital Bach Mai memberi amaran tentang 5 penyakit berbahaya semasa musim sejuk.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUZpY0lSRXJZQndmREdSSV9pMXFCYUwzcTVrbTlVU2dSMEJaWmUtam1OaE5fMmhhR2hrbVd2M1lYdFZtNkR3ZnZmY19nZFpCUDVzX2VZb1psWDR2R2ZCamRaeWV2UjRuX1B4TDBRVkljc0dLbnpGbUNveDZrMGtFTEhOcGdCaWNPejd6alF4X3RWa25oM21ZZlAtQVc?oc=5"
+        }
+      ],
+      "query": "strok iskemia"
+    },
+    {
+      "id": "64f7d1d80bc1",
+      "title": "Berhati-hati dengan kejadian neurologi semasa cuaca sejuk. - Vietnam.vn",
+      "published": "2026-12-24T13:25:18+00:00",
+      "summary": "Berhati-hati dengan kejadian neurologi semasa cuaca sejuk.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkhhSm5oQzVJakw4ZHJhOHBzWFRKQnktSmpXd0VDY0pzWnRFTmtSQXZ4ZDZramE1bVJjTzdta1c2Nmk1V0JKUFFlSUgzNVVmRDRzc3BXeUZNZU1fWnJLRDl0Q1N6Wkk2N19wTEtoOVVKSm9HVHZ6X1NfYjNHRUJDcUd5TV8xRW1VREE?oc=5"
+        }
+      ],
+      "query": "strok iskemia"
+    },
+    {
+      "id": "0c07e9028a3f",
+      "title": "Hospital Besar Vinh Long berjaya menjalankan prosedur trombektomi serebrum pertamanya. - Vietnam.vn",
+      "published": "2026-12-23T13:56:30+00:00",
+      "summary": "Hospital Besar Vinh Long berjaya menjalankan prosedur trombektomi serebrum pertamanya.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEhrYWZrSURSWjdVYTh6RnRvRThtdG94c2RGZXhEd1JzSS04WkJmV2lOY1g2NDROMXFBVXF2SXl3R001VmpyNnRNQ3VsUEQ5Mi1uTXhOVG5FTHVIX3M4dy10bVZtM2JFYS14QTg3NzlsbXB2M0ZDTmJjWU1qMlRrd2Q3N2lSU2JMXzFjMVJhckhUMk5EeG5NdTg5N2F5RjE5WXVONnNtWjg5UQ?oc=5"
+        }
+      ],
+      "query": "strok iskemia"
+    },
+    {
+      "id": "c858943d9dc7",
+      "title": "Trombektomi serebrum pertama yang berjaya di Hospital Besar Vinh Long. - Vietnam.vn",
+      "published": "2026-12-23T13:30:45+00:00",
+      "summary": "Trombektomi serebrum pertama yang berjaya di Hospital Besar Vinh Long.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0FRMlZoOWlFcDBUdHdtTmVGM0dzV1NxWUpxT2tZeXpiTGRkVG5WT3NaVTNYeDlpRVpUUkM5ZFhYQS14RS1VOUUzbWZFdzVmQmNHMm40cVozaERjdXpNQjhEdUhMb2U5RVFLcHhONXp5LUZJQnNqSWl2TmN0RjNveUs3ZDJrOXlTY2h1SUluRjlObG15R1E5TVFJX1JJUDBSUVE?oc=5"
+        }
+      ],
+      "query": "strok iskemia"
+    },
+    {
+      "id": "1686b8674237",
+      "title": "Hospital Besar Wilayah meringkaskan kerjanya pada tahun 2026 dan menggariskan tugasnya untuk tahun 2027. - Vietnam.vn",
+      "published": "2026-12-22T21:56:35+00:00",
+      "summary": "Hospital Besar Wilayah meringkaskan kerjanya pada tahun 2026 dan menggariskan tugasnya untuk tahun 2027.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMGJSVHdGNWxlTkRpTXU2N3JtLUFaLXpKT3BUSk10bmRLVDY1SkVlZ19kQm1VZVM4M000OW1ZWk9uU0dWakpKb2dyOEw2VjlqdHgyaDgtZmd2WmtRZzZkZU5ld2xNVnhIYzVVWHl5NHIxeWFXMGhtLUJDQnFxUDBvMXQ0d2Y2M3FLVTdXbDAwTnhxbVBKNjBFaXU5XzBvaVFRT3A1SlhhUQ?oc=5"
+        }
+      ],
+      "query": "strok iskemia"
+    },
+    {
+      "id": "423d929edf8b",
+      "title": "Hospital Besar Vinh Long telah berjaya merawat strok iskemia akut pertamanya yang disebabkan oleh penyumbatan saluran darah utama. - Vietnam.vn",
+      "published": "2026-12-22T08:00:00+00:00",
+      "summary": "Hospital Besar Vinh Long telah berjaya merawat strok iskemia akut pertamanya yang disebabkan oleh penyumbatan saluran darah utama.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONkFrUTNhNEkwU1N6d2ppNl92Zy16clEwQ2k4bm90RHBVVl9lWkdDcFRwSmFhd19WQnN2Q0xMWnpTSVJJWXlidW1GTWphLXFJaURFUWlaT2s2SVJwRW9tLUthckh2NFlwWmRQbTd6SWU4Rjhtd0Y3clB1SXhTb2xvM3dlWmkxejNZRVRCRHhhR0E4NTZHQUZuQVVqY0ctVHhHVi1KNVBMR2FoeHpXZURiZW5veVZXUDZWM09hcmlQNF8?oc=5"
+        }
+      ],
+      "query": "strok iskemia"
+    },
+    {
+      "id": "2b9ffe66045b",
+      "title": "Hospital Besar Vinh Long menjalankan prosedur trombektomi serebrum yang pertama. - Vietnam.vn",
+      "published": "2026-12-22T08:00:00+00:00",
+      "summary": "Hospital Besar Vinh Long menjalankan prosedur trombektomi serebrum yang pertama.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXowMzN0YkI5YUpPTTAtdVo0Z0tsWjl1WUpzOVVtOE53RVhnTDlzcTYya1Rqc1dJU24wVTI2bDlhZEhPelJ0OWxfeWZPdG5IbVBhTnc1M2N1eXN2clZoVnBSMnNQR3BZRXYzYWVlS0hVX01DemF0UWZuSWJLTXlyQjhfeUVldnhfclRJSU00bHhkeFhwN05iZzFFaw?oc=5"
+        }
+      ],
+      "query": "strok iskemia"
+    },
+    {
+      "id": "5ed6ff068985",
+      "title": "Penurunan suhu yang ketara meningkatkan risiko strok, terutamanya dalam kalangan warga emas. - Vietnam.vn",
+      "published": "2026-12-21T08:00:00+00:00",
+      "summary": "Penurunan suhu yang ketara meningkatkan risiko strok, terutamanya dalam kalangan warga emas.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2lzUXA5ZmhKTTYyYWE2Y2tQMlNFOV9qaFZHWjhPRWZLZ2s5enhNdlROTWdmVkR1ZE1wcFVxYnZmUkI4aTdkVTBSVXdTVmpjYVJIdG5TTHFSeVZ0TFVwU0tpWjFXSXdBVVdPNGwwYUU2dXpoTklJSEJUMEhQWXlDM3hUM3huMVdvQlRFM05aV256VGxGTTlIc3dwLWItalFIc2hiZw?oc=5"
+        }
+      ],
+      "query": "strok iskemia"
+    },
+    {
+      "id": "be34a7503967",
+      "title": "Syarikat Kuasa Lao Cai: 85 pegawai dan pekerja akan menderma darah pada tahun 2026. - Vietnam.vn",
+      "published": "2026-12-24T04:34:29+00:00",
+      "summary": "Syarikat Kuasa Lao Cai: 85 pegawai dan pekerja akan menderma darah pada tahun 2026.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamdEUjRzQkRmZTVYVU02bEtxODZxV0dhZXNFMWVfc3A4TllxQW05MHFqVDNSZTdGcnI2YUI2NnpaZzI5dHlpV0I2WWFnWE5nTjdSeFBUR01WU2lEa1lMNTVjLU45RXEyUTJ6YzdSSTcweWt2RnB5a0hkTktFck9kaUJpV09jQ0NXeUNSNTBFZnZ5VVNOd2RWZl9LbXpfc2Fp?oc=5"
+        }
+      ],
+      "query": "tekanan darah rendah"
+    },
+    {
+      "id": "1abed8d61ac4",
+      "title": "Ebby Yus Dirawat Di HSIS Serdang Akibat Komplikasi Jantung Dan Buah Pinggang - Budiey",
+      "published": "2026-12-21T23:04:18+00:00",
+      "summary": "Ebby Yus Dirawat Di HSIS Serdang Akibat Komplikasi Jantung Dan Buah Pinggang&nbsp;&nbsp;Budiey",
+      "sources": [
+        {
+          "name": "Budiey",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUV2d240Y1k4N0lQZFczVk5saWpEUWlneWxXYmppTlo0bjcwNTdaSjJjcUxJRmdodExDb3BoV1BGYkVEdnFySkwxcTFMcEhXNVYyYXpZLUhGdFByQkFVU1NHZnM0VzNRZWp0RlBVeG5HckI4UzFIaEE3aUVNWWNpMmI1bFRldi1JSHF6bmxyRGRTWDVMbElBSUFDM0tLZ21rcHc?oc=5"
+        }
+      ],
+      "query": "tekanan darah rendah"
+    },
+    {
+      "id": "aa59bf602905",
+      "title": "Ali XPDC dirawat di Hospital Serdang - Buletin TV3",
+      "published": "2026-12-21T10:37:13+00:00",
+      "summary": "Ali XPDC dirawat di Hospital Serdang&nbsp;&nbsp;Buletin TV3",
+      "sources": [
+        {
+          "name": "Buletin TV3",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44SkxCdF9pUUJJM0VVeUhGTndQaWFrOWRKUEhmRkk3by1DQXdUYjNYNWppeExCNmJKemdtS0Q3dnRfQTBSTHVOa0dMaXFlT3JQR1J2X0gzWTNPdWc3Ul9ja2o3NEl6bWFGZC1lMTAyOVdRQXJDNFJyVEhZWQ?oc=5"
+        }
+      ],
+      "query": "tekanan darah rendah"
+    },
+    {
+      "id": "f8fec9fe84a6",
+      "title": "Demam dan tekanan darah rendah, Ali XPDC dirawat di Hospital Serdang - Berita Harian",
+      "published": "2026-12-21T10:01:09+00:00",
+      "summary": "Demam dan tekanan darah rendah, Ali XPDC dirawat di Hospital Serdang&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaE5lUFJ0c0hsMHJZQjdEN3U2a0hZdTFGSXpNT0JhbF9NS3pDX0V6M1J0N0NnY1ZXNk8ycFpMYjJRMExtdXRpdkV1NmxxaExtd2pGaXN2NzgyZnhrV3BzVnNqMVhISTNOT2hCWEVpNUV4LUxtQTNqSDY5UVh0a0ZabFVTYzlfUXBzU2wtd2ZmX25aWXRxRnpGZ2VRb0RXdHc4ZlhUcEVrbkVVOEs0R1NBaV83NjRmdno4VU1TaEkwUmtHREJNcG5vV2hXNXo1bmvSAcIBQVVfeXFMT0lVM1ZyM25yREYtM2dJa2NBMnQzUVBpTFF4dFdzZk55LU9QSmloN25SV0wyN2JXQWZNUEFLczY1QzY1QUpUUG5JbDlSYUxhZjdsUDB3UEg4b2I3OHlwTERLSHdaWnpVZmdyQi1WLTVTT1VkNVpYRGtCQ2RueUVNTk04ZExrWlRwV1ZGLTdRR1h6NWh0cHVFVHZGclp1MHQzY2NKMmVMMzVPUmJKSW40YU1WM2tmWkV6YkszZll3cDFRVVE?oc=5"
+        }
+      ],
+      "query": "tekanan darah rendah"
+    },
+    {
+      "id": "fc27cace3f01",
+      "title": "Kejutan septik kritikal selepas pembedahan untuk kolon berlubang. - Vietnam.vn",
+      "published": "2026-12-21T07:54:26+00:00",
+      "summary": "Kejutan septik kritikal selepas pembedahan untuk kolon berlubang.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUhSV01PT2FfRTlUVWxIcHgteG51TGdURDJmejd3WVh2bThYc05Remk2TzFRUFRVTG92MUFVUUpfMVVjaWFUZm9KdHpzWnZ3QWZwSEtmWVpYaUotQVhPSUVwbkFTRTVaNVBySDVIa3RnVW9KRFJEdnFFSTY3VFZOVkhfS2ZEeHBjekE?oc=5"
+        }
+      ],
+      "query": "tekanan darah rendah"
+    },
+    {
+      "id": "acf017c97223",
+      "title": "Alami Komplikasi Jantung Dan Buah Pinggang, Ebby Yus Kini Dirawat Di HSIS - Newswav",
+      "published": "2026-12-21T06:40:50+00:00",
+      "summary": "Alami Komplikasi Jantung Dan Buah Pinggang, Ebby Yus Kini Dirawat Di HSIS&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdk1LeDF0alV2dWtfZy1zc2NZaXFBNERQNnNNY0xhSDdENnNNUDdlbFBCeTdicnAtRmR0c1VkSmpwTVFtR0xPZ1VvY1VEUEVYQjZxYkR4ZnRQczBPYnBXMEZrc3dkMnZlZ0JrTkpaQndkaTlYX2hUQ2dKOS0xcnRMaDFmc0FQTGVLdGRnR016LXJRWHIyWUJ0S01nbEg4RWtTWjdDRWU1bmo3YW5mZV95bmhQUQ?oc=5"
+        }
+      ],
+      "query": "tekanan darah rendah"
+    },
+    {
+      "id": "d483f9e6275d",
+      "title": "Ebby Yus ditahan di wad akibat komplikasi jantung, buah pinggang - Kosmo Online",
+      "published": "2026-12-21T01:57:00+00:00",
+      "summary": "Ebby Yus ditahan di wad akibat komplikasi jantung, buah pinggang&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVZvM2tjV041VTdwRVY0MXNKV05udkJSdXZlaXFXRmZJMll4Mnk5MHZsODd4UEIwMlVpbS1hTHRPWVF4anc1OUR1QTVNMDFTWGV2aGx4Z0lTZFFvZXlBX0lnZFk0SkFwWEVOQzI1XzdGT3ZYT2g4bFRoTng2Z3hxTEJWWkVCcDBIYmtuUnJ6aC1yak1YbFZ0WURKeTFYX1FtX2c?oc=5"
+        }
+      ],
+      "query": "tekanan darah rendah"
     }
   ]
 }

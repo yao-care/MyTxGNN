@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clobazam. 10 indikasi diramal."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Berita berkaitan Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clobazam?">
-<strong>Clobazam</strong> kini mempunyai <strong>11 berita</strong> dan 10 indikasi diramal.
+<strong>Clobazam</strong> kini mempunyai <strong>12 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clobazam dengan berita kesiha
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (11)
+## Berita berkaitan (12)
+
+### [Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu "berlari" walaupun mereka perlu berehat.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Sindrom kaki resah</span>
+
+<span class="news-basis">Kaitan: “Sindrom kaki resah” → indikasi ramalan “Sindrom Kaki Resah (restless legs syndrome)” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5)
+
+---
 
 ### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVjVzR4cm56WnppUnpkakpsdWxfbWY0UjhKeWxRdHc0eUpLZ1YzOC1ZRjUxdDZVb0cwNW9vVXVqYnF3OWkxTGJLbXNHTVc0QWZQNE5kanllRWRVSy12cDQxY3VMeGx3T1VNM0ZOM3U3M0pNdk5EMmNwdWFsOW1sMUZmYWJUZ1k2c0pnc3NhN1d4R0NpOEhlMnkxNWZDZ0ctVXNaYkRVSHlOZG5oalMyMmtCcDNYZWN1cWc?oc=5)
 

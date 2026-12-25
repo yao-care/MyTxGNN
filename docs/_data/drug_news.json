@@ -200,12 +200,17 @@
     {
       "url": "/news/clobazam/",
       "title": "Berita berkaitan Clobazam",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)",
       "count": 11
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Berita berkaitan Sindrom kaki resah (restless legs syndrome)",
+      "count": 1
     }
   ],
   "/drugs/clobetasone/": [
@@ -265,6 +270,11 @@
     {
       "url": "/news/clonazepam/",
       "title": "Berita berkaitan Clonazepam",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Berita berkaitan Sindrom kaki resah (restless legs syndrome)",
       "count": 1
     },
     {
@@ -826,6 +836,18 @@
       "count": 1
     }
   ],
+  "/drugs/morphine/": [
+    {
+      "url": "/news/morphine/",
+      "title": "Berita berkaitan Morphine",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Berita berkaitan Sindrom kaki resah (restless legs syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/nitrofurantoin/": [
     {
       "url": "/news/nitrofurantoin/",
@@ -872,6 +894,18 @@
       "url": "/news/cancer/",
       "title": "Berita berkaitan barah (cancer)",
       "count": 50
+    }
+  ],
+  "/drugs/oxcarbazepine/": [
+    {
+      "url": "/news/oxcarbazepine/",
+      "title": "Berita berkaitan Oxcarbazepine",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Berita berkaitan Sindrom kaki resah (restless legs syndrome)",
+      "count": 1
     }
   ],
   "/drugs/paclitaxel/": [
@@ -1148,11 +1182,28 @@
     {
       "url": "/news/tryptophan/",
       "title": "Berita berkaitan Tryptophan",
+      "count": 2
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Berita berkaitan Sindrom kaki resah (restless legs syndrome)",
       "count": 1
     },
     {
       "url": "/news/insomnia/",
       "title": "Berita berkaitan insomnia",
+      "count": 1
+    }
+  ],
+  "/drugs/urofollitropin/": [
+    {
+      "url": "/news/urofollitropin/",
+      "title": "Berita berkaitan Urofollitropin",
+      "count": 1
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Berita berkaitan Sindrom kaki resah (restless legs syndrome)",
       "count": 1
     }
   ],

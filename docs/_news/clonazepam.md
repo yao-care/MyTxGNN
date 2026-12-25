@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clonazepam. 3 indikasi diramal."
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-25
 ---
 
 # Berita berkaitan Clonazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clonazepam?">
-<strong>Clonazepam</strong> kini mempunyai <strong>1 berita</strong> dan 3 indikasi diramal.
+<strong>Clonazepam</strong> kini mempunyai <strong>2 berita</strong> dan 3 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clonazepam dengan berita kesi
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu "berlari" walaupun mereka perlu berehat.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Sindrom kaki resah</span>
+
+<span class="news-basis">Kaitan: “Sindrom kaki resah” → indikasi ramalan “Sindrom Kaki Resah (restless legs syndrome)” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5)
+
+---
 
 ### [Mengalami insomnia yang berpanjangan, wanita itu berulang kali mengalami episod berjalan dalam tidur.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTh4elI1YVplTFpDZU1TazFKdWE3TVktU3Q4R3QzQUhIOTJaQjFUUVY3T25hS1dLeXoyRldsdDRpSmNkQXFmcG0tZ0JfTHhfUE54QzZoRkpvNVVwMnAxV05kLWNncTdOajlJWXlCWEtyQS1HTjNjTU9ZWFZ6YjRDWWU5OHJPZWM?oc=5)
 
