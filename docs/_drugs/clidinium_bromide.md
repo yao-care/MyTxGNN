@@ -93,6 +93,22 @@ Nota: produk ini ialah produk kombinasi, maka lesen ini tidak menggambarkan stat
 
 ---
 
+<!-- review:begin my-lf-20261225-clidinium_bromide-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Clidinium Bromide, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-clidinium_bromide-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk risalah maklumat produk (package insert) untuk maklumat keselamatan. Tiada interaksi ubat yang direkodkan dalam data yang dikumpulkan untuk laporan ini.
@@ -116,11 +132,12 @@ Ramalan untuk sindrom cauda equina hanya berasaskan model (L5) tanpa sebarang uj
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

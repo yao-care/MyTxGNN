@@ -90,6 +90,29 @@ Jadual di atas menyenaraikan 5 daripada 30 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-atenolol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Atenolol, data mengandungi 30 pendaftaran: 28 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 4 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | PHARMAFORTE (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | IMEKS PHARMA SDN. BHD. | 3 |
+| Pemegang pendaftaran | PHARMANIAGA MANUFACTURING BERHAD | 2 |
+| Pemegang pendaftaran | PRIME PHARMACEUTICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | 9 nilai lain | 11 |
+| Kategori produk NPRA | PRESCRIPTION | 27 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 28 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 28 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-atenolol-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang berpotensi menjadi kontraindikasi (berdasarkan hubungan dalam data model, bukan teks label):** kegagalan hati, asma, diabetes mellitus (jenis 1 dan 2), ketoasidosis diabetik, blok atrioventrikular, penyakit Raynaud, anafilaksis, psoriasis, gout, pankreatitis, lupus eritematosus sistemik, anuria, dan beberapa keadaan metabolik lain (hiperkalsemia, kekurangan kalium, gangguan metabolisme fosforus).
@@ -120,6 +143,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Terdapat sekurang-kurangnya 30 lesen, semuanya sah (27 produk bahan tunggal dan 3 produk kombinasi)" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Tenormin (atenolol) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e850b1e-28a4-4ff8-8ed7-bb0b29faa28a) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 28 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

@@ -108,6 +108,29 @@ Sebanyak 40 percubaan klinikal disenaraikan dalam data. Berikut ialah 10 yang pa
 
 Lima ramalan lain (autoimmune oophoritis, opsismodysplasia, sindrom disfungsi responsif tiamin, sindrom anggota kaku fokal, dan sindrom orang kaku klasik) tidak mempunyai percubaan klinikal atau literatur. Tahap buktinya L5 dan keputusannya **Hold**.
 
+<!-- review:begin my-lt-20261225-insulin_degludec-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Insulin Degludec sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01959529](https://clinicaltrials.gov/study/NCT01959529) | A Trial Comparing Cardiovascular Safety of Insulin Degludec Versus Insulin Glargine in Subjects With Type 2 Diabetes at High Risk of Cardiovascular Ev… | Phase 3 | Completed | 7637 | Novo Nordisk Investigational Site | 2013-10-29 – 2016-10-16 |
+| [NCT01336023](https://clinicaltrials.gov/study/NCT01336023) | Dual Action of Liraglutide and Insulin Degludec in Type 2 Diabetes: A Trial Comparing the Efficacy and Safety of Insulin Degludec/Liraglutide, Insulin… | Phase 3 | Completed | 1663 | Novo Nordisk Investigational Site | 2011-05-23 – 2012-11-22 |
+| [NCT01006291](https://clinicaltrials.gov/study/NCT01006291) | Comparison of NN1250 With Insulin Glargine in Type 2 Diabetes | Phase 3 | Completed | 687 | Novo Nordisk Investigational Site | 2009-11 – 2010-09 |
+| [NCT01009580](https://clinicaltrials.gov/study/NCT01009580) | Comparison of NN5401 With Biphasic Insulin Aspart 30 in Type 2 Diabetes | Phase 3 | Completed | 447 | Novo Nordisk Investigational Site | 2009-11-05 – 2010-08-23 |
+| [NCT01059799](https://clinicaltrials.gov/study/NCT01059799) | Comparison of NN1250 Versus Insulin Glargine in Subjects With Type 2 Diabetes | Phase 3 | Completed | 435 | Novo Nordisk Investigational Site | 2010-02-01 – 2010-12-16 |
+| [NCT01059812](https://clinicaltrials.gov/study/NCT01059812) | A Pan Asian Trial Comparing Efficacy and Safety of NN5401 and Biphasic Insulin Aspart 30 in Type 2 Diabetes | Phase 3 | Completed | 424 | Novo Nordisk Investigational Site | 2010-02-01 – 2010-12-23 |
+| [NCT01365507](https://clinicaltrials.gov/study/NCT01365507) | Efficacy and Safety of Insulin Degludec/Insulin Aspart in Insulin-naïve Subjects With Type 2 Diabetes Using Two Dosing Regimens | Phase 3 | Completed | 276 | Novo Nordisk Investigational Site | 2011-06 – 2012-04 |
+| [NCT01680341](https://clinicaltrials.gov/study/NCT01680341) | Comparison of the Efficacy and Safety of Two Different Dose Adjustment Regimens for Insulin Degludec/Insulin Aspart in Subjects With Type 2 Diabetes M… | Phase 3 | Completed | 272 | Novo Nordisk Investigational Site | 2012-08-31 – 2013-08-22 |
+| [NCT02648217](https://clinicaltrials.gov/study/NCT02648217) | Comparing Efficacy and Safety of Insulin Degludec/Insulin Aspart Twice Daily and Biphasic Insulin Aspart Twice Daily in Subjects With Type 2 Diabetes… | Phase 3 | Completed | 263 | Novo Nordisk Investigational Site | 2016-01-04 – 2016-09-05 |
+| [NCT01814137](https://clinicaltrials.gov/study/NCT01814137) | A Randomised Trial Comparing Efficacy and Safety After Intensification With Either Insulin Aspart Once Daily as add-on or Changing to Basal Bolus Trea… | Phase 3 | Completed | 40 | Novo Nordisk Investigational Site | 2013-03 – 2014-03 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 10 rekod ditemui; 10 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-insulin_degludec-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -123,6 +146,22 @@ Lima ramalan lain (autoimmune oophoritis, opsismodysplasia, sindrom disfungsi re
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-insulin_degludec-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Insulin Degludec, data mengandungi 5 pendaftaran: 5 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | 5 |
+| Kategori produk NPRA | BIOLOGICS | 5 |
+| Jenis pendaftaran | PRODUCT APPROVED | 5 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 5 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-insulin_degludec-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -150,11 +189,13 @@ Untuk amaran utama dan kontraindikasi, sila rujuk sisipan pakej.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 5 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 10 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

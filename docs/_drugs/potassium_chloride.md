@@ -91,6 +91,22 @@ Tiada ujian terkawal rawak dalam senarai ini. Penerbitan yang ada kebanyakannya 
 
 ---
 
+<!-- review:begin my-lt-20261225-potassium_chloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Potassium Chloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02258763](https://clinicaltrials.gov/study/NCT02258763) | Trial on the Ideal Duration of Oral Antibiotics in Children With Pneumonia | Phase 4 | Completed | 19 | University Malaya Medical Centre | 2014-11 – 2018-10 |
+| [NCT00284128](https://clinicaltrials.gov/study/NCT00284128) | AVE7688 in Patients With Mild to Moderate Blood Pressure | Phase 2/3 | Completed | 1940 | Sanofi-Aventis Administrative Office | 2005-12 – 2008-03 |
+| [NCT06797882](https://clinicaltrials.gov/study/NCT06797882) | Preventive Effects of Silver Diamine Fluoride on Early Enamel Caries | Phase 2 | Not Yet Recruiting | 99 | Faculty of Dentistry, UKM | 2025-01-31 – 2026-12-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-potassium_chloride-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Data yang dikumpul menunjukkan 98 pendaftaran, iaitu 12 produk bahan tunggal dan 86 produk kombinasi. Status semasa setiap pendaftaran terdapat dalam Gambaran Pantas dan jadual pendaftaran di bawah. Teks indikasi lulus bagi setiap pendaftaran tiada dalam data, jadi indikasi yang diluluskan tidak dapat dinyatakan. Di bawah ialah lima produk kalium klorida bahan tunggal.
@@ -116,6 +132,32 @@ Jadual di atas menyenaraikan 5 daripada 98 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-potassium_chloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Potassium Chloride, data mengandungi 98 pendaftaran: 98 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | B.BRAUN MEDICAL INDUSTRIES SDN. BHD. | 17 |
+| Pemegang pendaftaran | AIN MEDICARE SDN. BHD. | 13 |
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 6 |
+| Pemegang pendaftaran | DUOPHARMA MANUFACTURING (BANGI) SDN. BHD. | 5 |
+| Pemegang pendaftaran | POLYLAB BIOTECH SDN. BHD. | 4 |
+| Pemegang pendaftaran | BAXTER HEALTHCARE (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | 36 nilai lain | 50 |
+| Kategori produk NPRA | PRESCRIPTION | 50 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 28 |
+| Kategori produk NPRA | NON PRESCRIPTION | 19 |
+| Kategori produk NPRA | VETERINARY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 93 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 5 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 98 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-potassium_chloride-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -154,6 +196,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-12-01 | „Semuanya berstatus sah dan tiada yang dibatalkan.“ → Status semasa setiap pendaftaran terdapat dalam Gambaran Pantas dan jadual pendaftaran di … | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 98 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

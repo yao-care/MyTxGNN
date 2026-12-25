@@ -102,6 +102,30 @@ Jadual di atas menyenaraikan 5 daripada 22 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-omeprazole-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Omeprazole, data mengandungi 22 pendaftaran: 22 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | SM PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | ZUELLIG PHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | PHARMANIAGA LIFESCIENCE SDN. BHD. | 1 |
+| Pemegang pendaftaran | Duopharma Marketing Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | XEPA-SOUL PATTINSON (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | 13 nilai lain | 13 |
+| Kategori produk NPRA | PRESCRIPTION | 20 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 20 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 22 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-omeprazole-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Kontraindikasi dalam graf pengetahuan** (hubungan yang direkodkan dalam graf pengetahuan, bukan teks label): penyakit hati/kegagalan hati, penyakit pundi hempedu, kegagalan jantung kongestif, osteoporosis (termasuk osteoporosis pascamenopaus), patah tulang, dan gastritis atrofi kronik.
@@ -136,6 +160,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Prilosec (omeprazole magnesium) prescribing information, Covis Pharma US, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6761f84-53ac-4745-a8c8-1e5427d7e179) |
 | 2026-11-24 | Bilangan pendaftaran: “Di bawah ialah sebahagian daripada 45 pendaftaran” → “Di bawah ialah sebahagian daripada pendaftaran yang direkodkan” | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 22 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

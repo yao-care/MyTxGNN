@@ -93,6 +93,22 @@ Dua ramalan lain (hipoplasia renal dan hipoplasia renal bilateral, skor 0.9906) 
 | [12734855](https://pubmed.ncbi.nlm.nih.gov/12734855/) | 2003 | Kajian | Br J Surg | Kaedah ablasi ovari dalam rawatan adjuvan kanser payudara |
 | [16889194](https://pubmed.ncbi.nlm.nih.gov/16889194/) | 2006 | Kajian prospektif | Akush Ginekol | Zoladex (goserelin 3.6 mg setiap 28 hari selama 6 bulan) pada 112 pesakit endometriosis genital |
 
+<!-- review:begin my-lt-20261225-goserelin-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Goserelin sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02941926](https://clinicaltrials.gov/study/NCT02941926) | Study to Assess the Safety and Efficacy of Ribociclib (LEE011) in Combination With Letrozole for the Treatment of Men and Pre/Postmenopausal Women Wit… | Phase 3 | Completed | 3246 | Novartis Investigative Site | 2016-11-30 – 2022-11-09 |
+| [NCT02278120](https://clinicaltrials.gov/study/NCT02278120) | Study of Efficacy and Safety in Premenopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 672 | Novartis Investigative Site | 2014-11-20 – 2023-04-20 |
+| [NCT03839823](https://clinicaltrials.gov/study/NCT03839823) | Study to Compare the Combination of Ribociclib Plus Goserelin Acetate With Hormonal Therapy Versus Combination Chemotherapy in Premenopausal or Perime… | Phase 2 | Completed | 222 | Novartis Investigative Site | 2019-02-25 – 2023-05-10 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-goserelin-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -118,6 +134,22 @@ Dua ramalan lain (hipoplasia renal dan hipoplasia renal bilateral, skor 0.9906) 
 
 ---
 
+<!-- review:begin my-lf-20261225-goserelin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Goserelin, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ASTRAZENECA SDN. BHD. | 2 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-goserelin-1 -->
+
 ## Kesimpulan dan Langkah Seterusnya
 
 **Keputusan: Hold**
@@ -136,11 +168,13 @@ Dua ramalan lain (hipoplasia renal dan hipoplasia renal bilateral, skor 0.9906) 
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Zoladex (goserelin) prescribing information, TerSera Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=294b168b-6e5f-4db9-bf70-d599271458b3) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

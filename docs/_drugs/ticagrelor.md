@@ -84,6 +84,22 @@ Bukti masih tidak langsung. Percubaan Fasa 3 yang paling relevan (CAPTIVA) memba
 | [39658130](https://pubmed.ncbi.nlm.nih.gov/39658130/) | 2025 | Kohort | Journal of NeuroInterventional Surgery | Pengalaman menggunakan ticagrelor 60 mg dua kali sehari dengan aspirin 81 mg berbanding rejimen aspirin dan klopidogrel piawai untuk pemasangan stent intrakranial. |
 | [39862061](https://pubmed.ncbi.nlm.nih.gov/39862061/) | 2025 | Kertas reka bentuk percubaan | International Journal of Stroke | Reka bentuk dan kemajuan awal percubaan CAPTIVA, yang menguji sama ada kombinasi antitrombotik dual lain lebih unggul daripada klopidogrel dan aspirin dalam ICAS bergejala. |
 
+<!-- review:begin my-lt-20261225-ticagrelor-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Ticagrelor sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT05516784](https://clinicaltrials.gov/study/NCT05516784) | Impact of CYP2C19 Genotype-guided Clopidogrel and Ticagrelor Treatment on Platelet Function Test and Metabolomics Profile | Phase 4 | Completed | 80 | Department of Cardiology, Penang General Hospital | 2019-09-01 – 2022-08-22 |
+| [NCT00391872](https://clinicaltrials.gov/study/NCT00391872) | A Comparison of Ticagrelor (AZD6140) and Clopidogrel in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 18624 | Research Site | 2006-10 – 2009-03 |
+| [NCT01830543](https://clinicaltrials.gov/study/NCT01830543) | A Study Exploring Two Strategies of Rivaroxaban (JNJ39039039; BAY-59-7939) and One of Oral Vitamin K Antagonist in Patients With Atrial Fibrillation W… | Phase 3 | Completed | 2124 | George Town · Johor Bahru · Kajang dan 1 pusat lagi | 2013-05-10 – 2016-07-28 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-ticagrelor-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -101,6 +117,29 @@ Jadual di atas menyenaraikan 5 daripada 16 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-ticagrelor-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ticagrelor, data mengandungi 16 pendaftaran: 16 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ASTRAZENECA SDN. BHD. | 2 |
+| Pemegang pendaftaran | Dr. Reddy`s Laboratories Malaysia Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | CAMBER LABORATORIES SDN. BHD. | 2 |
+| Pemegang pendaftaran | Synercam (M) Sdn Bhd | 2 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | RANBAXY (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 4 nilai lain | 4 |
+| Kategori produk NPRA | PRESCRIPTION | 14 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 16 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 16 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ticagrelor-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -132,11 +171,13 @@ Amaran utama dan kontraindikasi daripada sisipan pakej tidak tersedia. Sila ruju
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Brilinta (ticagrelor) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f7b3f443-e83d-4bf2-0e96-023448fed9a8) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 16 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

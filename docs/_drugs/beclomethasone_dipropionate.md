@@ -101,6 +101,30 @@ Jadual di atas menyenaraikan 5 daripada 27 pendaftaran NPRA bagi ubat ini.
 
 Nota: Produk yang didaftarkan ialah sedutan (inhaler) dan semburan hidung. Tiada produk topikal tunggal beclomethasone untuk ekzema disenaraikan di antara produk tunggal; krim kombinasi (contohnya Candid-B, Clomazol-B, Beclovid-C) mengandungi bahan aktif lain dan tidak boleh digunakan untuk menggambarkan status kelulusan ubat bahan tunggal ini.
 
+<!-- review:begin my-lf-20261225-beclomethasone_dipropionate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Beclomethasone Dipropionate, data mengandungi 27 pendaftaran: 27 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Glenmark Pharmaceuticals (Malaysia) Sdn. Bhd. | 6 |
+| Pemegang pendaftaran | Orient Europharma (M) Sdn Bhd | 4 |
+| Pemegang pendaftaran | iNova Pharmaceuticals (Singapore) Pte Ltd (incorporated In Singapore) Malaysia Branch | 4 |
+| Pemegang pendaftaran | CIPLA MALAYSIA SDN BHD | 3 |
+| Pemegang pendaftaran | ORION PHARMA (MY) SDN. BHD. | 2 |
+| Pemegang pendaftaran | BEXIMCO HEALTHCARE MALAYSIA SDN.BHD. | 2 |
+| Pemegang pendaftaran | 6 nilai lain | 6 |
+| Kategori produk NPRA | PRESCRIPTION | 22 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 5 |
+| Jenis pendaftaran | PRODUCT APPROVED | 25 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 27 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-beclomethasone_dipropionate-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Kontraindikasi yang direkodkan dalam graf pengetahuan (bukan teks label):** penyakit hati, penyakit pundi hempedu, campak, keratitis herpes simplex, insufisiensi adrenokortikal, penyakit Addison, jangkitan varicella zoster, penyakit jangkitan kulat, dermatofitosis, hipertensi okular, glaukoma, jangkitan parasit, penyakit berjangkit, penyakit saluran pernafasan bawah, penyakit sinus paranasal, penyakit rongga hidung, penyakit saluran pernafasan atas, penyakit jangkitan mikobakteria dan kusta.
@@ -132,11 +156,12 @@ Kesesuaian mekanistik adalah kukuh dan skor TxGNN tinggi, tetapi tiada ujian kli
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Qnasl (beclomethasone dipropionate) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b8d8e84-b5d2-4e56-97ec-4f72971465c5) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 27 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

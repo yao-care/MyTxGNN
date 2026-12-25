@@ -94,6 +94,21 @@ Dermatitis atopik terutamanya didorong oleh Th2, tetapi lesi kronik turut meliba
 | [34213742](https://pubmed.ncbi.nlm.nih.gov/34213742/) | 2021 | Ulasan | BioDrugs | Agen biologik sasaran baharu untuk dermatitis atopik |
 | [32172523](https://pubmed.ncbi.nlm.nih.gov/32172523/) | 2020 | Ulasan | Clin Drug Investig | Terapi dermatitis atopik yang gagal dalam ujian klinikal dan pengajarannya |
 
+<!-- review:begin my-lt-20261225-ustekinumab-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Ustekinumab sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT03466411](https://clinicaltrials.gov/study/NCT03466411) | A Study of the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2/3 | Active Not Recruiting | 1409 | Hospital Ampang · Hospital Raja Permaisuri Bainun · Hospital Sultanah Aminah dan 3 pusat lagi | 2018-04-13 – 2028-01-28 |
+| [NCT02826603](https://clinicaltrials.gov/study/NCT02826603) | Study of Secukinumab Compared to Ustekinumab in Subjects With Plaque Psoriasis | Phase 3 | Completed | 1114 | Novartis Investigative Site | 2016-06-22 – 2018-07-09 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-ustekinumab-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -121,6 +136,24 @@ Jadual di atas menyenaraikan 5 daripada 13 pendaftaran NPRA bagi ubat ini.
 Untuk amaran utama dan kontraindikasi, sila rujuk risalah maklumat produk.
 
 ---
+
+<!-- review:begin my-lf-20261225-ustekinumab-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ustekinumab, data mengandungi 13 pendaftaran: 13 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | JOHNSON & JOHNSON SDN. BHD. | 6 |
+| Pemegang pendaftaran | BIOCON SDN BHD | 4 |
+| Pemegang pendaftaran | CELLTRION HEALTHCARE MALAYSIA SDN. BHD. | 3 |
+| Kategori produk NPRA | BIOLOGICS | 13 |
+| Jenis pendaftaran | PRODUCT APPROVED | 13 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 13 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ustekinumab-1 -->
 
 ## Kesimpulan dan Langkah Seterusnya
 
@@ -151,6 +184,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Ubat ini juga tidak didaftarkan di Malaysia dan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 13 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

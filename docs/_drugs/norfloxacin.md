@@ -101,6 +101,27 @@ Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ring
 
 ---
 
+<!-- review:begin my-lf-20261225-norfloxacin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Norfloxacin, data mengandungi 5 pendaftaran: 5 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Nam Pharma Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | Life Biopharma Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | MALAYSIAN PHARMACEUTICAL INDUSTRIES SDN. BHD. | 1 |
+| Pemegang pendaftaran | MILRIN PHARMACEUTICAL COMPANY (M) SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Kategori produk NPRA | VETERINARY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 5 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 5 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-norfloxacin-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang direkodkan sebagai kontraindikasi dalam graf pengetahuan** (bukan teks label): sindrom QT panjang, torsades de pointes, kegagalan hati, penyakit hati dan sirosis, penyakit buah pinggang, epilepsi, gangguan mental (psikotik, kebimbangan), tendinitis, neuropati periferal, rabdomiolisis, diabetes mellitus dan ketoasidosis diabetes, trombositopenia, anemia, kekurangan kalium, dan lain-lain.
@@ -153,6 +174,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-11-20; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL9 (norfloxacin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL9) |
 | 2026-12-01 | „Semua lima pendaftaran berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Ringkas. | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 5 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

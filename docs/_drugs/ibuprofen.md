@@ -97,6 +97,29 @@ Jadual di atas menyenaraikan 5 daripada 44 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-ibuprofen-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ibuprofen, data mengandungi 44 pendaftaran: 44 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | RB (HEALTH) MALAYSIA SDN BHD | 7 |
+| Pemegang pendaftaran | DYNAPHARM (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | EP PLUS GROUP SDN. BHD. | 2 |
+| Pemegang pendaftaran | WINWA MEDICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | MALAYSIAN PHARMACEUTICAL INDUSTRIES SDN. BHD. | 2 |
+| Pemegang pendaftaran | 19 nilai lain | 25 |
+| Kategori produk NPRA | PRESCRIPTION | 31 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 13 |
+| Jenis pendaftaran | PRODUCT APPROVED | 44 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 44 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ibuprofen-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang direkodkan sebagai kontraindikasi dalam graf pengetahuan** (bukan teks label): hipertensi, kegagalan hati, epilepsi, penyakit paru obstruktif kronik, penyakit ginjal, penyakit hati, penyakit pundi hempedu, trombositopenia, hipotiroidisme, penyakit ulser peptik, penyakit radang usus, lupus eritematosus sistemik, diabetes mellitus, ketoasidosis diabetes, hiperplasia prostat benigna, gangguan pembekuan darah, strok, gangguan serebrovaskular, infarksi serebrum dan infarksi miokardium.
@@ -126,11 +149,12 @@ Ramalan ini hanya berasaskan model dengan skor tinggi (0.9974), tanpa sebarang p
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 44 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

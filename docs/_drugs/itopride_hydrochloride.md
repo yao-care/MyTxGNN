@@ -67,6 +67,21 @@ Pada masa ini tiada percubaan klinikal berkaitan yang didaftarkan.
 
 Pada masa ini tiada literatur berkaitan yang tersedia.
 
+<!-- review:begin my-lt-20261225-itopride_hydrochloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Itopride Hydrochloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT04918017](https://clinicaltrials.gov/study/NCT04918017) | Treatment Outcomes For Functional Dyspepsia Based On Current International Guidelines In Multi-Ethnic Asian Patients | Phase 4 | Unknown | 180 | University Malaya Medical Centre | 2021-11-18 – 2023-12-31 |
+| [NCT06217393](https://clinicaltrials.gov/study/NCT06217393) | Trial of Itopride 150mg Once a Day Versus Itopride 50 mg Thrice a Day; in Patients With Functional Dyspepsia | Phase 3 | Completed | 564 | Hospital Sultanah Bahiyah · Queen Elizabeth Hospital · Pantai Hospital Kuala Lumpur dan 1 pusat lagi | 2024-02-28 – 2025-02-28 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-itopride_hydrochloride-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -79,6 +94,26 @@ Pada masa ini tiada literatur berkaitan yang tersedia.
 | MAL23056023AZ | Asketon 50mg film-coated tablets | Bahan tunggal | KOMEDIC SDN BHD | Sah |
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-itopride_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Itopride Hydrochloride, data mengandungi 4 pendaftaran: 4 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | SPG PHARMA (MALAYSIA) SDN BHD | 1 |
+| Pemegang pendaftaran | KOMEDIC SDN BHD | 1 |
+| Pemegang pendaftaran | PE PHARMA SDN. BHD. | 1 |
+| Pemegang pendaftaran | ABBOTT LABORATORIES (M) SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 4 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-itopride_hydrochloride-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -96,6 +131,20 @@ Ramalan ini tidak disokong oleh sebarang percubaan klinikal atau penerbitan, dan
 - Amaran dan kontraindikasi daripada sisipan pakej yang diluluskan oleh NPRA
 - Bukti praklinikal atau klinikal yang mengkaji penyakit Crohn usus kecil secara langsung
 - Penilaian keselamatan bagi pesakit dengan striktur atau sumbatan usus
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 4 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

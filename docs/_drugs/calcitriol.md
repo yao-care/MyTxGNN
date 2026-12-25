@@ -67,6 +67,21 @@ Setakat ini tiada ujian klinikal berkaitan yang didaftarkan.
 
 Setakat ini tiada literatur berkaitan yang tersedia.
 
+<!-- review:begin my-lt-20261225-calcitriol-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Calcitriol sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00800358](https://clinicaltrials.gov/study/NCT00800358) | Safety and Efficacy Study of Paricalcitol Versus Calcitriol in the Treatment of Secondary Hyperparathyroidism | N/A | Completed | 69 | Hospital Sultanah Bahiyah Haemodialysis Unit KM 6 Jalan Langgar · Hemodialysis Unit, Raja Perempuan Zainab II Hospital · Haemodialysis Unit, Melaka Hospital dan 8 pusat lagi | 2008-11 – 2009-12 |
+| [NCT07299552](https://clinicaltrials.gov/study/NCT07299552) | Effects of Vitamin D in Patients Undergoing Fixed Orthodontic Mechanotherapy | N/A | Not Yet Recruiting | 48 | Hospital Pakar Universiti Sains Malaysia | 2025-12-30 – 2027-01-01 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-calcitriol-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Data tempatan menunjukkan status pasaran: dipasarkan, dengan 7 lesen yang sah.
@@ -90,6 +105,28 @@ Jadual di atas menyenaraikan 5 daripada 7 pendaftaran NPRA bagi ubat ini.
 > **Pembetulan semakan (2026-11-24)**: Asalnya dinyatakan: "Butiran lesen individu tidak tersedia dalam data yang dikumpulkan untuk laporan ini." Dipadam: ayat ini menyatakan butiran lesen individu tidak tersedia atau tidak disenaraikan, tetapi bahagian ini kini mempunyai jadual pendaftaran NPRA yang dijana oleh program daripada data pendaftaran produk NPRA (data.gov.my), dengan nombor pendaftaran, nama produk, pemegang pendaftaran dan status. Bilangan pendaftaran semasa terdapat dalam Gambaran Ringkas halaman ini. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
 
 <!-- review:end my-lic-20261124b-calcitriol-1 -->
+
+<!-- review:begin my-lf-20261225-calcitriol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Calcitriol, data mengandungi 7 pendaftaran: 7 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | BIO-PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 1 |
+| Pemegang pendaftaran | EUCOGEN SDN BHD | 1 |
+| Pemegang pendaftaran | IMEKS PHARMA SDN. BHD. | 1 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 1 |
+| Pemegang pendaftaran | MEGA LIFESCIENCES SDN. BHD. | 1 |
+| Kategori produk NPRA | NON PRESCRIPTION | 6 |
+| Kategori produk NPRA | PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 7 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 7 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-calcitriol-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -122,6 +159,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: calcitriol prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=45f78bbe-4bbc-404d-a061-ead3db50908e) |
 | 2026-11-24 | Dipadam: "Butiran lesen individu tidak tersedia dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 7 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

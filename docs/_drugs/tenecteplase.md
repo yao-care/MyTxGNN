@@ -79,6 +79,20 @@ Pada masa ini tiada literatur berkaitan yang tersedia untuk infarksi miokardium 
 
 Sebagai rujukan, bagi ramalan lain, literatur tidak langsung ada ditemui, contohnya kajian kebolehlaksanaan tenecteplase intrakoronari semasa PCI primer (ICE T-TIMI 49, [31870492](https://pubmed.ncbi.nlm.nih.gov/31870492/), 2020, 40 pesakit) dan kajian CAPITAL AMI ([16053952](https://pubmed.ncbi.nlm.nih.gov/16053952/), 2005). Ini tidak menyokong secara langsung subjenis posterolateral.
 
+<!-- review:begin my-lt-20261225-tenecteplase-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Tenecteplase sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT07361302](https://clinicaltrials.gov/study/NCT07361302) | A Study to Test if Tenecteplase Helps People to Recover From an Acute Stroke When Given More Than 4.5 Hours After the Person Was Last Seen Well | Phase 3 | Recruiting | 1325 | Hospital Pengajar UiTM Puncak Alam · Hospital Raja Permaisuri Bainun · Hospital Universiti Sains Malaysia dan 3 pusat lagi | 2026-02-17 – 2027-10-02 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-tenecteplase-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -102,6 +116,22 @@ Sebagai rujukan, bagi ramalan lain, literatur tidak langsung ada ditemui, contoh
 Sila rujuk sisipan pembungkusan untuk amaran dan kontraindikasi lengkap.
 
 ---
+
+<!-- review:begin my-lf-20261225-tenecteplase-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Tenecteplase, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | BOEHRINGER INGELHEIM (MALAYSIA) SDN. BHD. | 2 |
+| Kategori produk NPRA | BIOLOGICS | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-tenecteplase-1 -->
 
 ## Kesimpulan dan Langkah Seterusnya
 
@@ -133,6 +163,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Ubat ini tidak berdaftar di Malaysia (0 lesen), dan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Tnkase (tenecteplase) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -91,6 +91,20 @@ Buat masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 
 ---
 
+<!-- review:begin my-lt-20261225-hesperidin-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Hesperidin sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00545116](https://clinicaltrials.gov/study/NCT00545116) | Effects of Hesperidin on Bone Biomarkers in Postmenopausal Women | Phase 2 | Completed | 144 | Hospital of UKM, National University of Malaysia | 2007-10 – 2012-01 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-hesperidin-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -108,6 +122,29 @@ Jadual di atas menyenaraikan 5 daripada 55 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-hesperidin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Hesperidin, data mengandungi 55 pendaftaran: 52 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | EUROBIO SDN BHD | 3 |
+| Pemegang pendaftaran | ONI Global (Malaysia) Sdn Bhd | 3 |
+| Pemegang pendaftaran | HL PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | STELLAR BIO SDN BHD | 2 |
+| Pemegang pendaftaran | DUOPHARMA MANUFACTURING (BANGI) SDN. BHD. | 2 |
+| Pemegang pendaftaran | SERVIER MALAYSIA SDN. BHD. | 2 |
+| Pemegang pendaftaran | 34 nilai lain | 38 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 31 |
+| Kategori produk NPRA | NON PRESCRIPTION | 21 |
+| Jenis pendaftaran | PRODUCT APPROVED | 52 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 52 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-hesperidin-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -128,6 +165,20 @@ Sila rujuk sisipan pek untuk maklumat keselamatan. Tiada interaksi ubat direkodk
 - Pengesahan eksperimen *in vitro* dan *in vivo* untuk neoplasma mieloproliferatif
 - Penilaian kebolehbioperolehan (bioavailabiliti) hesperidin berbanding aglikonnya, hesperetin
 - Pengesahan laluan pentadbiran dan bentuk dos yang sesuai, memandangkan tiada produk berdaftar di Malaysia
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 52 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

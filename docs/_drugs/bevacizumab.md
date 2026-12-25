@@ -68,6 +68,31 @@ Setakat ini tiada percubaan klinikal berkaitan yang didaftarkan.
 
 Setakat ini tiada literatur berkaitan yang tersedia.
 
+<!-- review:begin my-lt-20261225-bevacizumab-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Bevacizumab sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00528567](https://clinicaltrials.gov/study/NCT00528567) | BEATRICE Study: A Study of Bevacizumab (Avastin) Adjuvant Therapy in Triple Negative Breast Cancer | Phase 3 | Completed | 2591 | George Town · Kelantan · Kuala Selangor dan 1 pusat lagi | 2007-12 – 2014-06 |
+| [NCT07851025](https://clinicaltrials.gov/study/NCT07851025) | Torvutatug Samrotecan Plus Bevacizumab as First-line Maintenance in Non-Homologous Recombination Deficiency (Non-HRD) Positive Advanced Epithelial Ova… | Phase 3 | Recruiting | 950 | Research Site | 2026-09-16 – 2033-08-29 |
+| [NCT00631371](https://clinicaltrials.gov/study/NCT00631371) | Study Comparing Bevacizumab + Temsirolimus vs. Bevacizumab + Interferon-Alfa In Advanced Renal Cell Carcinoma Subjects | Phase 3 | Completed | 791 | University Malaya Medical Centre | 2008-04 – 2015-04 |
+| [NCT00486759](https://clinicaltrials.gov/study/NCT00486759) | A Study of Bevacizumab (Avastin) in Combination With Rituximab (MabThera) and CHOP (Cyclophosphamide, Hydroxydaunorubicin [Doxorubicin], Oncovin [Vinc… | Phase 3 | Terminated | 787 | Hospital Pulau Pinang | 2007-07-26 – 2011-11-30 |
+| [NCT02364999](https://clinicaltrials.gov/study/NCT02364999) | A Comparative Study Of PF-06439535 Plus Paclitaxel-Carboplatin And Bevacizumab Plus Paclitaxel-Carboplatin Patients With Advanced Non-Squamous NSCLC | Phase 3 | Completed | 719 | Nilai Medical Centre · Mount Miriam Cancer Hospital · Penang Adventist Hospital | 2015-04 – 2017-12 |
+| [NCT06750094](https://clinicaltrials.gov/study/NCT06750094) | A Study of Amivantamab and FOLFIRI Versus Cetuximab/Bevacizumab and FOLFIRI in Participants With KRAS/NRAS and BRAF Wild-type Colorectal Cancer Who Ha… | Phase 3 | Recruiting | 700 | Hospital Pulau Pinang · Hospital Raja Permaisuri Bainun · Hospital Kuala Lumpur dan 3 pusat lagi | 2024-12-12 – 2029-04-13 |
+| [NCT03390686](https://clinicaltrials.gov/study/NCT03390686) | A Trial to Compare the Efficacy, Safety, Pharmacokinetics and Immunogenicity of HD204 to Avastin® in Advanced Non-squamous Non-small Cell Lung Cancer… | Phase 3 | Active Not Recruiting | 650 | HRPZ II | 2019-11-15 – 2025-12 |
+| [NCT03296163](https://clinicaltrials.gov/study/NCT03296163) | A Study Comparing MB02 and Avastin® in Subjects With Stage IIIB/IV Non-Squamous Non-Small Cell Lung Cancer (NSCLC) | Phase 3 | Completed | 627 | Hospital Pulau Pinang · Institut Perubatan dan Pergigian Termaju Universiti Sains Malaysia · Hospital Kuala Lumpur dan 4 pusat lagi | 2018-02-06 – 2020-02-27 |
+| [NCT06819007](https://clinicaltrials.gov/study/NCT06819007) | Study of Trastuzumab Deruxtecan With Bevacizumab Versus Bevacizumab Monotherapy for First-line Maintenance in HER2-Expressing Ovarian Cancer (DESTINY-… | Phase 3 | Recruiting | 582 | Hospital Sultan · University Malaya Medical Centre · Hospital Kuala Lumpur(Hkl) dan 2 pusat lagi | 2025-03-19 – 2032-01-31 |
+| [NCT06997497](https://clinicaltrials.gov/study/NCT06997497) | A Clinical Study of Calderasib (MK-1084) With Targeted Therapy and Chemotherapy in People With Colorectal Cancer (MK-1084-012/KANDLELIT-012) | Phase 3 | Recruiting | 477 | Hospital Pulau Pinang ( Site 0550) · National Cancer Institute ( Site 0552) · Sarawak General Hospital ( Site 0551) | 2025-07-16 – 2030-10-27 |
+| [NCT01496742](https://clinicaltrials.gov/study/NCT01496742) | A Study of Onartuzumab (MetMAb) in Combination With Bevacizumab (Avastin) Plus Platinum And Paclitaxel or With Pemetrexed Plus Platinum in Patients Wi… | Phase 2 | Completed | 259 | George Town · Kuala Lumpur · Negeri Sembilan dan 2 pusat lagi | 2012-04 – 2015-11 |
+| [NCT06004245](https://clinicaltrials.gov/study/NCT06004245) | A Study to Evaluate the Safety, Pharmacokinetics, and Anti-Tumor Activity of VVD-133214 as Monotherapy and in Combination in Participants With Advance… | Phase 1 | Recruiting | 280 | Sarawak Public Hospital | 2024-01-25 – 2027-05-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 14 rekod ditemui; 12 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-bevacizumab-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Status pasaran: dipasarkan. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jadual pendaftaran di bawah. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
@@ -101,6 +126,29 @@ Jadual di atas menyenaraikan 5 daripada 9 pendaftaran NPRA bagi ubat ini.
 | Klasifikasi Emetogenisiti | Sila rujuk amaran dan langkah berjaga-jaga dalam sisipan pek |
 | Perkara Pemantauan | Sila rujuk amaran dan langkah berjaga-jaga dalam sisipan pek |
 | Perlindungan Pengendalian | Sila rujuk amaran dan langkah berjaga-jaga dalam sisipan pek |
+
+<!-- review:begin my-lf-20261225-bevacizumab-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Bevacizumab, data mengandungi 9 pendaftaran: 9 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ROCHE (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | KALBE MALAYSIA SDN BHD | 2 |
+| Pemegang pendaftaran | Amgen Biopharmaceuticals Malaysia Sdn Bhd | 1 |
+| Pemegang pendaftaran | CELLTRION HEALTHCARE MALAYSIA SDN. BHD. | 1 |
+| Pemegang pendaftaran | ABBOTT LABORATORIES (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | Dr. Reddy`s Laboratories Malaysia Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | 1 nilai lain | 1 |
+| Kategori produk NPRA | BIOLOGICS | 9 |
+| Jenis pendaftaran | PRODUCT APPROVED | 8 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 9 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-bevacizumab-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -138,6 +186,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
 | 2026-12-01 | „Terdapat 9 lesen, semuanya sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jad… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 9 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 12 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

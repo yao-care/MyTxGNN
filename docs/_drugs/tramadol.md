@@ -88,6 +88,20 @@ Untuk rujukan, satu-satunya penerbitan dalam data (bagi ramalan artritis idiopat
 |------|-----|------|------|---------|
 | [20799760](https://pubmed.ncbi.nlm.nih.gov/20799760/) | 2010 | Ulasan | Paediatric Drugs | Farmakokinetik, keberkesanan dan toleransi ketoprofen (sebuah NSAID) pada pesakit pediatrik. Ia **tidak** mengkaji tramadol, jadi bukan bukti untuk ubat ini. |
 
+<!-- review:begin my-lt-20261225-tramadol-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Tramadol sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT03383315](https://clinicaltrials.gov/study/NCT03383315) | Role of Prophylactic Metoclopramide With Tramadol in Trauma Patients | Phase 2 | Completed | 191 | Sarawak General Hospital | 2017-07-01 – 2017-09-30 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-tramadol-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Teks indikasi diluluskan tidak terdapat dalam data pendaftaran. Hanya ingredien tunggal disenaraikan di bawah (5 contoh utama); produk kombinasi tidak digunakan untuk menggambarkan status kelulusan tramadol tunggal.
@@ -105,6 +119,29 @@ Teks indikasi diluluskan tidak terdapat dalam data pendaftaran. Hanya ingredien 
 Jadual di atas menyenaraikan 5 daripada 35 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-tramadol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Tramadol, data mengandungi 35 pendaftaran: 34 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 4 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 4 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 4 |
+| Pemegang pendaftaran | KOMEDIC SDN BHD | 4 |
+| Pemegang pendaftaran | HOVID BERHAD | 2 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | 14 nilai lain | 14 |
+| Kategori produk NPRA | PRESCRIPTION | 31 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 34 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 34 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-tramadol-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -133,11 +170,13 @@ Ramalan ini tidak mempunyai percubaan klinikal, tiada literatur yang mengkaji pe
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 34 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

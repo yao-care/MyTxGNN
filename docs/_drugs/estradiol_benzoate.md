@@ -88,6 +88,20 @@ Buat masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 | [1167630](https://pubmed.ncbi.nlm.nih.gov/1167630/) | 1975 | Kajian klinikal | Neurology | Kajian migrain akibat penarikan estrogen pada enam wanita (estradiol valerate dan estradiol benzoate). Beberapa hari pendedahan kepada paras estrogen tinggi diperlukan untuk mencetuskan migrain selepas penarikan. Pemberian estrogen oral secara praharid tidak menunjukkan pencegahan yang bererti. |
 | [22913654](https://pubmed.ncbi.nlm.nih.gov/22913654/) | 2013 | Kajian praklinikal (haiwan) | Headache | Menilai pengaruh jantina dan rawatan estrogen terhadap pengaktifan neuron akibat nitrogliserin (NTG) dalam otak tikus. |
 
+<!-- review:begin my-lt-20261225-estradiol_benzoate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Estradiol Benzoate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT07041814](https://clinicaltrials.gov/study/NCT07041814) | A Study Comparing Different Treatment Approaches for the Initiation of Puberty in Girls With Turner Syndrome Using a TRIFECTA-DARED Approach for Rare… | Phase 2 | Recruiting | 24 | Hospital Canselor Tuanku Muhriz (HCTM) | 2026-02-15 – 2029-10-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-estradiol_benzoate-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -99,6 +113,22 @@ Buat masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-estradiol_benzoate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Estradiol Benzoate, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-estradiol_benzoate-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -121,6 +151,20 @@ Nota daripada analisis ramalan yang dikumpulkan: estrogen boleh meningkatkan ris
 - Kajian klinikal terkawal yang menilai dos dan kaedah penyampaian estrogen dalam migrain.
 - Penilaian risiko trombosis dan strok, terutamanya bagi pesakit migrain beraura.
 - Pengesahan indikasi asal dan status pendaftaran tempatan.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

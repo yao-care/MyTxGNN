@@ -77,6 +77,20 @@ Pada masa ini tiada literatur berkaitan yang tersedia.
 
 ---
 
+<!-- review:begin my-lt-20261225-tamsulosin_hydrochloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Tamsulosin Hydrochloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT06966804](https://clinicaltrials.gov/study/NCT06966804) | Comparison of Alpha Blockers (Terazosin and Tamsulosin) in Reducing Ureteral Stent Related Symptoms | Phase 3 | Recruiting | 150 | Sultanah Bahiyah Hospital, Alor Setar · Hospital Pulau Pinang | 2025-06-01 – 2027-07-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-tamsulosin_hydrochloride-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Berikut ialah lesen produk bahan tunggal tamsulosin yang sah (maksimum 5 buah):
@@ -96,6 +110,29 @@ Jadual di atas menyenaraikan 4 daripada 11 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-tamsulosin_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Tamsulosin Hydrochloride, data mengandungi 11 pendaftaran: 11 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MEGA LIFESCIENCES SDN. BHD. | 2 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | GLAXOSMITHKLINE PHARMACEUTICAL SDN. BHD. | 1 |
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 1 |
+| Pemegang pendaftaran | PHARMAFORTE (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | Intega Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | 3 nilai lain | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 9 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 11 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 11 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-tamsulosin_hydrochloride-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pakej untuk maklumat keselamatan.
@@ -114,6 +151,20 @@ Ramalan ini hanya berasaskan model tanpa sebarang ujian klinikal atau penerbitan
 - Amaran dan kontraindikasi daripada sisipan pakej NPRA
 - Bukti praklinikal atau klinikal yang mengkaji tamsulosin secara langsung dalam hipertrikosis jenis Ambras
 - Penilaian kesesuaian laluan pentadbiran dan keselamatan bagi populasi sasaran
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 11 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

@@ -81,6 +81,25 @@ Pada masa ini tiada percubaan klinikal berkaitan didaftarkan.
 
 ---
 
+<!-- review:begin my-lt-20261225-nilotinib_hydrochloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Nilotinib Hydrochloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT04877522](https://clinicaltrials.gov/study/NCT04877522) | Asciminib Roll-over Study | Phase 4 | Recruiting | 347 | Novartis Investigative Site | 2022-08-30 – 2030-08-30 |
+| [NCT00471497](https://clinicaltrials.gov/study/NCT00471497) | A Study of Imatinib Versus Nilotinib in Adult Patients With Newly Diagnosed Philadelphia Chromosome Positive (Ph+) Chronic Myelogenous Leukemia in Chr… | Phase 3 | Completed | 846 | Novartis Investigative Site | 2007-07-31 – 2019-08-21 |
+| [NCT05456191](https://clinicaltrials.gov/study/NCT05456191) | A Study to Investigate Tolerability and Efficacy of Asciminib (Oral) Versus Nilotinib (Oral) in Adult Participants (≥18 Years of Age) With Newly Diagn… | Phase 3 | Active Not Recruiting | 568 | Novartis Investigative Site | 2022-11-21 – 2031-07-07 |
+| [NCT01254188](https://clinicaltrials.gov/study/NCT01254188) | Safety and Efficacy of Nilotinib in Newly Diagnosed Chronic Myeloid Leukemia Patients | Phase 3 | Completed | 421 | Novartis Investigative Site | 2011-04 – 2014-11 |
+| [NCT04971226](https://clinicaltrials.gov/study/NCT04971226) | A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP | Phase 3 | Active Not Recruiting | 405 | Novartis Investigative Site | 2021-10-06 – 2031-01-18 |
+| [NCT01844765](https://clinicaltrials.gov/study/NCT01844765) | Open Label, Phase II Study to Evaluate Efficacy and Safety of Oral Nilotinib in Philadelphia Positive (Ph+) Chronic Myelogenous Leukemia (CML) Pediatr… | Phase 2 | Completed | 59 | Novartis Investigative Site | 2013-08-20 – 2020-08-28 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 6 rekod ditemui; 6 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-nilotinib_hydrochloride-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -111,6 +130,26 @@ Jadual di atas menyenaraikan 5 daripada 8 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-nilotinib_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Nilotinib Hydrochloride, data mengandungi 8 pendaftaran: 8 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NOVARTIS CORPORATION (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | NOVUGEN ONCOLOGY SDN. BHD. | 3 |
+| Pemegang pendaftaran | Dr. Reddy`s Laboratories Malaysia Sdn. Bhd. | 2 |
+| Kategori produk NPRA | PRESCRIPTION | 5 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 5 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 8 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-nilotinib_hydrochloride-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pakej untuk maklumat keselamatan.
@@ -134,11 +173,13 @@ Tiada kajian yang diterbitkan atau percubaan klinikal yang mengkaji nilotinib se
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Tasigna (nilotinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6093952a-5248-45cb-ad17-33716a411146) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 8 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 6 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

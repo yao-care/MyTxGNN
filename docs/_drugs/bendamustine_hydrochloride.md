@@ -103,6 +103,21 @@ Berikut ialah sepuluh ujian paling relevan untuk limfoma sel mantel.
 
 ---
 
+<!-- review:begin my-lt-20261225-bendamustine_hydrochloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Bendamustine Hydrochloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01724021](https://clinicaltrials.gov/study/NCT01724021) | A Study of Participant Preference With Subcutaneous Versus Intravenous MabThera/Rituxan in Participants With CD20+ Diffuse Large B-Cell Lymphoma or CD… | Phase 3 | Completed | 743 | Ampang · Kuala Lumpur · Kuching dan 1 pusat lagi | 2012-12 – 2015-01 |
+| [NCT05624554](https://clinicaltrials.gov/study/NCT05624554) | A Study of Nemtabrutinib vs Chemoimmunotherapy for Participants With Previously Untreated Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL… | Phase 3 | Active Not Recruiting | 300 | Hospital Sultanah Aminah ( Site 3203) · Hospital Ampang ( Site 3202) | 2023-03-16 – 2031-03-17 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-bendamustine_hydrochloride-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Lesen tempatan bagi bendamustine hydrochloride ialah produk bahan tunggal; bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Produk ini dikeluarkan oleh beberapa pengilang, antaranya Fresenius Kabi, Dr. Reddy's, Medispec, Perniagaan Normahas, Johnson & Johnson dan Unimed. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
@@ -141,6 +156,28 @@ Jadual di atas menyenaraikan 5 daripada 10 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-bendamustine_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Bendamustine Hydrochloride, data mengandungi 10 pendaftaran: 10 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 2 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | PERNIAGAAN NORMAHAS SDN. BHD. | 2 |
+| Pemegang pendaftaran | JOHNSON & JOHNSON SDN. BHD. | 2 |
+| Pemegang pendaftaran | Dr. Reddy`s Laboratories Malaysia Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 8 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 10 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 10 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-bendamustine_hydrochloride-1 -->
+
 ## Pertimbangan Keselamatan
 
 Data amaran utama, kontraindikasi dan interaksi ubat tidak tersedia dalam data yang dikompil. Sila rujuk sisipan pakej untuk maklumat keselamatan.
@@ -172,6 +209,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Semua lesen tempatan bagi bendamustine hydrochloride berstatus sah dan merupakan produk ba…“ → Lesen tempatan bagi bendamustine hydrochloride ialah produk bahan tunggal; bilangan dan st… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 10 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

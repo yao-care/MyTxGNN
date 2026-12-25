@@ -95,6 +95,28 @@ Walau bagaimanapun, tiada bukti yang diberikan menunjukkan tamoxifen merawat pen
 
 ---
 
+<!-- review:begin my-lt-20261225-tamoxifen-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Tamoxifen sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT06492616](https://clinicaltrials.gov/study/NCT06492616) | A Study of Elacestrant Versus Standard Endocrine Therapy in Women and Men With ER+,HER2-, Early Breast Cancer With High Risk of Recurrence | Phase 3 | Active Not Recruiting | 4556 | Universiti Sains Malaysia /ID# 200101 · Pantai Hospital Kuala Lumpur · UKM Medical Centre dan 9 pusat lagi | 2024-09-27 – 2032-10 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT02278120](https://clinicaltrials.gov/study/NCT02278120) | Study of Efficacy and Safety in Premenopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 672 | Novartis Investigative Site | 2014-11-20 – 2023-04-20 |
+| [NCT00002777](https://clinicaltrials.gov/study/NCT00002777) | Exemestane Compared With Tamoxifen in Treating Women With Locally Recurrent or Metastatic Breast Cancer | Phase 3 | Completed | 342 | University of Malaysia Medical Center | 1996-05 |
+| [NCT00003424](https://clinicaltrials.gov/study/NCT00003424) | Tamoxifen in Treating Patients With Primary Liver Cancer | Phase 3 | Completed | 300 | Universiti Kebangsaan Malaysia | 1997-04 – 2009-08 |
+| [NCT00293540](https://clinicaltrials.gov/study/NCT00293540) | Luteal vs Follicular Surgical Oophorectomy and Tamoxifen in Premenopausal Women With Metastatic Hormone Receptor Positive Breast Cancer | Phase 3 | Completed | 249 | UN. Mayala | 2006-02 – 2015-03 |
+| [NCT06979596](https://clinicaltrials.gov/study/NCT06979596) | A Study of MK-5684 in People With Certain Solid Tumors (MK-5684-015/OMAHA-015) | Phase 2 | Recruiting | 250 | Sarawak General Hospital ( Site 0602) · Pantai Hospital Kuala Lumpur ( Site 0603) · University Malaya Medical Centre ( Site 0601) | 2025-08-11 – 2027-11-04 |
+| [NCT01157026](https://clinicaltrials.gov/study/NCT01157026) | A Pilot Clinical Trial With Tocotrienol on Breast Cancer | N/A | Completed | 240 | Malaysian Palm Oil Board | 2001-11 – 2010-01 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 9 rekod ditemui; 9 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-tamoxifen-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -106,6 +128,22 @@ Walau bagaimanapun, tiada bukti yang diberikan menunjukkan tamoxifen merawat pen
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-tamoxifen-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Tamoxifen, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ASTRAZENECA SDN. BHD. | 1 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-tamoxifen-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -139,11 +177,13 @@ Tiada kajian yang dipetik menguji tamoxifen secara langsung untuk penyakit Paget
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 9 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

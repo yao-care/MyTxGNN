@@ -112,6 +112,28 @@ Jadual di atas menyenaraikan 5 daripada 8 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-gemfibrozil-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Gemfibrozil, data mengandungi 8 pendaftaran: 8 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | HOVID BERHAD | 1 |
+| Pemegang pendaftaran | Noripharma Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | PHARMANIAGA MANUFACTURING BERHAD | 1 |
+| Pemegang pendaftaran | INSPIRAPHARMA SDN. BHD. | 1 |
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 1 |
+| Pemegang pendaftaran | 1 nilai lain | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 8 |
+| Jenis pendaftaran | PRODUCT APPROVED | 8 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 8 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-gemfibrozil-1 -->
+
 ## Kesimpulan dan Langkah Seterusnya
 
 **Keputusan: Hold**
@@ -131,11 +153,12 @@ Jadual di atas menyenaraikan 5 daripada 8 pendaftaran NPRA bagi ubat ini.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: gemfibrozil prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5501438d-5247-4f2a-8e15-085276d01725) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 8 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

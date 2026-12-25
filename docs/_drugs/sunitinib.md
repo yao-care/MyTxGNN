@@ -78,6 +78,22 @@ Dua ujian Fasa 2 yang telah selesai dalam populasi sarkoma dan satu kajian Fasa 
 | [24712007](https://pubmed.ncbi.nlm.nih.gov/24712007/) | 2014 | Ulasan | Magyar Onkologia | Rawatan perubatan sarkoma tisu lembut berdasarkan subjenis histologi. |
 | [22987955](https://pubmed.ncbi.nlm.nih.gov/22987955/) | 2012 | Ulasan | Annals of Oncology | Terapi berasaskan histologi dan bukan histologi untuk sarkoma tisu lembut. |
 
+<!-- review:begin my-lt-20261225-sunitinib-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Sunitinib sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00699374](https://clinicaltrials.gov/study/NCT00699374) | Study Of Sunitinib Malate Versus Sorafenib In Patients With Inoperable Liver Cancer | Phase 3 | Terminated | 1075 | Pfizer Investigational Site | 2008-07 – 2011-12 |
+| [NCT00375674](https://clinicaltrials.gov/study/NCT00375674) | A Clinical Trial Comparing Efficacy And Safety Of Sunitinib Versus Placebo For TheTreatment Of Patients At High Risk Of Recurrent Renal Cell Cancer | Phase 3 | Completed | 674 | Sarawak General Hospital | 2007-08-01 – 2017-09-07 |
+| [NCT05678673](https://clinicaltrials.gov/study/NCT05678673) | Study of XL092 + Nivolumab vs Sunitinib in Subjects With Advanced or Metastatic Non-Clear Cell Renal Cell Carcinoma | Phase 3 | Active Not Recruiting | 317 | Exelixis Clinical Site #54 · Exelixis Clinical Site #24 · Exelixis Clinical Site #46 | 2023-01-01 – 2028-06-30 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-sunitinib-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Berikut ialah 5 daripada 20 pendaftaran yang sah. Semuanya produk ubat tunggal sunitinib. Bentuk dos dan teks indikasi yang diluluskan tidak tersedia dalam data yang dikumpulkan.
@@ -106,6 +122,29 @@ Jadual di atas menyenaraikan 5 daripada 20 pendaftaran NPRA bagi ubat ini.
 | Perkara Pemantauan | Sila rujuk risalah pakej (lazimnya meliputi kiraan darah penuh serta fungsi hati dan buah pinggang) |
 | Perlindungan Pengendalian | Sila rujuk risalah pakej dan garis panduan pengendalian ubat antineoplastik |
 
+<!-- review:begin my-lf-20261225-sunitinib-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Sunitinib, data mengandungi 20 pendaftaran: 20 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NOVUGEN ONCOLOGY SDN. BHD. | 4 |
+| Pemegang pendaftaran | LOTUS HEALTHCARE MALAYSIA SDN. BHD. | 3 |
+| Pemegang pendaftaran | RANBAXY (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | SYNERRV SDN BHD | 3 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 3 |
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | 3 nilai lain | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 19 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 20 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 20 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-sunitinib-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Interaksi Ubat**: Pertanyaan interaksi ubat telah selesai dan mengesan 100 interaksi. Satu daripadanya bertahap **Major**, iaitu **dolasetron**. Antara interaksi bertahap **Sederhana** ialah famotidina, loperamida, deksametason, bisakodil, klorpropamida, klaritromisin, glimepirida, palonosetron, asid pikosulfurik, natrium sulfat, polietilena glikol (3350 dengan elektrolit) serta pelbagai insulin (aspart, degludec, detemir, glargine, glulisine, insulin manusia). Untuk pesakit yang menggunakan agen antidiabetes, perhatian khusus diperlukan.
@@ -130,11 +169,13 @@ Untuk amaran utama dan kontraindikasi, sila rujuk risalah pakej.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 20 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

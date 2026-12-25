@@ -93,6 +93,30 @@ Jadual di atas menyenaraikan 5 daripada 67 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-salbutamol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Salbutamol, data mengandungi 67 pendaftaran: 65 masih sah dan 2 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | HOVID BERHAD | 6 |
+| Pemegang pendaftaran | CIPLA MALAYSIA SDN BHD | 6 |
+| Pemegang pendaftaran | GLAXOSMITHKLINE PHARMACEUTICAL SDN. BHD. | 5 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 4 |
+| Pemegang pendaftaran | PRIME PHARMACEUTICAL SDN. BHD. | 4 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | 24 nilai lain | 37 |
+| Kategori produk NPRA | PRESCRIPTION | 59 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 6 |
+| Jenis pendaftaran | PRODUCT APPROVED | 61 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 65 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-salbutamol-1 -->
+
 ## Pertimbangan Keselamatan
 
 Data keselamatan daripada sisipan pek NPRA tidak tersedia. Sila rujuk sisipan pek untuk maklumat amaran dan kontraindikasi.
@@ -136,11 +160,12 @@ Ini ialah penggunaan standard bronkodilator dan bukan pengalihan guna baharu. Ia
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Albuterol Sulfate Inhalation (albuterol sulfate) prescribing information, Amneal Pharmaceuticals NY LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e449282-ee58-4e36-b983-85c4e6f0864d) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 65 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

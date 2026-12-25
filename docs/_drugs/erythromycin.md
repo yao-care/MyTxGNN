@@ -104,6 +104,29 @@ Nota: pendaftaran ini termasuk beberapa produk untuk kegunaan veterinar (serbuk 
 
 ---
 
+<!-- review:begin my-lf-20261225-erythromycin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Erythromycin, data mengandungi 40 pendaftaran: 40 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | SM PHARMACEUTICALS SDN. BHD. | 4 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | DUOPHARMA MANUFACTURING (BANGI) SDN. BHD. | 3 |
+| Pemegang pendaftaran | DYNAPHARM (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | KCK PHARMACEUTICAL INDUSTRIES SDN. BHD. | 2 |
+| Pemegang pendaftaran | ROYCE PHARMA MANUFACTURING SDN. BHD. | 2 |
+| Pemegang pendaftaran | 20 nilai lain | 24 |
+| Kategori produk NPRA | PRESCRIPTION | 24 |
+| Kategori produk NPRA | VETERINARY | 16 |
+| Jenis pendaftaran | PRODUCT APPROVED | 40 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 40 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-erythromycin-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Kontraindikasi yang direkodkan dalam graf pengetahuan** (bukan teks label): sindrom QT panjang (termasuk familial), torsades de pointes, porfiria, penyakit buah pinggang, penyakit hati, penyakit pundi hempedu, penyakit hematologi, kolitis *Clostridium difficile*, miastenia gravis, dermatitis eksfoliatif, kekurangan folat anemia, gangguan pendengaran.
@@ -125,6 +148,19 @@ Sila rujuk sisipan pakej untuk amaran dan kontraindikasi rasmi.
 - Data mekanisme tindakan (MOA) terperinci
 - Amaran dan kontraindikasi daripada sisipan pakej NPRA, serta formulasi oftalmik yang berdaftar di Malaysia (jika ada)
 - Semakan interaksi ubat dan risiko pemanjangan QT bagi populasi sasaran
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 40 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

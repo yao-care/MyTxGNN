@@ -83,6 +83,22 @@ Model pembelajaran mendalam TxGNN tidak menghasilkan sebarang calon dengan skor 
 | Leukemia mieloid akut diwarisi (inherited acute myeloid leukemia) |
 | Sindrom mielodisplastik (myelodysplastic syndrome) |
 
+<!-- review:begin my-lt-20261225-azacitidine-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Azacitidine sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT04266301](https://clinicaltrials.gov/study/NCT04266301) | Study of Efficacy and Safety of MBG453 in Combination With Azacitidine in Subjects With Intermediate, High or Very High Risk Myelodysplastic Syndrome… | Phase 3 | Terminated | 530 | Novartis Investigative Site | 2020-06-08 – 2024-10-02 |
+| [NCT05201066](https://clinicaltrials.gov/study/NCT05201066) | Roll-over Study for Patients Who Have Completed a Prior Novartis-sponsored Sabatolimab (MBG453) Study and Are Judged by the Investigator to Benefit Fr… | Phase 2 | Active Not Recruiting | 33 | Novartis Investigative Site | 2023-02-28 – 2028-02-14 |
+| [NCT05155709](https://clinicaltrials.gov/study/NCT05155709) | A Study of Siremadlin in Combination With Venetoclax Plus Azacitidine in Adult Participants With Acute Myeloid Leukemia (AML) Who Are Ineligible for C… | Phase 1 | Completed | 14 | Novartis Investigative Site | 2022-05-17 – 2024-04-17 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-azacitidine-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -104,6 +120,29 @@ Model pembelajaran mendalam TxGNN tidak menghasilkan sebarang calon dengan skor 
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-azacitidine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Azacitidine, data mengandungi 12 pendaftaran: 12 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 3 |
+| Pemegang pendaftaran | MEGA LIFESCIENCES SDN. BHD. | 1 |
+| Pemegang pendaftaran | Dr. Reddy`s Laboratories Malaysia Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | BioCare Pharmaceutical (M) Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 1 |
+| Pemegang pendaftaran | 4 nilai lain | 4 |
+| Kategori produk NPRA | PRESCRIPTION | 9 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 12 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 12 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-azacitidine-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Kontraindikasi (berdasarkan graf pengetahuan TxGNN, bukan teks label)**: kegagalan hati, penyakit buah pinggang, piouretr, trombositopenia, neutropenia, agranulositosis.
@@ -112,6 +151,19 @@ Model pembelajaran mendalam TxGNN tidak menghasilkan sebarang calon dengan skor 
 Untuk amaran utama dan kontraindikasi daripada label, sila rujuk sisipan pembungkusan.
 
 ---
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 12 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## Penafian
 

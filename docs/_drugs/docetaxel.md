@@ -90,6 +90,31 @@ Penilaian tahap bukti L2 bersandar pada sekurang-kurangnya satu kajian yang meng
 | [15117993](https://pubmed.ncbi.nlm.nih.gov/15117993/) | 2004 | Praklinikal/klinikal | J Clin Oncol | Sitotoksisiti sinergistik gemcitabine diikuti docetaxel dalam sarkoma |
 | [32386107](https://pubmed.ncbi.nlm.nih.gov/32386107/) | 2020 | Fasa 2 | Pediatr Blood Cancer | Gemcitabine dan nab-paclitaxel (taxane lain) dalam sarkoma Ewing berulang |
 
+<!-- review:begin my-lt-20261225-docetaxel-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Docetaxel sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00312377](https://clinicaltrials.gov/study/NCT00312377) | ZACTIMA (an Anti-EGFR / Anti-VEGF Agent) Combined With Docetaxel Compared to Docetaxel in Non-small Cell Lung Cancer | Phase 3 | Completed | 1690 | Research Site | 2006-05 – 2014-03 |
+| [NCT00076388](https://clinicaltrials.gov/study/NCT00076388) | Iressa Versus Docetaxel (Taxotere) | Phase 3 | Completed | 1440 | Research Site | 2004-02 – 2007-10 |
+| [NCT06925737](https://clinicaltrials.gov/study/NCT06925737) | A Clinical Study of Ifinatamab Deruxtecan (I-DXd) in People With Metastatic Prostate Cancer (MK-2400-001) | Phase 3 | Recruiting | 1440 | Sarawak General Hospital ( Site 0526) · Sunway Medical Centre ( Site 0529) | 2025-05-13 – 2031-01-06 |
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | Pantai Hospital Kuala Lumpur; Dept of Oncology & Radiotherapy · Sunway Medical Centre · Beacon International Specialist Centre | 2010-07-31 – 2016-09-16 |
+| [NCT03221426](https://clinicaltrials.gov/study/NCT03221426) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants With Gastric or Gastroesophageal Junction (GEJ) Ad… | Phase 3 | Completed | 1007 | Hospital Kuala Lumpur ( Site 0146) · University Malaya Medical Centre ( Site 0143) | 2017-10-09 – 2025-04-23 |
+| [NCT00532155](https://clinicaltrials.gov/study/NCT00532155) | A Study of Aflibercept Versus Placebo in Patients With Second-Line Docetaxel for Locally Advanced or Metastatic Non-Small-Cell Lung Cancer | Phase 3 | Completed | 913 | Sanofi-Aventis Administrative Office | 2007-09 – 2011-10 |
+| [NCT07225946](https://clinicaltrials.gov/study/NCT07225946) | A Study of Pasritamig With Docetaxel Versus Docetaxel in Participants With Metastatic Castration-Resistant Prostate Cancer | Phase 3 | Recruiting | 800 | Hospital Wanita dan Kanak-Kanak Sabah · Hospital Kuala Lumpur · Pantai Hospital Kuala Lumpur dan 2 pusat lagi | 2025-12-19 – 2030-06-07 |
+| [NCT03761225](https://clinicaltrials.gov/study/NCT03761225) | Masitinib Plus Docetaxel in Metastatic Castration-resistant Prostate Cancer | Phase 3 | Completed | 714 | Universiti Malaya Medical Centre | 2014-09 – 2020-12-15 |
+| [NCT02813785](https://clinicaltrials.gov/study/NCT02813785) | A Study of Atezolizumab Compared With Docetaxel in Non-Small Cell Lung Cancer (NSCLC) After Failure With Platinum-Containing Chemotherapy | Phase 3 | Completed | 565 | Sarawak General Hospital; Department of Radiotherapy, Oncology and Palliative care · Hospital Sultan Ismail; Oncology · Hospital Kuala Lumpur; Jabatan Radioterapi dan Onkologi | 2016-07-01 – 2022-12-27 |
+| [NCT06074588](https://clinicaltrials.gov/study/NCT06074588) | Sacituzumab Tirumotecan (MK-2870) Versus Chemotherapy in Previously Treated Advanced or Metastatic Nonsquamous Non-small Cell Lung Cancer (NSCLC) With… | Phase 3 | Active Not Recruiting | 556 | Hospital Raja Perempuan Zainab II-Medical Department ( Site 3502) · National Cancer Institute-Radiotherapy and Oncology ( Site 3504) · Sarawak General Hospital-Radiotherapy Unit ( Site 3500) | 2023-11-12 – 2030-03-11 |
+| [NCT03013504](https://clinicaltrials.gov/study/NCT03013504) | A Phase III Trial to Compare the Efficacy, Safety and Pharmacokinetics of HD201 to Herceptin® in HER2+ Early Breast Cancer Patients | Phase 3 | Completed | 503 | Beacon International Specialist Centre · Hospital Kuala Lumpur | 2018-02-19 – 2022-01-13 |
+| [NCT06356311](https://clinicaltrials.gov/study/NCT06356311) | A Study to Evaluate Sacituzumab Tirumotecan (MK-2870) in Advanced/Metastatic Gastroesophageal Adenocarcinoma (MK-2870-015) | Phase 3 | Active Not Recruiting | 473 | Hospital Pulau Pinang ( Site 3403) · National Cancer Institute-Radiotherapy and Oncology ( Site 3404) · Sarawak General Hospital-Radiotherapy Unit ( Site 3401) dan 2 pusat lagi | 2024-05-03 – 2027-05-06 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 19 rekod ditemui; 12 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-docetaxel-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Teks indikasi yang diluluskan dan bentuk dos tidak tersedia dalam data lesen yang dihimpunkan.
@@ -126,6 +151,29 @@ Pendaftaran yang direkodkan ialah produk bahan tunggal; lima yang utama disenara
 | Perlindungan Pengendalian | Perlu mematuhi peraturan pengendalian ubat sitotoksik |
 
 Sila rujuk amaran dan langkah berjaga-jaga dalam sisip bungkusan untuk maklumat terperinci.
+
+<!-- review:begin my-lf-20261225-docetaxel-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Docetaxel, data mengandungi 10 pendaftaran: 10 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 3 |
+| Pemegang pendaftaran | CIPLA MALAYSIA SDN BHD | 2 |
+| Pemegang pendaftaran | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | ACCORD HEALTHCARE SDN.BHD. | 1 |
+| Pemegang pendaftaran | CAMBER LABORATORIES SDN. BHD. | 1 |
+| Pemegang pendaftaran | 1 nilai lain | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 9 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 10 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 10 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-docetaxel-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -166,6 +214,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Terdapat 10 pendaftaran sah kesemuanya (semua ubat satu bahan);“ → Pendaftaran yang direkodkan ialah produk bahan tunggal; | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 10 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 12 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

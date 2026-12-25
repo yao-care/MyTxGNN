@@ -86,6 +86,29 @@ Buat masa ini tiada ujian klinikal berkaitan didaftarkan.
 | [42430506](https://pubmed.ncbi.nlm.nih.gov/42430506/) | 2026 | Kajian prasiklinikal/in vitro | JCI Insight | Menilai kesan estrogen dan agen pembalik latensi HIV terhadap translokasi nuklear ERα dalam sel T CD4+, termasuk penggunaan fulvestrant sebagai antagonis ER |
 | [40343334](https://pubmed.ncbi.nlm.nih.gov/40343334/) | 2025 | Analisis cross-omics berbilang kohort | Research Square | Mengenai myelopati berkaitan HTLV-1 (virus berbeza, bukan HIV); kurang relevan secara langsung |
 
+<!-- review:begin my-lt-20261225-fulvestrant-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Fulvestrant sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT06757634](https://clinicaltrials.gov/study/NCT06757634) | Phase 3 Study of Gedatolisib as First-Line Treatment for Patients With HR-Positive, HER2-Negative Advanced Breast Cancer (VIKTORIA-2) | Phase 3 | Recruiting | 1180 | Penang Adventist Hospital · Hospital Universiti Sains Malaysia · Hospital Kuala Lumpur - Surgery dan 4 pusat lagi | 2025-07-24 – 2033-07-30 |
+| [NCT04862663](https://clinicaltrials.gov/study/NCT04862663) | Capivasertib + CDK4/6i + Fulvestrant for Advanced/Metastatic HR+/HER2- Breast Cancer (CAPItello-292) | Phase 3 | Active Not Recruiting | 893 | Research Site | 2021-05-10 – 2029-08-14 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT02422615](https://clinicaltrials.gov/study/NCT02422615) | Study of Efficacy and Safety of LEE011 in Men and Postmenopausal Women With Advanced Breast Cancer. | Phase 3 | Completed | 726 | Novartis Investigative Site | 2015-06-09 – 2023-01-11 |
+| [NCT06016738](https://clinicaltrials.gov/study/NCT06016738) | OP-1250 (Palazestrant) vs. Standard of Care for the Treatment of ER+/HER2- Advanced Breast Cancer | Phase 3 | Active Not Recruiting | 510 | Clinical Trials Site · Clinical Trial Site | 2023-11-16 – 2028-02-29 |
+| [NCT04191499](https://clinicaltrials.gov/study/NCT04191499) | A Study Evaluating the Efficacy and Safety of Inavolisib + Palbociclib + Fulvestrant vs Placebo + Palbociclib + Fulvestrant in Participants With PIK3C… | Phase 2/3 | Active Not Recruiting | 325 | National Cancer Institute IKN · Hospital Sultan Ismail · Sarawak General Hospital | 2020-01-29 – 2027-11-15 |
+| [NCT01437566](https://clinicaltrials.gov/study/NCT01437566) | Study of GDC-0941 or GDC-0980 With Fulvestrant Versus Fulvestrant in Advanced or Metastatic Breast Cancer in Participants Resistant to Aromatase Inhib… | Phase 2 | Completed | 318 | George Town · Kuala Lumpur · Tanjung Bungah | 2011-10 – 2016-04 |
+| [NCT06979596](https://clinicaltrials.gov/study/NCT06979596) | A Study of MK-5684 in People With Certain Solid Tumors (MK-5684-015/OMAHA-015) | Phase 2 | Recruiting | 250 | Sarawak General Hospital ( Site 0602) · Pantai Hospital Kuala Lumpur ( Site 0603) · University Malaya Medical Centre ( Site 0601) | 2025-08-11 – 2027-11-04 |
+| [NCT04899349](https://clinicaltrials.gov/study/NCT04899349) | Study of Safety and Efficacy of Dapagliflozin + Metformin XR Versus Metformin XR in Participants With HR+, HER2-, Advanced Breast Cancer While on Trea… | Phase 2 | Terminated | 2 | Novartis Investigative Site | 2022-04-06 – 2023-05-10 |
+| [NCT06120283](https://clinicaltrials.gov/study/NCT06120283) | BGB-43395 Alone or as Part of Combination Therapies in Participants With Breast Cancer and Other Advanced Solid Tumors | Phase 1 | Recruiting | 433 | Pulau Pinang Hospital · University Malaya Medical Centre · Sarawak General Hospital dan 1 pusat lagi | 2023-12-01 – 2029-12 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 10 rekod ditemui; 10 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-fulvestrant-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -112,6 +135,29 @@ Jadual di atas menyenaraikan 5 daripada 11 pendaftaran NPRA bagi ubat ini.
 Untuk amaran utama dan kontraindikasi rasmi, sila rujuk sisipan pakej.
 
 ---
+
+<!-- review:begin my-lf-20261225-fulvestrant-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Fulvestrant, data mengandungi 11 pendaftaran: 10 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ASTRAZENECA SDN. BHD. | 2 |
+| Pemegang pendaftaran | HOVID BERHAD | 1 |
+| Pemegang pendaftaran | Dr. Reddy`s Laboratories Malaysia Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | ACCORD HEALTHCARE SDN.BHD. | 1 |
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 1 |
+| Pemegang pendaftaran | AFT PHARMACEUTICALS (SE ASIA) SDN BHD | 1 |
+| Pemegang pendaftaran | 3 nilai lain | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 8 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 10 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 10 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-fulvestrant-1 -->
 
 ## Kesimpulan dan Langkah Seterusnya
 
@@ -152,6 +198,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-05 | Dipadam: "kerana tiada lesen berdaftar" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-05 | Dipadam: "Ubat ini juga tidak berdaftar di Malaysia dan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 10 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 10 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

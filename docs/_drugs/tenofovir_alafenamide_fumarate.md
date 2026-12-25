@@ -93,6 +93,25 @@ Jadual di atas menyenaraikan 3 daripada 7 pendaftaran NPRA bagi ubat ini.
 
 Terdapat 7 kebenaran keseluruhannya; 3 produk bahan tunggal yang sah disenaraikan di atas. Produk kombinasi tidak digunakan untuk menggambarkan status bahan tunggal.
 
+<!-- review:begin my-lf-20261225-tenofovir_alafenamide_fumarate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Tenofovir Alafenamide Fumarate, data mengandungi 7 pendaftaran: 6 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Gilead Sciences Malaysia Sdn. Bhd. | 3 |
+| Pemegang pendaftaran | MYLAN HEALTHCARE SDN. BHD. | 2 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 6 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 6 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-tenofovir_alafenamide_fumarate-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pakej untuk maklumat keselamatan.
@@ -120,6 +139,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Vemlidy (tenofovir alafenamide) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=72e6b33c-0351-4070-9172-eeaa186c01d2) |
 | 2026-12-22 | Dipadam: tajuk laporan bertindih | Dibetulkan | [TxGNN 藥師報告產線（本站頁面）](https://mytxgnn.yao.care/drugs/tenofovir-alafenamide-fumarate/) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 6 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

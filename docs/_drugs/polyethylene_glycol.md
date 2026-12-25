@@ -68,6 +68,20 @@ Indikasi asal PEG (sembelit, mata kering) tidak bertindih dengan patofisiologi e
 
 ---
 
+<!-- review:begin my-lt-20261225-polyethylene_glycol-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Polyethylene Glycol sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00773513](https://clinicaltrials.gov/study/NCT00773513) | A Study to Assess All-Cause Mortality and Cardiovascular Morbidity in Participants With Chronic Kidney Disease (CKD) on Dialysis and Those Not on Rena… | Phase 4 | Completed | 2825 | University Malaya Medical Centre; Division of Nephrology, Department of Medicine · Hospital Kuala Lumpur; Department of Medicine · Selayang Hospital; Dept of Medicine | 2008-12-12 – 2017-07-27 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-polyethylene_glycol-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -81,6 +95,24 @@ Indikasi asal PEG (sembelit, mata kering) tidak bertindih dengan patofisiologi e
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-polyethylene_glycol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Polyethylene Glycol, data mengandungi 3 pendaftaran: 3 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | HOVID BERHAD | 1 |
+| Pemegang pendaftaran | ZUELLIG PHARMA SDN. BHD. | 1 |
+| Pemegang pendaftaran | BioCare Pharmaceutical (M) Sdn. Bhd. | 1 |
+| Kategori produk NPRA | NON PRESCRIPTION | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 3 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-polyethylene_glycol-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -128,6 +160,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Tiada pendaftaran tempatan, dan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 3 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

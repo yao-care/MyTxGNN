@@ -109,6 +109,28 @@ Untuk rujukan, berikut ialah ringkasan 9 ramalan seterusnya dalam senarai terata
 
 Sila rujuk sisipan pakej untuk maklumat amaran dan kontraindikasi yang rasmi, kerana data label NPRA belum tersedia.
 
+<!-- review:begin my-lt-20261225-gefitinib-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Gefitinib sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00242801](https://clinicaltrials.gov/study/NCT00242801) | Iressa vs Best Supportive Care - 2nd/3rd Line Survival Study | Phase 3 | Completed | 1692 | Research Site | 2003-07 – 2005-04 |
+| [NCT00076388](https://clinicaltrials.gov/study/NCT00076388) | Iressa Versus Docetaxel (Taxotere) | Phase 3 | Completed | 1440 | Research Site | 2004-02 – 2007-10 |
+| [NCT00322452](https://clinicaltrials.gov/study/NCT00322452) | First Line IRESSA™ Versus Carboplatin/Paclitaxel in Asia | Phase 3 | Completed | 1329 | Research Site | 2006-03 – 2010-06 |
+| [NCT02296125](https://clinicaltrials.gov/study/NCT02296125) | AZD9291 Versus Gefitinib or Erlotinib in Patients With Locally Advanced or Metastatic Non-small Cell Lung Cancer | Phase 3 | Completed | 674 | Research Site | 2014-12-03 – 2025-11-20 |
+| [NCT02588261](https://clinicaltrials.gov/study/NCT02588261) | A Study of ASP8273 vs. Erlotinib or Gefitinib in First-line Treatment of Patients With Stage IIIB/IV Non-small Cell Lung Cancer Tumors With EGFR Activ… | Phase 3 | Terminated | 530 | Site MY60001 · Site MY60002 · Site MY60004 | 2016-02-11 – 2017-12-21 |
+| [NCT00206219](https://clinicaltrials.gov/study/NCT00206219) | Head and Neck Phase III Iressa Versus Methotrexate Refractory: Iressa Versus Methotrexate (IMEX) | Phase 3 | Completed | 477 | Research Site | 2003-11 – 2007-09 |
+| [NCT04248829](https://clinicaltrials.gov/study/NCT04248829) | Clinical Trial of YH25448(Lazertinib) as the First-line Treatment in Patients With EGFR Mutation Positive Locally Advanced or Metastatic NSCLC (LASER3… | Phase 3 | Completed | 393 | Hospital Sultan Ismail · Hospital Raja Perempuan Zainab Ii · Hospital Tengku Ampuan Afzan dan 3 pusat lagi | 2020-02-13 – 2026-04-22 |
+| [NCT01039948](https://clinicaltrials.gov/study/NCT01039948) | A Phase 1b/2 Study in Asian Subjects With Non-Small Cell Lung Cancer | Phase 1/2 | Completed | 203 | Investigational Site 10 · Investigational Site 9 · Investigational Site 11 | 2009-12 – 2013-08 |
+| [NCT01982955](https://clinicaltrials.gov/study/NCT01982955) | Tepotinib With Gefitinib in Participants With Locally Advanced or Metastatic NSCLC (INSIGHT) | Phase 1/2 | Completed | 88 | University Malaya Medical Centre · Beacon International Specialist Centre Sdn Bhd | 2013-12-23 – 2021-10-14 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 9 rekod ditemui; 9 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-gefitinib-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -126,6 +148,29 @@ Jadual di atas menyenaraikan 5 daripada 10 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-gefitinib-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Gefitinib, data mengandungi 10 pendaftaran: 10 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | CIPLA MALAYSIA SDN BHD | 1 |
+| Pemegang pendaftaran | DUOPHARMA HAPI SDN. BHD. | 1 |
+| Pemegang pendaftaran | SANDOZ PRODUCTS MALAYSIA SDN. BHD. | 1 |
+| Pemegang pendaftaran | LOTUS HEALTHCARE MALAYSIA SDN. BHD. | 1 |
+| Pemegang pendaftaran | NOVUGEN ONCOLOGY SDN. BHD. | 1 |
+| Pemegang pendaftaran | Glenmark Pharmaceuticals (Malaysia) Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | 4 nilai lain | 4 |
+| Kategori produk NPRA | PRESCRIPTION | 9 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 10 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 10 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-gefitinib-1 -->
 
 ## Kesimpulan dan Langkah Seterusnya
 
@@ -156,6 +201,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "manakala gefitinib tidak berdaftar di Malaysia" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 10 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 9 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

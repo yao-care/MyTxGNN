@@ -75,6 +75,21 @@ Buat masa ini tiada ujian klinikal berkaitan didaftarkan.
 
 Tiada satu pun kajian di atas mengkaji asid klavulanik untuk uretritis Ureaplasma secara langsung.
 
+<!-- review:begin my-lt-20261225-clavulanic_acid-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Clavulanic Acid sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02141217](https://clinicaltrials.gov/study/NCT02141217) | AUGMENTIN™ in Dental Infections | Phase 4 | Completed | 472 | GSK Investigational Site | 2013-03-21 – 2013-12-28 |
+| [NCT02783859](https://clinicaltrials.gov/study/NCT02783859) | Hospitalised Pneumonia With Extended Treatment (HOPE) Study | Phase 4 | Completed | 314 | University Malaya Medical Centre and Klang Hospital · Sabah Women and Children's Hospital · Sarawak General Hospital | 2016-06 – 2022-12 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-clavulanic_acid-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan asid klavulanik); bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Lesen gabungan tidak menggambarkan status kelulusan bahan tunggal. Senarai lesen dijana oleh program.
@@ -98,6 +113,31 @@ Lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan as
 Jadual di atas menyenaraikan 5 daripada 20 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-clavulanic_acid-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Clavulanic Acid, data mengandungi 20 pendaftaran: 20 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | HOVID BERHAD | 3 |
+| Pemegang pendaftaran | INSPIRAPHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | KOMEDIC SDN BHD | 2 |
+| Pemegang pendaftaran | SPG PHARMA (MALAYSIA) SDN BHD | 2 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 2 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 6 nilai lain | 7 |
+| Kategori produk NPRA | PRESCRIPTION | 17 |
+| Kategori produk NPRA | VETERINARY | 2 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 19 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 20 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-clavulanic_acid-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -128,6 +168,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-12-01 | „Kesemua 20 lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan a…“ → Lesen yang direkodkan ialah produk gabungan (kebanyakannya amoksisilin dengan asid klavula… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 20 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

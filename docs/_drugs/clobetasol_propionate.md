@@ -78,6 +78,20 @@ Buat masa ini tiada literatur berkaitan tersedia untuk indikasi yang diramalkan 
 
 ---
 
+<!-- review:begin my-lt-20261225-clobetasol_propionate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Clobetasol Propionate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT06120140](https://clinicaltrials.gov/study/NCT06120140) | Enhanced Dermatological Care to Reduce Rash and Paronychia in Epidermal Growth Factor Receptor (EGRF)-Mutated Non-Small Cell Lung Cancer (NSCLC) Treat… | Phase 2 | Active Not Recruiting | 305 | Hospital Pulau Pinang · University Malaya Medical Centre · Hospital Tengku Ampuan Afzan dan 1 pusat lagi | 2024-02-16 – 2030-06-30 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-clobetasol_propionate-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Senarai di bawah ialah 5 daripada 27 pendaftaran yang sah. Teks indikasi yang diluluskan tidak tersedia dalam rekod pelesenan tersebut.
@@ -97,6 +111,29 @@ Jadual di atas menyenaraikan 5 daripada 28 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-clobetasol_propionate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Clobetasol Propionate, data mengandungi 28 pendaftaran: 27 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | HOE PHARMACEUTICALS SDN. BHD. | 4 |
+| Pemegang pendaftaran | XEPA-SOUL PATTINSON (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | PHARMANIAGA MANUFACTURING BERHAD | 2 |
+| Pemegang pendaftaran | GLAXOSMITHKLINE PHARMACEUTICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 11 nilai lain | 13 |
+| Kategori produk NPRA | PRESCRIPTION | 25 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 27 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 27 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-clobetasol_propionate-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -119,6 +156,20 @@ Maklumat amaran dan kontraindikasi rasmi perlu dirujuk daripada sisipan pek prod
 - Data mekanisme tindakan yang lebih terperinci daripada DrugBank
 - Penilaian risiko keselamatan untuk kulit vulva (atrofi, penyerapan sistemik)
 - Pertimbangan untuk menilai secara berasingan calon ramalan lain yang mempunyai lebih banyak bukti dalam data ini, seperti akne keloidalis (satu kajian label terbuka 2005) dan ekzantem (ujian pada liken planus yang berkaitan secara tidak langsung)
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 27 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

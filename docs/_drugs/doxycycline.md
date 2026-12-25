@@ -79,6 +79,22 @@ Pada masa ini tiada ujian klinikal berkaitan didaftarkan.
 
 ---
 
+<!-- review:begin my-lt-20261225-doxycycline-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Doxycycline sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT05473520](https://clinicaltrials.gov/study/NCT05473520) | Doxycycline Host-directed Therapy to Improve Lung Function and Decrease Tissue Destruction in Pulmonary Tuberculosis | Phase 3 | Recruiting | 150 | Hospital Queen Elizabeth I · Klinik Kesihatan Luyang · Klinik Kesihatan Menggatal dan 1 pusat lagi | 2023-05-24 – 2030-01-31 |
+| [NCT06120140](https://clinicaltrials.gov/study/NCT06120140) | Enhanced Dermatological Care to Reduce Rash and Paronychia in Epidermal Growth Factor Receptor (EGRF)-Mutated Non-Small Cell Lung Cancer (NSCLC) Treat… | Phase 2 | Active Not Recruiting | 305 | Hospital Pulau Pinang · University Malaya Medical Centre · Hospital Tengku Ampuan Afzan dan 1 pusat lagi | 2024-02-16 – 2030-06-30 |
+| [NCT06446245](https://clinicaltrials.gov/study/NCT06446245) | Adjunctive Doxycycline for Central Nervous System Tuberculosis | Phase 2 | Recruiting | 200 | Sarawak General Hospital | 2025-08-21 – 2027-12 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-doxycycline-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Teks indikasi yang diluluskan dan bentuk dosej tidak tersedia dalam rekod lesen yang dikumpulkan. Banyak pendaftaran ialah produk serbuk larut air untuk kegunaan veterinar, jadi jadual di bawah hanya menyenaraikan 5 produk berbentuk tablet atau kapsul.
@@ -104,6 +120,30 @@ Jadual di atas menyenaraikan 5 daripada 33 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-doxycycline-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Doxycycline, data mengandungi 33 pendaftaran: 33 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | Rhone Ma Malaysia Sdn Bhd | 3 |
+| Pemegang pendaftaran | Life Biopharma Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | RANGE PHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | GNC Agritech Sdn Bhd | 2 |
+| Pemegang pendaftaran | F.E. VENTURE SDN. BHD. | 2 |
+| Pemegang pendaftaran | 18 nilai lain | 19 |
+| Kategori produk NPRA | VETERINARY | 24 |
+| Kategori produk NPRA | PRESCRIPTION | 8 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 33 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 33 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-doxycycline-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -140,6 +180,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Bilangan pendaftaran: “Banyak daripada 32 pendaftaran ialah” → “Banyak pendaftaran ialah” | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 33 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

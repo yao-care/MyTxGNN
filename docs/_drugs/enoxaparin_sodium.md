@@ -71,6 +71,29 @@ Pada masa ini tiada percubaan klinikal berkaitan didaftarkan.
 
 Pada masa ini tiada literatur berkaitan tersedia.
 
+<!-- review:begin my-lt-20261225-enoxaparin_sodium-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Enoxaparin Sodium sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00622648](https://clinicaltrials.gov/study/NCT00622648) | Study to Evaluate the Mortality Reduction of Enoxaparin in Hospitalized Acutely Ill Medical Receiving Enoxaparin | Phase 4 | Completed | 8329 | Sanofi-Aventis Administrative Office | 2008-01 – 2010-12 |
+| [NCT00077792](https://clinicaltrials.gov/study/NCT00077792) | Enoxaparin and Thrombolysis Reperfusion for Acute Myocardial Infarction Treatment Thrombolysis in Myocardial Infarction - Study 25 (ExTRACT-TIMI25) | Phase 3 | Completed | 20506 | Sanofi-Aventis Administrative Office | 2002-10 – 2006-12 |
+| [NCT00571649](https://clinicaltrials.gov/study/NCT00571649) | Venous Thromboembolic Event (VTE) Prophylaxis in Medically Ill Patients | Phase 3 | Completed | 8101 | Kuala Lumpur · Negeri Sembilan, · Sarawak | 2007-12 – 2010-11 |
+| [NCT00457002](https://clinicaltrials.gov/study/NCT00457002) | Study of Apixaban for the Prevention of Thrombosis-related Events in Patients With Acute Medical Illness | Phase 3 | Completed | 6758 | Local Institution | 2007-06 – 2011-05 |
+| [NCT00643201](https://clinicaltrials.gov/study/NCT00643201) | Efficacy and Safety Study of Apixaban for the Treatment of Deep Vein Thrombosis or Pulmonary Embolism | Phase 3 | Completed | 5614 | Local Institution | 2008-07 – 2013-03 |
+| [NCT00439777](https://clinicaltrials.gov/study/NCT00439777) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Pulmonary Embolism - The EINSTEIN PE Study | Phase 3 | Completed | 4833 | Kuala Selangor | 2007-03 – 2011-12 |
+| [NCT00440193](https://clinicaltrials.gov/study/NCT00440193) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Deep Vein Thrombosis - The EINSTEIN DVT Study | Phase 3 | Completed | 3449 | Kuala Selangor | 2007-03 – 2010-04 |
+| [NCT00452530](https://clinicaltrials.gov/study/NCT00452530) | Study of an Investigational Drug for the Prevention of Thrombosis-related Events Following Knee Replacement Surgery | Phase 3 | Completed | 3221 | Local Institution | 2007-06 – 2009-01 |
+| [NCT00331838](https://clinicaltrials.gov/study/NCT00331838) | Prevention of Venous Thromboembolism in Patients Undergoing Elective Total Knee Replacement Surgery | Phase 2 | Completed | 705 | Sanofi-Aventis Administrative Office | 2006-05 – 2007-06 |
+| [NCT00408239](https://clinicaltrials.gov/study/NCT00408239) | Factor Xa Inhibitor for Prevention of Venous Thromboembolism in Patients Undergoing Elective Total Knee Replacement | Phase 2 | Completed | 367 | Kelantan · Kuala Lumpur | 2006-12 – 2009-03 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 10 rekod ditemui; 10 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-enoxaparin_sodium-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -88,6 +111,26 @@ Jadual di atas menyenaraikan 5 daripada 15 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 Senarai ini menunjukkan 5 daripada 15 kebenaran yang sah.
+
+<!-- review:begin my-lf-20261225-enoxaparin_sodium-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Enoxaparin Sodium, data mengandungi 15 pendaftaran: 15 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 5 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 4 |
+| Pemegang pendaftaran | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 3 |
+| Kategori produk NPRA | BIOLOGICS | 15 |
+| Jenis pendaftaran | PRODUCT APPROVED | 11 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 15 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-enoxaparin_sodium-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -111,11 +154,13 @@ Ramalan ini hanya berasaskan model (tahap bukti L5) tanpa sebarang percubaan kli
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 15 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 10 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -82,6 +82,21 @@ Penerbitan yang dikumpulkan kebanyakannya laporan kes, kajian in vitro dan kajia
 
 Kebanyakan kajian di atas melaporkan kes artritis bakteria yang dirawat dengan ampisilin/sulbactam atau meneroka topik berkaitan. Tiada kajian terkawal manusia yang menilai sulbactam secara langsung untuk artritis bakteria.
 
+<!-- review:begin my-lt-20261225-sulbactam_sodium-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Sulbactam Sodium sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT07004049](https://clinicaltrials.gov/study/NCT07004049) | Optimising TREATment for Severe Gram-Negative Bacterial Infections | Phase 4 | Recruiting | 600 | Queen Elizabeth I · Queen Elizabeth II · Miri Sarawak Hospital dan 2 pusat lagi | 2025-04-21 – 2028-12-31 |
+| [NCT00368537](https://clinicaltrials.gov/study/NCT00368537) | Study Comparing the Safety and Efficacy of Tigecycline With Ampicillin-Sulbactam or Amoxicillin-Clavulanate to Treat Skin Infections | Phase 4 | Completed | 550 | Pulau Pinang | 2006-09 – 2008-09 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-sulbactam_sodium-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -100,6 +115,29 @@ Jadual di atas menyenaraikan 5 daripada 12 pendaftaran NPRA bagi ubat ini.
 
 Semua produk yang disenaraikan ialah produk gabungan. Lesen produk gabungan tidak menggambarkan status kelulusan sulbactam sebagai bahan tunggal.
 
+<!-- review:begin my-lf-20261225-sulbactam_sodium-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Sulbactam Sodium, data mengandungi 12 pendaftaran: 11 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 4 |
+| Pemegang pendaftaran | AVERROES PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 2 |
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 1 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 7 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 4 |
+| Jenis pendaftaran | PRODUCT APPROVED | 10 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 11 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-sulbactam_sodium-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pakej untuk maklumat keselamatan.
@@ -116,6 +154,20 @@ Skor TxGNN sangat tinggi (0.9979), tetapi tiada ujian klinikal berdaftar dan tia
 - Data mekanisme tindakan (MOA) terperinci
 - Kajian klinikal atau observasi yang menilai gabungan beta-laktam/sulbactam secara langsung dalam artritis bakteria
 - Pengesahan indikasi diluluskan dan bentuk dos produk tempatan
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 11 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

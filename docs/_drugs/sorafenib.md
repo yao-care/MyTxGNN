@@ -75,6 +75,27 @@ Namun, sambutan sarkoma tisu lembut terhadap rawatan sangat bergantung pada subj
 | [18413802](https://pubmed.ncbi.nlm.nih.gov/18413802/) | 2008 | Praklinikal | Mol Cancer Ther | Sorafenib merencat pertumbuhan dan isyarat MAPK dalam sel tumor selubung saraf periferi malignan |
 | [23416162](https://pubmed.ncbi.nlm.nih.gov/23416162/) | 2013 | Praklinikal | Am J Pathol | Model xenograf liposarkoma dedifferentiated; tindak balas terhadap perencatan laluan PI3K |
 
+<!-- review:begin my-lt-20261225-sorafenib-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Sorafenib sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00699374](https://clinicaltrials.gov/study/NCT00699374) | Study Of Sunitinib Malate Versus Sorafenib In Patients With Inoperable Liver Cancer | Phase 3 | Terminated | 1075 | Pfizer Investigational Site | 2008-07 – 2011-12 |
+| [NCT01009593](https://clinicaltrials.gov/study/NCT01009593) | Efficacy and Tolerability of ABT-869 Versus Sorafenib in Advanced Hepatocellular Carcinoma (HCC) | Phase 3 | Terminated | 1035 | Site Reference ID/Investigator# 23461 · Site Reference ID/Investigator# 23460 · Site Reference ID/Investigator# 23459 | 2010-01 – 2012-07 |
+| [NCT01761266](https://clinicaltrials.gov/study/NCT01761266) | A Multicenter, Open-Label, Phase 3 Trial to Compare the Efficacy and Safety of Lenvatinib (E7080) Versus Sorafenib in First-line Treatment of Particip… | Phase 3 | Completed | 954 | Facility # 1 | 2013-03-01 – 2021-03-10 |
+| [NCT04770896](https://clinicaltrials.gov/study/NCT04770896) | A Study of Atezolizumab With Lenvatinib or Sorafenib Versus Lenvatinib or Sorafenib Alone in Hepatocellular Carcinoma Previously Treated With Atezoliz… | Phase 3 | Completed | 557 | Uni Malaya Medical Center · Institute Kanser Negara (IKN) | 2021-04-26 – 2026-11-13 |
+| [NCT00920816](https://clinicaltrials.gov/study/NCT00920816) | Axitinib (AG-013736) For the Treatment of Metastatic Renal Cell Cancer | Phase 3 | Completed | 492 | University Malaya Medical Centre | 2009-08-25 – 2021-04-29 |
+| [NCT01135056](https://clinicaltrials.gov/study/NCT01135056) | Study to Compare Selective Internal Radiation Therapy (SIRT) Versus Sorafenib in Locally Advanced Hepatocellular Carcinoma (HCC) | Phase 3 | Unknown | 360 | Penang Adventist Hospital · Sarawak General Hospital · University Malaya Medical Center | 2010-07 – 2018-07-31 |
+| [NCT05033522](https://clinicaltrials.gov/study/NCT05033522) | Immunotherapy for Advanced Liver Cancer | Phase 2/3 | Suspended | 150 | Sultan Ismail Hospital · Sultanah Bahiyah Hospital · Columbia Asia Bukit Rimau | 2023-08-01 – 2026-12-01 |
+| [NCT00712790](https://clinicaltrials.gov/study/NCT00712790) | Study of SIR-Spheres Plus Sorafenib as 1st Line Treatment for Non-resectable Primary Hepatocellular Carcinoma (HCC) | Phase 1/2 | Completed | 35 | Selayang Hospital | 2008-06 – 2014-04 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 8 rekod ditemui; 8 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-sorafenib-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Status pasaran di Malaysia: dipasarkan, dengan 5 lesen sah.
@@ -107,6 +128,27 @@ Status pasaran di Malaysia: dipasarkan, dengan 5 lesen sah.
 | Item Pemantauan | Hematologi (CBC), fungsi hati dan buah pinggang, tekanan darah |
 | Perlindungan Pengendalian | Ikut garis panduan pengendalian ubat antineoplastik |
 
+<!-- review:begin my-lf-20261225-sorafenib-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Sorafenib, data mengandungi 5 pendaftaran: 5 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | BAYER CO. (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | LOTUS HEALTHCARE MALAYSIA SDN. BHD. | 1 |
+| Pemegang pendaftaran | Intega Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | ACCORD HEALTHCARE SDN.BHD. | 1 |
+| Pemegang pendaftaran | Dr. Reddy`s Laboratories Malaysia Sdn. Bhd. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 4 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 5 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 5 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-sorafenib-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Interaksi ubat:** Sebanyak 100 interaksi ubat direkodkan. Antaranya, interaksi **Major** dengan dolasetron; selebihnya kebanyakannya **Sederhana**, termasuk famotidin, loperamid, deksametason, klaritromisin, levofloksasin, palonosetron dan naltrekson. Beberapa interaksi **Minor** direkodkan, contohnya dengan dapagliflozin, metronidazol dan naloxegol.
@@ -136,6 +178,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0) |
 | 2026-11-24 | Dipadam: "Butiran lesen individu tidak tersedia dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 5 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 8 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

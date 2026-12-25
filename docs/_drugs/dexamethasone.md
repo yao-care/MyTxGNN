@@ -68,6 +68,31 @@ Buat masa ini tiada ujian klinikal berkaitan didaftarkan.
 
 Buat masa ini tiada literatur berkaitan.
 
+<!-- review:begin my-lt-20261225-dexamethasone-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Dexamethasone sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02894645](https://clinicaltrials.gov/study/NCT02894645) | Malaysia-Singapore Acute Lymphoblastic Leukemia 2010 Study | Phase 4 | Unknown | 500 | University of Malaya Medical Centre · Subang Jaya Medical Centre | 2008-10 |
+| [NCT06043336](https://clinicaltrials.gov/study/NCT06043336) | Palonosetron vs Combination of Granisetron and Dexamethasone in Preventing PONV in Laparoscopic Cholecystectomy. | Phase 4 | Completed | 134 | Hospital Canselor Tuanku Muhriz Universiti Kebangsaan Malaysia | 2018-05-10 – 2019-05-10 |
+| [NCT07543458](https://clinicaltrials.gov/study/NCT07543458) | Treatments for Moderate and Severe Dengue | Phase 3 | Not Yet Recruiting | 8800 | Hospital Queen Elizabeth II, Sabah · University Malaya Medical Centre | 2027-03-01 – 2031-07-31 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | Hospital Sultan Ismail ( Site 0905) · University Malaya Medical Centre ( Site 0902) · National Cancer Institute ( Site 0904) dan 2 pusat lagi | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Hospital Sultan Ismail ( Site 1081) · University Malaya Medical Centre ( Site 1077) · National Cancer Institute ( Site 1079) dan 2 pusat lagi | 2023-12-31 – 2030-03-29 |
+| [NCT00532155](https://clinicaltrials.gov/study/NCT00532155) | A Study of Aflibercept Versus Placebo in Patients With Second-Line Docetaxel for Locally Advanced or Metastatic Non-Small-Cell Lung Cancer | Phase 3 | Completed | 913 | Sanofi-Aventis Administrative Office | 2007-09 – 2011-10 |
+| [NCT00431236](https://clinicaltrials.gov/study/NCT00431236) | A Study of the Drug Casopitant for the Prevention of Nausea Caused By Cisplatin-Based Highly Emetogenic Chemotherapy | Phase 3 | Completed | 810 | GSK Investigational Site | 2006-11-06 – 2007-10-09 |
+| [NCT00806819](https://clinicaltrials.gov/study/NCT00806819) | Lume Lung 2 : BIBF 1120 Plus Pemetrexed Compared to Placebo Plus Pemetrexed in 2nd Line Nonsquamous NSCLC | Phase 3 | Completed | 718 | Boehringer Ingelheim Investigational Site | 2008-12 – 2015-12 |
+| [NCT05572515](https://clinicaltrials.gov/study/NCT05572515) | A Study Comparing Teclistamab Monotherapy Versus Pomalidomide, Bortezomib, Dexamethasone (PVd) or Carfilzomib, Dexamethasone (Kd) in Participants With… | Phase 3 | Active Not Recruiting | 614 | Hospital Pulau Pinang · Hospital Queen Elizabeth · University Malaya Medical Centre dan 1 pusat lagi | 2023-03-29 – 2031-08-31 |
+| [NCT06305754](https://clinicaltrials.gov/study/NCT06305754) | Sacituzumab Tirumotecan (MK-2870) Versus Pemetrexed and Carboplatin Combination Therapy in Participants With Epidermal Growth Factor (EGFR)-Mutated, A… | Phase 3 | Active Not Recruiting | 550 | University Malaya Medical Centre ( Site 3507) · National Cancer Institute-Radiotherapy and Oncology ( Site 3504) · Hospital Tengku Ampuan Afzan ( Site 3506) dan 2 pusat lagi | 2024-06-11 – 2030-06-14 |
+| [NCT06230224](https://clinicaltrials.gov/study/NCT06230224) | A Trial to Learn How Effective and Safe Odronextamab is Compared to Standard of Care for Adult Participants With Previously Treated Aggressive B-cell… | Phase 3 | Active Not Recruiting | 216 | Hospital Sultanah Aminah Jhor Bahru · University Malaya Medical Centre · Hospital Queen Elizabeth dan 2 pusat lagi | 2024-02-15 – 2028-05-29 |
+| [NCT04786964](https://clinicaltrials.gov/study/NCT04786964) | Study of Pemetrexed+Platinum Chemotherapy With or Without Cosibelimab in First Line Metastatic Non-squamous NSCLC | Phase 3 | Terminated | 25 | Research Site | 2021-12-08 – 2023-12-30 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 17 rekod ditemui; 12 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-dexamethasone-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Status pasaran: **Dipasarkan**. Lesen yang direkodkan merangkumi produk bahan tunggal dan produk gabungan; bilangan dan status semasa terdapat dalam Gambaran Ringkas. Jadual di bawah menyenaraikan lima lesen produk bahan tunggal yang sah; bentuk dos tidak direkodkan dalam data tempatan.
@@ -91,6 +116,31 @@ Status pasaran: **Dipasarkan**. Lesen yang direkodkan merangkumi produk bahan tu
 Jadual di atas menyenaraikan 5 daripada 41 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-dexamethasone-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Dexamethasone, data mengandungi 41 pendaftaran: 37 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NOVARTIS CORPORATION (MALAYSIA) SDN. BHD. | 5 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 4 |
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 3 |
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 3 |
+| Pemegang pendaftaran | PHARMAFORTE (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | Vemedim Sdn Bhd | 2 |
+| Pemegang pendaftaran | 15 nilai lain | 18 |
+| Kategori produk NPRA | PRESCRIPTION | 24 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 7 |
+| Kategori produk NPRA | VETERINARY | 6 |
+| Jenis pendaftaran | PRODUCT APPROVED | 35 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 37 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-dexamethasone-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -125,6 +175,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Bilangan pendaftaran: “Daripada keseluruhan 38 lesen, 36 masih sah dan 2 telah dibatalkan. An” → “Lesen yang direkodkan merangkumi produk bahan tunggal dan produk gabun” | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 37 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 12 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

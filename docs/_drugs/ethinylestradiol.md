@@ -93,6 +93,29 @@ Jadual di atas menyenaraikan 5 daripada 28 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-ethinylestradiol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ethinylestradiol, data mengandungi 28 pendaftaran: 28 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | EURODRUG LABORATORIES (M) SDN. BHD. | 6 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 6 |
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | Vitamode Sdn.bhd | 3 |
+| Pemegang pendaftaran | BAYER CO. (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 2 |
+| Pemegang pendaftaran | 4 nilai lain | 5 |
+| Kategori produk NPRA | PRESCRIPTION | 19 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 9 |
+| Jenis pendaftaran | PRODUCT APPROVED | 28 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 28 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ethinylestradiol-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang direkodkan sebagai kontraindikasi dalam graf pengetahuan** (bukan teks label): hipertensi, epilepsi, gangguan kebimbangan, porfiria, penyakit buah pinggang, penyakit hati, penyakit pundi hempedu, hiperglisemia, kegagalan jantung kongestif, hiperkalsemia, insufisiensi adrenokortikal/penyakit Addison, hipotiroidisme, lupus eritematosus sistemik, asma, diabetes mellitus/ketoasidosis diabetik, dan hiperplasia prostat benigna.
@@ -123,6 +146,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-12-01 | „Kesemua 28 lesen yang aktif ialah produk gabungan (etinilestradiol bersama progestogen);“ → Lesen yang direkodkan ialah produk gabungan (etinilestradiol bersama progestogen); | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-12-01; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 28 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

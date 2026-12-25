@@ -96,6 +96,29 @@ Jadual di atas menyenaraikan 5 daripada 36 pendaftaran NPRA bagi ubat ini.
 
 <!-- review:end my-lic-20261105-calcium_lactate-1 -->
 
+<!-- review:begin my-lf-20261225-calcium_lactate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Calcium Lactate, data mengandungi 36 pendaftaran: 33 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MARKET MALAYSIA SHOP SDN. BHD. | 3 |
+| Pemegang pendaftaran | HOVID BERHAD | 3 |
+| Pemegang pendaftaran | WINWA MEDICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | DYNAPHARM (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | VITAHEALTH BIOTECH SDN BHD | 2 |
+| Pemegang pendaftaran | 18 nilai lain | 19 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 28 |
+| Kategori produk NPRA | NON PRESCRIPTION | 5 |
+| Jenis pendaftaran | PRODUCT APPROVED | 33 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 33 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-calcium_lactate-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Sebanyak 82 interaksi dikenal pasti. Interaksi **Major** termasuk dolutegravir dan bictegravir. Interaksi **Moderate** termasuk doxycycline, tetracycline, alendronic acid, risedronic acid, ibandronate, hydrochlorothiazide, chlorothiazide, nifedipine, amlodipine, diltiazem, atenolol, bisoprolol, carvedilol, calcipotriol (topikal) dan calcitriol (topikal).
@@ -124,6 +147,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Sebanyak 36 lesen sah dan tiada lesen dibatalkan. Senarai lesen terperinci tidak tersedia dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 33 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

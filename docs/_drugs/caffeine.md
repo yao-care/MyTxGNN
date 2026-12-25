@@ -106,6 +106,30 @@ Senarai di atas menunjukkan 5 daripada 10 pendaftaran.
 
 ---
 
+<!-- review:begin my-lf-20261225-caffeine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Caffeine, data mengandungi 10 pendaftaran: 10 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Haleon Malaysia Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | UNAM PHARMACEUTICAL (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | A. MENARINI SINGAPORE PTE. LTD. | 1 |
+| Pemegang pendaftaran | STERLING DRUG (MALAYA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | STADPHARM SDN. BHD. | 1 |
+| Pemegang pendaftaran | Auxi Therapeutics Sdn Bhd | 1 |
+| Pemegang pendaftaran | 3 nilai lain | 3 |
+| Kategori produk NPRA | NON PRESCRIPTION | 7 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 10 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 10 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-caffeine-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Kontraindikasi (hubungan dalam graf pengetahuan, bukan teks label)**: hipertensi, sindrom takikardia ortostatik postural, hipotensi ortostatik, sindrom QT panjang, kegagalan hati, epilepsi, insomnia, penyakit paru obstruktif kronik, ulser gastrik dan peptik, gangguan keresahan, porfiria, penyakit buah pinggang, pankreatitis, penyakit pundi hempedu, trombositopenia, hipotiroidisme dan penyakit radang usus.
@@ -149,11 +173,12 @@ Tiada ujian klinikal dan tiada kajian yang menilai kafein secara langsung untuk 
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: caffeine citrate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f38c395-0093-4afd-89ec-f96e5dc0934a) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 10 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

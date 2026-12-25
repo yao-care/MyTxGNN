@@ -115,6 +115,25 @@ Jadual di atas menyenaraikan 5 daripada 6 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-calcipotriol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Calcipotriol, data mengandungi 6 pendaftaran: 6 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 4 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 1 |
+| Pemegang pendaftaran | HOE PHARMACEUTICALS SDN. BHD. | 1 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 4 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 6 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 6 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-calcipotriol-1 -->
+
 ## Pertimbangan Keselamatan
 
 Data amaran utama dan kontraindikasi daripada sisipan pek tidak tersedia. Sila rujuk sisipan pek untuk maklumat keselamatan lengkap.
@@ -149,6 +168,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-24 | Dipadam: "Butiran setiap lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | „Data tempatan menunjukkan status **dipasarkan**, dengan 6 lesen sah dan tiada lesen yang d…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 6 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

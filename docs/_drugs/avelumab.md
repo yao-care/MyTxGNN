@@ -102,6 +102,22 @@ Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringk
 | Item Pemantauan | Sila rujuk amaran dan langkah berjaga-jaga dalam sisipan pakej |
 | Perlindungan Pengendalian | Sila rujuk amaran dan langkah berjaga-jaga dalam sisipan pakej |
 
+<!-- review:begin my-lf-20261225-avelumab-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Avelumab, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MERCK SDN. BHD. | 1 |
+| Kategori produk NPRA | BIOLOGICS | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-avelumab-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Tiga interaksi tahap Major direkodkan, iaitu dengan:
@@ -135,6 +151,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Bavencio (avelumab) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5cd725a1-2fa4-408a-a651-57a7b84b2118) |
 | 2026-11-24 | Dipadam: ", tetapi butiran lesen individu tidak disenaraikan dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | „Status pasaran: dipasarkan. Terdapat sekurang-kurangnya satu lesen sah dalam rekod tempata…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jad… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

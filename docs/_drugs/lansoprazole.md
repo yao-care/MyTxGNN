@@ -80,6 +80,21 @@ Setakat ini tiada percubaan klinikal berkaitan yang didaftarkan.
 |------|-----|------|------|---------|
 | [18679668](https://pubmed.ncbi.nlm.nih.gov/18679668/) | 2008 | Ulasan | European Journal of Clinical Pharmacology | Kemas kini penggunaan klinikal dan farmakokinetik PPI; PPI ialah pilihan pertama untuk ulser peptik, jangkitan *H. pylori*, GERD, lesi GI akibat NSAID dan sindrom Zollinger-Ellison. Tidak membincangkan refluks duodenogastrik secara khusus. |
 
+<!-- review:begin my-lt-20261225-lansoprazole-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Lansoprazole sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02388737](https://clinicaltrials.gov/study/NCT02388737) | Efficacy and Safety of Vonoprazan Compared to Lansoprazole in the Maintenance Treatment of Erosive Esophagitis | Phase 3 | Completed | 703 | Hospital Sultana Bahiyah · Hospital Universiti Sains Malaysia · Hospital Raja Perempuan Zainab II dan 5 pusat lagi | 2015-04-01 – 2018-12-31 |
+| [NCT02388724](https://clinicaltrials.gov/study/NCT02388724) | Efficacy and Safety of Oral Once-Daily Vonoprazan (TAK-438) in Participants With Erosive Esophagitis | Phase 3 | Completed | 481 | Hospital Sultana Bahiyah · Hospital Universiti Sains Malaysia · Hospital Raja Perempuan Zainab II dan 5 pusat lagi | 2015-03-24 – 2017-07-27 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-lansoprazole-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -106,6 +121,25 @@ Setakat ini tiada percubaan klinikal berkaitan yang didaftarkan.
 Untuk maklumat amaran dan kontraindikasi rasmi, sila rujuk sisipan pakej.
 
 ---
+
+<!-- review:begin my-lf-20261225-lansoprazole-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Lansoprazole, data mengandungi 4 pendaftaran: 4 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Takeda Malaysia Sdn Bhd | 2 |
+| Pemegang pendaftaran | HOVID BERHAD | 1 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 4 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-lansoprazole-1 -->
 
 ## Kesimpulan dan Langkah Seterusnya
 
@@ -143,6 +177,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Lansoprazole tidak berdaftar di Malaysia (0 pendaftaran), maka tiada laluan pasaran tempatan sedia ada dan sisipan pakej NPRA tidak tersedia" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Prevacid (lansoprazole) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71ba78cb-7e46-43eb-9425-fa130f537f84) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 4 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

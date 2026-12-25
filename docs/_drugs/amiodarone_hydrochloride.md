@@ -117,6 +117,26 @@ Jadual di atas menyenaraikan 5 daripada 7 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-amiodarone_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Amiodarone Hydrochloride, data mengandungi 7 pendaftaran: 7 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 3 |
+| Pemegang pendaftaran | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | IMEKS PHARMA SDN. BHD. | 1 |
+| Pemegang pendaftaran | MMS PHARMA (MALAYSIA) SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 5 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 7 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 7 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-amiodarone_hydrochloride-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk risalah pakej untuk maklumat keselamatan.
@@ -147,6 +167,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Pacerone (amiodarone hydrochloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dcadce9c-d0a0-4235-8ff8-dd93c09e03b3) |
 | 2026-12-01 | „Semua pendaftaran tempatan produk amiodarone adalah sah dan berasaskan bahan tunggal.“ → Pendaftaran tempatan produk amiodarone ialah produk bahan tunggal; bilangan dan status pen… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 7 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

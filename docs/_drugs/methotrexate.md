@@ -80,6 +80,30 @@ Setakat ini tiada literatur berkaitan tersedia untuk blastoma pulmonari.
 
 ---
 
+<!-- review:begin my-lt-20261225-methotrexate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Methotrexate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02894645](https://clinicaltrials.gov/study/NCT02894645) | Malaysia-Singapore Acute Lymphoblastic Leukemia 2010 Study | Phase 4 | Unknown | 500 | University of Malaya Medical Centre · Subang Jaya Medical Centre | 2008-10 |
+| [NCT00422227](https://clinicaltrials.gov/study/NCT00422227) | Study Comparing Etanercept With Usual DMARD Therapy in Subjects With Rheumatoid Arthritis in the Asia Pacific Region | Phase 4 | Completed | 300 | Ipoh, Perak · Kuala Lumpur · Pulau Pinang dan 2 pusat lagi | 2007-06 – 2009-03 |
+| [NCT01061736](https://clinicaltrials.gov/study/NCT01061736) | Evaluation of Sarilumab (SAR153191/REGN88) on Top of Methotrexate in Rheumatoid Arthritis Patients | Phase 2/3 | Completed | 1675 | Investigational Site Number 458001 · Investigational Site Number 458002 · Investigational Site Number 458003 | 2010-03 – 2013-10 |
+| [NCT01198002](https://clinicaltrials.gov/study/NCT01198002) | A Rheumatoid Arthritis Study in Participants on a Background Treatment of Methotrexate | Phase 3 | Terminated | 1041 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12 – 2014-01 |
+| [NCT01764997](https://clinicaltrials.gov/study/NCT01764997) | An Evaluation of Sarilumab Plus Methotrexate Compared to Etanercept Plus Methotrexate in RA Patients Not Responding to Adalimumab Plus Methotrexate | Phase 3 | Terminated | 776 | Investigational Site Number 458012 · Investigational Site Number 458014 · Investigational Site Number 458001 dan 4 pusat lagi | 2013-04 – 2015-01 |
+| [NCT00361335](https://clinicaltrials.gov/study/NCT00361335) | A Study of Safety and Effectiveness of Golimumab in Participants With Active Rheumatoid Arthritis Despite Methotrexate Therapy | Phase 3 | Completed | 643 | Ipoh · Kuching · Precinct 7 dan 1 pusat lagi | 2006-09 – 2009-09 |
+| [NCT00264537](https://clinicaltrials.gov/study/NCT00264537) | A Study of the Safety and Efficacy of Golimumab in Subjects With Rheumatoid Arthritis That Are Methotrexate-naive | Phase 3 | Completed | 637 | Precinct 7 · Saemban · Selayang Baru Utara | 2005-12 – 2012-06 |
+| [NCT00973479](https://clinicaltrials.gov/study/NCT00973479) | An Effectiveness and Safety Study of Intravenous Golimumab in Patients With Active Rheumatoid Arthritis Despite Treatment With Methotrexate Therapy | Phase 3 | Completed | 592 | George Town · Ipoh · Johor Bahru dan 6 pusat lagi | 2009-09 – 2013-02 |
+| [NCT00206219](https://clinicaltrials.gov/study/NCT00206219) | Head and Neck Phase III Iressa Versus Methotrexate Refractory: Iressa Versus Methotrexate (IMEX) | Phase 3 | Completed | 477 | Research Site | 2003-11 – 2007-09 |
+| [NCT06336395](https://clinicaltrials.gov/study/NCT06336395) | Ma-Spore ALL 2020 Study | Phase 2 | Recruiting | 500 | Subang Jaya Medical Centre · University Malaya Medical Centre | 2020-03-04 – 2030-03 |
+| [NCT03286634](https://clinicaltrials.gov/study/NCT03286634) | ASIA Down Syndrome Acute Lymphoblastic Leukemia 2016 | Phase 2 | Active Not Recruiting | 60 | University of Malaya Medical Centre · Subang Jaya Medical Centre | 2017-04-18 – 2033-03-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 11 rekod ditemui; 11 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-methotrexate-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Terdapat 7 pendaftaran produk methotrexate satu bahan yang sah di Malaysia. Lima yang utama disenaraikan di bawah. Teks indikasi yang diluluskan dan bentuk dos tidak tersedia dalam data pendaftaran yang dikumpulkan.
@@ -114,6 +138,28 @@ Sila rujuk juga amaran dan langkah berjaga-jaga dalam sisipan pek untuk maklumat
 
 ---
 
+<!-- review:begin my-lf-20261225-methotrexate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Methotrexate, data mengandungi 7 pendaftaran: 7 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 2 |
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 1 |
+| Pemegang pendaftaran | ORION PHARMA (MY) SDN. BHD. | 1 |
+| Pemegang pendaftaran | EUCOGEN SDN BHD | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 6 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 6 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 7 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-methotrexate-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Keadaan yang direkodkan sebagai kontraindikasi dalam graf pengetahuan** (bukan teks label): kegagalan hati, penyakit hati, penyakit buah pinggang, penyakit pundi hempedu, ulser gastrik dan penyakit ulser peptik, trombositopenia, leukopenia, anemia (termasuk anemia makrositik), penyakit paru-paru interstisial, fibrosis pulmonari, kolitis ulseratif, penyakit radang usus, stomatitis, penyalahgunaan bahan, piouretra dan penyakit sistem imun.
@@ -140,11 +186,13 @@ Amaran utama dan kontraindikasi daripada sisipan pek tidak tersedia. Sila rujuk 
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 7 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 11 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

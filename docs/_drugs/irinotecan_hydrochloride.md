@@ -92,6 +92,26 @@ Bukti langsung bagi irinotecan sebagai agen tunggal atau gabungan dalam kanser p
 | [28503956](https://pubmed.ncbi.nlm.nih.gov/28503956/) | 2017 | Ulasan | Expert Opinion on Biological Therapy | Ulasan konjugat antibodi-ubat sacituzumab govitecan |
 | [26101915](https://pubmed.ncbi.nlm.nih.gov/26101915/) | 2015 | Praklinikal | Oncotarget | Trop-2 sebagai sasaran untuk konjugat SN-38 |
 
+<!-- review:begin my-lt-20261225-irinotecan_hydrochloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Irinotecan Hydrochloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT06662786](https://clinicaltrials.gov/study/NCT06662786) | A Study of Amivantamab and mFOLFOX6 or FOLFIRI Versus Cetuximab and mFOLFOX6 or FOLFIRI as First-line Treatment in Participants With KRAS/NRAS and BRA… | Phase 3 | Recruiting | 1000 | Hospital Canselor Tuanku Muhriz UKM · Hospital Pulau Pinang · Hospital Raja Permaisuri Bainun dan 4 pusat lagi | 2024-10-18 – 2032-01-20 |
+| [NCT06750094](https://clinicaltrials.gov/study/NCT06750094) | A Study of Amivantamab and FOLFIRI Versus Cetuximab/Bevacizumab and FOLFIRI in Participants With KRAS/NRAS and BRAF Wild-type Colorectal Cancer Who Ha… | Phase 3 | Recruiting | 700 | Hospital Pulau Pinang · Hospital Raja Permaisuri Bainun · Hospital Kuala Lumpur dan 3 pusat lagi | 2024-12-12 – 2029-04-13 |
+| [NCT06459180](https://clinicaltrials.gov/study/NCT06459180) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) Monotherapy Versus Treatment of Physician's Choice as Second-line Treatment for Participants With… | Phase 3 | Active Not Recruiting | 686 | University Malaya Medical Centre ( Site 3102) · Sunway Medical Centre ( Site 3105) · Pantai Hospital Kuala Lumpur ( Site 3100) dan 1 pusat lagi | 2024-07-24 – 2028-06-15 |
+| [NCT03098030](https://clinicaltrials.gov/study/NCT03098030) | Dinutuximab and Irinotecan Versus Irinotecan to Treat Subjects With Relapsed or Refractory Small Cell Lung Cancer | Phase 2/3 | Completed | 483 | Hospital Kuala Lumpur · Department of Medicine, Faculty of Medicine · Hospital Umum Sarawak dan 1 pusat lagi | 2017-06-01 – 2020-03-26 |
+| [NCT06356311](https://clinicaltrials.gov/study/NCT06356311) | A Study to Evaluate Sacituzumab Tirumotecan (MK-2870) in Advanced/Metastatic Gastroesophageal Adenocarcinoma (MK-2870-015) | Phase 3 | Active Not Recruiting | 473 | Hospital Pulau Pinang ( Site 3403) · National Cancer Institute-Radiotherapy and Oncology ( Site 3404) · Sarawak General Hospital-Radiotherapy Unit ( Site 3401) dan 2 pusat lagi | 2024-05-03 – 2027-05-06 |
+| [NCT06219941](https://clinicaltrials.gov/study/NCT06219941) | AZD0901 in Participants With Advanced Solid Tumours Expressing Claudin18.2 | Phase 2 | Recruiting | 226 | Research Site | 2023-12-13 – 2027-06-28 |
+| [NCT05379595](https://clinicaltrials.gov/study/NCT05379595) | A Study of Amivantamab Monotherapy and in Addition to Standard-of-Care Chemotherapy in Participants With Advanced or Metastatic Colorectal Cancer | Phase 1/2 | Recruiting | 225 | University Malaya Medical Centre · Hospital Umum Sarawak · Beacon Hospital Sdn Bhd | 2022-07-29 – 2031-05-11 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 7 rekod ditemui; 7 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-irinotecan_hydrochloride-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -118,6 +138,29 @@ Jadual di atas menyenaraikan 5 daripada 9 pendaftaran NPRA bagi ubat ini.
 | Item Pemantauan | Sila rujuk amaran dan langkah berjaga-jaga dalam sisipan pakej (lazimnya kiraan darah penuh serta fungsi hati dan buah pinggang) |
 | Perlindungan Pengendalian | Perlu mematuhi peraturan pengendalian ubat sitotoksik |
 
+<!-- review:begin my-lf-20261225-irinotecan_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Irinotecan Hydrochloride, data mengandungi 9 pendaftaran: 9 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 1 |
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 1 |
+| Pemegang pendaftaran | SERVIER MALAYSIA SDN. BHD. | 1 |
+| Pemegang pendaftaran | NOVUGEN ONCOLOGY SDN. BHD. | 1 |
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | 2 nilai lain | 2 |
+| Kategori produk NPRA | PRESCRIPTION | 7 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 9 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 9 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-irinotecan_hydrochloride-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pakej untuk maklumat keselamatan.
@@ -139,11 +182,13 @@ Walaupun skor ramalan TxGNN tinggi (0,9908), tiada kajian dalam data yang dikump
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Camptosar (irinotecan hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e518dfc6-7e93-4fee-a66c-51e1ab71c056) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 9 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 7 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

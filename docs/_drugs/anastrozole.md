@@ -66,6 +66,27 @@ Buat masa ini tiada percubaan klinikal berkaitan yang didaftarkan.
 
 Buat masa ini tiada literatur berkaitan yang tersedia untuk neuroblastoma.
 
+<!-- review:begin my-lt-20261225-anastrozole-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Anastrozole sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT06492616](https://clinicaltrials.gov/study/NCT06492616) | A Study of Elacestrant Versus Standard Endocrine Therapy in Women and Men With ER+,HER2-, Early Breast Cancer With High Risk of Recurrence | Phase 3 | Active Not Recruiting | 4556 | Universiti Sains Malaysia /ID# 200101 · Pantai Hospital Kuala Lumpur · UKM Medical Centre dan 9 pusat lagi | 2024-09-27 – 2032-10 |
+| [NCT05774951](https://clinicaltrials.gov/study/NCT05774951) | A Study of Camizestrant in ER+/HER2- Early Breast Cancer After at Least 2 Years of Standard Adjuvant Endocrine Therapy | Phase 3 | Recruiting | 4300 | Research Site | 2023-03-31 – 2036-05-29 |
+| [NCT04711252](https://clinicaltrials.gov/study/NCT04711252) | A Comparative Study of AZD9833 Plus Palbociclib Versus Anastrozole Plus Palbociclib in Patients With ER-Positive HER2 Negative Breast Cancer Who Have… | Phase 3 | Active Not Recruiting | 1371 | Research Site | 2021-01-28 – 2029-02-01 |
+| [NCT06380751](https://clinicaltrials.gov/study/NCT06380751) | Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Posi… | Phase 3 | Recruiting | 788 | Research Site | 2024-08-01 – 2031-12-30 |
+| [NCT02278120](https://clinicaltrials.gov/study/NCT02278120) | Study of Efficacy and Safety in Premenopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 672 | Novartis Investigative Site | 2014-11-20 – 2023-04-20 |
+| [NCT06016738](https://clinicaltrials.gov/study/NCT06016738) | OP-1250 (Palazestrant) vs. Standard of Care for the Treatment of ER+/HER2- Advanced Breast Cancer | Phase 3 | Active Not Recruiting | 510 | Clinical Trials Site · Clinical Trial Site | 2023-11-16 – 2028-02-29 |
+| [NCT03839823](https://clinicaltrials.gov/study/NCT03839823) | Study to Compare the Combination of Ribociclib Plus Goserelin Acetate With Hormonal Therapy Versus Combination Chemotherapy in Premenopausal or Perime… | Phase 2 | Completed | 222 | Novartis Investigative Site | 2019-02-25 – 2023-05-10 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 8 rekod ditemui; 8 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-anastrozole-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jadual pendaftaran di bawah.
@@ -103,6 +124,27 @@ Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringk
 | Item Pemantauan | Rujuk amaran dan langkah berjaga-jaga dalam sisip pakej |
 | Perlindungan Pengendalian | Rujuk sisip pakej |
 
+<!-- review:begin my-lf-20261225-anastrozole-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Anastrozole, data mengandungi 4 pendaftaran: 4 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | EUCOGEN SDN BHD | 1 |
+| Pemegang pendaftaran | CAMBER LABORATORIES SDN. BHD. | 1 |
+| Pemegang pendaftaran | ASTRAZENECA SDN. BHD. | 1 |
+| Pemegang pendaftaran | JETPHARMA SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 3 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 4 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-anastrozole-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Sebanyak 100 interaksi direkodkan dalam pangkalan data DDI, tetapi tahap keterukan tidak diketahui. Antara ubat yang disenaraikan: bupropion, pantoprazole, glimepiride, morfin, metformin, omeprazole, rosiglitazone, simvastatin, prednisone dan asid asetilsalisilik.
@@ -133,6 +175,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Arimidex (anastrozole) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=acbfaaa9-503c-4691-9828-76a7146ed6de) |
 | 2026-11-24 | Dipadam: "Butiran lesen individu tidak disenaraikan di sini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | „Menurut data yang dikumpulkan untuk laporan ini, status pasaran ialah dipasarkan, dengan 4…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Ringkas dan jad… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 4 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 8 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

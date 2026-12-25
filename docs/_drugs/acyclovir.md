@@ -105,6 +105,30 @@ Jadual di atas menyenaraikan 5 daripada 44 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-acyclovir-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Acyclovir, data mengandungi 44 pendaftaran: 44 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 4 |
+| Pemegang pendaftaran | GLAXOSMITHKLINE PHARMACEUTICAL SDN. BHD. | 3 |
+| Pemegang pendaftaran | XEPA-SOUL PATTINSON (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | HOVID BERHAD | 2 |
+| Pemegang pendaftaran | 16 nilai lain | 26 |
+| Kategori produk NPRA | PRESCRIPTION | 41 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 43 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 44 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-acyclovir-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Interaksi tahap sederhana direkodkan dengan balsalazide, mesalazine, olsalazine, sulfasalazine dan trospium. Beberapa interaksi lain (contohnya amphotericin B, metformin, morfin, omeprazole) direkodkan dengan tahap tidak diketahui.
@@ -136,6 +160,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: acyclovir prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=499c6a98-0614-4ded-8526-909942bae8a4) |
 | 2026-12-01 | „Terdapat 44 lesen sah, semuanya produk ingredien tunggal, tanpa lesen yang dibatalkan.“ → Lesen yang direkodkan ialah produk ingredien tunggal; bilangan dan status pendaftaran sema… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 44 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

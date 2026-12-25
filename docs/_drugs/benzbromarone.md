@@ -123,6 +123,22 @@ Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan j
 
 ---
 
+<!-- review:begin my-lf-20261225-benzbromarone-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Benzbromarone, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | IMEKS PHARMA SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-benzbromarone-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Risiko khusus bagi indikasi yang diramal**: Berdasarkan mekanisme tindakan, benzbromarone dijangka meningkatkan lagi perkumuhan urat pada pesakit hipourisemia renal. Ini boleh meningkatkan risiko kegagalan buah pinggang akut akibat senaman dan batu urat.
@@ -156,6 +172,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-11-20; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL388590 (benzbromarone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL388590) |
 | 2026-11-24 | Dipadam: "Butiran lesen (nombor kebenaran, nama produk, bentuk dos) tidak disenaraikan dalam laporan ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | „Menurut data tempatan, status pasaran ialah **dipasarkan**, dengan sekurang-kurangnya satu…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

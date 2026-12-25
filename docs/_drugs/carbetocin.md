@@ -60,6 +60,20 @@ Menurut ChEMBL (EMBL-EBI), mekanisme tindakan yang direkodkan bagi Carbetocin ia
 
 Skor yang tinggi (0,9915) kemungkinan besar mencerminkan kedekatan rangkaian data dengan penyakit-penyakit sindromik lain, bukan laluan biologi yang telah disahkan. Ini ialah ramalan pengiraan sahaja dan belum disokong oleh bukti bebas. Keserasian laluan pentadbiran dan kesamaan dengan indikasi asal juga belum dinilai.
 
+<!-- review:begin my-lt-20261225-carbetocin-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Carbetocin sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01719952](https://clinicaltrials.gov/study/NCT01719952) | Haemodynamic and Cardiovascular Effects of Carbetocin and Oxytocin | N/A | Completed | 50 | Department of O&G | 2012-01 – 2014-01 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-carbetocin-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadual pendaftaran di bawah.
@@ -84,6 +98,24 @@ Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Panta
 > **Pembetulan semakan (2026-11-24)**: Asalnya dinyatakan: "Butiran lesen individu (nombor kelulusan, produk, bentuk dos) tidak tersedia dalam data yang dikumpulkan, jadi tiada jadual dipaparkan." Dipadam: ayat ini menyatakan butiran lesen individu tidak tersedia atau tidak disenaraikan, tetapi bahagian ini kini mempunyai jadual pendaftaran NPRA yang dijana oleh program daripada data pendaftaran produk NPRA (data.gov.my), dengan nombor pendaftaran, nama produk, pemegang pendaftaran dan status. Bilangan pendaftaran semasa terdapat dalam Gambaran Ringkas halaman ini. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
 
 <!-- review:end my-lic-20261124b-carbetocin-1 -->
+
+<!-- review:begin my-lf-20261225-carbetocin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Carbetocin, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Ferring Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | Eucogen Pharma Sdn. Bhd. | 1 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-carbetocin-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -115,6 +147,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-11-20; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL3301668 (carbetocin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3301668) |
 | 2026-11-24 | Dipadam: "Butiran lesen individu (nombor kelulusan, produk, bentuk dos) tidak tersedia dalam data yang dikumpulkan, jadi tiada jadual dipaparkan." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | „Data yang dikumpulkan menunjukkan carbetocin berstatus dipasarkan di Malaysia, dengan 2 le…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan Pantas dan jadu… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -120,6 +120,29 @@ Jadual di atas menyenaraikan 5 daripada 36 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-sodium_citrate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Sodium Citrate, data mengandungi 36 pendaftaran: 36 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | POLYLAB BIOTECH SDN. BHD. | 4 |
+| Pemegang pendaftaran | WINWA MEDICAL SDN. BHD. | 3 |
+| Pemegang pendaftaran | PHARMANIAGA MANUFACTURING BERHAD | 2 |
+| Pemegang pendaftaran | Noripharma Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 2 |
+| Pemegang pendaftaran | HOVID BERHAD | 2 |
+| Pemegang pendaftaran | 21 nilai lain | 21 |
+| Kategori produk NPRA | NON PRESCRIPTION | 26 |
+| Kategori produk NPRA | PRESCRIPTION | 10 |
+| Jenis pendaftaran | PRODUCT APPROVED | 36 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 36 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-sodium_citrate-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang direkodkan sebagai kontraindikasi dalam graf pengetahuan** (bukan teks label): hipertensi, pankreatitis, insufisiensi adrenal/penyakit Addison, hiperplasia prostat jinak, anuria, rabdomiolisis, hiperkalsemia, nefrokalsinosis, penyakit arteri koronari, infarksi miokardium, gangguan fungsi renal, asidosis metabolik, glaukoma sudut tertutup dan hiperplasia adrenal kongenital.
@@ -155,6 +178,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Bilangan pendaftaran: “sebahagian daripada 36 pendaftaran yang sah” → “sebahagian daripada pendaftaran yang sah” | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 36 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

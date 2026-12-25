@@ -102,6 +102,29 @@ Jadual di atas menyenaraikan 5 daripada 52 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-calcium_citrate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Calcium Citrate, data mengandungi 52 pendaftaran: 49 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | LAC GLOBAL BRANDS (MALAYSIA) SDN. BHD. | 6 |
+| Pemegang pendaftaran | GNC LIVEWELL MALAYSIA SDN. BHD. | 5 |
+| Pemegang pendaftaran | Melaleuca Southeast Asia (malaysia) Sdn. Bhd. | 3 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 2 |
+| Pemegang pendaftaran | BLACKMORES (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | UHS ESSENTIAL HEALTH (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 25 nilai lain | 29 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 48 |
+| Kategori produk NPRA | NON PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 49 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 49 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-calcium_citrate-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Interaksi Ubat**: Pertanyaan interaksi ubat telah selesai dengan **84 interaksi** direkodkan. Antara yang utama (sumber: DDInter):
@@ -137,6 +160,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Kalsium sitrat tidak mempunyai pendaftaran NPRA yang direkodkan (0 lesen), maka tiada jadual produk dipaparkan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 49 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

@@ -85,6 +85,28 @@ Jadual di atas menyenaraikan 5 daripada 18 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-dexchlorpheniramine_maleate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Dexchlorpheniramine Maleate, data mengandungi 18 pendaftaran: 18 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 7 |
+| Pemegang pendaftaran | DYNAPHARM (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | DUOPHARMA MANUFACTURING (BANGI) SDN. BHD. | 2 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 1 |
+| Pemegang pendaftaran | MALAYSIAN PHARMACEUTICAL INDUSTRIES SDN. BHD. | 1 |
+| Pemegang pendaftaran | 3 nilai lain | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 18 |
+| Jenis pendaftaran | PRODUCT APPROVED | 18 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 18 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-dexchlorpheniramine_maleate-1 -->
+
 ## Pertimbangan Keselamatan
 
 Maklumat amaran utama dan kontraindikasi daripada sisipan pakej tidak tersedia, dan tiada interaksi ubat yang direkodkan dalam data yang dikumpulkan. Sila rujuk sisipan pakej untuk maklumat keselamatan.
@@ -123,6 +145,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "dan ubat ini tidak berdaftar di Malaysia" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-20 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Corphena (dexchlorpheniramine maleate) prescribing information, BluCrest Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4694616b-4ef4-28a4-e063-6394a90ac5f6) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 18 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

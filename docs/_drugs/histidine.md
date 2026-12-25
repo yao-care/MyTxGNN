@@ -97,6 +97,24 @@ Jadual di atas menyenaraikan 5 daripada 32 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-histidine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Histidine, data mengandungi 32 pendaftaran: 28 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 14 |
+| Pemegang pendaftaran | B.BRAUN MEDICAL INDUSTRIES SDN. BHD. | 11 |
+| Pemegang pendaftaran | BAXTER HEALTHCARE (MALAYSIA) SDN. BHD. | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 28 |
+| Jenis pendaftaran | PRODUCT APPROVED | 28 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 28 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-histidine-1 -->
+
 ## Pertimbangan Keselamatan
 
 Data keselamatan daripada sisipan pakej tidak tersedia. Sila rujuk sisipan pakej untuk maklumat keselamatan.
@@ -124,6 +142,18 @@ Sebagai maklumat tambahan, graf pengetahuan TxGNN (PrimeKG) mencatatkan kaitan p
 - Penilaian keserasian laluan pentadbiran
 
 ---
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 28 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
 
 ## Penafian
 

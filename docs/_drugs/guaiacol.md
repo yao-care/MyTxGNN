@@ -86,6 +86,23 @@ Pendaftaran dalam jadual di atas ialah produk kombinasi. Status semasa setiap pe
 
 <!-- review:end my-lic-20261201s-guaiacol-1 -->
 
+<!-- review:begin my-lf-20261225-guaiacol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Guaiacol, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-guaiacol-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang direkodkan sebagai kontraindikasi dalam graf pengetahuan** (bukan teks label): hipertensi, epilepsi, penyakit buah pinggang, pankreatitis, penyakit hati, penyakit pundi hempedu, insufisiensi adrenokortikal/penyakit Addison, hipotiroidisme, penyakit ulser peptik, penyakit usus radang, diabetes mellitus dan ketoasidosis diabetes, hiperplasia prostat jinak, hipotensi, anuria, rabdomiolisis, hiperkalsemia, nefrokalsinosis, gangguan metabolisme fosforus, penyakit arteri koronari dan infarksi miokardium, serta hemoglobinopati. Senarai ini perlu disahkan dengan label produk sebelum digunakan.
@@ -115,6 +132,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Kedua-dua pendaftaran ialah produk kombinasi yang sah.“ → Pendaftaran dalam jadual di atas ialah produk kombinasi. Status semasa setiap pendaftaran … | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

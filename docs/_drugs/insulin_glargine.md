@@ -77,6 +77,28 @@ Buat masa ini tiada literatur berkaitan yang tersedia untuk autoimmune oophoriti
 
 ---
 
+<!-- review:begin my-lt-20261225-insulin_glargine-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Insulin Glargine sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT03760991](https://clinicaltrials.gov/study/NCT03760991) | Evaluation of the Efficacy and Safety of Insulin Glargine 300 U/mL in Patients With Type 2 Diabetes Mellitus Uncontrolled on Other Kinds of Insulin | Phase 4 | Completed | 372 | Investigational site Malaysia | 2018-12-18 – 2020-09-23 |
+| [NCT01959529](https://clinicaltrials.gov/study/NCT01959529) | A Trial Comparing Cardiovascular Safety of Insulin Degludec Versus Insulin Glargine in Subjects With Type 2 Diabetes at High Risk of Cardiovascular Ev… | Phase 3 | Completed | 7637 | Novo Nordisk Investigational Site | 2013-10-29 – 2016-10-16 |
+| [NCT03798054](https://clinicaltrials.gov/study/NCT03798054) | Evaluation of Insulin Glargine/Lixisenatide Fixed Ratio Combination in Patients With Type 2 Diabetes Insufficiently Controlled With Oral Antidiabetic… | Phase 3 | Completed | 878 | Investigational Site Number 4580001 · Investigational Site Number 4580005 · Investigational Site Number 4580003 dan 3 pusat lagi | 2019-02-15 – 2021-03-01 |
+| [NCT01006291](https://clinicaltrials.gov/study/NCT01006291) | Comparison of NN1250 With Insulin Glargine in Type 2 Diabetes | Phase 3 | Completed | 687 | Novo Nordisk Investigational Site | 2009-11 – 2010-09 |
+| [NCT05013229](https://clinicaltrials.gov/study/NCT05013229) | A Research Study to See How Well the New Weekly Medicine IcoSema, Which is a Combination of Insulin Icodec and Semaglutide, Controls Blood Sugar Level… | Phase 3 | Completed | 679 | Hospital Universiti Sains Malaysia_Kota Bharu, Kelantan · Hospital Canselor Tuanku Muhriz UKM · Hospital Universiti Kebangsaan Malaysia dan 7 pusat lagi | 2021-11-30 – 2023-11-14 |
+| [NCT00975286](https://clinicaltrials.gov/study/NCT00975286) | 24-week Treatment With Lixisenatide in Type 2 Diabetes Insufficiently Controlled With Metformin and Insulin Glargine | Phase 3 | Completed | 446 | Sanofi-Aventis Investigational Site Number 458203 · Sanofi-Aventis Investigational Site Number 458202 | 2009-10 – 2011-08 |
+| [NCT01059799](https://clinicaltrials.gov/study/NCT01059799) | Comparison of NN1250 Versus Insulin Glargine in Subjects With Type 2 Diabetes | Phase 3 | Completed | 435 | Novo Nordisk Investigational Site | 2010-02-01 – 2010-12-16 |
+| [NCT01051011](https://clinicaltrials.gov/study/NCT01051011) | A Study to Compare Taspoglutide and Insulin Glargine in Insulin-Naïve Patients With Type 2 Diabetes Mellitus Inadequately Controlled on Metformin and… | Phase 3 | Terminated | 370 | George Town · Johor Bahru · Kelantan dan 3 pusat lagi | 2010-01 – 2010-12 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 9 rekod ditemui; 9 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-insulin_glargine-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Teks indikasi lulus dan bentuk dosej tidak tersedia dalam data yang dikumpulkan. Senarai di bawah menunjukkan 5 daripada 15 pendaftaran yang sah (13 bahan tunggal dan 2 kombinasi). Produk kombinasi (Soliqua) tidak disenaraikan kerana lesennya tidak menggambarkan status insulin glargine sebagai bahan tunggal.
@@ -96,6 +118,27 @@ Jadual di atas menyenaraikan 5 daripada 15 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-insulin_glargine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Insulin Glargine, data mengandungi 15 pendaftaran: 15 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | BIOCON SDN BHD | 6 |
+| Pemegang pendaftaran | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | 4 |
+| Pemegang pendaftaran | PHARMANIAGA LIFESCIENCE SDN. BHD. | 2 |
+| Pemegang pendaftaran | NVS REGULATORY SERVICES SDN BHD | 2 |
+| Pemegang pendaftaran | KALBE MALAYSIA SDN BHD | 1 |
+| Kategori produk NPRA | BIOLOGICS | 15 |
+| Jenis pendaftaran | PRODUCT APPROVED | 14 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 15 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-insulin_glargine-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -128,11 +171,13 @@ Tiada ujian klinikal atau literatur yang mengkaji autoimmune oophoritis secara l
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 15 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 9 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

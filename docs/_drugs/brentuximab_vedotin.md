@@ -94,6 +94,20 @@ Tiada ujian yang selesai dan melaporkan keputusan kecekapan khusus untuk limfoma
 
 Kebanyakan penerbitan menumpu pada limfoma sel T periferi dan bukan limfoma folikular. Tiada kajian yang dipaparkan menilai brentuximab vedotin secara langsung dalam limfoma folikular.
 
+<!-- review:begin my-lt-20261225-brentuximab_vedotin-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Brentuximab Vedotin sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01990534](https://clinicaltrials.gov/study/NCT01990534) | A Study of Brentuximab Vedotin in Participants With Relapsed or Refractory Hodgkin Lymphoma | Phase 4 | Completed | 60 | George Town · Ampang · Kuala Lumpur | 2014-03-14 – 2020-03-12 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-brentuximab_vedotin-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -128,6 +142,22 @@ Sila rujuk sisipan pakej untuk maklumat amaran dan kontraindikasi.
 
 ---
 
+<!-- review:begin my-lf-20261225-brentuximab_vedotin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Brentuximab Vedotin, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Takeda Malaysia Sdn Bhd | 1 |
+| Kategori produk NPRA | BIOLOGICS | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-brentuximab_vedotin-1 -->
+
 ## Kesimpulan dan Langkah Seterusnya
 
 **Keputusan: Hold**
@@ -140,6 +170,20 @@ Tiada ujian klinikal atau penerbitan yang dipaparkan menunjukkan kecekapan brent
 - Data ekspresi CD30 dalam limfoma folikular untuk menentukan subkumpulan pesakit yang sesuai
 - Data mekanisme tindakan (MOA) terperinci
 - Amaran dan kontraindikasi daripada sisipan pakej NPRA bagi penilaian keselamatan
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

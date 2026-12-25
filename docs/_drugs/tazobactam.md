@@ -71,6 +71,21 @@ Semua calon yang dihasilkan oleh model TxGNN (skor ≥ 0.99) untuk Tazobactam ia
 |------|
 | Tiada |
 
+<!-- review:begin my-lt-20261225-tazobactam-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Tazobactam sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT07004049](https://clinicaltrials.gov/study/NCT07004049) | Optimising TREATment for Severe Gram-Negative Bacterial Infections | Phase 4 | Recruiting | 600 | Queen Elizabeth I · Queen Elizabeth II · Miri Sarawak Hospital dan 2 pusat lagi | 2025-04-21 – 2028-12-31 |
+| [NCT03217136](https://clinicaltrials.gov/study/NCT03217136) | MK-7625A Plus Metronidazole Versus Meropenem in Pediatric Participants With Complicated Intra-Abdominal Infection (cIAI) (MK-7625A-035) | Phase 2 | Completed | 94 | Universiti Kebangsaan Malaya Medical Centre ( Site 1101) · Hospital Pulau Pinang ( Site 1102) · University Malaya Medical Centre. ( Site 1100) | 2018-04-03 – 2020-03-16 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-tazobactam-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -106,6 +121,29 @@ Untuk amaran utama, kontraindikasi rasmi dan interaksi ubat, sila rujuk sisipan 
 
 ---
 
+<!-- review:begin my-lf-20261225-tazobactam-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Tazobactam, data mengandungi 9 pendaftaran: 7 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | MERCK SHARP & DOHME (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 1 |
+| Pemegang pendaftaran | AFT PHARMACEUTICALS (SE ASIA) SDN BHD | 1 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 1 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | 1 nilai lain | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 5 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 7 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 7 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-tazobactam-1 -->
+
 <!-- review:begin log -->
 
 ## Rekod Semakan
@@ -115,6 +153,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Status jadual: MAL17107023ARZ “Status tidak dapat disahkan” → tidak lagi tersenarai dalam daftar semasa NPRA | Digantikan oleh jadual pendaftaran yang dijana program (asalnya: Dibetulkan) | [NPRA QUEST3+ (semakan manual oleh pengguna, 2026-11-19)](https://quest3plus.bpfk.gov.my/pmo2/index.php); [NPRA pharmaceutical product registrations (data.gov.my, pharmaceutical_products.csv, versi 2026-11-19 03:00 MYT)](https://storage.data.gov.my/healthcare/pharmaceutical_products.csv); [NPRA cancelled pharmaceutical products (data.gov.my, pharmaceutical_products_cancelled.csv, versi 2026-11-19 03:00 MYT)](https://storage.data.gov.my/healthcare/pharmaceutical_products_cancelled.csv) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 7 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -90,6 +90,26 @@ Empat ramalan lain (adenokarsinoma serous ligamen uterus, karsinoma sista adenoi
 
 ---
 
+<!-- review:begin my-lt-20261225-atezolizumab-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Atezolizumab sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT03285763](https://clinicaltrials.gov/study/NCT03285763) | A Study of Atezolizumab (Tecentriq) to Investigate Long-term Safety and Efficacy in Previously-treated Participants With Locally Advanced or Metastati… | Phase 4 | Completed | 619 | University Malaya Medical Centre; Clinical Oncology Unit, · Institute Kanser Negara (IKN) · Hospital Pulau Pinang; Jabatan Respiratori dan 2 pusat lagi | 2017-10-25 – 2022-04-07 |
+| [NCT02807636](https://clinicaltrials.gov/study/NCT02807636) | Study of Atezolizumab as Monotherapy and in Combination With Platinum-Based Chemotherapy in Participants With Untreated Locally Advanced or Metastatic… | Phase 3 | Completed | 1213 | Hospital Kuala Lumpur · University Malaya Medical Centre | 2016-06-30 – 2024-02-12 |
+| [NCT07472517](https://clinicaltrials.gov/study/NCT07472517) | DAREON ® -Lung-1: A Study in People With Advanced Small Cell Lung Cancer to Compare Obrixtamig Plus Atezolizumab, Carboplatin, and Etoposide Treatment… | Phase 3 | Recruiting | 670 | Hospital Pulau Pinang-Georgetown, Pulau Pinang-40766 · Hospital Wanita Dan Kanak-Kanak Sabah · Sarawak General Hospital dan 2 pusat lagi | 2026-04-13 – 2029-07-30 |
+| [NCT02657434](https://clinicaltrials.gov/study/NCT02657434) | A Study of Atezolizumab in Combination With Carboplatin or Cisplatin + Pemetrexed Compared With Carboplatin or Cisplatin + Pemetrexed in Participants… | Phase 3 | Completed | 578 | Hospital Kuala Lumpur · Advanced Medical and Dental Institute; Kompleks Klinikal | 2016-04-30 – 2022-12-13 |
+| [NCT02813785](https://clinicaltrials.gov/study/NCT02813785) | A Study of Atezolizumab Compared With Docetaxel in Non-Small Cell Lung Cancer (NSCLC) After Failure With Platinum-Containing Chemotherapy | Phase 3 | Completed | 565 | Sarawak General Hospital; Department of Radiotherapy, Oncology and Palliative care · Hospital Sultan Ismail; Oncology · Hospital Kuala Lumpur; Jabatan Radioterapi dan Onkologi | 2016-07-01 – 2022-12-27 |
+| [NCT04770896](https://clinicaltrials.gov/study/NCT04770896) | A Study of Atezolizumab With Lenvatinib or Sorafenib Versus Lenvatinib or Sorafenib Alone in Hepatocellular Carcinoma Previously Treated With Atezoliz… | Phase 3 | Completed | 557 | Uni Malaya Medical Center · Institute Kanser Negara (IKN) | 2021-04-26 – 2026-11-13 |
+| [NCT06646276](https://clinicaltrials.gov/study/NCT06646276) | A Study to Compare the Efficacy and Safety of BMS-986489 (Atigotatug+ Nivolumab Fixed Dose Combination) in Combination With Carboplatin Plus Etoposide… | Phase 3 | Recruiting | 530 | Local Institution - 0310 · Local Institution - 0312 · Local Institution - 0311 | 2025-02-25 – 2031-07-14 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 7 rekod ditemui; 7 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-atezolizumab-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -122,6 +142,22 @@ Pendaftaran dalam jadual di atas ialah produk satu bahan aktif. Status semasa se
 | Perlindungan Pengendalian | Sila rujuk sisipan pek dan garis panduan pengendalian ubat onkologi institusi |
 
 ---
+
+<!-- review:begin my-lf-20261225-atezolizumab-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Atezolizumab, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ROCHE (MALAYSIA) SDN. BHD. | 2 |
+| Kategori produk NPRA | BIOLOGICS | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-atezolizumab-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -157,6 +193,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Tecentriq (atezolizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee) |
 | 2026-12-01 | „Kedua-dua pendaftaran ialah produk satu bahan aktif dan berstatus sah.“ → Pendaftaran dalam jadual di atas ialah produk satu bahan aktif. Status semasa setiap penda… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 7 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

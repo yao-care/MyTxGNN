@@ -115,6 +115,29 @@ Nota: Satu pendaftaran ialah produk gabungan (VIMOVO 500MG/20MG, naproxen bersam
 
 ---
 
+<!-- review:begin my-lf-20261225-naproxen-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Naproxen, data mengandungi 17 pendaftaran: 17 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | PHARMAFORTE (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | IMEKS PHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | PHARMANIAGA MANUFACTURING BERHAD | 2 |
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 2 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 2 nilai lain | 4 |
+| Kategori produk NPRA | PRESCRIPTION | 14 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 17 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 17 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-naproxen-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang direkodkan sebagai kontraindikasi dalam graf pengetahuan** (bukan teks label): hipertensi, kegagalan hati, penyakit buah pinggang, kegagalan jantung kongestif, epilepsi, osteoporosis, diabetes mellitus, ketoasidosis diabetik, gangguan pembekuan darah, penyakit arteri koronari, strok, infarksi miokardium, anemia, dan lain-lain.
@@ -148,6 +171,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Naprelan (naproxen sodium) prescribing information, Upsher-Smith Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b8a51c9a-488e-4377-a041-436f6a2f8893) |
 | 2026-12-01 | „Senarai di bawah menunjukkan sebahagian daripada 17 pendaftaran (semuanya sah).“ → Senarai di bawah menunjukkan sebahagian daripada pendaftaran yang direkodkan; bilangan dan… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 17 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

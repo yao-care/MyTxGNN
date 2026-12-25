@@ -95,6 +95,22 @@ Kajian lain dalam data yang dikompilasi ialah kajian haiwan dan ulasan farmakolo
 
 ---
 
+<!-- review:begin my-lt-20261225-pantoprazole-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Pantoprazole sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01776424](https://clinicaltrials.gov/study/NCT01776424) | Rivaroxaban for the Prevention of Major Cardiovascular Events in Coronary or Peripheral Artery Disease | Phase 3 | Completed | 27395 | Batu Caves, Selangor · Kedah · Kuala Lumpur dan 2 pusat lagi | 2013-02-28 – 2021-06-15 |
+| [NCT00312806](https://clinicaltrials.gov/study/NCT00312806) | Effect of Pantoprazole on the Symptoms of Acid Reflux Disease in Adult Patients (BY1023/M3-341) | Phase 3 | Completed | 2000 | Altana Pharma/Nycomed | 2006-05 – 2007-07 |
+| [NCT07262736](https://clinicaltrials.gov/study/NCT07262736) | Pharmacokinetics of Clozapine and Norclozapine and the Effect of Pantoprazole | Phase 1 | Completed | 33 | Pusat Sejahtera (Kesihatan & Pergigian) | 2021-02-06 – 2022-02-28 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-pantoprazole-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Mana-mana penggunaan klinikal akan memerlukan pengesahan status pendaftaran dengan NPRA terlebih dahulu.
@@ -114,6 +130,30 @@ Jadual di atas menyenaraikan 5 daripada 31 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-pantoprazole-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Pantoprazole, data mengandungi 31 pendaftaran: 29 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Takeda Malaysia Sdn Bhd | 3 |
+| Pemegang pendaftaran | RANBAXY (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | SANDOZ PRODUCTS MALAYSIA SDN. BHD. | 2 |
+| Pemegang pendaftaran | Duopharma Marketing Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | JETPHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | 13 nilai lain | 15 |
+| Kategori produk NPRA | PRESCRIPTION | 25 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 4 |
+| Jenis pendaftaran | PRODUCT APPROVED | 27 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 29 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-pantoprazole-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -159,6 +199,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Ubat ini tidak berdaftar di Malaysia dan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 29 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

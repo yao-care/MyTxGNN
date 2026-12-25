@@ -86,6 +86,25 @@ Perlu diberi perhatian bahawa bukti klinikal yang ada ialah untuk gabungan riboc
 
 ---
 
+<!-- review:begin my-lt-20261225-everolimus-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Everolimus sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00402272](https://clinicaltrials.gov/study/NCT00402272) | SPIRIT V: Post-marketing Evaluation of the XIENCE V® Everolimus Eluting Coronary Stent System in Europe | Phase 4 | Completed | 2700 | Institute Jantung Negara · Sarawak General Hospital | 2006-11 – 2010-06 |
+| [NCT03176238](https://clinicaltrials.gov/study/NCT03176238) | Study in Post-menopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 235 | Novartis Investigative Site | 2013-03-29 – 2019-01-29 |
+| [NCT01783444](https://clinicaltrials.gov/study/NCT01783444) | A Phase II Study of Everolimus in Combination With Exemestane Versus Everolimus Alone Versus Capecitabine in Advance Breast Cancer. | Phase 2 | Completed | 309 | Novartis Investigative Site | 2013-02-26 – 2018-07-30 |
+| [NCT04236609](https://clinicaltrials.gov/study/NCT04236609) | Randomized Comparison of Abluminus DES+ Sirolimus-Eluting Stents Versus Everolimus-Eluting Stents in Coronary Artery Disease Patients With Diabetes Me… | N/A | Completed | 3050 | Institut Jantung Negara | 2020-06-15 – 2024-11-30 |
+| [NCT04893291](https://clinicaltrials.gov/study/NCT04893291) | Sirolimus-coated Balloon Versus Drug-eluting Stent in Native Coronary Vessels - TRANSFORM II | N/A | Active Not Recruiting | 1820 | Hospital Queen Elizabeth II · University Malaya Medical Centre (Teaching and Research Hospital) | 2021-11-16 – 2030-08-30 |
+| [NCT00997828](https://clinicaltrials.gov/study/NCT00997828) | Bypass Surgery Versus Everolimus-Eluting Stent Implantation for Multivessel Coronary Artery Disease (BEST) | N/A | Terminated | 888 | National Heart Institue · Sarawak General Hospital | 2008-07-28 – 2019-04-05 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 6 rekod ditemui; 6 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-everolimus-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -124,6 +143,24 @@ Pendaftaran yang direkodkan ialah produk bahan tunggal; lima yang utama disenara
 
 ---
 
+<!-- review:begin my-lf-20261225-everolimus-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Everolimus, data mengandungi 8 pendaftaran: 8 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NOVARTIS CORPORATION (MALAYSIA) SDN. BHD. | 4 |
+| Pemegang pendaftaran | NOVUGEN ONCOLOGY SDN. BHD. | 4 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 4 |
+| Kategori produk NPRA | PRESCRIPTION | 4 |
+| Jenis pendaftaran | PRODUCT APPROVED | 8 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 8 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-everolimus-1 -->
+
 ## Pertimbangan Keselamatan
 
 Teks amaran dan kontraindikasi daripada sisipan pek tidak tersedia. Sila rujuk sisipan pek untuk maklumat keselamatan.
@@ -157,6 +194,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
 | 2026-12-01 | „Terdapat 8 pendaftaran kesemuanya (sah, bahan tunggal);“ → Pendaftaran yang direkodkan ialah produk bahan tunggal; | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 8 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 6 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

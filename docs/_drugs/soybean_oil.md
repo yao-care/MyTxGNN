@@ -67,6 +67,21 @@ Skor yang sangat tinggi (0.9961) juga mungkin mencerminkan penggunaan minyak ini
 
 ---
 
+<!-- review:begin my-lt-20261225-soybean_oil-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Soybean Oil sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02192047](https://clinicaltrials.gov/study/NCT02192047) | Chronic Effects of Natural and Interesterified Fats Margarine on Insulin Sensitivity and Selected Markers of Cardiovascular Diseases (CVD) | N/A | Completed | 85 | University Putra Malaysia | 2012-09 – 2014-03 |
+| [NCT02194673](https://clinicaltrials.gov/study/NCT02194673) | Acute Effects of Natural and Interesterified Fats-margarine on Lipemic and Insulinemic Response | N/A | Completed | 20 | MalaysiaPOB | 2012-01 – 2012-12 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-soybean_oil-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -84,6 +99,25 @@ Jadual di atas menyenaraikan 5 daripada 6 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-soybean_oil-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Soybean Oil, data mengandungi 6 pendaftaran: 6 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 3 |
+| Pemegang pendaftaran | BioCare Pharmaceutical (M) Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | HYPHENS PHARMA SDN. BHD. | 1 |
+| Kategori produk NPRA | NON PRESCRIPTION | 4 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 6 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 6 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-soybean_oil-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -104,6 +138,20 @@ Tiada interaksi ubat dijumpai dalam data yang dikumpulkan. Untuk maklumat amaran
 - Semakan literatur dan pendaftaran ujian klinikal berkaitan minyak kacang soya dan amenorea
 - Penilaian keserasian laluan pentadbiran (oral berbanding parenteral) dan formulasi yang sesuai
 - Penjelasan sama ada ramalan ini hanya mencerminkan perkaitan dengan penggunaan sebagai lipid pemakanan/parenteral
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 6 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

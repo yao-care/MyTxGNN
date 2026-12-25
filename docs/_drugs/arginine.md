@@ -100,6 +100,29 @@ Jadual di atas menyenaraikan 5 daripada 115 pendaftaran NPRA bagi ubat ini.
 
 <!-- review:end my-lic-20261105-arginine-1 -->
 
+<!-- review:begin my-lf-20261225-arginine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Arginine, data mengandungi 115 pendaftaran: 103 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 13 |
+| Pemegang pendaftaran | B.BRAUN MEDICAL INDUSTRIES SDN. BHD. | 11 |
+| Pemegang pendaftaran | HERBAL SCIENCE SDN. BHD. | 9 |
+| Pemegang pendaftaran | LAC GLOBAL BRANDS (MALAYSIA) SDN. BHD. | 5 |
+| Pemegang pendaftaran | CATALYSIS (M) SDN. BHD. | 4 |
+| Pemegang pendaftaran | WONG`S NATURE CURE CENTRE | 4 |
+| Pemegang pendaftaran | 42 nilai lain | 57 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 76 |
+| Kategori produk NPRA | PRESCRIPTION | 27 |
+| Jenis pendaftaran | PRODUCT APPROVED | 103 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 103 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-arginine-1 -->
+
 ## Pertimbangan Keselamatan
 
 Penyakit berikut dicatatkan sebagai keadaan yang perlu diberi perhatian apabila arginine digunakan (berdasarkan hubungan data sekunder, bukan teks label produk):
@@ -136,6 +159,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Data yang dikumpulkan menunjukkan 138 lesen sah dan tiada lesen dibatalkan. Senarai terperinci lesen tidak tersedia dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 103 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

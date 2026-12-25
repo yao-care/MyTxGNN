@@ -98,6 +98,31 @@ Berdasarkan nama produk, produk berdaftar merangkumi suntikan, gel dan semburan.
 
 ---
 
+<!-- review:begin my-lf-20261225-lidocaine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Lidocaine, data mengandungi 57 pendaftaran: 55 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Aspen Medical Products Malaysia Sdn Bhd | 6 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 5 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 4 |
+| Pemegang pendaftaran | SPG PHARMA (MALAYSIA) SDN BHD | 3 |
+| Pemegang pendaftaran | PHARMANIAGA LIFESCIENCE SDN. BHD. | 3 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | 24 nilai lain | 31 |
+| Kategori produk NPRA | PRESCRIPTION | 43 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 10 |
+| Kategori produk NPRA | VETERINARY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 54 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 55 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-lidocaine-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Kontraindikasi dalam graf pengetahuan** (hubungan dalam graf pengetahuan, bukan teks label): hipertensi, kegagalan hati, penyakit hati, sirosis hati, epilepsi, penyakit buah pinggang, insufisiensi adrenokortikal, hipotiroidisme, glaukoma sudut terbuka, osteoporosis, gangguan psikotik, jangkitan kulat dan gastritis. Senarai ini juga merangkumi beberapa keadaan lain seperti kurap, campak dan jangkitan varisela zoster.
@@ -130,11 +155,12 @@ Sila rujuk sisipan pakej untuk amaran dan kontraindikasi rasmi.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-20 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 55 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

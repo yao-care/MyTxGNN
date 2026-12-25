@@ -101,6 +101,22 @@ Kesan langsung atorvastatin terhadap replikasi virus belum terbukti. Kajian NCT0
 
 ---
 
+<!-- review:begin my-lt-20261225-atorvastatin_calcium_trihydrate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Atorvastatin Calcium Trihydrate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00407537](https://clinicaltrials.gov/study/NCT00407537) | Caduet vs Usual Care in Subjects With Hypertension and Additional Risk Factors | Phase 4 | Completed | 1531 | Pfizer Investigational Site | 2007-03 – 2009-10 |
+| [NCT00143234](https://clinicaltrials.gov/study/NCT00143234) | Amlodipine/Atorvastatin Combination to Reduce the Health Risk of High Blood Pressure and High Cholesterol Levels | Phase 3 | Completed | 1825 | Pfizer Investigational Site | 2004-05 – 2005-07 |
+| [NCT01495013](https://clinicaltrials.gov/study/NCT01495013) | A Comparison of Atorvastatin and Glimepiride Fixed Dose Combination and Atorvastatin and Glimepiride Loose Combination in the Treatment of Patients Wi… | Phase 3 | Completed | 427 | GSK Investigational Site | 2011-12 – 2013-09 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-atorvastatin_calcium_trihydrate-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Atorvastatin dipasarkan di Malaysia. Terdapat banyak produk atorvastatin tunggal yang sah daripada pelbagai pengeluar, termasuk jenama asal dan generik. Terdapat juga produk kombinasi tetap yang mengandungi atorvastatin. Lesen produk kombinasi tidak boleh digunakan untuk menggambarkan status kelulusan atorvastatin tunggal. Jadual lesen terperinci dijana oleh program tapak.
@@ -120,6 +136,30 @@ Jadual di atas menyenaraikan 5 daripada 71 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-atorvastatin_calcium_trihydrate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Atorvastatin Calcium Trihydrate, data mengandungi 71 pendaftaran: 66 masih sah dan 5 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | VIATRIS SDN. BHD. | 10 |
+| Pemegang pendaftaran | RANBAXY (MALAYSIA) SDN. BHD. | 7 |
+| Pemegang pendaftaran | HOVID BERHAD | 5 |
+| Pemegang pendaftaran | ORGANON MALAYSIA SDN. BHD. | 4 |
+| Pemegang pendaftaran | SYNERRV SDN BHD | 4 |
+| Pemegang pendaftaran | MYLAN HEALTHCARE SDN. BHD. | 4 |
+| Pemegang pendaftaran | 12 nilai lain | 32 |
+| Kategori produk NPRA | PRESCRIPTION | 52 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 14 |
+| Jenis pendaftaran | PRODUCT APPROVED | 62 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 66 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-atorvastatin_calcium_trihydrate-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -152,6 +192,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-12 | Bilangan pendaftaran: “32 pendaftaran** dengan NPRA (Malaysia)” → “71 pendaftaran** (66 sah) dengan NPRA (Malaysia)” | Tiada lagi selepas laporan dijana semula (2026-11-16: The report was regenerated on 2026-11-16 with new predictions; this sentence is no longer on the page; asalnya: Dibetulkan) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-12 | Bilangan pendaftaran: “untuk 32 produk terdaftar” → “untuk 71 produk terdaftar” | Tiada lagi selepas laporan dijana semula (2026-11-16: The report was regenerated on 2026-11-16 with new predictions; this sentence is no longer on the page; asalnya: Dibetulkan) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 66 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

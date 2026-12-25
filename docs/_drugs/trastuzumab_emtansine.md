@@ -73,6 +73,22 @@ Semua calon yang dihasilkan oleh model TxGNN untuk Trastuzumab Emtansine (skor �
 |------|
 | tiada |
 
+<!-- review:begin my-lt-20261225-trastuzumab_emtansine-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Trastuzumab Emtansine sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | Pantai Hospital Kuala Lumpur; Dept of Oncology & Radiotherapy · Sunway Medical Centre · Beacon International Specialist Centre | 2010-07-31 – 2016-09-16 |
+| [NCT01641939](https://clinicaltrials.gov/study/NCT01641939) | A Study of Trastuzumab Emtansine Versus Taxane in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive Advanced Gastric Cancer | Phase 2/3 | Terminated | 415 | Hospital Wanita dan Kanak-Kanak Sabah · University Malaya Medical Centre; Clinical Oncology Unit, | 2012-09-03 – 2016-04-30 |
+| [NCT02144012](https://clinicaltrials.gov/study/NCT02144012) | A Study to Evaluate the Efficacy and Safety of Trastuzumab Emtansine Versus the Combination of Trastuzumab Plus Docetaxel in Patients With HER2-positi… | Phase 3 | Terminated | 49 | Sabah | 2014-06 – 2016-01 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-trastuzumab_emtansine-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -96,6 +112,22 @@ Semua calon yang dihasilkan oleh model TxGNN untuk Trastuzumab Emtansine (skor �
 
 ---
 
+<!-- review:begin my-lf-20261225-trastuzumab_emtansine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Trastuzumab Emtansine, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ROCHE (MALAYSIA) SDN. BHD. | 2 |
+| Kategori produk NPRA | BIOLOGICS | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-trastuzumab_emtansine-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Pertanyaan interaksi telah selesai dengan 100 interaksi direkodkan (20 yang pertama dipaparkan dalam data). Interaksi **Major** yang dikenal pasti termasuk: asid asetilsalisilik, deferasirox, abciximab, apixaban, argatroban, betrixaban, bivalirudin, cangrelor, caplacizumab dan cilostazol. Kebanyakannya ialah agen antikoagulan/antiplatelet, yang mencadangkan risiko pendarahan. Interaksi **Moderate** termasuk klaritromisin, metronidazol, tinidazol, naltrekson, rosuvastatin, simvastatin, kobisistat, fenfluramin, deksfenfluramin dan sibutramin.
@@ -103,6 +135,19 @@ Semua calon yang dihasilkan oleh model TxGNN untuk Trastuzumab Emtansine (skor �
 Maklumat amaran utama dan kontraindikasi daripada sisipan pek tidak tersedia; sila rujuk sisipan pek untuk maklumat keselamatan lengkap.
 
 ---
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## Penafian
 

@@ -73,6 +73,20 @@ Buat masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 | [20507401](https://pubmed.ncbi.nlm.nih.gov/20507401/) | 2010 | Ujian terkawal rawak buta ganda | The Journal of Dermatology | Menilai sama ada ciprofloxacin oral mengurangkan keterukan skleroderma sebagai agen antifibrosis pada kulit |
 | [7728404](https://pubmed.ncbi.nlm.nih.gov/7728404/) | 1995 | Kajian kohort/diagnostik | British Journal of Rheumatology | Pertumbuhan lampau bakteria usus kecil pada 24 pesakit sklerosis sistemik dengan cirit-birit kronik dan penurunan berat badan; kaedah pengesanan dan hasil rawatan dinilai |
 
+<!-- review:begin my-lt-20261225-ciprofloxacin-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Ciprofloxacin sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT05199324](https://clinicaltrials.gov/study/NCT05199324) | Early Oral Switch for Uncomplicated Gram-negative Bacteraemia | Phase 4 | Completed | 720 | Hospital Ampang · Hospital Universiti Kebangsaan Malaysia · Universiti Malaya Medical Centre dan 1 pusat lagi | 2022-06-03 – 2026-07-23 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-ciprofloxacin-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Dipasarkan di Malaysia; lesen yang berdaftar merangkumi produk ingredien tunggal dan produk kombinasi; ada yang telah tamat tempoh (bilangan dan status semasa terdapat dalam Gambaran Ringkas). Senarai di bawah menunjukkan 5 yang utama daripada produk ingredien tunggal.
@@ -96,6 +110,30 @@ Dipasarkan di Malaysia; lesen yang berdaftar merangkumi produk ingredien tunggal
 Jadual di atas menyenaraikan 5 daripada 42 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-ciprofloxacin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ciprofloxacin, data mengandungi 42 pendaftaran: 40 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 4 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 4 |
+| Pemegang pendaftaran | BAYER CO. (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 3 |
+| Pemegang pendaftaran | IMEKS PHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | AIN MEDICARE SDN. BHD. | 2 |
+| Pemegang pendaftaran | 16 nilai lain | 22 |
+| Kategori produk NPRA | PRESCRIPTION | 35 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 5 |
+| Jenis pendaftaran | PRODUCT APPROVED | 35 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 5 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 40 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ciprofloxacin-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -128,6 +166,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-12 | Bilangan pendaftaran: “terdapat 42 lesen berdaftar, semuanya sah (41 produk ingredien tunggal” → “lesen yang berdaftar merangkumi produk ingredien tunggal dan produk ko” | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbbbf939-3219-4515-a48e-ca264daa4d07) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 40 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

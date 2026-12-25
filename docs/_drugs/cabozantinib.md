@@ -119,6 +119,22 @@ Lesen dalam jadual di atas dikeluarkan kepada Zuellig Pharma Sdn. Bhd. Status se
 
 ---
 
+<!-- review:begin my-lf-20261225-cabozantinib-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Cabozantinib, data mengandungi 3 pendaftaran: 3 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ZUELLIG PHARMA SDN. BHD. | 3 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 3 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-cabozantinib-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Sebanyak 100 interaksi direkodkan; 20 yang pertama disenaraikan dalam data. Interaksi **Major** termasuk asid asetilsalisilik, cisapride, klaritromisin, dolasetron, granisetron dan levofloksasin. Interaksi **Sederhana** termasuk loperamid, aprepitan, deksametason, bisakodil dan laktulosa. Fidaksomisin dikelaskan sebagai **Minor**.
@@ -152,6 +168,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Cabometyx (cabozantinib) prescribing information, Exelixis, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5) |
 | 2026-12-01 | „Ketiga-tiga lesen dikeluarkan kepada Zuellig Pharma Sdn. Bhd. dan semuanya sah.“ → Lesen dalam jadual di atas dikeluarkan kepada Zuellig Pharma Sdn. Bhd. Status semasa setia… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 3 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

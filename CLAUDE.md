@@ -763,3 +763,50 @@ amlodipine_besilate 81→128 張（有效 76→123）、diphenhydramine_hcl 21�
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 36 則、對到 9 則；新聞頁 藥物 22、適應症 4；關鍵字 1007 個（有預測藥物 1001、有原適應症藥物 39；太寬的詞 19 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## 在地試驗表與程式產生的在地事實表（2026-12-25）
+
+用戶 2026-12-25 決定：沒有在地仿單全文庫的那批站（量測見母 repo `.claude/LOCAL_SOURCES_20261225.md`，本站在內）
+差異化做兩樣——**在地試驗表**與**程式產生的在地事實表**。ThTxGNN 是試點站，本站照它做；
+**共用程式在母 repo**（`.claude/local_trials_lib.py`、`.claude/local_facts_table_lib.py`，由 sync_site_tools.py 同步到
+`tools/txgnn/.claude/`），本站只放薄殼（只有國別代碼、馬來文字樣、快照欄位、插入位置）。
+
+### A. 在地試驗表 `## Ujian Klinikal Berdaftar di Malaysia`
+
+- 薄殼 `scripts/build_local_trials.py`。來源：ClinicalTrials.gov API v2，
+  `AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL AND AREA[InterventionName]"<藥>"`。
+- **只收至少一個試驗機構在馬來西亞的試驗**，而且本藥確實是介入（藥名出現在標題或 interventions）。
+  欄位：Nombor pendaftaran｜Tajuk ujian｜Fasa｜Status｜Bilangan peserta｜**Pusat kajian di Malaysia**｜Tempoh，
+  每頁最多 12 列（依期別、收案數排序）。**試驗標題與機構名照登錄原文、不翻譯**；「本國試驗機構」是這張表的關鍵欄
+  （例 Hospital Pakar Universiti Sains Malaysia、Hospital Sultanah Bahiyah、Melaka Hospital，30 站不會相同）。
+- 跟既有「## Bukti Ujian Klinikal」**兩張都留**：那張是「本藥 × 本頁預測適應症」（不分國別），
+  這張是「本藥在馬來西亞有沒有登記試驗」；前言寫明差別，也寫明登記不是療效證據、不改本頁等級。
+- 索引 `docs/_data/local_trials_index.json`（每頁：查詢用藥名、NCT 清單、查詢日）進 git，gate 不連網也能驗；
+  沒有試驗的頁不加區塊、也不列待查（「本國沒有試驗」是正常狀態）。
+- 查詢藥名：front matter `monitor_inn`，沒有的 36 頁退回 title（本站這些頁的 title 全部是英文 INN，所以不需要對照表）。
+- 2026-12-25 全量：公開頁 783＝**有在地試驗 342 頁（表格共 1,284 列）＋馬來西亞沒有登記試驗 441 頁**。
+
+### B. 在地事實表 `## Ringkasan Fakta Pendaftaran NPRA di Malaysia`
+
+- 薄殼 `scripts/build_local_facts_table.py`。**不需要新來源**：資料全部來自 `snapshots/my_licenses.json.gz` 的
+  `drugs[<頁>].local`（`scripts/build_license_snapshot.py` 產生快照時依證據包 npra.records 數出來的分布），
+  所以建表與 gate 都不需要 data/，每週排程重建快照就跟著更新（排程結尾會跑 `--refresh`）。
+- 欄位是逐欄量測 26,791 筆紀錄後選的：`holder` Pemegang pendaftaran（864 家馬來西亞公司）、
+  `description` Kategori produk NPRA（PRESCRIPTION／NON PRESCRIPTION／HEALTH SUPPLEMENT／NEW CHEMICAL ENTITY／
+  BIOLOGICS／NATURAL PRODUCT／VETERINARY 共 7 類，**NPRA 專有的分類**）、`status` Jenis pendaftaran
+  （PRODUCT APPROVED／CONDITIONAL REGISTRATION；156 頁有 conditional）。
+  沒放：generic_name（26,791 筆有 18,909 筆是字串 "nan"）、reg_no／url（識別碼與連結）、product／active_ingredient（每筆幾乎都不同）、
+  date_reg／date_end（日期不是分類）、registry（只有一個值）。
+- 本站證據包的註冊號在 `reg_no`（不是 license_id），薄殼的 `prep()` 先補成 license_id 給共用程式去重用；
+  同一支 prep 另把 `status` 的換號註記「(now listed as MAL…)」拿掉（那是號碼、不是註冊類型，不拿掉會把同一類散成幾十列），
+  只影響本表用的副本，證據包、許可證表與事實層都不受影響。
+- 「現行有效」照本站許可證表同一條規則（`scripts/sync_license_tables.py` 的 `status_class`），不是共用程式預設的 `license_status=="valid"`。
+- 2026-12-25 全量：公開頁 783＝**有在地事實表 778 頁＋沒有可列的在地事實 5 頁**。
+
+### gate（`scripts/check_seo_docs.py` 最後兩項，程式擋、不靠人讀）
+
+試驗表：每一列都要有本國機構且 country＝Malaysia（擋退化成全球試驗表）、表＝依紀錄重算、索引說有試驗卻沒有表（或相反）、同頁兩個同名標題。
+事實表：表＝依紀錄重算、紀錄的 local＝依快照重算、快照有事實卻沒有表、同頁兩個同名標題。沒有快照／索引時只比頁面與紀錄。
+
+資料更新後：`python3 scripts/build_local_trials.py`（重查 CTG；`--resume` 可中斷續跑、`--check-online` 只複查索引）、
+`python3 scripts/build_local_facts_table.py --refresh`，最後都要跑 `python3 scripts/apply_drug_reviews.py`。

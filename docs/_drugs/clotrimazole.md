@@ -106,6 +106,32 @@ Jadual di atas menyenaraikan 5 daripada 67 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-clotrimazole-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Clotrimazole, data mengandungi 67 pendaftaran: 65 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Glenmark Pharmaceuticals (Malaysia) Sdn. Bhd. | 11 |
+| Pemegang pendaftaran | BAYER CO. (MALAYSIA) SDN. BHD. | 4 |
+| Pemegang pendaftaran | HOE PHARMACEUTICALS SDN. BHD. | 4 |
+| Pemegang pendaftaran | SM PHARMACEUTICALS SDN. BHD. | 3 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 3 |
+| Pemegang pendaftaran | PRIME PHARMACEUTICAL SDN. BHD. | 3 |
+| Pemegang pendaftaran | 29 nilai lain | 37 |
+| Kategori produk NPRA | NON PRESCRIPTION | 39 |
+| Kategori produk NPRA | PRESCRIPTION | 22 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Kategori produk NPRA | VETERINARY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 64 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 65 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-clotrimazole-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Pangkalan data merekodkan 100 interaksi. Antara yang bertahap **Major**: fentanyl, alfentanil, amiodarone dan hydrocodone. Antara yang bertahap Sederhana: abemaciclib, paclitaxel, acalabrutinib, nifedipine, levonorgestrel, estradiol, alprazolam, amlodipine, apixaban dan aprepitant.
@@ -138,6 +164,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Bilangan pendaftaran: “Sebanyak 64 lesen berdaftar dan semuanya sah (51 produk bahan tunggal,” → “Lesen yang berdaftar merangkumi produk bahan tunggal dan produk kombin” | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA QUEST3+ (semakan manual oleh pengguna, 2026-11-19)](https://quest3plus.bpfk.gov.my/pmo2/index.php); [NPRA pharmaceutical product registrations (data.gov.my, pharmaceutical_products.csv, versi 2026-11-19 03:00 MYT)](https://storage.data.gov.my/healthcare/pharmaceutical_products.csv); [NPRA cancelled pharmaceutical products (data.gov.my, pharmaceutical_products_cancelled.csv, versi 2026-11-19 03:00 MYT)](https://storage.data.gov.my/healthcare/pharmaceutical_products_cancelled.csv) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: clotrimazole prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=980736aa-751a-4642-ab85-a309435fd02f) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 65 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

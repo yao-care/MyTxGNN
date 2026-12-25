@@ -71,6 +71,22 @@ Pada masa ini tiada percubaan klinikal berkaitan yang didaftarkan.
 |------|-----|------|------|---------|
 | [8301837](https://pubmed.ncbi.nlm.nih.gov/8301837/) | 1993 | Laporan kes | Masui (Japanese J Anesthesiology) | Pengurusan anestesia bagi pesakit wanita berumur 40 tahun yang disyaki porfiria berselang akut dan menjalani pembedahan tumor ovari malignan; berkaitan keselamatan perioperatif, bukan keberkesanan rawatan |
 
+<!-- review:begin my-lt-20261225-buprenorphine_hydrochloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Buprenorphine Hydrochloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02519387](https://clinicaltrials.gov/study/NCT02519387) | Efficacy and Safety of Buprenorphine Transdermal Patch in Non-cancer Pain of Moderate Intensity | Phase 4 | Completed | 78 | Hospital University Sains Malaysia · University Malaya Medical Centre · University Kebangsaan Malaysia Medical Centre | 2013-07 – 2015-01 |
+| [NCT00383045](https://clinicaltrials.gov/study/NCT00383045) | HIV Risk Reduction and Drug Abuse Treatment in Malaysia | Phase 2 | Completed | 180 | Substance Abuse Research Center | 2003-04 – 2007-08 |
+| [NCT00539123](https://clinicaltrials.gov/study/NCT00539123) | Drug Counseling and Abstinent-Contingent Take-Home Buprenorphine in Malaysia | N/A | Completed | 234 | Substance Abuse Research Center | 2007-09 – 2012-08 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-buprenorphine_hydrochloride-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Semua lesen yang direkodkan ialah produk kombinasi (buprenorphine bersama komponen lain); tiada lesen bahan tunggal yang sah. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
@@ -90,6 +106,25 @@ Jadual di atas menyenaraikan 5 daripada 9 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 Jumlah lesen yang direkodkan ialah 9 (8 sah, 1 dibatalkan); hanya 5 disenaraikan di sini.
+
+<!-- review:begin my-lf-20261225-buprenorphine_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Buprenorphine Hydrochloride, data mengandungi 9 pendaftaran: 8 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ZUELLIG PHARMA SDN. BHD. | 6 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 2 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 6 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 6 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 8 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-buprenorphine_hydrochloride-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -112,11 +147,13 @@ Ramalan ini hanya disokong oleh skor model yang tinggi. Tiada percubaan klinikal
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Sublocade (buprenorphine) prescribing information, Indivior Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 8 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

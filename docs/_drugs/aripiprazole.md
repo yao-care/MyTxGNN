@@ -78,6 +78,28 @@ Setakat ini tiada literatur berkaitan yang tersedia.
 
 ---
 
+<!-- review:begin my-lt-20261225-aripiprazole-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Aripiprazole sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01714011](https://clinicaltrials.gov/study/NCT01714011) | Safety and Efficacy of Aripiprazole and Ziprasidone Among Schizophrenic Patients With Metabolic Syndrome | Phase 4 | Completed | 175 | University Malaya Medical Centre | 2009-05 – 2011-09 |
+| [NCT00731549](https://clinicaltrials.gov/study/NCT00731549) | Intramuscular Depot Formulation of Aripiprazole as Maintenance Treatment in Patients With Schizophrenia | Phase 3 | Completed | 1081 | Kuala Lumpur · Tanjong Rambutan · Kuala Selangor | 2008-12 – 2013-11 |
+| [NCT00705783](https://clinicaltrials.gov/study/NCT00705783) | Intramuscular Depot Formulation of Aripiprazole as Maintenance Treatment in Patients With Schizophrenia | Phase 3 | Completed | 843 | Otsuka Investigational Site | 2008-07 – 2011-02 |
+| [NCT01710709](https://clinicaltrials.gov/study/NCT01710709) | Open-label Study to Evaluate the Effectiveness of an Intramuscular Formulation of Aripiprazole (OPC-14597) as Maintenance Treatment in Patients With B… | Phase 3 | Completed | 748 | Johor Bahru · Perak · Sarawak | 2012-11 – 2016-12 |
+| [NCT01129882](https://clinicaltrials.gov/study/NCT01129882) | An Open-Label, Multicenter, Rollover, Long-term Study of Aripiprazole Intramuscular Depot in Participants With Schizophrenia | Phase 3 | Completed | 709 | Ipoh · Kajang · Kuala Lumpur | 2010-06-24 – 2018-12-06 |
+| [NCT01122927](https://clinicaltrials.gov/study/NCT01122927) | Safety and Tolerability of Aripiprazole in Adolescents With Schizophrenia or Children and Adolescents With Bipolar I Disorder, Manic or Mixed Episode… | Phase 3 | Terminated | 524 | Study Site | 2010-07 – 2014-09 |
+| [NCT01149655](https://clinicaltrials.gov/study/NCT01149655) | Efficacy & Safety Study of Oral Aripiprazole in Adolescents With Schizophrenia | Phase 3 | Completed | 252 | Study Site | 2011-07 – 2013-12 |
+| [NCT01111565](https://clinicaltrials.gov/study/NCT01111565) | Study to Evaluate the Efficacy, Safety and Tolerability of an Oral Aripiprazole/Escitalopram Combination Therapy in Participants With Major Depressive… | Phase 3 | Terminated | 137 | Tampoi · Kajang · Kuala Lumpur | 2010-10-04 – 2011-09-01 |
+| [NCT01490086](https://clinicaltrials.gov/study/NCT01490086) | RP5063 in Subjects With Schizophrenia or Schizoaffective Disorder | Phase 2 | Completed | 234 | Reviva site | 2011-12 – 2013-03 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 9 rekod ditemui; 9 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-aripiprazole-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Berikut ialah lima daripada lesen aktif untuk aripiprazole (produk bahan tunggal) di Malaysia:
@@ -97,6 +119,29 @@ Jadual di atas menyenaraikan 5 daripada 26 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-aripiprazole-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Aripiprazole, data mengandungi 26 pendaftaran: 26 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | LABORATORIES TORRENT (MALAYSIA) SDN. BHD. | 6 |
+| Pemegang pendaftaran | Hovid Pharmacy Sdn. Bhd. | 4 |
+| Pemegang pendaftaran | Mansa Healthcare Sdn Bhd | 3 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 3 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | Lundbeck Malaysia Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | 3 nilai lain | 6 |
+| Kategori produk NPRA | PRESCRIPTION | 21 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 5 |
+| Jenis pendaftaran | PRODUCT APPROVED | 26 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 26 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-aripiprazole-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -126,11 +171,13 @@ Untuk amaran utama dan kontraindikasi, sila rujuk sisipan pakej produk.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 26 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 9 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

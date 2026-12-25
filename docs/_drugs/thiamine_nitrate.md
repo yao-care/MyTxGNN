@@ -69,6 +69,20 @@ Setakat ini tiada percubaan klinikal berkaitan didaftarkan.
 
 Setakat ini tiada literatur berkaitan.
 
+<!-- review:begin my-lt-20261225-thiamine_nitrate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Thiamine Nitrate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT03649009](https://clinicaltrials.gov/study/NCT03649009) | Thiamine As An Adjuvant Therapy For Hyperlactatemia In Septic Shock Patients | N/A | Unknown | 72 | Universiti Kebangsaan Malaysia Medical Centre | 2018-01-01 – 2019-03-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-thiamine_nitrate-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Data yang dikumpulkan menunjukkan 28 daripada 28 lesen adalah sah, dan semuanya ialah produk kombinasi (multivitamin atau vitamin B kompleks); 4 lesen telah dibatalkan. Tiada lesen produk bahan tunggal yang sah. Senarai lesen dan nombor lesen dijana oleh program, dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Lesen produk kombinasi tidak boleh digunakan untuk menggambarkan kelulusan thiamine nitrate sebagai bahan tunggal.
@@ -87,6 +101,29 @@ Jadual di atas menyenaraikan 5 daripada 32 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-thiamine_nitrate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Thiamine Nitrate, data mengandungi 32 pendaftaran: 28 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | BLACKMORES (MALAYSIA) SDN. BHD. | 8 |
+| Pemegang pendaftaran | CAMERON BIOSCIENCE (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | PROCTER & GAMBLE (MALAYSIA ) SDN.BHD. | 2 |
+| Pemegang pendaftaran | Haleon Malaysia Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | Norefal (Mktg) Sdn Bhd | 1 |
+| Pemegang pendaftaran | 10 nilai lain | 10 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 27 |
+| Kategori produk NPRA | NON PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 28 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 28 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-thiamine_nitrate-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pek untuk maklumat keselamatan. Tiada data interaksi ubat yang ditemui dalam data yang dikumpulkan.
@@ -103,6 +140,20 @@ Ramalan ini hanya berasaskan model (L5), tanpa sebarang percubaan klinikal atau 
 - Data mekanisme tindakan terperinci (MOA)
 - Bukti praklinikal atau klinikal yang mengkaji secara langsung penyakit ini
 - Penilaian keserasian laluan pemberian dan bentuk dos
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 28 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

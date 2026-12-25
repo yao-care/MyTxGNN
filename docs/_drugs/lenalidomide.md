@@ -109,6 +109,22 @@ Nota: kebanyakan penerbitan membincangkan MDS, bukan AML secara langsung.
 
 ---
 
+<!-- review:begin my-lt-20261225-lenalidomide-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Lenalidomide sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT04824092](https://clinicaltrials.gov/study/NCT04824092) | Tafasitamab + Lenalidomide + R-CHOP Versus R-CHOP in Newly Diagnosed High-intermediate and High Risk DLBCL Patients | Phase 3 | Active Not Recruiting | 899 | MorphoSys Research Site | 2021-05-11 – 2027-11-01 |
+| [NCT06149286](https://clinicaltrials.gov/study/NCT06149286) | A Trial to Find Out if Odronextamab Combined With Lenalidomide is Safe and Works Better Than Rituximab Combined With Lenalidomide in Adult Participant… | Phase 3 | Recruiting | 580 | Hospital Sultanah Aminah Jhor Bahru · University of Malaya Medical Centre · Hospital Queen Elizabeth dan 2 pusat lagi | 2023-12-28 – 2031-04-30 |
+| [NCT05564052](https://clinicaltrials.gov/study/NCT05564052) | A Study of Ibrutinib With Rituximab in Relapsed or Refractory Mantle Cell Lymphoma | Phase 2 | Completed | 36 | Hospital Ampang · Hospital Sultanah Aminah · Hospital Queen Elizabeth dan 2 pusat lagi | 2022-12-06 – 2024-09-26 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-lenalidomide-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Terdapat 27 pendaftaran sah (semua produk bahan tunggal). Teks indikasi diluluskan tidak tersedia dalam data yang dikumpulkan. Lima kelulusan utama:
@@ -142,6 +158,29 @@ Produk generik lain termasuk Linadex, Lidoma, Lenangio, Lemidna dan Lenmicare pe
 | Perlindungan Pengendalian | Sila rujuk amaran dan langkah berjaga-jaga dalam risalah maklumat produk |
 
 ---
+
+<!-- review:begin my-lf-20261225-lenalidomide-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Lenalidomide, data mengandungi 27 pendaftaran: 27 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NOVUGEN ONCOLOGY SDN. BHD. | 6 |
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 4 |
+| Pemegang pendaftaran | LOTUS HEALTHCARE MALAYSIA SDN. BHD. | 4 |
+| Pemegang pendaftaran | CAMBER LABORATORIES SDN. BHD. | 4 |
+| Pemegang pendaftaran | Dr. Reddy`s Laboratories Malaysia Sdn. Bhd. | 4 |
+| Pemegang pendaftaran | RANBAXY (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 2 nilai lain | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 19 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 8 |
+| Jenis pendaftaran | PRODUCT APPROVED | 27 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 27 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-lenalidomide-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -183,11 +222,13 @@ Terdapat banyak percubaan Fasa 1/2 dan beberapa percubaan rawak Fasa 2 yang seca
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 27 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

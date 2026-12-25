@@ -76,6 +76,20 @@ Kajian sistematik dan meta-analisis (PMID 32182485) mendapati clozapine setandin
 | [10682225](https://pubmed.ncbi.nlm.nih.gov/10682225/) | 2000 | Siri kes | Clinical Neuropharmacology | 36 pesakit dirawat dengan gabungan ECT dan clozapine; 67% mendapat manfaat dan kebanyakannya dapat bertoleransi |
 | [41262335](https://pubmed.ncbi.nlm.nih.gov/41262335/) | 2025 | Kajian pendosan tepat | Drug Design, Development and Therapy | Meneroka interaksi ubat clozapine dan dos individu dalam gangguan bipolar |
 
+<!-- review:begin my-lt-20261225-clozapine-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Clozapine sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT07262736](https://clinicaltrials.gov/study/NCT07262736) | Pharmacokinetics of Clozapine and Norclozapine and the Effect of Pantoprazole | Phase 1 | Completed | 33 | Pusat Sejahtera (Kesihatan & Pergigian) | 2021-02-06 – 2022-02-28 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-clozapine-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Data tempatan menunjukkan status pasaran **dipasarkan**, dengan 9 lesen sah.
@@ -103,6 +117,27 @@ Jadual di atas menyenaraikan 5 daripada 9 pendaftaran NPRA bagi ubat ini.
 ## Sitotoksisiti
 
 Bahagian ini tidak berkenaan kerana clozapine bukan ubat antineoplastik.
+
+<!-- review:begin my-lf-20261225-clozapine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Clozapine, data mengandungi 9 pendaftaran: 9 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | SCHMIDT BIOMEDTECH SDN. BHD. | 3 |
+| Pemegang pendaftaran | GoodScience Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | MYLAN HEALTHCARE SDN. BHD. | 2 |
+| Pemegang pendaftaran | AVERROES PHARMACEUTICALS SDN. BHD. | 1 |
+| Pemegang pendaftaran | EUCOGEN SDN BHD | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 7 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 9 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 9 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-clozapine-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -135,6 +170,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Versacloz (clozapine) prescribing information, TruPharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2592c9a8-fd74-4e0d-a895-b07b014cf355) |
 | 2026-11-24 | Dipadam: "Butiran lesen individu (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 9 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

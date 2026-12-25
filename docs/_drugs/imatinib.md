@@ -70,6 +70,24 @@ Pada masa ini tiada percubaan klinikal berkaitan didaftarkan untuk fibrosarkoma 
 |------|-----|------|------|---------|
 | [18623899](https://pubmed.ncbi.nlm.nih.gov/18623899/) | 2008 | Ulasan | Prescrire international | Indikasi imatinib berkembang secara beransur-ansur. Dalam satu percubaan terhadap 55 pesakit leukemia limfoblastik akut Ph-positif, kadar respons hematologi lebih tinggi dengan imatinib berbanding kemoterapi. Ulasan ini menyimpulkan bahawa bukti untuk indikasi baharu tidak kukuh. Ia tidak mengkaji fibrosarkoma jantung secara langsung. |
 
+<!-- review:begin my-lt-20261225-imatinib-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Imatinib sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02894645](https://clinicaltrials.gov/study/NCT02894645) | Malaysia-Singapore Acute Lymphoblastic Leukemia 2010 Study | Phase 4 | Unknown | 500 | University of Malaya Medical Centre · Subang Jaya Medical Centre | 2008-10 |
+| [NCT04877522](https://clinicaltrials.gov/study/NCT04877522) | Asciminib Roll-over Study | Phase 4 | Recruiting | 347 | Novartis Investigative Site | 2022-08-30 – 2030-08-30 |
+| [NCT00471497](https://clinicaltrials.gov/study/NCT00471497) | A Study of Imatinib Versus Nilotinib in Adult Patients With Newly Diagnosed Philadelphia Chromosome Positive (Ph+) Chronic Myelogenous Leukemia in Chr… | Phase 3 | Completed | 846 | Novartis Investigative Site | 2007-07-31 – 2019-08-21 |
+| [NCT04971226](https://clinicaltrials.gov/study/NCT04971226) | A Study of Oral Asciminib Versus Other TKIs in Adult Patients With Newly Diagnosed Ph+ CML-CP | Phase 3 | Active Not Recruiting | 405 | Novartis Investigative Site | 2021-10-06 – 2031-01-18 |
+| [NCT06336395](https://clinicaltrials.gov/study/NCT06336395) | Ma-Spore ALL 2020 Study | Phase 2 | Recruiting | 500 | Subang Jaya Medical Centre · University Malaya Medical Centre | 2020-03-04 – 2030-03 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 5 rekod ditemui; 5 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-imatinib-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Terdapat 22 lesen sah untuk produk ingredien tunggal. Teks indikasi diluluskan dan bentuk dos tidak tersedia dalam data yang dikumpulkan. Lima lesen utama disenaraikan di bawah.
@@ -98,6 +116,29 @@ Jadual di atas menyenaraikan 5 daripada 22 pendaftaran NPRA bagi ubat ini.
 | Item Pemantauan | Kiraan darah lengkap (CBC), fungsi hati dan buah pinggang, berat badan serta tanda pengekalan cecair |
 | Perlindungan Pengendalian | Ikuti garis panduan pengendalian ubat berbahaya/sitotoksik institusi |
 
+<!-- review:begin my-lf-20261225-imatinib-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Imatinib, data mengandungi 22 pendaftaran: 22 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | INSPIRAPHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | CIPLA MALAYSIA SDN BHD | 2 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 2 |
+| Pemegang pendaftaran | DUOPHARMA HAPI SDN. BHD. | 2 |
+| Pemegang pendaftaran | CAMBER LABORATORIES SDN. BHD. | 2 |
+| Pemegang pendaftaran | NOVUGEN ONCOLOGY SDN. BHD. | 2 |
+| Pemegang pendaftaran | 6 nilai lain | 10 |
+| Kategori produk NPRA | PRESCRIPTION | 20 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 22 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 22 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-imatinib-1 -->
+
 ## Pertimbangan Keselamatan
 
 Data amaran utama dan kontraindikasi tidak tersedia. Sila rujuk sisipan pek untuk maklumat keselamatan.
@@ -123,11 +164,13 @@ Tiada percubaan klinikal atau kajian yang mengkaji fibrosarkoma jantung secara l
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Gleevec (imatinib mesylate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=211ef2da-2868-4a77-8055-1cb2cd78e24b) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 22 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

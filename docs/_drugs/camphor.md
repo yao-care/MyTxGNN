@@ -104,6 +104,30 @@ Jadual di atas menyenaraikan 5 daripada 227 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-camphor-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Camphor, data mengandungi 227 pendaftaran: 219 masih sah dan 2 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | TIGER BALM (M) SDN. BHD. | 27 |
+| Pemegang pendaftaran | KARA MARKETING (M) SDN. BHD. | 12 |
+| Pemegang pendaftaran | THP MEDICAL SDN. BHD. | 10 |
+| Pemegang pendaftaran | SYARIKAT WEN KEN DRUG SDN. BHD. | 10 |
+| Pemegang pendaftaran | WELLMETECH PHARMACEUTICAL INDUSTRIES SDN BHD | 8 |
+| Pemegang pendaftaran | SERI MH UMMI SDN BHD | 7 |
+| Pemegang pendaftaran | 82 nilai lain | 145 |
+| Kategori produk NPRA | NON PRESCRIPTION | 186 |
+| Kategori produk NPRA | NATURAL PRODUCT | 33 |
+| Jenis pendaftaran | PRODUCT APPROVED | 213 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 6 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 219 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-camphor-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pek (package insert) untuk maklumat keselamatan.
@@ -158,6 +182,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "dan produk ini tidak mempunyai pendaftaran di Malaysia" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 219 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

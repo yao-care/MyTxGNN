@@ -80,11 +80,39 @@ Semua calon yang dihasilkan oleh model TxGNN untuk Eptinezumab (skor ≥ 0.99) i
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-eptinezumab-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Eptinezumab, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Lundbeck Malaysia Sdn. Bhd. | 1 |
+| Kategori produk NPRA | BIOLOGICS | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-eptinezumab-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Isyarat keselamatan terkini**: Kajian kohort 2026 melaporkan isu berkaitan risiko glaukoma dan risiko serebrovaskular dengan perencat CGRP. Memandangkan aura batang otak mungkin mempunyai kebimbangan vaskular, isyarat ini wajar diberi perhatian.
 
 Untuk maklumat keselamatan lain, sila rujuk risalah pembungkusan (package insert).
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
 
 ## Penafian
 

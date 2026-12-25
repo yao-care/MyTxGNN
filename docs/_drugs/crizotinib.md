@@ -66,6 +66,20 @@ Pada masa ini tiada percubaan klinikal berkaitan didaftarkan untuk indikasi ini.
 
 Pada masa ini tiada literatur berkaitan tersedia untuk indikasi ini.
 
+<!-- review:begin my-lt-20261225-crizotinib-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Crizotinib sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01639001](https://clinicaltrials.gov/study/NCT01639001) | A Study Of Crizotinib Versus Chemotherapy In Previously Untreated ALK Positive East Asian Non-Small Cell Lung Cancer Patients | Phase 3 | Completed | 207 | Department of Nuclear Medicine, Radiotherapy and Oncology, Hospital Universiti Sains Malaysia · Hospital Pulau Pinang | 2012-09-29 – 2020-01-08 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-crizotinib-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pendaftaran di bawah. Butiran setiap lesen disediakan oleh program tapak.
@@ -97,6 +111,22 @@ Crizotinib ialah ubat antineoplastik (terapi bersasar, perencat kinase tirosin).
 | Item Pemantauan | Sila rujuk sisipan pakej; laporan kes dalam literatur menunjukkan keperluan pemantauan jantung (bradikardia, pemanjangan QT) |
 | Perlindungan Pengendalian | Ikut peraturan pengendalian ubat sitotoksik/antineoplastik |
 
+<!-- review:begin my-lf-20261225-crizotinib-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Crizotinib, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 2 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-crizotinib-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Sebanyak 100 interaksi direkodkan. Interaksi **Major** yang disenaraikan termasuk clarithromycin, cisapride, dolasetron, eliglustat dan granisetron. Interaksi **Moderate** termasuk famotidine, metformin, loperamide, bupropion, aprepitant, dexamethasone, bisacodyl dan budesonide.
@@ -127,6 +157,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
 | 2026-12-01 | „Berdasarkan data tempatan, status pasaran ialah **dipasarkan**, dengan 2 lesen yang sah da…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Keseluruhan dan jadual pend… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

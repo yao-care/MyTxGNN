@@ -97,6 +97,28 @@ Jadual di atas menyenaraikan 5 daripada 15 pendaftaran NPRA bagi ubat ini.
 
 Ini hanyalah 5 daripada 15 pendaftaran; baki ialah variasi kekuatan CELTOR, Stalevo, MADOPAR dan APO-LEVOCARB serta LEVOMED.
 
+<!-- review:begin my-lf-20261225-levodopa-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Levodopa, data mengandungi 15 pendaftaran: 14 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ORION PHARMA (MY) SDN. BHD. | 6 |
+| Pemegang pendaftaran | LABORATORIES TORRENT (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | ROCHE (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | PHARMAFORTE (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | EUCOGEN SDN BHD | 1 |
+| Pemegang pendaftaran | KOMEDIC SDN BHD | 1 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 8 |
+| Kategori produk NPRA | PRESCRIPTION | 6 |
+| Jenis pendaftaran | PRODUCT APPROVED | 14 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 14 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-levodopa-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Kontraindikasi (hubungan direkodkan dalam graf pengetahuan, bukan teks label)**: sindrom atrofi sistem berbilang, hipotensi ortostatik, sindrom takikardia ortostatik postur, diskinesia aruhan dadah, epilepsi, ulser gastrik dan penyakit ulser peptik, gangguan kegelisahan dan neurotik, gangguan psikotik dan skizoafektif, penyakit mental, penyakit buah pinggang, penyakit hati, penyakit pundi hempedu, glaukoma sudut terbuka dan sudut tertutup, diabetes mellitus dan ketoasidosis diabetes, melanoma, infark miokardium, trombosis koronari, penyakit konduksi jantung, serta serangan jantung mengejut. Antaranya, **epilepsi** amat relevan kerana ensefalitis Rasmussen disertai sawan yang sukar dikawal.
@@ -128,6 +150,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Bilangan pendaftaran: “Kesemua 15 pendaftaran yang sah ialah produk kombinasi” → “Kesemua pendaftaran, termasuk MAL19871097ACRZ (MADOPAR ROCHE 125 CAPSU” | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA QUEST3+ (semakan manual oleh pengguna, 2026-11-19)](https://quest3plus.bpfk.gov.my/pmo2/index.php); [NPRA pharmaceutical product registrations (data.gov.my, pharmaceutical_products.csv, versi 2026-11-19 03:00 MYT)](https://storage.data.gov.my/healthcare/pharmaceutical_products.csv); [NPRA cancelled pharmaceutical products (data.gov.my, pharmaceutical_products_cancelled.csv, versi 2026-11-19 03:00 MYT)](https://storage.data.gov.my/healthcare/pharmaceutical_products_cancelled.csv) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Inbrija (levodopa) prescribing information, Merz Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=077c0f39-a3a2-4b2b-a184-09131889dcfb) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 14 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

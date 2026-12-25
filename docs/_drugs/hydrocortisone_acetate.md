@@ -75,6 +75,24 @@ Ujian ini menunjukkan bahawa hydrocortisone pernah dikaji secara langsung dalam 
 | [4755919](https://pubmed.ncbi.nlm.nih.gov/4755919/) | 1973 | Siri kes | Przeglad dermatologiczny | Rawatan alopesia areata yang teruk menggunakan suntikan intralesi hydrocortisone acetate (ringkasan berdasarkan tajuk kerana abstrak tidak tersedia). |
 | [153470](https://pubmed.ncbi.nlm.nih.gov/153470/) | 1979 | Ulasan | MMW, Munchener medizinische Wochenschrift | Ulasan umum kemajuan terapi topikal penyakit kulit. Kesan anti-radang kortikosteroid baharu (fluocortin butyl ester) dilaporkan lebih kurang setara dengan hydrocortisone acetate. Ulasan ini tidak menumpu secara khusus pada alopesia areata. |
 
+<!-- review:begin my-lt-20261225-hydrocortisone_acetate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Hydrocortisone Acetate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | Hospital Sultan Ismail ( Site 0905) · University Malaya Medical Centre ( Site 0902) · National Cancer Institute ( Site 0904) dan 2 pusat lagi | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Hospital Sultan Ismail ( Site 1081) · University Malaya Medical Centre ( Site 1077) · National Cancer Institute ( Site 1079) dan 2 pusat lagi | 2023-12-31 – 2030-03-29 |
+| [NCT03401398](https://clinicaltrials.gov/study/NCT03401398) | Stress Hydrocortisone In Pediatric Septic Shock | Phase 3 | Active Not Recruiting | 500 | UKM Specialist Children's Hospital · University Malaya Medical Centre · Sarawak General Hospital | 2019-03-11 – 2026-12-31 |
+| [NCT03286634](https://clinicaltrials.gov/study/NCT03286634) | ASIA Down Syndrome Acute Lymphoblastic Leukemia 2016 | Phase 2 | Active Not Recruiting | 60 | University of Malaya Medical Centre · Subang Jaya Medical Centre | 2017-04-18 – 2033-03-31 |
+| [NCT03649009](https://clinicaltrials.gov/study/NCT03649009) | Thiamine As An Adjuvant Therapy For Hyperlactatemia In Septic Shock Patients | N/A | Unknown | 72 | Universiti Kebangsaan Malaysia Medical Centre | 2018-01-01 – 2019-03-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 5 rekod ditemui; 5 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-hydrocortisone_acetate-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Berikut ialah lima produk bahan tunggal yang dipilih:
@@ -100,6 +118,29 @@ Jadual di atas menyenaraikan 5 daripada 34 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
+
+<!-- review:begin my-lf-20261225-hydrocortisone_acetate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Hydrocortisone Acetate, data mengandungi 34 pendaftaran: 34 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 3 |
+| Pemegang pendaftaran | WINWA MEDICAL SDN. BHD. | 3 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | MALAYSIAN PHARMACEUTICAL INDUSTRIES SDN. BHD. | 2 |
+| Pemegang pendaftaran | DYNAPHARM (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | Noripharma Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | 15 nilai lain | 19 |
+| Kategori produk NPRA | PRESCRIPTION | 31 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 34 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 34 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-hydrocortisone_acetate-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -128,6 +169,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
 | 2026-12-01 | „Produk hydrocortisone acetate dipasarkan di Malaysia, dan semua lesen yang direkodkan bers…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 34 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

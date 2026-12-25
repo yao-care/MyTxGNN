@@ -110,6 +110,32 @@ Kebanyakan pendaftaran (bilangan semasa dalam Gambaran Ringkas) ialah produk kom
 
 ---
 
+<!-- review:begin my-lf-20261225-cyanocobalamin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Cyanocobalamin, data mengandungi 486 pendaftaran: 466 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | LAC GLOBAL BRANDS (MALAYSIA) SDN. BHD. | 18 |
+| Pemegang pendaftaran | GNC LIVEWELL MALAYSIA SDN. BHD. | 17 |
+| Pemegang pendaftaran | EXCEL HERBAL INDUSTRIES SDN. BHD. | 17 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 17 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 15 |
+| Pemegang pendaftaran | HOVID BERHAD | 13 |
+| Pemegang pendaftaran | 155 nilai lain | 369 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 416 |
+| Kategori produk NPRA | NON PRESCRIPTION | 38 |
+| Kategori produk NPRA | PRESCRIPTION | 7 |
+| Kategori produk NPRA | VETERINARY | 5 |
+| Jenis pendaftaran | PRODUCT APPROVED | 462 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 466 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-cyanocobalamin-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Pangkalan data interaksi mengesan 100 interaksi. Contoh yang disenaraikan kebanyakannya bertahap **Minor**, iaitu penghambat pam proton dan antagonis reseptor H2 (omeprazole, esomeprazole, pantoprazole, lansoprazole, rabeprazole, dexlansoprazole, famotidine, ranitidine, cimetidine, nizatidine) serta potassium chloride. Beberapa interaksi bertahap tidak diketahui, antaranya metformin, doxycycline, mesalazine, morphine, sucralfate, acarbose, glimepiride dan rosiglitazone.
@@ -141,6 +167,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-17 | Bilangan pendaftaran: “Jumlah pendaftaran ialah 428, termasuk 415 produk kombinasi” → “Kebanyakan pendaftaran (bilangan semasa dalam Gambaran Ringkas) ialah ” | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products); [NPRA cancelled pharmaceutical products (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products_cancelled) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: cyanocobalamin prescribing information, SOLA Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e559c6c8-2973-77fb-e053-2995a90af43d) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 466 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

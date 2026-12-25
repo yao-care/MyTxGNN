@@ -79,6 +79,27 @@ Setakat ini tiada literatur berkaitan untuk hiperamilasemia.
 
 ---
 
+<!-- review:begin my-lt-20261225-moxifloxacin-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Moxifloxacin sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00864383](https://clinicaltrials.gov/study/NCT00864383) | Controlled Comparison of Two Moxifloxacin Containing Treatment Shortening Regimens in Pulmonary Tuberculosis | Phase 3 | Completed | 1931 | Institute of Respiratory Medicine (IPR) Jalan Pahang | 2008-01 – 2014-02 |
+| [NCT01968733](https://clinicaltrials.gov/study/NCT01968733) | Efficacy and Safety Study of Intravenous to Oral Solithromycin (CEM-101) Compared to Intravenous to Oral Moxifloxacin in Treatment of Patients With Co… | Phase 3 | Completed | 863 | Alor Star · Kota Bharu · Cheras dan 7 pusat lagi | 2013-11 – 2015-09 |
+| [NCT03338621](https://clinicaltrials.gov/study/NCT03338621) | Trial to Evaluate the Efficacy, Safety and Tolerability of BPaMZ in Drug-Sensitive (DS-TB) Adult Patients and Drug-Resistant (DR-TB) Adult Patients | Phase 2/3 | Completed | 455 | Institut Perubatan Respiratori | 2018-07-30 – 2022-06-10 |
+| [NCT00254566](https://clinicaltrials.gov/study/NCT00254566) | A Trial To Evaluate Two Antibiotics For The Treatment Of Acute Exacerbation Of Chronic Bronchitis (AECB) | Phase 3 | Completed | 398 | Pfizer Investigational Site | 2006-02 – 2008-08 |
+| [NCT00769171](https://clinicaltrials.gov/study/NCT00769171) | Dragon Study (the Safety and Efficacy for Treatment of Patients With Complicated Intra Abdominal Infections) | Phase 3 | Completed | 364 | Kuching · Terengganu | 2005-10 – 2007-01 |
+| [NCT02342886](https://clinicaltrials.gov/study/NCT02342886) | Shortening Treatment by Advancing Novel Drugs | Phase 3 | Completed | 284 | Pusat Perubatan Universiti Kebangsaan · Universiti Teknologi MARA · Institute of Respiratory Medicine (IPR) | 2015-02 – 2018-05 |
+| [NCT04212429](https://clinicaltrials.gov/study/NCT04212429) | The Clinical Safety of Levofloxacin 1.5% vs Topical Moxifloxacin 0.5% | Phase 1/2 | Unknown | 128 | UKM Medical Centre | 2019-09-23 – 2022-05 |
+| [NCT04214821](https://clinicaltrials.gov/study/NCT04214821) | The Pharmacokinetics of Topical Levofloxacin 1.5% vs Topical Moxifloxacin 0.5% | Phase 1/2 | Unknown | 128 | UKM Medical Centre · Faculty of Pharmacy, National University of Malaysia | 2019-09-23 – 2022-05 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 8 rekod ditemui; 8 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-moxifloxacin-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -96,6 +117,30 @@ Jadual di atas menyenaraikan 5 daripada 21 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-moxifloxacin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Moxifloxacin, data mengandungi 21 pendaftaran: 21 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 2 |
+| Pemegang pendaftaran | BAYER CO. (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 1 |
+| Pemegang pendaftaran | 10 nilai lain | 10 |
+| Kategori produk NPRA | PRESCRIPTION | 18 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 20 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 21 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-moxifloxacin-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -152,11 +197,13 @@ Ini ialah ramalan yang paling munasabah, tetapi ia lebih merupakan lanjutan dala
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Moxifloxacin (moxifloxacin hydrochloride) prescribing information, Kesin Pharma Corportation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5a6d3ff1-e853-a3d8-e063-6394a90a18f5) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 21 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 8 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -89,6 +89,25 @@ Sebagai rujukan, bagi ramalan peringkat keempat (sindrom neutropenia kongenital-
 
 Satu-satunya rujukan bagi "gangguan pelepasan platelet primer" (peringkat kesepuluh) ialah monograf kes PNH ([23271156](https://pubmed.ncbi.nlm.nih.gov/23271156/), 2012), yang berkaitan indikasi diluluskan eculizumab dan bukan gangguan platelet.
 
+<!-- review:begin my-lt-20261225-eculizumab-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Eculizumab sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02946463](https://clinicaltrials.gov/study/NCT02946463) | ALXN1210 (Ravulizumab) Versus Eculizumab in Complement Inhibitor Treatment-Naïve Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) | Phase 3 | Completed | 272 | Research Site | 2016-12-12 – 2023-02-28 |
+| [NCT04434092](https://clinicaltrials.gov/study/NCT04434092) | A Study Evaluating the Efficacy and Safety of Crovalimab Versus Eculizumab in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Not Previous… | Phase 3 | Active Not Recruiting | 210 | Hospital Raja Permaisuri Bainun · Hospital Pulau Pinang · Hospital Ampang dan 1 pusat lagi | 2020-10-08 – 2027-04-18 |
+| [NCT05133531](https://clinicaltrials.gov/study/NCT05133531) | A Study to Evaluate How Safe Pozelimab + Cemdisiran Combination Therapy is and How Well it Works in Adult Patients With Paroxysmal Nocturnal Hemoglobi… | Phase 3 | Completed | 202 | Hospital Tg Ampuan Afzan · Hospital Queen Elizabeth · Hospital Ampang | 2022-08-01 – 2026-10-29 |
+| [NCT01892345](https://clinicaltrials.gov/study/NCT01892345) | A Randomized Controlled Trial of Eculizumab in AQP4 Antibody-positive Participants With NMO (PREVENT Study) | Phase 3 | Terminated | 143 | Hospital Kuala Lumpur | 2014-04-11 – 2018-07-17 |
+| [NCT02003144](https://clinicaltrials.gov/study/NCT02003144) | An Open Label Extension Trial of Eculizumab in Relapsing NMO Patients | Phase 3 | Completed | 119 | Hospital Umum Sarawak · Hospital Kuala Lumpur | 2015-01-12 – 2021-07-12 |
+| [NCT04058158](https://clinicaltrials.gov/study/NCT04058158) | A Study to Compare SB12 (Proposed Eculizumab Biosimilar) to Soliris in Subjects With Paroxysmal Nocturnal Haemoglobinuria | Phase 3 | Completed | 50 | Hospital Ampang · Hospital Sultanah Aminah · Queen Elizabeth Hospital - Kota Kinabalu dan 2 pusat lagi | 2019-08-07 – 2021-10-21 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 6 rekod ditemui; 6 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-eculizumab-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -100,6 +119,22 @@ Satu-satunya rujukan bagi "gangguan pelepasan platelet primer" (peringkat kesepu
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-eculizumab-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Eculizumab, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ASTRAZENECA SDN. BHD. | 1 |
+| Kategori produk NPRA | BIOLOGICS | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-eculizumab-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -128,11 +163,13 @@ Untuk amaran utama dan kontraindikasi, sila rujuk sisipan pek produk.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Soliris (eculizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 6 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

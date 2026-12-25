@@ -97,6 +97,22 @@ Pendaftaran dalam jadual di atas ialah produk ingredien tunggal yang dikeluarkan
 
 <!-- review:end my-lic-20261201s-alprostadil-1 -->
 
+<!-- review:begin my-lf-20261225-alprostadil-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Alprostadil, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 2 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-alprostadil-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Sebanyak 59 interaksi direkodkan. Antara yang dikelaskan sebagai sederhana: canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, lorcaserin dan sapropterin. Antara yang lain (tahap tidak diketahui): metformin, morfin, atropin, prednison, prednisolon, simvastatin, vankomisin, amfoterisin B, kalium klorida, omeprazol, pantoprazol, lansoprazol, ranitidin dan rosiglitazon.
@@ -127,6 +143,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Caverject (alprostadil) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a295fc1e-d82c-4f44-bc2d-a552bf594c98) |
 | 2026-12-01 | „Kedua-dua kebenaran ialah produk ingredien tunggal yang sah, dikeluarkan oleh Pfizer (Mala…“ → Pendaftaran dalam jadual di atas ialah produk ingredien tunggal yang dikeluarkan oleh Pfiz… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

@@ -93,6 +93,28 @@ Jadual di atas menyenaraikan 5 daripada 14 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-oxymetazoline_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Oxymetazoline Hydrochloride, data mengandungi 14 pendaftaran: 12 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | HOE PHARMACEUTICALS SDN. BHD. | 4 |
+| Pemegang pendaftaran | PROCTER & GAMBLE (MALAYSIA ) SDN.BHD. | 3 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | BAYER CO. (MALAYSIA) SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 11 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 11 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 12 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-oxymetazoline_hydrochloride-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pakej untuk maklumat keselamatan. Satu kajian ulasan yang diperoleh (PMID 36425231) menyentuh interaksi ubat dengan perencat monoamina oksidase (MAOI), termasuk risiko krisis hipertensi apabila digabungkan dengan simpatomimetik; ini perlu dipertimbangkan secara berhati-hati.
@@ -109,6 +131,19 @@ Sila rujuk sisipan pakej untuk maklumat keselamatan. Satu kajian ulasan yang dip
 - Data mekanisme tindakan terperinci (MOA) daripada DrugBank
 - Teks indikasi yang diluluskan bagi setiap lesen tempatan, untuk menjelaskan sama ada penyakit rongga hidung sudah dilindungi
 - Kajian klinikal atau semakan sistematik yang secara langsung menilai oxymetazoline bagi keadaan hidung yang spesifik
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 12 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

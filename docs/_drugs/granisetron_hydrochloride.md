@@ -67,6 +67,23 @@ Pada masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 
 Pada masa ini tiada literatur berkaitan yang tersedia.
 
+<!-- review:begin my-lt-20261225-granisetron_hydrochloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Granisetron Hydrochloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT06043336](https://clinicaltrials.gov/study/NCT06043336) | Palonosetron vs Combination of Granisetron and Dexamethasone in Preventing PONV in Laparoscopic Cholecystectomy. | Phase 4 | Completed | 134 | Hospital Canselor Tuanku Muhriz Universiti Kebangsaan Malaysia | 2018-05-10 – 2019-05-10 |
+| [NCT06540885](https://clinicaltrials.gov/study/NCT06540885) | A Comparison Between Palonosetron Versus Granisetron as PONV Prophylaxis in Scoliotic Patients Undergoing Spine Surgery | Phase 4 | Completed | 74 | University Malaya Medical Centre · University Malaya | 2025-01-06 – 2026-07-31 |
+| [NCT04570592](https://clinicaltrials.gov/study/NCT04570592) | Granisetron vs Granisetron and Dexamethasone on the Reduction of Postoperative Nausea and Vomiting | Phase 2 | Unknown | 126 | Universiti Sains Malaysia, Health Campus | 2020-10-01 – 2021-06-01 |
+| [NCT03434340](https://clinicaltrials.gov/study/NCT03434340) | Aromatherapy for Prevention of Intrathecal Morphine Induced Nausea and Vomiting | N/A | Completed | 155 | Universiti Kebangsaan Malaysia Medical Centre | 2018-06-26 – 2019-04-02 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 4 rekod ditemui; 4 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-granisetron_hydrochloride-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -85,6 +102,29 @@ Jadual di atas menyenaraikan 5 daripada 13 pendaftaran NPRA bagi ubat ini.
 
 Terdapat 13 lesen sah untuk bahan tunggal ini; jadual di atas hanya menyenaraikan 5 yang utama.
 
+<!-- review:begin my-lf-20261225-granisetron_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Granisetron Hydrochloride, data mengandungi 13 pendaftaran: 13 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 3 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 2 |
+| Pemegang pendaftaran | AVERROES PHARMACEUTICALS SDN. BHD. | 1 |
+| Pemegang pendaftaran | MMS PHARMA (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 1 |
+| Pemegang pendaftaran | 3 nilai lain | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 10 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 13 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 13 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-granisetron_hydrochloride-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pakej produk untuk maklumat keselamatan.
@@ -101,6 +141,20 @@ Ramalan ini hanya berdasarkan model (tahap bukti L5) tanpa sebarang ujian klinik
 - Maklumat amaran dan kontraindikasi daripada sisipan pakej NPRA
 - Kajian praklinikal atau literatur yang secara langsung mengkaji granisetron dalam gangguan bipolar manik
 - Penilaian keselamatan dan interaksi ubat bagi populasi pesakit psikiatri
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 13 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 4 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

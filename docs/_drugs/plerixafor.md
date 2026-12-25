@@ -91,6 +91,26 @@ Setakat ini tiada literatur berkaitan untuk indikasi ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-plerixafor-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Plerixafor, data mengandungi 4 pendaftaran: 4 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | SYNERRV SDN BHD | 1 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | CAMBER LABORATORIES SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 4 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-plerixafor-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang dikaitkan dengan kontraindikasi (daripada graf pengetahuan, bukan teks label produk)**: trombositopenia, penyakit gangguan fungsi buah pinggang, dan leukemia.
@@ -115,6 +135,19 @@ Sila rujuk sisipan pek produk untuk maklumat amaran dan kontraindikasi yang leng
 - Pengesahan status pendaftaran dan ketersediaan produk di Malaysia.
 
 **Nota tambahan:** Antara ramalan lain untuk ubat ini, **leukemia mieloid** mempunyai bukti yang jauh lebih kukuh. Terdapat banyak ujian fasa 1 dan fasa 1/2 yang menggabungkan plerixafor dengan kemoterapi sebagai agen pemeka kemo dalam leukemia mieloid akut (AML), serta beberapa kajian ulasan dan sebuah ulasan sistematik. Tahap buktinya ialah L2 dan ia dinilai sebagai persoalan penyelidikan. Bukti ini masih terhad kepada kajian awal yang kecil dan kebanyakannya satu lengan, tanpa RCT fasa 3. Ramalan ini wajar dinilai secara berasingan.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 4 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

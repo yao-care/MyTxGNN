@@ -107,6 +107,29 @@ Jadual di atas menyenaraikan 5 daripada 31 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-glutamic_acid-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Glutamic Acid, data mengandungi 31 pendaftaran: 26 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | B.BRAUN MEDICAL INDUSTRIES SDN. BHD. | 11 |
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 4 |
+| Pemegang pendaftaran | BAXTER HEALTHCARE (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | PATHLAB HEALTHCARE (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | 21ST CENTURY PRODUCTS SDN. BHD. | 1 |
+| Pemegang pendaftaran | CAMBERT(M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | 3 nilai lain | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 18 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 8 |
+| Jenis pendaftaran | PRODUCT APPROVED | 26 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 26 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-glutamic_acid-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Kontraindikasi berdasarkan graf pengetahuan (bukan teks label):** graf pengetahuan TxGNN (PrimeKG) mengaitkan asid glutamik dengan penyakit berikut: penyakit buah pinggang (termasuk penyakit buah pinggang kronik, kegagalan buah pinggang kronik dan peringkat akhir), nefrolitiasis, nefrokalsinosis, nefropati urat akut, hiperkalsemia (termasuk hiperkalsemia humoral akibat keganasan), hiperparatiroidisme, osteitis fibrosa, sarkoidosis, penyakit metabolisme fosforus, penyakit jantung dan kardiovaskular, keracunan digitalis, fibrilasi ventrikel, fenilketonuria dan gangguan metabolisme fenilalanin, pioureter, serta kerentanan nefrolitiasis akibat SLC26A1.
@@ -130,6 +153,19 @@ Sila rujuk sisipan pakej untuk maklumat amaran dan kontraindikasi rasmi, kerana 
 - Penjelasan tentang indikasi asal dan rupa bentuk/laluan pentadbiran yang sesuai
 
 **Nota mengenai indikasi lain yang diramalkan:** osteoporosis berkaitan kehamilan (skor 0.9918) dan glaukoma keturunan primer (skor 0.9913) tidak mempunyai percubaan atau literatur yang menyokong (L5, Hold). Gastroparesis (skor 0.9911) hanya mempunyai tiga makalah mengenai gastroparesis autoimun yang tidak menilai asid glutamik (L5, Hold).
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 26 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

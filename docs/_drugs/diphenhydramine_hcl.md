@@ -100,6 +100,28 @@ Senarai di atas ialah sebahagian daripada lesen yang direkodkan.
 
 <!-- review:end my-lic-20261124-diphenhydramine_hcl-1 -->
 
+<!-- review:begin my-lf-20261225-diphenhydramine_hcl-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Diphenhydramine Hcl, data mengandungi 36 pendaftaran: 36 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | KCK PHARMACEUTICAL INDUSTRIES SDN. BHD. | 4 |
+| Pemegang pendaftaran | DUOPHARMA MANUFACTURING (BANGI) SDN. BHD. | 3 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | ROYCE PHARMA MANUFACTURING SDN. BHD. | 2 |
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | TERAPUTICS SDN BHD | 2 |
+| Pemegang pendaftaran | 18 nilai lain | 20 |
+| Kategori produk NPRA | PRESCRIPTION | 36 |
+| Jenis pendaftaran | PRODUCT APPROVED | 36 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 36 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-diphenhydramine_hcl-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pek untuk maklumat keselamatan. Tiada interaksi ubat yang ditemui dalam data yang dikumpulkan. Secara teori, kesan antikolinergik antihistamin generasi pertama boleh memburukkan mata kering, yang sering berlaku dalam rosasea okular.
@@ -129,6 +151,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: diphenhydramine hydrochloride prescribing information, Henry Schein, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=af972e71-62ab-40c6-925a-cbcb4d6720a4) |
 | 2026-11-24 | Bilangan pendaftaran: “Senarai di atas ialah 5 daripada 21 lesen.” → “Senarai di atas ialah sebahagian daripada lesen yang direkodkan.” | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | „Berdasarkan data yang dikumpulkan, terdapat 36 lesen, iaitu 1 produk bahan tunggal dan 35 …“ → Berdasarkan data yang dikumpulkan, lesen yang direkodkan merangkumi produk bahan tunggal d… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 36 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

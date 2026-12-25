@@ -71,6 +71,21 @@ Semua calon yang dihasilkan oleh model TxGNN (skor ≥ 0.99) untuk Mometasone Fu
 | ekzema atopik (atopic eczema) |
 | dermatitis atopik (dermatitis, atopic) |
 
+<!-- review:begin my-lt-20261225-mometasone_furoate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Mometasone Furoate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01555151](https://clinicaltrials.gov/study/NCT01555151) | Safety and Efficacy of Mometasone Furoate Delivered Via Concept1 Device or Twisthaler® Device in Adult and Adolescent Patients With Persistent Asthma | Phase 2 | Completed | 739 | Novartis Investigative Site | 2012-07 – 2013-07 |
+| [NCT05919316](https://clinicaltrials.gov/study/NCT05919316) | The Efficacy Of Rhinophototherapy Compared To Intranasal Corticosteroids On The Nasal Mucosa | N/A | Completed | 35 | Otorhinolaryngology Department, Head and Neck Surgery, Faculty of Medicine, UKM Medical Centre, Jalan Yaacob Latif, Bandar Tun Razak, Cheras | 2023-07-04 – 2024-11-10 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-mometasone_furoate-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -112,6 +127,30 @@ Jadual di atas menyenaraikan 30 daripada 38 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-mometasone_furoate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Mometasone Furoate, data mengandungi 38 pendaftaran: 38 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | HOE PHARMACEUTICALS SDN. BHD. | 6 |
+| Pemegang pendaftaran | NOVARTIS CORPORATION (MALAYSIA) SDN. BHD. | 4 |
+| Pemegang pendaftaran | Glenmark Pharmaceuticals (Malaysia) Sdn. Bhd. | 4 |
+| Pemegang pendaftaran | ORGANON MALAYSIA SDN. BHD. | 4 |
+| Pemegang pendaftaran | STERILINE SDN. BHD. | 3 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | 11 nilai lain | 14 |
+| Kategori produk NPRA | PRESCRIPTION | 28 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 9 |
+| Kategori produk NPRA | VETERINARY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 38 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 38 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-mometasone_furoate-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang dikenal pasti sebagai kontraindikasi dalam graf pengetahuan (bukan teks label)**: hipertensi, sindrom QT panjang, epilepsi, penyakit hati, penyakit pundi hempedu, campak, keratitis herpes simplex, serta pelbagai keadaan kekurangan hormon pituitari dan hipogonadisme hipogonadotropik (termasuk kekurangan hormon pertumbuhan dan sindrom Kallmann).
@@ -121,6 +160,19 @@ Jadual di atas menyenaraikan 30 daripada 38 pendaftaran NPRA bagi ubat ini.
 Untuk amaran utama dan kontraindikasi rasmi, sila rujuk sisipan pembungkusan.
 
 ---
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 38 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## Penafian
 

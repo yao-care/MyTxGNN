@@ -100,6 +100,24 @@ Status pasaran di Malaysia: **dipasarkan**. Rekod pendaftaran dalam data tempata
 
 ---
 
+<!-- review:begin my-lf-20261225-alverine_citrate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Alverine Citrate, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MEGA LIFESCIENCES SDN. BHD. | 1 |
+| Pemegang pendaftaran | EP PLUS GROUP SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-alverine_citrate-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk risalah maklumat produk untuk maklumat keselamatan.
@@ -128,6 +146,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Semua rekod pendaftaran yang sah dalam data tempatan ialah produk kombinasi, dan teks indi…“ → Rekod pendaftaran dalam data tempatan ialah produk kombinasi, dan teks indikasi yang dilul… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

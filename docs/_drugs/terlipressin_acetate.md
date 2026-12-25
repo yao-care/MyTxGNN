@@ -96,6 +96,26 @@ Nota: kebanyakan kajian ini kecil, tanpa kawalan atau berbentuk laporan kes, dan
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-terlipressin_acetate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Terlipressin Acetate, data mengandungi 4 pendaftaran: 4 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Eucogen Pharma Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | Ferring Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | Pharmaniaga Marketing Sdn Bhd | 1 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 4 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-terlipressin_acetate-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pakej untuk maklumat keselamatan. Secara teori, vasokonstriksi melalui reseptor V1 boleh meningkatkan beban selepas ventrikel kanan dan menjejaskan peredaran pulmonari, jadi kesan pada hipertensi pulmonari memerlukan penilaian berhati-hati.
@@ -112,6 +132,19 @@ Skor TxGNN adalah tinggi (0,9956), tetapi tiada kajian yang dipetik mengkaji hip
 - Data mekanisme tindakan terperinci (MOA), contohnya daripada DrugBank
 - Amaran, kontraindikasi dan interaksi ubat daripada sisipan pakej NPRA, kerana data keselamatan belum lengkap
 - Penilaian keselamatan khusus bagi populasi sasaran (neonat dan pesakit sirosis), termasuk kesan terhadap rintangan vaskular pulmonari dan fungsi ventrikel kanan
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 4 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

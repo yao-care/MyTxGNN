@@ -84,6 +84,27 @@ Setakat ini tiada literatur terbitan yang menguji sirolimus secara langsung dala
 
 ---
 
+<!-- review:begin my-lt-20261225-sirolimus-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Sirolimus sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT07326735](https://clinicaltrials.gov/study/NCT07326735) | MIRAGE Study: Clinical Outcomes of the Mamba Sirolimus-Eluting PTCA Balloon | Phase 4 | Completed | 360 | National Heart Centre Malaysia | 2023-01-11 – 2024-03-03 |
+| [NCT00631371](https://clinicaltrials.gov/study/NCT00631371) | Study Comparing Bevacizumab + Temsirolimus vs. Bevacizumab + Interferon-Alfa In Advanced Renal Cell Carcinoma Subjects | Phase 3 | Completed | 791 | University Malaya Medical Centre | 2008-04 – 2015-04 |
+| [NCT00489164](https://clinicaltrials.gov/study/NCT00489164) | Feasibility Study With the Sirolimus-Eluting BX Velocity Balloon-Expandable Stent in the Treatment of Diabetic Patients With Native Coronary Artery Le… | Phase 1/2 | Terminated | 83 | National Heart Institute | 2002-08 – 2004-05 |
+| [NCT04236609](https://clinicaltrials.gov/study/NCT04236609) | Randomized Comparison of Abluminus DES+ Sirolimus-Eluting Stents Versus Everolimus-Eluting Stents in Coronary Artery Disease Patients With Diabetes Me… | N/A | Completed | 3050 | Institut Jantung Negara | 2020-06-15 – 2024-11-30 |
+| [NCT04893291](https://clinicaltrials.gov/study/NCT04893291) | Sirolimus-coated Balloon Versus Drug-eluting Stent in Native Coronary Vessels - TRANSFORM II | N/A | Active Not Recruiting | 1820 | Hospital Queen Elizabeth II · University Malaya Medical Centre (Teaching and Research Hospital) | 2021-11-16 – 2030-08-30 |
+| [NCT02663323](https://clinicaltrials.gov/study/NCT02663323) | Pilot Clinical Study of MeRes100 Sirolimus Eluting Bioresorbable Vascular Scaffold System | N/A | Unknown | 64 | Institut Jantung Negara | 2016-02-02 – 2020-07-05 |
+| [NCT02996318](https://clinicaltrials.gov/study/NCT02996318) | Treatment of Coronary In-Stent Restenosis by a Sirolimus (Rapamycin) Coated Balloon or a Paclitaxel Coated Balloon | N/A | Completed | 50 | Queen Elizabeth Hospital II · National Heart Institute · University Malaya dan 2 pusat lagi | 2015-12-01 – 2017-12-01 |
+| [NCT03616132](https://clinicaltrials.gov/study/NCT03616132) | A First-in-Man Study to Evaluate the Feasibility and Safety of Sirolimus-eluting Iron Bioresorbable Coronary Scaffold System | N/A | Unknown | 15 | Institut Jantung Negara · University Malaya Medical Centre | 2018-03-28 – 2023-03-30 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 8 rekod ditemui; 8 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-sirolimus-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -95,6 +116,22 @@ Setakat ini tiada literatur terbitan yang menguji sirolimus secara langsung dala
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-sirolimus-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Sirolimus, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 1 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-sirolimus-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -129,6 +166,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Fyarro (sirolimus) prescribing information, Aadi Bioscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9bb784-53e2-46f9-a65d-1c6c2a230eaf) |
 | 2026-12-01 | „Sirolimus ialah perencat mTOR yang sudah dipasarkan di Malaysia.“ → Sirolimus ialah perencat mTOR; status pendaftarannya di Malaysia terdapat dalam Gambaran R… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 8 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

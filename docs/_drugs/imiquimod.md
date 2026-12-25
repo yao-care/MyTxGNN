@@ -106,6 +106,24 @@ Perlu diingat bahawa percubaan Fasa 3 adalah kecil (n=20 dan n=9, yang kedua dit
 
 ---
 
+<!-- review:begin my-lf-20261225-imiquimod-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Imiquimod, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | iNova Pharmaceuticals (Singapore) Pte Ltd (incorporated In Singapore) Malaysia Branch | 1 |
+| Pemegang pendaftaran | Glenmark Pharmaceuticals (Malaysia) Sdn. Bhd. | 1 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-imiquimod-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Pertanyaan interaksi ubat telah selesai dengan **59 interaksi** dikenal pasti. Antaranya ialah pantoprazol, morfin, omeprazol, lansoprazol, prednison, simvastatin, loperamid, prednisolon, asid asetilsalisilik, bupropion, budesonid, warfarin, klopidogrel, hidroksiklorokuin, cetirizin, montelukast, flutikason, feksofenadin, salbutamol dan ibuprofen. Tahap keterukan bagi semua interaksi ini tidak diketahui.
@@ -161,6 +179,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "dan produk tidak berdaftar di Malaysia" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-12-01; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

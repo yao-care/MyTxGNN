@@ -67,6 +67,29 @@ Pada masa ini tiada percubaan klinikal berkaitan didaftarkan.
 
 Pada masa ini tiada literatur berkaitan.
 
+<!-- review:begin my-lt-20261225-quetiapine_fumarate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Quetiapine Fumarate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00954122](https://clinicaltrials.gov/study/NCT00954122) | Efficacy and Safety of SEROQUEL Extended Release (XR) in Acute Schizophrenia | Phase 4 | Completed | 35 | Research Site | 2009-09 – 2010-04 |
+| [NCT00314184](https://clinicaltrials.gov/study/NCT00314184) | Quetiapine Fumarate Bipolar Maintenance Monotherapy | Phase 3 | Completed | 1255 | Research Site | 2005-03 – 2007-07 |
+| [NCT04513912](https://clinicaltrials.gov/study/NCT04513912) | A Study of Seltorexant Compared to Quetiapine XR as Adjunctive Therapy to Antidepressants in Adult and Elderly Participants With Major Depressive Diso… | Phase 3 | Completed | 757 | Hospital Raja Permaisuri Bainun · Hospital Permai · Hospital Pulau Pinang dan 1 pusat lagi | 2020-09-15 – 2023-10-03 |
+| [NCT04338321](https://clinicaltrials.gov/study/NCT04338321) | A Long-term Comparison of Esketamine Nasal Spray Versus Quetiapine Extended Release, Both in Combination With a Selective Serotonin Reuptake Inhibitor… | Phase 3 | Completed | 676 | Hospital Raja Permaisuri Bainun · Hospital Kuala Lumpur · University Malaya Medical Centre dan 2 pusat lagi | 2020-08-21 – 2022-07-15 |
+| [NCT00206141](https://clinicaltrials.gov/study/NCT00206141) | Seroquel in Bipolar Depression Versus Lithium | Phase 3 | Completed | 672 | Research Site | 2005-08 – 2007-05 |
+| [NCT00351169](https://clinicaltrials.gov/study/NCT00351169) | Efficacy of Seroquel SR in Combination With an Antidepressant in Treatment of Major Depressive Disorder | Phase 3 | Completed | 450 | Research Site | 2006-05 – 2007-06 |
+| [NCT00227305](https://clinicaltrials.gov/study/NCT00227305) | Quetiapine Fumarate (SEROQUEL) in the Treatment of Adolescent Patients With Schizophrenia and Bipolar I Disorder | Phase 3 | Completed | 381 | Research Site | 2004-08 – 2007-12 |
+| [NCT00704509](https://clinicaltrials.gov/study/NCT00704509) | Efficacy of Bifeprunox in Patients With Schizophrenia | Phase 3 | Terminated | 346 | MY005 · MY001 · MY004 dan 1 pusat lagi | 2008-06 – 2009-11 |
+| [NCT00090324](https://clinicaltrials.gov/study/NCT00090324) | Quetiapine Fumarate (SEROQUEL) Compared to Placebo in the Treatment of Adolescent Patients With Schizophrenia | Phase 3 | Completed | 249 | Research Site | 2004-09 – 2007-06 |
+| [NCT00622245](https://clinicaltrials.gov/study/NCT00622245) | Efficacy and Safety of Lu AA34893 in Patients With Bipolar Depression | Phase 2 | Terminated | 166 | MY004 · MY005 · MY002 | 2008-01 – 2009-11 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 10 rekod ditemui; 10 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-quetiapine_fumarate-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Ubat ini dipasarkan di Malaysia dan semua 28 lesen dalam rekod berstatus sah (semuanya produk bahan tunggal). Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Antara jenama yang berdaftar ialah Seroquel, Seroquel XR, Torquite, Qutero, Saquin SR, Ketipinor, Apo-Quetiapine dan Sizonorm.
@@ -84,6 +107,29 @@ Ubat ini dipasarkan di Malaysia dan semua 28 lesen dalam rekod berstatus sah (se
 Jadual di atas menyenaraikan 5 daripada 28 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-quetiapine_fumarate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Quetiapine Fumarate, data mengandungi 28 pendaftaran: 28 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Luye Pharma (Malaysia) Sdn. Bhd. | 7 |
+| Pemegang pendaftaran | LABORATORIES TORRENT (MALAYSIA) SDN. BHD. | 4 |
+| Pemegang pendaftaran | GoodScience Sdn. Bhd. | 4 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 3 |
+| Pemegang pendaftaran | ORION PHARMA (MY) SDN. BHD. | 3 |
+| Pemegang pendaftaran | PHARMAFORTE (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | 2 nilai lain | 4 |
+| Kategori produk NPRA | PRESCRIPTION | 21 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 7 |
+| Jenis pendaftaran | PRODUCT APPROVED | 28 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 28 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-quetiapine_fumarate-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -106,11 +152,13 @@ Ramalan utama hanya berdasarkan skor model (0,9957) tanpa sebarang percubaan kli
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Quetiapine Extended Release (quetiapine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6953175c-78ec-442c-b91d-97dfb57db933) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 28 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 10 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

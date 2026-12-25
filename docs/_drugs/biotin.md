@@ -111,6 +111,30 @@ Jadual di atas menyenaraikan 5 daripada 372 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-biotin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Biotin, data mengandungi 372 pendaftaran: 362 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | EXCEL HERBAL INDUSTRIES SDN. BHD. | 19 |
+| Pemegang pendaftaran | GNC LIVEWELL MALAYSIA SDN. BHD. | 18 |
+| Pemegang pendaftaran | LAC GLOBAL BRANDS (MALAYSIA) SDN. BHD. | 17 |
+| Pemegang pendaftaran | NOVA LABORATORIES SDN. BHD. | 13 |
+| Pemegang pendaftaran | YANLING NATURAL HYGIENE SDN. BHD. | 13 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 8 |
+| Pemegang pendaftaran | 135 nilai lain | 274 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 359 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Kategori produk NPRA | NON PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 362 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 362 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-biotin-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit atau keadaan yang direkodkan sebagai kontraindikasi dalam data model (bukan teks label produk):** penyakit buah pinggang, pyoureter, sarkoidosis, hiperparatiroidisme, osteitis fibrosa, hiperkalsemia, nefrokalsinosis, penyakit metabolisme fosforus, nefrolitiasis, nefropati urat akut, sembelit, dan lesi metastatik tulang litik.
@@ -141,6 +165,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Menurut data tempatan, status pasaran biotin ialah **dipasarkan**, dengan 338 lesen sah dan tiada lesen yang dibatalkan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 362 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

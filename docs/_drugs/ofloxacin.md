@@ -80,6 +80,22 @@ Buat masa ini tiada literatur yang berkaitan.
 
 ---
 
+<!-- review:begin my-lt-20261225-ofloxacin-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Ofloxacin sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT04212078](https://clinicaltrials.gov/study/NCT04212078) | Intracameral Levofloxacin (0.5%) vs Intracameral Cefuroxime | Phase 1/2 | Unknown | 138 | UKM Medical Centre | 2019-07-29 – 2022-10 |
+| [NCT04212429](https://clinicaltrials.gov/study/NCT04212429) | The Clinical Safety of Levofloxacin 1.5% vs Topical Moxifloxacin 0.5% | Phase 1/2 | Unknown | 128 | UKM Medical Centre | 2019-09-23 – 2022-05 |
+| [NCT04214821](https://clinicaltrials.gov/study/NCT04214821) | The Pharmacokinetics of Topical Levofloxacin 1.5% vs Topical Moxifloxacin 0.5% | Phase 1/2 | Unknown | 128 | UKM Medical Centre · Faculty of Pharmacy, National University of Malaysia | 2019-09-23 – 2022-05 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-ofloxacin-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Senarai di bawah ialah lima pendaftaran produk berasaskan ofloxacin (berdasarkan nama produk) daripada data yang dikumpulkan. Teks indikasi yang diluluskan tidak tersedia dalam rekod ini.
@@ -105,6 +121,28 @@ Jadual di atas menyenaraikan 5 daripada 15 pendaftaran NPRA bagi ubat ini.
 <!-- review:end my-lic-20261124c-ofloxacin-1 -->
 
 ---
+
+<!-- review:begin my-lf-20261225-ofloxacin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ofloxacin, data mengandungi 15 pendaftaran: 14 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | STERILINE SDN. BHD. | 2 |
+| Pemegang pendaftaran | HOVID BERHAD | 2 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 2 |
+| Pemegang pendaftaran | PHARMAFORTE (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | 3 nilai lain | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 14 |
+| Jenis pendaftaran | PRODUCT APPROVED | 14 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 14 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ofloxacin-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -142,6 +180,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Ofloxacin Otic (ofloxacin) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=42366170-e536-46a1-9735-d76e5820a9de) |
 | 2026-11-24 | Dipadam: "Senarai penuh pendaftaran juga mengandungi produk fluoroquinolone lain dan produk veterinar, jadi jumlah 148 tidak bermaksud semuanya produk ofloxacin untuk manusia." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 14 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,23 @@ Setakat ini tiada ujian klinikal berkaitan yang didaftarkan.
 |------|-----|------|------|---------|
 | [36906733](https://pubmed.ncbi.nlm.nih.gov/36906733/) | 2023 | Kajian in vitro/farmakologi DDI | Clinical Pharmacokinetics | Menilai interaksi ubat-ubat melalui sitokrom P450 dan pengangkut bagi cilofexor (agonis FXR) yang dibangunkan untuk kolangitis sklerosis primer. Ia bukan kajian keberkesanan dabigatran dalam penyakit ini. |
 
+<!-- review:begin my-lt-20261225-dabigatran_etexilate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Dabigatran Etexilate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00262600](https://clinicaltrials.gov/study/NCT00262600) | Randomized Evaluation of Long Term Anticoagulant Therapy (RE-LY) With Dabigatran Etexilate | Phase 3 | Completed | 18113 | 1160.26.1295 Boehringer Ingelheim Investigational Site · 1160.26.1296 Boehringer Ingelheim Investigational Site · 1160.26.1297 Boehringer Ingelheim Investigational Site dan 4 pusat lagi | 2005-12 |
+| [NCT00808067](https://clinicaltrials.gov/study/NCT00808067) | RELY-ABLE Long Term Multi-center Extension of Dabigatran Treatment in Patients With Atrial Fibrillation Who Completed RE-LY Trial | Phase 3 | Completed | 5897 | 1160.71.1291 Boehringer Ingelheim Investigational Site · 1160.71.1292 Boehringer Ingelheim Investigational Site | 2008-11 – 2012-12 |
+| [NCT02239120](https://clinicaltrials.gov/study/NCT02239120) | Dabigatran Etexilate for Secondary Stroke Prevention in Patients With Embolic Stroke of Undetermined Source (RE-SPECT ESUS) | Phase 3 | Completed | 5390 | Sarawak General Hospital · Hospital Seberang Jaya · Hospital Sultanah Nur Zahirah | 2014-11-27 – 2018-08-14 |
+| [NCT00680186](https://clinicaltrials.gov/study/NCT00680186) | Phase III Study Testing Efficacy & Safety of Oral Dabigatran Etexilate vs Warfarin for 6 m Treatment for Acute Symp Venous Thromboembolism (VTE) | Phase 3 | Completed | 2589 | 1160.46.60001 Boehringer Ingelheim Investigational Site · 1160.46.60004 Boehringer Ingelheim Investigational Site · 1160.46.60002 Boehringer Ingelheim Investigational Site dan 1 pusat lagi | 2008-04 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 4 rekod ditemui; 4 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-dabigatran_etexilate-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -85,6 +102,28 @@ Setakat ini tiada ujian klinikal berkaitan yang didaftarkan.
 Jadual di atas menyenaraikan 5 daripada 15 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-dabigatran_etexilate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Dabigatran Etexilate, data mengandungi 15 pendaftaran: 15 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | SANDOZ PRODUCTS MALAYSIA SDN. BHD. | 3 |
+| Pemegang pendaftaran | BOEHRINGER INGELHEIM (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 3 |
+| Pemegang pendaftaran | Synercam (M) Sdn Bhd | 3 |
+| Pemegang pendaftaran | MYLAN HEALTHCARE SDN. BHD. | 2 |
+| Pemegang pendaftaran | Dr. Reddy`s Laboratories Malaysia Sdn. Bhd. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 12 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 15 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 15 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-dabigatran_etexilate-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -109,11 +148,13 @@ Tiada ujian klinikal dan tiada kajian yang terus menilai dabigatran dalam kolang
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Dabigatran (dabigatran etexilate) prescribing information, AvPAK](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39ac558a-b375-f3c1-e063-6394a90aa901) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 15 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 4 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

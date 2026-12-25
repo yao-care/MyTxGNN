@@ -99,6 +99,27 @@ Jadual di atas menyenaraikan 5 daripada 8 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-isotretinoin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Isotretinoin, data mengandungi 8 pendaftaran: 8 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | SCHMIDT BIOMEDTECH SDN. BHD. | 3 |
+| Pemegang pendaftaran | ZUELLIG PHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | MEGA LIFESCIENCES SDN. BHD. | 2 |
+| Pemegang pendaftaran | THE ZYFAS MEDICAL CO., | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 6 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 7 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 8 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-isotretinoin-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Kontraindikasi daripada graf pengetahuan** (bukan teks label; perlu disahkan): gangguan kebimbangan, gangguan neurotik, gangguan distimik, penyakit buah pinggang, piouretra, pankreatitis, penyakit hati, penyakit pundi hempedu, angioedema (pelbagai jenis termasuk angioedema keturunan dan yang disebabkan oleh penyekat sistem renin-angiotensin-aldosteron), penyakit radang usus, osteoporosis (termasuk pascamenopaus), lupus eritematosus sistemik (termasuk pediatrik), gangguan psikotik, gangguan skizofreniform, gangguan skizoafektif, gangguan mental, kekurangan kalium, diabetes mellitus, ketoasidosis diabetes, hiperurisemia, neutropenia, agranulositosis dan gangguan hipotensi.
@@ -135,11 +156,12 @@ Untuk amaran utama dan kontraindikasi berasaskan label, sila rujuk risalah maklu
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Zenatane (isotretinoin) prescribing information, Dr. Reddy's Laboratories Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=27b3cf26-f22e-5b70-1c24-009933b7c6ee) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 8 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

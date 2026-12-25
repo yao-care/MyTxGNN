@@ -91,6 +91,23 @@ Pada masa ini tiada ujian klinikal berkaitan didaftarkan.
 
 Nota: Kebanyakan penerbitan di atas hanya berkaitan secara tidak langsung dengan atropin dan migrain. Tiada RCT ditemui.
 
+<!-- review:begin my-lt-20261225-atropine-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Atropine sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT03909165](https://clinicaltrials.gov/study/NCT03909165) | Efficacy, Safety, and Pharmacokinetics of Sugammadex (MK-8616) for Reversal of Neuromuscular Blockade in Pediatric Participants Aged Birth to <2 Years… | Phase 4 | Completed | 145 | Sarawak General Hospital ( Site 3877) · Women and Children Hospital Kuala Lumpur (Hospital Tunku Azizah) ( Site 3875) · University Malaya Medical Centre. ( Site 3876) | 2019-07-23 – 2023-09-21 |
+| [NCT01539044](https://clinicaltrials.gov/study/NCT01539044) | Optimal Relaxation Technique for Laparotomies With Rocuronium Infusion Followed by Sugammadex Reversal | Phase 4 | Completed | 49 | Hospital Sulatanah Aminah | 2012-02 – 2013-06 |
+| [NCT07329777](https://clinicaltrials.gov/study/NCT07329777) | Atropine in the Treatment of Myopia Study in Malaysia | Phase 3 | Recruiting | 144 | Hospital Pakar Kanak-Kanak UKM · Universiti Malaya Medical Centre | 2025-09-17 – 2029-09 |
+| [NCT06210165](https://clinicaltrials.gov/study/NCT06210165) | Effects of Sugammadex and Conventional Reversal on Lung Function in Laparoscopic Abdominal Surgery | N/A | Unknown | 80 | University of Science Malaysia Hospital | 2022-12-07 – 2024-06 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 4 rekod ditemui; 4 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-atropine-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -124,6 +141,29 @@ Untuk amaran utama dan kontraindikasi, sila rujuk sisipan pakej.
 
 ---
 
+<!-- review:begin my-lf-20261225-atropine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Atropine, data mengandungi 13 pendaftaran: 13 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | XEPA-SOUL PATTINSON (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | PHARMANIAGA LIFESCIENCE SDN. BHD. | 1 |
+| Pemegang pendaftaran | IMEKS PHARMA SDN. BHD. | 1 |
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 1 |
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 1 |
+| Pemegang pendaftaran | PHARMANIAGA MANUFACTURING BERHAD | 1 |
+| Pemegang pendaftaran | 5 nilai lain | 5 |
+| Kategori produk NPRA | PRESCRIPTION | 11 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 13 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 13 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-atropine-1 -->
+
 ## Kesimpulan dan Langkah Seterusnya
 
 **Keputusan: Hold**
@@ -155,6 +195,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Atropin juga tidak mempunyai lesen berdaftar di Malaysia" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Atropen Auto-Injector (atropine) prescribing information, Meridian Medical Technologies LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2d4307d-da8f-49f5-aac0-02355dd9ffb7) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 13 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 4 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

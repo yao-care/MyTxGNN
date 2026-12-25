@@ -100,6 +100,30 @@ Nota: [NCT00053339](https://clinicaltrials.gov/study/NCT00053339) (Fasa 3, trast
 | [35640077](https://pubmed.ncbi.nlm.nih.gov/35640077/) | 2022 | Garis panduan | J Clin Oncol | Kemas kini garis panduan ASCO untuk terapi sistemik kanser payudara HER2-positif lanjutan |
 | [40339592](https://pubmed.ncbi.nlm.nih.gov/40339592/) | 2025 | Fasa 2a lengan tunggal | Lancet Oncol | Zanidatamab + palbociclib + fulvestrant dalam kanser HR+/HER2+ metastatik |
 
+<!-- review:begin my-lt-20261225-trastuzumab-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Trastuzumab sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | Pantai Hospital Kuala Lumpur; Dept of Oncology & Radiotherapy · Sunway Medical Centre · Beacon International Specialist Centre | 2010-07-31 – 2016-09-16 |
+| [NCT05152147](https://clinicaltrials.gov/study/NCT05152147) | A Study of Zanidatamab in Combination With Chemotherapy Plus or Minus Tislelizumab in Patients With HER2-positive Advanced or Metastatic Gastric and E… | Phase 3 | Active Not Recruiting | 920 | Hospital Pulau Pinang · Sarawak General Hospital · National Cancer Institute ( Institut Kanser Negara) | 2021-12-02 – 2027-09-30 |
+| [NCT06764875](https://clinicaltrials.gov/study/NCT06764875) | A Phase Ⅲ Study of Rilvegostomig in Combination With Fluoropyrimidine and Trastuzumab Deruxtecan as the First-line Treatment for HER2-positive Gastric… | Phase 3 | Recruiting | 840 | Research Site | 2025-03-01 – 2030-12-09 |
+| [NCT01774786](https://clinicaltrials.gov/study/NCT01774786) | A Study of Pertuzumab in Combination With Trastuzumab and Chemotherapy in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive M… | Phase 3 | Completed | 780 | Hospital Universiti Sains Malaysia [Neurology] · Hospital Wanita dan Kanak-Kanak Sabah · Hospital Kuala Lumpur; Jabatan Radioterapi dan Onkologi dan 1 pusat lagi | 2013-06-10 – 2019-12-31 |
+| [NCT06899126](https://clinicaltrials.gov/study/NCT06899126) | Study of Trastuzumab Deruxtecan, Pembrolizumab, and Platinum-based Chemotherapy in First-line HER2 Overexpressing Non-small Cell Lung Cancer | Phase 3 | Recruiting | 686 | Gleneagles Hospital Penang · Hospital Kuala Lumpur · Hospital Tengku Ampuan Afzan dan 1 pusat lagi | 2025-10-24 – 2032-11-24 |
+| [NCT06467357](https://clinicaltrials.gov/study/NCT06467357) | Phase 3 Study of T-DXd and Rilvegostomig Versus SoC in Advanced HER2-expressing Biliary Tract Cancer | Phase 3 | Recruiting | 620 | Research Site | 2024-08-12 – 2029-05-16 |
+| [NCT06819007](https://clinicaltrials.gov/study/NCT06819007) | Study of Trastuzumab Deruxtecan With Bevacizumab Versus Bevacizumab Monotherapy for First-line Maintenance in HER2-Expressing Ovarian Cancer (DESTINY-… | Phase 3 | Recruiting | 582 | Hospital Sultan · University Malaya Medical Centre · Hospital Kuala Lumpur(Hkl) dan 2 pusat lagi | 2025-03-19 – 2032-01-31 |
+| [NCT01641939](https://clinicaltrials.gov/study/NCT01641939) | A Study of Trastuzumab Emtansine Versus Taxane in Participants With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive Advanced Gastric Cancer | Phase 2/3 | Terminated | 415 | Hospital Wanita dan Kanak-Kanak Sabah · University Malaya Medical Centre; Clinical Oncology Unit, | 2012-09-03 – 2016-04-30 |
+| [NCT02144012](https://clinicaltrials.gov/study/NCT02144012) | A Study to Evaluate the Efficacy and Safety of Trastuzumab Emtansine Versus the Combination of Trastuzumab Plus Docetaxel in Patients With HER2-positi… | Phase 3 | Terminated | 49 | Sabah | 2014-06 – 2016-01 |
+| [NCT04208178](https://clinicaltrials.gov/study/NCT04208178) | Study of Alpelisib (BYL719) in Combination With Trastuzumab and Pertuzumab as Maintenance Therapy in Patients With HER2-positive Advanced Breast Cance… | Phase 3 | Active Not Recruiting | 19 | Novartis Investigative Site | 2020-07-16 – 2027-02-26 |
+| [NCT00915018](https://clinicaltrials.gov/study/NCT00915018) | Study Evaluating Neratinib Plus Paclitaxel VS Trastuzumab Plus Paclitaxel In ErbB-2 Positive Advanced Breast Cancer | Phase 2 | Completed | 479 | University Malaya Medical Centre | 2009-08-21 – 2018-06-28 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 11 rekod ditemui; 11 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-trastuzumab-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -129,6 +153,24 @@ Maklumat label keselamatan (amaran dan kontraindikasi) tidak tersedia dalam data
 Kardiotoksisiti berkaitan trastuzumab juga dibincangkan dalam literatur yang diperoleh (PMID 17687157), dan pemantauan jantung wajar dipertimbangkan.
 
 ---
+
+<!-- review:begin my-lf-20261225-trastuzumab-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Trastuzumab, data mengandungi 11 pendaftaran: 10 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ROCHE (MALAYSIA) SDN. BHD. | 5 |
+| Pemegang pendaftaran | BIOCON SDN BHD | 3 |
+| Pemegang pendaftaran | CELLTRION HEALTHCARE MALAYSIA SDN. BHD. | 2 |
+| Kategori produk NPRA | BIOLOGICS | 10 |
+| Jenis pendaftaran | PRODUCT APPROVED | 10 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 10 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-trastuzumab-1 -->
 
 ## Kesimpulan dan Langkah Seterusnya
 
@@ -173,6 +215,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-17 | Bilangan pendaftaran: “(data menunjukkan 0 pendaftaran)” → “(data menunjukkan pendaftaran yang sah; bilangan semasa dalam Gambaran” | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 10 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 11 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

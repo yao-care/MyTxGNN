@@ -69,6 +69,24 @@ Buat masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 
 Buat masa ini tiada literatur berkaitan.
 
+<!-- review:begin my-lt-20261225-dexmedetomidine_hydrochloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Dexmedetomidine Hydrochloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT07968675](https://clinicaltrials.gov/study/NCT07968675) | Dexmedetomidine to Reduce Delirium During Ventilator Weaning in Neurocritical Care Patients | Phase 4 | Not Yet Recruiting | 304 | Neuro Intensive Care Unit University Malaya Medical Centre | 2026-12-15 – 2028-10-30 |
+| [NCT05288738](https://clinicaltrials.gov/study/NCT05288738) | Comparing Post-Operative Analgesic Effects of PCAM With Dexmedetomidine 1 mcg/ml vs PCAM With Dexmedetomidine 2 mcg/ml | Phase 4 | Completed | 68 | Universiti Kebangsaan Malaysia Medical Center | 2019-12-09 – 2021-01-10 |
+| [NCT07176065](https://clinicaltrials.gov/study/NCT07176065) | Dexmedetomidine as an Adjunct to Periarticular Ropivacaine in Total Knee Replacement: A Pilot Randomised Controlled Trial | Phase 4 | Not Yet Recruiting | 60 | Universiti Malaya Medical Centre | 2025-10 – 2028-12 |
+| [NCT04526652](https://clinicaltrials.gov/study/NCT04526652) | Evaluating Stress Response and Anxiety Score in Paediatric Patients | Phase 2 | Completed | 60 | Hospital Universiti Sains Malaysia | 2020-12-01 – 2021-08-01 |
+| [NCT05681429](https://clinicaltrials.gov/study/NCT05681429) | Accelerated Recovery Following Opioid-free Anaesthesia in Supratentorial Craniotomy | N/A | Completed | 25 | Universiti Malays Medical Centre | 2023-01-01 – 2024-01-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 5 rekod ditemui; 5 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-dexmedetomidine_hydrochloride-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Data tempatan menunjukkan status pasaran **dipasarkan**. Kesemua pendaftaran ialah produk bahan tunggal; ada yang telah dibatalkan atau tamat tempoh (bilangan semasa dalam Gambaran Ringkas). Senarai lesen terperinci dijana oleh program tapak.
@@ -99,6 +117,30 @@ Jadual di atas menyenaraikan 5 daripada 10 pendaftaran NPRA bagi ubat ini.
 
 <!-- review:end my-lic-20261124b-dexmedetomidine_hydrochloride-1 -->
 
+<!-- review:begin my-lf-20261225-dexmedetomidine_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Dexmedetomidine Hydrochloride, data mengandungi 10 pendaftaran: 9 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 2 |
+| Pemegang pendaftaran | TERAJU PHARMA SDN BHD | 1 |
+| Pemegang pendaftaran | ORION PHARMA (MY) SDN. BHD. | 1 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 1 |
+| Pemegang pendaftaran | AVERROES PHARMACEUTICALS SDN. BHD. | 1 |
+| Pemegang pendaftaran | ACCORD HEALTHCARE SDN.BHD. | 1 |
+| Pemegang pendaftaran | 2 nilai lain | 2 |
+| Kategori produk NPRA | PRESCRIPTION | 8 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 8 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 9 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-dexmedetomidine_hydrochloride-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk risalah pakej untuk maklumat keselamatan.
@@ -127,6 +169,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-17 | Bilangan pendaftaran: “Terdapat 9 pendaftaran produk bahan tunggal, dengan 1 sah dan 1 dibata” → “Kesemua pendaftaran ialah produk bahan tunggal; ada yang telah dibatal” | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products); [NPRA cancelled pharmaceutical products (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products_cancelled) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Precedex (dexmedetomidine hydrochloride) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92b7ddaa-e45a-4b64-a802-bb5df8771dd6) |
 | 2026-11-24 | Dibetulkan: "dijana oleh program tapak dan tidak diulang di sini." → "dijana oleh program tapak." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 9 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

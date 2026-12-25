@@ -120,6 +120,26 @@ Maklumat amaran utama dan kontraindikasi daripada sisipan pek NPRA tidak tersedi
 
 ---
 
+<!-- review:begin my-lf-20261225-sodium_acetate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Sodium Acetate, data mengandungi 25 pendaftaran: 21 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | B.BRAUN MEDICAL INDUSTRIES SDN. BHD. | 11 |
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 6 |
+| Pemegang pendaftaran | BAXTER HEALTHCARE (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | AIN MEDICARE SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 21 |
+| Jenis pendaftaran | PRODUCT APPROVED | 20 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 21 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-sodium_acetate-1 -->
+
 ## Kesimpulan dan Langkah Seterusnya
 
 **Keputusan: Hold**
@@ -132,6 +152,19 @@ Maklumat amaran utama dan kontraindikasi daripada sisipan pek NPRA tidak tersedi
 - Data mekanisme tindakan (MOA) terperinci
 - Hipotesis mekanistik yang jelas dan bukti praklinikal bagi kaitan dengan indikasi baharu
 - Pengesahan sama ada terdapat produk natrium asetat yang berdaftar atau dibekalkan di Malaysia, serta penilaian kesesuaian laluan pemberian
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 21 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

@@ -77,6 +77,21 @@ Pada masa ini tiada ujian klinikal berkaitan didaftarkan.
 | [2275290](https://pubmed.ncbi.nlm.nih.gov/2275290/) | 1990 | Lain-lain | Zentralbl Gynakol | Terapi hormon sistemik dan setempat untuk mastodinia dan mastopati mudah |
 | [12027597](https://pubmed.ncbi.nlm.nih.gov/12027597/) | 2002 | Veterinar | Res Vet Sci | Reseptor progesterone dalam kelenjar mamari kucing; bukan kajian manusia |
 
+<!-- review:begin my-lt-20261225-progesterone-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Progesterone sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01143064](https://clinicaltrials.gov/study/NCT01143064) | Efficacy and Safety Study of Intravenous Progesterone in Patients With Severe Traumatic Brain Injury | Phase 3 | Completed | 1195 | Hospital Raja Permaisuri Bainun · Hospital Kuala Lumpur · University Malaya Medical Centre dan 2 pusat lagi | 2010-06 – 2014-03 |
+| [NCT04342585](https://clinicaltrials.gov/study/NCT04342585) | Comparison Between Vaginal Pessary and Progestogen in Twin Pregnancy With Short Cervical Length | Phase 3 | Completed | 142 | UKM Medical Centre | 2019-10-01 – 2022-09-30 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-progesterone-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -100,6 +115,27 @@ Kebanyakan lesen yang direkodkan ialah produk bahan tunggal, dan terdapat juga p
 > **Pembetulan semakan (2026-12-01)**: Asalnya dinyatakan: "Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan)." Pendaftaran medroxyprogesterone dan hydroxyprogesterone (nama mengandungi rentetan "progesterone") tidak lagi dikira sebagai pendaftaran progesterone. Dikemas kini 2026-12-01: bilangan atau status lesen yang ditulis secara tetap dibuang; keadaan semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
 
 <!-- review:end my-lic-20261124c-progesterone-1 -->
+
+<!-- review:begin my-lf-20261225-progesterone-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Progesterone, data mengandungi 7 pendaftaran: 7 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | EP PLUS GROUP SDN. BHD. | 2 |
+| Pemegang pendaftaran | ZUELLIG PHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | Ferring Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | MERCK SDN. BHD. | 1 |
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 1 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 4 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 7 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 7 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-progesterone-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -133,6 +169,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Progesterone Vaginal Insert (progesterone) prescribing information, XIROMED, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=473ab609-5b9e-3cb8-68d5-4a459a2ea6c1) |
 | 2026-12-01 | Dibetulkan: "Terdapat 15 lesen kesemuanya, dan semuanya sah (14 produk bahan tunggal dan 1 produk gabungan)." | Dibetulkan (disemak 2026-12-01; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 7 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

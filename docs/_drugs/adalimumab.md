@@ -76,6 +76,26 @@ Pada masa ini tiada literatur berkaitan yang tersedia untuk indikasi ini.
 
 ---
 
+<!-- review:begin my-lt-20261225-adalimumab-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Adalimumab sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02092467](https://clinicaltrials.gov/study/NCT02092467) | Safety Study Of Tofacitinib Versus Tumor Necrosis Factor (TNF) Inhibitor In Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 4372 | Hospital Raja Permaisuri Bainun · Sarawak General Hospital · Hospital Selayang, Department of Medicine | 2014-03-14 – 2020-07-22 |
+| [NCT03104400](https://clinicaltrials.gov/study/NCT03104400) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Participants With Psoriatic Arthritis Who Have an Inadequate Response to at L… | Phase 3 | Completed | 1705 | Hospital Raja Permaisuri Bainun /ID# 161099 · Hospital Tuanku Ja afar /ID# 161096 | 2017-04-27 – 2024-09-09 |
+| [NCT02629159](https://clinicaltrials.gov/study/NCT02629159) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Adults With Rheumatoid Arthritis Who Are on a Stable Dose of Methotrexate and… | Phase 3 | Active Not Recruiting | 1629 | Hospital Raja Perempuan Zainab II /ID# 157862 · Hospital Selayang /ID# 156756 · Hospital Umum Sarawak /ID# 142990 dan 2 pusat lagi | 2015-12-01 – 2027-09-30 |
+| [NCT01764997](https://clinicaltrials.gov/study/NCT01764997) | An Evaluation of Sarilumab Plus Methotrexate Compared to Etanercept Plus Methotrexate in RA Patients Not Responding to Adalimumab Plus Methotrexate | Phase 3 | Terminated | 776 | Investigational Site Number 458012 · Investigational Site Number 458014 · Investigational Site Number 458001 dan 4 pusat lagi | 2013-04 – 2015-01 |
+| [NCT02137226](https://clinicaltrials.gov/study/NCT02137226) | BI 695501 Compared to Adalimumab in Patients With Active Rheumatoid Arthritis | Phase 3 | Completed | 645 | Hospital Tengku Ampuan Afzan · Hospital Pulau Pinang | 2015-01-26 – 2016-10-18 |
+| [NCT02171429](https://clinicaltrials.gov/study/NCT02171429) | A Study Comparing the Efficacy and Safety of Etrolizumab With Adalimumab and Placebo in Participants With Moderate to Severe Ulcerative Colitis (UC) i… | Phase 3 | Completed | 358 | Hospital Raja Perempuan Zainab II; Department of Medicine · Pusat Perubatan Universiti Kebangsaan Malaysia · University Malaya Medical Centre dan 1 pusat lagi | 2014-11-14 – 2020-05-25 |
+| [NCT02744755](https://clinicaltrials.gov/study/NCT02744755) | Clinical Trial to Compare Treatment With GP2017 and Humira® in Patients With Rheumatoid Arthritis | Phase 3 | Completed | 353 | Hospital Raja Perempuan Zainab II · Hospital Raja Permaisuri Bainun · Hospital Pulau Pinang dan 2 pusat lagi | 2016-03-31 – 2017-09-26 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 7 rekod ditemui; 7 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-adalimumab-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -95,6 +115,26 @@ Jadual di atas menyenaraikan 5 daripada 13 pendaftaran NPRA bagi ubat ini.
 Terdapat 10 kebenaran yang sah secara keseluruhan; lima yang utama disenaraikan di atas.
 
 ---
+
+<!-- review:begin my-lf-20261225-adalimumab-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Adalimumab, data mengandungi 13 pendaftaran: 10 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Amgen Biopharmaceuticals Malaysia Sdn Bhd | 4 |
+| Pemegang pendaftaran | SANDOZ PRODUCTS MALAYSIA SDN. BHD. | 2 |
+| Pemegang pendaftaran | ABBVIE SDN BHD | 2 |
+| Pemegang pendaftaran | CELLTRION HEALTHCARE MALAYSIA SDN. BHD. | 2 |
+| Kategori produk NPRA | BIOLOGICS | 10 |
+| Jenis pendaftaran | PRODUCT APPROVED | 8 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 10 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-adalimumab-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -124,11 +164,13 @@ Untuk amaran dan kontraindikasi, sila rujuk sisipan pakej.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 10 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 7 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -77,6 +77,21 @@ Secara teori, mekanisme ini boleh berkaitan dengan keradangan saluran udara yang
 | [31478531](https://pubmed.ncbi.nlm.nih.gov/31478531/) | 2019 | Laporan kes | J Investig Allergol Clin Immunol | Kes jarang bronkitis plastik selepas termoplasti bronkial |
 | [17663923](https://pubmed.ncbi.nlm.nih.gov/17663923/) | 2007 | Ulasan | Allergol Immunopathol | Tinjauan antibodi monoklonal dalam pediatrik; bukan khusus untuk bronkitis |
 
+<!-- review:begin my-lt-20261225-omalizumab-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Omalizumab sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT03580369](https://clinicaltrials.gov/study/NCT03580369) | A Phase III Study of Safety and Efficacy of Ligelizumab in the Treatment of CSU in Adolescents and Adults Inadequately Controlled With H1-antihistamin… | Phase 3 | Completed | 1072 | Novartis Investigative Site | 2018-10-17 – 2022-06-14 |
+| [NCT06042478](https://clinicaltrials.gov/study/NCT06042478) | Phase 3b Study to Assess the Efficacy, Safety, and Tolerability of Remibrutinib in Comparison to Placebo, With Omalizumab as Active Control, in Adult… | Phase 3 | Active Not Recruiting | 470 | Novartis Investigative Site | 2023-11-15 – 2027-07-20 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-omalizumab-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -94,6 +109,23 @@ Jadual di atas menyenaraikan 5 daripada 7 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 Terdapat 7 lesen sah secara keseluruhan; hanya 5 yang disenaraikan di sini.
+
+<!-- review:begin my-lf-20261225-omalizumab-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Omalizumab, data mengandungi 7 pendaftaran: 7 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NOVARTIS CORPORATION (MALAYSIA) SDN. BHD. | 6 |
+| Pemegang pendaftaran | CELLTRION HEALTHCARE MALAYSIA SDN. BHD. | 1 |
+| Kategori produk NPRA | BIOLOGICS | 7 |
+| Jenis pendaftaran | PRODUCT APPROVED | 7 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 7 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-omalizumab-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -115,6 +147,19 @@ Kajian yang ada tertumpu pada asma atau keadaan tindanan asma dengan penyakit pa
 - Data mekanisme tindakan (MOA) yang terperinci
 - Amaran dan kontraindikasi daripada sisipan pakej yang diluluskan oleh NPRA
 - Data indikasi yang diluluskan daripada lesen tempatan
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 7 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## Penafian
 

@@ -66,6 +66,31 @@ Buat masa ini tiada ujian klinikal berkaitan yang didaftarkan untuk indikasi ini
 
 Buat masa ini tiada literatur berkaitan yang tersedia untuk indikasi ini.
 
+<!-- review:begin my-lt-20261225-carboplatin-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Carboplatin sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | University Malaya Medical Centre. ( Site 1503) · Hospital Pulau Pinang ( Site 1502) · National Cancer Institute ( Site 1501) dan 2 pusat lagi | 2025-06-30 – 2034-12-29 |
+| [NCT06112379](https://clinicaltrials.gov/study/NCT06112379) | A Phase III Randomised Study to Evaluate Dato-DXd and Durvalumab for Neoadjuvant/Adjuvant Treatment of Triple-Negative or Hormone Receptor-low/HER2-ne… | Phase 3 | Active Not Recruiting | 1902 | Research Site | 2023-11-14 – 2032-09-23 |
+| [NCT00322452](https://clinicaltrials.gov/study/NCT00322452) | First Line IRESSA™ Versus Carboplatin/Paclitaxel in Asia | Phase 3 | Completed | 1329 | Research Site | 2006-03 – 2010-06 |
+| [NCT02807636](https://clinicaltrials.gov/study/NCT02807636) | Study of Atezolizumab as Monotherapy and in Combination With Platinum-Based Chemotherapy in Participants With Untreated Locally Advanced or Metastatic… | Phase 3 | Completed | 1213 | Hospital Kuala Lumpur · University Malaya Medical Centre | 2016-06-30 – 2024-02-12 |
+| [NCT06627647](https://clinicaltrials.gov/study/NCT06627647) | A Global Phase III Study of Rilvegostomig or Pembrolizumab Plus Chemotherapy for First-Line Treatment of Locally Advanced or Metastatic Non-Squamous N… | Phase 3 | Recruiting | 1160 | Research Site | 2024-11-27 – 2030-11-18 |
+| [NCT06692738](https://clinicaltrials.gov/study/NCT06692738) | A Global Phase III Study of Rilvegostomig or Pembrolizumab Plus Chemotherapy for First-Line Treatment of Locally Advanced or Metastatic Squamous Non-s… | Phase 3 | Recruiting | 1160 | Research Site | 2024-11-18 – 2030-07-01 |
+| [NCT06841354](https://clinicaltrials.gov/study/NCT06841354) | A Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) as Monotherapy and in Combination With Pembrolizumab (MK-3475) in Participants With Triple-Negat… | Phase 3 | Recruiting | 1000 | National Cancer Institute ( Site 5401) · Sarawak General Hospital ( Site 5400) · Pantai Hospital Kuala Lumpur ( Site 5402) dan 1 pusat lagi | 2025-03-16 – 2030-05-18 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT04988295](https://clinicaltrials.gov/study/NCT04988295) | A Study of Amivantamab and Lazertinib in Combination With Platinum-Based Chemotherapy Compared With Platinum-Based Chemotherapy in Patients With Epide… | Phase 3 | Active Not Recruiting | 776 | University Malaya Medical Centre · Hospital Tengku Ampuan Afzan · Beacon Hospital Sdn Bhd dan 2 pusat lagi | 2021-11-17 – 2028-07-03 |
+| [NCT06417814](https://clinicaltrials.gov/study/NCT06417814) | A Study to Investigate the Efficacy and Safety of Dato-DXd With or Without Osimertinib Compared With Platinum Based Doublet Chemotherapy in Participan… | Phase 3 | Active Not Recruiting | 768 | Research Site | 2024-10-04 – 2028-09-27 |
+| [NCT06687369](https://clinicaltrials.gov/study/NCT06687369) | A Study to Compare Pharmacokinetics, Efficacy, Safety, and Immunogenicity of MB12 (Proposed Pembrolizumab Biosimilar) to Keytruda® in Non-small Cell L… | Phase 3 | Active Not Recruiting | 726 | Site 202001 · Site 202002 · Site 202003 | 2024-12-30 – 2027-09 |
+| [NCT02364999](https://clinicaltrials.gov/study/NCT02364999) | A Comparative Study Of PF-06439535 Plus Paclitaxel-Carboplatin And Bevacizumab Plus Paclitaxel-Carboplatin Patients With Advanced Non-Squamous NSCLC | Phase 3 | Completed | 719 | Nilai Medical Centre · Mount Miriam Cancer Hospital · Penang Adventist Hospital | 2015-04 – 2017-12 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 54 rekod ditemui; 12 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-carboplatin-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -98,6 +123,24 @@ Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setia
 
 Sila rujuk juga amaran dan langkah berjaga-jaga dalam sisipan pakej.
 
+<!-- review:begin my-lf-20261225-carboplatin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Carboplatin, data mengandungi 3 pendaftaran: 3 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 1 |
+| Pemegang pendaftaran | ACCORD HEALTHCARE SDN.BHD. | 1 |
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 3 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-carboplatin-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Sebanyak 100 interaksi direkodkan. Yang utama pada tahap sederhana termasuk perencat pam proton (rabeprazole, omeprazole, esomeprazole, lansoprazole, dexlansoprazole, pantoprazole), metronidazole, tinidazole, antibiotik aminoglikosida (kanamycin, neomycin, streptomycin), vancomycin, rosuvastatin dan simvastatin. Levofloxacin berada pada tahap ringan. Beberapa ubat lain (calcitriol, glimepiride, mesalazine, doxycycline, clotrimazole) mempunyai tahap yang belum ditentukan.
@@ -127,6 +170,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Kyxata (carboplatin) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b) |
 | 2026-12-01 | „Ketiga-tiga pendaftaran adalah produk bahan tunggal dan semuanya sah.“ → Pendaftaran dalam jadual di atas ialah produk bahan tunggal. Status semasa setiap pendafta… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 3 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 12 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

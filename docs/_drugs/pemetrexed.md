@@ -108,6 +108,31 @@ Tiada ujian terkawal rawak khusus peritoneum dalam senarai di atas. Kebanyakan b
 | Item Pemantauan | Kiraan darah lengkap (CBC) dengan pembezaan, fungsi renal, fungsi hati |
 | Perlindungan Pengendalian | Perlu mengikut garis panduan pengendalian ubat sitotoksik. Rujuk risalah maklumat produk untuk amaran dan langkah berjaga-jaga |
 
+<!-- review:begin my-lt-20261225-pemetrexed-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Pemetrexed sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT06627647](https://clinicaltrials.gov/study/NCT06627647) | A Global Phase III Study of Rilvegostomig or Pembrolizumab Plus Chemotherapy for First-Line Treatment of Locally Advanced or Metastatic Non-Squamous N… | Phase 3 | Recruiting | 1160 | Research Site | 2024-11-27 – 2030-11-18 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT03425643](https://clinicaltrials.gov/study/NCT03425643) | Efficacy and Safety of Pembrolizumab (MK-3475) With Platinum Doublet Chemotherapy as Neoadjuvant/Adjuvant Therapy for Participants With Resectable Sta… | Phase 3 | Completed | 797 | Sarawak General Hospital ( Site 0782) · University Malaya Medical Centre ( Site 0781) | 2018-04-24 – 2026-10-15 |
+| [NCT04988295](https://clinicaltrials.gov/study/NCT04988295) | A Study of Amivantamab and Lazertinib in Combination With Platinum-Based Chemotherapy Compared With Platinum-Based Chemotherapy in Patients With Epide… | Phase 3 | Active Not Recruiting | 776 | University Malaya Medical Centre · Hospital Tengku Ampuan Afzan · Beacon Hospital Sdn Bhd dan 2 pusat lagi | 2021-11-17 – 2028-07-03 |
+| [NCT06417814](https://clinicaltrials.gov/study/NCT06417814) | A Study to Investigate the Efficacy and Safety of Dato-DXd With or Without Osimertinib Compared With Platinum Based Doublet Chemotherapy in Participan… | Phase 3 | Active Not Recruiting | 768 | Research Site | 2024-10-04 – 2028-09-27 |
+| [NCT06687369](https://clinicaltrials.gov/study/NCT06687369) | A Study to Compare Pharmacokinetics, Efficacy, Safety, and Immunogenicity of MB12 (Proposed Pembrolizumab Biosimilar) to Keytruda® in Non-small Cell L… | Phase 3 | Active Not Recruiting | 726 | Site 202001 · Site 202002 · Site 202003 | 2024-12-30 – 2027-09 |
+| [NCT00806819](https://clinicaltrials.gov/study/NCT00806819) | Lume Lung 2 : BIBF 1120 Plus Pemetrexed Compared to Placebo Plus Pemetrexed in 2nd Line Nonsquamous NSCLC | Phase 3 | Completed | 718 | Boehringer Ingelheim Investigational Site | 2008-12 – 2015-12 |
+| [NCT03088540](https://clinicaltrials.gov/study/NCT03088540) | Study of REGN 2810 Compared to Platinum-Based Chemotherapies in Participants With Metastatic Non-Small Cell Lung Cancer (NSCLC) | Phase 3 | Completed | 712 | Clinical Study Site · Clinical Study Site #1 · Clinical Study Site #2 | 2017-05-29 – 2025-04-18 |
+| [NCT06459180](https://clinicaltrials.gov/study/NCT06459180) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) Monotherapy Versus Treatment of Physician's Choice as Second-line Treatment for Participants With… | Phase 3 | Active Not Recruiting | 686 | University Malaya Medical Centre ( Site 3102) · Sunway Medical Centre ( Site 3105) · Pantai Hospital Kuala Lumpur ( Site 3100) dan 1 pusat lagi | 2024-07-24 – 2028-06-15 |
+| [NCT06899126](https://clinicaltrials.gov/study/NCT06899126) | Study of Trastuzumab Deruxtecan, Pembrolizumab, and Platinum-based Chemotherapy in First-line HER2 Overexpressing Non-small Cell Lung Cancer | Phase 3 | Recruiting | 686 | Gleneagles Hospital Penang · Hospital Kuala Lumpur · Hospital Tengku Ampuan Afzan dan 1 pusat lagi | 2025-10-24 – 2032-11-24 |
+| [NCT07190248](https://clinicaltrials.gov/study/NCT07190248) | A Clinical Study of Calderasib (MK-1084) and Other Treatments for Participants With Non-Small Cell Lung Cancer (MK-1084-007/KANDLELIT-007) | Phase 3 | Recruiting | 675 | Sultan Ismail Hospital ( Site 3103) · University Malaya Medical Centre ( Site 3107) · Hospital Tengku Ampuan Afzan ( Site 3109) dan 5 pusat lagi | 2025-10-08 – 2032-08-06 |
+| [NCT03631199](https://clinicaltrials.gov/study/NCT03631199) | Study of Efficacy and Safety of Pembrolizumab Plus Platinum-based Doublet Chemotherapy With or Without Canakinumab in Previously Untreated Locally Adv… | Phase 3 | Terminated | 673 | Novartis Investigative Site | 2018-12-21 – 2026-01-26 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 41 rekod ditemui; 12 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-pemetrexed-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -125,6 +150,29 @@ Jadual di atas menyenaraikan 5 daripada 25 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-pemetrexed-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Pemetrexed, data mengandungi 25 pendaftaran: 24 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 4 |
+| Pemegang pendaftaran | Mansa Healthcare Sdn Bhd | 2 |
+| Pemegang pendaftaran | ZUELLIG PHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | NOVUGEN ONCOLOGY SDN. BHD. | 2 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | ACCORD HEALTHCARE SDN.BHD. | 2 |
+| Pemegang pendaftaran | 6 nilai lain | 10 |
+| Kategori produk NPRA | PRESCRIPTION | 22 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 24 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 24 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-pemetrexed-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -164,11 +212,13 @@ Peramal lain dalam senarai (mesotelioma pleura, epitelioid, sarkomatoid, bifasik
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-20 | "Data mekanisme terperinci daripada pangkalan data ubat tidak tersedia dalam data yang dikumpulkan untuk laporan ini. Huraian di atas diambil daripada analisis rasional pemindahan indikasi" replaced with a sourced mechanism-of-action statement | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-11-20; versi terdahulu disimpan dalam rekod) | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 24 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 12 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

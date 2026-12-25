@@ -105,6 +105,22 @@ Satu lagi lesen, MAL24036004ARZ (Jinarc 60 mg dan Jinarc 30 mg Tablets), turut d
 
 ---
 
+<!-- review:begin my-lf-20261225-tolvaptan-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Tolvaptan, data mengandungi 6 pendaftaran: 6 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | OTSUKA PHARMACEUTICALS (MALAYSIA) SDN. BHD. | 6 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 6 |
+| Jenis pendaftaran | PRODUCT APPROVED | 6 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 6 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-tolvaptan-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Interaksi Ubat** (100 interaksi direkodkan; contoh utama):
@@ -155,6 +171,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Jynarque (tolvaptan) prescribing information, Otsuka America Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4) |
 | 2026-12-01 | „Lesen yang dikumpulkan ialah 6 pendaftaran produk tunggal yang sah, semuanya oleh Otsuka P…“ → Pendaftaran tolvaptan yang direkodkan ialah produk tunggal yang dipegang oleh Otsuka Pharm… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 6 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

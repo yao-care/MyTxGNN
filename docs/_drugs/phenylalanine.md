@@ -101,6 +101,29 @@ Jadual di atas menyenaraikan 5 daripada 37 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-phenylalanine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Phenylalanine, data mengandungi 37 pendaftaran: 33 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 13 |
+| Pemegang pendaftaran | B.BRAUN MEDICAL INDUSTRIES SDN. BHD. | 11 |
+| Pemegang pendaftaran | BAXTER HEALTHCARE (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | 21ST CENTURY PRODUCTS SDN. BHD. | 1 |
+| Pemegang pendaftaran | GCOOP MALAYSIA SDN. BHD. | 1 |
+| Pemegang pendaftaran | BIOLIVE (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | 3 nilai lain | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 27 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 6 |
+| Jenis pendaftaran | PRODUCT APPROVED | 33 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 33 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-phenylalanine-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang dikaitkan sebagai kontraindikasi dalam graf pengetahuan TxGNN (PrimeKG)**: *(bukan daripada teks label produk)*
@@ -132,6 +155,19 @@ Untuk amaran utama, kontraindikasi berdasarkan label, dan interaksi ubat, sila r
 ---
 
 **Nota tambahan:** Indikasi ramalan kedua, **kekurangan protrombin kongenital**, mempunyai skor TxGNN 0.9926 tetapi tiada ujian klinikal atau literatur sokongan (tahap bukti L5), dan tiada hubungan mekanistik yang dikenal pasti. Keputusan yang disyorkan juga Hold.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 33 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

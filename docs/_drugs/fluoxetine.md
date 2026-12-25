@@ -101,6 +101,26 @@ Dua lagi ialah Magrilan 20mg Capsules (KOMEDIC SDN BHD, MAL10100126AZ) dan Prova
 
 <!-- review:end my-lic-20261105-fluoxetine-1 -->
 
+<!-- review:begin my-lf-20261225-fluoxetine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Fluoxetine, data mengandungi 7 pendaftaran: 5 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MALAYSIAN PHARMACEUTICAL INDUSTRIES SDN. BHD. | 1 |
+| Pemegang pendaftaran | SM PHARMACEUTICALS SDN. BHD. | 1 |
+| Pemegang pendaftaran | APEX PHARMACY MARKETING SDN. BHD. | 1 |
+| Pemegang pendaftaran | KOMEDIC SDN BHD | 1 |
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 5 |
+| Jenis pendaftaran | PRODUCT APPROVED | 5 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 5 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-fluoxetine-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Isyarat keselamatan daripada literatur**: satu laporan kes (PMID 9664779) menerangkan psikosis sementara dengan polidipsia pada pesakit skizotipal yang mengambil fluoxetine. Ini wajar diberi perhatian dalam populasi sasaran.
@@ -131,6 +151,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Terdapat 7 pendaftaran produk tunggal yang sah; 5 yang utama disenaraikan di atas" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 5 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

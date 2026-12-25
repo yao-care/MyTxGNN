@@ -76,6 +76,20 @@ Tiada kajian yang mengkaji kekurangan CETP secara langsung dengan ezetimibe. Dua
 | [40911366](https://pubmed.ncbi.nlm.nih.gov/40911366/) | 2025 | Ulasan | European Heart Journal | Ulasan sasaran terapi penurunan lipid (statin dan lain-lain), termasuk LDL-C, trigliserida, apoB dan Lp(a) sebagai faktor risiko kardiovaskular baki |
 | [31779098](https://pubmed.ncbi.nlm.nih.gov/31779098/) | 2019 | Kajian haiwan | International Journal of Molecular Sciences | Model hamster heterozigot Ldlr untuk menilai antibodi PCSK9 dalam hiperlipidemia dan aterosklerosis |
 
+<!-- review:begin my-lt-20261225-ezetimibe-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Ezetimibe sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT06317051](https://clinicaltrials.gov/study/NCT06317051) | Optimising Metabolic Management for People With Human Immunodeficiency Virus (HIV) on Integrase Based Antiretroviral Therapy (ART) | Phase 3 | Active Not Recruiting | 300 | Universiti Malaya Medical Centre | 2024-12-16 – 2027-12 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-ezetimibe-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Teks indikasi lulus tidak tersedia dalam rekod lesen. Hanya produk ezetimibe tunggal disenaraikan di bawah (5 daripada 13 produk tunggal sah); pendaftaran lain ialah produk kombinasi dan tidak digunakan untuk menggambarkan status kelulusan ezetimibe tunggal.
@@ -99,6 +113,29 @@ Teks indikasi lulus tidak tersedia dalam rekod lesen. Hanya produk ezetimibe tun
 Jadual di atas menyenaraikan 5 daripada 42 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-ezetimibe-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ezetimibe, data mengandungi 42 pendaftaran: 42 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ORGANON MALAYSIA SDN. BHD. | 10 |
+| Pemegang pendaftaran | RANBAXY (MALAYSIA) SDN. BHD. | 6 |
+| Pemegang pendaftaran | Glenmark Pharmaceuticals (Malaysia) Sdn. Bhd. | 4 |
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 3 |
+| Pemegang pendaftaran | Ascend Laboratories Sdn Bhd | 2 |
+| Pemegang pendaftaran | ABBOTT LABORATORIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 13 nilai lain | 15 |
+| Kategori produk NPRA | PRESCRIPTION | 26 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 16 |
+| Jenis pendaftaran | PRODUCT APPROVED | 42 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 42 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ezetimibe-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -136,6 +173,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: ezetimibe prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c37c695b-fb40-423c-9b73-d1aa58a34db9) |
 | 2026-11-24 | Bilangan pendaftaran: “27 pendaftaran lain ialah produk kombinasi” → “pendaftaran lain ialah produk kombinasi” | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 42 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

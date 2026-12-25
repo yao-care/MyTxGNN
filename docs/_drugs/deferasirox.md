@@ -72,6 +72,24 @@ Buat masa ini tiada ujian klinikal berkaitan didaftarkan.
 | [34550543](https://pubmed.ncbi.nlm.nih.gov/34550543/) | 2021 | Kajian mekanistik praklinikal | Journal of neurovirology | Besi endolisosom menyekat transaktivasi LTR HIV-1 oleh Tat melalui peningkatan oligomerisasi Tat dan ekspresi β-catenin |
 | [16529348](https://pubmed.ncbi.nlm.nih.gov/16529348/) | 2006 | Ulasan (gambaran ubat baharu) | Journal of the American Pharmacists Association | Gambaran umum beberapa ubat baharu termasuk deferasirox; tiada data khusus HIV |
 
+<!-- review:begin my-lt-20261225-deferasirox-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Deferasirox sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00171821](https://clinicaltrials.gov/study/NCT00171821) | A Study Assessing the Efficacy and Safety of Deferasirox in Patients With Transfusion-dependent Iron Overload | Phase 3 | Completed | 1784 | Novartis Investigative Site | 2005-04 – 2010-07 |
+| [NCT00940602](https://clinicaltrials.gov/study/NCT00940602) | Myelodysplastic Syndromes (MDS) Event Free Survival With Iron Chelation Therapy Study | Phase 2 | Completed | 225 | Novartis Investigative Site | 2010-03-22 – 2018-02-27 |
+| [NCT02435212](https://clinicaltrials.gov/study/NCT02435212) | Study to Evaluate Treatment Compliance, Efficacy and Safety of an Improved Deferasirox Formulation (Granules) in Pediatric Patients (2-<18 Years Old)… | Phase 2 | Completed | 224 | Novartis Investigative Site | 2015-10-21 – 2024-01-15 |
+| [NCT02125877](https://clinicaltrials.gov/study/NCT02125877) | Phase II Study to Investigate the Benefits of an Improved Deferasirox Formulation (Film-coated Tablet) | Phase 2 | Completed | 173 | Novartis Investigative Site | 2014-07-08 – 2016-02-24 |
+| [NCT00873041](https://clinicaltrials.gov/study/NCT00873041) | Efficacy and Safety of Deferasirox in Non-transfusion Dependent Thalassemia Patients With Iron Overload and a One Year Open-label Extension Study | Phase 2 | Completed | 166 | Novartis Investigative Site | 2008-11 – 2012-06 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 5 rekod ditemui; 5 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-deferasirox-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Terdapat 21 pendaftaran yang sah, kesemuanya produk bahan tunggal. Lima yang utama disenaraikan di bawah (teks indikasi yang diluluskan dan bentuk dos tidak tersedia dalam data yang dikumpulkan).
@@ -89,6 +107,29 @@ Terdapat 21 pendaftaran yang sah, kesemuanya produk bahan tunggal. Lima yang uta
 Jadual di atas menyenaraikan 5 daripada 21 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-deferasirox-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Deferasirox, data mengandungi 21 pendaftaran: 21 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Dr. Reddy`s Laboratories Malaysia Sdn. Bhd. | 4 |
+| Pemegang pendaftaran | RANBAXY (MALAYSIA) SDN. BHD. | 4 |
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 3 |
+| Pemegang pendaftaran | GENPHARMA SDN. BHD | 3 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 3 |
+| Pemegang pendaftaran | NOVARTIS CORPORATION (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 1 nilai lain | 2 |
+| Kategori produk NPRA | PRESCRIPTION | 19 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 21 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 21 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-deferasirox-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -118,11 +159,13 @@ Ramalan ini disokong hanya oleh skor model dan satu kajian praklinikal tidak lan
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 21 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

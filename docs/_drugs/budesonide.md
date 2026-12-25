@@ -80,6 +80,20 @@ Literatur berikut paling hampir dengan topik, tetapi tiada satu pun yang menunju
 | [21062310](https://pubmed.ncbi.nlm.nih.gov/21062310/) | 2010 | Kajian veterinar (RCT) | J Vet Pharmacol Ther | Perawat budesonid 0.025% mengurangkan lesi dan kegatalan pada anjing dengan dermatitis atopik (bukan manusia) |
 | [31705907](https://pubmed.ncbi.nlm.nih.gov/31705907/) | 2020 | Ulasan | J Allergy Clin Immunol | Terapi baharu esofagitis eosinofilik (penyakit berbeza) |
 
+<!-- review:begin my-lt-20261225-budesonide-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Budesonide sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00242775](https://clinicaltrials.gov/study/NCT00242775) | Comparison of the Efficacy/Safety of Symbicort® Turbuhaler®,Seretide™ Diskus™ 50/500 µg & Terbutaline Turbuhaler® 0.4 mg | Phase 3 | Completed | 2100 | Research Site | 2005-05 – 2006-05 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-budesonide-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Lesen yang direkodkan merangkumi produk bahan tunggal dan produk kombinasi; bilangan dan status semasa terdapat dalam Gambaran Ringkas. Jadual berikut menyenaraikan lima lesen bahan tunggal sahaja. Teks indikasi yang diluluskan dan bentuk dos tidak direkodkan dalam data tempatan.
@@ -103,6 +117,30 @@ Lesen yang direkodkan merangkumi produk bahan tunggal dan produk kombinasi; bila
 Jadual di atas menyenaraikan 5 daripada 34 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-budesonide-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Budesonide, data mengandungi 34 pendaftaran: 34 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ASTRAZENECA SDN. BHD. | 8 |
+| Pemegang pendaftaran | CIPLA MALAYSIA SDN BHD | 5 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 4 |
+| Pemegang pendaftaran | RIGEL PHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | AVERROES PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | ORION PHARMA (MY) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 11 nilai lain | 11 |
+| Kategori produk NPRA | PRESCRIPTION | 24 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 10 |
+| Jenis pendaftaran | PRODUCT APPROVED | 32 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 34 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-budesonide-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -135,6 +173,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-12 | Bilangan pendaftaran: “Terdapat 34 lesen, semuanya sah (25 produk bahan tunggal dan 9 produk ” → “Lesen yang direkodkan merangkumi produk bahan tunggal dan produk kombi” | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 34 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

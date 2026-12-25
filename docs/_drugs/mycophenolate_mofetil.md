@@ -96,6 +96,23 @@ Namun, keberkesanan klinikal terhadap hasil virus masih belum terbukti. Imunosup
 | [20840478](https://pubmed.ncbi.nlm.nih.gov/20840478/) | 2010 | Retrospektif | Am J Transplant | Pemindahan buah pinggang pada 27 pesakit HIV dengan rejimen termasuk MMF |
 | [19112763](https://pubmed.ncbi.nlm.nih.gov/19112763/) | 2008 | Laporan kes | J Drugs Dermatol | Psoriasis dan artritis psoriatik pada pesakit HIV yang bertindak balas terhadap MMF |
 
+<!-- review:begin my-lt-20261225-mycophenolate_mofetil-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Mycophenolate Mofetil sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT04660539](https://clinicaltrials.gov/study/NCT04660539) | A Study to Evaluate the Safety and Efficacy of Satralizumab in Participants With Neuromyelitis Optica Spectrum Disorder (NMOSD) | Phase 3 | Completed | 119 | Hospital Kuala Lumpur | 2021-03-02 – 2024-05-28 |
+| [NCT00573157](https://clinicaltrials.gov/study/NCT00573157) | The Efficacy and Safety of Atacicept in Combination With Mycophenolate Mofetil Used to Treat Lupus Nephritis | Phase 2/3 | Terminated | 6 | Hospital Sultanah Bahiyah · Hospital University Kebangsaan Malaysia · University of Malaya Medical Centre dan 1 pusat lagi | 2007-12 – 2009-04 |
+| [NCT01499355](https://clinicaltrials.gov/study/NCT01499355) | BIIB023 Proof-of-Concept Study in Participants With Lupus Nephritis | Phase 2 | Terminated | 276 | Research Site | 2012-07 – 2015-12 |
+| [NCT01930890](https://clinicaltrials.gov/study/NCT01930890) | BIIB023 Long-Term Extension Study in Subjects With Lupus Nephritis | Phase 2 | Terminated | 87 | Research Site | 2013-11 – 2016-01 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 4 rekod ditemui; 4 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-mycophenolate_mofetil-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -125,6 +142,28 @@ Jadual di atas menyenaraikan 5 daripada 12 pendaftaran NPRA bagi ubat ini.
 Amaran utama dan kontraindikasi berdasarkan sisipan pembungkusan NPRA tidak tersedia. Sila rujuk sisipan pembungkusan untuk maklumat keselamatan.
 
 ---
+
+<!-- review:begin my-lf-20261225-mycophenolate_mofetil-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Mycophenolate Mofetil, data mengandungi 12 pendaftaran: 12 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Ascend Laboratories Sdn Bhd | 2 |
+| Pemegang pendaftaran | HOVID BERHAD | 2 |
+| Pemegang pendaftaran | JETPHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | NOVUGEN ONCOLOGY SDN. BHD. | 2 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 2 |
+| Pemegang pendaftaran | ROCHE (MALAYSIA) SDN. BHD. | 2 |
+| Kategori produk NPRA | PRESCRIPTION | 10 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 12 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 12 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-mycophenolate_mofetil-1 -->
 
 ## Kesimpulan dan Langkah Seterusnya
 
@@ -157,6 +196,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Ubat ini tidak mempunyai pendaftaran di Malaysia dan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 12 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 4 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

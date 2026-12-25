@@ -73,6 +73,23 @@ Model pembelajaran mendalam TxGNN tidak menghasilkan sebarang calon dengan skor 
 |------|
 | Gangguan hipertensi (hypertensive disorder) |
 
+<!-- review:begin my-lt-20261225-hydrochlorothiazide-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Hydrochlorothiazide sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00500604](https://clinicaltrials.gov/study/NCT00500604) | Efficacy of Irbesartan/Hydrochlorothiazide Versus Valsartan/Hydrochlorothiazide in Mild to Moderate Hypertension | Phase 4 | Completed | 1617 | Sanofi-Aventis Administrative Office | 2007-07 – 2010-01 |
+| [NCT01259297](https://clinicaltrials.gov/study/NCT01259297) | A Randomized Controlled Trial of Aliskiren in the Prevention of Major Cardiovascular Events in Elderly People | Phase 3 | Terminated | 2336 | Novartis Investigative Site | 2011-01 – 2012-11 |
+| [NCT00267943](https://clinicaltrials.gov/study/NCT00267943) | Open-label Follow-up Trial of Fixed Dose Combination of Telmisartan + Hydrochlorothiazide in Hypertensive Patients | Phase 3 | Completed | 639 | Boehringer Ingelheim Investigational Site | 2006-01 – 2007-01 |
+| [NCT00139698](https://clinicaltrials.gov/study/NCT00139698) | Olmesartan Alone or in Combination With Hydrochlorothiazide in Subjects With Mild to Moderate Essential Hypertension | Phase 3 | Completed | 410 | Pfizer Investigational Site | 2005-09 – 2006-07 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 4 rekod ditemui; 4 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-hydrochlorothiazide-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -114,6 +131,30 @@ Jadual di atas menyenaraikan 30 daripada 59 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-hydrochlorothiazide-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Hydrochlorothiazide, data mengandungi 59 pendaftaran: 59 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NOVARTIS CORPORATION (MALAYSIA) SDN. BHD. | 6 |
+| Pemegang pendaftaran | RANBAXY (MALAYSIA) SDN. BHD. | 5 |
+| Pemegang pendaftaran | GENPHARMA SDN. BHD | 5 |
+| Pemegang pendaftaran | PHARMAFORTE (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | ORGANON MALAYSIA SDN. BHD. | 3 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 3 |
+| Pemegang pendaftaran | 20 nilai lain | 34 |
+| Kategori produk NPRA | PRESCRIPTION | 42 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 17 |
+| Jenis pendaftaran | PRODUCT APPROVED | 56 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 59 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-hydrochlorothiazide-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Amaran Utama**: Literatur menunjukkan risiko kanser kulit bukan melanoma (non-melanoma) dengan penggunaan jangka panjang HCTZ, berkaitan sifat fotopeka (photosensitizing). Kesan sampingan metabolik (dislipidemia, hiperglisemia, risiko diabetes jenis 2) dan gangguan elektrolit turut dilaporkan, maka pemantauan elektrolit dan metabolik diperlukan.
@@ -125,6 +166,19 @@ Jadual di atas menyenaraikan 30 daripada 59 pendaftaran NPRA bagi ubat ini.
 Maklumat amaran dan kontraindikasi daripada sisipan pakej NPRA belum diperoleh. Sila rujuk sisipan pakej untuk maklumat keselamatan yang rasmi.
 
 ---
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 59 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 4 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## Penafian
 

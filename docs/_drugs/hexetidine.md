@@ -102,6 +102,22 @@ Satu penerbitan dikaitkan dengan ramalan kedudukan 6 (gangguan sintesis fukoglik
 
 ---
 
+<!-- review:begin my-lf-20261225-hexetidine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Hexetidine, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | JNTL (MALAYSIA) SDN. BHD. | 1 |
+| Kategori produk NPRA | NON PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-hexetidine-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pakej untuk maklumat keselamatan. Tiada interaksi ubat direkodkan dalam data yang dikompilasi untuk laporan ini.
@@ -121,6 +137,19 @@ Sila rujuk sisipan pakej untuk maklumat keselamatan. Tiada interaksi ubat direko
 - Bukti praklinikal atau mekanistik yang menunjukkan kaitan biologi dengan indikasi yang diramalkan
 - Penilaian kesesuaian laluan pemberian (kini belum ditentukan)
 - Pertimbangan semula calon indikasi lain yang lebih munasabah dari segi biologi, yang berkaitan dengan penggunaan antimikrob/mulut
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

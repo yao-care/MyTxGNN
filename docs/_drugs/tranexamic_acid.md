@@ -82,6 +82,24 @@ Buat masa ini tiada percubaan klinikal berkaitan didaftarkan.
 
 Kedua-dua penerbitan menyebut asid traneksamik sebagai salah satu pilihan sahaja, dan tiada satu pun ialah kajian langsung asid traneksamik untuk amenorea.
 
+<!-- review:begin my-lt-20261225-tranexamic_acid-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Tranexamic Acid sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT03505723](https://clinicaltrials.gov/study/NCT03505723) | PeriOperative ISchemic Evaluation-3 Trial | Phase 3 | Completed | 9535 | Port Dickson Hospital · Sarawak General Hospital · Hospital Kuala Lumpur dan 3 pusat lagi | 2018-06-27 – 2023-02-03 |
+| [NCT03954314](https://clinicaltrials.gov/study/NCT03954314) | DEPOSITION - Decreasing Postoperative Blood Loss by Topical vs. Intravenous Tranexamic Acid in Open Cardiac Surgery | Phase 3 | Terminated | 3242 | University of Malaya | 2019-09-17 – 2023-11-28 |
+| [NCT02492087](https://clinicaltrials.gov/study/NCT02492087) | Topical Tranexamic Acid in Caesarean Section | Phase 3 | Unknown | 84 | Hospital Tengku Ampuan Rahimah | 2015-08 – 2016-12 |
+| [NCT01600599](https://clinicaltrials.gov/study/NCT01600599) | Reducing Post Operative Bleeding Following Cabg | N/A | Completed | 40 | Pusat Perubatan University Malaya | 2011-01 – 2012-05 |
+| [NCT04350645](https://clinicaltrials.gov/study/NCT04350645) | Role of Prophylactic Tranexamic Acid in Reducing Blood Loss During Elective Caesarean Section for Placenta Praevia Major | N/A | Unknown | 30 | Universiti Kebangsaan Malaysia Medical Centre | 2020-03-24 – 2021-12-23 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 5 rekod ditemui; 5 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-tranexamic_acid-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -99,6 +117,29 @@ Jadual di atas menyenaraikan 5 daripada 12 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-tranexamic_acid-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Tranexamic Acid, data mengandungi 12 pendaftaran: 12 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | FIRST PHARMACEUTICAL SDN. BHD. | 3 |
+| Pemegang pendaftaran | Hovid Pharmacy Sdn. Bhd. | 3 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | MMS PHARMA (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 1 |
+| Pemegang pendaftaran | KOMEDIC SDN BHD | 1 |
+| Pemegang pendaftaran | 1 nilai lain | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 9 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 12 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 12 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-tranexamic_acid-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -128,11 +169,13 @@ Jadual di atas menyenaraikan 5 daripada 12 pendaftaran NPRA bagi ubat ini.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Cyklokapron (tranexamic acid) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 12 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

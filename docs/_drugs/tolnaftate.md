@@ -97,11 +97,45 @@ Jadual di atas menyenaraikan 14 daripada 15 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-tolnaftate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Tolnaftate, data mengandungi 15 pendaftaran: 15 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | WINWA MEDICAL SDN. BHD. | 4 |
+| Pemegang pendaftaran | PRIME PHARMACEUTICAL SDN. BHD. | 3 |
+| Pemegang pendaftaran | DUOPHARMA MANUFACTURING (BANGI) SDN. BHD. | 2 |
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 1 |
+| Pemegang pendaftaran | DYNAPHARM (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | HOE PHARMACEUTICALS SDN. BHD. | 1 |
+| Pemegang pendaftaran | 3 nilai lain | 3 |
+| Kategori produk NPRA | NON PRESCRIPTION | 15 |
+| Jenis pendaftaran | PRODUCT APPROVED | 15 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 15 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-tolnaftate-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk risalah maklumat produk untuk maklumat keselamatan. Tiada data interaksi ubat (DDI) ditemui untuk tolnaftate.
 
 ---
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 15 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
 
 ## Penafian
 

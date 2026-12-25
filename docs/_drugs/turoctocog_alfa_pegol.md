@@ -91,6 +91,24 @@ Setakat ini tiada literatur berkaitan yang tersedia.
 
 ---
 
+<!-- review:begin my-lt-20261225-turoctocog_alfa_pegol-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Turoctocog Alfa Pegol sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01480180](https://clinicaltrials.gov/study/NCT01480180) | Evaluation of Safety and Efficacy, Including Pharmacokinetics, of NNC 0129-0000-1003 When Administered for Treatment and Prophylaxis of Bleeding in Su… | Phase 3 | Completed | 186 | Novo Nordisk Investigational Site | 2012-01-30 – 2018-12-10 |
+| [NCT03528551](https://clinicaltrials.gov/study/NCT03528551) | A Research Study Looking at How a Factor VIII Medicine Called Turoctocog Alfa Pegol (N8-GP) Works in People With Haemophilia A | Phase 3 | Completed | 160 | Novo Nordisk Investigational Site | 2018-04-30 – 2020-12-03 |
+| [NCT02137850](https://clinicaltrials.gov/study/NCT02137850) | Safety and Efficacy of Turoctocog Alfa Pegol (N8-GP) in Previously Untreated Patients With Haemophilia A | Phase 3 | Completed | 124 | Hospital Pulau Pinang_Georgetown, Penang · Hospital Wanita dan Kanak-Kanak Kuala Lumpur · National Blood Centre | 2014-06-26 – 2023-06-07 |
+| [NCT01731600](https://clinicaltrials.gov/study/NCT01731600) | A Multinational, Open-Label, Non-Controlled Trial on Safety, Efficacy and Pharmacokinetics of NNC 0129-0000-1003 in Previously Treated Paediatric Pati… | Phase 3 | Completed | 68 | Novo Nordisk Investigational Site | 2013-02-20 – 2018-09-28 |
+| [NCT01489111](https://clinicaltrials.gov/study/NCT01489111) | Evaluating the Haemostatic Effect of NNC 0129-0000-1003 During Surgical Procedures in Subjects With Haemophilia A. | Phase 3 | Completed | 36 | Novo Nordisk Investigational Site | 2012-08-03 – 2018-12-10 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 5 rekod ditemui; 5 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-turoctocog_alfa_pegol-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -105,6 +123,22 @@ Setakat ini tiada literatur berkaitan yang tersedia.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-turoctocog_alfa_pegol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Turoctocog Alfa Pegol, data mengandungi 4 pendaftaran: 4 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | 4 |
+| Kategori produk NPRA | BIOLOGICS | 4 |
+| Jenis pendaftaran | PRODUCT APPROVED | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 4 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-turoctocog_alfa_pegol-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -128,6 +162,20 @@ Satu catatan keselamatan berasaskan mekanisme: bagi ramalan nombor 9 (trombosito
 - Pertimbangan khusus terhadap kekurangan faktor pembekuan terakuisisi (kedudukan 4), termasuk membezakan hemofilia terakuisisi (perencat) daripada punca lain
 - Resolusi entiti bagi istilah "flood factor deficiency" sebelum penilaian lanjut
 - Pengesahan status pendaftaran atau laluan akses produk di Malaysia
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 4 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

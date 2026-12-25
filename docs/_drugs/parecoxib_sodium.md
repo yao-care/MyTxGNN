@@ -81,6 +81,22 @@ Penerbitan ini mengkaji migrain secara langsung, namun reka bentuk dan saiz samp
 
 ---
 
+<!-- review:begin my-lt-20261225-parecoxib_sodium-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Parecoxib Sodium sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01311804](https://clinicaltrials.gov/study/NCT01311804) | An Efficacy and Safety Study of Periarticular Parecoxib Sodium for Pain Management in Total Knee Arthroplasty | Phase 3 | Unknown | 125 | Hospital Tuanku Fauziah | 2011-04 – 2011-10 |
+| [NCT03480165](https://clinicaltrials.gov/study/NCT03480165) | The Efficacy of 20 mg Parecoxib as an Adjunct to 0.75% Ropivacaine in Supraclavicular Brachial Plexus Block for Upper Limb Surgery | Phase 3 | Completed | 86 | Hospital Universiti Sains Malaysia (HUSM) | 2016-06-20 – 2017-09-19 |
+| [NCT05681429](https://clinicaltrials.gov/study/NCT05681429) | Accelerated Recovery Following Opioid-free Anaesthesia in Supratentorial Craniotomy | N/A | Completed | 25 | Universiti Malays Medical Centre | 2023-01-01 – 2024-01-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-parecoxib_sodium-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -100,6 +116,30 @@ Jadual di atas menyenaraikan 5 daripada 10 pendaftaran NPRA bagi ubat ini.
 Senarai ini menunjukkan 5 daripada 10 kebenaran yang sah.
 
 ---
+
+<!-- review:begin my-lf-20261225-parecoxib_sodium-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Parecoxib Sodium, data mengandungi 10 pendaftaran: 10 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | PHARMANIAGA LIFESCIENCE SDN. BHD. | 2 |
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 1 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 1 |
+| Pemegang pendaftaran | Pharmaniaga Marketing Sdn Bhd | 1 |
+| Pemegang pendaftaran | 2 nilai lain | 2 |
+| Kategori produk NPRA | PRESCRIPTION | 8 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 8 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 10 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-parecoxib_sodium-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -125,12 +165,14 @@ Terdapat mekanisme yang munasabah dan satu kajian klinikal langsung dalam migrai
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL1206690 (parecoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1206690) |
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL1206690 (parecoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1206690) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 10 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -77,6 +77,21 @@ Skor TxGNN yang sangat tinggi belum disokong oleh data klinikal yang kukuh. Bukt
 | [14168822](https://pubmed.ncbi.nlm.nih.gov/14168822/) | 1964 | Laporan klinikal | The Practitioner | Laporan lama tentang magnesium sulfat parenteral dalam penyakit arteri. Tiada abstrak. |
 | [8024163](https://pubmed.ncbi.nlm.nih.gov/8024163/) | 1994 | Fisiologi | Angiology | Kesan infusi magnesium sulfat ke atas noradrenalin dan neuropeptida Y pada pesakit fenomena Raynaud primer. Hanya berkaitan secara tidak langsung. |
 
+<!-- review:begin my-lt-20261225-magnesium_sulfate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Magnesium Sulfate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT07075783](https://clinicaltrials.gov/study/NCT07075783) | The Efficacy and Safety of Magnesium Sulphate Adjuvant in Scalp Block With Ropivacaine for Supratentorial Craniotomy: a Prospective, Randomized Contro… | Phase 4 | Completed | 24 | Hospital Pakar Universiti Sains Malaysia | 2024-10-03 – 2025-05-20 |
+| [NCT01646619](https://clinicaltrials.gov/study/NCT01646619) | Efficacy Study of Hypothermia Plus Magnesium Sulphate(MgSO4) in the Management of Term and Near Term Babies With Hypoxic Ischemic Encephalopathy | Phase 3 | Unknown | 300 | University Malaya Medical Center (UMMC) | 2012-05 – 2014-06 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-magnesium_sulfate-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Senarai di bawah hanya memaparkan produk bahan tunggal. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
@@ -100,6 +115,29 @@ Senarai di bawah hanya memaparkan produk bahan tunggal. Teks indikasi yang dilul
 Jadual di atas menyenaraikan 5 daripada 12 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-magnesium_sulfate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Magnesium Sulfate, data mengandungi 12 pendaftaran: 11 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Melaleuca Southeast Asia (malaysia) Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 2 |
+| Pemegang pendaftaran | VIGORACE SDN BHD | 1 |
+| Pemegang pendaftaran | EUCOGEN SDN BHD | 1 |
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 1 |
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | 3 nilai lain | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 7 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 4 |
+| Jenis pendaftaran | PRODUCT APPROVED | 11 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 11 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-magnesium_sulfate-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -132,6 +170,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Data tempatan merekodkan 12 lesen yang semuanya sah, iaitu 6 produk bahan tunggal dan 6 produk kombinasi" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 11 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

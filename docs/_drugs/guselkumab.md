@@ -101,6 +101,31 @@ Huraian di atas berdasarkan literatur yang disenaraikan dalam laporan ini. Menur
 | [37069321](https://pubmed.ncbi.nlm.nih.gov/37069321/) | 2023 | Ulasan | Nat Rev Gastroenterol Hepatol | Perencatan laluan IL-12/IL-23 dalam IBD |
 | [41397905](https://pubmed.ncbi.nlm.nih.gov/41397905/) | 2026 | Laporan kes | J Crohns Colitis | Penambahbaikan ketara pada UC refraktori yang tidak bertindak balas terhadap mirikizumab |
 
+<!-- review:begin my-lt-20261225-guselkumab-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Guselkumab sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT04929210](https://clinicaltrials.gov/study/NCT04929210) | A Study of Guselkumab Administered Subcutaneously in Bio-naive Participants With Active Psoriatic Arthritis Axial Disease | Phase 4 | Active Not Recruiting | 411 | Hospital Selayang · Hospital Pulau Pinang · Hospital Sultan Ismail dan 2 pusat lagi | 2021-08-30 – 2027-04-13 |
+| [NCT03466411](https://clinicaltrials.gov/study/NCT03466411) | A Study of the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2/3 | Active Not Recruiting | 1409 | Hospital Ampang · Hospital Raja Permaisuri Bainun · Hospital Sultanah Aminah dan 3 pusat lagi | 2018-04-13 – 2028-01-28 |
+| [NCT04033445](https://clinicaltrials.gov/study/NCT04033445) | A Study of Guselkumab in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 2/3 | Active Not Recruiting | 1064 | Hospital Serdang · Hospital University Sains Malaysia · Pusat Perubatan Universiti Kebangsaan Malaysia dan 1 pusat lagi | 2019-09-26 – 2027-07-16 |
+| [NCT04882098](https://clinicaltrials.gov/study/NCT04882098) | A Study of Guselkumab in Participants With Active Psoriatic Arthritis | Phase 3 | Active Not Recruiting | 1054 | Hospital Selayang · Hospital Raja Permaisuri Bainun · University Malaya Medical Centre dan 3 pusat lagi | 2021-06-17 – 2027-10-06 |
+| [NCT03158285](https://clinicaltrials.gov/study/NCT03158285) | A Study Evaluating the Efficacy and Safety of Guselkumab Administered Subcutaneously in Participants With Active Psoriatic Arthritis | Phase 3 | Completed | 741 | Hospital Selayang · Hospital Raja Permaisuri Bainun · Sarawak General Hospital dan 3 pusat lagi | 2017-07-12 – 2020-11-10 |
+| [NCT07577856](https://clinicaltrials.gov/study/NCT07577856) | A Study of JNJ-78934804 in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 3 | Recruiting | 644 | Hospital Ampang · Sultan Idris Shah Hospital · Hospital Kuala Lumpur dan 2 pusat lagi | 2026-05-23 – 2030-10-16 |
+| [NCT07577843](https://clinicaltrials.gov/study/NCT07577843) | A Study of JNJ-78934804 in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Recruiting | 460 | Hospital Ampang · Sultan Idris Shah Hospital · Hospital Queen Elizabeth dan 2 pusat lagi | 2026-05-22 – 2030-07-12 |
+| [NCT04936308](https://clinicaltrials.gov/study/NCT04936308) | Guselkumab in Active Psoriatic Arthritis Participants With Inadequate Response/Intolerance to One Prior Anti-TNF Alpha Agent | Phase 3 | Completed | 453 | Hospital Selayang · Hospital Pulau Pinang · Hospital Raja Permaisuri Bainun dan 1 pusat lagi | 2021-09-28 – 2026-07-02 |
+| [NCT05528510](https://clinicaltrials.gov/study/NCT05528510) | A Study of Guselkumab Therapy in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 3 | Active Not Recruiting | 418 | Hospital Selayang · Hospital Pulau Pinang · Hospital Sultanah Aminah dan 3 pusat lagi | 2022-09-13 – 2028-10-06 |
+| [NCT03162796](https://clinicaltrials.gov/study/NCT03162796) | A Study Evaluating the Efficacy and Safety of Guselkumab Administered Subcutaneously in Participants With Active Psoriatic Arthritis Including Those P… | Phase 3 | Completed | 383 | Hospital Selayang · Hospital Pulau Pinang · Hospital Raja Permaisuri Bainun dan 2 pusat lagi | 2017-08-24 – 2019-11-18 |
+| [NCT05197049](https://clinicaltrials.gov/study/NCT05197049) | A Study of Guselkumab Subcutaneous Therapy in Participants With Moderately to Severely Active Crohn's Disease | Phase 3 | Active Not Recruiting | 350 | Hospital Raja Permaisuri Bainun · Hospital Sultanah Aminah · Hospital University Sains Malaysia dan 2 pusat lagi | 2022-01-19 – 2028-03-27 |
+| [NCT05242471](https://clinicaltrials.gov/study/NCT05242471) | A Study of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2 | Active Not Recruiting | 703 | Hospital Sultanah Bahiyah · Hospital Ampang · Hospital Pulau Pinang dan 1 pusat lagi | 2022-07-22 – 2029-11-05 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 12 rekod ditemui; 12 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-guselkumab-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -125,6 +150,22 @@ Bagi maklumat amaran utama dan kontraindikasi, sila rujuk sisipan pakej.
 
 ---
 
+<!-- review:begin my-lf-20261225-guselkumab-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Guselkumab, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | JOHNSON & JOHNSON SDN. BHD. | 2 |
+| Kategori produk NPRA | BIOLOGICS | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-guselkumab-1 -->
+
 ## Kesimpulan dan Langkah Seterusnya
 
 **Keputusan: Proceed with Guardrails (Teruskan dengan Langkah Berjaga-jaga)**
@@ -145,11 +186,13 @@ Bagi maklumat amaran utama dan kontraindikasi, sila rujuk sisipan pakej.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-20 | "Data terperinci tentang mekanisme tindakan (MOA) daripada pangkalan data rujukan tidak tersedia. Huraian di atas berdasarkan literatur yang disenaraikan dalam laporan ini" replaced with a sourced mechanism-of-action statement | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-11-20; versi terdahulu disimpan dalam rekod) | [DailyMed: Tremfya (guselkumab) prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6dc9ae-1c4c-42d9-87aa-c315ecc51b56) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 12 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

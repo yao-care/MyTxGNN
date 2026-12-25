@@ -117,6 +117,30 @@ Jadual di atas menyenaraikan 5 daripada 8 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-ferrous_gluconate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ferrous Gluconate, data mengandungi 8 pendaftaran: 7 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NEOASIA (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | E HEALTH SDN. BHD. | 1 |
+| Pemegang pendaftaran | GUARDIAN HEALTH AND BEAUTY SDN. BHD. | 1 |
+| Pemegang pendaftaran | CAMBERT(M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 1 |
+| Pemegang pendaftaran | PROCTER & GAMBLE (MALAYSIA ) SDN.BHD. | 1 |
+| Pemegang pendaftaran | 1 nilai lain | 1 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 6 |
+| Kategori produk NPRA | NON PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 6 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 7 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ferrous_gluconate-1 -->
+
 ## Pertimbangan Keselamatan
 
 Data label keselamatan (amaran dan kontraindikasi daripada sisip bungkusan) tidak tersedia. Maklumat di bawah diperoleh daripada graf pengetahuan dan pangkalan data interaksi, bukan teks label.
@@ -162,6 +186,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Ubat ini juga tidak berdaftar di Malaysia, dan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 7 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

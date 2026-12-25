@@ -80,6 +80,29 @@ Percubaan ini tidak rawak dan menggunakan terapi gabungan, jadi sumbangan lenvat
 | [39103896](https://pubmed.ncbi.nlm.nih.gov/39103896/) | 2024 | Praklinikal/biopenanda | Experimental Hematology & Oncology | CDK4 sebagai biopenanda prognostik dalam sarkoma tisu lembut dan kesan sinergi perencatannya dalam rawatan berurutan liposarkoma tidak berbeza. |
 | [29848686](https://pubmed.ncbi.nlm.nih.gov/29848686/) | 2018 | Ulasan praklinikal | Anticancer Research | Aktiviti antitumor eribulin yang luas dan gabungannya dengan agen antikanser berlainan mekanisme. |
 
+<!-- review:begin my-lt-20261225-lenvatinib_mesylate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Lenvatinib Mesylate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT03486873](https://clinicaltrials.gov/study/NCT03486873) | Long-term Safety and Efficacy Extension Study for Participants With Advanced Tumors Who Are Currently on Treatment or in Follow-up in a Pembrolizumab… | Phase 3 | Recruiting | 3500 | Hospital Tengku Ampuan Afzan ( Site 0627) · Gleneagles Penang ( Site 0625) · Hospital Pulau Pinang ( Site 0629) dan 3 pusat lagi | 2018-08-21 – 2043-08-04 |
+| [NCT04736706](https://clinicaltrials.gov/study/NCT04736706) | A Study of Pembrolizumab (MK-3475) in Combination With Belzutifan (MK-6482) and Lenvatinib (MK-7902), or Pembrolizumab/Quavonlimab (MK-1308A) in Combi… | Phase 3 | Active Not Recruiting | 1688 | Hospital Sultan Ismail ( Site 4303) · Institut Kanser Negara - National Cancer Institute ( Site 4302) · Hospital Kuala Lumpur ( Site 4301) dan 1 pusat lagi | 2021-04-14 – 2027-04-22 |
+| [NCT01761266](https://clinicaltrials.gov/study/NCT01761266) | A Multicenter, Open-Label, Phase 3 Trial to Compare the Efficacy and Safety of Lenvatinib (E7080) Versus Sorafenib in First-line Treatment of Particip… | Phase 3 | Completed | 954 | Facility # 1 | 2013-03-01 – 2021-03-10 |
+| [NCT04949256](https://clinicaltrials.gov/study/NCT04949256) | Efficacy and Safety of Pembrolizumab (MK-3475) Plus Lenvatinib (E7080/MK-7902) Plus Chemotherapy in Participants With Metastatic Esophageal Carcinoma… | Phase 3 | Terminated | 863 | University Malaya Medical Centre ( Site 9101) · Sarawak General Hospital-Radiotherapy Unit ( Site 9100) · Hospital Kuala Lumpur ( Site 9104) | 2021-07-28 – 2026-05-20 |
+| [NCT05301842](https://clinicaltrials.gov/study/NCT05301842) | Evaluate Durvalumab and Tremelimumab +/- Lenvatinib in Combination With TACE in Patients With Locoregional HCC | Phase 3 | Active Not Recruiting | 760 | Research Site | 2022-03-28 – 2027-09-03 |
+| [NCT03829332](https://clinicaltrials.gov/study/NCT03829332) | Efficacy and Safety Study of Pembrolizumab (MK-3475) With or Without Lenvatinib (MK-7902/E7080) in Adults With Programmed Cell Death-Ligand 1 (PD-L1)-… | Phase 3 | Completed | 623 | Hospital Tengku Ampuan Afzan ( Site 0062) · Hospital Pulau Pinang. ( Site 0065) · Institut Kanser Negara - National Cancer Institute ( Site 0063) dan 4 pusat lagi | 2019-03-13 – 2024-04-24 |
+| [NCT04770896](https://clinicaltrials.gov/study/NCT04770896) | A Study of Atezolizumab With Lenvatinib or Sorafenib Versus Lenvatinib or Sorafenib Alone in Hepatocellular Carcinoma Previously Treated With Atezoliz… | Phase 3 | Completed | 557 | Uni Malaya Medical Center · Institute Kanser Negara (IKN) | 2021-04-26 – 2026-11-13 |
+| [NCT04164199](https://clinicaltrials.gov/study/NCT04164199) | Study of Tislelizumab, Pamiparib, and Other Investigational Agents in Participants With Advanced Malignancies | Phase 3 | Completed | 404 | University Malaya Medical Centre · Sarawak General Hospital | 2019-12-19 – 2026-05-23 |
+| [NCT05033522](https://clinicaltrials.gov/study/NCT05033522) | Immunotherapy for Advanced Liver Cancer | Phase 2/3 | Suspended | 150 | Sultan Ismail Hospital · Sultanah Bahiyah Hospital · Columbia Asia Bukit Rimau | 2023-08-01 – 2026-12-01 |
+| [NCT06036836](https://clinicaltrials.gov/study/NCT06036836) | Study of Favezelimab Coformulated With Pembrolizumab (MK-4280A) in Participants With Selected Solid Tumors (MK-4280A-010) | Phase 2 | Completed | 163 | Hospital Sultan Ismail-Pusat Rawatan Radioterapi Dan Onkologi ( Site 0063) · University Malaya Medical Centre ( Site 0061) · Sarawak General Hospital-Radiotherapy Unit ( Site 0062) | 2023-09-29 – 2026-03-12 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 10 rekod ditemui; 10 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-lenvatinib_mesylate-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -100,6 +123,22 @@ Percubaan ini tidak rawak dan menggunakan terapi gabungan, jadi sumbangan lenvat
 | Klasifikasi Emetogenisiti | Sila rujuk amaran dan langkah berjaga-jaga dalam sisipan pakej |
 | Item Pemantauan | Parameter hematologi (CBC), fungsi hati dan buah pinggang, tekanan darah, dan protein dalam air kencing |
 | Perlindungan Pengendalian | Sila rujuk amaran dan langkah berjaga-jaga dalam sisipan pakej |
+
+<!-- review:begin my-lf-20261225-lenvatinib_mesylate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Lenvatinib Mesylate, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 2 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-lenvatinib_mesylate-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -122,11 +161,13 @@ Satu kajian fasa Ib/II lengan tunggal yang telah selesai mengkaji secara langsun
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL2105704 (lenvatinib mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2105704) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 10 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

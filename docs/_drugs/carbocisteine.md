@@ -92,6 +92,29 @@ Jadual di atas menyenaraikan 5 daripada 18 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-carbocisteine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Carbocisteine, data mengandungi 18 pendaftaran: 18 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | PRIME PHARMACEUTICAL SDN. BHD. | 3 |
+| Pemegang pendaftaran | HOE PHARMACEUTICALS SDN. BHD. | 3 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | XEPA-SOUL PATTINSON (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 2 |
+| Pemegang pendaftaran | 4 nilai lain | 4 |
+| Kategori produk NPRA | NON PRESCRIPTION | 12 |
+| Kategori produk NPRA | PRESCRIPTION | 6 |
+| Jenis pendaftaran | PRODUCT APPROVED | 18 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 18 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-carbocisteine-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang dikontraindikasikan menurut graf pengetahuan (TxGNN/PrimeKG, bukan teks label)**: penyakit ulser peptik aktif.
@@ -131,6 +154,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "dan ubat ini tidak mempunyai pendaftaran di Malaysia" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 18 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

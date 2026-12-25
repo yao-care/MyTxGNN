@@ -120,6 +120,24 @@ Yang bertahap **Moderate** termasuk morfin, kodein, hidrokodon, siproheptadin, o
 
 ---
 
+<!-- review:begin my-lf-20261225-tryptophan-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Tryptophan, data mengandungi 32 pendaftaran: 28 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 14 |
+| Pemegang pendaftaran | B.BRAUN MEDICAL INDUSTRIES SDN. BHD. | 11 |
+| Pemegang pendaftaran | BAXTER HEALTHCARE (MALAYSIA) SDN. BHD. | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 28 |
+| Jenis pendaftaran | PRODUCT APPROVED | 28 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 28 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-tryptophan-1 -->
+
 ## Kesimpulan dan Langkah Seterusnya
 
 **Keputusan: Hold**
@@ -146,6 +164,18 @@ Yang bertahap **Moderate** termasuk morfin, kodein, hidrokodon, siproheptadin, o
 | Glaukoma keturunan primer | 0.9957 | L5 | Hold | Hanya skor ramalan, tiada bukti |
 | Methemoglobinemia (dan varian alfa, kekurangan reduktase) | 0.9930 / 0.9918 / 0.9908 | L5 | Hold | Tiada kaitan mekanistik; kemungkinan artifak kedekatan rangkaian |
 | Kekurangan protrombin kongenital | 0.9901 | L5 | Hold | Hanya ramalan, tiada mekanisme munasabah |
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 28 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
 
 ## Penafian
 

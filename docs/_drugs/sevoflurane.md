@@ -78,6 +78,25 @@ Buat masa ini tiada percubaan klinikal berkaitan yang didaftarkan.
 
 Buat masa ini tiada literatur berkaitan.
 
+<!-- review:begin my-lt-20261225-sevoflurane-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Sevoflurane sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02105610](https://clinicaltrials.gov/study/NCT02105610) | Volatile Anesthetics to Reduce Mortality in Cardiac Surgery | Phase 4 | Completed | 5400 | Hospital Pulau Pinang · Hospital Serdang · University Malaya Medical Centre dan 1 pusat lagi | 2014-04-14 – 2018-09 |
+| [NCT01833676](https://clinicaltrials.gov/study/NCT01833676) | To Compare Effect of Sevoflurane Versus Desflurane on the Return of Swallowing Reflexes in the Elderly | Phase 4 | Completed | 51 | University Malaya Medical Centre | 2012-03 – 2013-04 |
+| [NCT04771962](https://clinicaltrials.gov/study/NCT04771962) | Comparison of the Anaesthetic Gases in Maintainance of General Anaesthesia in Paediatrics | Phase 1/2 | Completed | 80 | University of Science Malaysia Hospital | 2020-01-01 – 2021-12-31 |
+| [NCT01083953](https://clinicaltrials.gov/study/NCT01083953) | Optimal End-Tidal (ET) Sevoflurane and Desflurane Concentration for Extubation of Supreme Laryngeal Mask Airway (LMA) in Adults | N/A | Completed | 54 | University Malaya Medical Centre | 2009-11 – 2010-07 |
+| [NCT04410211](https://clinicaltrials.gov/study/NCT04410211) | Comparison Between Two Types of Sedation for Elective Upper Endoscopy Procedures | N/A | Completed | 30 | University Malaya Medical Centre | 2018-06-01 – 2019-11-30 |
+| [NCT05681429](https://clinicaltrials.gov/study/NCT05681429) | Accelerated Recovery Following Opioid-free Anaesthesia in Supratentorial Craniotomy | N/A | Completed | 25 | Universiti Malays Medical Centre | 2023-01-01 – 2024-01-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 6 rekod ditemui; 6 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-sevoflurane-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -95,6 +114,28 @@ Jadual di atas menyenaraikan 5 daripada 6 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-sevoflurane-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Sevoflurane, data mengandungi 6 pendaftaran: 6 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 2 |
+| Pemegang pendaftaran | ABBVIE SDN BHD | 1 |
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 1 |
+| Pemegang pendaftaran | BAXTER HEALTHCARE (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | CELESTEMAL PHARMA SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 5 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 5 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 6 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-sevoflurane-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -144,11 +185,13 @@ Sepuluh indikasi teratas semuanya berstatus **Hold**. Tiada satu pun mempunyai p
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-11-20; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL1200694 (sevoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200694) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 6 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 6 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

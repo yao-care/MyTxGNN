@@ -78,6 +78,20 @@ Setakat ini tiada literatur berkaitan.
 
 ---
 
+<!-- review:begin my-lt-20261225-articaine_hydrochloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Articaine Hydrochloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT03470532](https://clinicaltrials.gov/study/NCT03470532) | Comparing Articaine and Mepivacaine Without Palatal Injection in Pain Assessment During Maxillary Teeth Extraction | Phase 4 | Completed | 60 | Melaka Manipal Medical College | 2017-02-25 – 2018-03-01 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-articaine_hydrochloride-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Ubat ini dipasarkan di Malaysia. Lesen yang direkodkan ialah produk gabungan (articaine bersama adrenalin/epinefrin), dan teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
@@ -99,6 +113,24 @@ Ubat ini dipasarkan di Malaysia. Lesen yang direkodkan ialah produk gabungan (ar
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-articaine_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Articaine Hydrochloride, data mengandungi 3 pendaftaran: 3 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | N.K. LUCK SDN. BHD. | 1 |
+| Pemegang pendaftaran | Ar Dental Supplies Sdn Bhd | 1 |
+| Pemegang pendaftaran | Galla Dental Corporation Sdn Bhd | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 3 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-articaine_hydrochloride-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -131,6 +163,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-12-01 | „Ketiga-tiga lesen yang sah ialah produk gabungan (articaine bersama adrenalin/epinefrin), …“ → Lesen yang direkodkan ialah produk gabungan (articaine bersama adrenalin/epinefrin), dan t… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 3 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

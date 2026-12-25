@@ -66,6 +66,23 @@ Pada masa ini tiada ujian klinikal berkaitan didaftarkan.
 
 Pada masa ini tiada literatur berkaitan.
 
+<!-- review:begin my-lt-20261225-risperidone-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Risperidone sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00946985](https://clinicaltrials.gov/study/NCT00946985) | 28-30 Month Study Comparing Paliperidone Palmitate With Oral Risperidone for Treating Adults Diagnosed With Schizophrenia Within the Past 5 Years | Phase 4 | Terminated | 163 | Johor Bahru · Kuala Lumpur | 2009-06 – 2010-03 |
+| [NCT00391222](https://clinicaltrials.gov/study/NCT00391222) | A Study to Evaluate the Efficacy and Safety of Risperidone for the Prevention of Mood Episodes in the Treatment of Patients With Bipolar I Disorder | Phase 3 | Completed | 585 | Johor Bahru · Kuala Lumpur | 2006-11 – 2009-04 |
+| [NCT00132678](https://clinicaltrials.gov/study/NCT00132678) | A Study of the Safety and Efficacy of Injectable Risperidone in the Prevention of Bipolar Mood Episodes | Phase 3 | Completed | 559 | Johor Bahru · Kota Bharu · Kuala Lumpur | 2005-02 – 2007-12 |
+| [NCT00694707](https://clinicaltrials.gov/study/NCT00694707) | Safety and Efficacy of Cariprazine (RGH-188) in the Acute Exacerbation of Schizophrenia | Phase 2 | Completed | 732 | Forest Investigative Site | 2008-06-30 – 2009-08-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 4 rekod ditemui; 4 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-risperidone-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Terdapat 25 pendaftaran produk risperidone ingredien tunggal yang sah di Malaysia. Bentuk dosej dan teks indikasi yang diluluskan tidak tersedia dalam rekod yang dikumpulkan. Lima pendaftaran utama disenaraikan di bawah.
@@ -83,6 +100,30 @@ Terdapat 25 pendaftaran produk risperidone ingredien tunggal yang sah di Malaysi
 Jadual di atas menyenaraikan 5 daripada 25 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-risperidone-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Risperidone, data mengandungi 25 pendaftaran: 22 masih sah dan 3 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | RANBAXY (MALAYSIA) SDN. BHD. | 5 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 4 |
+| Pemegang pendaftaran | LABORATORIES TORRENT (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | JOHNSON & JOHNSON SDN. BHD. | 3 |
+| Pemegang pendaftaran | CIPLA MALAYSIA SDN BHD | 2 |
+| Pemegang pendaftaran | PHARMAFORTE (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 2 nilai lain | 3 |
+| Kategori produk NPRA | PRESCRIPTION | 19 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 20 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 22 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-risperidone-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -114,11 +155,13 @@ Untuk amaran utama dan kontraindikasi rasmi, sila rujuk sisipan pakej produk.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Risperdal (risperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e117c7e-02fc-4343-92a1-230061dfc5e0) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 22 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 4 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

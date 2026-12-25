@@ -70,6 +70,26 @@ Pada masa ini tiada percubaan klinikal berkaitan yang didaftarkan.
 
 Pada masa ini tiada literatur berkaitan yang tersedia.
 
+<!-- review:begin my-lt-20261225-aflibercept-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Aflibercept sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00532155](https://clinicaltrials.gov/study/NCT00532155) | A Study of Aflibercept Versus Placebo in Patients With Second-Line Docetaxel for Locally Advanced or Metastatic Non-Small-Cell Lung Cancer | Phase 3 | Completed | 913 | Sanofi-Aventis Administrative Office | 2007-09 – 2011-10 |
+| [NCT05850520](https://clinicaltrials.gov/study/NCT05850520) | A Study to Learn How Well a Higher Amount of Aflibercept Given as an Injection Into the Eye Works and How Safe it is in People With Reduced Vision Due… | Phase 3 | Completed | 892 | OasisEye Specialists · Hospital Al-Sultan Abdullah, UiTM \| Opthalmology · Hospital Shah Alam \| Ophthalmology dan 1 pusat lagi | 2023-05-15 – 2025-05-27 |
+| [NCT04005352](https://clinicaltrials.gov/study/NCT04005352) | Study to Assess the Efficacy and Safety of Brolucizumab 6mg Compared to Aflibercept 2 mg in a Treat-to-control Regimen (TALON) | Phase 3 | Completed | 734 | Novartis Investigative Site | 2019-09-25 – 2022-09-09 |
+| [NCT03810313](https://clinicaltrials.gov/study/NCT03810313) | Assessing the Efficacy and Safety of Brolucizumab Versus Aflibercept in Patients With Visual Impairment Due to Macular Edema Secondary to Central Reti… | Phase 3 | Terminated | 493 | Novartis Investigative Site | 2019-07-03 – 2021-07-26 |
+| [NCT03481660](https://clinicaltrials.gov/study/NCT03481660) | A Study of the Efficacy and Safety of Brolucizumab vs. Aflibercept in Patients With Visual Impairment Due to Diabetic Macular Edema | Phase 3 | Completed | 360 | Novartis Investigative Site | 2018-07-27 – 2021-06-08 |
+| [NCT04004208](https://clinicaltrials.gov/study/NCT04004208) | Aflibercept for Retinopathy of Prematurity - Intravitreal Injection Versus Laser Therapy | Phase 3 | Completed | 113 | Hospital Kuala Lumpur · Many Locations | 2019-09-25 – 2021-02-12 |
+| [NCT04015180](https://clinicaltrials.gov/study/NCT04015180) | Extension Study to Evaluate the Long-term Outcomes of Subjects in Study 20090 | Phase 3 | Completed | 100 | Hospital Kuala Lumpur | 2020-03-18 – 2025-09-19 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 7 rekod ditemui; 7 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-aflibercept-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah.
@@ -99,6 +119,26 @@ Jadual di atas menyenaraikan 5 daripada 8 pendaftaran NPRA bagi ubat ini.
 > **Pembetulan semakan (2026-11-24)**: Asalnya dinyatakan: "Butiran lesen individu tidak disenaraikan dalam data yang dikumpulkan untuk laporan ini." Dipadam: ayat ini menyatakan butiran lesen individu tidak tersedia atau tidak disenaraikan, tetapi bahagian ini kini mempunyai jadual pendaftaran NPRA yang dijana oleh program daripada data pendaftaran produk NPRA (data.gov.my), dengan nombor pendaftaran, nama produk, pemegang pendaftaran dan status. Bilangan pendaftaran semasa terdapat dalam Gambaran Ringkas halaman ini. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
 
 <!-- review:end my-lic-20261124b-aflibercept-1 -->
+
+<!-- review:begin my-lf-20261225-aflibercept-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Aflibercept, data mengandungi 8 pendaftaran: 8 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | BAYER CO. (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | BIOCON SDN BHD | 2 |
+| Pemegang pendaftaran | Amgen Biopharmaceuticals Malaysia Sdn Bhd | 2 |
+| Pemegang pendaftaran | SANOFI-AVENTIS (MALAYSIA) SDN. BHD. | 1 |
+| Kategori produk NPRA | BIOLOGICS | 8 |
+| Jenis pendaftaran | PRODUCT APPROVED | 6 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 8 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-aflibercept-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -130,6 +170,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Pavblu (aflibercept-ayyh) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c61062f3-80ec-4a20-8c28-46e468592a06) |
 | 2026-11-24 | Dipadam: "Butiran lesen individu tidak disenaraikan dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | „Aflibercept berstatus dipasarkan di Malaysia dengan 8 lesen sah dan tiada lesen dibatalkan…“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendafta… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 8 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 7 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

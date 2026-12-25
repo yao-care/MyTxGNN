@@ -80,6 +80,31 @@ Pada masa ini tiada ujian klinikal berkaitan didaftarkan.
 | [32779249](https://pubmed.ncbi.nlm.nih.gov/32779249/) | 2020 | Kohort | J Eur Acad Dermatol Venereol | Azathioprine, methotrexate dan siklosporin sebagai agen penjimat steroid pada 138 pesakit |
 | [30294905](https://pubmed.ncbi.nlm.nih.gov/30294905/) | 2019 | Mekanisme | J Cosmet Dermatol | Perubahan paras TNF-α sebagai mekanisme tindakan steroid denyut oral |
 
+<!-- review:begin my-lt-20261225-prednisolone-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Prednisolone sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02894645](https://clinicaltrials.gov/study/NCT02894645) | Malaysia-Singapore Acute Lymphoblastic Leukemia 2010 Study | Phase 4 | Unknown | 500 | University of Malaya Medical Centre · Subang Jaya Medical Centre | 2008-10 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | Queen Elizabeth Hospital ( Site 3405) · Sarawak General Hospital ( Site 3402) · Hospital Miri ( Site 3403) dan 2 pusat lagi | 2025-01-27 – 2032-03-29 |
+| [NCT06091865](https://clinicaltrials.gov/study/NCT06091865) | A Study to Compare How Well Odronextamab Combined With Chemotherapy Works and How Safe it is Against Rituximab Combined With Chemotherapy, in Adult Pa… | Phase 3 | Recruiting | 904 | University Malaya Medical Centre · Hospital Tg Ampuan Afzan · Hospital Queen Elizabeth dan 2 pusat lagi | 2023-12-13 – 2029-09-12 |
+| [NCT07225946](https://clinicaltrials.gov/study/NCT07225946) | A Study of Pasritamig With Docetaxel Versus Docetaxel in Participants With Metastatic Castration-Resistant Prostate Cancer | Phase 3 | Recruiting | 800 | Hospital Wanita dan Kanak-Kanak Sabah · Hospital Kuala Lumpur · Pantai Hospital Kuala Lumpur dan 2 pusat lagi | 2025-12-19 – 2030-06-07 |
+| [NCT01724021](https://clinicaltrials.gov/study/NCT01724021) | A Study of Participant Preference With Subcutaneous Versus Intravenous MabThera/Rituxan in Participants With CD20+ Diffuse Large B-Cell Lymphoma or CD… | Phase 3 | Completed | 743 | Ampang · Kuala Lumpur · Kuching dan 1 pusat lagi | 2012-12 – 2015-01 |
+| [NCT01200758](https://clinicaltrials.gov/study/NCT01200758) | A Study of Rituximab (MabThera) Subcutaneous (SC) Versus Rituximab (MabThera) Intravenous in Participannts With Follicular Non-Hodgkin's Lymphoma | Phase 3 | Completed | 410 | University Malaya Medical Center; Hematology Unit of Department of Internal Medicine · Sarawak General Hospital; Department of Radiotherapy, Oncology and Palliative care · Ampang Hospital; Department of Haematology | 2011-02-15 – 2017-10-31 |
+| [NCT04345445](https://clinicaltrials.gov/study/NCT04345445) | Study to Evaluate the Efficacy and Safety of Tocilizumab Versus Corticosteroids in Hospitalised COVID-19 Patients With High Risk of Progression | Phase 3 | Unknown | 310 | University Malaya Medical Centre | 2020-04-15 – 2020-10-31 |
+| [NCT03303053](https://clinicaltrials.gov/study/NCT03303053) | Efficacy and Safety of Cholestyramine and Prednisolone as Adjunctive Therapy in Treatment of Overt Hyperthyroidism | Phase 3 | Unknown | 135 | Hospital Putrajaya · Hospital Queen Elizabeth 2 · Hospital Ampang | 2017-05-11 – 2018-03-01 |
+| [NCT06624670](https://clinicaltrials.gov/study/NCT06624670) | A Study to Test Whether Spesolimab Helps People With a Skin Condition Called Pyoderma Gangrenosum | Phase 3 | Recruiting | 90 | Hospital Raja Permaisuri Bainun · Sarawak General Hospital · Hospital Pulau Pinang-Pulau Pinang-21953 | 2025-02-05 – 2028-08-19 |
+| [NCT06336395](https://clinicaltrials.gov/study/NCT06336395) | Ma-Spore ALL 2020 Study | Phase 2 | Recruiting | 500 | Subang Jaya Medical Centre · University Malaya Medical Centre | 2020-03-04 – 2030-03 |
+| [NCT03286634](https://clinicaltrials.gov/study/NCT03286634) | ASIA Down Syndrome Acute Lymphoblastic Leukemia 2016 | Phase 2 | Active Not Recruiting | 60 | University of Malaya Medical Centre · Subang Jaya Medical Centre | 2017-04-18 – 2033-03-31 |
+| [NCT01560052](https://clinicaltrials.gov/study/NCT01560052) | Therapeutic Evaluation of Steroids in IgA Nephropathy Global Study (TESTING Low Dose Study) | N/A | Completed | 503 | Hospital Sultanah Aminah · Hospital Kuala Lumpur · Hospital Tuanku Jaafar Seremban dan 3 pusat lagi | 2012-05-05 – 2021-07-23 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 12 rekod ditemui; 12 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-prednisolone-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Teks indikasi diluluskan tidak tersedia dalam data pendaftaran yang dihimpun. Senarai di bawah ialah sebahagian daripada pendaftaran yang direkodkan.
@@ -107,6 +132,31 @@ Jadual di atas menyenaraikan 5 daripada 33 pendaftaran NPRA bagi ubat ini.
 ## Sitotoksisiti
 
 Bahagian ini tidak berkenaan kerana prednisolone bukan ubat antineoplastik dalam konteks ramalan ini.
+
+<!-- review:begin my-lf-20261225-prednisolone-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Prednisolone, data mengandungi 33 pendaftaran: 33 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 4 |
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 4 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | PRIME PHARMACEUTICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 2 |
+| Pemegang pendaftaran | DYNAPHARM (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 16 nilai lain | 16 |
+| Kategori produk NPRA | PRESCRIPTION | 29 |
+| Kategori produk NPRA | VETERINARY | 3 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 31 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 33 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-prednisolone-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -144,6 +194,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-11-24 | Bilangan pendaftaran: “Senarai di bawah ialah sebahagian daripada 38 pendaftaran.” → “Senarai di bawah ialah sebahagian daripada pendaftaran yang direkodkan” | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 33 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 12 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

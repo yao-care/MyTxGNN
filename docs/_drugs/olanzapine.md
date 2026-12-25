@@ -87,6 +87,22 @@ Tiada satu pun daripada penerbitan ini mengkaji agorafobia sebagai penyakit sasa
 
 ---
 
+<!-- review:begin my-lt-20261225-olanzapine-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Olanzapine sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00490971](https://clinicaltrials.gov/study/NCT00490971) | A Study to Evaluate the Effectiveness and Safety of Extended-Release (ER) Paliperidone Compared With Placebo in Delaying the Recurrence of Symptoms in… | Phase 3 | Completed | 768 | Kuala Lumpur | 2006-05 – 2010-04 |
+| [NCT00391222](https://clinicaltrials.gov/study/NCT00391222) | A Study to Evaluate the Efficacy and Safety of Risperidone for the Prevention of Mood Episodes in the Treatment of Patients With Bipolar I Disorder | Phase 3 | Completed | 585 | Johor Bahru · Kuala Lumpur | 2006-11 – 2009-04 |
+| [NCT00728195](https://clinicaltrials.gov/study/NCT00728195) | An Efficacy and Safety Study of 3 Fixed Doses of JNJ-37822681 in Participants With Schizophrenia | Phase 2 | Completed | 498 | Johor Bahru · Kuala Lumpur · Kuching | 2008-11 – 2010-02 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-olanzapine-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Teks indikasi yang diluluskan dan bentuk dos tidak tersedia dalam rekod yang dikumpulkan; senarai di bawah ialah sebahagian daripada lesen utama.
@@ -112,6 +128,30 @@ Jadual di atas menyenaraikan 5 daripada 34 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-olanzapine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Olanzapine, data mengandungi 34 pendaftaran: 32 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ZUELLIG PHARMA SDN. BHD. | 4 |
+| Pemegang pendaftaran | MALAYSIAN PHARMACEUTICAL INDUSTRIES SDN. BHD. | 4 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 4 |
+| Pemegang pendaftaran | LABORATORIES TORRENT (MALAYSIA) SDN. BHD. | 4 |
+| Pemegang pendaftaran | Noripharma Sdn. Bhd. | 4 |
+| Pemegang pendaftaran | DCH AURIGA (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 5 nilai lain | 10 |
+| Kategori produk NPRA | PRESCRIPTION | 28 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 4 |
+| Jenis pendaftaran | PRODUCT APPROVED | 30 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 32 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-olanzapine-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -153,6 +193,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Terdapat 34 lesen yang sah, semuanya produk bahan tunggal" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 32 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

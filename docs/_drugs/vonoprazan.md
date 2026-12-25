@@ -74,6 +74,21 @@ Pada masa ini tiada percubaan klinikal berkaitan didaftarkan.
 | [33620586](https://pubmed.ncbi.nlm.nih.gov/33620586/) | 2021 | Garis panduan | Journal of Gastroenterology | Garis panduan Jepun 2020 untuk penyakit ulser peptik, termasuk ulser berdarah, eradikasi H. pylori dan rawatan pembedahan |
 | [42635735](https://pubmed.ncbi.nlm.nih.gov/42635735/) | 2026 | Garis panduan | Journal of Gastroenterology | Edisi keempat garis panduan Jepun 2026, termasuk terapi konservatif untuk perforasi dan stenosis |
 
+<!-- review:begin my-lt-20261225-vonoprazan-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Vonoprazan sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02388737](https://clinicaltrials.gov/study/NCT02388737) | Efficacy and Safety of Vonoprazan Compared to Lansoprazole in the Maintenance Treatment of Erosive Esophagitis | Phase 3 | Completed | 703 | Hospital Sultana Bahiyah · Hospital Universiti Sains Malaysia · Hospital Raja Perempuan Zainab II dan 5 pusat lagi | 2015-04-01 – 2018-12-31 |
+| [NCT02388724](https://clinicaltrials.gov/study/NCT02388724) | Efficacy and Safety of Oral Once-Daily Vonoprazan (TAK-438) in Participants With Erosive Esophagitis | Phase 3 | Completed | 481 | Hospital Sultana Bahiyah · Hospital Universiti Sains Malaysia · Hospital Raja Perempuan Zainab II dan 5 pusat lagi | 2015-03-24 – 2017-07-27 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-vonoprazan-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -88,6 +103,24 @@ Pada masa ini tiada percubaan klinikal berkaitan didaftarkan.
 <!-- licenses:end -->
 
 Pengeluar: Takeda Malaysia Sdn Bhd (Vocinti) dan Novugen Pharma Sdn Bhd (Vozan). Teks indikasi dan bentuk dos tidak terdapat dalam rekod lesen yang disusun.
+
+<!-- review:begin my-lf-20261225-vonoprazan-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Vonoprazan, data mengandungi 4 pendaftaran: 4 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Takeda Malaysia Sdn Bhd | 2 |
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 2 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 4 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-vonoprazan-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -120,6 +153,19 @@ Pangkalan data interaksi hanya mencatatkan sasaran farmakologi ATP4A; tiada inte
 | Duodenitis berdarah | 0.9974 | Garis panduan dan RCT fasa 3 untuk ulser gastrik/duodenum (tidak langsung) | Bukti tidak langsung; berhati-hati terhadap isyarat keselamatan jangka panjang |
 | Akhlorhidria | 0.9986 | Tiada | Mekanisme bercanggah; kemungkinan artifak ramalan |
 | Perut lata (cascade stomach), lesi Dieulafoy, pilorospasma, dilatasi gastrik | 0.9985 | Tiada kajian yang relevan | Tiada peranan mekanistik yang jelas; literatur yang ada tidak berkaitan atau melaporkan kesan sampingan |
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 4 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## Penafian
 

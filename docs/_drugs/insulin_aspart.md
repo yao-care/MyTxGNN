@@ -99,6 +99,31 @@ Berikut ialah ujian yang paling relevan (gred relevansi A dan B, serta ujian Fas
 | [12215068](https://pubmed.ncbi.nlm.nih.gov/12215068/) | 2002 | Ulasan | Drugs | Ulasan penggunaan aspart dalam diabetes jenis 1 dan 2 |
 | [23243636](https://pubmed.ncbi.nlm.nih.gov/23243636/) | 2012 | Kajian sistematik | Drugs Today | Analog insulin untuk T1D pada kanak-kanak dan remaja |
 
+<!-- review:begin my-lt-20261225-insulin_aspart-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Insulin Aspart sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01519674](https://clinicaltrials.gov/study/NCT01519674) | Treatment Intensification With Biphasic Insulin Aspart 30 in Subjects With Type 2 Diabetes Inadequately Controlled on Sitagliptin and Metformin | Phase 4 | Completed | 582 | Novo Nordisk Investigational Site | 2012-06 – 2013-10 |
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT00605111](https://clinicaltrials.gov/study/NCT00605111) | Efficacy and Safety of Biphasic Insulin Aspart 30 in Subjects With Type 2 Diabetes | Phase 4 | Completed | 193 | Novo Nordisk Investigational Site | 2003-12 – 2004-10 |
+| [NCT05013229](https://clinicaltrials.gov/study/NCT05013229) | A Research Study to See How Well the New Weekly Medicine IcoSema, Which is a Combination of Insulin Icodec and Semaglutide, Controls Blood Sugar Level… | Phase 3 | Completed | 679 | Hospital Universiti Sains Malaysia_Kota Bharu, Kelantan · Hospital Canselor Tuanku Muhriz UKM · Hospital Universiti Kebangsaan Malaysia dan 7 pusat lagi | 2021-11-30 – 2023-11-14 |
+| [NCT00184665](https://clinicaltrials.gov/study/NCT00184665) | Comparison of Insulin Detemir With NPH Insulin in Type 1 Diabetes | Phase 3 | Completed | 501 | Novo Nordisk Investigational Site | 2004-06 – 2006-09 |
+| [NCT01009580](https://clinicaltrials.gov/study/NCT01009580) | Comparison of NN5401 With Biphasic Insulin Aspart 30 in Type 2 Diabetes | Phase 3 | Completed | 447 | Novo Nordisk Investigational Site | 2009-11-05 – 2010-08-23 |
+| [NCT01059812](https://clinicaltrials.gov/study/NCT01059812) | A Pan Asian Trial Comparing Efficacy and Safety of NN5401 and Biphasic Insulin Aspart 30 in Type 2 Diabetes | Phase 3 | Completed | 424 | Novo Nordisk Investigational Site | 2010-02-01 – 2010-12-23 |
+| [NCT00600626](https://clinicaltrials.gov/study/NCT00600626) | Basal Bolus of Insulin Aspart Including Insulin NPH and Biphasic Insulin Aspart in Type 2 Diabetes | Phase 3 | Completed | 394 | Novo Nordisk Investigational Site | 2004-01 – 2004-07 |
+| [NCT01365507](https://clinicaltrials.gov/study/NCT01365507) | Efficacy and Safety of Insulin Degludec/Insulin Aspart in Insulin-naïve Subjects With Type 2 Diabetes Using Two Dosing Regimens | Phase 3 | Completed | 276 | Novo Nordisk Investigational Site | 2011-06 – 2012-04 |
+| [NCT01680341](https://clinicaltrials.gov/study/NCT01680341) | Comparison of the Efficacy and Safety of Two Different Dose Adjustment Regimens for Insulin Degludec/Insulin Aspart in Subjects With Type 2 Diabetes M… | Phase 3 | Completed | 272 | Novo Nordisk Investigational Site | 2012-08-31 – 2013-08-22 |
+| [NCT02648217](https://clinicaltrials.gov/study/NCT02648217) | Comparing Efficacy and Safety of Insulin Degludec/Insulin Aspart Twice Daily and Biphasic Insulin Aspart Twice Daily in Subjects With Type 2 Diabetes… | Phase 3 | Completed | 263 | Novo Nordisk Investigational Site | 2016-01-04 – 2016-09-05 |
+| [NCT01814137](https://clinicaltrials.gov/study/NCT01814137) | A Randomised Trial Comparing Efficacy and Safety After Intensification With Either Insulin Aspart Once Daily as add-on or Changing to Basal Bolus Trea… | Phase 3 | Completed | 40 | Novo Nordisk Investigational Site | 2013-03 – 2014-03 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 13 rekod ditemui; 12 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-insulin_aspart-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -116,6 +141,25 @@ Jadual di atas menyenaraikan 5 daripada 16 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-insulin_aspart-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Insulin Aspart, data mengandungi 16 pendaftaran: 16 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NOVO NORDISK PHARMA (MALAYSIA) SDN. BHD. | 12 |
+| Pemegang pendaftaran | GoodScience Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | BIOCON SDN BHD | 2 |
+| Kategori produk NPRA | BIOLOGICS | 16 |
+| Jenis pendaftaran | PRODUCT APPROVED | 15 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 16 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-insulin_aspart-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -167,6 +211,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Ubat ini tidak mempunyai pendaftaran di Malaysia dalam data yang dikompilasi, dan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Novolog Mix 70/30 (insulin aspart) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66da64f7-ca50-47d2-95fa-de37005eef85) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 16 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 12 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -92,6 +92,30 @@ Jadual di atas menyenaraikan 5 daripada 31 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-potassium_citrate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Potassium Citrate, data mengandungi 31 pendaftaran: 30 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | LAC GLOBAL BRANDS (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | GOLDIVEN RESOURCES SDN. BHD. | 2 |
+| Pemegang pendaftaran | BRAND8 NUTRACEUTICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | STELLAR BIO SDN BHD | 2 |
+| Pemegang pendaftaran | KCK PHARMACEUTICAL INDUSTRIES SDN. BHD. | 1 |
+| Pemegang pendaftaran | SBL HEALTHCARE SDN BHD | 1 |
+| Pemegang pendaftaran | 20 nilai lain | 20 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 21 |
+| Kategori produk NPRA | NON PRESCRIPTION | 9 |
+| Jenis pendaftaran | PRODUCT APPROVED | 29 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 30 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-potassium_citrate-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Interaksi Ubat** (daripada 100 interaksi yang direkodkan, antara yang utama):
@@ -123,6 +147,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Data yang dikumpulkan menunjukkan 31 lesen yang sah, terdiri daripada 5 produk ramuan tunggal dan 26 produk gabungan. Tiada lesen yang dibat" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Potassium Citrate Extended Release (potassium citrate) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dd9c9eb-df19-4ec9-bc77-f3a159b33d94) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 30 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

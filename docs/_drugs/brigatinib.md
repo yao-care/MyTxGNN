@@ -98,6 +98,22 @@ Data yang dikumpulkan merekodkan 3 lesen yang sah dan status pasaran "Dipasarkan
 | Item Pemantauan | Sila rujuk sisipan pakej; secara amnya hitungan darah penuh serta fungsi hati dan buah pinggang |
 | Perlindungan Pengendalian | Sila rujuk sisipan pakej |
 
+<!-- review:begin my-lf-20261225-brigatinib-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Brigatinib, data mengandungi 3 pendaftaran: 3 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Takeda Malaysia Sdn Bhd | 3 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 3 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-brigatinib-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: Pertanyaan interaksi ubat selesai dengan 100 rekod. Interaksi **Major** yang dikesan termasuk **aprepitant**, **deksametason** dan **klaritromisin**. Interaksi **Sederhana** termasuk asarbosa, famotidin, ranitidin, rabeprazol, metformin, pioglitazon, loperamid, morfin, simetidin, sisaprid, klotrimazol, kanagliflozin dan dapagliflozin, antara lain.
@@ -127,6 +143,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Alunbrig (brigatinib) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fe9ff20-d402-41f3-bc1e-7002ea7007db) |
 | 2026-11-24 | Dipadam: "Butiran senarai lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 3 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

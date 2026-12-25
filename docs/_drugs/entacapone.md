@@ -97,6 +97,26 @@ Teks indikasi yang diluluskan tidak tersedia dalam rekod lesen. Lapan lesen lain
 
 ---
 
+<!-- review:begin my-lf-20261225-entacapone-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Entacapone, data mengandungi 11 pendaftaran: 11 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ORION PHARMA (MY) SDN. BHD. | 7 |
+| Pemegang pendaftaran | LABORATORIES TORRENT (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | Macleods Pharmaceuticals Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 1 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 7 |
+| Kategori produk NPRA | PRESCRIPTION | 4 |
+| Jenis pendaftaran | PRODUCT APPROVED | 11 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 11 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-entacapone-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Kontraindikasi yang direkodkan dalam graf pengetahuan** (bukan teks label): atrofi sistem berganda, hipotensi ortostatik, diskinesia aruhan dadah, epilepsi, gangguan psikotik, skizofrenia/gangguan skizoafektif, penyakit hati, penyakit buah pinggang, glaukoma sudut tertutup, melanoma, infarksi miokardium, diabetes mellitus dan ketoasidosis diabetes, ulser peptik, serta penyakit pengaliran jantung, antara lain.
@@ -124,11 +144,12 @@ Tiada percubaan klinikal atau penerbitan yang mengkaji PLAN secara langsung, dan
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: entacapone prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee02a04a-4b42-4cfa-8d9d-b1459c0ee9fd) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 11 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

@@ -77,6 +77,22 @@ Setakat ini tiada ujian klinikal berkaitan yang didaftarkan.
 | [16496064](https://pubmed.ncbi.nlm.nih.gov/16496064/) | 2005 | Laporan kes | J Formos Med Assoc | Perforasi kolon dengan peritonitis pada pesakit AIDS akibat CMV dan kolitis amoeba |
 | [42178576](https://pubmed.ncbi.nlm.nih.gov/42178576/) | 2026 | Laporan kes | J Med Case Reports | Abses serebelum *Streptococcus intermedius* sebagai manifestasi pertama sarkoidosis |
 
+<!-- review:begin my-lt-20261225-metronidazole-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Metronidazole sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01499290](https://clinicaltrials.gov/study/NCT01499290) | Compare Ceftazidime-Avibactam + Metronidazole Versus Meropenem for Hospitalized Adults With Complicated Intra-Abdominal Infections | Phase 3 | Completed | 493 | Research Site | 2012-03 – 2014-04 |
+| [NCT00769171](https://clinicaltrials.gov/study/NCT00769171) | Dragon Study (the Safety and Efficacy for Treatment of Patients With Complicated Intra Abdominal Infections) | Phase 3 | Completed | 364 | Kuching · Terengganu | 2005-10 – 2007-01 |
+| [NCT03217136](https://clinicaltrials.gov/study/NCT03217136) | MK-7625A Plus Metronidazole Versus Meropenem in Pediatric Participants With Complicated Intra-Abdominal Infection (cIAI) (MK-7625A-035) | Phase 2 | Completed | 94 | Universiti Kebangsaan Malaya Medical Centre ( Site 1101) · Hospital Pulau Pinang ( Site 1102) · University Malaya Medical Centre. ( Site 1100) | 2018-04-03 – 2020-03-16 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-metronidazole-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Pendaftaran tempatan menunjukkan ubat ini dipasarkan, dengan 28 lesen sah (23 produk bahan tunggal dan 5 produk kombinasi). Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Contoh produk bahan tunggal:
@@ -94,6 +110,31 @@ Pendaftaran tempatan menunjukkan ubat ini dipasarkan, dengan 28 lesen sah (23 pr
 Jadual di atas menyenaraikan 5 daripada 28 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-metronidazole-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Metronidazole, data mengandungi 28 pendaftaran: 28 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 5 |
+| Pemegang pendaftaran | B.BRAUN MEDICAL INDUSTRIES SDN. BHD. | 2 |
+| Pemegang pendaftaran | DYNAPHARM (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | PHARMANIAGA MANUFACTURING BERHAD | 2 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 10 nilai lain | 13 |
+| Kategori produk NPRA | PRESCRIPTION | 25 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Kategori produk NPRA | VETERINARY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 26 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 28 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-metronidazole-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -118,11 +159,13 @@ Untuk maklumat amaran dan kontraindikasi lain, sila rujuk sisipan pakej.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 28 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

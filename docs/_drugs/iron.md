@@ -77,6 +77,25 @@ Setakat ini tiada literatur berkaitan yang tersedia untuk indikasi yang diramalk
 
 ---
 
+<!-- review:begin my-lt-20261225-iron-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Iron sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT04505514](https://clinicaltrials.gov/study/NCT04505514) | Single Dose Intravenous Iron Isomaltoside in Combination With Oral Iron vs Oral Iron Monotherapy in Patients With Anemia After Postpartum Haemorrhage | Phase 4 | Unknown | 60 | University of Malaya Medical Centre | 2020-08-01 – 2022-12-31 |
+| [NCT02876835](https://clinicaltrials.gov/study/NCT02876835) | Anemia Studies in Chronic Kidney Disease: Erythropoiesis Via a Novel Prolyl Hydroxylase Inhibitor Daprodustat-Non-Dialysis (ASCEND-ND) | Phase 3 | Completed | 3872 | GSK Investigational Site | 2016-09-27 – 2021-04-19 |
+| [NCT02879305](https://clinicaltrials.gov/study/NCT02879305) | Anemia Studies in Chronic Kidney Disease: Erythropoiesis Via a Novel Prolyl Hydroxylase Inhibitor Daprodustat-Dialysis (ASCEND-D) | Phase 3 | Completed | 2964 | GSK Investigational Site | 2016-09-28 – 2020-11-09 |
+| [NCT03029208](https://clinicaltrials.gov/study/NCT03029208) | Anemia Studies in Chronic Kidney Disease (CKD): Erythropoiesis Via a Novel Prolyl Hydroxylase Inhibitor (PHI) Daprodustat-in Incident Dialysis (ASCEND… | Phase 3 | Completed | 312 | GSK Investigational Site | 2017-05-11 – 2020-09-24 |
+| [NCT03616132](https://clinicaltrials.gov/study/NCT03616132) | A First-in-Man Study to Evaluate the Feasibility and Safety of Sirolimus-eluting Iron Bioresorbable Coronary Scaffold System | N/A | Unknown | 15 | Institut Jantung Negara · University Malaya Medical Centre | 2018-03-28 – 2023-03-30 |
+| [NCT04291222](https://clinicaltrials.gov/study/NCT04291222) | Feasibility, Efficacy and Safety of IBS ® for Implantaiton in the PDA in Duct-dependent Cyanotic CHD | N/A | Unknown | 10 | Institut Jantung Negara | 2018-12-11 – 2021-08 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 6 rekod ditemui; 6 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-iron-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Status pasaran: dipasarkan. Lesen yang direkodkan merangkumi produk bahan tunggal dan produk gabungan; ada yang telah tamat tempoh (bilangan dan status semasa terdapat dalam Gambaran Ringkas). Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Senarai lima lesen bahan tunggal utama:
@@ -108,6 +127,34 @@ Jadual di atas menyenaraikan 5 daripada 79 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-iron-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Iron, data mengandungi 79 pendaftaran: 76 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | GNC LIVEWELL MALAYSIA SDN. BHD. | 5 |
+| Pemegang pendaftaran | RANGE PHARMA SDN. BHD. | 4 |
+| Pemegang pendaftaran | ZUELLIG PHARMA SDN. BHD. | 4 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 3 |
+| Pemegang pendaftaran | NG CHUAN HENG | 3 |
+| Pemegang pendaftaran | UNISON NUTRACEUTICALS SDN. BHD. | 3 |
+| Pemegang pendaftaran | 44 nilai lain | 54 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 40 |
+| Kategori produk NPRA | NON PRESCRIPTION | 12 |
+| Kategori produk NPRA | VETERINARY | 9 |
+| Kategori produk NPRA | PRESCRIPTION | 7 |
+| Kategori produk NPRA | NATURAL PRODUCT | 4 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 4 |
+| Jenis pendaftaran | PRODUCT APPROVED | 72 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 76 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-iron-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -141,6 +188,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Tiada lesen dibatalkan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-12 | Bilangan pendaftaran: “Sebanyak 80 lesen direkodkan, kesemuanya sah (30 produk bahan tunggal ” → “Lesen yang direkodkan merangkumi produk bahan tunggal dan produk gabun” | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 76 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 6 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

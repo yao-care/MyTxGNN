@@ -90,6 +90,24 @@ Walau bagaimanapun, **arah kesan masih tidak pasti**. Literatur melaporkan vasku
 | [15853915](https://pubmed.ncbi.nlm.nih.gov/15853915/) | 2005 | Ulasan | Scand J Immunol | Imunologi vaskulitis kulit yang berkaitan dengan etanercept dan infliximab. |
 | [19648728](https://pubmed.ncbi.nlm.nih.gov/19648728/) | 2009 | Laporan kes | Dermatology | Herpes zoster tersebar yang menyerupai vaskulitis reumatoid pada pesakit RA yang menggunakan etanercept. |
 
+<!-- review:begin my-lt-20261225-etanercept-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Etanercept sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02092467](https://clinicaltrials.gov/study/NCT02092467) | Safety Study Of Tofacitinib Versus Tumor Necrosis Factor (TNF) Inhibitor In Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 4372 | Hospital Raja Permaisuri Bainun · Sarawak General Hospital · Hospital Selayang, Department of Medicine | 2014-03-14 – 2020-07-22 |
+| [NCT01331837](https://clinicaltrials.gov/study/NCT01331837) | A Study of Tocilizumab in Comparison to Etanercept in Participants With Rheumatoid Arthritis and Cardiovascular Disease Risk Factors | Phase 4 | Completed | 3080 | Hospital Raja Permaisuri Bainun · Hospital Pulau Pinang · Sunway Medical Centre dan 3 pusat lagi | 2011-08-02 – 2016-03-25 |
+| [NCT01578850](https://clinicaltrials.gov/study/NCT01578850) | Study Conducted in Subjects With Rheumatoid Arthritis Who Have Moderate to Severe Disease Activity Despite Methotrexate Therapy With or Without Other… | Phase 4 | Completed | 491 | Hopsital Putrajaya [Medicine] · Queen Elizabeth Hospital · University Malaysia Medical Centre | 2012-07 – 2015-03 |
+| [NCT00422227](https://clinicaltrials.gov/study/NCT00422227) | Study Comparing Etanercept With Usual DMARD Therapy in Subjects With Rheumatoid Arthritis in the Asia Pacific Region | Phase 4 | Completed | 300 | Ipoh, Perak · Kuala Lumpur · Pulau Pinang dan 2 pusat lagi | 2007-06 – 2009-03 |
+| [NCT01764997](https://clinicaltrials.gov/study/NCT01764997) | An Evaluation of Sarilumab Plus Methotrexate Compared to Etanercept Plus Methotrexate in RA Patients Not Responding to Adalimumab Plus Methotrexate | Phase 3 | Terminated | 776 | Investigational Site Number 458012 · Investigational Site Number 458014 · Investigational Site Number 458001 dan 4 pusat lagi | 2013-04 – 2015-01 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 5 rekod ditemui; 5 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-etanercept-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -125,6 +143,24 @@ Literatur yang diperoleh melaporkan vaskulitis kulit, nefropati, jangkitan (term
 Sila rujuk sisipan pek (package insert) untuk maklumat amaran dan kontraindikasi yang lengkap.
 
 ---
+
+<!-- review:begin my-lf-20261225-etanercept-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Etanercept, data mengandungi 8 pendaftaran: 5 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | BIOCON SDN BHD | 3 |
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 2 |
+| Kategori produk NPRA | BIOLOGICS | 5 |
+| Jenis pendaftaran | PRODUCT APPROVED | 3 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 5 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-etanercept-1 -->
 
 ## Kesimpulan dan Langkah Seterusnya
 
@@ -164,6 +200,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Selain itu, produk ini tidak berdaftar di Malaysia" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 5 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

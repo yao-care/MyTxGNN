@@ -70,6 +70,29 @@ Pada masa ini tiada ujian klinikal berdaftar yang berkaitan dengan distrofi reti
 
 Pada masa ini tiada literatur berkaitan yang tersedia.
 
+<!-- review:begin my-lt-20261225-paliperidone-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Paliperidone sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01527305](https://clinicaltrials.gov/study/NCT01527305) | A Study to Evaluate the Effectiveness and Safety of Paliperidone Palmitate in Subjects With Acute Schizophrenia | Phase 4 | Completed | 212 | Johor Bahru · Kuala Lumpur · Tanjong Rambutan | 2012-06-22 – 2013-12-31 |
+| [NCT00946985](https://clinicaltrials.gov/study/NCT00946985) | 28-30 Month Study Comparing Paliperidone Palmitate With Oral Risperidone for Treating Adults Diagnosed With Schizophrenia Within the Past 5 Years | Phase 4 | Terminated | 163 | Johor Bahru · Kuala Lumpur | 2009-06 – 2010-03 |
+| [NCT00490971](https://clinicaltrials.gov/study/NCT00490971) | A Study to Evaluate the Effectiveness and Safety of Extended-Release (ER) Paliperidone Compared With Placebo in Delaying the Recurrence of Symptoms in… | Phase 3 | Completed | 768 | Kuala Lumpur | 2006-05 – 2010-04 |
+| [NCT01193153](https://clinicaltrials.gov/study/NCT01193153) | A Study to Evaluate the Efficacy of Paliperidone Palmitate in the Prevention of Relapse of the Symptoms of Schizoaffective Disorder | Phase 3 | Completed | 667 | Alor Star · Ipoh · Kota Bharu dan 3 pusat lagi | 2010-09 – 2013-10 |
+| [NCT00590577](https://clinicaltrials.gov/study/NCT00590577) | Effectiveness and Safety of 3 Fixed Doses (25 mg eq., 100 mg eq., and 150 mg eq.) of Paliperidone Palmitate in Patients With Schizophrenia | Phase 3 | Completed | 652 | Johor Bahru · Kota Bharu · Kuala Lumpur dan 1 pusat lagi | 2007-03 – 2008-03 |
+| [NCT01051531](https://clinicaltrials.gov/study/NCT01051531) | A Safety, Tolerability, and Treatment Response Study of Paliperidone Palmitate Administered to Patients With Schizophrenia | Phase 3 | Completed | 546 | Johor Bahru · Kota Bharu · Kota Kinabalu dan 4 pusat lagi | 2010-04-22 – 2013-05-17 |
+| [NCT00412373](https://clinicaltrials.gov/study/NCT00412373) | Evaluation of Effectiveness and Safety of Flexible-dose Paliperidone Extended Release in Patients With Schizoaffective Disorder. | Phase 3 | Completed | 307 | Ipoh · Kota Kinabalu · Kuala Lumpur dan 1 pusat lagi | 2006-12 – 2008-06 |
+| [NCT02713282](https://clinicaltrials.gov/study/NCT02713282) | A Study of Transition to the Paliperidone Palmitate 3-Month Formulation In Participants With Schizophrenia Previously Stabilized on the Paliperidone P… | Phase 3 | Completed | 306 | Ipoh · Johor Bahru · Kuala Lumpur | 2016-04-28 – 2018-03-26 |
+| [NCT01559272](https://clinicaltrials.gov/study/NCT01559272) | A Study to Assess the Pharmacokinetics, Safety, and Tolerability of Paliperidone Palmitate in Patients With Schizophrenia | Phase 1 | Completed | 328 | Johor Bahru · Kuala Lumpur · Perak | 2008-02-21 – 2014-05-24 |
+| [NCT01150448](https://clinicaltrials.gov/study/NCT01150448) | A Safety and Pharmacokinetic Study of Paliperidone Palmitate in Patients With Schizophrenia | Phase 1 | Completed | 212 | Kuala Lumpur | 2007-09 – 2009-06 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 10 rekod ditemui; 10 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-paliperidone-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -85,6 +108,25 @@ Pada masa ini tiada literatur berkaitan yang tersedia.
 Jadual di atas menyenaraikan 5 daripada 19 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-paliperidone-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Paliperidone, data mengandungi 19 pendaftaran: 19 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | JOHNSON & JOHNSON SDN. BHD. | 13 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 3 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 3 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 13 |
+| Kategori produk NPRA | PRESCRIPTION | 6 |
+| Jenis pendaftaran | PRODUCT APPROVED | 19 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 19 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-paliperidone-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -125,6 +167,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Ubat ini tidak didaftarkan di Malaysia, dan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Invega (paliperidone) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7b8e5b26-b9e4-4704-921b-3c3c0d159916) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 19 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 10 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

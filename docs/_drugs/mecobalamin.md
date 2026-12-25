@@ -87,6 +87,30 @@ Jadual di atas menyenaraikan 5 daripada 17 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-mecobalamin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Mecobalamin, data mengandungi 17 pendaftaran: 17 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | EISAI (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 2 |
+| Pemegang pendaftaran | AV MANUFACTURING SDN.BHD | 2 |
+| Pemegang pendaftaran | Noripharma Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | GoodScience Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | NOVA LABORATORIES SDN. BHD. | 1 |
+| Pemegang pendaftaran | 6 nilai lain | 6 |
+| Kategori produk NPRA | NON PRESCRIPTION | 15 |
+| Kategori produk NPRA | PRESCRIPTION | 1 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 17 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 17 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-mecobalamin-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Interaksi Ubat** (13 interaksi direkodkan):
@@ -114,6 +138,19 @@ Maklumat amaran dan kontraindikasi daripada sisip pek tidak tersedia. Sila rujuk
 - Data mekanisme tindakan (MOA) daripada DrugBank
 - Carian literatur dan percubaan klinikal untuk mecobalamin dalam kolangitis sklerosis
 - Penilaian status pendaftaran dan laluan pemberian yang diperlukan untuk indikasi baharu
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 17 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

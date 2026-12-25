@@ -81,6 +81,22 @@ Pada masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 | [39681779](https://pubmed.ncbi.nlm.nih.gov/39681779/) | 2025 | Kajian farmakokinetik | Clin Pharmacokinet | Farmakokinetik populasi meropenem dalam orang dewasa pelbagai umur dan rejimen dos optimum |
 | [33857030](https://pubmed.ncbi.nlm.nih.gov/33857030/) | 2021 | Kajian in vitro | J Bone Joint Surg Am | Kestabilan terma dan pelepasan meropenem serta antibiotik lain daripada simen tulang PMMA |
 
+<!-- review:begin my-lt-20261225-meropenem-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Meropenem sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT07004049](https://clinicaltrials.gov/study/NCT07004049) | Optimising TREATment for Severe Gram-Negative Bacterial Infections | Phase 4 | Recruiting | 600 | Queen Elizabeth I · Queen Elizabeth II · Miri Sarawak Hospital dan 2 pusat lagi | 2025-04-21 – 2028-12-31 |
+| [NCT01499290](https://clinicaltrials.gov/study/NCT01499290) | Compare Ceftazidime-Avibactam + Metronidazole Versus Meropenem for Hospitalized Adults With Complicated Intra-Abdominal Infections | Phase 3 | Completed | 493 | Research Site | 2012-03 – 2014-04 |
+| [NCT03217136](https://clinicaltrials.gov/study/NCT03217136) | MK-7625A Plus Metronidazole Versus Meropenem in Pediatric Participants With Complicated Intra-Abdominal Infection (cIAI) (MK-7625A-035) | Phase 2 | Completed | 94 | Universiti Kebangsaan Malaya Medical Centre ( Site 1101) · Hospital Pulau Pinang ( Site 1102) · University Malaya Medical Centre. ( Site 1100) | 2018-04-03 – 2020-03-16 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-meropenem-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Status pasaran: dipasarkan. Terdapat sekurang-kurangnya 25 lesen sah (semuanya produk ingredien tunggal); lima yang utama disenaraikan di bawah. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
@@ -98,6 +114,29 @@ Status pasaran: dipasarkan. Terdapat sekurang-kurangnya 25 lesen sah (semuanya p
 Jadual di atas menyenaraikan 5 daripada 29 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-meropenem-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Meropenem, data mengandungi 29 pendaftaran: 29 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 4 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 4 |
+| Pemegang pendaftaran | AVERROES PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | HOVID BERHAD | 2 |
+| Pemegang pendaftaran | MARUBENI PHARMACEUTICALS MALAYSIA SDN. BHD. | 2 |
+| Pemegang pendaftaran | KOMEDIC SDN BHD | 2 |
+| Pemegang pendaftaran | 7 nilai lain | 13 |
+| Kategori produk NPRA | PRESCRIPTION | 27 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 29 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 29 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-meropenem-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -124,11 +163,13 @@ Skor ramalan sangat tinggi (0,9992), tetapi tiada ujian klinikal dan tiada kajia
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: meropenem prescribing information, Civica, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b0075b72-c3cc-f844-e053-2a95a90a417f) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 29 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

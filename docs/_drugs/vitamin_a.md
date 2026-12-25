@@ -95,6 +95,20 @@ Namun, "penyakit perinatal" ialah kategori yang sangat luas. Bukti yang ada meny
 
 ---
 
+<!-- review:begin my-lt-20261225-vitamin_a-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Vitamin A sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00936091](https://clinicaltrials.gov/study/NCT00936091) | Effects of Vitamin A Supplementation on Intestinal Parasitic Reinfections | N/A | Completed | 250 | National school of Pos Betau | 2007-05 – 2008-08 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-vitamin_a-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Data yang dikumpulkan menunjukkan pendaftaran vitamin A ialah **produk gabungan** (multivitamin, minyak hati ikan kod, dll.). Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Tiada pendaftaran produk vitamin A bahan tunggal. Senarai di bawah ialah contoh sahaja, dan tiada teks indikasi diluluskan direkodkan.
@@ -129,6 +143,31 @@ Lesen produk gabungan ini tidak boleh digunakan untuk menggambarkan status kelul
 
 ---
 
+<!-- review:begin my-lf-20261225-vitamin_a-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Vitamin A, data mengandungi 176 pendaftaran: 164 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 14 |
+| Pemegang pendaftaran | DYNAPHARM (M) SDN. BHD. | 8 |
+| Pemegang pendaftaran | DUOPHARMA MANUFACTURING (BANGI) SDN. BHD. | 6 |
+| Pemegang pendaftaran | STELLAR BIO SDN BHD | 6 |
+| Pemegang pendaftaran | GNC LIVEWELL MALAYSIA SDN. BHD. | 6 |
+| Pemegang pendaftaran | WINWA MEDICAL SDN. BHD. | 5 |
+| Pemegang pendaftaran | 81 nilai lain | 119 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 158 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Kategori produk NPRA | VETERINARY | 2 |
+| Kategori produk NPRA | NON PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 164 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 164 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-vitamin_a-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi Ubat**: 68 interaksi direkodkan. Yang utama ialah tahap **Major** dengan retinoid (isotretinoin, acitretin, tretinoin) dan tetrasiklin (doksisiklin, tetrasiklin, minosiklin, omadasiklin, demeklosiklin, eravasiklin, oksitetrasiklin, sarekilin). Tahap **Moderate** termasuk bexarotene, kolestiramin, kolesevelam, kolestipol, sevelamer dan selpercatinib; orlistat ialah tahap Minor.
@@ -161,6 +200,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-12-01 | „Data yang dikumpulkan menunjukkan sekurang-kurangnya 166 pendaftaran sah, **kesemuanya pro…“ → Data yang dikumpulkan menunjukkan pendaftaran vitamin A ialah **produk gabungan** (multivi… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-01 | „Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di bawah ialah contoh sahaja, dan tiada teks indikasi diluluskan direkodkan. | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 164 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

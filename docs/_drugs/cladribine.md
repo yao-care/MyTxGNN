@@ -91,6 +91,24 @@ Cladribine ialah ubat antineoplastik (analog nukleosida purin) yang digunakan da
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-cladribine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Cladribine, data mengandungi 2 pendaftaran: 2 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MERCK SDN. BHD. | 1 |
+| Pemegang pendaftaran | NOVUGEN ONCOLOGY SDN. BHD. | 1 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 2 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-cladribine-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Interaksi Ubat**: Sebanyak 100 interaksi direkodkan. Interaksi tahap Major yang utama termasuk:
@@ -114,6 +132,19 @@ Ramalan ini hanya berdasarkan model (L5) tanpa sebarang ujian klinikal atau pene
 - Ujian sitotoksisiti in vitro dalam titisan sel rabdomiosarkoma, termasuk penilaian ekspresi dCK dan 5'-nukleotidase
 - Amaran dan kontraindikasi daripada sisipan pembungkusan NPRA untuk saringan keselamatan
 - Data praklinikal atau klinikal awal yang mengkaji penyakit ini secara langsung
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 2 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

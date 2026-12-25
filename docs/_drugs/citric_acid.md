@@ -96,6 +96,29 @@ Jadual di atas menyenaraikan 5 daripada 29 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-citric_acid-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Citric Acid, data mengandungi 29 pendaftaran: 29 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Haleon Malaysia Sdn. Bhd. | 4 |
+| Pemegang pendaftaran | WINWA MEDICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | Noripharma Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 1 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 1 |
+| Pemegang pendaftaran | 17 nilai lain | 17 |
+| Kategori produk NPRA | NON PRESCRIPTION | 26 |
+| Kategori produk NPRA | NATURAL PRODUCT | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 29 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 29 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-citric_acid-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Interaksi Ubat** (15 interaksi direkodkan):
@@ -116,6 +139,19 @@ Ramalan ini tidak disokong oleh sebarang percubaan klinikal atau kajian yang men
 - Kajian praklinikal atau klinikal yang menyasarkan penyakit perut secara khusus, dengan definisi populasi dan hasil yang jelas
 - Semakan amaran dan kontraindikasi daripada sisipan pakej yang diluluskan oleh NPRA
 - Penilaian risiko interaksi dengan antasid yang mengandungi aluminium dan antibiotik kuinolon
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 29 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

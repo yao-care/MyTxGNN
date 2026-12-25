@@ -62,6 +62,30 @@ Sindrom yang diramalkan ialah sindrom perkembangan yang sangat jarang berlaku (k
 
 Skor TxGNN yang sangat tinggi (0.9961) hanyalah ramalan model. Kebolehpercayaan biologinya rendah dan belum disahkan.
 
+<!-- review:begin my-lt-20261225-upadacitinib-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Upadacitinib sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT03104400](https://clinicaltrials.gov/study/NCT03104400) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Participants With Psoriatic Arthritis Who Have an Inadequate Response to at L… | Phase 3 | Completed | 1705 | Hospital Raja Permaisuri Bainun /ID# 161099 · Hospital Tuanku Ja afar /ID# 161096 | 2017-04-27 – 2024-09-09 |
+| [NCT02629159](https://clinicaltrials.gov/study/NCT02629159) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Adults With Rheumatoid Arthritis Who Are on a Stable Dose of Methotrexate and… | Phase 3 | Active Not Recruiting | 1629 | Hospital Raja Perempuan Zainab II /ID# 157862 · Hospital Selayang /ID# 156756 · Hospital Umum Sarawak /ID# 142990 dan 2 pusat lagi | 2015-12-01 – 2027-09-30 |
+| [NCT02819635](https://clinicaltrials.gov/study/NCT02819635) | A Study to Evaluate the Safety and Efficacy of Upadacitinib (ABT-494) for Induction and Maintenance Therapy in Participants With Moderately to Severel… | Phase 2/3 | Completed | 1302 | Hospital Sultanah Bahiyah /ID# 151687 · Universiti Kebangsaan Malaysia (UKM) Medical Centre /ID# 151689 · Hospital Ampang /ID# 151298 dan 1 pusat lagi | 2016-09-26 – 2021-12-13 |
+| [NCT03006068](https://clinicaltrials.gov/study/NCT03006068) | A Study to Evaluate the Long-Term Safety and Efficacy of Upadacitinib (ABT-494) in Participants With Ulcerative Colitis (UC) | Phase 3 | Active Not Recruiting | 950 | Hospital Sultanah Bahiyah /ID# 152310 · Hospital Ampang /ID# 152311 · Universiti Kebangsaan Malaysia (UKM) Medical Centre /ID# 152313 dan 1 pusat lagi | 2017-01-31 – 2027-07 |
+| [NCT03569293](https://clinicaltrials.gov/study/NCT03569293) | Evaluation of Upadacitinib in Adolescent and Adult Patients With Moderate to Severe Atopic Dermatitis (Eczema) | Phase 3 | Completed | 912 | Queen Elizabeth Hospital /ID# 204379 · Hospital Raja Permaisuri Bainun /ID# 204375 · Hospital Selayang /ID# 204378 | 2018-08-13 – 2025-10-10 |
+| [NCT03345823](https://clinicaltrials.gov/study/NCT03345823) | A Maintenance and Long-Term Extension Study of the Efficacy and Safety of Upadacitinib (ABT-494) in Participants With Crohn's Disease Who Completed th… | Phase 3 | Active Not Recruiting | 747 | Duplicate_Hospital Sultanah Bahiyah /ID# 201317 · Universiti Sains Malaysia /ID# 200101 · Universiti Kebangsaan Malaysia (UKM) Medical Centre /ID# 170780 | 2018-03-21 – 2027-09 |
+| [NCT03738397](https://clinicaltrials.gov/study/NCT03738397) | A Study to Compare Safety and Efficacy of Upadacitinib to Dupilumab in Adult Participants With Moderate to Severe Atopic Dermatitis | Phase 3 | Completed | 673 | Hospital Sultan Ismail /ID# 211037 · Hospital Pakar Sultanah Fatimah /ID# 210185 · UKM Medical Centre /ID# 209178 dan 3 pusat lagi | 2019-02-21 – 2020-12-09 |
+| [NCT03345836](https://clinicaltrials.gov/study/NCT03345836) | A Study of the Efficacy and Safety of Upadacitinib (ABT-494) in Participants With Moderately to Severely Active Crohn's Disease Who Have Inadequately… | Phase 3 | Completed | 624 | Hospital Sultanah Bahiyah /ID# 202627 · Universiti Kebangsaan Malaysia (UKM) Medical Centre /ID# 170778 | 2017-11-29 – 2021-08-11 |
+| [NCT03345849](https://clinicaltrials.gov/study/NCT03345849) | A Study of the Efficacy and Safety of Upadacitinib in Participants With Moderately to Severely Active Crohn's Disease Who Have Inadequately Responded… | Phase 3 | Completed | 526 | Hospital Sultanah Bahiyah /ID# 202626 · Universiti Sains Malaysia /ID# 200102 · Universiti Kebangsaan Malaysia (UKM) Medical Centre /ID# 170773 | 2017-12-07 – 2022-01-13 |
+| [NCT03653026](https://clinicaltrials.gov/study/NCT03653026) | A Study of the Efficacy and Safety of Upadacitinib (ABT-494) in Participants With Moderately to Severely Active Ulcerative Colitis | Phase 3 | Completed | 522 | Universiti Kebangsaan Malaysia (UKM) Medical Centre /ID# 207662 · Duplicate_Uni Malaya MC /ID# 208936 | 2018-12-06 – 2021-01-14 |
+| [NCT04195698](https://clinicaltrials.gov/study/NCT04195698) | Open-Label Extension Study of Upadacitinib in Adult Participants With Moderate to Severe Atopic Dermatitis | Phase 3 | Completed | 475 | Hospital Sultan Ismail /ID# 218881 · Hospital Pakar Sultanah Fatimah /ID# 218877 · Hospital Putrajaya /ID# 218880 dan 3 pusat lagi | 2020-01-15 – 2023-09-11 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 11 rekod ditemui; 11 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-upadacitinib-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -89,15 +113,33 @@ Skor TxGNN yang sangat tinggi (0.9961) hanyalah ramalan model. Kebolehpercayaan 
 
 ---
 
+<!-- review:begin my-lf-20261225-upadacitinib-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Upadacitinib, data mengandungi 3 pendaftaran: 3 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ABBVIE SDN BHD | 3 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 3 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-upadacitinib-1 -->
+
 <!-- review:begin log -->
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 3 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 11 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

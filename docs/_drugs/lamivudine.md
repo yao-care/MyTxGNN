@@ -89,6 +89,24 @@ Setakat ini tiada ujian klinikal berkaitan didaftarkan.
 
 ---
 
+<!-- review:begin my-lt-20261225-lamivudine-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Lamivudine sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT03675815](https://clinicaltrials.gov/study/NCT03675815) | Body Composition Sub-study of the D2EFT Trial | Phase 4 | Completed | 155 | Univerity of Malaya Medical Centre | 2019-12-05 – 2024-01-15 |
+| [NCT00410202](https://clinicaltrials.gov/study/NCT00410202) | Entecavir Plus Adefovir Combination Therapy Versus Entecavir Monotherapy vs Therapy With Adefovir Plus Lamivudine for Chronic Hepatitis B Infected Sub… | Phase 3 | Completed | 629 | Local Institution | 2008-03 – 2012-07 |
+| [NCT00076336](https://clinicaltrials.gov/study/NCT00076336) | Telbivudine Versus Lamivudine in Adults With Decompensated Chronic Hepatitis B and Evidence of Cirrhosis | Phase 3 | Completed | 232 | Novartis | 2003-12 |
+| [NCT02263079](https://clinicaltrials.gov/study/NCT02263079) | A Study of Pegylated Interferon Alfa-2A in Combination With Lamivudine or Entecavir Compared With Untreated Control Group in Children With Hepatitis B… | Phase 3 | Completed | 62 | University Malaya Medical Center; Department of Paediatrics | 2014-06-16 – 2020-01-29 |
+| [NCT00013897](https://clinicaltrials.gov/study/NCT00013897) | A Comparison of BMS-232632 With Efavirenz, Each in Combination With Zidovudine-Lamivudine | Phase 3 | Completed | – | Hosp Kuala Lumpur · Univ of Malaya Med Ctr | 2001-02 – 2003-04 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 5 rekod ditemui; 5 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-lamivudine-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Data yang dikumpulkan merekodkan 30 pendaftaran. Daripada jumlah itu, 16 ialah produk bahan tunggal dan 14 ialah produk kombinasi. Jadual di bawah hanya menyenaraikan 5 pendaftaran bahan tunggal. Rekod tidak mengandungi teks indikasi yang diluluskan atau bentuk dos.
@@ -108,6 +126,30 @@ Jadual di atas menyenaraikan 5 daripada 30 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-lamivudine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Lamivudine, data mengandungi 30 pendaftaran: 29 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | HOVID BERHAD | 6 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 6 |
+| Pemegang pendaftaran | GLAXOSMITHKLINE PHARMACEUTICAL SDN. BHD. | 5 |
+| Pemegang pendaftaran | CAMBER LABORATORIES SDN. BHD. | 4 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | ZULAT PHARMACY SDN. BHD. | 1 |
+| Pemegang pendaftaran | 5 nilai lain | 5 |
+| Kategori produk NPRA | PRESCRIPTION | 21 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 8 |
+| Jenis pendaftaran | PRODUCT APPROVED | 26 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 29 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-lamivudine-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -136,11 +178,13 @@ Amaran utama dan kontraindikasi daripada sisipan bungkusan tidak tersedia. Sila 
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 29 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

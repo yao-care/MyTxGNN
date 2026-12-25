@@ -103,6 +103,29 @@ Senarai ini menunjukkan 5 daripada 13 lesen.
 
 ---
 
+<!-- review:begin my-lf-20261225-ferrous_sulfate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ferrous Sulfate, data mengandungi 13 pendaftaran: 13 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ABBOTT LABORATORIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | Janipro (M) Sdn Bhd | 1 |
+| Pemegang pendaftaran | Biotropics Malaysia Berhad | 1 |
+| Pemegang pendaftaran | QUANTUM UPSTREAM SDN. BHD. | 1 |
+| Pemegang pendaftaran | BLACKMORES (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | 5 nilai lain | 5 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 10 |
+| Kategori produk NPRA | NON PRESCRIPTION | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 13 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 13 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ferrous_sulfate-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisipan pakej untuk maklumat keselamatan.
@@ -121,6 +144,19 @@ Tiada percubaan klinikal atau literatur yang mengkaji penyakit yang diramalkan i
 - Data mekanisme tindakan (MOA) yang terperinci
 - Amaran, kontraindikasi dan maklumat interaksi ubat daripada sisipan pakej NPRA
 - Pengesahan sama ada terdapat produk bahan tunggal yang berdaftar di Malaysia
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 13 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

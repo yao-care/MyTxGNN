@@ -78,6 +78,20 @@ Buat masa ini tiada literatur berkaitan untuk indikasi ini.
 
 ---
 
+<!-- review:begin my-lt-20261225-cefuroxime-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Cefuroxime sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT04212078](https://clinicaltrials.gov/study/NCT04212078) | Intracameral Levofloxacin (0.5%) vs Intracameral Cefuroxime | Phase 1/2 | Unknown | 138 | UKM Medical Centre | 2019-07-29 – 2022-10 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-cefuroxime-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Nama produk dalam jadual di bawah menunjukkan bentuk suntikan, tablet dan serbuk suspensi oral. Bilangan dan status pendaftaran semasa terdapat dalam Gambaran Ringkas dan jadual pendaftaran di bawah. Teks indikasi yang diluluskan dan bentuk dos tidak terdapat dalam rekod yang dikumpulkan. Senarai di bawah ialah lima pendaftaran contoh dan bukan senarai penuh.
@@ -103,6 +117,30 @@ Jadual di atas menyenaraikan 5 daripada 39 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-cefuroxime-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Cefuroxime, data mengandungi 39 pendaftaran: 39 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | SANDOZ PRODUCTS MALAYSIA SDN. BHD. | 6 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 5 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 3 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 3 |
+| Pemegang pendaftaran | PHARMANIAGA MANUFACTURING BERHAD | 2 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 2 |
+| Pemegang pendaftaran | 10 nilai lain | 18 |
+| Kategori produk NPRA | PRESCRIPTION | 33 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 6 |
+| Jenis pendaftaran | PRODUCT APPROVED | 34 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 5 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 39 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-cefuroxime-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -141,6 +179,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: cefuroxime sodium prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0a145288-733a-4966-b7ae-dc96eb103d8c) |
 | 2026-12-01 | „Cefuroxime mempunyai 39 pendaftaran yang sah di Malaysia (suntikan, tablet, kapsul dan ser…“ → Nama produk dalam jadual di bawah menunjukkan bentuk suntikan, tablet dan serbuk suspensi … | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 39 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

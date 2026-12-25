@@ -110,6 +110,26 @@ Dua penerbitan yang diperoleh untuk osteoartritis (PMID 34745498 tentang suntika
 
 ---
 
+<!-- review:begin my-lf-20261225-tretinoin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Tretinoin, data mengandungi 4 pendaftaran: 4 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | Galderma Malaysia Sdn Bhd | 1 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | THE ZYFAS MEDICAL CO., | 1 |
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 1 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 4 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-tretinoin-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang dikaitkan dengan kontraindikasi dalam graf pengetahuan** (bukan teks label): terbakar matahari, gangguan kebimbangan, gangguan neurotik, gangguan distimik, penyakit buah pinggang, pankreatitis, penyakit hati, penyakit pundi hempedu, kegagalan jantung kongestif, insufisiensi adrenokortikal/penyakit Addison, penyakit Crohn dan penyakit radang usus, ekzema atopik, osteoporosis, gangguan psikotik dan mental, mikosis fungoides serta limfoma sel T kutaneus primer, diabetes mellitus dan ketoasidosis diabetik.
@@ -154,6 +174,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "dan tretinoin tidak berdaftar di Malaysia" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: tretinoin prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9c4ae9d9-c2a0-4995-a27a-e3f0f0284db9) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 4 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

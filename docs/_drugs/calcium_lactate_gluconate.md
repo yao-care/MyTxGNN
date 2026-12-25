@@ -84,6 +84,26 @@ Jadual di atas menyenaraikan 5 daripada 6 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
 
+<!-- review:begin my-lf-20261225-calcium_lactate_gluconate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Calcium Lactate Gluconate, data mengandungi 6 pendaftaran: 6 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | WINWA MEDICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | HOVID BERHAD | 2 |
+| Pemegang pendaftaran | THE ZYFAS MEDICAL CO., | 1 |
+| Pemegang pendaftaran | STADPHARM SDN. BHD. | 1 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 5 |
+| Kategori produk NPRA | NON PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 6 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 6 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-calcium_lactate_gluconate-1 -->
+
 ## Pertimbangan Keselamatan
 
 Kalsium berlebihan boleh memburukkan hiperkalsemia dan kecederaan buah pinggang, iaitu ciri utama sindrom kalsium-alkali. Penggunaan ubat ini untuk keadaan tersebut berpotensi menjadi kontraindikasi. Ini ialah penilaian berdasarkan mekanisme dan bukan teks label.
@@ -102,6 +122,19 @@ Sila rujuk sisipan pembungkusan untuk maklumat keselamatan yang lengkap.
 - Amaran dan kontraindikasi daripada sisipan pembungkusan yang diluluskan oleh NPRA
 - Semakan keselamatan klinikal yang menjelaskan sama ada ubat ini bertentangan dengan keadaan ini
 - Sebarang kajian yang secara langsung menilai ubat ini dalam sindrom kalsium-alkali sebelum pertimbangan lanjut
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 6 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

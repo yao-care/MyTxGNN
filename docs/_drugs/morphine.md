@@ -77,6 +77,26 @@ Kebanyakan literatur yang diperoleh bersifat tidak langsung. Kajian rawak pada 2
 | [16967674](https://pubmed.ncbi.nlm.nih.gov/16967674/) | 2006 | Ulasan | J Calif Dent Assoc | Ubat oral, infusi dan suntikan dalam diagnosis pembezaan kesakitan orofasial |
 | [21691691](https://pubmed.ncbi.nlm.nih.gov/21691691/) | 2011 | Kohort | Rev Assoc Med Bras | Pendekatan terapeutik dalam 56 pesakit sindrom kesakitan pascapembedahan belakang gagal |
 
+<!-- review:begin my-lt-20261225-morphine-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Morphine sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02523846](https://clinicaltrials.gov/study/NCT02523846) | Patient Re-education vs. Background Morphine to IV-PCA in Patient With Unsatisfactory Analgesia Post Laparotomy | Phase 4 | Unknown | 160 | Sultanah Bahiyah Hospital | 2015-08 |
+| [NCT06479655](https://clinicaltrials.gov/study/NCT06479655) | Compare the Efficacy and Outcome Between Fentanyl and Morphine as Analgo-sedation in Mechanically Ventilated Patients | Phase 4 | Recruiting | 116 | Hospital Universiti Sains Malaysia | 2024-07-15 – 2025-12-30 |
+| [NCT06010056](https://clinicaltrials.gov/study/NCT06010056) | PCA Ketamine-Morphine VS PCA Morphine as Post-Operative Analgesia in Colorectal Surgery. | Phase 4 | Completed | 60 | Universiti Kebangsaan Malaysia Medical Centre | 2018-04-05 – 2019-04-04 |
+| [NCT06021717](https://clinicaltrials.gov/study/NCT06021717) | PCA Ketamine-Morphine VS PCA Morphine as Post-Operative Analgesia in Colorectal Surgery | Phase 4 | Completed | 60 | Universiti Kebangsaan Malaysia Medical Centre | 2018-04-05 – 2019-04-04 |
+| [NCT07452705](https://clinicaltrials.gov/study/NCT07452705) | Small Study Comparing Two Pain Medicines in Teenagers for Pain Control After Scoliosis Corrective Surgery. | N/A | Not Yet Recruiting | 114 | University Malaya Medical Centre | 2026-02-02 – 2028-01-30 |
+| [NCT02586454](https://clinicaltrials.gov/study/NCT02586454) | Analgesic Efficacy of Transmuscular Quadratus Lumborum in Patients Undergoing Total Abdominal Hysterectomy | N/A | Completed | 64 | Hospital Kuala Lumpur | 2015-11 – 2017-01 |
+| [NCT02014714](https://clinicaltrials.gov/study/NCT02014714) | Single Dose Morphine and Fentanyl Added to Intrathecal Mixture on Orthopedics Patients With Undiagnosed Obstructive Sleep Apnea | Phase 1 | Unknown | 40 | University Malaya Medical Centre | 2013-12 – 2014-06 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 7 rekod ditemui; 7 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-morphine-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Morfin mempunyai 6 lesen yang sah dan berstatus dipasarkan di Malaysia. Status semasa setiap lesen terdapat dalam jadual di bawah dan Gambaran Keseluruhan.
@@ -100,6 +120,27 @@ Morfin mempunyai 6 lesen yang sah dan berstatus dipasarkan di Malaysia. Status s
 Jadual di atas menyenaraikan 5 daripada 6 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-morphine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Morphine, data mengandungi 6 pendaftaran: 6 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 2 |
+| Pemegang pendaftaran | PHARMANIAGA LIFESCIENCE SDN. BHD. | 1 |
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 1 |
+| Pemegang pendaftaran | IMEKS PHARMA SDN. BHD. | 1 |
+| Pemegang pendaftaran | Medicell Pharmaceutical(malaysia) Sdn.bhd | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 6 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 6 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-morphine-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -135,6 +176,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
 | 2026-12-01 | „Tiada lesen dibatalkan.“ → Status semasa setiap lesen terdapat dalam jadual di bawah dan Gambaran Keseluruhan. | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 6 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 7 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

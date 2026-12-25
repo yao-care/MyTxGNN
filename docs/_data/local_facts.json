@@ -21,12 +21,13 @@
   "items_current": 14602
  },
  "reviews": {
-  "records": 1156,
-  "pages": 746,
-  "public_pages_with_records": 656,
+  "records": 2276,
+  "pages": 873,
+  "public_pages_with_records": 783,
   "by_action": {
    "correct": 443,
-   "mechanism": 713
+   "mechanism": 713,
+   "section": 1120
   }
  },
  "fhir": {
@@ -40,7 +41,7 @@
    "l": "L5",
    "lt": 1245,
    "lv": 1192,
-   "r": 2,
+   "r": 4,
    "i": "Malformasi esofagus tidak sindromik"
   },
   {
@@ -49,7 +50,7 @@
    "l": "L5",
    "lt": 924,
    "lv": 899,
-   "r": 1,
+   "r": 3,
    "i": "Displasia akromesomelik jenis Campailla Martinelli"
   },
   {
@@ -58,7 +59,7 @@
    "l": "L5",
    "lt": 530,
    "lv": 516,
-   "r": 1,
+   "r": 3,
    "i": "biotin metabolic disease"
   },
   {
@@ -67,7 +68,7 @@
    "l": "L5",
    "lt": 486,
    "lv": 466,
-   "r": 2,
+   "r": 3,
    "i": "biotin metabolic disease"
   },
   {
@@ -76,7 +77,7 @@
    "l": "N/A",
    "lt": 378,
    "lv": 364,
-   "r": 0,
+   "r": 2,
    "i": ""
   },
   {
@@ -85,7 +86,7 @@
    "l": "L5",
    "lt": 372,
    "lv": 362,
-   "r": 1,
+   "r": 2,
    "i": "Dispepsia"
   },
   {
@@ -94,7 +95,7 @@
    "l": "L5",
    "lt": 325,
    "lv": 317,
-   "r": 0,
+   "r": 2,
    "i": "Rintangan hormon tiroid akibat mutasi pada reseptor hormon tiroid beta"
   },
   {
@@ -103,7 +104,7 @@
    "l": "L5",
    "lt": 314,
    "lv": 304,
-   "r": 2,
+   "r": 3,
    "i": "acne (disease)"
   }
  ],
@@ -162,35 +163,8 @@
    "l": "L5",
    "lt": 6,
    "lv": 6,
-   "r": 4,
+   "r": 6,
    "i": "severe nonproliferative diabetic retinopathy"
-  },
-  {
-   "t": "Lacosamide",
-   "u": "/drugs/lacosamide/",
-   "l": "L5",
-   "lt": 7,
-   "lv": 7,
-   "r": 4,
-   "i": "manic bipolar affective disorder"
-  },
-  {
-   "t": "Acetazolamide",
-   "u": "/drugs/acetazolamide/",
-   "l": "L5",
-   "lt": 3,
-   "lv": 3,
-   "r": 3,
-   "i": "demam panas malignan akibat senaman"
-  },
-  {
-   "t": "Acetic Acid",
-   "u": "/drugs/acetic-acid/",
-   "l": "L5",
-   "lt": 7,
-   "lv": 7,
-   "r": 3,
-   "i": "Gangguan pasca-bakteria"
   },
   {
    "t": "Aflibercept",
@@ -198,17 +172,44 @@
    "l": "L5",
    "lt": 8,
    "lv": 8,
-   "r": 3,
+   "r": 5,
    "i": "esotropia"
   },
   {
-   "t": "Albutrepenonacog Alfa",
-   "u": "/drugs/albutrepenonacog-alfa/",
+   "t": "Allopurinol",
+   "u": "/drugs/allopurinol/",
+   "l": "L5",
+   "lt": 11,
+   "lv": 11,
+   "r": 5,
+   "i": "Porfiria hepatik"
+  },
+  {
+   "t": "Ampicillin",
+   "u": "/drugs/ampicillin/",
+   "l": "L5",
+   "lt": 18,
+   "lv": 18,
+   "r": 5,
+   "i": "Laringitis"
+  },
+  {
+   "t": "Anastrozole",
+   "u": "/drugs/anastrozole/",
    "l": "L5",
    "lt": 4,
    "lv": 4,
-   "r": 3,
-   "i": "Penyakit von Willebrand palsu"
+   "r": 5,
+   "i": "neuroblastoma"
+  },
+  {
+   "t": "Apixaban",
+   "u": "/drugs/apixaban/",
+   "l": "L5",
+   "lt": 32,
+   "lv": 30,
+   "r": 5,
+   "i": "Migrain"
   }
  ],
  "example": {
@@ -217,203 +218,167 @@
   "l": "L1",
   "lt": 58,
   "lv": 56,
-  "r": 0,
+  "r": 1,
   "i": "Bronkitis"
  },
  "recent_reviews": [
   {
-   "t": "Tenofovir Alafenamide Fumarate",
-   "u": "/drugs/tenofovir-alafenamide-fumarate/",
-   "s": "Dipadam: tajuk laporan bertindih",
-   "d": "2026-12-22"
+   "t": "Zinc Gluconate",
+   "u": "/drugs/zinc-gluconate/",
+   "s": "Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zidovudine",
+   "u": "/drugs/zidovudine/",
+   "s": "Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Warfarin Sodium",
+   "u": "/drugs/warfarin-sodium/",
+   "s": "Ujian berdaftar di Malaysia: 10 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vortioxetine Hydrobromide",
+   "u": "/drugs/vortioxetine-hydrobromide/",
+   "s": "Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vonoprazan",
+   "u": "/drugs/vonoprazan/",
+   "s": "Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamin E",
+   "u": "/drugs/vitamin-e/",
+   "s": "Ujian berdaftar di Malaysia: 9 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamin B1",
+   "u": "/drugs/vitamin-b1/",
+   "s": "Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
    "t": "Vitamin A",
    "u": "/drugs/vitamin-a/",
-   "s": "„Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di…",
-   "d": "2026-12-01"
+   "s": "Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinorelbine",
+   "u": "/drugs/vinorelbine/",
+   "s": "Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
    "t": "Vincristine",
    "u": "/drugs/vincristine/",
-   "s": "„Ketiga-tiga pendaftaran ialah produk satu bahan aktif dan semuanya sah.“ → Pendaftaran dalam jadual di atas…",
-   "d": "2026-12-01"
+   "s": "Ujian berdaftar di Malaysia: 10 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Vinblastine",
-   "u": "/drugs/vinblastine/",
-   "s": "„Menurut data tempatan, status pasaran ialah dipasarkan dan terdapat 1 lesen yang sah.“ → Bilangan dan status…",
-   "d": "2026-12-01"
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "Ujian berdaftar di Malaysia: 4 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Valbenazine",
-   "u": "/drugs/valbenazine/",
-   "s": "„Menurut data tempatan, valbenazine berstatus dipasarkan dengan 1 lesen sah dan tiada lesen…“ → Bilangan dan…",
-   "d": "2026-12-01"
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tolvaptan",
-   "u": "/drugs/tolvaptan/",
-   "s": "„Lesen yang dikumpulkan ialah 6 pendaftaran produk tunggal yang sah, semuanya oleh Otsuka P…“ → Pendaftaran…",
-   "d": "2026-12-01"
+   "t": "Velpatasvir",
+   "u": "/drugs/velpatasvir/",
+   "s": "Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tobramycin",
-   "u": "/drugs/tobramycin/",
-   "s": "„Semua lesen berstatus sah dan dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd. Dua …“ → Lesen dalam…",
-   "d": "2026-12-01"
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Theophylline",
-   "u": "/drugs/theophylline/",
-   "s": "„Semua 8 pendaftaran ialah produk tunggal-bahan dan berstatus sah.“ → Pendaftaran yang direkodkan ialah…",
-   "d": "2026-12-01"
+   "t": "Valsartan",
+   "u": "/drugs/valsartan/",
+   "s": "Ujian berdaftar di Malaysia: 4 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Terbutaline",
-   "u": "/drugs/terbutaline/",
-   "s": "„Terbutaline berstatus dipasarkan di Malaysia dengan 15 lesen sah dan tiada lesen dibatalka…“ → Bilangan dan…",
-   "d": "2026-12-01"
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tegafur",
-   "u": "/drugs/tegafur/",
-   "s": "„Ketiga-tiga lesen yang sah ialah produk gabungan; tiada lesen produk bahan tunggal.“ → Lesen dalam jadual di…",
-   "d": "2026-12-01"
+   "t": "Upadacitinib",
+   "u": "/drugs/upadacitinib/",
+   "s": "Ujian berdaftar di Malaysia: 11 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Streptokinase",
-   "u": "/drugs/streptokinase/",
-   "s": "„Status: sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan Gambaran Keseluruhan Pa…",
-   "d": "2026-12-01"
+   "t": "Turoctocog Alfa Pegol",
+   "u": "/drugs/turoctocog-alfa-pegol/",
+   "s": "Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Sirolimus",
-   "u": "/drugs/sirolimus/",
-   "s": "„Sirolimus ialah perencat mTOR yang sudah dipasarkan di Malaysia.“ → Sirolimus ialah perencat mTOR; status…",
-   "d": "2026-12-01"
+   "t": "Turoctocog Alfa",
+   "u": "/drugs/turoctocog-alfa/",
+   "s": "Ujian berdaftar di Malaysia: 10 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Simoctocog Alfa",
-   "u": "/drugs/simoctocog-alfa/",
-   "s": "„Kesemua pendaftaran adalah produk satu bahan aktif, berstatus sah, dan dipasarkan oleh Pha…“ → Pendaftaran…",
-   "d": "2026-12-01"
+   "t": "Trimethoprim",
+   "u": "/drugs/trimethoprim/",
+   "s": "Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Selumetinib",
-   "u": "/drugs/selumetinib/",
-   "s": "„Kedua-dua pendaftaran adalah sah dan untuk produk bahan tunggal.“ → Pendaftaran dalam jadual di atas ialah…",
-   "d": "2026-12-01"
+   "t": "Trastuzumab Emtansine",
+   "u": "/drugs/trastuzumab-emtansine/",
+   "s": "Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Salmeterol",
-   "u": "/drugs/salmeterol/",
-   "s": "„Menurut data yang dikumpulkan untuk laporan ini, status pasaran salmeterol di Malaysia ial…“ → Bilangan dan…",
-   "d": "2026-12-01"
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "Ujian berdaftar di Malaysia: 4 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Ritonavir",
-   "u": "/drugs/ritonavir/",
-   "s": "„Jumlah pendaftaran ialah 12, semuanya sah.“ → Bilangan dan status pendaftaran semasa terdapat dalam Gambaran…",
-   "d": "2026-12-01"
+   "t": "Trastuzumab",
+   "u": "/drugs/trastuzumab/",
+   "s": "Ujian berdaftar di Malaysia: 11 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Risankizumab",
-   "u": "/drugs/risankizumab/",
-   "s": "„Keempat-empat pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Riluzole",
-   "u": "/drugs/riluzole/",
-   "s": "„Namun, ia bersifat spekulatif: kecacatan struktur perkembangan saraf tidak dijangka ak…“ → Namun, ia…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ranibizumab",
-   "u": "/drugs/ranibizumab/",
-   "s": "„Status: sah, produk tunggal.“ → Produk tunggal. Status semasa setiap pendaftaran terdapat dalam jadual di…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ramipril",
-   "u": "/drugs/ramipril/",
-   "s": "„Jumlah pendaftaran ialah 8 (semuanya produk tunggal dan sah).“ → Pendaftaran yang direkodkan ialah produk…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Procaine Benzylpenicillin",
-   "u": "/drugs/procaine-benzylpenicillin/",
-   "s": "„Ketiga-tiga lesen berstatus sah.“ → Status semasa setiap pendaftaran terdapat dalam jadual di atas dan…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Prednisolone Acetate",
-   "u": "/drugs/prednisolone-acetate/",
-   "s": "„Nota: Semua 6 lesen sah.“ → Nota: Status semasa setiap pendaftaran terdapat dalam jadual di atas dan…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Potassium Chloride",
-   "u": "/drugs/potassium-chloride/",
-   "s": "„Semuanya berstatus sah dan tiada yang dibatalkan.“ → Status semasa setiap pendaftaran terdapat dalam…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Pitavastatin",
-   "u": "/drugs/pitavastatin/",
-   "s": "„Ketiga-tiga pendaftaran ialah produk bahan tunggal yang sah.“ → Pendaftaran dalam jadual di atas ialah…",
-   "d": "2026-12-01"
+   "t": "Tranexamic Acid",
+   "u": "/drugs/tranexamic-acid/",
+   "s": "Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian)",
+   "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Vitamin A",
-   "u": "/drugs/vitamin-a/",
-   "s": "„Senarai di bawah ialah contoh sahaja (5 daripada 166), dan tiada teks indikasi diluluskan …“ → Senarai di…",
-   "d": "2026-12-01"
+   "t": "Zanamivir",
+   "u": "/drugs/zanamivir/",
+   "s": "Dipadam: \"ubat ini dipasarkan di Malaysia (1 lesen sah daripada 1), tetapi\"",
+   "d": "2026-11-05"
   },
   {
-   "t": "Vincristine",
-   "u": "/drugs/vincristine/",
-   "s": "„Ketiga-tiga pendaftaran ialah produk satu bahan aktif dan semuanya sah.“ → Pendaftaran dalam jadual di atas…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vinblastine",
-   "u": "/drugs/vinblastine/",
-   "s": "„Menurut data tempatan, status pasaran ialah dipasarkan dan terdapat 1 lesen yang sah.“ → Bilangan dan status…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Valbenazine",
-   "u": "/drugs/valbenazine/",
-   "s": "„Menurut data tempatan, valbenazine berstatus dipasarkan dengan 1 lesen sah dan tiada lesen…“ → Bilangan dan…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tolvaptan",
-   "u": "/drugs/tolvaptan/",
-   "s": "„Lesen yang dikumpulkan ialah 6 pendaftaran produk tunggal yang sah, semuanya oleh Otsuka P…“ → Pendaftaran…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tobramycin",
-   "u": "/drugs/tobramycin/",
-   "s": "„Semua lesen berstatus sah dan dipegang oleh Novartis Corporation (Malaysia) Sdn. Bhd. Dua …“ → Lesen dalam…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Theophylline",
-   "u": "/drugs/theophylline/",
-   "s": "„Semua 8 pendaftaran ialah produk tunggal-bahan dan berstatus sah.“ → Pendaftaran yang direkodkan ialah…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Terbutaline",
-   "u": "/drugs/terbutaline/",
-   "s": "„Terbutaline berstatus dipasarkan di Malaysia dengan 15 lesen sah dan tiada lesen dibatalka…“ → Bilangan dan…",
-   "d": "2026-12-01"
+   "t": "Andexanet Alfa",
+   "u": "/drugs/andexanet-alfa/",
+   "s": "Dipadam: \"Ubat ini juga tidak berdaftar di Malaysia\"",
+   "d": "2026-11-05"
   }
  ],
  "files": {

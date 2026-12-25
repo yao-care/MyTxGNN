@@ -68,6 +68,21 @@ Pada masa ini tiada percubaan klinikal berkaitan yang didaftarkan.
 
 Pada masa ini tiada literatur berkaitan yang tersedia.
 
+<!-- review:begin my-lt-20261225-cholecalciferol-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Cholecalciferol sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02389179](https://clinicaltrials.gov/study/NCT02389179) | Determination of Vitamin D Dose to Maintain Sufficiency Amongst Indian and Malay Women in the Tropics | Phase 4 | Unknown | 150 | University of Malaya Medical Centre | 2014-08 – 2016-07 |
+| [NCT01646437](https://clinicaltrials.gov/study/NCT01646437) | The International Polycap Study 3 (TIPS-3) | Phase 3 | Completed | 7793 | Universiti Teknologi MARA (UiTM) | 2012-06 – 2021-08-30 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 2 rekod ditemui; 2 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-cholecalciferol-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Data tempatan merekodkan 899 lesen yang sah, termasuk 72 produk bahan tunggal. Lesen produk kombinasi tidak digunakan untuk menerangkan status produk bahan tunggal. Teks indikasi dan bentuk dosej tidak direkodkan dalam data tempatan. Contoh produk bahan tunggal:
@@ -85,6 +100,33 @@ Data tempatan merekodkan 899 lesen yang sah, termasuk 72 produk bahan tunggal. L
 Jadual di atas menyenaraikan 5 daripada 924 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-cholecalciferol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Cholecalciferol, data mengandungi 924 pendaftaran: 899 masih sah dan 2 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | YANLING NATURAL HYGIENE SDN. BHD. | 43 |
+| Pemegang pendaftaran | STELLAR BIO SDN BHD | 36 |
+| Pemegang pendaftaran | EXCEL HERBAL INDUSTRIES SDN. BHD. | 30 |
+| Pemegang pendaftaran | EUROBIO SDN BHD | 17 |
+| Pemegang pendaftaran | NOVA LABORATORIES SDN. BHD. | 16 |
+| Pemegang pendaftaran | Esprit Care Sdn. Bhd. | 16 |
+| Pemegang pendaftaran | 255 nilai lain | 741 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 891 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Kategori produk NPRA | NON PRESCRIPTION | 2 |
+| Kategori produk NPRA | VETERINARY | 2 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 898 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 899 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-cholecalciferol-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -109,11 +151,13 @@ Sila rujuk sisipan pakej untuk amaran dan kontraindikasi yang lengkap.
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-11-20; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 899 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 2 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

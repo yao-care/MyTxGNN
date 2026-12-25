@@ -76,6 +76,25 @@ Pada masa ini tiada literatur berkaitan tersedia.
 
 ---
 
+<!-- review:begin my-lt-20261225-telmisartan-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Telmisartan sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00153101](https://clinicaltrials.gov/study/NCT00153101) | Effectiveness and Safety of Ramipril Alone Compared With Telmisartan Alone and in Combination With Ramipril in Patients at High Risk for Cardiovascula… | Phase 4 | Completed | 31546 | 502.373.0733 Boehringer Ingelheim Investigational Site · 502.373.0736 Boehringer Ingelheim Investigational Site · 502.373.2707 Boehringer Ingelheim Investigational Site dan 5 pusat lagi | 2001-11 |
+| [NCT00153023](https://clinicaltrials.gov/study/NCT00153023) | 1 Year Trial Telmisartan 80 mg Versus Valsartan 160 mg in Hypertensive Type 2 Diabetic Patients With Overt Nephropathy | Phase 4 | Completed | 885 | Penang General Hospital · Hospital Ipoh · University Sains Malaysia dan 3 pusat lagi | 2003-04 – 2005-12 |
+| [NCT00865020](https://clinicaltrials.gov/study/NCT00865020) | Efficacy and Safety of Aliskiren 300 mg Compared to Telmisartan 80 mg After 1 Week of Treatment Withdrawal | Phase 4 | Completed | 822 | Investigative Site | 2009-03 – 2010-06 |
+| [NCT02699645](https://clinicaltrials.gov/study/NCT02699645) | Triple Therapy Prevention of Recurrent Intracerebral Disease EveNts Trial | Phase 3 | Completed | 1671 | University Kebangsaan Malaysia Medical Centre · Hospital Queen Elizabeth · Hospital Universiti Sains Malaysia dan 2 pusat lagi | 2017-09-28 – 2025-08-27 |
+| [NCT00239369](https://clinicaltrials.gov/study/NCT00239369) | Telmisartan80/HCTZ25 Versus Telmisartan80/HCTZ12.5 in Hypertension Not Responding to Telmisartan80/HCTZ12.5 | Phase 3 | Completed | 713 | Boehringer Ingelheim Investigational Site | 2005-10 – 2006-08 |
+| [NCT00267943](https://clinicaltrials.gov/study/NCT00267943) | Open-label Follow-up Trial of Fixed Dose Combination of Telmisartan + Hydrochlorothiazide in Hypertensive Patients | Phase 3 | Completed | 639 | Boehringer Ingelheim Investigational Site | 2006-01 – 2007-01 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 6 rekod ditemui; 6 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-telmisartan-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Berikut ialah 5 pendaftaran produk telmisartan tunggal untuk manusia. Teks indikasi yang diluluskan tidak terdapat dalam data yang dikumpulkan. Pendaftaran ini merangkumi produk tunggal (termasuk satu produk veterinar untuk kucing, Semintra MAL20076059HAR) dan produk kombinasi (bilangan semasa dalam Gambaran Ringkas).
@@ -107,6 +126,30 @@ Jadual di atas menyenaraikan 5 daripada 62 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-telmisartan-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Telmisartan, data mengandungi 62 pendaftaran: 62 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | GENPHARMA SDN. BHD | 8 |
+| Pemegang pendaftaran | BOEHRINGER INGELHEIM (MALAYSIA) SDN. BHD. | 8 |
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 6 |
+| Pemegang pendaftaran | SYNERRV SDN BHD | 4 |
+| Pemegang pendaftaran | ACCORD HEALTHCARE SDN.BHD. | 4 |
+| Pemegang pendaftaran | Eucogen Pharma Sdn. Bhd. | 4 |
+| Pemegang pendaftaran | 13 nilai lain | 28 |
+| Kategori produk NPRA | PRESCRIPTION | 49 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 12 |
+| Kategori produk NPRA | VETERINARY | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 62 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 62 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-telmisartan-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -159,6 +202,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
 | 2026-11-24 | Bilangan pendaftaran: “Berikut ialah 5 daripada 59 pendaftaran produk telmisartan tunggal unt” → “Berikut ialah 5 pendaftaran produk telmisartan tunggal untuk manusia.” | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-24 | Bilangan pendaftaran: “Daripada 59 pendaftaran, 32 ialah produk tunggal (termasuk satu produk” → “Pendaftaran ini merangkumi produk tunggal (termasuk satu produk veteri” | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 62 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 6 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

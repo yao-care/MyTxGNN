@@ -69,6 +69,20 @@ Setakat ini tiada ujian klinikal berkaitan yang didaftarkan.
 |------|-----|------|------|---------|
 | [26525480](https://pubmed.ncbi.nlm.nih.gov/26525480/) | 2015 | Kajian semula | Vestnik otorinolaringologii | Membincangkan rawatan batuk akut berkaitan influenza dan jangkitan virus pernafasan akut (ARVI); batuk boleh menjadi produktif dengan perkumuhan kahak yang jelas. Bukan kajian langsung mengenai penyakit rongga hidung. |
 
+<!-- review:begin my-lt-20261225-ambroxol_hydrochloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Ambroxol Hydrochloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT05663905](https://clinicaltrials.gov/study/NCT05663905) | Efficacy of Intravenous Amboxol Hydrochloride as an Adjunct Therapy for Severe Pneumonia in Critically Ill Patients | Phase 4 | Completed | 32 | Hospital Canselor Tuanku Muhriz UKM (HCTM) | 2023-01-07 – 2023-10-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-ambroxol_hydrochloride-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -86,6 +100,28 @@ Jadual di atas menyenaraikan 5 daripada 23 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 Terdapat 23 lesen dalam rekod tempatan; 22 sah dan 1 dibatalkan. Hanya 5 yang utama disenaraikan di atas.
+
+<!-- review:begin my-lf-20261225-ambroxol_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ambroxol Hydrochloride, data mengandungi 23 pendaftaran: 22 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 4 |
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 3 |
+| Pemegang pendaftaran | SUNWARD PHARMACEUTICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | PRIME PHARMACEUTICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | XEPA-SOUL PATTINSON (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | 8 nilai lain | 8 |
+| Kategori produk NPRA | NON PRESCRIPTION | 22 |
+| Jenis pendaftaran | PRODUCT APPROVED | 22 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 22 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ambroxol_hydrochloride-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -114,6 +150,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-12 | Bilangan pendaftaran: “20 pendaftaran** dengan NPRA Malaysia dan disahkan” → “22 pendaftaran** dengan NPRA Malaysia (21 sah) dan disahkan” | Tiada lagi selepas laporan dijana semula (2026-11-16: The report was regenerated on 2026-11-16 with new predictions; this sentence is no longer on the page; asalnya: Dibetulkan) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 22 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -77,6 +77,31 @@ Setakat ini tiada literatur berkaitan yang tersedia untuk adenokarsinoma mukinus
 
 ---
 
+<!-- review:begin my-lt-20261225-gemcitabine-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Gemcitabine sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT02807636](https://clinicaltrials.gov/study/NCT02807636) | Study of Atezolizumab as Monotherapy and in Combination With Platinum-Based Chemotherapy in Participants With Untreated Locally Advanced or Metastatic… | Phase 3 | Completed | 1213 | Hospital Kuala Lumpur · University Malaya Medical Centre | 2016-06-30 – 2024-02-12 |
+| [NCT04003636](https://clinicaltrials.gov/study/NCT04003636) | Pembrolizumab (MK-3475) Plus Gemcitabine/Cisplatin Versus Placebo Plus Gemcitabine/Cisplatin for First-Line Advanced and/or Unresectable Biliary Tract… | Phase 3 | Completed | 1069 | Hospital Sultan Ismail ( Site 0772) · University Malaya Medical Centre ( Site 0770) · Hospital Pulau Pinang ( Site 0773) dan 3 pusat lagi | 2019-09-24 – 2025-04-01 |
+| [NCT06841354](https://clinicaltrials.gov/study/NCT06841354) | A Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) as Monotherapy and in Combination With Pembrolizumab (MK-3475) in Participants With Triple-Negat… | Phase 3 | Recruiting | 1000 | National Cancer Institute ( Site 5401) · Sarawak General Hospital ( Site 5400) · Pantai Hospital Kuala Lumpur ( Site 5402) dan 1 pusat lagi | 2025-03-16 – 2030-05-18 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT04700124](https://clinicaltrials.gov/study/NCT04700124) | Perioperative Enfortumab Vedotin (EV) Plus Pembrolizumab (MK-3475) Versus Neoadjuvant Chemotherapy for Cisplatin-Eligible Muscle Invasive Bladder Canc… | Phase 3 | Active Not Recruiting | 808 | University Malaya Medical Centre ( Site 0352) · Hospital Pulau Pinang ( Site 0355) · Sarawak General Hospital ( Site 0351) dan 1 pusat lagi | 2021-04-21 – 2028-05-18 |
+| [NCT03425643](https://clinicaltrials.gov/study/NCT03425643) | Efficacy and Safety of Pembrolizumab (MK-3475) With Platinum Doublet Chemotherapy as Neoadjuvant/Adjuvant Therapy for Participants With Resectable Sta… | Phase 3 | Completed | 797 | Sarawak General Hospital ( Site 0782) · University Malaya Medical Centre ( Site 0781) | 2018-04-24 – 2026-10-15 |
+| [NCT03088540](https://clinicaltrials.gov/study/NCT03088540) | Study of REGN 2810 Compared to Platinum-Based Chemotherapies in Participants With Metastatic Non-Small Cell Lung Cancer (NSCLC) | Phase 3 | Completed | 712 | Clinical Study Site · Clinical Study Site #1 · Clinical Study Site #2 | 2017-05-29 – 2025-04-18 |
+| [NCT06459180](https://clinicaltrials.gov/study/NCT06459180) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) Monotherapy Versus Treatment of Physician's Choice as Second-line Treatment for Participants With… | Phase 3 | Active Not Recruiting | 686 | University Malaya Medical Centre ( Site 3102) · Sunway Medical Centre ( Site 3105) · Pantai Hospital Kuala Lumpur ( Site 3100) dan 1 pusat lagi | 2024-07-24 – 2028-06-15 |
+| [NCT05382299](https://clinicaltrials.gov/study/NCT05382299) | Study of Sacituzumab Govitecan-hziy Versus Treatment of Physician's Choice in Patients With Previously Untreated Locally Advanced Inoperable or Metast… | Phase 3 | Active Not Recruiting | 623 | Hospital Pulau Pinang · Hospital Sultan Ismail · Hospital Kuala Lumpur dan 4 pusat lagi | 2022-07-20 – 2028-07 |
+| [NCT06467357](https://clinicaltrials.gov/study/NCT06467357) | Phase 3 Study of T-DXd and Rilvegostomig Versus SoC in Advanced HER2-expressing Biliary Tract Cancer | Phase 3 | Recruiting | 620 | Research Site | 2024-08-12 – 2029-05-16 |
+| [NCT04241185](https://clinicaltrials.gov/study/NCT04241185) | Efficacy and Safety of Pembrolizumab (MK-3475) in Combination With Chemoradiotherapy (CRT) Versus CRT Alone in Muscle-invasive Bladder Cancer (MIBC) (… | Phase 3 | Active Not Recruiting | 520 | Hospital Universiti Sains Malaysia ( Site 0237) · Hospital Pulau Pinang ( Site 0239) · Hospital Kuala Lumpur ( Site 0238) dan 1 pusat lagi | 2020-05-19 – 2031-11-01 |
+| [NCT07076121](https://clinicaltrials.gov/study/NCT07076121) | A Study Comparing Navlimetostat (BMS-986504) in Combination With Nab-paclitaxel and Gemcitabine Versus Placebo in Combination With Nab-paclitaxel and… | Phase 2/3 | Active Not Recruiting | 470 | Local Institution - 0258 · Local Institution - 0256 · Local Institution - 0257 | 2025-10-23 – 2029-05-03 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 21 rekod ditemui; 12 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-gemcitabine-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Teks indikasi yang diluluskan tidak tersedia dalam data yang dikumpulkan untuk laporan ini. Senarai di bawah menunjukkan 5 daripada 16 pendaftaran.
@@ -108,6 +133,28 @@ Jadual di atas menyenaraikan 5 daripada 16 pendaftaran NPRA bagi ubat ini.
 | Perlindungan Pengendalian | Perlu mematuhi peraturan pengendalian ubat sitotoksik |
 
 ---
+
+<!-- review:begin my-lf-20261225-gemcitabine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Gemcitabine, data mengandungi 16 pendaftaran: 16 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | FRESENIUS KABI MALAYSIA SDN. BHD | 4 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 3 |
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 3 |
+| Pemegang pendaftaran | CAMBER LABORATORIES SDN. BHD. | 2 |
+| Pemegang pendaftaran | JETPHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | NVS REGULATORY SERVICES SDN BHD | 1 |
+| Pemegang pendaftaran | 1 nilai lain | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 16 |
+| Jenis pendaftaran | PRODUCT APPROVED | 16 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 16 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-gemcitabine-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -154,11 +201,13 @@ Ramalan lain dalam kedudukan teratas (tiada tahap bukti melebihi L3):
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 16 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 12 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

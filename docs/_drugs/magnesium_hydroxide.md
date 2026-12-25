@@ -111,6 +111,30 @@ Jadual di atas menyenaraikan 1 daripada 46 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-magnesium_hydroxide-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Magnesium Hydroxide, data mengandungi 46 pendaftaran: 45 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | WINWA MEDICAL SDN. BHD. | 8 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 3 |
+| Pemegang pendaftaran | Y.S.P. INDUSTRIES (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | HOE PHARMACEUTICALS SDN. BHD. | 2 |
+| Pemegang pendaftaran | DYNAPHARM (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 20 nilai lain | 24 |
+| Kategori produk NPRA | NON PRESCRIPTION | 35 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 10 |
+| Jenis pendaftaran | PRODUCT APPROVED | 42 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 45 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-magnesium_hydroxide-1 -->
+
 ## Pertimbangan Keselamatan
 
 Maklumat amaran utama dan kontraindikasi daripada sisipan pakej belum diperoleh. Sila rujuk sisipan pakej untuk maklumat keselamatan yang sahih.
@@ -144,6 +168,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Bilangan pendaftaran: “Daripada 41 pendaftaran NPRA, hanya 1 ialah produk bahan tunggal.” → “Kebanyakan pendaftaran NPRA ialah produk kombinasi, dan produk bahan t” | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 45 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

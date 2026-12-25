@@ -88,6 +88,29 @@ Jadual di atas menyenaraikan 5 daripada 170 pendaftaran NPRA bagi ubat ini.
 
 Senarai ini mungkin tidak lengkap bagi produk bahan tunggal; 6 lagi produk bahan tunggal turut berdaftar.
 
+<!-- review:begin my-lf-20261225-ferrous_fumarate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ferrous Fumarate, data mengandungi 170 pendaftaran: 164 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | EXCEL HERBAL INDUSTRIES SDN. BHD. | 14 |
+| Pemegang pendaftaran | NOVA LABORATORIES SDN. BHD. | 10 |
+| Pemegang pendaftaran | BLACKMORES (MALAYSIA) SDN. BHD. | 7 |
+| Pemegang pendaftaran | HOVID BERHAD | 6 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 6 |
+| Pemegang pendaftaran | GNC LIVEWELL MALAYSIA SDN. BHD. | 6 |
+| Pemegang pendaftaran | 66 nilai lain | 115 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 148 |
+| Kategori produk NPRA | NON PRESCRIPTION | 16 |
+| Jenis pendaftaran | PRODUCT APPROVED | 164 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 164 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ferrous_fumarate-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Hubungan kontraindikasi dalam graf pengetahuan** (bukan teks label produk): graf pengetahuan merekodkan hubungan kontraindikasi dengan penyakit berikut, antaranya:
@@ -118,6 +141,19 @@ Ramalan ini hanya berdasarkan model dan tidak disokong oleh sebarang percubaan k
 - Data mekanisme tindakan terperinci daripada DrugBank
 - Bukti praklinikal atau klinikal yang mengkaji secara langsung malformasi esofagus bukan sindromik
 - Penilaian kesesuaian laluan pemberian dan kesamaan dengan indikasi asal
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 164 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

@@ -79,6 +79,22 @@ Penerbitan berikut dikesan semasa carian, tetapi tiada satu pun mengkaji malform
 | [35034195](https://pubmed.ncbi.nlm.nih.gov/35034195/) | 2022 | Kohort | European Journal of Applied Physiology | Tindak balas kompensasi terhadap peningkatan kelainan mekanikal dalam COPD semasa tidur |
 | [37691104](https://pubmed.ncbi.nlm.nih.gov/37691104/) | 2023 | Laporan kes | Journal of Medical Case Reports | Penyakit saluran udara kecil dalam sindrom pasca-COVID-19 |
 
+<!-- review:begin my-lt-20261225-formoterol_fumarate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Formoterol Fumarate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00242775](https://clinicaltrials.gov/study/NCT00242775) | Comparison of the Efficacy/Safety of Symbicort® Turbuhaler®,Seretide™ Diskus™ 50/500 µg & Terbutaline Turbuhaler® 0.4 mg | Phase 3 | Completed | 2100 | Research Site | 2005-05 – 2006-05 |
+| [NCT00796653](https://clinicaltrials.gov/study/NCT00796653) | Safety and Efficacy of BI 1744 CL in Patients With Chronic Obstructive Pulmonary Disease II | Phase 3 | Completed | 937 | 1222.14.5701 Boehringer Ingelheim Investigational Site · 1222.14.5703 Boehringer Ingelheim Investigational Site · 1222.14.5702 Boehringer Ingelheim Investigational Site | 2009-01 |
+| [NCT00793624](https://clinicaltrials.gov/study/NCT00793624) | Safety and Efficacy of BI 1744 CL in Patients With Chronic Obstructive Pulmonary Disease I | Phase 3 | Completed | 906 | 1222.13.3103 Boehringer Ingelheim Investigational Site · 1222.13.3101 Boehringer Ingelheim Investigational Site · 1222.13.3102 Boehringer Ingelheim Investigational Site dan 1 pusat lagi | 2009-02 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-formoterol_fumarate-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Pada masa ini terdapat 18 lesen yang direkodkan, dengan 1 lesen produk tunggal sah, 16 lesen produk kombinasi sah dan 1 lesen dibatalkan. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Satu-satunya lesen produk tunggal ditunjukkan di bawah; lesen produk kombinasi tidak menggambarkan kelulusan formoterol sebagai bahan tunggal.
@@ -92,6 +108,27 @@ Pada masa ini terdapat 18 lesen yang direkodkan, dengan 1 lesen produk tunggal s
 Jadual di atas menyenaraikan 1 daripada 18 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-formoterol_fumarate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Formoterol Fumarate, data mengandungi 18 pendaftaran: 17 masih sah dan 1 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | ASTRAZENECA SDN. BHD. | 6 |
+| Pemegang pendaftaran | Orient Europharma (M) Sdn Bhd | 5 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | Glenmark Pharmaceuticals (Malaysia) Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | CIPLA MALAYSIA SDN BHD | 1 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 12 |
+| Kategori produk NPRA | PRESCRIPTION | 5 |
+| Jenis pendaftaran | PRODUCT APPROVED | 17 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 17 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-formoterol_fumarate-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -114,11 +151,13 @@ Ramalan ini hanya berasaskan skor model. Tiada ujian klinikal atau kajian yang m
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 17 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

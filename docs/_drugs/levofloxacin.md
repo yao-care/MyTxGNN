@@ -68,6 +68,22 @@ Pada masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 |------|-----|------|------|---------|
 | [30055152](https://pubmed.ncbi.nlm.nih.gov/30055152/) | 2018 | Laporan wabak | American Journal of Ophthalmology | Melaporkan wabak keratokonjunktivitis mikrosporidia akibat pencemaran air kolam renang di Taiwan. Tiada data tentang keberkesanan levofloxacin. |
 
+<!-- review:begin my-lt-20261225-levofloxacin-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Levofloxacin sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT04212078](https://clinicaltrials.gov/study/NCT04212078) | Intracameral Levofloxacin (0.5%) vs Intracameral Cefuroxime | Phase 1/2 | Unknown | 138 | UKM Medical Centre | 2019-07-29 – 2022-10 |
+| [NCT04212429](https://clinicaltrials.gov/study/NCT04212429) | The Clinical Safety of Levofloxacin 1.5% vs Topical Moxifloxacin 0.5% | Phase 1/2 | Unknown | 128 | UKM Medical Centre | 2019-09-23 – 2022-05 |
+| [NCT04214821](https://clinicaltrials.gov/study/NCT04214821) | The Pharmacokinetics of Topical Levofloxacin 1.5% vs Topical Moxifloxacin 0.5% | Phase 1/2 | Unknown | 128 | UKM Medical Centre · Faculty of Pharmacy, National University of Malaysia | 2019-09-23 – 2022-05 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-levofloxacin-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 <!-- licenses:begin -->
@@ -89,6 +105,30 @@ Jadual di atas menyenaraikan 5 daripada 20 pendaftaran NPRA bagi ubat ini.
 > **Pembetulan semakan (2026-11-05)**: Asalnya dinyatakan: "Levofloxacin berstatus **dipasarkan** di Malaysia, dengan 19 lesen sah dan tiada lesen yang dibatalkan. Butiran setiap lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang dikumpulkan untuk laporan ini." Dipadam: ia menyatakan ubat ini tidak berdaftar, pendaftarannya dibatalkan atau tamat tempoh, atau tidak dipasarkan di Malaysia, yang tidak sepadan dengan data pendaftaran produk NPRA (data.gov.my) yang dibina semula mengikut bahan aktif pada 2026-11-05. Bilangan pendaftaran semasa terdapat dalam Gambaran Ringkas halaman ini. Ayat yang tinggal, "Butiran setiap lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang dikumpulkan untuk laporan ini.", turut dipadam (2026-11-24): bahagian ini kini mempunyai jadual pendaftaran NPRA yang dijana oleh program. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
 
 <!-- review:end my-lic-20261105-levofloxacin-1 -->
+
+<!-- review:begin my-lf-20261225-levofloxacin-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Levofloxacin, data mengandungi 20 pendaftaran: 18 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | RANBAXY (MALAYSIA) SDN. BHD. | 4 |
+| Pemegang pendaftaran | SANTEN PHARMA MALAYSIA SDN. BHD. | 3 |
+| Pemegang pendaftaran | Glenmark Pharmaceuticals (Malaysia) Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | THE ZYFAS MEDICAL CO., | 2 |
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 2 |
+| Pemegang pendaftaran | AIN MEDICARE SDN. BHD. | 1 |
+| Pemegang pendaftaran | 4 nilai lain | 4 |
+| Kategori produk NPRA | PRESCRIPTION | 15 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 14 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 4 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 18 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-levofloxacin-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -125,6 +165,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-05 | Dipadam: "Levofloxacin berstatus **dipasarkan** di Malaysia, dengan 19 lesen sah dan tiada lesen yang dibatalkan. Butiran setiap lesen (nombor kebenaran, nama produk, bentuk dos) tidak tersedia dalam data yang dikumpulkan untuk laporan ini." | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 18 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

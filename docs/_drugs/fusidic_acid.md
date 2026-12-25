@@ -102,6 +102,29 @@ Lesen produk kombinasi tidak digunakan untuk menggambarkan status kelulusan asid
 
 ---
 
+<!-- review:begin my-lf-20261225-fusidic_acid-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Fusidic Acid, data mengandungi 38 pendaftaran: 38 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 6 |
+| Pemegang pendaftaran | DKSH MALAYSIA SDN. BHD. | 4 |
+| Pemegang pendaftaran | PAHANG PHARMACY SDN. BHD. | 4 |
+| Pemegang pendaftaran | HOE PHARMACEUTICALS SDN. BHD. | 4 |
+| Pemegang pendaftaran | HOVID BERHAD | 3 |
+| Pemegang pendaftaran | XEPA-SOUL PATTINSON (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 10 nilai lain | 15 |
+| Kategori produk NPRA | PRESCRIPTION | 34 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 4 |
+| Jenis pendaftaran | PRODUCT APPROVED | 38 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 38 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-fusidic_acid-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Penyakit/keadaan yang direkodkan sebagai kontraindikasi dalam graf pengetahuan** (bukan teks label produk): kegagalan hati, penyakit buah pinggang, penyakit hati, penyakit pundi hempedu, keratitis virus herpes simpleks, glaukoma (termasuk glaukoma sudut terbuka) dan hipertensi okular, diabetes mellitus dan ketoasidosis diabetik, fibrilasi atrium, blok atrioventrikular, sindrom Wolff-Parkinson-White, miastenia gravis, kegagalan pernafasan, kolitis (termasuk kolitis *Clostridium difficile*), konjunktivitis dan jangkitan mata, serta beberapa keadaan metabolik (hiperkalsemia, nefrokalsinosis, kekurangan kalium).
@@ -129,11 +152,12 @@ Untuk amaran utama dan kontraindikasi rasmi, sila rujuk risalah pakej (package i
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan pangkalan data ChEMBL | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber (disemak 2026-11-20; versi terdahulu disimpan dalam rekod) | [ChEMBL CHEMBL374975 (fusidic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL374975) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 38 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

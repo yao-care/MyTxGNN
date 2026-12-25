@@ -68,6 +68,28 @@ Pada masa ini tiada ujian klinikal berkaitan didaftarkan.
 
 Pada masa ini tiada literatur berkaitan tersedia.
 
+<!-- review:begin my-lt-20261225-cetuximab-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Cetuximab sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01001377](https://clinicaltrials.gov/study/NCT01001377) | ASPECCT: A Study of Panitumumab Efficacy and Safety Compared to Cetuximab in Patients With KRAS Wild-Type Metastatic Colorectal Cancer | Phase 3 | Completed | 1010 | Research Site | 2010-02-02 – 2017-03-07 |
+| [NCT06662786](https://clinicaltrials.gov/study/NCT06662786) | A Study of Amivantamab and mFOLFOX6 or FOLFIRI Versus Cetuximab and mFOLFOX6 or FOLFIRI as First-line Treatment in Participants With KRAS/NRAS and BRA… | Phase 3 | Recruiting | 1000 | Hospital Canselor Tuanku Muhriz UKM · Hospital Pulau Pinang · Hospital Raja Permaisuri Bainun dan 4 pusat lagi | 2024-10-18 – 2032-01-20 |
+| [NCT06750094](https://clinicaltrials.gov/study/NCT06750094) | A Study of Amivantamab and FOLFIRI Versus Cetuximab/Bevacizumab and FOLFIRI in Participants With KRAS/NRAS and BRAF Wild-type Colorectal Cancer Who Ha… | Phase 3 | Recruiting | 700 | Hospital Pulau Pinang · Hospital Raja Permaisuri Bainun · Hospital Kuala Lumpur dan 3 pusat lagi | 2024-12-12 – 2029-04-13 |
+| [NCT06997497](https://clinicaltrials.gov/study/NCT06997497) | A Clinical Study of Calderasib (MK-1084) With Targeted Therapy and Chemotherapy in People With Colorectal Cancer (MK-1084-012/KANDLELIT-012) | Phase 3 | Recruiting | 477 | Hospital Pulau Pinang ( Site 0550) · National Cancer Institute ( Site 0552) · Sarawak General Hospital ( Site 0551) | 2025-07-16 – 2030-10-27 |
+| [NCT04793958](https://clinicaltrials.gov/study/NCT04793958) | Phase 3 Study of MRTX849 With Cetuximab vs Chemotherapy in Patients With Advanced Colorectal Cancer With KRAS G12C Mutation (KRYSTAL-10) | Phase 3 | Active Not Recruiting | 461 | Local Institution - 010-070 · Local Institution - 010-077 · Local Institution - 010-071 dan 3 pusat lagi | 2021-06-24 – 2026-10-23 |
+| [NCT07468071](https://clinicaltrials.gov/study/NCT07468071) | Rollover Study for Participants Who Have Been Treated With and Are Continuing to Benefit From Opnurasib as a Single Agent or in Combination With Other… | Phase 1/2 | Active Not Recruiting | 25 | Novartis Investigative Site | 2026-06-08 – 2029-09-11 |
+| [NCT01230476](https://clinicaltrials.gov/study/NCT01230476) | Induction and Concurrent Chemoradiotherapy With Cetuximab for Patients With Locally Advanced Nasopharyngeal Carcinoma | Phase 2 | Terminated | 3 | University Malaya Medical Centre | 2010-05 – 2015-05 |
+| [NCT05067283](https://clinicaltrials.gov/study/NCT05067283) | A Study of Calderasib (MK-1084) in KRAS Mutant Advanced Solid Tumors (MK-1084-001) | Phase 1 | Recruiting | 830 | Sarawak General Hospital ( Site 0453) | 2021-12-17 – 2029-08-30 |
+| [NCT05249426](https://clinicaltrials.gov/study/NCT05249426) | A Study to Test Whether Different Combinations of BI 765063, Ezabenlimab, Chemotherapy, Cetuximab, and BI 836880 Help People With Head and Neck Cancer… | Phase 1 | Completed | 48 | Hospital Sultan Ismail · Sarawak General Hospital | 2022-04-12 – 2026-06-22 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 9 rekod ditemui; 9 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-cetuximab-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -77,6 +99,22 @@ Pada masa ini tiada literatur berkaitan tersedia.
 | MAL20081796AZ | ERBITUX 5MG/ML SOLUTION FOR INFUSION | Bahan tunggal | MERCK SDN. BHD. | Sah (pendaftaran bersyarat) |
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-cetuximab-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Cetuximab, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MERCK SDN. BHD. | 1 |
+| Kategori produk NPRA | BIOLOGICS | 1 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-cetuximab-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -104,11 +142,13 @@ Tiada ujian klinikal atau penerbitan yang mengkaji hamartoma kondroid secara lan
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Erbitux (cetuximab) prescribing information, ImClone LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bc6397e-4bd8-4d37-a007-a327e4da34d9) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 9 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

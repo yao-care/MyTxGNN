@@ -87,6 +87,22 @@ Perlu diberi perhatian bahawa data klinikal adalah heterogen merentasi subjenis 
 | [28416507](https://pubmed.ncbi.nlm.nih.gov/28416507/) | 2017 | Ulasan | Blood | Ulasan TTP sebagai mikroangiopati trombotik |
 | [30871975](https://pubmed.ncbi.nlm.nih.gov/30871975/) | 2019 | Kajian cerapan/biopenanda | Biol Blood Marrow Transplant | Heme oxygenase-1 dan pengaktifan komplemen dalam TA-TMA |
 
+<!-- review:begin my-lt-20261225-acetylcysteine-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Acetylcysteine sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT07543458](https://clinicaltrials.gov/study/NCT07543458) | Treatments for Moderate and Severe Dengue | Phase 3 | Not Yet Recruiting | 8800 | Hospital Queen Elizabeth II, Sabah · University Malaya Medical Centre | 2027-03-01 – 2031-07-31 |
+| [NCT01467466](https://clinicaltrials.gov/study/NCT01467466) | Prevention of Serious Adverse Events Following Angiography | Phase 3 | Completed | 5177 | University of Malaya Medical Center · Penang Hospital · Hospital Serdang | 2013-10-07 – 2017-10-17 |
+| [NCT06377410](https://clinicaltrials.gov/study/NCT06377410) | Efficacy & Safety of Dry Powder Ivy Extract (Syrup Prospan) Versus NAC Among COPD Patients | N/A | Recruiting | 100 | National University of Malaysia, Faculty of Medicine · National University of Malaysia | 2024-05-01 – 2026-11-30 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 3 rekod ditemui; 3 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-acetylcysteine-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Status pasaran: dipasarkan. Menurut data tempatan, terdapat 36 lesen sah (31 produk ramuan tunggal dan 5 produk gabungan). Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan.
@@ -104,6 +120,31 @@ Status pasaran: dipasarkan. Menurut data tempatan, terdapat 36 lesen sah (31 pro
 Jadual di atas menyenaraikan 5 daripada 36 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-acetylcysteine-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Acetylcysteine, data mengandungi 36 pendaftaran: 36 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | EP PLUS GROUP SDN. BHD. | 6 |
+| Pemegang pendaftaran | HEALOL PHARMACEUTICALS SDN. BHD. | 4 |
+| Pemegang pendaftaran | B.BRAUN MEDICAL INDUSTRIES SDN. BHD. | 3 |
+| Pemegang pendaftaran | APEX PHARMACY MARKETING SDN. BHD. | 3 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 3 |
+| Pemegang pendaftaran | Medicell Pharmaceutical(malaysia) Sdn.bhd | 2 |
+| Pemegang pendaftaran | 11 nilai lain | 15 |
+| Kategori produk NPRA | NON PRESCRIPTION | 27 |
+| Kategori produk NPRA | PRESCRIPTION | 7 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 1 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 36 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 36 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-acetylcysteine-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -132,11 +173,13 @@ Terdapat satu percubaan Fasa 3 yang telah selesai dalam TA-TMA serta RCT profila
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Acetadote (acetylcysteine) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 36 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 3 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

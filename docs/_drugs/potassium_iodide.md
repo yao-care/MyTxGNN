@@ -85,6 +85,20 @@ Setakat ini tiada ujian klinikal berkaitan yang didaftarkan.
 
 ---
 
+<!-- review:begin my-lt-20261225-potassium_iodide-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Potassium Iodide sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT06797882](https://clinicaltrials.gov/study/NCT06797882) | Preventive Effects of Silver Diamine Fluoride on Early Enamel Caries | Phase 2 | Not Yet Recruiting | 99 | Faculty of Dentistry, UKM | 2025-01-31 – 2026-12-31 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 1 rekod ditemui; 1 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-potassium_iodide-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -102,6 +116,30 @@ Jadual di atas menyenaraikan 5 daripada 140 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-potassium_iodide-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Potassium Iodide, data mengandungi 140 pendaftaran: 136 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | EXCEL HERBAL INDUSTRIES SDN. BHD. | 14 |
+| Pemegang pendaftaran | GNC LIVEWELL MALAYSIA SDN. BHD. | 12 |
+| Pemegang pendaftaran | LAC GLOBAL BRANDS (MALAYSIA) SDN. BHD. | 11 |
+| Pemegang pendaftaran | NOVA LABORATORIES SDN. BHD. | 10 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 6 |
+| Pemegang pendaftaran | BLACKMORES (MALAYSIA) SDN. BHD. | 5 |
+| Pemegang pendaftaran | 56 nilai lain | 78 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 133 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Kategori produk NPRA | NON PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 136 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 136 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-potassium_iodide-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -127,6 +165,20 @@ Sila rujuk sisipan pakej untuk maklumat amaran dan kontraindikasi rasmi.
 - Kajian klinikal pada manusia, atau ulasan sistematik yang relevan
 - Penilaian risiko tiroid dan interaksi ubat (terutamanya perencat ACE, ARB dan trimetoprim)
 - Penilaian kesesuaian laluan pentadbiran dan bentuk dos
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 136 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

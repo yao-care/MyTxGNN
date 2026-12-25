@@ -91,6 +91,22 @@ Bilangan pendaftaran semasa terdapat dalam Gambaran Ringkas halaman ini. Tiada t
 
 Nota: lesen produk gabungan tidak boleh digunakan untuk menggambarkan status kelulusan propylene glycol sebagai bahan tunggal.
 
+<!-- review:begin my-lf-20261225-propylene_glycol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Propylene Glycol, data mengandungi 1 pendaftaran: 1 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | UNIMED SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 1 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-propylene_glycol-1 -->
+
 ## Pertimbangan Keselamatan
 
 Sila rujuk sisip bungkusan (package insert) untuk maklumat keselamatan. Data amaran dan kontraindikasi daripada NPRA belum diperoleh, dan tiada interaksi ubat direkodkan. Literatur yang ada mencadangkan bahawa penyedutan propylene glycol (contohnya melalui aerosol rokok elektronik) mungkin merengsa saluran udara.
@@ -119,6 +135,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-24 | Dibetulkan: "Tiga pendaftaran ditemui." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 1 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

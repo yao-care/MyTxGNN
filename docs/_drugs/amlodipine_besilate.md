@@ -67,6 +67,25 @@ Pada masa ini tiada ujian klinikal berkaitan didaftarkan.
 
 Pada masa ini tiada literatur berkaitan.
 
+<!-- review:begin my-lt-20261225-amlodipine_besilate-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Amlodipine Besilate sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00407537](https://clinicaltrials.gov/study/NCT00407537) | Caduet vs Usual Care in Subjects With Hypertension and Additional Risk Factors | Phase 4 | Completed | 1531 | Pfizer Investigational Site | 2007-03 – 2009-10 |
+| [NCT01259297](https://clinicaltrials.gov/study/NCT01259297) | A Randomized Controlled Trial of Aliskiren in the Prevention of Major Cardiovascular Events in Elderly People | Phase 3 | Terminated | 2336 | Novartis Investigative Site | 2011-01 – 2012-11 |
+| [NCT00143234](https://clinicaltrials.gov/study/NCT00143234) | Amlodipine/Atorvastatin Combination to Reduce the Health Risk of High Blood Pressure and High Cholesterol Levels | Phase 3 | Completed | 1825 | Pfizer Investigational Site | 2004-05 – 2005-07 |
+| [NCT02699645](https://clinicaltrials.gov/study/NCT02699645) | Triple Therapy Prevention of Recurrent Intracerebral Disease EveNts Trial | Phase 3 | Completed | 1671 | University Kebangsaan Malaysia Medical Centre · Hospital Queen Elizabeth · Hospital Universiti Sains Malaysia dan 2 pusat lagi | 2017-09-28 – 2025-08-27 |
+| [NCT01103960](https://clinicaltrials.gov/study/NCT01103960) | An Eight-week Randomized,Double-blind Study to Evaluate the Efficacy and Safety of Fixed-dose Combinations of T80+A5 Versus A5 Monotherapy in Patients… | Phase 3 | Completed | 324 | 1235.29.60017 Boehringer Ingelheim Investigational Site · 1235.29.60016 Boehringer Ingelheim Investigational Site | 2010-07 |
+| [NCT01663233](https://clinicaltrials.gov/study/NCT01663233) | Efficacy and Safety of LCZ696 200 mg + Amlodipine 5 mg in Comparison With Amlodipine 5 mg in Hypertensive Patients Not Responding to Amlodipine | Phase 3 | Completed | 266 | Novartis Investigative Site | 2012-08 – 2013-05 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 6 rekod ditemui; 6 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-amlodipine_besilate-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Data tempatan menunjukkan status pasaran **dipasarkan**. Antara lesen yang direkodkan, 55 ialah produk bahan tunggal yang sah. Contoh produk bahan tunggal:
@@ -84,6 +103,30 @@ Data tempatan menunjukkan status pasaran **dipasarkan**. Antara lesen yang direk
 Jadual di atas menyenaraikan 5 daripada 128 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-amlodipine_besilate-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Amlodipine Besilate, data mengandungi 128 pendaftaran: 123 masih sah dan 5 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | SERVIER MALAYSIA SDN. BHD. | 12 |
+| Pemegang pendaftaran | VIATRIS SDN. BHD. | 8 |
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 7 |
+| Pemegang pendaftaran | MEDISPEC (M) SDN. BHD. | 6 |
+| Pemegang pendaftaran | NOVARTIS CORPORATION (MALAYSIA) SDN. BHD. | 6 |
+| Pemegang pendaftaran | GENPHARMA SDN. BHD | 6 |
+| Pemegang pendaftaran | 34 nilai lain | 78 |
+| Kategori produk NPRA | PRESCRIPTION | 77 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 46 |
+| Jenis pendaftaran | PRODUCT APPROVED | 121 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 123 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-amlodipine_besilate-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -106,11 +149,13 @@ Maklumat amaran, kontraindikasi dan interaksi ubat tidak tersedia dalam data yan
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 123 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 6 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

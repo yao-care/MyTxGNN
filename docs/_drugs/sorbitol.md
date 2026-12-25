@@ -91,6 +91,27 @@ Pada masa ini tiada literatur berkaitan yang tersedia.
 
 ---
 
+<!-- review:begin my-lf-20261225-sorbitol-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Sorbitol, data mengandungi 3 pendaftaran: 3 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | FOREVER LIVING PRODUCTS (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | B.BRAUN MEDICAL INDUSTRIES SDN. BHD. | 1 |
+| Pemegang pendaftaran | PROCTER & GAMBLE (MALAYSIA ) SDN.BHD. | 1 |
+| Kategori produk NPRA | NATURAL PRODUCT | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 1 |
+| Kategori produk NPRA | NON PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 2 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 1 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 3 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-sorbitol-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Penyakit yang dikaitkan dengan kontraindikasi (graf pengetahuan TxGNN/PrimeKG, bukan teks label):** ulser peptik aktif.
@@ -116,6 +137,19 @@ Sila rujuk sisipan pek untuk maklumat keselamatan yang lengkap, kerana amaran da
 - Amaran dan kontraindikasi daripada sisipan pek NPRA (jurang data yang menghalang saringan keselamatan)
 - Bukti praklinikal atau mekanistik yang menunjukkan sorbitol memberi kesan pada patofisiologi hipertermia malignan
 - Penilaian keserasian laluan pentadbiran dan status pendaftaran tempatan
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 3 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

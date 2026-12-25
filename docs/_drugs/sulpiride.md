@@ -97,6 +97,23 @@ Buat masa ini tiada ujian klinikal berkaitan yang didaftarkan.
 
 ---
 
+<!-- review:begin my-lf-20261225-sulpiride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Sulpiride, data mengandungi 3 pendaftaran: 3 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | MALAYSIAN PHARMACEUTICAL INDUSTRIES SDN. BHD. | 2 |
+| Pemegang pendaftaran | AVERROES PHARMACEUTICALS SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 3 |
+| Jenis pendaftaran | PRODUCT APPROVED | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 3 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-sulpiride-1 -->
+
 ## Pertimbangan Keselamatan
 
 - **Interaksi / sasaran farmakologi**: Data menunjukkan sulpiride terikat pada reseptor D2 dan D3 (sasaran utama) serta karbonik anhidrase 1, 7 dan 12. Ini ialah maklumat sasaran farmakologi, bukan senarai interaksi ubat-ubat yang dikelaskan mengikut tahap keterukan.
@@ -124,6 +141,19 @@ Untuk amaran utama dan kontraindikasi, sila rujuk risalah maklumat produk.
 ### Nota tentang Ramalan Lain
 
 Lapan ramalan lain (hidranensefali, polimikrogiria perisylvian dengan hipoplasia serebelum dan artrogriposis, penyakit Charcot-Marie-Tooth demielinasi jenis 1G, miopia berangkai-X, miopia 26 berangkai-X terhad perempuan, miopia sindromik, gangguan kongenital glikosilasi dengan fukosilasi cacat, dan ensefalopati glisin atipikal) berada pada tahap bukti L5 tanpa ujian klinikal atau literatur, dengan keputusan **Hold**. Bagi miopia, antagonisme D2 secara teori mungkin tidak menguntungkan atau memburukkan keadaan, kerana agonisme dopamin biasanya dianggap melindungi.
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 3 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+
+<!-- review:end log -->
+
 ## Penafian
 
 Kandungan ini adalah untuk tujuan penyelidikan sahaja dan bukan nasihat perubatan.

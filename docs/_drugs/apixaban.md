@@ -74,6 +74,28 @@ Namun, laporan kes yang ada bercanggah dengan hipotesis ini: satu melaporkan mig
 | [37582651](https://pubmed.ncbi.nlm.nih.gov/37582651/) | 2023 | Laporan kes dengan tinjauan literatur | The Neurologist | Migrain dengan aura bertambah teruk selepas memulakan apixaban; literatur tentang kesan antikoagulan oral langsung terhadap migrain sedikit dan bercanggah. |
 | [33402037](https://pubmed.ncbi.nlm.nih.gov/33402037/) | 2021 | Kajian retrospektif (75 pesakit) | Lupus | Respons terhadap terapi antitrombotik dalam migrain refraktori dengan antibodi antifosfolipid; reka bentuk dan penglibatan apixaban belum disahkan, perlu semakan teks penuh. |
 
+<!-- review:begin my-lt-20261225-apixaban-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Apixaban sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00412984](https://clinicaltrials.gov/study/NCT00412984) | Apixaban for the Prevention of Stroke in Subjects With Atrial Fibrillation | Phase 3 | Completed | 20976 | Local Institution | 2006-12-31 – 2011-05-25 |
+| [NCT05757869](https://clinicaltrials.gov/study/NCT05757869) | A Study of Milvexian Versus Apixaban in Participants With Atrial Fibrillation | Phase 3 | Active Not Recruiting | 20284 | Hospital Sultanah Bahiyah · Hospital University Sains Malaysia · Queen Elizabeth II Hospital dan 5 pusat lagi | 2023-04-11 – 2026-12-08 |
+| [NCT05643573](https://clinicaltrials.gov/study/NCT05643573) | A Study to Learn How Well the Study Treatment Asundexian Works and How Safe it is Compared to Apixaban to Prevent Stroke or Systemic Embolism in Peopl… | Phase 3 | Terminated | 14830 | Hospital Sultanah Bahiyah · University Hospital Kebangsaan Malaysia · Hospital Sultanah Aminah dan 12 pusat lagi | 2022-12-05 – 2024-01-31 |
+| [NCT00457002](https://clinicaltrials.gov/study/NCT00457002) | Study of Apixaban for the Prevention of Thrombosis-related Events in Patients With Acute Medical Illness | Phase 3 | Completed | 6758 | Local Institution | 2007-06 – 2011-05 |
+| [NCT00496769](https://clinicaltrials.gov/study/NCT00496769) | A Phase III Study of Apixaban in Patients With Atrial Fibrillation | Phase 3 | Completed | 6421 | Local Institution | 2007-08-31 – 2017-05-25 |
+| [NCT00643201](https://clinicaltrials.gov/study/NCT00643201) | Efficacy and Safety Study of Apixaban for the Treatment of Deep Vein Thrombosis or Pulmonary Embolism | Phase 3 | Completed | 5614 | Local Institution | 2008-07 – 2013-03 |
+| [NCT00452530](https://clinicaltrials.gov/study/NCT00452530) | Study of an Investigational Drug for the Prevention of Thrombosis-related Events Following Knee Replacement Surgery | Phase 3 | Completed | 3221 | Local Institution | 2007-06 – 2009-01 |
+| [NCT02982590](https://clinicaltrials.gov/study/NCT02982590) | Apixaban Versus Warfarin in Patients With Left Ventricular Thrombus | Phase 3 | Completed | 27 | Hospital Universiti Sains Malaysia | 2016-11 – 2018-11 |
+| [NCT03251482](https://clinicaltrials.gov/study/NCT03251482) | A Study to Evaluate the Safety and Efficacy of Intravenous JNJ-64179375 Versus Oral Apixaban in Participants Undergoing Elective Total Knee Replacemen… | Phase 2 | Completed | 308 | University Malaya Medical Center · Hospital Tengku Ampuan Afzan · Hospital Miri dan 2 pusat lagi | 2017-11-13 – 2018-11-05 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 9 rekod ditemui; 9 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-apixaban-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Data yang dikumpulkan untuk laporan ini menunjukkan status pasaran **dipasarkan**, dengan lesen yang sah (bilangan semasa dalam Gambaran Ringkas); 2 nombor pendaftaran lama (MAL23056021AZ, MAL23056022AZ) tidak lagi tersenarai kerana produk yang sama kini berdaftar sebagai MAL23056021ARZ dan MAL23056022ARZ.
@@ -103,6 +125,29 @@ Jadual di atas menyenaraikan 5 daripada 32 pendaftaran NPRA bagi ubat ini.
 > **Pembetulan semakan (2026-11-24)**: Asalnya dinyatakan: "Butiran setiap lesen tidak disenaraikan dalam data yang ada." Dipadam: ayat ini menyatakan butiran lesen individu tidak tersedia atau tidak disenaraikan, tetapi bahagian ini kini mempunyai jadual pendaftaran NPRA yang dijana oleh program daripada data pendaftaran produk NPRA (data.gov.my), dengan nombor pendaftaran, nama produk, pemegang pendaftaran dan status. Bilangan pendaftaran semasa terdapat dalam Gambaran Ringkas halaman ini. Sumber: [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products).
 
 <!-- review:end my-lic-20261124b-apixaban-1 -->
+
+<!-- review:begin my-lf-20261225-apixaban-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Apixaban, data mengandungi 32 pendaftaran: 30 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | PFIZER (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | SANDOZ PRODUCTS MALAYSIA SDN. BHD. | 2 |
+| Pemegang pendaftaran | CELESTEMAL PHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | Macleods Pharmaceuticals Sdn. Bhd. | 2 |
+| Pemegang pendaftaran | DUOPHARMA MANUFACTURING (BANGI) SDN. BHD. | 2 |
+| Pemegang pendaftaran | 9 nilai lain | 18 |
+| Kategori produk NPRA | PRESCRIPTION | 28 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 30 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 30 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-apixaban-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -138,6 +183,8 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-17 | Bilangan pendaftaran: “dengan 25 lesen sah dan tiada lesen dibatalkan” → “dengan lesen yang sah (bilangan semasa dalam Gambaran Ringkas); 2 nomb” | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products); [NPRA cancelled pharmaceutical products (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products_cancelled) |
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Eliquis (apixaban) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41a133ef-e461-48ad-8221-b735bdd0ec25) |
 | 2026-11-24 | Dipadam: "Butiran setiap lesen tidak disenaraikan dalam data yang ada." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 30 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 9 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -105,6 +105,24 @@ Berikut ialah ujian yang paling relevan (daripada 16 ujian yang direkodkan; seba
 
 ---
 
+<!-- review:begin my-lt-20261225-rosuvastatin_calcium-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Rosuvastatin Calcium sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT00241488](https://clinicaltrials.gov/study/NCT00241488) | DISCOVERY Asia - Crestor in Type IIa and IIb Hypercholesteremia | Phase 3 | Completed | 1362 | Kuching · Shah Alam · Sunway City dan 4 pusat lagi | 2003-06 – 2007-02 |
+| [NCT06317051](https://clinicaltrials.gov/study/NCT06317051) | Optimising Metabolic Management for People With Human Immunodeficiency Virus (HIV) on Integrase Based Antiretroviral Therapy (ART) | Phase 3 | Active Not Recruiting | 300 | Universiti Malaya Medical Centre | 2024-12-16 – 2027-12 |
+| [NCT07930507](https://clinicaltrials.gov/study/NCT07930507) | A Phase III Study to Assess the Effect of FDC Laroprovstat/Rosuvastatin Compared With Laroprovstat, Rosuvastatin, and Placebo on LDL-C in LLT-naïve Pa… | Phase 3 | Not Yet Recruiting | 204 | Research Site | 2026-12-21 – 2027-10-11 |
+| [NCT02226198](https://clinicaltrials.gov/study/NCT02226198) | A Study to Evaluate the Efficacy and Safety of Rosuvastatin in Children and Adolescents With Homozygous Familial Hypercholesterolemia | Phase 3 | Completed | 20 | Research Site | 2014-11 – 2015-07 |
+| [NCT02434497](https://clinicaltrials.gov/study/NCT02434497) | A Study to Evaluate the Safety of Rosuvastatin in Children and Adolescents With Homozygous Familial Hypercholesterolemia | Phase 3 | Completed | 9 | Research Site | 2015-06-06 – 2016-11-17 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 5 rekod ditemui; 5 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-rosuvastatin_calcium-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 Terdapat 71 lesen berdaftar (58 produk tunggal dan 13 produk kombinasi), semuanya sah. Teks indikasi yang diluluskan tidak direkodkan dalam data tempatan. Berikut ialah lima produk tunggal utama:
@@ -124,6 +142,29 @@ Jadual di atas menyenaraikan 5 daripada 71 pendaftaran NPRA bagi ubat ini.
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin my-lf-20261225-rosuvastatin_calcium-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Rosuvastatin Calcium, data mengandungi 71 pendaftaran: 71 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | RANBAXY (MALAYSIA) SDN. BHD. | 6 |
+| Pemegang pendaftaran | Eucogen Pharma Sdn. Bhd. | 4 |
+| Pemegang pendaftaran | HOVID BERHAD | 3 |
+| Pemegang pendaftaran | NOVUGEN PHARMA SDN. BHD. | 3 |
+| Pemegang pendaftaran | XEPA-SOUL PATTINSON (MALAYSIA) SDN. BHD. | 3 |
+| Pemegang pendaftaran | SYNERRV SDN BHD | 3 |
+| Pemegang pendaftaran | 23 nilai lain | 49 |
+| Kategori produk NPRA | PRESCRIPTION | 55 |
+| Kategori produk NPRA | NEW CHEMICAL ENTITY | 16 |
+| Jenis pendaftaran | PRODUCT APPROVED | 71 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 71 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-rosuvastatin_calcium-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -153,11 +194,13 @@ Beberapa ujian rawak Fasa 2 dan Fasa 4 yang langsung mengkaji rosuvastatin pada 
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Crestor (rosuvastatin) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=325a5d0e-9a72-4015-9fcd-1655fb504cee) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 71 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -111,6 +111,27 @@ Jadual di atas menyenaraikan 5 daripada 8 pendaftaran NPRA bagi ubat ini.
 
 ---
 
+<!-- review:begin my-lf-20261225-diazepam-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Diazepam, data mengandungi 8 pendaftaran: 8 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | PHARMAFORTE (MALAYSIA) SDN. BHD. | 2 |
+| Pemegang pendaftaran | INSPIRAPHARMA SDN. BHD. | 2 |
+| Pemegang pendaftaran | DCH AURIGA (MALAYSIA) SDN. BHD. | 1 |
+| Pemegang pendaftaran | DUOPHARMA MANUFACTURING (BANGI) SDN. BHD. | 1 |
+| Pemegang pendaftaran | ATLANTIC LABORATORIES (M) SDN. BHD. | 1 |
+| Pemegang pendaftaran | SM PHARMACEUTICALS SDN. BHD. | 1 |
+| Kategori produk NPRA | PRESCRIPTION | 8 |
+| Jenis pendaftaran | PRODUCT APPROVED | 8 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 8 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-diazepam-1 -->
+
 ## Pertimbangan Keselamatan
 
 **Interaksi Ubat** (100 interaksi direkodkan; yang utama ditunjukkan):
@@ -150,6 +171,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Data tempatan merekodkan 8 lesen yang semuanya sah dan semuanya produk bahan tunggal. Lima…“ → Lesen yang direkodkan dalam data tempatan ialah produk bahan tunggal; sebahagian daripadan… | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 8 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

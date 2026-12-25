@@ -91,6 +91,30 @@ Jadual di atas menyenaraikan 2 daripada 37 pendaftaran NPRA bagi ubat ini.
 
 Jadual ini hanya menyenaraikan produk bahan tunggal. Produk gabungan tidak digunakan untuk menggambarkan status kelulusan bahan tunggal ini.
 
+<!-- review:begin my-lf-20261225-ammonium_chloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ammonium Chloride, data mengandungi 37 pendaftaran: 37 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | HOVID BERHAD | 3 |
+| Pemegang pendaftaran | DUOPHARMA MANUFACTURING (BANGI) SDN. BHD. | 3 |
+| Pemegang pendaftaran | KCK PHARMACEUTICAL INDUSTRIES SDN. BHD. | 3 |
+| Pemegang pendaftaran | ROYCE PHARMA MANUFACTURING SDN. BHD. | 2 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 2 |
+| Pemegang pendaftaran | WINWA MEDICAL SDN. BHD. | 2 |
+| Pemegang pendaftaran | 20 nilai lain | 22 |
+| Kategori produk NPRA | PRESCRIPTION | 34 |
+| Kategori produk NPRA | NATURAL PRODUCT | 2 |
+| Kategori produk NPRA | NON PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 37 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 37 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ammonium_chloride-1 -->
+
 ## Pertimbangan Keselamatan
 
 Maklumat amaran utama dan kontraindikasi daripada sisipan pakej tidak tersedia. Sila rujuk sisipan pakej untuk maklumat keselamatan.
@@ -122,6 +146,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-01 | „Data yang dikumpulkan menunjukkan 37 lesen, kesemuanya sah. Daripada jumlah ini, 2 ialah p…“ → Kebanyakan lesen yang direkodkan ialah produk gabungan, dan sebilangan kecil ialah produk … | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 37 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 
 <!-- review:end log -->
 

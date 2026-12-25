@@ -88,6 +88,29 @@ Perlu diingat bahawa kaitan mekanistik ini bersandarkan pengetahuan farmakologi 
 | [29508147](https://pubmed.ncbi.nlm.nih.gov/29508147/) | 2018 | Ulasan | Neurotherapeutics | Glutamat dan reseptornya sebagai sasaran terapeutik migrain |
 | [38870050](https://pubmed.ncbi.nlm.nih.gov/38870050/) | 2024 | Ulasan | Expert Review of Neurotherapeutics | Kemas kini farmakoterapi neuralgia trigeminal; ketamine disebut sebagai pilihan tambahan yang berpotensi |
 
+<!-- review:begin my-lt-20261225-ketamine_hydrochloride-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Ketamine Hydrochloride sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT04829318](https://clinicaltrials.gov/study/NCT04829318) | A Long-Term Extension Study for Participants With Treatment-resistant Major Depressive Disorder Who Are Continuing Esketamine Nasal Spray Treatment | Phase 4 | Completed | 183 | Hospital Raja Permaisuri Bainun · University Malaya Medical Centre · Hospital Pengajar Universiti Putra Malaysia dan 1 pusat lagi | 2021-04-26 – 2024-07-22 |
+| [NCT04490031](https://clinicaltrials.gov/study/NCT04490031) | Evaluation of Ketamine as Sedative Agent in Endoscopic Retrograde Cholangiopancreatography (ERCP) | Phase 4 | Recruiting | 140 | University Kebangsaan Malaysia Medical center | 2020-03-01 – 2021-04-30 |
+| [NCT06010056](https://clinicaltrials.gov/study/NCT06010056) | PCA Ketamine-Morphine VS PCA Morphine as Post-Operative Analgesia in Colorectal Surgery. | Phase 4 | Completed | 60 | Universiti Kebangsaan Malaysia Medical Centre | 2018-04-05 – 2019-04-04 |
+| [NCT06021717](https://clinicaltrials.gov/study/NCT06021717) | PCA Ketamine-Morphine VS PCA Morphine as Post-Operative Analgesia in Colorectal Surgery | Phase 4 | Completed | 60 | Universiti Kebangsaan Malaysia Medical Centre | 2018-04-05 – 2019-04-04 |
+| [NCT02782104](https://clinicaltrials.gov/study/NCT02782104) | A Long-term Safety Study of Esketamine Nasal Spray in Treatment-resistant Depression | Phase 3 | Completed | 1148 | Kuala Lumpur | 2016-06-09 – 2022-12-30 |
+| [NCT02497287](https://clinicaltrials.gov/study/NCT02497287) | A Long-term, Safety and Efficacy Study of Intranasal Esketamine in Treatment-resistant Depression | Phase 3 | Completed | 802 | Ipoh · Johor Bahru · Kuala Lumpur | 2015-09-30 – 2017-10-28 |
+| [NCT04338321](https://clinicaltrials.gov/study/NCT04338321) | A Long-term Comparison of Esketamine Nasal Spray Versus Quetiapine Extended Release, Both in Combination With a Selective Serotonin Reuptake Inhibitor… | Phase 3 | Completed | 676 | Hospital Raja Permaisuri Bainun · Hospital Kuala Lumpur · University Malaya Medical Centre dan 2 pusat lagi | 2020-08-21 – 2022-07-15 |
+| [NCT03039192](https://clinicaltrials.gov/study/NCT03039192) | 54135419SUI3001: A Study to Evaluate the Efficacy and Safety of Intranasal Esketamine in Addition to Comprehensive Standard of Care for the Rapid Redu… | Phase 3 | Completed | 226 | University Kebangsaan Malaysia Medical Centre · Hospital Kuala Lumpur · University Malaya Medical Centre dan 1 pusat lagi | 2017-06-09 – 2018-12-18 |
+| [NCT06111872](https://clinicaltrials.gov/study/NCT06111872) | Ketamine-midazolam as a Sedative Agent in Endoscopic Retrograde Cholangiopancreatography. | Phase 2 | Completed | 90 | Hospital Canselor Tuanku Muhriz UKM | 2023-07-18 – 2024-10-25 |
+| [NCT07452705](https://clinicaltrials.gov/study/NCT07452705) | Small Study Comparing Two Pain Medicines in Teenagers for Pain Control After Scoliosis Corrective Surgery. | N/A | Not Yet Recruiting | 114 | University Malaya Medical Centre | 2026-02-02 – 2028-01-30 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 10 rekod ditemui; 10 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-ketamine_hydrochloride-1 -->
+
 ## Maklumat Pasaran Malaysia
 
 <!-- licenses:begin -->
@@ -99,6 +122,25 @@ Perlu diingat bahawa kaitan mekanistik ini bersandarkan pengetahuan farmakologi 
 | MAL25036172HA | MAVLAB KETAMAV 100 ANAESTHETIC IMMOBILISER SOLUTION FOR INJECTION | Bahan tunggal | WILTOP ENTERPRISE | Sah |
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-ketamine_hydrochloride-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Ketamine Hydrochloride, data mengandungi 3 pendaftaran: 3 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | KM Vet Pharm Sdn. Bhd. | 1 |
+| Pemegang pendaftaran | DUOPHARMA (M) SENDIRIAN BERHAD | 1 |
+| Pemegang pendaftaran | WILTOP ENTERPRISE | 1 |
+| Kategori produk NPRA | VETERINARY | 2 |
+| Kategori produk NPRA | PRESCRIPTION | 1 |
+| Jenis pendaftaran | PRODUCT APPROVED | 3 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 3 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-ketamine_hydrochloride-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -122,11 +164,13 @@ Beberapa ujian terkawal rawak (termasuk ujian Fasa 3 THINK yang selesai dan dite
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-12-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Ketalar (ketamine hydrochloride) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 3 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 10 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

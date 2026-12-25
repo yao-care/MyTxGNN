@@ -68,6 +68,24 @@ Pada masa ini tiada kajian klinikal berkaitan didaftarkan.
 
 Pada masa ini tiada literatur berkaitan tersedia.
 
+<!-- review:begin my-lt-20261225-folic_acid-1 -->
+
+## Ujian Klinikal Berdaftar di Malaysia
+
+Jadual ini menyenaraikan ujian klinikal jenis intervensi yang didaftarkan dalam ClinicalTrials.gov yang menyebut Folic Acid sebagai intervensi dan mempunyai sekurang-kurangnya satu pusat kajian di Malaysia. Jadual ini berbeza daripada bahagian «Bukti Ujian Klinikal» pada halaman ini, yang membincangkan ujian bagi indikasi yang diramalkan oleh model tanpa tapisan negara; jadual ini menjawab soalan lain, iaitu sama ada ubat ini mempunyai ujian berdaftar di Malaysia. Tajuk ujian dan nama pusat kajian disalin daripada rekod pendaftaran dan tidak diterjemahkan. Pendaftaran ujian bukan bukti bahawa ubat ini berkesan bagi indikasi tersebut, dan ia tidak mengubah tahap bukti atau cadangan pada halaman ini.
+
+| Nombor pendaftaran | Tajuk ujian | Fasa | Status | Bilangan peserta | Pusat kajian di Malaysia | Tempoh |
+|------|------|------|------|------|------|------|
+| [NCT01061736](https://clinicaltrials.gov/study/NCT01061736) | Evaluation of Sarilumab (SAR153191/REGN88) on Top of Methotrexate in Rheumatoid Arthritis Patients | Phase 2/3 | Completed | 1675 | Investigational Site Number 458001 · Investigational Site Number 458002 · Investigational Site Number 458003 | 2010-03 – 2013-10 |
+| [NCT00806819](https://clinicaltrials.gov/study/NCT00806819) | Lume Lung 2 : BIBF 1120 Plus Pemetrexed Compared to Placebo Plus Pemetrexed in 2nd Line Nonsquamous NSCLC | Phase 3 | Completed | 718 | Boehringer Ingelheim Investigational Site | 2008-12 – 2015-12 |
+| [NCT04786964](https://clinicaltrials.gov/study/NCT04786964) | Study of Pemetrexed+Platinum Chemotherapy With or Without Cosibelimab in First Line Metastatic Non-squamous NSCLC | Phase 3 | Terminated | 25 | Research Site | 2021-12-08 – 2023-12-30 |
+| [NCT00097669](https://clinicaltrials.gov/study/NCT00097669) | VITATOPS: A Study of VITAmins TO Prevent Stroke | N/A | Completed | 8164 | Hospital Universiti Sains Malaysia · University of Malaya Medical Centre | 1998-11 – 2009-06 |
+| [NCT01584050](https://clinicaltrials.gov/study/NCT01584050) | Relative Bioavailability of Folic Acid and L-5-Methlytetrahydrofolate | N/A | Completed | 150 | Universiti Putra Malaysia | 2012-05 – 2012-07 |
+
+Sumber: ClinicalTrials.gov (tapisan AREA[LocationCountry]Malaysia AND AREA[StudyType]INTERVENTIONAL). 5 rekod ditemui; 5 dipaparkan, disusun mengikut fasa dan bilangan peserta. Disemak pada 2026-12-25
+
+<!-- review:end my-lt-20261225-folic_acid-1 -->
+
 ## Maklumat Pasaran di Malaysia
 
 Teks indikasi yang diluluskan dan bentuk dosej tidak tersedia dalam rekod. Senarai di bawah hanya memaparkan produk **bahan tunggal** (5 yang utama); produk kombinasi tidak digunakan untuk menggambarkan status kelulusan asid folik bahan tunggal.
@@ -85,6 +103,31 @@ Teks indikasi yang diluluskan dan bentuk dosej tidak tersedia dalam rekod. Senar
 Jadual di atas menyenaraikan 5 daripada 530 pendaftaran NPRA bagi ubat ini.
 
 <!-- licenses:end -->
+
+<!-- review:begin my-lf-20261225-folic_acid-1 -->
+
+## Ringkasan Fakta Pendaftaran NPRA di Malaysia
+
+Jadual ini dijana oleh program daripada data pendaftaran NPRA yang digunakan dalam laporan ini. Bagi Folic Acid, data mengandungi 530 pendaftaran: 516 masih sah dan 0 telah dibatalkan atau tidak lagi tersenarai. Angka dalam jadual hanya mengira pendaftaran yang masih sah, dan nilai dalam lajur «Nilai» disalin daripada teks asal NPRA tanpa diterjemahkan.
+
+| Kategori | Nilai (teks asal NPRA) | Pendaftaran yang sah |
+|------|------|------|
+| Pemegang pendaftaran | EXCEL HERBAL INDUSTRIES SDN. BHD. | 20 |
+| Pemegang pendaftaran | GNC LIVEWELL MALAYSIA SDN. BHD. | 18 |
+| Pemegang pendaftaran | NOVA LABORATORIES SDN. BHD. | 18 |
+| Pemegang pendaftaran | LAC GLOBAL BRANDS (MALAYSIA) SDN. BHD. | 18 |
+| Pemegang pendaftaran | YANLING NATURAL HYGIENE SDN. BHD. | 16 |
+| Pemegang pendaftaran | KOTRA PHARMA (M) SDN. BHD. | 15 |
+| Pemegang pendaftaran | 170 nilai lain | 411 |
+| Kategori produk NPRA | HEALTH SUPPLEMENT | 492 |
+| Kategori produk NPRA | NON PRESCRIPTION | 22 |
+| Kategori produk NPRA | PRESCRIPTION | 2 |
+| Jenis pendaftaran | PRODUCT APPROVED | 514 |
+| Jenis pendaftaran | CONDITIONAL REGISTRATION | 2 |
+
+Sumber: pendaftaran produk NPRA mengikut data yang digunakan dalam laporan ini; dikira daripada 516 pendaftaran yang masih sah di Malaysia. Program mengira semula jadual ini setiap kali data pendaftaran berubah. Disemak pada 2026-12-25
+
+<!-- review:end my-lf-20261225-folic_acid-1 -->
 
 ## Pertimbangan Keselamatan
 
@@ -110,11 +153,13 @@ Amaran utama dan kontraindikasi daripada sisipan pakej tidak tersedia; sila ruju
 
 ## Rekod Semakan
 
-Berikut ialah log semakan halaman ini. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi); ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula. Ayat yang menyatakan data mekanisme tindakan tidak tersedia telah diganti dengan petikan daripada maklumat preskripsi rasmi atau pangkalan data yang dipetik (dengan terjemahan tidak rasmi).
 
 | Tarikh semakan | Perkara | Tindakan | Sumber |
 |------|------|------|------|
 | 2026-11-19 | Ayat “data mekanisme tindakan tidak tersedia” diganti dengan petikan maklumat preskripsi AS | Ayat bahawa data mekanisme tindakan tidak tersedia diganti dengan petikan bersumber | [DailyMed: Quiofic (folic acid) prescribing information, Solubiomix, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b868b314-591d-458b-be82-2bcd0b73cce1) |
+| 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 516 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
+| 2026-12-25 | Ujian berdaftar di Malaysia: 5 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
