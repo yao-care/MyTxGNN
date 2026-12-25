@@ -1,7 +1,365 @@
 {
-  "generated": "2026-12-25T09:31:27.653951+00:00",
-  "count": 251,
+  "generated": "2026-12-25T15:59:59.111044+00:00",
+  "count": 252,
   "news": [
+    {
+      "id": "3e01df2bc604",
+      "title": "Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar - Malaysia Tribune",
+      "published": "2026-12-24T18:04:28+00:00",
+      "sources": [
+        {
+          "name": "Malaysia Tribune",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3FiRWk3X3RPbEVjOGJjSTNLRGQ4VEM5YkNTbWY3bjVVbDhtU3FMQ1M1RjYxVU9vdUt2MWtoekhBUGpqN0gtX2tLYUVWQ0ZkM3JiRWJ4aFFGT1lEUV9wd192Ty0zcEk3aXZPRjUzWjhQc3BOdV9PRXY1MWloS0dWMlFTTGU1ZjhoakdwTmNub2VWMm8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d01fbab5ac4b",
+      "title": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro",
+      "published": "2026-12-24T09:18:39+00:00",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJ2Z0dNZi0yMm9QN0pGblZKdlhpMTZDLXhEbTJWdlZIbFdOZV9VUjJ4aHo4Q21EVlRucmtyNF9zTGNqWkhtRnk3Tmd2eWpmZXZIMUNHSEh0a0o5ekRZZDZaM0E1R0VSZ1UtcU1tLVFUSVRmV3BPcHMtVHkwbTJMM2hzR2FuSWhIUUNYbEtkdlVtUl9LNXdmX0hLa05zS2tVNWF6dEtsSUJnM0laWF90aWJiNVVWVG95UjNjWmxvSXZkZjRMelHSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5"
+        },
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FSUVlTGRCbnVvbFMyemxqLWJOVUsxRG91b2JDVnhKRlJ3OGJpNlpGVnB0S2R1SlllWlIxWnJ3YWJ0eV9jb3FNbndJOEFTbEEzTUlaaFpjQlpMTXU2N2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecd26d08f471",
+      "title": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri - Harian Metro",
+      "published": "2026-12-24T04:33:35+00:00",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5"
+        },
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kYXBka1Z0SlVmbTNkMVhHVlJIM1JSSVBWTUFZeTZyZGtGTzZGR0FJN0RHWWd0dVZnTnNzcEJjaGJEU0xfb3hIX1dnOF9QQlA0Wmk4LURUN0pNOHJ2T3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3fe4daba6e5",
+      "title": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?",
+      "published": "2026-12-22T08:30:49+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d14703cb2532",
+      "title": "Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin",
+      "published": "2026-12-19T07:39:16+00:00",
+      "sources": [
+        {
+          "name": "www.beritaharian.sg",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEtsejRNVzRNdzRfZTJnNlBWMXR2YnVDRlpNUzFaeUxfQ0duajQ5RnpNT3Jpc25RZVl4ZzJ1XzRBaGU0b1JtZVlhbkNEamRzcEdMaXhLQ2FhaTQ5eExCUW11WGFWMHlxeDdaN3dteFdleHp0MDAwVHQ5b1pHRW96aVo2eF9iclF1cExDdEZVcWdWd1lRSnkzZW80MFBZZmhORERPdEJIdWxuc3FYWTNxcUJnbmROY0RoY016WFJJTmItb0NjZXZXa2NZOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "fb6dc2fd0115",
       "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
@@ -667,110 +1025,6 @@
       ]
     },
     {
-      "id": "ecd26d08f471",
-      "title": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri - Harian Metro",
-      "published": "2026-12-24T04:33:35+00:00",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5"
-        },
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kYXBka1Z0SlVmbTNkMVhHVlJIM1JSSVBWTUFZeTZyZGtGTzZGR0FJN0RHWWd0dVZnTnNzcEJjaGJEU0xfb3hIX1dnOF9QQlA0Wmk4LURUN0pNOHJ2T3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "barah",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ee6948c970f2",
       "title": "Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.",
       "published": "2026-12-23T14:25:00+00:00",
@@ -831,37 +1085,6 @@
       ]
     },
     {
-      "id": "b3fe4daba6e5",
-      "title": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?",
-      "published": "2026-12-22T08:30:49+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "batu karang",
-          "related_drugs": [
-            {
-              "slug": "lactulose",
-              "name": "Lactulose",
-              "url": "/drugs/lactulose/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e270400fbc81",
       "title": "Punca utama serangan gout akut pada akhir tahun.",
       "published": "2026-12-21T08:00:00+00:00",
@@ -901,106 +1124,6 @@
               "slug": "rivaroxaban",
               "name": "Rivaroxaban",
               "url": "/drugs/rivaroxaban/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d14703cb2532",
-      "title": "Hamil 18 minggu ketika disahkan hidap barah, ibu jalani imbasan dibantu AI demi lindungi janin",
-      "published": "2026-12-19T07:39:16+00:00",
-      "sources": [
-        {
-          "name": "www.beritaharian.sg",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaEtsejRNVzRNdzRfZTJnNlBWMXR2YnVDRlpNUzFaeUxfQ0duajQ5RnpNT3Jpc25RZVl4ZzJ1XzRBaGU0b1JtZVlhbkNEamRzcEdMaXhLQ2FhaTQ5eExCUW11WGFWMHlxeDdaN3dteFdleHp0MDAwVHQ5b1pHRW96aVo2eF9iclF1cExDdEZVcWdWd1lRSnkzZW80MFBZZmhORERPdEJIdWxuc3FYWTNxcUJnbmROY0RoY016WFJJTmItb0NjZXZXa2NZOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "barah",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -8250,25 +8373,6 @@
         {
           "name": "Newswav",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmdRMlRpV2tTM3JPUURVSS1nd05MelFRZmMxbmtPdDB4elZ5bUZ2ZVpKVFc5dnNVWHlMNDRZcDBkMWFDdXF0V21OeUFtdC1pUG40ek41Z3lydExUQ0F1c1pBOVRfZlZBcERaZXFHV3hnZzNacjBWN2tWMS1jOG0wMFR3Z056SVFFZnl6dHNJTU5lRjY4RXdUaHpuSWR5eWRva3pjZ1VIaGJTdkpmcWtaN0MtZ2M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "3e01df2bc604",
-      "title": "Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar - Malaysia Tribune",
-      "published": "2026-12-07T03:18:57+00:00",
-      "sources": [
-        {
-          "name": "Malaysia Tribune",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3FiRWk3X3RPbEVjOGJjSTNLRGQ4VEM5YkNTbWY3bjVVbDhtU3FMQ1M1RjYxVU9vdUt2MWtoekhBUGpqN0gtX2tLYUVWQ0ZkM3JiRWJ4aFFGT1lEUV9wd192Ty0zcEk3aXZPRjUzWjhQc3BOdV9PRXY1MWloS0dWMlFTTGU1ZjhoakdwTmNub2VWMm8?oc=5"
         }
       ],
       "keywords": [

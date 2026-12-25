@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Oxaliplatin. 4 indikasi diramal."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Berita berkaitan Oxaliplatin
@@ -37,6 +37,16 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Oxaliplatin dengan berita kes
 </div>
 
 ## Berita berkaitan (50)
+
+### [Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJ2Z0dNZi0yMm9QN0pGblZKdlhpMTZDLXhEbTJWdlZIbFdOZV9VUjJ4aHo4Q21EVlRucmtyNF9zTGNqWkhtRnk3Tmd2eWpmZXZIMUNHSEh0a0o5ekRZZDZaM0E1R0VSZ1UtcU1tLVFUSVRmV3BPcHMtVHkwbTJMM2hzR2FuSWhIUUNYbEtkdlVtUl9LNXdmX0hLa05zS2tVNWF6dEtsSUJnM0laWF90aWJiNVVWVG95UjNjWmxvSXZkZjRMelHSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">barah</span>
+
+<span class="news-basis">Kaitan: “barah” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJ2Z0dNZi0yMm9QN0pGblZKdlhpMTZDLXhEbTJWdlZIbFdOZV9VUjJ4aHo4Q21EVlRucmtyNF9zTGNqWkhtRnk3Tmd2eWpmZXZIMUNHSEh0a0o5ekRZZDZaM0E1R0VSZ1UtcU1tLVFUSVRmV3BPcHMtVHkwbTJMM2hzR2FuSWhIUUNYbEtkdlVtUl9LNXdmX0hLa05zS2tVNWF6dEtsSUJnM0laWF90aWJiNVVWVG95UjNjWmxvSXZkZjRMelHSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FSUVlTGRCbnVvbFMyemxqLWJOVUsxRG91b2JDVnhKRlJ3OGJpNlpGVnB0S2R1SlllWlIxWnJ3YWJ0eV9jb3FNbndJOEFTbEEzTUlaaFpjQlpMTXU2N2c?oc=5)
+
+---
 
 ### [Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERsNkU3OVp4eGpMWUR1aHJXUW5lNUlUc3FvcmFscGJkV1hLdUxnV000VXllZFVsbEhzbFp1aG9BMmpVSTBSazBvcXRGdnRfQzktVFUyMjlwUFg4VEpROXJVcUJreUM3Y2tudTcwbWc5bW5WOFFTVVdQVUh3cFBpeV83aEhkNTQxeEdfYnpxVW8tUVNjMkM0TW9IUlg2c3RFd3BEcURPTVlqSUhzb1NNM3RKaERrMlU1VkRtZ2Q2YVTSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5)
 
@@ -525,16 +535,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE45NEVkNk
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3VCUHdRYm12dk12UUQtMENhS3V2dFlEem5tanh2X1dzS1NwZWtIVW1ZcjN5SkJ3bnFFSFRjYXNoelhDY3JSbk9MZk1HNi1NWVp4WnRKVndlNWQzTkxqWnRheVg3Rm9IYTgyQmo1UkJERkFWVUJVLTFDa3hqamhMWWJDSQ?oc=5)
-
----
-
-### [Vietnam menerima teknologi sel daripada Jepun buat kali pertama: Lebih banyak harapan untuk pesakit kanser.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUUxeGt0alBvb1oyN1hzajhYa3NoSDRvdDZjeDNrZVZJS01ieURjWGh6ZDdubUtidFlhLUZ6ckRSM2pzUk1MVG5fdzNOVE9ENmZXN1VsS2hmMmpmOENjcTdZaTNlYXVRMldKc01tVVg0UUpxX0tNQndYMFJSSDYzeU1nc3FlbHVGODVNcHNGOGFYcU55TnNPQkhtNVh0cHM1MllsTlcwQnExVXN3ckcwLW5Oa3BNdFpS?oc=5)
-
-2026-12-11 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUUxeGt0alBvb1oyN1hzajhYa3NoSDRvdDZjeDNrZVZJS01ieURjWGh6ZDdubUtidFlhLUZ6ckRSM2pzUk1MVG5fdzNOVE9ENmZXN1VsS2hmMmpmOENjcTdZaTNlYXVRMldKc01tVVg0UUpxX0tNQndYMFJSSDYzeU1nc3FlbHVGODVNcHNGOGFYcU55TnNPQkhtNVh0cHM1MllsTlcwQnExVXN3ckcwLW5Oa3BNdFpS?oc=5)
 
 ---
 
