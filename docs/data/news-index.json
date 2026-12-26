@@ -1,7 +1,32 @@
 {
-  "generated": "2026-12-26T02:39:26.217157+00:00",
+  "generated": "2026-12-26T09:04:59.398935+00:00",
   "count": 255,
   "news": [
+    {
+      "id": "1ca57a51c33e",
+      "title": "Hospital Besar Bandar Can Tho melancarkan program untuk mengawal hipertensi dan diabetes.",
+      "published": "2026-12-21T01:29:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2U4TFN3Z3haNkpBVVVyWHNESVlyQThTbjBXamJHLVF4ZGo2eW5xZk1UcjVtMUVDa25zd0h5UXVzeVRVSkdqeHk1eHd2UndvNlZTYmpGZjBaNVowWnQydmxHMnAxLXFYS1VPeFpIQTRmRVlCM1ZkZjhGNklSRVRNN1dxdTF2RzlRekFwcDJEOU1ZXzhDV0swVzFqOEZ6MWRMbUY4WE50V2ZpZ2pMbHpGa2hDc0UweGZVVWxN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensi",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "07c5786dd3d7",
       "title": "Diabetes Jenis 2 Baharu: Ujian, Sasaran dan Remisi - Kantesti - AI Blood Test Analyzer",
@@ -712,31 +737,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "1ca57a51c33e",
-      "title": "Hospital Besar Bandar Can Tho melancarkan program untuk mengawal hipertensi dan diabetes.",
-      "published": "2026-12-21T01:29:30+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2U4TFN3Z3haNkpBVVVyWHNESVlyQThTbjBXamJHLVF4ZGo2eW5xZk1UcjVtMUVDa25zd0h5UXVzeVRVSkdqeHk1eHd2UndvNlZTYmpGZjBaNVowWnQydmxHMnAxLXFYS1VPeFpIQTRmRVlCM1ZkZjhGNklSRVRNN1dxdTF2RzlRekFwcDJEOU1ZXzhDV0swVzFqOEZ6MWRMbUY4WE50V2ZpZ2pMbHpGa2hDc0UweGZVVWxN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensi",
-          "related_drugs": []
         }
       ]
     },

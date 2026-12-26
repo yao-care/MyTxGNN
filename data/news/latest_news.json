@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T02:38:07.706668",
+  "fetched": "2026-12-26T09:03:35.134977",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 10,
   "items": [
     {
       "title": "Muslim Medical Group Admits Female Circumcision Has No Health Benefits",
@@ -105,16 +105,6 @@
       "published": "2026-12-23T05:55:14",
       "summary": "Contract pharmacists can apply for permanent posts through a new Grade UF10 entry route from Q2 2027. MOH has 3,247 contract pharmacists and 352 reserve candidates awaiting permanent appointments. The post MOH Opens Permanent UF10 Route For Contract Pharmacists appeared first on CodeBlue .",
       "keywords_matched": []
-    },
-    {
-      "title": "Sabah landfill fire burns into 10th day, air quality near Kota Kinabalu Polytechnic unhealthy",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/26/sabah-landfill-fire-burns-into-10th-day-air-quality-near-kota-kinabalu-polytechnic-unhealthy/248505",
-      "source": "Malay Mail",
-      "published": "2026-12-26T01:22:00",
-      "summary": "KOTA KINABALU, Dec 26 — Firefighting operations at the Kayu Madang landfill site entered the 10th day today, with 2.1 ac...",
-      "keywords_matched": [
-        "health"
-      ]
     }
   ]
 }
