@@ -1,78 +1,134 @@
 {
-  "last_updated": "2026-12-25T22:12:54.660722+00:00",
-  "total_count": 292,
-  "matched_count": 253,
+  "last_updated": "2026-12-26T02:39:26.038828+00:00",
+  "total_count": 282,
+  "matched_count": 255,
   "news": [
     {
-      "id": "2bf6714dff91",
-      "title": "Pusat Perubatan Chau Phu menggunakan pengimbas CT 32 keping.",
-      "published": "2026-12-25T14:28:56+00:00",
-      "summary": "Pusat Perubatan Chau Phu menggunakan pengimbas CT 32 keping.&nbsp;&nbsp;Vietnam.vn",
+      "id": "35697fc4b6b1",
+      "title": "Sabah landfill fire burns into 10th day, air quality near Kota Kinabalu Polytechnic unhealthy",
+      "published": "2026-12-26T01:22:00+00:00",
+      "summary": "KOTA KINABALU, Dec 26 — Firefighting operations at the Kayu Madang landfill site entered the 10th day today, with 2.1 ac...",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOelNEUXdCZnF0blVyckR5VDBuU2JoaXI3RmZWRUFyVVhMaFdIWVNUc1RqdkRlRXlTeGVCOElRQlZIYUxqUGEtZFlrbms1X05ybHlEUnRvWk81RVozR3pKa01TanB1NjNoejNsdzhtY0tMN0oyR1F6bGdLNkJwZjc4ME9acF9zSlk0QUJ3?oc=5"
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/26/sabah-landfill-fire-burns-into-10th-day-air-quality-near-kota-kinabalu-polytechnic-unhealthy/248505"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "fb6dc2fd0115",
-      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
-      "published": "2026-12-25T03:23:27+00:00",
-      "summary": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a2b963e0a2ae",
+      "title": "Seorang lelaki berusia 25 tahun mempunyai \"darah putih susu,\" doktor memberi amaran tentang perkembangan yang mengejutkan.",
+      "published": "2026-12-25T21:25:46+00:00",
+      "summary": "Seorang lelaki berusia 25 tahun mempunyai \"darah putih susu,\" doktor memberi amaran tentang perkembangan yang mengejutkan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWVmX1kzV0VVVUFJcVNBOG15R0RrblZkZWFjd3UzdTVZM0dTeFZ2NVpKUVppYnpNY29kZ0dKbTd3LW5uaXRnUWgtZUkxRkJyUEZIZjhNWFAtakZMMjlwRFU0U1FYeEdtVTNhWGpDZ2VHYnA3dGJaaG5UbFpKWi1vQm80UEhqRzJfUjBfN1JUQWJjRmRlQ25BU0F4Z0hkd0lHeXJmLQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "07c5786dd3d7",
+      "title": "Diabetes Jenis 2 Baharu: Ujian, Sasaran dan Remisi - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-25T19:03:14+00:00",
+      "summary": "Diabetes Jenis 2 Baharu: Ujian, Sasaran dan Remisi&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOblo5NHhWQ3JUbi1yeDJoUk1GQUE1LVlpbUQ3emk4ZFdtN09JY2xkam12b0ZSXzZpNXlhZ1FIc21QOWc0Z1pGY2ljVmhMYWItUFo1SUsxd3pfTEY4SVdQdFdIVjlscmwydU9QbUx0MndBQmlFVlJQVEhGNzZGcnhoZ3dIRzNJVUJWY1VzNk1iRkxzamcyOThjM3l0RDJ0QQ?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema"
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
         }
       ]
     },
     {
-      "id": "fb266dd3dc75",
-      "title": "Pelakon Bruce Willis secara beransur-ansur kehilangan keupayaannya untuk bercakap.",
-      "published": "2026-12-25T02:54:30+00:00",
-      "summary": "Pelakon Bruce Willis secara beransur-ansur kehilangan keupayaannya untuk bercakap.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5f3d4507ba24",
+      "title": "Hidangan lazat untuk Tet (Tahun Baru Cina) yang harus dimakan secara sederhana oleh penghidap penyakit kardiovaskular dan diabetes.",
+      "published": "2026-12-25T17:20:32+00:00",
+      "summary": "Hidangan lazat untuk Tet (Tahun Baru Cina) yang harus dimakan secara sederhana oleh penghidap penyakit kardiovaskular dan diabetes.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zOGtJQVJnUEtsTXVXaWxKQWtlRWhTWGdBV0pQbDBDU1doWlAtTHRJbFBkZnFuNWZ1X1hUR2dmc2JnaXhmNl9NQ1dnU3pXZmpFeExLRkZaN1R5MUVQd2dMeUloeUxfcDRJRTRkYmdRREt3RlpE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkRUWjduNEtjek5nbG45eGF2OWZiRXE1LXdBYlRmc2VsT1J3ZGtuWGRJVm1KTFA4N185d3RGLWFwbEVJbXY0YnkzY1BfMUJsV1pqNGtLZXRlVEFFdzdjSUZnZDVfOV9ZeG1QNzYzMUVGYld2U2tVQ1dsVmZWTUswZF9IX1Q4VmtENDVpTg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        },
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular"
+        }
+      ]
+    },
+    {
+      "id": "9237d6fce810",
+      "title": "Akibat merokok tidak boleh dipandang ringan.",
+      "published": "2026-12-25T10:26:25+00:00",
+      "summary": "Akibat merokok tidak boleh dipandang ringan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80S3dfd2RuRkZNTC1vUWJBOFpNTXFFX2Z6dk4yanJTYmw3R3MzZmZOVnBMT3BEbTF2MnEtVUFmTU5QTHlNNDBhVkR6NUxKNGZod1BVNW5HbFM0Y19Vem9peENURnBDY2VBOGdoNi1NYmhjWFFPS2dj?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ef50aff32aaa",
-      "title": "Profesor Madya di Hospital Bach Mai memberi amaran tentang 5 penyakit berbahaya semasa musim sejuk.",
-      "published": "2026-12-24T23:21:03+00:00",
-      "summary": "Profesor Madya di Hospital Bach Mai memberi amaran tentang 5 penyakit berbahaya semasa musim sejuk.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4ac4d56c50ce",
+      "title": "FV membuang tumor kolorektal yang lebih besar daripada 5 cm melalui ESD endoskopik dalam masa 30 minit.",
+      "published": "2026-12-25T10:15:21+00:00",
+      "summary": "FV membuang tumor kolorektal yang lebih besar daripada 5 cm melalui ESD endoskopik dalam masa 30 minit.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUZpY0lSRXJZQndmREdSSV9pMXFCYUwzcTVrbTlVU2dSMEJaWmUtam1OaE5fMmhhR2hrbVd2M1lYdFZtNkR3ZnZmY19nZFpCUDVzX2VZb1psWDR2R2ZCamRaeWV2UjRuX1B4TDBRVkljc0dLbnpGbUNveDZrMGtFTEhOcGdCaWNPejd6alF4X3RWa25oM21ZZlAtQVc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGRaZ0VIdGhzbS1oM3FJSDYweVdaUnYxbUF3c3Y2dHpJa0ZfamNVcmlXZXB5N2NnZWhtQUhHblktWnZtNWJNUTFmYVlsS0plM1RZUi16b0hQMUlibm9DazdkZUY1TU14cFc3QXRXT0RqM0d4YVRYOWRVRllWR2t5RENSU3FTUGdWNG82bW13SVBTZWlwbXMxX1dIMzRSeTg?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "2dddbcb73a0a",
-      "title": "Selama lebih 40 tahun, doktor ini telah memelihara peranan suci keibuan bagi wanita.",
-      "published": "2026-12-24T13:58:58+00:00",
-      "summary": "Selama lebih 40 tahun, doktor ini telah memelihara peranan suci keibuan bagi wanita.&nbsp;&nbsp;Vietnam.vn",
+      "id": "caa8f92effdd",
+      "title": "Disebabkan selsema yang teruk, ramai orang telah dimasukkan ke hospital dengan lumpuh muka dan mulut senget.",
+      "published": "2026-12-25T05:56:07+00:00",
+      "summary": "Disebabkan selsema yang teruk, ramai orang telah dimasukkan ke hospital dengan lumpuh muka dan mulut senget.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ2FIU2U5blc0ZWc3djVMWEZQQ2VUWk82em1PSVhORGlGZTZ1Y2xwdmdCcmdjdGFmRFZITV9YeTFjZWFlMzF4VXBJaVprWXRxMUFIV055R1hPdGFUN0JVSmJBdEVoYlV6NlV0SDRLdXdOQVAwdE1uSXg2TUFfTjU2NmJVRXVsOGhJUVJ2SThjbw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVnE3V1hHcUFYcGRYQWUzbGVRWmFFUWl5VjI3bTFPTGFQRmtBVElEbm5sNW9nSzlTRnp2ZXY1ZjdidFYtcmdtT05yQ2w5dTFJRzNGcWx0Y19GS1VKbXA1R2k5amVFbGFCMU1hVGZlTEQ0YktPZC1lR3Q3TDZRMU9kbHhKRQ?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "e7d918f65a9b",
+      "title": "Jenis darah dengan risiko penyakit kardiovaskular yang lebih rendah",
+      "published": "2026-12-25T03:23:27+00:00",
+      "summary": "Jenis darah dengan risiko penyakit kardiovaskular yang lebih rendah&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BblJ1aERkUDc0bVM3ckRvZjNFNzNNSFlIVXQ1dzB2SWJOZ0NJVlJkS1BjbmF0YzIxb2phcnJWZ1pMWlJCemI4Tmdid1BRazl6M2ZnTU1falVDMHh4c2xqaElRVXNSSW9ScFBRdFFVN3o?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular"
+        }
+      ]
     },
     {
       "id": "64f7d1d80bc1",
@@ -114,19 +170,6 @@
       "matched_keywords": []
     },
     {
-      "id": "f105767e2ec2",
-      "title": "Mengalami sakit dada yang teruk, lelaki berusia 60 tahun itu mengalami serangan jantung dalam perjalanan ke bilik kecemasan.",
-      "published": "2026-12-24T06:50:23+00:00",
-      "summary": "Mengalami sakit dada yang teruk, lelaki berusia 60 tahun itu mengalami serangan jantung dalam perjalanan ke bilik kecemasan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYkZubnJRTnZ3bFE2UkRWZnhBMG8zUXlpcFVoWnpCMlZic083Ukxfd2dMY3FVMHktSWYyS2NJYVk4dFhqd0Fsa3JkSWVjeXp3UG9ObmdzaExad0VxajZ0M0ZLYWNTQVhJbHVyZ21oRVlNZHZYSmtSNlZPUlRRTFNDTGhzV0lGZU9WV1JVU1dIaUtqUl9FRnRBMS1nQXlDdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a904141b0e79",
       "title": "MOH Drafting Organ Transplant Bill To Replace 52-Year-Old Law: Minister",
       "published": "2026-12-24T06:45:00+00:00",
@@ -135,19 +178,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/moh-drafting-organ-transplant-bill-to-replace-52-year-old-law-minister/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "94feae43df3d",
-      "title": "Afonso Figueiredo Dikejarkan Ke Hospital Selepas Alami Serangan Jantung - Siakap Keli",
-      "published": "2026-12-24T06:19:48+00:00",
-      "summary": "Afonso Figueiredo Dikejarkan Ke Hospital Selepas Alami Serangan Jantung&nbsp;&nbsp;Siakap Keli",
-      "sources": [
-        {
-          "name": "Siakap Keli",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kMS1WekwxZHFqWGRWUmVJOHFXejl0Sk5pUkJnclNFZFF1VlIzLXJHOTZaNnpCbl9aNnlwaDI3WTQ0N2FlLVMyT3VtS2FOazRPRW9JQVZPRlBHQmlEWWNpQnZTdmtURGVUR1R2d19CU19udjVRTVVPQ2pqVE5mdw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -166,27 +196,14 @@
       "matched_keywords": []
     },
     {
-      "id": "082066e0ee53",
-      "title": "Bayi lelaki berusia dua bulan diselamatkan selepas mengalami sista kongenital yang koyak dan dua serangan jantung.",
-      "published": "2026-12-24T05:34:03+00:00",
-      "summary": "Bayi lelaki berusia dua bulan diselamatkan selepas mengalami sista kongenital yang koyak dan dua serangan jantung.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d7d385ada7a6",
+      "title": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan",
+      "published": "2026-12-24T04:46:22+00:00",
+      "summary": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan&nbsp;&nbsp;TRDI.my",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3BGeHJoMF9TeUY2X0RRWG4zTTZtTG9qVDZoUXJlQXltN2ZDVU5Ndk42bGRlUDZRV2Fud1J6TzhrN2tUdzZ4Z19xakJWSGtLZ1U4ejhEdHlxdFotWTdOVkJGdTlqaEtLN2EtNUlwY3RVc2VvTzM3VDBGdVNVaXo0bUpDRnlvbHMyWHphUjZBVFk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "be34a7503967",
-      "title": "Syarikat Kuasa Lao Cai: 85 pegawai dan pekerja akan menderma darah pada tahun 2026.",
-      "published": "2026-12-24T04:34:29+00:00",
-      "summary": "Syarikat Kuasa Lao Cai: 85 pegawai dan pekerja akan menderma darah pada tahun 2026.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamdEUjRzQkRmZTVYVU02bEtxODZxV0dhZXNFMWVfc3A4TllxQW05MHFqVDNSZTdGcnI2YUI2NnpaZzI5dHlpV0I2WWFnWE5nTjdSeFBUR01WU2lEa1lMNTVjLU45RXEyUTJ6YzdSSTcweWt2RnB5a0hkTktFck9kaUJpV09jQ0NXeUNSNTBFZnZ5VVNOd2RWZl9LbXpfc2Fp?oc=5"
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0FBLWZ0Zy15bkdjS09rN2xqOWxOREk4cXJyX01IOXBwcTdJaTVQWUpSZ0M3V1FiUUEwci1HSldubnQtd0ZEOVcwNTJQQlczb1FYR01ZZllvTTJmQVBodFowclA0U0otejZOeHVsSFcxaUM1VEhEb0hKXzNsLUhyRDhOeURlZ1NqWWlWcGx3WnFSZDU2RWtDTS1tdGxkYjZUVUJXaEdB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -205,19 +222,6 @@
       "matched_keywords": []
     },
     {
-      "id": "ac97eba7bdc7",
-      "title": "Bekas pemain bola sepak Portugal rebah akibat serangan jantung ketika latihan - Malaysia Tribune",
-      "published": "2026-12-24T03:00:14+00:00",
-      "summary": "Bekas pemain bola sepak Portugal rebah akibat serangan jantung ketika latihan&nbsp;&nbsp;Malaysia Tribune",
-      "sources": [
-        {
-          "name": "Malaysia Tribune",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc1Q5UlhmVEpCMEdvVWw1N3ptS1NINWU2Njd1NkMyNUYxWWE5Z3RjeGs1MFdTVlRWMUlMTW1qN1NPQjVCcXZ0cHhVYUV6QkRTSTdvTUdFYVZtMnYtbC04NHJ6ajVxelh3NjMwaGhJMjRqXzFDWVZ0THFnM04zM1c2QzdUb0NWOTYwbWkzR01qYmM1NlREUk1vQnZqOVc3MW5RRDVzSnB5NTJ1WUE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f463adae96d1",
       "title": "Doctors Must Provide Non-Judgemental Care To LGBTIQA+ Patients: MMC",
       "published": "2026-12-24T03:00:00+00:00",
@@ -231,19 +235,6 @@
       "matched_keywords": []
     },
     {
-      "id": "762f1a7c2443",
-      "title": "Cemas! Afonso Figueiredo dikejarkan ke hospital akibat serangan jantung ketika kendali latihan - Stadium Astro",
-      "published": "2026-12-24T02:12:00+00:00",
-      "summary": "Cemas! Afonso Figueiredo dikejarkan ke hospital akibat serangan jantung ketika kendali latihan&nbsp;&nbsp;Stadium Astro",
-      "sources": [
-        {
-          "name": "Stadium Astro",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYnphVjhRVWpsY0E2dGIyRmhwX0k2TTNGSkhwS05LbVhSQVI4bFVPOTJjbFVTSUo5aDFLMy0yYWZZa2tRLTQtbVp0YkZvYV9qTG9EbDZfZVI2cFltWS1aanBFX2psWFJjd25hbE1WN0ZnU3FLU1JBSkN1X2l0SENFNUlxbm1tVy1YdVZPZy1Tcy12SWtNeW12d0J5ZDRWVjY1R2NVMjVMakEyaU4wejZlazZxR3hKYXd5Sy1MeWNQNDB5Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "c13aded8664b",
       "title": "Suhakam Commends MMC’s Prohibition Against ‘Harmful’ Female Circumcision",
       "published": "2026-12-24T02:00:00+00:00",
@@ -252,19 +243,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/suhakam-commends-mmcs-prohibition-against-harmful-female-circumcision/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4690124aa27c",
-      "title": "Bayi berusia dua bulan mengalami dua serangan jantung akibat sista paru-paru yang pecah.",
-      "published": "2026-12-24T00:51:26+00:00",
-      "summary": "Bayi berusia dua bulan mengalami dua serangan jantung akibat sista paru-paru yang pecah.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPelQzRGxWRndFZzVGWk1BRHhDNVZMOUlrbVIzVEJPbFRnTGE5dmttTFFaeWo4Vk1DQ194Qzc4SE9qYVhDWDBSLVdVYzJ1bHNNNmVlOUJqNmtNcC1XOXY2RjBCaUlsWXpYOFNsaXRTc0M3Vy1zbmN5aHZPenFRWGhTNFpQbUljZw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -289,40 +267,92 @@
       ]
     },
     {
-      "id": "0c07e9028a3f",
-      "title": "Hospital Besar Vinh Long berjaya menjalankan prosedur trombektomi serebrum pertamanya.",
-      "published": "2026-12-23T13:56:30+00:00",
-      "summary": "Hospital Besar Vinh Long berjaya menjalankan prosedur trombektomi serebrum pertamanya.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3f44c5f46645",
+      "title": "Tumpukan perhatian kepada penyediaan perkhidmatan penjagaan mata kepada pelajar.",
+      "published": "2026-12-23T16:21:38+00:00",
+      "summary": "Tumpukan perhatian kepada penyediaan perkhidmatan penjagaan mata kepada pelajar.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEhrYWZrSURSWjdVYTh6RnRvRThtdG94c2RGZXhEd1JzSS04WkJmV2lOY1g2NDROMXFBVXF2SXl3R001VmpyNnRNQ3VsUEQ5Mi1uTXhOVG5FTHVIX3M4dy10bVZtM2JFYS14QTg3NzlsbXB2M0ZDTmJjWU1qMlRrd2Q3N2lSU2JMXzFjMVJhckhUMk5EeG5NdTg5N2F5RjE5WXVONnNtWjg5UQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iamtnVlJhQnJwdFg1U1ljbDN5N2VSRGdTZVdGTlRoTTltcXZaa3hEQXAtTnQ2MmE2X2lMNkhhY1F5a0ZUN1F5bXNRS0ZORk9mdW1DUkpwbW4xdlhHdm1TcWprUkcxLXZZeXdRZFdsZEM1TFNmd0VFQVR0QWREZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "c858943d9dc7",
-      "title": "Trombektomi serebrum pertama yang berjaya di Hospital Besar Vinh Long.",
-      "published": "2026-12-23T13:30:45+00:00",
-      "summary": "Trombektomi serebrum pertama yang berjaya di Hospital Besar Vinh Long.&nbsp;&nbsp;Vietnam.vn",
+      "id": "234aa92bcdf1",
+      "title": "Influenza bermusim cenderung meningkat; cegah penyakit ini secara proaktif semasa musim akhir tahun.",
+      "published": "2026-12-23T16:20:08+00:00",
+      "summary": "Influenza bermusim cenderung meningkat; cegah penyakit ini secara proaktif semasa musim akhir tahun.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb0FRMlZoOWlFcDBUdHdtTmVGM0dzV1NxWUpxT2tZeXpiTGRkVG5WT3NaVTNYeDlpRVpUUkM5ZFhYQS14RS1VOUUzbWZFdzVmQmNHMm40cVozaERjdXpNQjhEdUhMb2U5RVFLcHhONXp5LUZJQnNqSWl2TmN0RjNveUs3ZDJrOXlTY2h1SUluRjlObG15R1E5TVFJX1JJUDBSUVE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1lhQlRmSzE4WmFNdnUzYVJGdEhGMDkzaFZ0QkdOX1IxQXlBLUQyN2NrT3pMNEhJTmpqTERkT1kyTDF4VUNiMlZFWWppTTlXUEpIQUpzM3NkbUM5RERmcmNyczNOMTM4Z3l5UlZxMC1lSks1bjFHTFU3S2dqY2VKcGFsNnpicW5XMHBFX2ZlclU?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e4d207fff940",
-      "title": "Sianosis, kegagalan pernafasan, pneumotoraks, serangan jantung pada bayi berusia 2 bulan.",
-      "published": "2026-12-23T08:50:12+00:00",
-      "summary": "Sianosis, kegagalan pernafasan, pneumotoraks, serangan jantung pada bayi berusia 2 bulan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8635e3c315ec",
+      "title": "Tidak tahu apa yang hendak dimainkan di telefon bimbit anda pada Krismas ini? Permainan-permainan ini berbaloi - Letem světem Applem",
+      "published": "2026-12-23T15:04:26+00:00",
+      "summary": "Tidak tahu apa yang hendak dimainkan di telefon bimbit anda pada Krismas ini? Permainan-permainan ini berbaloi&nbsp;&nbsp;Letem světem Applem",
+      "sources": [
+        {
+          "name": "Letem světem Applem",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUWNNd2xKSkpGSEpwal9jbFRTVldIT0dZakRENWt6eWNlUDlYWHFTYjZOa2tKdE1VRVpWQzFDX1BiREZFR1lpZjNxRDk4ZE9fTENKOFZGTFQweWNocWUwYUc5Z2dsaERwRTJGQm9CTDZKenItNEcySjZLTEhVU1IwaEl2NFhxUVhKd2JqZHQ5MV9XZXZ3WG8yemdsNkdaQlczNzRJMHVnTEZFdUcxVmtaOURGNThVbFByelhuYTV0M1VydEg3SUtxMFNCbw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0ddf66b64455",
+      "title": "Kesatuan Sekerja Ward An Phu mencapai banyak keputusan cemerlang pada tahun 2026.",
+      "published": "2026-12-23T13:30:00+00:00",
+      "summary": "Kesatuan Sekerja Ward An Phu mencapai banyak keputusan cemerlang pada tahun 2026.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLU9Fd0R3NTFHYVk4ZkRtaVQ2SzN1ejkxSEFqbTk2Q3laSzBFcGt2bHhxMk5UWnk1UlNmancxNUhjUEpLeEFVYkZKZHVzVjVWNW01UzU4aXZmZTkzMldqX1N4VUxBaktzUjUwSXY4Mks0Y0p6d3hTZlpTc0x3cGUwcGdIaGFSOTZwQm9fVW0ya0ZMSUdL?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS0JHZUFpZ2VyOVRVWE1CYUpiUEZkZ0tTaFQzcW1uZW9yQV9BdmR6U04wTE5JLTZ5am5NNG1HNkhtR1RDb3J0N0NzZnlYWFRBdmxOQkxqUUNiTGMxVXVNUGdBTUk4NndyU1J0N0tocThudlh4azF3S05sY3lkVm90WTdOZWJ3WnhkbE8tZkRWU3JwUVlT?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "96abe28512a7",
+      "title": "HIU di Persidangan Saintifik Antara Institut-Universiti ke-3: Menghubungkan Pengetahuan untuk Pelajar dan Pesakit",
+      "published": "2026-12-23T11:35:34+00:00",
+      "summary": "HIU di Persidangan Saintifik Antara Institut-Universiti ke-3: Menghubungkan Pengetahuan untuk Pelajar dan Pesakit&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTng4RDJRaktPblhwSmpFeDBscFN4dzd5cjlJdGNnOE9QUXlIMHB1WHBlWmplcFhBWXgxNVd4VFB1aVhSZm1NRmtGM2FmX1JqdDhVMDZhZTc5dlhyUW40MmhiRlRtNzRXaXhCRml0WHlYQU5pVzVrXzB3ZTE3M05lWkcxWkhDS2xsbmJLeGpHWE43MjY3ZW42M1paMjVyM25NbjdiZVF2MmxNRWJnQ0szQzZMZzFrQXBrWVQ1UDNaaGFsQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9122f65b6209",
+      "title": "Apple sedang menyediakan lebih 20 produk baharu untuk tahun hadapan. Lihat apa yang anda boleh nantikan - Letem světem Applem",
+      "published": "2026-12-23T11:03:47+00:00",
+      "summary": "Apple sedang menyediakan lebih 20 produk baharu untuk tahun hadapan. Lihat apa yang anda boleh nantikan&nbsp;&nbsp;Letem světem Applem",
+      "sources": [
+        {
+          "name": "Letem světem Applem",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQemtyUTNWVmhKUE9LbGF4ODVFUUhVNXRiODJuMTRoQmpNTXdIQm1OcDNkMDZHTGpNTHJ0ZkkwZmhCU1k5bG9fQWRqYnVoV09iaHdTWGl5UE9yMThMUTJmRXdtM1ZkUkV5RFh1VDZWTnZKVXRCRHhGbVpiOXV4elVpM1k2clpqeldtc0dKM094UF80NUV4ZFhYcGY4Nkp3eHRWOF9YNTRFV0kxM0VoRHNfbWtQTXBBcV9RLTJpNHV6b0NUVnlta3FRMHVjOUIwalA1elVMYmVhWEY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "471f9a6e7927",
+      "title": "\"Anak-anak lelaki\" Quang Tri secara senyap-senyap menyumbang nilai kepada masyarakat.",
+      "published": "2026-12-23T09:45:05+00:00",
+      "summary": "\"Anak-anak lelaki\" Quang Tri secara senyap-senyap menyumbang nilai kepada masyarakat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN1dndVk3NUJ4VUNBRFVsUksyYVgtQXZQZFF0WUo5RGxBUEhHclFsX0pJNVZNaGV0RmdsN24xd1pkdWRUeXI4NXNzdlBlY1NZakhkVVplVEZJeWxDQVdsMTZaVGhjMFB0TWJJbkxqa1Uxak9YbGU0S3BrR1VzYVhjaGZvb2JwSXZWdGN5OTk1bUNyMUcwUWRKeQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -367,186 +397,81 @@
       "matched_keywords": []
     },
     {
-      "id": "1686b8674237",
-      "title": "Hospital Besar Wilayah meringkaskan kerjanya pada tahun 2026 dan menggariskan tugasnya untuk tahun 2027.",
-      "published": "2026-12-22T21:56:35+00:00",
-      "summary": "Hospital Besar Wilayah meringkaskan kerjanya pada tahun 2026 dan menggariskan tugasnya untuk tahun 2027.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c6316645b70a",
+      "title": "Memperkukuhkan ikatan antara tentera dan rakyat, membina asas sokongan awam yang kukuh daripada akar umbi.",
+      "published": "2026-12-22T19:47:14+00:00",
+      "summary": "Memperkukuhkan ikatan antara tentera dan rakyat, membina asas sokongan awam yang kukuh daripada akar umbi.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMGJSVHdGNWxlTkRpTXU2N3JtLUFaLXpKT3BUSk10bmRLVDY1SkVlZ19kQm1VZVM4M000OW1ZWk9uU0dWakpKb2dyOEw2VjlqdHgyaDgtZmd2WmtRZzZkZU5ld2xNVnhIYzVVWHl5NHIxeWFXMGhtLUJDQnFxUDBvMXQ0d2Y2M3FLVTdXbDAwTnhxbVBKNjBFaXU5XzBvaVFRT3A1SlhhUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMnlEbzVyUk4xUXdwZGVVZTZZUDhaSFdkY0psNF8zRTZUQ1dPWnlMVWZHRVpNNEdhNG5scDNkNE40X1RCbmNKZzRZRG9USDM0TmcyMElXU2xCa1A4OGk2Y0VseV9wQ1hiTG1uaGJyQ0d0TktDZHFfd05RRlExRi1Fc1pFOUtHb1BzT21Db3pBbEFhcl9C?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "423d929edf8b",
-      "title": "Hospital Besar Vinh Long telah berjaya merawat strok iskemia akut pertamanya yang disebabkan oleh penyumbatan saluran darah utama.",
-      "published": "2026-12-22T08:00:00+00:00",
-      "summary": "Hospital Besar Vinh Long telah berjaya merawat strok iskemia akut pertamanya yang disebabkan oleh penyumbatan saluran darah utama.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a95bc7a35986",
+      "title": "Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam.",
+      "published": "2026-12-21T12:14:39+00:00",
+      "summary": "Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONkFrUTNhNEkwU1N6d2ppNl92Zy16clEwQ2k4bm90RHBVVl9lWkdDcFRwSmFhd19WQnN2Q0xMWnpTSVJJWXlidW1GTWphLXFJaURFUWlaT2s2SVJwRW9tLUthckh2NFlwWmRQbTd6SWU4Rjhtd0Y3clB1SXhTb2xvM3dlWmkxejNZRVRCRHhhR0E4NTZHQUZuQVVqY0ctVHhHVi1KNVBMR2FoeHpXZURiZW5veVZXUDZWM09hcmlQNF8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODREV0NEbkhQOVctcTEzNlY5Sl8xNFllVlNPUjBGbzRsY3hSOG5acThPTFcxTGFWeV9GN0ZZREN6aDkyNjJXS3FVbTR4WWZVTlpQaWV1SjRieDRlNngtVjhicElDa29tSklyZXI1eFl4WTJDaC1wWVQxWWhNdDRPWTIzcG9PcHo5RHZkWHI1dkdDQlZVSVlPRXNrSm8zdDJ2ZHhMWkRQRWZlb3VxZzdNc3JXSWNUY09DVU5aOXJwaTJJVmxjbWV2OQ?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "penyakit jantung"
+        }
+      ]
     },
     {
-      "id": "2b9ffe66045b",
-      "title": "Hospital Besar Vinh Long menjalankan prosedur trombektomi serebrum yang pertama.",
-      "published": "2026-12-22T08:00:00+00:00",
-      "summary": "Hospital Besar Vinh Long menjalankan prosedur trombektomi serebrum yang pertama.&nbsp;&nbsp;Vietnam.vn",
+      "id": "570c2ab0a780",
+      "title": "6 kumpulan orang yang paling terdedah kepada bahaya semasa cuaca sejuk yang teruk.",
+      "published": "2026-12-21T11:41:44+00:00",
+      "summary": "6 kumpulan orang yang paling terdedah kepada bahaya semasa cuaca sejuk yang teruk.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXowMzN0YkI5YUpPTTAtdVo0Z0tsWjl1WUpzOVVtOE53RVhnTDlzcTYya1Rqc1dJU24wVTI2bDlhZEhPelJ0OWxfeWZPdG5IbVBhTnc1M2N1eXN2clZoVnBSMnNQR3BZRXYzYWVlS0hVX01DemF0UWZuSWJLTXlyQjhfeUVldnhfclRJSU00bHhkeFhwN05iZzFFaw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEgtcEk3R3o4cDgtUTNRdHNVYnZPODRvVEJiN1kteHg1TU1hU2tHLUZHb1AwRjRvc09YNzlRWUpyWXpDbWVkMjhHR0xrQlNaZm1MVzZDQnVxYmZaZDBvWklKSHZ0a2g2V2U0NDRmVzRGODk4LXlsQy1FeC1MQmI5RF9hOE1pZms?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "3f06873b4811",
-      "title": "- Adakah Anak Anda “Kekok” atau Mungkin Ia Tanda Masalah Neurologi?",
-      "published": "2026-12-22T02:32:00+00:00",
-      "summary": "- Adakah Anak Anda “Kekok” atau Mungkin Ia Tanda Masalah Neurologi?&nbsp;&nbsp;Bernama",
-      "sources": [
-        {
-          "name": "Bernama",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLa3NHcEJlT1ctM1NBbEdVelhzMFRMNmtWbm1ZUWFrR3dDVU5OS25UZVlIeUl1cHRoOGlmaVYycjlkSlZmMzZNREs3SXlpZWlGTDBUY3RKb0cyNG5lczgtT1hiWGk1LTd6?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1abed8d61ac4",
-      "title": "Ebby Yus Dirawat Di HSIS Serdang Akibat Komplikasi Jantung Dan Buah Pinggang",
-      "published": "2026-12-21T23:04:18+00:00",
-      "summary": "Ebby Yus Dirawat Di HSIS Serdang Akibat Komplikasi Jantung Dan Buah Pinggang&nbsp;&nbsp;Budiey",
-      "sources": [
-        {
-          "name": "Budiey",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUV2d240Y1k4N0lQZFczVk5saWpEUWlneWxXYmppTlo0bjcwNTdaSjJjcUxJRmdodExDb3BoV1BGYkVEdnFySkwxcTFMcEhXNVYyYXpZLUhGdFByQkFVU1NHZnM0VzNRZWp0RlBVeG5HckI4UzFIaEE3aUVNWWNpMmI1bFRldi1JSHF6bmxyRGRTWDVMbElBSUFDM0tLZ21rcHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "daa737bad9f2",
-      "title": "Penyakit mental bukan beban seumur hidup, berpotensi pulih - Pakar - Astro Awani",
-      "published": "2026-12-21T21:00:00+00:00",
-      "summary": "Penyakit mental bukan beban seumur hidup, berpotensi pulih - Pakar&nbsp;&nbsp;Astro Awani",
-      "sources": [
-        {
-          "name": "Astro Awani",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSWljelI3U0NLSEVNUHQyM1VXX3lTaG9ma2tWcTFpRzZLVEUyc203Z3BmT3FsRkd6dThBdVNSMzM5OUVGZkR2dm80WDY4X0lEeE5kdzlULVR0dm1tcEhJWkUzdXNVbHpfMkZYdG5VangxbF9nOGt3cDAtZ3FQT2hLcENBMDIteDZNQUNhM0o2SGFhd2xuVDdCVFU0Zmh6M0RBOENwWlI2ZFNlSkxLSUE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dcf52513ab17",
-      "title": "Nikotin dari perspektif saintifik: Daripada aplikasinya dalam perubatan kepada dasar pengurusan berasaskan risiko di AS.",
-      "published": "2026-12-21T17:33:58+00:00",
-      "summary": "Nikotin dari perspektif saintifik: Daripada aplikasinya dalam perubatan kepada dasar pengurusan berasaskan risiko di AS.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a6b0870036b9",
+      "title": "Dengan suhu yang semakin menurun, doktor memberi amaran tentang 5 prinsip untuk melindungi kesihatan kardiovaskular dan mencegah strok.",
+      "published": "2026-12-20T07:46:44+00:00",
+      "summary": "Dengan suhu yang semakin menurun, doktor memberi amaran tentang 5 prinsip untuk melindungi kesihatan kardiovaskular dan mencegah strok.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSGFmUFVCVlMyNTliYndMWWhWVmtnT2U3ei1GMC1oMWlwSGFmWFItSWU1WnNobmFxa1FnaGY4S0FCNUxUSTAxeEV1M3VBT2l3bHRwbzRic2xiXzVLQjVHcUgyeDNVbERCYWpyTnBFTkozT1ZuX3gwTnlEWlN0bUQxMWNzc29DdUFFVHo2bWoyRTFaNDBMcWFuUk1vcUYxRkRITjdTQV9ldWl2VFhCTVRxcUZ1RHFCZHBxdzUtM3o2Q2tyODNvbkFnRjROMmhvUEJY?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV2I0Q1A0ajVDQnkwdF9DbkFCTDB3TlNubERfeDIwZzRWampTczF5bmd1ejVKSFYxZi1FZ0hJVllkVG9uNndkSEpCTGZRc0FaNHZTa2JUSVN0V0RmR3NUNzdnWVBuX1BfaElhLWZGM2I2QWxncHdzaHJONW1PbWVUTUwxRGVYREdFaklXd1pWZ1dUaVp2T0pDTEJpRGhOcGJOanE4cA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "aa59bf602905",
-      "title": "Ali XPDC dirawat di Hospital Serdang - Buletin TV3",
-      "published": "2026-12-21T10:37:13+00:00",
-      "summary": "Ali XPDC dirawat di Hospital Serdang&nbsp;&nbsp;Buletin TV3",
-      "sources": [
-        {
-          "name": "Buletin TV3",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44SkxCdF9pUUJJM0VVeUhGTndQaWFrOWRKUEhmRkk3by1DQXdUYjNYNWppeExCNmJKemdtS0Q3dnRfQTBSTHVOa0dMaXFlT3JQR1J2X0gzWTNPdWc3Ul9ja2o3NEl6bWFGZC1lMTAyOVdRQXJDNFJyVEhZWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f8fec9fe84a6",
-      "title": "Demam dan tekanan darah rendah, Ali XPDC dirawat di Hospital Serdang - Berita Harian",
-      "published": "2026-12-21T10:01:09+00:00",
-      "summary": "Demam dan tekanan darah rendah, Ali XPDC dirawat di Hospital Serdang&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaE5lUFJ0c0hsMHJZQjdEN3U2a0hZdTFGSXpNT0JhbF9NS3pDX0V6M1J0N0NnY1ZXNk8ycFpMYjJRMExtdXRpdkV1NmxxaExtd2pGaXN2NzgyZnhrV3BzVnNqMVhISTNOT2hCWEVpNUV4LUxtQTNqSDY5UVh0a0ZabFVTYzlfUXBzU2wtd2ZmX25aWXRxRnpGZ2VRb0RXdHc4ZlhUcEVrbkVVOEs0R1NBaV83NjRmdno4VU1TaEkwUmtHREJNcG5vV2hXNXo1bmvSAcIBQVVfeXFMT0lVM1ZyM25yREYtM2dJa2NBMnQzUVBpTFF4dFdzZk55LU9QSmloN25SV0wyN2JXQWZNUEFLczY1QzY1QUpUUG5JbDlSYUxhZjdsUDB3UEg4b2I3OHlwTERLSHdaWnpVZmdyQi1WLTVTT1VkNVpYRGtCQ2RueUVNTk04ZExrWlRwV1ZGLTdRR1h6NWh0cHVFVHZGclp1MHQzY2NKMmVMMzVPUmJKSW40YU1WM2tmWkV6YkszZll3cDFRVVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5ed6ff068985",
-      "title": "Penurunan suhu yang ketara meningkatkan risiko strok, terutamanya dalam kalangan warga emas.",
-      "published": "2026-12-21T08:00:00+00:00",
-      "summary": "Penurunan suhu yang ketara meningkatkan risiko strok, terutamanya dalam kalangan warga emas.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fb6dc2fd0115",
+      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
+      "published": "2026-12-25T03:23:27+00:00",
+      "summary": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2lzUXA5ZmhKTTYyYWE2Y2tQMlNFOV9qaFZHWjhPRWZLZ2s5enhNdlROTWdmVkR1ZE1wcFVxYnZmUkI4aTdkVTBSVXdTVmpjYVJIdG5TTHFSeVZ0TFVwU0tpWjFXSXdBVVdPNGwwYUU2dXpoTklJSEJUMEhQWXlDM3hUM3huMVdvQlRFM05aV256VGxGTTlIc3dwLWItalFIc2hiZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fc27cace3f01",
-      "title": "Kejutan septik kritikal selepas pembedahan untuk kolon berlubang.",
-      "published": "2026-12-21T07:54:26+00:00",
-      "summary": "Kejutan septik kritikal selepas pembedahan untuk kolon berlubang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUhSV01PT2FfRTlUVWxIcHgteG51TGdURDJmejd3WVh2bThYc05Remk2TzFRUFRVTG92MUFVUUpfMVVjaWFUZm9KdHpzWnZ3QWZwSEtmWVpYaUotQVhPSUVwbkFTRTVaNVBySDVIa3RnVW9KRFJEdnFFSTY3VFZOVkhfS2ZEeHBjekE?oc=5"
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
         }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "acf017c97223",
-      "title": "Alami Komplikasi Jantung Dan Buah Pinggang, Ebby Yus Kini Dirawat Di HSIS",
-      "published": "2026-12-21T06:40:50+00:00",
-      "summary": "Alami Komplikasi Jantung Dan Buah Pinggang, Ebby Yus Kini Dirawat Di HSIS&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdk1LeDF0alV2dWtfZy1zc2NZaXFBNERQNnNNY0xhSDdENnNNUDdlbFBCeTdicnAtRmR0c1VkSmpwTVFtR0xPZ1VvY1VEUEVYQjZxYkR4ZnRQczBPYnBXMEZrc3dkMnZlZ0JrTkpaQndkaTlYX2hUQ2dKOS0xcnRMaDFmc0FQTGVLdGRnR016LXJRWHIyWUJ0S01nbEg4RWtTWjdDRWU1bmo3YW5mZV95bmhQUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d483f9e6275d",
-      "title": "Ebby Yus ditahan di wad akibat komplikasi jantung, buah pinggang - Kosmo Online",
-      "published": "2026-12-21T01:57:00+00:00",
-      "summary": "Ebby Yus ditahan di wad akibat komplikasi jantung, buah pinggang&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVZvM2tjV041VTdwRVY0MXNKV05udkJSdXZlaXFXRmZJMll4Mnk5MHZsODd4UEIwMlVpbS1hTHRPWVF4anc1OUR1QTVNMDFTWGV2aGx4Z0lTZFFvZXlBX0lnZFk0SkFwWEVOQzI1XzdGT3ZYT2g4bFRoTng2Z3hxTEJWWkVCcDBIYmtuUnJ6aC1yak1YbFZ0WURKeTFYX1FtX2c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "02b4f411681f",
-      "title": "Hazama Ditahan Di Wad, Degupan Jantung Tidak Stabil Akibat Ubat Kolestrol",
-      "published": "2026-12-19T15:27:11+00:00",
-      "summary": "Hazama Ditahan Di Wad, Degupan Jantung Tidak Stabil Akibat Ubat Kolestrol&nbsp;&nbsp;Budiey",
-      "sources": [
-        {
-          "name": "Budiey",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTGV3emVyY0J3Q0xVQ19QVVNYU1BUMjQxOFcwVWFYN2x5UjdHUmlXWWFsMXl2Ymg4OUoxbXhBNjBacHFCbFZZUHRUR0R5VVE3bENUMElUalVqazhLeGkyT21tcWlJWlJkbkQ0NjNGdnJ1aDdpU3FaZ0UzdFFEYWNsMnNtbWpoMGRkQTRERExsU2lXZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "3e01df2bc604",
@@ -795,25 +720,6 @@
       ]
     },
     {
-      "id": "e7d918f65a9b",
-      "title": "Jenis darah dengan risiko penyakit kardiovaskular yang lebih rendah",
-      "published": "2026-12-25T03:23:27+00:00",
-      "summary": "Jenis darah dengan risiko penyakit kardiovaskular yang lebih rendah&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BblJ1aERkUDc0bVM3ckRvZjNFNzNNSFlIVXQ1dzB2SWJOZ0NJVlJkS1BjbmF0YzIxb2phcnJWZ1pMWlJCemI4Tmdid1BRazl6M2ZnTU1falVDMHh4c2xqaElRVXNSSW9ScFBRdFFVN3o?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular disease",
-          "keyword": "Penyakit kardiovaskular"
-        }
-      ]
-    },
-    {
       "id": "83614289985a",
       "title": "Mahkamah Belanda larang jualan kaca mata Meta di negara itu atas kebimbangan privasi - Astro Awani",
       "published": "2026-12-24T21:15:00+00:00",
@@ -962,25 +868,6 @@
           "type": "indication",
           "name": "osteoarthritis",
           "keyword": "Osteoartritis"
-        }
-      ]
-    },
-    {
-      "id": "a95bc7a35986",
-      "title": "Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam.",
-      "published": "2026-12-21T12:14:39+00:00",
-      "summary": "Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODREV0NEbkhQOVctcTEzNlY5Sl8xNFllVlNPUjBGbzRsY3hSOG5acThPTFcxTGFWeV9GN0ZZREN6aDkyNjJXS3FVbTR4WWZVTlpQaWV1SjRieDRlNngtVjhicElDa29tSklyZXI1eFl4WTJDaC1wWVQxWWhNdDRPWTIzcG9PcHo5RHZkWHI1dkdDQlZVSVlPRXNrSm8zdDJ2ZHhMWkRQRWZlb3VxZzdNc3JXSWNUY09DVU5aOXJwaTJJVmxjbWV2OQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "penyakit jantung"
         }
       ]
     },

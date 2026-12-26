@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan diabetes (diabetes mellitus)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang diabetes (diabetes mellitus). 13 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang diabetes (diabetes mellitus). 15 berita, 2 ubat berkaitan."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Berita berkaitan diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>13 berita</strong> dan 2 ubat berkaitan.
+<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>15 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “diabetes” dan me
 </ul>
 </div>
 
-## Berita berkaitan (13)
+## Berita berkaitan (15)
+
+### [Diabetes Jenis 2 Baharu: Ujian, Sasaran dan Remisi - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMingFBVV95cUxOblo5NHhWQ3JUbi1yeDJoUk1GQUE1LVlpbUQ3emk4ZFdtN09JY2xkam12b0ZSXzZpNXlhZ1FIc21QOWc0Z1pGY2ljVmhMYWItUFo1SUsxd3pfTEY4SVdQdFdIVjlscmwydU9QbUx0MndBQmlFVlJQVEhGNzZGcnhoZ3dIRzNJVUJWY1VzNk1iRkxzamcyOThjM3l0RDJ0QQ?oc=5)
+
+2026-12-25
+
+Sumber: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMingFBVV95cUxOblo5NHhWQ3JUbi1yeDJoUk1GQUE1LVlpbUQ3emk4ZFdtN09JY2xkam12b0ZSXzZpNXlhZ1FIc21QOWc0Z1pGY2ljVmhMYWItUFo1SUsxd3pfTEY4SVdQdFdIVjlscmwydU9QbUx0MndBQmlFVlJQVEhGNzZGcnhoZ3dIRzNJVUJWY1VzNk1iRkxzamcyOThjM3l0RDJ0QQ?oc=5)
+
+---
+
+### [Hidangan lazat untuk Tet (Tahun Baru Cina) yang harus dimakan secara sederhana oleh penghidap penyakit kardiovaskular dan diabetes.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkRUWjduNEtjek5nbG45eGF2OWZiRXE1LXdBYlRmc2VsT1J3ZGtuWGRJVm1KTFA4N185d3RGLWFwbEVJbXY0YnkzY1BfMUJsV1pqNGtLZXRlVEFFdzdjSUZnZDVfOV9ZeG1QNzYzMUVGYld2U2tVQ1dsVmZWTUswZF9IX1Q4VmtENDVpTg?oc=5)
+
+2026-12-25
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkRUWjduNEtjek5nbG45eGF2OWZiRXE1LXdBYlRmc2VsT1J3ZGtuWGRJVm1KTFA4N185d3RGLWFwbEVJbXY0YnkzY1BfMUJsV1pqNGtLZXRlVEFFdzdjSUZnZDVfOV9ZeG1QNzYzMUVGYld2U2tVQ1dsVmZWTUswZF9IX1Q4VmtENDVpTg?oc=5)
+
+---
 
 ### [Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5)
 

@@ -1,23 +1,79 @@
 {
-  "generated": "2026-12-25T22:12:54.869650+00:00",
-  "count": 253,
+  "generated": "2026-12-26T02:39:26.217157+00:00",
+  "count": 255,
   "news": [
     {
-      "id": "fb6dc2fd0115",
-      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
-      "published": "2026-12-25T03:23:27+00:00",
+      "id": "07c5786dd3d7",
+      "title": "Diabetes Jenis 2 Baharu: Ujian, Sasaran dan Remisi - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-25T19:03:14+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOblo5NHhWQ3JUbi1yeDJoUk1GQUE1LVlpbUQ3emk4ZFdtN09JY2xkam12b0ZSXzZpNXlhZ1FIc21QOWc0Z1pGY2ljVmhMYWItUFo1SUsxd3pfTEY4SVdQdFdIVjlscmwydU9QbUx0MndBQmlFVlJQVEhGNzZGcnhoZ3dIRzNJVUJWY1VzNk1iRkxzamcyOThjM3l0RDJ0QQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5f3d4507ba24",
+      "title": "Hidangan lazat untuk Tet (Tahun Baru Cina) yang harus dimakan secara sederhana oleh penghidap penyakit kardiovaskular dan diabetes.",
+      "published": "2026-12-25T17:20:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkRUWjduNEtjek5nbG45eGF2OWZiRXE1LXdBYlRmc2VsT1J3ZGtuWGRJVm1KTFA4N185d3RGLWFwbEVJbXY0YnkzY1BfMUJsV1pqNGtLZXRlVEFFdzdjSUZnZDVfOV9ZeG1QNzYzMUVGYld2U2tVQ1dsVmZWTUswZF9IX1Q4VmtENDVpTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7d918f65a9b",
+      "title": "Jenis darah dengan risiko penyakit kardiovaskular yang lebih rendah",
+      "published": "2026-12-25T03:23:27+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BblJ1aERkUDc0bVM3ckRvZjNFNzNNSFlIVXQ1dzB2SWJOZ0NJVlJkS1BjbmF0YzIxb2phcnJWZ1pMWlJCemI4Tmdid1BRazl6M2ZnTU1falVDMHh4c2xqaElRVXNSSW9ScFBRdFFVN3o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiovascular disease",
+          "keyword": "Penyakit kardiovaskular",
+          "related_drugs": [
+            {
+              "slug": "streptokinase",
+              "name": "Streptokinase",
+              "url": "/drugs/streptokinase/"
+            }
+          ]
         }
       ]
     },
@@ -68,6 +124,60 @@
               "url": "/drugs/urofollitropin/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "a95bc7a35986",
+      "title": "Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam.",
+      "published": "2026-12-21T12:14:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODREV0NEbkhQOVctcTEzNlY5Sl8xNFllVlNPUjBGbzRsY3hSOG5acThPTFcxTGFWeV9GN0ZZREN6aDkyNjJXS3FVbTR4WWZVTlpQaWV1SjRieDRlNngtVjhicElDa29tSklyZXI1eFl4WTJDaC1wWVQxWWhNdDRPWTIzcG9PcHo5RHZkWHI1dkdDQlZVSVlPRXNrSm8zdDJ2ZHhMWkRQRWZlb3VxZzdNc3JXSWNUY09DVU5aOXJwaTJJVmxjbWV2OQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "penyakit jantung",
+          "related_drugs": [
+            {
+              "slug": "doxofylline",
+              "name": "Doxofylline",
+              "url": "/drugs/doxofylline/"
+            },
+            {
+              "slug": "felodipine",
+              "name": "Felodipine",
+              "url": "/drugs/felodipine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb6dc2fd0115",
+      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
+      "published": "2026-12-25T03:23:27+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
         }
       ]
     },
@@ -666,31 +776,6 @@
       ]
     },
     {
-      "id": "e7d918f65a9b",
-      "title": "Jenis darah dengan risiko penyakit kardiovaskular yang lebih rendah",
-      "published": "2026-12-25T03:23:27+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BblJ1aERkUDc0bVM3ckRvZjNFNzNNSFlIVXQ1dzB2SWJOZ0NJVlJkS1BjbmF0YzIxb2phcnJWZ1pMWlJCemI4Tmdid1BRazl6M2ZnTU1falVDMHh4c2xqaElRVXNSSW9ScFBRdFFVN3o?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiovascular disease",
-          "keyword": "Penyakit kardiovaskular",
-          "related_drugs": [
-            {
-              "slug": "streptokinase",
-              "name": "Streptokinase",
-              "url": "/drugs/streptokinase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "83614289985a",
       "title": "Mahkamah Belanda larang jualan kaca mata Meta di negara itu atas kebimbangan privasi - Astro Awani",
       "published": "2026-12-24T21:15:00+00:00",
@@ -915,41 +1000,6 @@
               "slug": "tretinoin",
               "name": "Tretinoin",
               "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a95bc7a35986",
-      "title": "Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam.",
-      "published": "2026-12-21T12:14:39+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODREV0NEbkhQOVctcTEzNlY5Sl8xNFllVlNPUjBGbzRsY3hSOG5acThPTFcxTGFWeV9GN0ZZREN6aDkyNjJXS3FVbTR4WWZVTlpQaWV1SjRieDRlNngtVjhicElDa29tSklyZXI1eFl4WTJDaC1wWVQxWWhNdDRPWTIzcG9PcHo5RHZkWHI1dkdDQlZVSVlPRXNrSm8zdDJ2ZHhMWkRQRWZlb3VxZzdNc3JXSWNUY09DVU5aOXJwaTJJVmxjbWV2OQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "penyakit jantung",
-          "related_drugs": [
-            {
-              "slug": "doxofylline",
-              "name": "Doxofylline",
-              "url": "/drugs/doxofylline/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "lisinopril",
-              "name": "Lisinopril",
-              "url": "/drugs/lisinopril/"
             }
           ]
         }

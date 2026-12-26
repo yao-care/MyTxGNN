@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Streptokinase. 5 indikasi diramal."
 permalink: /news/streptokinase/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Berita berkaitan Streptokinase
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Streptokinase?">
-<strong>Streptokinase</strong> kini mempunyai <strong>8 berita</strong> dan 5 indikasi diramal.
+<strong>Streptokinase</strong> kini mempunyai <strong>9 berita</strong> dan 5 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Streptokinase dengan berita k
 <p><a href="{{ '/drugs/streptokinase/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (8)
+## Berita berkaitan (9)
+
+### [Hidangan lazat untuk Tet (Tahun Baru Cina) yang harus dimakan secara sederhana oleh penghidap penyakit kardiovaskular dan diabetes.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkRUWjduNEtjek5nbG45eGF2OWZiRXE1LXdBYlRmc2VsT1J3ZGtuWGRJVm1KTFA4N185d3RGLWFwbEVJbXY0YnkzY1BfMUJsV1pqNGtLZXRlVEFFdzdjSUZnZDVfOV9ZeG1QNzYzMUVGYld2U2tVQ1dsVmZWTUswZF9IX1Q4VmtENDVpTg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">Penyakit kardiovaskular</span>
+
+<span class="news-basis">Kaitan: “Penyakit kardiovaskular” → indikasi ramalan “peripheral vascular disease” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkRUWjduNEtjek5nbG45eGF2OWZiRXE1LXdBYlRmc2VsT1J3ZGtuWGRJVm1KTFA4N185d3RGLWFwbEVJbXY0YnkzY1BfMUJsV1pqNGtLZXRlVEFFdzdjSUZnZDVfOV9ZeG1QNzYzMUVGYld2U2tVQ1dsVmZWTUswZF9IX1Q4VmtENDVpTg?oc=5)
+
+---
 
 ### [Jenis darah dengan risiko penyakit kardiovaskular yang lebih rendah](https://news.google.com/rss/articles/CBMicEFVX3lxTE1BblJ1aERkUDc0bVM3ckRvZjNFNzNNSFlIVXQ1dzB2SWJOZ0NJVlJkS1BjbmF0YzIxb2phcnJWZ1pMWlJCemI4Tmdid1BRazl6M2ZnTU1falVDMHh4c2xqaElRVXNSSW9ScFBRdFFVN3o?oc=5)
 
