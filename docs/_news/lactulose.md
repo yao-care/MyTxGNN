@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Lactulose. 8 indikasi diramal."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Berita berkaitan Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Lactulose?">
-<strong>Lactulose</strong> kini mempunyai <strong>11 berita</strong> dan 8 indikasi diramal.
+<strong>Lactulose</strong> kini mempunyai <strong>12 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Lactulose dengan berita kesih
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (11)
+## Berita berkaitan (12)
+
+### [Mengabaikan batu karang hempedunya, seorang wanita hamil berusia 36 tahun memerlukan campur tangan kecemasan akibat penyumbatan saluran hempedu.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHlXSEx1R0tya0RJQ0pieU1hbUt0eHNTWXpIZ1hrcTRqdkZSN2hXYXlURDUzTkdkMThyWjBpWVNVQzlmM0V1UkNWTklQUzNpRkVmSDFITmdfOUQ4Y0xMOGd4NTdxQl9NN1lHenpsMUxWWWxwR200aVNmcHFsazFIOVVGekx0SXRaUEZGYzBheFYzQUV5SzBSS1hzNU5FalpOSXRV?oc=5)
+
+2026-12-25 <span class="news-indication-tag">batu karang</span>
+
+<span class="news-basis">Kaitan: “batu karang” → indikasi ramalan “nephrolithiasis” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHlXSEx1R0tya0RJQ0pieU1hbUt0eHNTWXpIZ1hrcTRqdkZSN2hXYXlURDUzTkdkMThyWjBpWVNVQzlmM0V1UkNWTklQUzNpRkVmSDFITmdfOUQ4Y0xMOGd4NTdxQl9NN1lHenpsMUxWWWxwR200aVNmcHFsazFIOVVGekx0SXRaUEZGYzBheFYzQUV5SzBSS1hzNU5FalpOSXRV?oc=5)
+
+---
 
 ### [Taiwan: Kegemparan yang disebabkan oleh "pokok Krismas" yang diperbuat daripada 3,000 batu karang hempedu daripada seorang pesakit.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTFCQUVqX2xrN09wNnlnVVAzaFdmZ3kwVk02RG0ya3Uzc0ptb3dFeU1QTDdxYWR4QUNRUW1oODgxeEUxdVNOQm1tTlYzdzcwRXAzX1JkZGQ1bExHeDBwQ294bTMwd2hRUXpIa3BNa3VLOUc4Z3lobVdtZzJWM3JJcEZSNmtvRmhhY1hXNEJYaE8xTWVNd2wxaw?oc=5)
 

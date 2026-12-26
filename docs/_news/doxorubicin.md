@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Doxorubicin. 8 indikasi diramal."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Berita berkaitan Doxorubicin
@@ -42,6 +42,16 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Doxorubicin dengan berita kes
 
 ## Berita berkaitan (50)
 
+### [Makmal Cina mencetuskan harapan untuk percubaan ubat kanser](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOHNaQlVKU255SERqWkgtUUtidGlyb1hlRjJTdFItSW45TUxSTkpuSDNsTlVEaEs3M0tsTVdRbUxCLVdMaWFJNzJwM2RfX3MwLXdwWTZYbU5MNllwcFlhU1Q1aWdhMXZuZmV1cUh2ZmpWWFZRbzNxdHZRZTVuY0VBeFczdE5seG5zMHdYdDBhSEZXa1NuYzZSOEtMYldWTWUyZmc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L1)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOHNaQlVKU255SERqWkgtUUtidGlyb1hlRjJTdFItSW45TUxSTkpuSDNsTlVEaEs3M0tsTVdRbUxCLVdMaWFJNzJwM2RfX3MwLXdwWTZYbU5MNllwcFlhU1Q1aWdhMXZuZmV1cUh2ZmpWWFZRbzNxdHZRZTVuY0VBeFczdE5seG5zMHdYdDBhSEZXa1NuYzZSOEtMYldWTWUyZmc?oc=5)
+
+---
+
 ### [Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJ2Z0dNZi0yMm9QN0pGblZKdlhpMTZDLXhEbTJWdlZIbFdOZV9VUjJ4aHo4Q21EVlRucmtyNF9zTGNqWkhtRnk3Tmd2eWpmZXZIMUNHSEh0a0o5ekRZZDZaM0E1R0VSZ1UtcU1tLVFUSVRmV3BPcHMtVHkwbTJMM2hzR2FuSWhIUUNYbEtkdlVtUl9LNXdmX0hLa05zS2tVNWF6dEtsSUJnM0laWF90aWJiNVVWVG95UjNjWmxvSXZkZjRMelHSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5)
 
 2026-12-24 <span class="news-indication-tag">barah</span>
@@ -68,7 +78,7 @@ Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERs
 
 <span class="news-basis">Kaitan: “barah” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L1)</span>
 
-Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kYXBka1Z0SlVmbTNkMVhHVlJIM1JSSVBWTUFZeTZyZGtGTzZGR0FJN0RHWWd0dVZnTnNzcEJjaGJEU0xfb3hIX1dnOF9QQlA0Wmk4LURUN0pNOHJ2T3c?oc=5)
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVhOZVc3S3E2cm13Z1lRRVJDZ3ltNjJfYUU1VTJaallZLWlPWjRXVDR1ZUtjY3RKbm1QcXQtRlBFdWJDSTAtYTI0NlNQSHVvVzlMcEc3R0JReXFVYlowSzk5YnhVbGUxRXJBZUtCNDVydGprM05MZ1NWZFcwUFI5a3BsOVZ6bW8?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnlobD
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L1)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE45NEVkNkxZdVlXVVoyVmFDZzZ6TGV5dUZMQkFBSDNsUElPTzNCSFdHX2FRd3RxXzNidmdVc3E4WDNsMEJSblJ2R1Z3OWM1NzhhWEVibzJUVHNUczhEb2xnTVdBVTIyRjRMdDFaeW9fdW5EY0hZTEMxTTNCenY?oc=5)
-
----
-
-### [Menemui pendekatan baharu dalam rawatan kanser.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3VCUHdRYm12dk12UUQtMENhS3V2dFlEem5tanh2X1dzS1NwZWtIVW1ZcjN5SkJ3bnFFSFRjYXNoelhDY3JSbk9MZk1HNi1NWVp4WnRKVndlNWQzTkxqWnRheVg3Rm9IYTgyQmo1UkJERkFWVUJVLTFDa3hqamhMWWJDSQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L1)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3VCUHdRYm12dk12UUQtMENhS3V2dFlEem5tanh2X1dzS1NwZWtIVW1ZcjN5SkJ3bnFFSFRjYXNoelhDY3JSbk9MZk1HNi1NWVp4WnRKVndlNWQzTkxqWnRheVg3Rm9IYTgyQmo1UkJERkFWVUJVLTFDa3hqamhMWWJDSQ?oc=5)
 
 ---
 

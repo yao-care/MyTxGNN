@@ -1,213 +1,421 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-26T09:03:40.116992+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-26T15:53:58.357312+00:00",
+  "count": 27,
   "queries": [
-    "penyakit veno-oklusif hati",
-    "penyakit von Willebrand jenis platelet",
-    "penyakit von Willebrand palsu",
-    "penyalahgunaan barbiturat",
-    "penyalahgunaan halusinogen",
-    "penyempitan arteri koronari",
-    "perforasi ulser peptik",
-    "pergantungan nikotin",
-    "perikoronitis",
-    "pielitis",
-    "pielonefritis",
-    "pielonefritis xantogranulomatosa",
-    "pilorospasma",
-    "pitiriasis versikolor",
-    "plag septisemik",
-    "platelet rendah",
-    "pneumonia streptokokus",
-    "polimikrogiria parieto-oksipital parasagital bilateral",
-    "polip dubur",
-    "polip endometrium",
-    "polip pita suara",
-    "polip rahim",
-    "porfiria berselang akut",
-    "porfiria intermiten akut",
-    "pra-eklampsia",
-    "pre-eklampsia teruk",
-    "preeklampsia ringan",
-    "priapisme",
-    "proktitis",
-    "pseudoakondroplasia",
-    "psikosis",
-    "purpura trombositopenik",
-    "purpura trombositopenik trombotik",
-    "rabdomiosarkoma embrionik parameningeal",
-    "radang gusi",
-    "radang konjunktiva",
-    "radang larinks",
-    "radang pankreas",
-    "radang paru-paru pneumocystis",
-    "radang peritoneum",
-    "radang sendi reumatoid",
-    "radang tekak",
-    "radang tendon",
-    "renal hypoplasia",
-    "retinopati diabetik",
-    "reumatoid artritis",
-    "rhabdomyosarcoma",
-    "riket hipofosfatemia keturunan",
-    "rinitis",
-    "rinosinusitis kronik",
-    "sakit jantung",
-    "sakit kepala migrain",
-    "sakit tulang ekor",
-    "salmonelosis",
-    "sariawan mulut",
-    "sarkoma Kaposi",
-    "sarkoma hati",
-    "sarkoma vulva",
-    "sciatica",
-    "scleroderma"
+    "Sindrom kaki resah",
+    "Sindrom kekurangan imun diperoleh kucing",
+    "Sindrom kekurangan imun kucing yang diperoleh",
+    "Sindrom mielodisplastik",
+    "Sindrom sakit miofasial",
+    "Sindrom seperti isotretinoin",
+    "Sindrom usus rengsa",
+    "Sklerosis sistemik meresap",
+    "Takikardia ventrikel polimorfik katekolaminergik",
+    "Tortikolis paroksismal jinak pada bayi",
+    "Tortikolis paroksismal jinak zaman bayi",
+    "Tuberkulosis ureter",
+    "Tumor sel epitelioid perivaskular korpus uteri",
+    "Ulser duodenum",
+    "Uretritis Ureaplasma",
+    "Uretritis gonokokus",
+    "Vaskulitis pasca-jangkitan",
+    "Zink plasma meningkat",
+    "abses payudara",
+    "acne",
+    "adenokarsinoma gaster dan poliposis proksimal gaster",
+    "adenokarsinoma janin paru-paru berdiferensiasi baik",
+    "adenoma vilus sekum",
+    "adenosis payudara",
+    "aklorhidria",
+    "akne",
+    "alopesia musinosa",
+    "amiloidosis AL",
+    "amiloidosis primer",
+    "amyloidosis",
+    "anafilaksis",
+    "anemia defisiensi folat",
+    "anemia kekurangan asid folik",
+    "aneurisma otak",
+    "aneurisme otak",
+    "angina vasospastik",
+    "angiodisplasia",
+    "angioedema didapati",
+    "angioedema herediter",
+    "angioedema keturunan",
+    "anovulasi",
+    "anus tidak berlubang",
+    "arteriosklerosis Monckeberg",
+    "artritis idiopatik juvenil",
+    "artritis juvenil",
+    "artritis septik",
+    "asidosis tiub renal",
+    "asidosis tubular renal",
+    "asma alahan",
+    "asma alergik",
+    "asma intrinsik",
+    "atrofi faraj",
+    "atrofi sistem berbilang",
+    "barah",
+    "barah ovari",
+    "batu buah pinggang",
+    "batu karang",
+    "beguk endemik",
+    "bipolar",
+    "bisul payudara"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "59636813d196",
-      "title": "Influenza bermusim semakin meningkat; berwaspada tentang risiko komplikasi dan kesilapan rawatan. - Vietnam.vn",
-      "published": "2026-12-24T06:38:59+00:00",
-      "summary": "Influenza bermusim semakin meningkat; berwaspada tentang risiko komplikasi dan kesilapan rawatan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6f1eff4e7db2",
+      "title": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat. - Vietnam.vn",
+      "published": "2026-12-23T22:22:06+00:00",
+      "summary": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdHYyTEhOMlFSM3ZHY041MHZHcDVaM244RkNTSXhFUjhkVVFoYTlsaGlKN1gyRTRmbHBLRm9ZdXBrbmo5OTdYaE54UlJGRWo3MmhFU3hhb09DWnR1Vk92a3lVMFgzS1NIQUdlX1V4cTV3M3NRbC13NTVpUVY5RlVJdUtiUmpkVy1rMkNtamVlN29pY3UtS21jbE8wUTQycW8zSUpIQWN3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5"
         }
       ],
-      "query": "platelet rendah"
+      "query": "Sindrom kaki resah"
     },
     {
-      "id": "7d7791c70348",
-      "title": "Kedengaran suara-suara pelik 'memberi arahan' di kepalanya selepas lebih sebulan berubat sendiri dengan pil tidur. - Vietnam.vn",
-      "published": "2026-12-25T00:16:51+00:00",
-      "summary": "Kedengaran suara-suara pelik 'memberi arahan' di kepalanya selepas lebih sebulan berubat sendiri dengan pil tidur.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8eb58253e2c6",
+      "title": "4 Pilihan Face Wash untuk Kulit Berjerawat dan Berminyak - BertuahPos",
+      "published": "2026-12-24T12:09:51+00:00",
+      "summary": "4 Pilihan Face Wash untuk Kulit Berjerawat dan Berminyak&nbsp;&nbsp;BertuahPos",
+      "sources": [
+        {
+          "name": "BertuahPos",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamxQNDgtY3RQeVU2T1ZOcHBRLXpfQk1fTUd6bjhKdngxT3IyQ0JBTEFqZWI4b29KbldhWjhPQ2Z6Z2w1VWtQOGFRc1ZjOTJTc2RwODcxRUdNN3BhTFc0eG8tdDZMckxLdUJKMnpxWnFxekJ5eXVaaGRuSEs2TDdveDNydmlVdFQ5aUJpZFVNNTVuR1g0bjIwS21B?oc=5"
+        }
+      ],
+      "query": "acne"
+    },
+    {
+      "id": "b58a043937ec",
+      "title": "Berhati-hati dengan penyakit autoimun, termasuk sindrom Raynaud, yang boleh menyebabkan gangren dalam cuaca sejuk yang teruk. - Vietnam.vn",
+      "published": "2026-12-25T02:58:32+00:00",
+      "summary": "Berhati-hati dengan penyakit autoimun, termasuk sindrom Raynaud, yang boleh menyebabkan gangren dalam cuaca sejuk yang teruk.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRHB1YXk2Rm9hSUVTanA2NWE5b2VDUEtyQkpYaElyd3c0LWdzRENuQ3p6QlJ4RFJqSjJ4TUt5bnpieUVCWS1NdnF4WDNEOUNNMlpZcTlaNUFlZkxDWFNybVVESkFoWUo0bjlIM1lRTGR2S1N0RjRvVUFTN0dQSURWYkN3VF96emQ5b0dubjl6WDk2di1OY01JVVFjRmtuLTVy?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVdSYlVPLVVqaWs4N1dIY2d5cmV2RjVJUTVTT01WR0NaOFhDcE5jMjhUTFIyQXRDTFI3dFRYRHdMeU90Z203Q21OdkU4bW9WQXJobzg3eGg5YVZEcE5TMVJYTWsxT1RaQUQwalh4MDE2NlBUTzA3V1UtVzBLaEVfelpjVDdoN1ZQUTg1MmJoNklrRVl4NkFTNGFuZw?oc=5"
         }
       ],
-      "query": "psikosis"
+      "query": "anafilaksis"
     },
     {
-      "id": "daa737bad9f2",
-      "title": "Penyakit mental bukan beban seumur hidup, berpotensi pulih - Pakar - Astro Awani",
-      "published": "2026-12-21T21:00:00+00:00",
-      "summary": "Penyakit mental bukan beban seumur hidup, berpotensi pulih - Pakar&nbsp;&nbsp;Astro Awani",
-      "sources": [
-        {
-          "name": "Astro Awani",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSWljelI3U0NLSEVNUHQyM1VXX3lTaG9ma2tWcTFpRzZLVEUyc203Z3BmT3FsRkd6dThBdVNSMzM5OUVGZkR2dm80WDY4X0lEeE5kdzlULVR0dm1tcEhJWkUzdXNVbHpfMkZYdG5VangxbF9nOGt3cDAtZ3FQT2hLcENBMDIteDZNQUNhM0o2SGFhd2xuVDdCVFU0Zmh6M0RBOENwWlI2ZFNlSkxLSUE?oc=5"
-        }
-      ],
-      "query": "psikosis"
-    },
-    {
-      "id": "2d0d8c708d29",
-      "title": "Langkah-langkah proaktif untuk mencegah penyakit pada kanak-kanak semasa perubahan bermusim. - Vietnam.vn",
-      "published": "2026-12-26T04:09:31+00:00",
-      "summary": "Langkah-langkah proaktif untuk mencegah penyakit pada kanak-kanak semasa perubahan bermusim.&nbsp;&nbsp;Vietnam.vn",
+      "id": "e2be09438496",
+      "title": "Nghe An mengumumkan 49 fasiliti yang layak menjalankan pemeriksaan kesihatan. - Vietnam.vn",
+      "published": "2026-12-25T01:03:50+00:00",
+      "summary": "Nghe An mengumumkan 49 fasiliti yang layak menjalankan pemeriksaan kesihatan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xSnNNQzE5Qk1TNnNxWTF3R21GajBwaThqMUJwdWhYcVdHR3Q2T3VvODlTV19lWHNIRFc5bjJIcXctdHZrRW5CeEt3NmxFaFgtZHExU2hyNG1tUFI0Y0tWNm5RZ3I5OU41bTFPVm54MzVwSWR3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWhlRnFNbElVZTFPd1JpSmw1TV9IQnZuaS14bzFmY2IwLTF0QWtnZDNwQVIxSjduZlo0MVBMcUtnTlRMWXpUcW1BNVV0dWs4SEFpVWxsMGxnTE1RWDh1MXhaTkF0dThma2ZBRlZ5TjU0MVBPVzl1c3hfVS1URDJTR25TUQ?oc=5"
         }
       ],
-      "query": "rinitis"
+      "query": "anafilaksis"
     },
     {
-      "id": "b4fabffba2e5",
-      "title": "Bandar Raya Ho Chi Minh mengalami pagi yang sejuk dan petang yang panas: Bagaimana untuk mengelakkan diri daripada jatuh sakit? - Vietnam.vn",
-      "published": "2026-12-23T09:11:59+00:00",
-      "summary": "Bandar Raya Ho Chi Minh mengalami pagi yang sejuk dan petang yang panas: Bagaimana untuk mengelakkan diri daripada jatuh sakit?&nbsp;&nbsp;Vietnam.vn",
+      "id": "5e5c2b3bd121",
+      "title": "Prosedur sedut lemak digantung sementara di Hospital Besar Ha Thanh susulan kematian pesakit. - Vietnam.vn",
+      "published": "2026-12-24T16:58:13+00:00",
+      "summary": "Prosedur sedut lemak digantung sementara di Hospital Besar Ha Thanh susulan kematian pesakit.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2QwTUdPVHdkc251Z0tacU1rVEVDampiSGRXVzV3VG5RVlprVUJNRzhuS0FETnFIMjR2NW8tQjFoeVdCaW1HMFZqQThrR0h2YUZZeExfT3hBZkc4bm91SlhnUnNxYk5ZM29yd095dWs0eURYMlVMMUlsaElvRi1nOWpIVWNndzFCNUNuVGR3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0RFYUlBcmg4MnkyVnhHS05UaUxYVFNlZUg2MXpHcktoSEI1VUJkb1gteUdlaEVCdi1GRExfRkVVVmxBRVlVTV9qc2c2dzdOM1pvLTFqOWE2WE43YWNreHZEeG42V0dRQWRvWkZ3RDhBenNoYnFVTldhcUhZMEQ2Q3RKSmJGbGw4S1FCRDF2amEzYkhzVWYtTGtSRVdDWWlJOUs0UWxBZkNnSmtnZWJMUDB3?oc=5"
         }
       ],
-      "query": "rinitis"
+      "query": "anafilaksis"
     },
     {
-      "id": "0794f312628d",
-      "title": "Menjelaskan peraturan mengenai pemeriksaan keselamatan makanan bagi barangan import. - Vietnam.vn",
-      "published": "2026-12-22T04:06:34+00:00",
-      "summary": "Menjelaskan peraturan mengenai pemeriksaan keselamatan makanan bagi barangan import.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8d6cba80364f",
+      "title": "Pasangan suami isteri dalam keadaan kritikal selepas membakar arang untuk pemanasan di dalam bilik tertutup. - Vietnam.vn",
+      "published": "2026-12-23T16:50:26+00:00",
+      "summary": "Pasangan suami isteri dalam keadaan kritikal selepas membakar arang untuk pemanasan di dalam bilik tertutup.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWtiYVdaRFRjdlRnS3hLaXgtaEVIYk5EelRQSTdqaWlZRGVyeC15V2lOVTl4XzJvM1Z2Wkd1MjhIM0g4UzRKNV9zbjdTZHJxZHpKWEpvWHpMblB1WEFIc1l5VXV2R3hmMDI3ak56SXBmV19GOGNzN2NIU3YtOUVoZWRMOFA0a0tidTdqYUlpNS0wYmtLRXc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVBKdzg3Q2x6aTZXbEpQTUE0b05QNlBsWFBsVXQwVW9QMU1FTWV3MkNfNlpTeFpPSm4zbGFOLVBFQlJCYVZjc1FqVk41S25JUjFaRTJ1ZHN2VHBySV9GWGJLRnlqZ2R3N01NXzc5WEhsZTJlZWN6WHhubG9DWk4yVnY5UlVxOGZwcGJqWA?oc=5"
         }
       ],
-      "query": "rinosinusitis kronik"
+      "query": "anafilaksis"
     },
     {
-      "id": "ded7791cd54a",
-      "title": "Selepas dua pembedahan yang tidak berjaya untuk membuang tumor di pipinya, doktor mendapati jangkitan yang berasal dari giginya. - Vietnam.vn",
-      "published": "2026-12-21T13:59:52+00:00",
-      "summary": "Selepas dua pembedahan yang tidak berjaya untuk membuang tumor di pipinya, doktor mendapati jangkitan yang berasal dari giginya.&nbsp;&nbsp;Vietnam.vn",
+      "id": "92a68ee47e24",
+      "title": "Kim Kardashian tak lokek dengan staf, beri bonus dan hadiah mewah RM2.1 juta sempena Krismas - mStar",
+      "published": "2026-12-20T22:30:00+00:00",
+      "summary": "Kim Kardashian tak lokek dengan staf, beri bonus dan hadiah mewah RM2.1 juta sempena Krismas&nbsp;&nbsp;mStar",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa1hxSnRxQnI3S1FFYVp6Tl8tQmZiYmRENXJyTHIwNHdZTUh4OGhGYlBLTXNpSnlsY0ZJVTg4QjVEbWtIbllicDNHRkJWYVBKY1M0MFJOc3M0eDB4Z0lDSnRQNzVMWldWaWUxOVZMdFBkU1hKVkJSalItRXUwZzRLTE4xZW5UVlJNNkxMRGdOUjZwNlZPbWNSenA2Q3dlVVE?oc=5"
+          "name": "mStar",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLTgyUjFKMmFVb1FjM2RQa21kWnpBYWNuTDg5VXhCWXpxNHF2UDhQanI3ZTlEWURydzdlYzVWVUhQWF9CYndlVlBnd2Y4MUpSd0RyZWVwT1ltYVM2aG1zRUNiNWZQVl9fdFcwU2gtdEtpanNib3lScFZSM2ZoUlQwWEFaVGxQUFlxWnNZeVp1Q21QUU15X2ctNDZIRHNORWZ1M1RvUmlMWF9KUTYta2lSaEZISVh0U3BIUVBoUXJ6UmNKZzNZZXl1bDMwZ25MbUYzejhjTXpOVWRld2N0cjR0VjhOUGEwUQ?oc=5"
         }
       ],
-      "query": "rinosinusitis kronik"
+      "query": "aneurisma otak"
     },
     {
-      "id": "1ca57a51c33e",
-      "title": "Hospital Besar Bandar Can Tho melancarkan program untuk mengawal hipertensi dan diabetes. - Vietnam.vn",
-      "published": "2026-12-21T01:29:30+00:00",
-      "summary": "Hospital Besar Bandar Can Tho melancarkan program untuk mengawal hipertensi dan diabetes.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d01fbab5ac4b",
+      "title": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro",
+      "published": "2026-12-24T09:18:39+00:00",
+      "summary": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah&nbsp;&nbsp;Harian Metro",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2U4TFN3Z3haNkpBVVVyWHNESVlyQThTbjBXamJHLVF4ZGo2eW5xZk1UcjVtMUVDa25zd0h5UXVzeVRVSkdqeHk1eHd2UndvNlZTYmpGZjBaNVowWnQydmxHMnAxLXFYS1VPeFpIQTRmRVlCM1ZkZjhGNklSRVRNN1dxdTF2RzlRekFwcDJEOU1ZXzhDV0swVzFqOEZ6MWRMbUY4WE50V2ZpZ2pMbHpGa2hDc0UweGZVVWxN?oc=5"
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJ2Z0dNZi0yMm9QN0pGblZKdlhpMTZDLXhEbTJWdlZIbFdOZV9VUjJ4aHo4Q21EVlRucmtyNF9zTGNqWkhtRnk3Tmd2eWpmZXZIMUNHSEh0a0o5ekRZZDZaM0E1R0VSZ1UtcU1tLVFUSVRmV3BPcHMtVHkwbTJMM2hzR2FuSWhIUUNYbEtkdlVtUl9LNXdmX0hLa05zS2tVNWF6dEtsSUJnM0laWF90aWJiNVVWVG95UjNjWmxvSXZkZjRMelHSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5"
         }
       ],
-      "query": "rinosinusitis kronik"
+      "query": "barah"
     },
     {
-      "id": "3a42a420ece2",
-      "title": "Pemergian Ghazale satu kehilangan besar buat Melaka – Tun Mohd Ali - MalaysiaGazette",
-      "published": "2026-12-26T08:59:32+00:00",
-      "summary": "Pemergian Ghazale satu kehilangan besar buat Melaka – Tun Mohd Ali&nbsp;&nbsp;MalaysiaGazette",
+      "id": "655f01c4c8be",
+      "title": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro",
+      "published": "2026-12-24T09:18:39+00:00",
+      "summary": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah&nbsp;&nbsp;Harian Metro",
       "sources": [
         {
-          "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGhpVmhEanh5QTRuWWpackRBRzZ6THMyaURJNEJKMkVYREEwTzY0NnI0Z1ZhTjF1WXN0TXduTkF1VkZQRUVVVFFySjVWTDM4ZUZwYVlJWWJKTUVvYmNBM0wxbHo3SmtNTVJUQ1dGR3FHOVNmSEt6WWFQZUhLano3OVJtZGEtaFhadGcxSGdPaGxkLWFsNWlVRUZPUEpwYzV5UmQ0Sm9Taw?oc=5"
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FSUVlTGRCbnVvbFMyemxqLWJOVUsxRG91b2JDVnhKRlJ3OGJpNlpGVnB0S2R1SlllWlIxWnJ3YWJ0eV9jb3FNbndJOEFTbEEzTUlaaFpjQlpMTXU2N2c?oc=5"
         }
       ],
-      "query": "sakit jantung"
+      "query": "barah"
     },
     {
-      "id": "c13d4b9170b8",
-      "title": "'Maaf kalau terkejut tengok buaya tepi laut' | Sinar Harian - Sinar Harian",
-      "published": "2026-12-25T06:33:00+00:00",
-      "summary": "'Maaf kalau terkejut tengok buaya tepi laut' | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "id": "ecd26d08f471",
+      "title": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri - Harian Metro",
+      "published": "2026-12-24T04:33:35+00:00",
+      "summary": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5"
+        }
+      ],
+      "query": "barah"
+    },
+    {
+      "id": "2c766851a56f",
+      "title": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri - Harian Metro",
+      "published": "2026-12-24T04:33:35+00:00",
+      "summary": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVhOZVc3S3E2cm13Z1lRRVJDZ3ltNjJfYUU1VTJaallZLWlPWjRXVDR1ZUtjY3RKbm1QcXQtRlBFdWJDSTAtYTI0NlNQSHVvVzlMcEc3R0JReXFVYlowSzk5YnhVbGUxRXJBZUtCNDVydGprM05MZ1NWZFcwUFI5a3BsOVZ6bW8?oc=5"
+        }
+      ],
+      "query": "barah"
+    },
+    {
+      "id": "10788fcb28f6",
+      "title": "Pas tidak campur kemelut politik, fokus persiapan PRU16 - Annuar Musa | Sinar Harian - Sinar Harian",
+      "published": "2026-12-23T03:33:00+00:00",
+      "summary": "Pas tidak campur kemelut politik, fokus persiapan PRU16 - Annuar Musa | Sinar Harian&nbsp;&nbsp;Sinar Harian",
       "sources": [
         {
           "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnp1ZkxZMFY4SmJKekVwbVdKcmZERlBhSjF0dzVGRUY3eHZHLWhBb3ZmOWMtaHA3WElTT0NtUDFidm1NbGx1c1BxZFNLY0ptc01tWGs0dDRxdVZQOHpwVWJwclhhT3pxVFVJUkcwbzdLQjRzSVdWQ0owckdQN2ZGYVFJYkk5ZFFCcHVkUXg0SjlHdzFOOFpfTTNiZ1gyWENTQlJpN3lETdIBXEFVX3lxTE5xZ1VlR2l5UVR0N2hYMUlzWkpVYXpldEdwRXVLVkRoRDNOaXh5bU1sZnROMUl1cjRONXJPQ0RDS0JnY1NZaWtOeGllOWhMT0RjQWJLd2lhaDcxSXVf?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm83WjFHdjhrYjNJOTZYbjJsVXNzRi1aTHdCUzRhR3pPNDYyN21rZHFPQXIwSmFuc1ZfTWxtTzdONWphWTdvdHNtLTcwbXdJSUw1U3F5YkVJbmI4aGQ4SGw4MlRQNlpwUmhfLXdzTWpNZkVPNElYRkE1UjEtVEVuMTBPSW5UWTlGMDV4cTVhYlIwYlFWVnNUM1RtNXotdkJBS0tnaDRXd2hZX3pwVGtKc3NuM0VwZnpWWkVxanNKOVNXdGZSWWxrdNIBXEFVX3lxTE5kcmF3elBrLXR1ak45eWJVbTNhemQ2N1diaDVSUllGcHN1enhhZW1PNnlRTzJwNnRhdHpBblhOUE8waExqSmdQRjRpWDd3R0ZhdGx6Q0ZEdjhrSkg2?oc=5"
         }
       ],
-      "query": "sakit jantung"
+      "query": "barah"
     },
     {
-      "id": "6abbd070599b",
-      "title": "Jangan abai pendarahan dubur, kenali tanda buasir | Sinar Harian - Sinar Harian",
-      "published": "2026-12-21T01:36:00+00:00",
-      "summary": "Jangan abai pendarahan dubur, kenali tanda buasir | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "id": "5b125ef20e2c",
+      "title": "Penjawat awam kini boleh guna MC dari luar negara - Newswav",
+      "published": "2026-12-22T08:45:35+00:00",
+      "summary": "Penjawat awam kini boleh guna MC dari luar negara&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWXFlNWFJcTRIcHNsVlp3REc3Rk02VXFieEhuTFUtMWZPRDN0LTRydE53UzkyYW5FUEtHaW84SF9JamxPNnotLUtzNFBxMi0xVWpnZ012ZEpyZTVpbXg0RmpUVVlTdmNYNzk2QlFaa3puT3NsNjFhblhhdDhUSVVpTkxVcHJMOHdFaVpIVHQ1YUozTUpU?oc=5"
+        }
+      ],
+      "query": "barah"
+    },
+    {
+      "id": "c87bed4f7ab5",
+      "title": "'Baki 50 sen kini jadi RM50,000. Terima kasih rakyat Malaysia' - Harian Metro",
+      "published": "2026-12-21T11:30:24+00:00",
+      "summary": "'Baki 50 sen kini jadi RM50,000. Terima kasih rakyat Malaysia'&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYjJQNG1mRTNBaklZSVdmTlZmdVgzUUVEbzAzOWs3aFRkelZKWVk0TVU4b1pUR3VLTDZZV2cwdUd2SU9uWXhxbW5tYTZmZXBqblJUQVRQNXVNTi1uVEp0R3ZBdGk1UGRSc0g4cG8weGR0TEVTWEhjWjVESjNaMEhISTNwQktnZEw1VEVsUGRCc3pCeWxaVVRpVF9SWDFRRTVoSGhZMlM5NGNCd9IBrwFBVV95cUxQWi04N2xreXB6RWc0RUowT0JrS0pVaHFMMmZFMHVyc25abm9HY3E5RFZjSWw4YTBsaXNOVFdjQ2FTaWR5M2F2SlhTOGJRZUZ5NkE3VDlGY2h5UWM4a2RaR1hvSGV6dzZNNmFjYXdQVVhKNUNPN0loamluMlA2djh2REdKWHFMMU0tei0zMGhTWG44T0ZPQUxGdTJhUXI4TnZlRm1sbHFJUmdQLVNKYjRN?oc=5"
+        }
+      ],
+      "query": "barah"
+    },
+    {
+      "id": "7192976ef2c4",
+      "title": "'Duit tinggal 50 sen, anak perlu dibawa ke hospital' - Harian Metro",
+      "published": "2026-12-20T09:11:52+00:00",
+      "summary": "'Duit tinggal 50 sen, anak perlu dibawa ke hospital'&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOExLaFFWOW1hMy16SVRmWkRfQjU4THROdkJGN2trNk1CU0VyVTVXd1dFQzNDdGJLNS1lVHlwQTJ5Ti0wRW95NVAxQjVLT3RzcEVmNnNxWHlpQXhBSFpKNGhhX3p0cndlVGZnclVmOGdWck55N0J5M0xzeTBUeGpHcXNNelVhSFNydnE2VHkzNF80V0U5ajh3Mkdxdmpnd9IBowFBVV95cUxQX2dkNHl5Y2FnNWt0bVlFLTQ5ZEFRRVgwNG5qRWRCVmNGV0RmeWYwN2JwdHl4VjFzM3c4SnN0X2NyTmY4TWc0TDYwTHd4NFVLTGlLR05zcUVaZnE0eG02RzU2VGFjbVE1U0NoUFIyX0pPd2k3bnhIQ2xmNEVXSjRBbzktdWNTbTlaMklJb0g3MVVRelpPdjdhaHdpMFZKc0tyRXpN?oc=5"
+        }
+      ],
+      "query": "barah"
+    },
+    {
+      "id": "f6e71e2f8c73",
+      "title": "Makmal Cina mencetuskan harapan untuk percubaan ubat kanser - Vietnam.vn",
+      "published": "2026-12-26T14:26:10+00:00",
+      "summary": "Makmal Cina mencetuskan harapan untuk percubaan ubat kanser&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOHNaQlVKU255SERqWkgtUUtidGlyb1hlRjJTdFItSW45TUxSTkpuSDNsTlVEaEs3M0tsTVdRbUxCLVdMaWFJNzJwM2RfX3MwLXdwWTZYbU5MNllwcFlhU1Q1aWdhMXZuZmV1cUh2ZmpWWFZRbzNxdHZRZTVuY0VBeFczdE5seG5zMHdYdDBhSEZXa1NuYzZSOEtMYldWTWUyZmc?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "b4f3f2cdd6c2",
+      "title": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun - TRDI.my",
+      "published": "2026-12-25T18:28:10+00:00",
+      "summary": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXE1YllMTHg2VE1ESzdwQzJVcG9IRDhSOWRDWk5uNG55Z3VnVXlGSHJ2b0ZES0NDRVlta3lYYld1QkZBUVhyOXhoNUdFUGdYeWd5Zkh0UzFGNGpmRHpWbFQyaUt2T2IycXhYNzdyT1laOWJxX1EwR0hiUzR2TG5LZzNnLTRKck16?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "341310b5b9dc",
+      "title": "Mengabaikan batu karang hempedunya, seorang wanita hamil berusia 36 tahun memerlukan campur tangan kecemasan akibat penyumbatan saluran hempedu. - Vietnam.vn",
+      "published": "2026-12-25T15:57:10+00:00",
+      "summary": "Mengabaikan batu karang hempedunya, seorang wanita hamil berusia 36 tahun memerlukan campur tangan kecemasan akibat penyumbatan saluran hempedu.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHlXSEx1R0tya0RJQ0pieU1hbUt0eHNTWXpIZ1hrcTRqdkZSN2hXYXlURDUzTkdkMThyWjBpWVNVQzlmM0V1UkNWTklQUzNpRkVmSDFITmdfOUQ4Y0xMOGd4NTdxQl9NN1lHenpsMUxWWWxwR200aVNmcHFsazFIOVVGekx0SXRaUEZGYzBheFYzQUV5SzBSS1hzNU5FalpOSXRV?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "5d11b1556a9e",
+      "title": "Doktor duduk di atas pengusung dan melakukan CPR untuk menyelamatkan seorang lelaki yang mengalami serangan jantung sementara menunggu pemeriksaan. - Vietnam.vn",
+      "published": "2026-12-25T14:24:39+00:00",
+      "summary": "Doktor duduk di atas pengusung dan melakukan CPR untuk menyelamatkan seorang lelaki yang mengalami serangan jantung sementara menunggu pemeriksaan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSy0xYUl0OVY5bjZqdERKSjEwVnF5Z2Z0NTh5aGh0bERsV3JfM0o0WkJteWNKcTBidC1oS2kydzdZTzlxRjF3bFZ4dGpONkdERm1tS05kcUNPU2w2bUdmRm1pWkg3aG9yTnd4clhyWWFGOEIyalA2cnBkZThBSWQ5d0plcmZnRmJvcUx2V1FaaUJ6RlQ1TjlyZmZ3RFNFaDNM?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "8213c3e59cb9",
+      "title": "Pertempuran menentang \"jaring hantu\" di dasar Pulau Con Co. - Vietnam.vn",
+      "published": "2026-12-24T07:07:15+00:00",
+      "summary": "Pertempuran menentang \"jaring hantu\" di dasar Pulau Con Co.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tNElZTXpYY3VVT1NOQkc4ZHo5N2t2U0t0VFhVVS1xT0xhVEZqY3pJdlgwX3cyT0o4bFhjR1cwUUZsdWVGYkNCem9uMk80U1BPWHFiV0pudkZYbEVIZ3VmcjBiUTR4YkdpWWlKVXZnQWdQLVkxZWtVQw?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "3697b001da2d",
+      "title": "Seorang veteran perang wanita telah menghabiskan 15 tahun menanam bunga untuk memperingati rakan-rakan seperjuangannya yang gugur. - Vietnam.vn",
+      "published": "2026-12-23T09:57:57+00:00",
+      "summary": "Seorang veteran perang wanita telah menghabiskan 15 tahun menanam bunga untuk memperingati rakan-rakan seperjuangannya yang gugur.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkZyQ3pSZ2c2cV9lSmhEeGYtek9oMUdHOGw4SERmMXJFQUhFekthLVJpTUFoY0wxOG8yRlctVm4yQVF4OURsZEF5cUl1bk5oRF9yNFgxOVlWbjlaWEY0a1RLdjg0dlBIWXFjQ21QaUtiMkppdEhzX0tTTHlBSG1UcWhLT050RFpzNVgxRFZQV2w?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "568e4fe1cbe9",
+      "title": "DI SEBALIK UJIAN MASALAH KESIHATAN, MELAKA SAYANG RAKYAT HADIR MEMBAWA HARAPAN - Melaka Hari Ini",
+      "published": "2026-12-23T07:21:02+00:00",
+      "summary": "DI SEBALIK UJIAN MASALAH KESIHATAN, MELAKA SAYANG RAKYAT HADIR MEMBAWA HARAPAN&nbsp;&nbsp;Melaka Hari Ini",
+      "sources": [
+        {
+          "name": "Melaka Hari Ini",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnE0NGhMeGpoaDAybVpWSkFoNks3ZGppVWZkYmx5LUEtakJJS09DaWJ6YVg2SS1qcmk4WlQ0LWpBX0h2QWtzYmkzZnpPdXMtYm9XS0dtdDRBemwwSVNManhxc3kwSVFZUEd4d1NsSWVucmZ0ZUxLbmMteUZWcldKdlJOdFVNN0o2N0tBOTN6WUctSU9FM2k3b0JSTGRyWUtrZjdXSi1DN00xYzg?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "b3fe4daba6e5",
+      "title": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk? - Vietnam.vn",
+      "published": "2026-12-22T08:30:49+00:00",
+      "summary": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "d0255480d53b",
+      "title": "Penyelidikan dan aplikasi bahan dan teknologi baharu dalam pembinaan projek pertahanan negara. - Vietnam.vn",
+      "published": "2026-12-20T16:49:22+00:00",
+      "summary": "Penyelidikan dan aplikasi bahan dan teknologi baharu dalam pembinaan projek pertahanan negara.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN09GdEVEeTl1Y2FFc2RtaElyckJMelNXOU9lRVQwdm9JQmRRclRvNmd1WHhxS2h2ZUJFUXRueXJDS2NoaDREcjNubWNBbkloaUhjNVNHbU9pMXVxLVpPd2hVUzZFeUticmd1MmpFbzdKXzRaVGJwaUo0RlpFYmpaUDgyMGVDcHVJNTdhb3ZlUjZnV2R1TFQwLTItbzdzeWd2SmhmV3JMeTk?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "3e01df2bc604",
+      "title": "Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar - Malaysia Tribune",
+      "published": "2026-12-24T18:04:28+00:00",
+      "summary": "Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar&nbsp;&nbsp;Malaysia Tribune",
+      "sources": [
+        {
+          "name": "Malaysia Tribune",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3FiRWk3X3RPbEVjOGJjSTNLRGQ4VEM5YkNTbWY3bjVVbDhtU3FMQ1M1RjYxVU9vdUt2MWtoekhBUGpqN0gtX2tLYUVWQ0ZkM3JiRWJ4aFFGT1lEUV9wd192Ty0zcEk3aXZPRjUzWjhQc3BOdV9PRXY1MWloS0dWMlFTTGU1ZjhoakdwTmNub2VWMm8?oc=5"
+        }
+      ],
+      "query": "bipolar"
+    },
+    {
+      "id": "038b69ec4f3f",
+      "title": "Siang jadi cleaner, malam jual karipap demi besarkan tiga anak | Sinar Harian - Sinar Harian",
+      "published": "2026-12-23T01:40:00+00:00",
+      "summary": "Siang jadi cleaner, malam jual karipap demi besarkan tiga anak | Sinar Harian&nbsp;&nbsp;Sinar Harian",
       "sources": [
         {
           "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRTJVYnRLSlJwZHc1T1lRam03YlVIbG00UEZSTUpCUk1Yck1tbHFrQjczMVhPUkw3ekJTUmRxOFdSRWNPcDFsOXRzQ2FjS1R4dFhiU0xCX19VVDV3V3lnMTZZUXAwY19vVlhzclpxOW9PSmZQTllsdTR6bVdRaGp5SDhvb3V3eVNtTW9EdnJmLVhuZ1NINENINjF4NmFHWl9hWEpmTE5icXNMMVptRWhV0gFcQVVfeXFMUEFvT2I2U0NqRWVZY2d0MGh4M3NVRXZzQ2xRQS1ySjVzMlMySGpvaW9NUWRZWlRRMWxKdjdLLTgtdEphbVpJMmdQZzdFVUFncGhEeDA3OWxjYkRXNU8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbHljM3dDTHJLOHdxR2RCdkt3QnlmQk1TTnhVUnJsTTBjd21ZekFKS09GajJ0Y3BncTByeXpEYlFoVzNYNHc5eWF4U1RQX3MtSFdrSDR1UkJLWi1jN0xpWVA0d2J4dGpCR0NXZE9TVmxCNXdzc181SDBnR00wV0hqUU5DWm51TGQ3eWtQdktqR043XzVrbXpwMG1VN3o4ZlFDRkZ1cDlQbk1BbXNrUFdheURsQlQ3WkoyM242NHB4alVBWGPSAVxBVV95cUxQZXgzTUpVbDd6MmEyR3NuVVdaOXg0YmYxM196SmZsZTRKRFFBOUE4eko2SV9nZ2hwWTlUYVdtMk85c2xLWXNTWjZmdVRERXBDWmN4ZHhnRmVsdWpEMA?oc=5"
         }
       ],
-      "query": "sakit jantung"
+      "query": "bipolar"
+    },
+    {
+      "id": "1a82b8a9ba34",
+      "title": "‘Mama, tolong jangan tinggalkan Ariff’ - Kosmo Online",
+      "published": "2026-12-23T00:40:00+00:00",
+      "summary": "‘Mama, tolong jangan tinggalkan Ariff’&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYU0hfZDkxY0FNTDFfOWZsemtUTWowRU1LMGtsSUR4V19mb3FtLTcyb0h5SGRSWEVFWEN6TTdLV2JZSHI0dF9iSUllNjFwblFRRVYwYUkybWo2a1NjNUh5VHhNUzFfZWUzbklkY0tlQ05oeXQ0SkpPY2FKckY?oc=5"
+        }
+      ],
+      "query": "bipolar"
     }
   ]
 }
