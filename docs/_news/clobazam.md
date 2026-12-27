@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clobazam. 10 indikasi diramal."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Berita berkaitan Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clobazam?">
-<strong>Clobazam</strong> kini mempunyai <strong>12 berita</strong> dan 10 indikasi diramal.
+<strong>Clobazam</strong> kini mempunyai <strong>13 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clobazam dengan berita kesiha
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (12)
+## Berita berkaitan (13)
+
+### [TMJ fires up JDT with 'unleash hell' message before Selangor win - NST Online](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM25DS2FDSWJCc3VGclRDYnVIV3pXQjJhSnlseVN0Q3lZclFuZzNJdW43cFJpS1lqWktpS2xHbHM2anh6RVVKSnB1Z0NGeUlNeDZLbW9FWDBEbHJMdzNoSzhRLTJtTjVENFZLOVJwVFl2Z1VWUzVTaHlYUk5fdnNEZVR0S3BpSXYxMUgwMm90bldKVkdhOU9DRlRrcklKU2JSd0pKWNIBqgFBVV95cUxNbGtodzdkcXk3dTRRb1pkQnU2bkJsalZoZXlqRTN4aEEydUpRX1NYVUpxd2lSRFp6RWk2dU9MdVZ4cTBJcnpuTHA2Wi1fQTJ6akdyQ1lfSGxxYjRJOV9aTmFJc1o2SUpUNlRfY2lZRnZTQ1RJQTlKeEZncDRtYV9qaFhFYUViZEE2WWl4UVVaWjVnZmtDN1JVc2x1SkVQZkVJbVlKYU5EdEZhUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Kaitan: “FIRES” → indikasi ramalan “Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)” (L5)</span>
+
+Sumber: [NST Online](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM25DS2FDSWJCc3VGclRDYnVIV3pXQjJhSnlseVN0Q3lZclFuZzNJdW43cFJpS1lqWktpS2xHbHM2anh6RVVKSnB1Z0NGeUlNeDZLbW9FWDBEbHJMdzNoSzhRLTJtTjVENFZLOVJwVFl2Z1VWUzVTaHlYUk5fdnNEZVR0S3BpSXYxMUgwMm90bldKVkdhOU9DRlRrcklKU2JSd0pKWNIBqgFBVV95cUxNbGtodzdkcXk3dTRRb1pkQnU2bkJsalZoZXlqRTN4aEEydUpRX1NYVUpxd2lSRFp6RWk2dU9MdVZ4cTBJcnpuTHA2Wi1fQTJ6akdyQ1lfSGxxYjRJOV9aTmFJc1o2SUpUNlRfY2lZRnZTQ1RJQTlKeEZncDRtYV9qaFhFYUViZEE2WWl4UVVaWjVnZmtDN1JVc2x1SkVQZkVJbVlKYU5EdEZhUQ?oc=5)
+
+---
 
 ### [Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu "berlari" walaupun mereka perlu berehat.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5)
 

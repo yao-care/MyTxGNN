@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 11 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang FIRES (febrile infection-related epilepsy syndrome). 12 berita, 1 ubat berkaitan."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Berita berkaitan FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>11 berita</strong> dan 1 ubat berkaitan.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> kini mempunyai <strong>12 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “FIRES” dan menye
 </ul>
 </div>
 
-## Berita berkaitan (11)
+## Berita berkaitan (12)
+
+### [TMJ fires up JDT with 'unleash hell' message before Selangor win - NST Online](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM25DS2FDSWJCc3VGclRDYnVIV3pXQjJhSnlseVN0Q3lZclFuZzNJdW43cFJpS1lqWktpS2xHbHM2anh6RVVKSnB1Z0NGeUlNeDZLbW9FWDBEbHJMdzNoSzhRLTJtTjVENFZLOVJwVFl2Z1VWUzVTaHlYUk5fdnNEZVR0S3BpSXYxMUgwMm90bldKVkdhOU9DRlRrcklKU2JSd0pKWNIBqgFBVV95cUxNbGtodzdkcXk3dTRRb1pkQnU2bkJsalZoZXlqRTN4aEEydUpRX1NYVUpxd2lSRFp6RWk2dU9MdVZ4cTBJcnpuTHA2Wi1fQTJ6akdyQ1lfSGxxYjRJOV9aTmFJc1o2SUpUNlRfY2lZRnZTQ1RJQTlKeEZncDRtYV9qaFhFYUViZEE2WWl4UVVaWjVnZmtDN1JVc2x1SkVQZkVJbVlKYU5EdEZhUQ?oc=5)
+
+2026-12-24
+
+Sumber: [NST Online](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM25DS2FDSWJCc3VGclRDYnVIV3pXQjJhSnlseVN0Q3lZclFuZzNJdW43cFJpS1lqWktpS2xHbHM2anh6RVVKSnB1Z0NGeUlNeDZLbW9FWDBEbHJMdzNoSzhRLTJtTjVENFZLOVJwVFl2Z1VWUzVTaHlYUk5fdnNEZVR0S3BpSXYxMUgwMm90bldKVkdhOU9DRlRrcklKU2JSd0pKWNIBqgFBVV95cUxNbGtodzdkcXk3dTRRb1pkQnU2bkJsalZoZXlqRTN4aEEydUpRX1NYVUpxd2lSRFp6RWk2dU9MdVZ4cTBJcnpuTHA2Wi1fQTJ6akdyQ1lfSGxxYjRJOV9aTmFJc1o2SUpUNlRfY2lZRnZTQ1RJQTlKeEZncDRtYV9qaFhFYUViZEE2WWl4UVVaWjVnZmtDN1JVc2x1SkVQZkVJbVlKYU5EdEZhUQ?oc=5)
+
+---
 
 ### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXVjVzR4cm56WnppUnpkakpsdWxfbWY0UjhKeWxRdHc0eUpLZ1YzOC1ZRjUxdDZVb0cwNW9vVXVqYnF3OWkxTGJLbXNHTVc0QWZQNE5kanllRWRVSy12cDQxY3VMeGx3T1VNM0ZOM3U3M0pNdk5EMmNwdWFsOW1sMUZmYWJUZ1k2c0pnc3NhN1d4R0NpOEhlMnkxNWZDZ0ctVXNaYkRVSHlOZG5oalMyMmtCcDNYZWN1cWc?oc=5)
 
