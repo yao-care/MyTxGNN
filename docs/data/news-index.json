@@ -1,7 +1,45 @@
 {
-  "generated": "2026-12-27T19:11:06.077744+00:00",
+  "generated": "2026-12-27T23:16:15.915503+00:00",
   "count": 271,
   "news": [
+    {
+      "id": "d2c3fdb329a0",
+      "title": "Bengkel saintifik \"Negeri Batu Berbunga\" mengenai diagnosis dan rawatan penyakit serebrovaskular dan strok.",
+      "published": "2026-12-26T15:19:48+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaElOekJHZVZrRzYtR19RNXdRTjU2U3NlYkhaeGZ2cFNjaWdhdGxFZDh2RlFKQUVMdkwtQ0o1enUtTUVZQS1qTkdEOEpMcVl5TUR4a1BOLWI4S21lVGJIalB0VTJIbzlKUnQzOXNQd3NBN0VtcTJ5NE5KWUM1aFNKTGJXd0pPRXNoNG0yVGhmVjE1YVhMMm9HUWVYRjNFZFVoZDJIazlyajh6TS15WHdPWnFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cerebrovascular disorder",
+          "keyword": "penyakit serebrovaskular",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "fb6dc2fd0115",
+      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
+      "published": "2026-12-25T03:23:27+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "0096cc5d0c85",
       "title": "Doktor itu tersilap menganggapnya sebagai konjunktivitis biasa, lalu memberi amaran tentang risiko ulser kornea.",
@@ -432,25 +470,6 @@
       ]
     },
     {
-      "id": "d2c3fdb329a0",
-      "title": "Bengkel saintifik \"Negeri Batu Berbunga\" mengenai diagnosis dan rawatan penyakit serebrovaskular dan strok.",
-      "published": "2026-12-26T15:19:48+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaElOekJHZVZrRzYtR19RNXdRTjU2U3NlYkhaeGZ2cFNjaWdhdGxFZDh2RlFKQUVMdkwtQ0o1enUtTUVZQS1qTkdEOEpMcVl5TUR4a1BOLWI4S21lVGJIalB0VTJIbzlKUnQzOXNQd3NBN0VtcTJ5NE5KWUM1aFNKTGJXd0pPRXNoNG0yVGhmVjE1YVhMMm9HUWVYRjNFZFVoZDJIazlyajh6TS15WHdPWnFB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cerebrovascular disorder",
-          "keyword": "penyakit serebrovaskular",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "5fc636769b48",
       "title": "Menggabungkan sumber, mendengar kebimbangan – jambatan penghubung di Kolej Vokasional Can Tho.",
       "published": "2026-12-26T13:21:04+00:00",
@@ -673,25 +692,6 @@
               "url": "/drugs/streptokinase/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "fb6dc2fd0115",
-      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
-      "published": "2026-12-25T03:23:27+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
         }
       ]
     },
