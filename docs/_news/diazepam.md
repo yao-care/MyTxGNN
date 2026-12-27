@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Diazepam. 10 indikasi diramal."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Berita berkaitan Diazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Diazepam?">
-<strong>Diazepam</strong> kini mempunyai <strong>6 berita</strong> dan 10 indikasi diramal.
+<strong>Diazepam</strong> kini mempunyai <strong>5 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Diazepam dengan berita kesiha
 <p><a href="{{ '/drugs/diazepam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (5)
 
 ### [[VIDEO] Hazeman Huzir Dedah Hidap ADHD & GAD – ‘Aku Cuma Nak Sihat Macam Orang Lain’](https://news.google.com/rss/articles/CBMingFBVV95cUxPZE85SDFaM2IwZmJUeVA4WlVGdm5KZ0t4Z1dMdHYwRUFYMFVWOEctSm1nN0poMXBuNGNrRmRpY3pmQ0thcTJyMXhQX2NhTU1pcGgxLWY5M2E0YnVlNVlDM3JKZDlaODJDbWQwcDJndkxPdnFxWXpnUE9heGhKSzRkWXVGRWV5Si1xc1V3emJQNWRpRkw5OElqS0NHRFBqZ9IBsANBVV95cUxQNDI3eXNMalNRdjJjc2xtcEk4S3V6dm84Vi1meDU1a2I5cTBIazNKelg3d1FaeHZxOEVXQkF6YVBCXzl0bUdZeXUzQ3g2ZWJzWEZjYXRDOW14NVBicnpNLTByeDN2MXEtOGhha2p0VndnZFNhSDBkeXdhdm0zUWctWXFYVGRDRFM5NGpiRXFRd09Xbk0tOXJUOVVVNGFsY2w3WmNJSEc0Q1FVYlJDbFJDaXZpY3FCMHFXaEtpY3dlZDZjLUs1WWJ6ZUhXbkZidXl1a09YZVdJd3pTQVl2RGdXNGJELUtoMmhXb1lqVHNLV05jdjFUd2JNTzVIdmlzVFZ0NDFzWDdCTmhSSERYeHQ1N0s0MGltb1M3LTJYQS1aTEVhT2VyUFNNS3JaZnpXVk03V04wY0tJUG9fRUF0Z2UzS0F6ZE55TWJNZ3dBNmt0b1JtNTlPLVdKbWdoYVZuWnBPWFk4OTJCZkwtdE1YX3k5azZ2UlN3WmVOTG1sSElDU2pmaFlIOVdTWHRNc2kyeEs4ZExvQW1GcGZCY1ozTXJMejZPY1VpYmMzcEYzVnNOWW4?oc=5)
 
@@ -91,16 +91,6 @@ Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRy1
 <span class="news-basis">Kaitan: “ADHD” → indikasi ramalan “Gangguan Hiperaktiviti Kurang Perhatian (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Sumber: [Bernama](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5)
-
----
-
-### [Bila ada ADHD, saya mudah rasa kecewa, selalu salahkan diri sendiri-Diana Danielle - Utusan Malaysia](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXFzUDV5YWxPNjgwelNXNm1DMDdXZTdFazJlX05PVzlDSmlkZjE5OUdMWkVaRzFFVG5rUlFlQ3F2Qkh1QjF6YXpSZS14RTV0ejU0TkY3aXRCV0w0dXNyRHFlYXhoT1p4UmhNa3ZrdHBoWkthMUFJN1BMX3ZzMkFyby1NT2w1ZmFNa1N4T2hCUTFrb3pFNW5xbmNvTzdVb0VLeGR2YXpvWmYzdU55Ry1HeTU3Y0J4d2ttbWNtOUUtNjZQLXFWWHkw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Kaitan: “ADHD” → indikasi ramalan “Gangguan Hiperaktiviti Kurang Perhatian (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Sumber: [Utusan Malaysia](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXFzUDV5YWxPNjgwelNXNm1DMDdXZTdFazJlX05PVzlDSmlkZjE5OUdMWkVaRzFFVG5rUlFlQ3F2Qkh1QjF6YXpSZS14RTV0ejU0TkY3aXRCV0w0dXNyRHFlYXhoT1p4UmhNa3ZrdHBoWkthMUFJN1BMX3ZzMkFyby1NT2w1ZmFNa1N4T2hCUTFrb3pFNW5xbmNvTzdVb0VLeGR2YXpvWmYzdU55Ry1HeTU3Y0J4d2ttbWNtOUUtNjZQLXFWWHkw?oc=5)
 
 ---
 

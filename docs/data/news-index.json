@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T00:02:56.912759+00:00",
-  "count": 259,
+  "generated": "2026-12-27T06:41:14.138477+00:00",
+  "count": 258,
   "news": [
     {
       "id": "dbf8a5858839",
@@ -13556,56 +13556,6 @@
           "name": "common cold",
           "keyword": "selesema",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1c836435564d",
-      "title": "Bila ada ADHD, saya mudah rasa kecewa, selalu salahkan diri sendiri-Diana Danielle - Utusan Malaysia",
-      "published": "2026-11-27T03:00:00+00:00",
-      "sources": [
-        {
-          "name": "Utusan Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXFzUDV5YWxPNjgwelNXNm1DMDdXZTdFazJlX05PVzlDSmlkZjE5OUdMWkVaRzFFVG5rUlFlQ3F2Qkh1QjF6YXpSZS14RTV0ejU0TkY3aXRCV0w0dXNyRHFlYXhoT1p4UmhNa3ZrdHBoWkthMUFJN1BMX3ZzMkFyby1NT2w1ZmFNa1N4T2hCUTFrb3pFNW5xbmNvTzdVb0VLeGR2YXpvWmYzdU55Ry1HeTU3Y0J4d2ttbWNtOUUtNjZQLXFWWHkw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
         }
       ]
     }

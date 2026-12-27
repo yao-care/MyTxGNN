@@ -1,43 +1,17 @@
 {
-  "last_updated": "2026-12-27T00:02:56.669535+00:00",
-  "total_count": 273,
-  "matched_count": 259,
+  "last_updated": "2026-12-27T06:41:14.078025+00:00",
+  "total_count": 269,
+  "matched_count": 258,
   "news": [
     {
-      "id": "085350899561",
-      "title": "Kota Kinabalu air quality very unhealthy, landfill fire enters 11th day - Free Malaysia Today",
-      "published": "2026-12-26T09:49:00+00:00",
-      "summary": "Kota Kinabalu air quality very unhealthy, landfill fire enters 11th day&nbsp;&nbsp;Free Malaysia Today",
-      "sources": [
-        {
-          "name": "Free Malaysia Today",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbkdYME13aG9wS19ZMndlNHAxZUdpTUNocW1zek40aDVXaWRNbnpHdVhFQnJ2TUYyN25Va1ZJMGtQWmRqZjd5NFJTamNteF9xZzlLTmhXTnd0SDBZbEVENzlMSmJYUGIzWWZHT0hMbWJ2ZERwZ2xGS1cwVGVseGlWWm9iTl9GMGhzanNHbUwzbXBPM0hBUk9ma0JHZzQyWmY1d1M3NjBZa1ktNHF1Q0w4SDBLbHIzYkFENXpkeGhfNDdneVpOUDVaT2ZtNA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0902b6de9d98",
-      "title": "Kota Kinabalu air ‘very unhealthy’ as landfill fire burns into 11th day",
-      "published": "2026-12-26T09:24:00+00:00",
-      "summary": "KOTA KINABALU, Dec 26 — Air quality in Kota Kinabalu district reached a very unhealthy level, with an Air Pollutant Inde...",
+      "id": "6803e3731c75",
+      "title": "Boy, 14, killed after motorcycle collides with car at Kuala Langat junction, schoolmate in hospital",
+      "published": "2026-12-27T06:28:00+00:00",
+      "summary": "SHAH ALAM, Dec 27 — A 14-year-old student was killed when the motorcycle he was riding collided with a car at KM31 of Ja...",
       "sources": [
         {
           "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/26/kota-kinabalu-air-very-unhealthy-as-landfill-fire-burns-into-11th-day/248569"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7139d178b453",
-      "title": "Imbasan 2026: 12 tragedi menggemparkan negara",
-      "published": "2026-12-25T01:06:30+00:00",
-      "summary": "Imbasan 2026: 12 tragedi menggemparkan negara&nbsp;&nbsp;MalaysiaGazette",
-      "sources": [
-        {
-          "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS0R5eXd6TDJQeWZEcTFNLUhsYkRKU1Nhbk81aGRYaUFuX0FMMFdacVNGSXlYdS03OVRydGpYZW44S1pGWW1WOGtMYk9ucHNqYnJYS0IwWkw4UTgwM1dxQ3JNMFF1am9tc1VkRk9aSmtGNl9MMFE3UTdoLUg1N1JzdWd0QXFSSDI1VTVYcw?oc=5"
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/27/boy-14-killed-after-motorcycle-collides-with-car-at-kuala-langat-junction-schoolmate-in-hospital/248636"
         }
       ],
       "matched_keywords": []
@@ -108,25 +82,6 @@
       "matched_keywords": []
     },
     {
-      "id": "dbf8a5858839",
-      "title": "TMJ fires up JDT with 'unleash hell' message before Selangor win - NST Online",
-      "published": "2026-12-24T03:59:56+00:00",
-      "summary": "TMJ fires up JDT with 'unleash hell' message before Selangor win&nbsp;&nbsp;NST Online",
-      "sources": [
-        {
-          "name": "NST Online",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM25DS2FDSWJCc3VGclRDYnVIV3pXQjJhSnlseVN0Q3lZclFuZzNJdW43cFJpS1lqWktpS2xHbHM2anh6RVVKSnB1Z0NGeUlNeDZLbW9FWDBEbHJMdzNoSzhRLTJtTjVENFZLOVJwVFl2Z1VWUzVTaHlYUk5fdnNEZVR0S3BpSXYxMUgwMm90bldKVkdhOU9DRlRrcklKU2JSd0pKWNIBqgFBVV95cUxNbGtodzdkcXk3dTRRb1pkQnU2bkJsalZoZXlqRTN4aEEydUpRX1NYVUpxd2lSRFp6RWk2dU9MdVZ4cTBJcnpuTHA2Wi1fQTJ6akdyQ1lfSGxxYjRJOV9aTmFJc1o2SUpUNlRfY2lZRnZTQ1RJQTlKeEZncDRtYV9qaFhFYUViZEE2WWl4UVVaWjVnZmtDN1JVc2x1SkVQZkVJbVlKYU5EdEZhUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES"
-        }
-      ]
-    },
-    {
       "id": "f463adae96d1",
       "title": "Doctors Must Provide Non-Judgemental Care To LGBTIQA+ Patients: MMC",
       "published": "2026-12-24T03:00:00+00:00",
@@ -192,17 +147,23 @@
       "matched_keywords": []
     },
     {
-      "id": "c04b11093b9e",
-      "title": "Kayu Madang: RM14.6 Million a Year if Tipping Fee Is RM50 per Tonne - TV Sabah News",
-      "published": "2026-12-21T02:08:34+00:00",
-      "summary": "Kayu Madang: RM14.6 Million a Year if Tipping Fee Is RM50 per Tonne&nbsp;&nbsp;TV Sabah News",
+      "id": "dbf8a5858839",
+      "title": "TMJ fires up JDT with 'unleash hell' message before Selangor win - NST Online",
+      "published": "2026-12-24T03:59:56+00:00",
+      "summary": "TMJ fires up JDT with 'unleash hell' message before Selangor win&nbsp;&nbsp;NST Online",
       "sources": [
         {
-          "name": "TV Sabah News",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmJIdFFLQ25tajZDVGNscTA0TmRPNGpJbmcyMlA2TlNSSVF4dUFuOXdFelU4dzdXdUZXSlNfSWQyXzR0MVZFRlNTOXcxWHh0UWZUSkxjZFA1eFF6OHRqMXZ4V0tieXlIQllkMlJQTk50ZVhrMWd0MXcteWgyLXJIVjlaV0ltWjd4cVIwcHl2UlV1X3J5ZVE?oc=5"
+          "name": "NST Online",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM25DS2FDSWJCc3VGclRDYnVIV3pXQjJhSnlseVN0Q3lZclFuZzNJdW43cFJpS1lqWktpS2xHbHM2anh6RVVKSnB1Z0NGeUlNeDZLbW9FWDBEbHJMdzNoSzhRLTJtTjVENFZLOVJwVFl2Z1VWUzVTaHlYUk5fdnNEZVR0S3BpSXYxMUgwMm90bldKVkdhOU9DRlRrcklKU2JSd0pKWNIBqgFBVV95cUxNbGtodzdkcXk3dTRRb1pkQnU2bkJsalZoZXlqRTN4aEEydUpRX1NYVUpxd2lSRFp6RWk2dU9MdVZ4cTBJcnpuTHA2Wi1fQTJ6akdyQ1lfSGxxYjRJOV9aTmFJc1o2SUpUNlRfY2lZRnZTQ1RJQTlKeEZncDRtYV9qaFhFYUViZEE2WWl4UVVaWjVnZmtDN1JVc2x1SkVQZkVJbVlKYU5EdEZhUQ?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
+        }
+      ]
     },
     {
       "id": "d2c3fdb329a0",
@@ -5202,25 +5163,6 @@
           "type": "indication",
           "name": "common cold",
           "keyword": "selesema"
-        }
-      ]
-    },
-    {
-      "id": "1c836435564d",
-      "title": "Bila ada ADHD, saya mudah rasa kecewa, selalu salahkan diri sendiri-Diana Danielle - Utusan Malaysia",
-      "published": "2026-11-27T03:00:00+00:00",
-      "summary": "Bila ada ADHD, saya mudah rasa kecewa, selalu salahkan diri sendiri-Diana Danielle&nbsp;&nbsp;Utusan Malaysia",
-      "sources": [
-        {
-          "name": "Utusan Malaysia",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXFzUDV5YWxPNjgwelNXNm1DMDdXZTdFazJlX05PVzlDSmlkZjE5OUdMWkVaRzFFVG5rUlFlQ3F2Qkh1QjF6YXpSZS14RTV0ejU0TkY3aXRCV0w0dXNyRHFlYXhoT1p4UmhNa3ZrdHBoWkthMUFJN1BMX3ZzMkFyby1NT2w1ZmFNa1N4T2hCUTFrb3pFNW5xbmNvTzdVb0VLeGR2YXpvWmYzdU55Ry1HeTU3Y0J4d2ttbWNtOUUtNjZQLXFWWHkw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
         }
       ]
     }

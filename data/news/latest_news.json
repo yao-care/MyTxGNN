@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T00:01:42.215932",
+  "fetched": "2026-12-27T06:33:00.341729",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -107,13 +107,14 @@
       "keywords_matched": []
     },
     {
-      "title": "Kota Kinabalu air ‘very unhealthy’ as landfill fire burns into 11th day",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/26/kota-kinabalu-air-very-unhealthy-as-landfill-fire-burns-into-11th-day/248569",
+      "title": "Boy, 14, killed after motorcycle collides with car at Kuala Langat junction, schoolmate in hospital",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/27/boy-14-killed-after-motorcycle-collides-with-car-at-kuala-langat-junction-schoolmate-in-hospital/248636",
       "source": "Malay Mail",
-      "published": "2026-12-26T09:24:00",
-      "summary": "KOTA KINABALU, Dec 26 — Air quality in Kota Kinabalu district reached a very unhealthy level, with an Air Pollutant Inde...",
+      "published": "2026-12-27T06:28:00",
+      "summary": "SHAH ALAM, Dec 27 — A 14-year-old student was killed when the motorcycle he was riding collided with a car at KM31 of Ja...",
       "keywords_matched": [
-        "health"
+        "hospital",
+        "hospital"
       ]
     }
   ]
