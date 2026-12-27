@@ -1,57 +1,7 @@
 {
-  "generated": "2026-12-27T13:59:15.603091+00:00",
-  "count": 268,
+  "generated": "2026-12-27T19:11:06.077744+00:00",
+  "count": 271,
   "news": [
-    {
-      "id": "c129c9bb1811",
-      "title": "Perniagaan teragak-agak untuk menggaji graduan baru kerana kebimbangan tentang keupayaan mereka untuk kekal bersama syarikat.",
-      "published": "2026-12-27T08:06:25+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkdwYTJGaG42UzVldmNCa19hY2czd2lyVE9DcFJIUW9XVjlyRHR1dzFmdWtoaFBSRDNsTFkzNktmdVNFMUZQbXVMc0lETXlDWHVwVWJSX2NpMVY2Q0hWclhIMFZkZnJkVEV4SGxEU2tROHNjZkNSeU5MS3BNNTRfeXpMWlYtMkRfTUt4cGVpd1NCVWUwYlo5d1NpWkZHWU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "Kebimbangan",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3b093d8695eb",
-      "title": "Rancangan mantan PM Bangladesh Sheikh Hasina pulang ke tanah air cetus kebimbangan peniaga di sempadan India - BERITA Mediacorp",
-      "published": "2026-12-27T04:38:11+00:00",
-      "sources": [
-        {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQTA4QnduS2ZOM1hkMmY2Zi1oLUtfVHlZZjQ5cnp1aHBOb2t6MENFd29za2tmamlDMWRIRnVuN0RoblI2LUFGb1d3R2ljYzExTWR0SmNQOFRKY3BhOUJtWFJjRHJfYk04bWxjUnVucll5ZVdPTUdxZ1JqeFQ4eV9qS3VjSjF2THJDYWlSQ0VkWURqWDlPbGgxQjV0Ul9FTHEzaVZoNlJpUUhTM2RpMEhlRTl5SDlNY2kzVUhkZXlZUWt0dmRnQi1PeE0wMXhxWEtvRXZrRzU2U1lKNDNWYzlYcXZxVWI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "Kebimbangan",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "0096cc5d0c85",
       "title": "Doktor itu tersilap menganggapnya sebagai konjunktivitis biasa, lalu memberi amaran tentang risiko ulser kornea.",
@@ -107,6 +57,275 @@
               "slug": "zonisamide",
               "name": "Zonisamide",
               "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "552ab9888597",
+      "title": "Lelah Digital: Cabaran Kesihatan Mental Dan Kesejahteraan Manusia Dalam Era Teknologi",
+      "published": "2026-12-25T09:30:53+00:00",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVJBUHdPb05xb3llVkJQTGo2V2J3RlZTZlFnR0hWN2lPSXlrRWNPT1B5QWNqNTBRV2pzalAwQ0dqcHVDV3N5N1N0SHZqaFB5NnRXOU9WdkFTM1RxRUlLUXF1X0M2OG9yejY4eXU3RVpJbTNqNTFUc2Mtb3dHaWEzQURZamhHbFFFZmE5QmlsR1I5UGJtWmd2dGRSZ2NEb2JNek5QMjRKNUpHQU9Yb052MktLeHpYdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "lelah",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9043e64eb051",
+      "title": "Kesihatan Michael Bolton semakin merosot akibat kanser otak - Harian Metro",
+      "published": "2026-12-25T00:50:05+00:00",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSDlGcG00alJWc0xvT0N6VkNfc0J4V2hpU2tXdkd3dFVmUWFHVFNIZVMwdEdQcnZQaVRZek4takREUzhFcDdXZGhRNjZ6M2NXbXVnVEdmZWtsSkc3Z3g5LTFPMUI2WnAwWUFCZGhMazgycEZnMjlyWEJ4cGZxWHlCaC1KSU9iME9IMmdMc0tKOFZ1VXhLeUEtamtzQUV2SkdmVUhFT3BiYVlTbVBnYnkyNmVFSFPSAboBQVVfeXFMT1BMLVBlUVpwcDlicUxVTDFqa3VsY3BaTW5ZeWd6RFRDY2YyUnhqekZBRU1HcU9Yak9QSm45SmcyMUg2akFYbE83NzZhUU9iNTJqdUd0eVRiaFhFc2N5R2d4Yl9xNFRBNTVEa3dGTHBiZFpJNVNFY0xra2prNlZLVVV6cDhWRklaR3RzNHE4MmM0VnBuYWRKSlRwbDlWYlJDalNuQ256cVFHdllfTWFrbDFTU2tuWEI2bjZ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00476bdc5fb4",
+      "title": "Kanser kolon merebak ke paru-paru, isteri Syam Masri The Zikr rayu sumbangan RM180,000 - Harian Metro",
+      "published": "2026-12-23T07:46:44+00:00",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWtuZ1QzU0lCRUt1TnRpZGJPZEVyN2ZvNjczSDlfTEJsSWR6RHRWVTA1eURIMFlQMjMzLW94Nm9hQ0VkTElaazJTZ090S2hjNk1fMmRlR2xxUDVXNklMSUhxdUI2Smt4ZFcxR0JrdWo0RmdGeXNzaUkwNUFxcDhFREpab1RnYWdfdkpwdk8tODU2dUliS2FWVGhRdFdBcnRZZGR5T1I1QndqY2pQUWhKSU1sSDNjSkFLbkI5cDMwaXJ3ZWlHNFRfdXBmem1xUHpRRUU3bG5Ha9IBygFBVV95cUxQM2tqMXMtZXpBUFN2cGZZMk5hVTkyODEtcWdsNjJoYnlQcjF0VWFta2ZDMExXZUt3M0RhV01tRXpHRkpQRTFKSWJ2THZCSHBQa2pTTGJ6a0ZBQWRNelhoVjJCaEFFRXM4SXVHQlpkNXVzanRrNHQ2NGsteUhIckRWU0ZlZXBmSzUtRjFGWUlucWpTc3dmdnhDT0lRdFJ1YW9ocjBhSmM5MWluRC0xTVFwMm5MV0Z0aFVJUkpWMVRPcEtCd2c4blc5V2Vn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c129c9bb1811",
+      "title": "Perniagaan teragak-agak untuk menggaji graduan baru kerana kebimbangan tentang keupayaan mereka untuk kekal bersama syarikat.",
+      "published": "2026-12-27T08:06:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkdwYTJGaG42UzVldmNCa19hY2czd2lyVE9DcFJIUW9XVjlyRHR1dzFmdWtoaFBSRDNsTFkzNktmdVNFMUZQbXVMc0lETXlDWHVwVWJSX2NpMVY2Q0hWclhIMFZkZnJkVEV4SGxEU2tROHNjZkNSeU5MS3BNNTRfeXpMWlYtMkRfTUt4cGVpd1NCVWUwYlo5d1NpWkZHWU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "Kebimbangan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b093d8695eb",
+      "title": "Rancangan mantan PM Bangladesh Sheikh Hasina pulang ke tanah air cetus kebimbangan peniaga di sempadan India - BERITA Mediacorp",
+      "published": "2026-12-27T04:38:11+00:00",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQTA4QnduS2ZOM1hkMmY2Zi1oLUtfVHlZZjQ5cnp1aHBOb2t6MENFd29za2tmamlDMWRIRnVuN0RoblI2LUFGb1d3R2ljYzExTWR0SmNQOFRKY3BhOUJtWFJjRHJfYk04bWxjUnVucll5ZVdPTUdxZ1JqeFQ4eV9qS3VjSjF2THJDYWlSQ0VkWURqWDlPbGgxQjV0Ul9FTHEzaVZoNlJpUUhTM2RpMEhlRTl5SDlNY2kzVUhkZXlZUWt0dmRnQi1PeE0wMXhxWEtvRXZrRzU2U1lKNDNWYzlYcXZxVWI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "Kebimbangan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
             }
           ]
         }

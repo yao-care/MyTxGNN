@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan sesak nafas (asthma)"
+title: "Berita berkaitan lelah (asthma)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang sesak nafas (asthma). 3 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang lelah (asthma). 4 berita, 2 ubat berkaitan."
 permalink: /news/asthma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
-# Berita berkaitan sesak nafas (asthma)
+# Berita berkaitan lelah (asthma)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan sesak nafas (asthma)?">
-<strong>sesak nafas (asthma)</strong> kini mempunyai <strong>3 berita</strong> dan 2 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan lelah (asthma)?">
+<strong>lelah (asthma)</strong> kini mempunyai <strong>4 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “sesak nafas” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “lelah” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “sesak nafas” dan
 </ul>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (4)
+
+### [Lelah Digital: Cabaran Kesihatan Mental Dan Kesejahteraan Manusia Dalam Era Teknologi](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVJBUHdPb05xb3llVkJQTGo2V2J3RlZTZlFnR0hWN2lPSXlrRWNPT1B5QWNqNTBRV2pzalAwQ0dqcHVDV3N5N1N0SHZqaFB5NnRXOU9WdkFTM1RxRUlLUXF1X0M2OG9yejY4eXU3RVpJbTNqNTFUc2Mtb3dHaWEzQURZamhHbFFFZmE5QmlsR1I5UGJtWmd2dGRSZ2NEb2JNek5QMjRKNUpHQU9Yb052MktLeHpYdw?oc=5)
+
+2026-12-25
+
+Sumber: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVJBUHdPb05xb3llVkJQTGo2V2J3RlZTZlFnR0hWN2lPSXlrRWNPT1B5QWNqNTBRV2pzalAwQ0dqcHVDV3N5N1N0SHZqaFB5NnRXOU9WdkFTM1RxRUlLUXF1X0M2OG9yejY4eXU3RVpJbTNqNTFUc2Mtb3dHaWEzQURZamhHbFFFZmE5QmlsR1I5UGJtWmd2dGRSZ2NEb2JNek5QMjRKNUpHQU9Yb052MktLeHpYdw?oc=5)
+
+---
 
 ### [Nghe An: Kakitangan perubatan pengawal sempadan meredah hujan untuk meredah hutan sejauh 10km bagi menyelamatkan seorang budak lelaki yang mengalami sesak nafas.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOY3FpVjhERHcwRjk4VVF5dkpzS0NQVDY1YjA3VjlCUDB1aTdqXzhEYjVLaDVzWmJDZGlSOXRqM1d6ZnRwa0pEVmEwU1lzbm94QTZMUXlBeTE4Y0Y3cTQ5blgwVkZfTkFCYVBUblRpNURUMVRYdTFWNG02Rm95Q20xYTJkWFFwSTdRNkktSk1xb3ZqWVNpQWhDSDIwWVBYRDNmMFhTcTVMNA?oc=5)
 

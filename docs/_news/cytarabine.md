@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Cytarabine. 9 indikasi diramal."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Berita berkaitan Cytarabine
@@ -53,6 +53,16 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOHNaQl
 
 ---
 
+### [Kesihatan Michael Bolton semakin merosot akibat kanser otak - Harian Metro](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSDlGcG00alJWc0xvT0N6VkNfc0J4V2hpU2tXdkd3dFVmUWFHVFNIZVMwdEdQcnZQaVRZek4takREUzhFcDdXZGhRNjZ6M2NXbXVnVEdmZWtsSkc3Z3g5LTFPMUI2WnAwWUFCZGhMazgycEZnMjlyWEJ4cGZxWHlCaC1KSU9iME9IMmdMc0tKOFZ1VXhLeUEtamtzQUV2SkdmVUhFT3BiYVlTbVBnYnkyNmVFSFPSAboBQVVfeXFMT1BMLVBlUVpwcDlicUxVTDFqa3VsY3BaTW5ZeWd6RFRDY2YyUnhqekZBRU1HcU9Yak9QSm45SmcyMUg2akFYbE83NzZhUU9iNTJqdUd0eVRiaFhFc2N5R2d4Yl9xNFRBNTVEa3dGTHBiZFpJNVNFY0xra2prNlZLVVV6cDhWRklaR3RzNHE4MmM0VnBuYWRKSlRwbDlWYlJDalNuQ256cVFHdllfTWFrbDFTU2tuWEI2bjZ3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Karsinoma paru-paru sel kecil (small cell lung carcinoma)” (L4)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSDlGcG00alJWc0xvT0N6VkNfc0J4V2hpU2tXdkd3dFVmUWFHVFNIZVMwdEdQcnZQaVRZek4takREUzhFcDdXZGhRNjZ6M2NXbXVnVEdmZWtsSkc3Z3g5LTFPMUI2WnAwWUFCZGhMazgycEZnMjlyWEJ4cGZxWHlCaC1KSU9iME9IMmdMc0tKOFZ1VXhLeUEtamtzQUV2SkdmVUhFT3BiYVlTbVBnYnkyNmVFSFPSAboBQVVfeXFMT1BMLVBlUVpwcDlicUxVTDFqa3VsY3BaTW5ZeWd6RFRDY2YyUnhqekZBRU1HcU9Yak9QSm45SmcyMUg2akFYbE83NzZhUU9iNTJqdUd0eVRiaFhFc2N5R2d4Yl9xNFRBNTVEa3dGTHBiZFpJNVNFY0xra2prNlZLVVV6cDhWRklaR3RzNHE4MmM0VnBuYWRKSlRwbDlWYlJDalNuQ256cVFHdllfTWFrbDFTU2tuWEI2bjZ3?oc=5)
+
+---
+
 ### [Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJ2Z0dNZi0yMm9QN0pGblZKdlhpMTZDLXhEbTJWdlZIbFdOZV9VUjJ4aHo4Q21EVlRucmtyNF9zTGNqWkhtRnk3Tmd2eWpmZXZIMUNHSEh0a0o5ekRZZDZaM0E1R0VSZ1UtcU1tLVFUSVRmV3BPcHMtVHkwbTJMM2hzR2FuSWhIUUNYbEtkdlVtUl9LNXdmX0hLa05zS2tVNWF6dEtsSUJnM0laWF90aWJiNVVWVG95UjNjWmxvSXZkZjRMelHSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5)
 
 2026-12-24 <span class="news-indication-tag">barah</span>
@@ -80,6 +90,16 @@ Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERs
 <span class="news-basis">Kaitan: “barah” → indikasi ramalan “Karsinoma paru-paru sel kecil (small cell lung carcinoma)” (L4)</span>
 
 Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVhOZVc3S3E2cm13Z1lRRVJDZ3ltNjJfYUU1VTJaallZLWlPWjRXVDR1ZUtjY3RKbm1QcXQtRlBFdWJDSTAtYTI0NlNQSHVvVzlMcEc3R0JReXFVYlowSzk5YnhVbGUxRXJBZUtCNDVydGprM05MZ1NWZFcwUFI5a3BsOVZ6bW8?oc=5)
+
+---
+
+### [Kanser kolon merebak ke paru-paru, isteri Syam Masri The Zikr rayu sumbangan RM180,000 - Harian Metro](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWtuZ1QzU0lCRUt1TnRpZGJPZEVyN2ZvNjczSDlfTEJsSWR6RHRWVTA1eURIMFlQMjMzLW94Nm9hQ0VkTElaazJTZ090S2hjNk1fMmRlR2xxUDVXNklMSUhxdUI2Smt4ZFcxR0JrdWo0RmdGeXNzaUkwNUFxcDhFREpab1RnYWdfdkpwdk8tODU2dUliS2FWVGhRdFdBcnRZZGR5T1I1QndqY2pQUWhKSU1sSDNjSkFLbkI5cDMwaXJ3ZWlHNFRfdXBmem1xUHpRRUU3bG5Ha9IBygFBVV95cUxQM2tqMXMtZXpBUFN2cGZZMk5hVTkyODEtcWdsNjJoYnlQcjF0VWFta2ZDMExXZUt3M0RhV01tRXpHRkpQRTFKSWJ2THZCSHBQa2pTTGJ6a0ZBQWRNelhoVjJCaEFFRXM4SXVHQlpkNXVzanRrNHQ2NGsteUhIckRWU0ZlZXBmSzUtRjFGWUlucWpTc3dmdnhDT0lRdFJ1YW9ocjBhSmM5MWluRC0xTVFwMm5MV0Z0aFVJUkpWMVRPcEtCd2c4blc5V2Vn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Karsinoma paru-paru sel kecil (small cell lung carcinoma)” (L4)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWtuZ1QzU0lCRUt1TnRpZGJPZEVyN2ZvNjczSDlfTEJsSWR6RHRWVTA1eURIMFlQMjMzLW94Nm9hQ0VkTElaazJTZ090S2hjNk1fMmRlR2xxUDVXNklMSUhxdUI2Smt4ZFcxR0JrdWo0RmdGeXNzaUkwNUFxcDhFREpab1RnYWdfdkpwdk8tODU2dUliS2FWVGhRdFdBcnRZZGR5T1I1QndqY2pQUWhKSU1sSDNjSkFLbkI5cDMwaXJ3ZWlHNFRfdXBmem1xUHpRRUU3bG5Ha9IBygFBVV95cUxQM2tqMXMtZXpBUFN2cGZZMk5hVTkyODEtcWdsNjJoYnlQcjF0VWFta2ZDMExXZUt3M0RhV01tRXpHRkpQRTFKSWJ2THZCSHBQa2pTTGJ6a0ZBQWRNelhoVjJCaEFFRXM4SXVHQlpkNXVzanRrNHQ2NGsteUhIckRWU0ZlZXBmSzUtRjFGWUlucWpTc3dmdnhDT0lRdFJ1YW9ocjBhSmM5MWluRC0xTVFwMm5MV0Z0aFVJUkpWMVRPcEtCd2c4blc5V2Vn?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2QySz
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Karsinoma paru-paru sel kecil (small cell lung carcinoma)” (L4)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2l1UENadEtYc25EZ0syT3h3QTZGXzFWamtCSlpTZk92TkdtVHRQYUVFdEhzbXhHZTBGRGxpLU1iRVVDZzhQTGJyWEVlLTU0UE1qOWZCMnJRVkl3Xzc4LUJpUi1WRFhPbktTTVpoSEZUN2stTEZKMmk1V1ZiMWg0eU9JSTZyOEdpU2I0Qk1JSGJadnJYb0dV?oc=5)
-
----
-
-### [Pengarah Hospital Onkologi Bandar Raya Ho Chi Minh menggariskan enam kumpulan orang yang memerlukan saringan kanser.](https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnlobDhoLXhyWjNSdy14eUE3Y2ludUR0aWFJREg5YUFpeHRScjE5N1J6ZWFKZ1FMZ18zcEVhU1VZQmRKMGU2OGhjTFJvSl9tdURuekN6MzhmbTV1bDRHWHFPSGJIVW9kbmREcmlYX1YzdTBPX2QxamUyZVhtZ2kzdVZIVE9faHVwVXpHV1FtVFQ5Q2k0bjNqNFcwUjVDWTdDQXlOaXZ5MnpvWnFpa1E?oc=5)
-
-2026-12-12 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Karsinoma paru-paru sel kecil (small cell lung carcinoma)” (L4)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnlobDhoLXhyWjNSdy14eUE3Y2ludUR0aWFJREg5YUFpeHRScjE5N1J6ZWFKZ1FMZ18zcEVhU1VZQmRKMGU2OGhjTFJvSl9tdURuekN6MzhmbTV1bDRHWHFPSGJIVW9kbmREcmlYX1YzdTBPX2QxamUyZVhtZ2kzdVZIVE9faHVwVXpHV1FtVFQ5Q2k0bjNqNFcwUjVDWTdDQXlOaXZ5MnpvWnFpa1E?oc=5)
-
----
-
-### [Naib juara Hoang Thi Hoa meninggal dunia pada usia 51 tahun akibat kanser.](https://news.google.com/rss/articles/CBMifEFVX3lxTE45NEVkNkxZdVlXVVoyVmFDZzZ6TGV5dUZMQkFBSDNsUElPTzNCSFdHX2FRd3RxXzNidmdVc3E4WDNsMEJSblJ2R1Z3OWM1NzhhWEVibzJUVHNUczhEb2xnTVdBVTIyRjRMdDFaeW9fdW5EY0hZTEMxTTNCenY?oc=5)
-
-2026-12-12 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Karsinoma paru-paru sel kecil (small cell lung carcinoma)” (L4)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE45NEVkNkxZdVlXVVoyVmFDZzZ6TGV5dUZMQkFBSDNsUElPTzNCSFdHX2FRd3RxXzNidmdVc3E4WDNsMEJSblJ2R1Z3OWM1NzhhWEVibzJUVHNUczhEb2xnTVdBVTIyRjRMdDFaeW9fdW5EY0hZTEMxTTNCenY?oc=5)
 
 ---
 
