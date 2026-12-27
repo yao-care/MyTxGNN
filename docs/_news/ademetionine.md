@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/ademetionine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Berita berkaitan Ademetionine"
+parent: Berita Kesihatan
 nav_exclude: true
+description: "Berita kesihatan berkaitan Ademetionine. 10 indikasi diramal."
+permalink: /news/ademetionine/
+last_modified_at: 2026-12-27
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ademetionine/">
-<meta http-equiv="refresh" content="0; url=/drugs/ademetionine/">
-<script>location="/drugs/ademetionine/"</script>
-<a href="/drugs/ademetionine/">/drugs/ademetionine/</a>
-</html>
+
+# Berita berkaitan Ademetionine
+
+[← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Apakah berita berkaitan Ademetionine?">
+<strong>Ademetionine</strong> kini mempunyai <strong>1 berita</strong> dan 10 indikasi diramal.
+</p>
+
+<div class="key-takeaway">
+Halaman ini menggabungkan indikasi ramalan AI bagi Ademetionine dengan berita kesihatan terkini. Indikasi yang ditandakan oren mempunyai liputan berita terbaharu.
+</div>
+
+<div class="drug-info-card">
+<strong>Maklumat ubat</strong>
+<ul>
+<li><strong>Tahap bukti</strong>: L5</li>
+<li><strong>Indikasi diramal (10)</strong>:<ul>
+<li>Jerawat (acne (disease))</li>
+<li>Neoplasma kolon (colonic neoplasm)</li>
+<li>cecum villous adenoma</li>
+<li>lipoma of colon</li>
+<li>rectosigmoid junction neoplasm</li>
+<li>colonic lymphangioma</li>
+<li>cecum neuroendocrine tumor G1</li>
+<li>cecal disease</li>
+<li>benign neoplasm of cecum</li>
+<li>colon leiomyoma</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ademetionine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
+</div>
+
+## Berita berkaitan (1)
+
+### [Mengapa kulit anda menjadi lebih lemah apabila anda kerap merawat jerawat? Anda sememangnya melakukan kesilapan ini!](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbEdRYnM3bjRmOURjUG5Zd1BOcFRzVXhNblJkVXM0dnpxWS1CTmdQN3VKbWhyQ280eGE1T29uMWhIN2MtLTd6ek5jOFRRblo0RjJScFNaWWVTenZ2ZGFiLUY2Q3prajU1dDBqNVlaTF9lM1QwMkVYTzNWdWpHbkVtTzAzaHlPVFFheHpIOXB0NWxmY0hWMDNqTG5LbFBaQmM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Jerawat</span>
+
+<span class="news-basis">Kaitan: “Jerawat” → indikasi ramalan “Jerawat (acne (disease))” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbEdRYnM3bjRmOURjUG5Zd1BOcFRzVXhNblJkVXM0dnpxWS1CTmdQN3VKbWhyQ280eGE1T29uMWhIN2MtLTd6ek5jOFRRblo0RjJScFNaWWVTenZ2ZGFiLUY2Q3prajU1dDBqNVlaTF9lM1QwMkVYTzNWdWpHbkVtTzAzaHlPVFFheHpIOXB0NWxmY0hWMDNqTG5LbFBaQmM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Penafian</strong>: Berita di halaman ini dikumpulkan secara automatik dan hanya sebagai rujukan penyelidikan; ia bukan nasihat perubatan.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

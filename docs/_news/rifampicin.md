@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Rifampicin. 10 indikasi diramal."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Berita berkaitan Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Rifampicin?">
-<strong>Rifampicin</strong> kini mempunyai <strong>1 berita</strong> dan 10 indikasi diramal.
+<strong>Rifampicin</strong> kini mempunyai <strong>3 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Rifampicin dengan berita kesi
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (3)
+
+### [Doktor itu tersilap menganggapnya sebagai konjunktivitis biasa, lalu memberi amaran tentang risiko ulser kornea.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM21KeXJQUzI5cHBYcEtaUklxUFlNYTdNbDZtT3ZqUU9VbWtGYVphQnRHc05sY0RpVWE0RWJXM2tXWm1rSXRza0J5ZW01QWtIeXFIUExmUDVoeVUzS0d5N25tWnBRZVFhSXRYbm1KbzlkdVJjVWRlaVJ0b2NDTkE1YUdzOEVDWnpaQUlXSmFzUlFQbmZjMHRjeQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Konjunktivitis</span>
+
+<span class="news-basis">Kaitan: “Konjunktivitis” → indikasi ramalan “Konjunktivitis (conjunctivitis)” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM21KeXJQUzI5cHBYcEtaUklxUFlNYTdNbDZtT3ZqUU9VbWtGYVphQnRHc05sY0RpVWE0RWJXM2tXWm1rSXRza0J5ZW01QWtIeXFIUExmUDVoeVUzS0d5N25tWnBRZVFhSXRYbm1KbzlkdVJjVWRlaVJ0b2NDTkE1YUdzOEVDWnpaQUlXSmFzUlFQbmZjMHRjeQ?oc=5)
+
+---
+
+### [Mengapa kulit anda menjadi lebih lemah apabila anda kerap merawat jerawat? Anda sememangnya melakukan kesilapan ini!](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbEdRYnM3bjRmOURjUG5Zd1BOcFRzVXhNblJkVXM0dnpxWS1CTmdQN3VKbWhyQ280eGE1T29uMWhIN2MtLTd6ek5jOFRRblo0RjJScFNaWWVTenZ2ZGFiLUY2Q3prajU1dDBqNVlaTF9lM1QwMkVYTzNWdWpHbkVtTzAzaHlPVFFheHpIOXB0NWxmY0hWMDNqTG5LbFBaQmM?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Jerawat</span>
+
+<span class="news-basis">Kaitan: “Jerawat” → indikasi ramalan “Jerawat (acne (disease))” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbEdRYnM3bjRmOURjUG5Zd1BOcFRzVXhNblJkVXM0dnpxWS1CTmdQN3VKbWhyQ280eGE1T29uMWhIN2MtLTd6ek5jOFRRblo0RjJScFNaWWVTenZ2ZGFiLUY2Q3prajU1dDBqNVlaTF9lM1QwMkVYTzNWdWpHbkVtTzAzaHlPVFFheHpIOXB0NWxmY0hWMDNqTG5LbFBaQmM?oc=5)
+
+---
 
 ### [Jangkitan HIV lebih rumit di selatan, dan laluan penularan telah berubah.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkY2elQ1WTlROHhqQWN1ZWZCQVZPR0NQRk0zYzctMkhnTWtnLVFBMVFqTHlHX1daNV9ETERmSmhlMzBrLV9FUnFWckZzY3QwbVNpWTV0Z3FtbnB5TndBaFRjX0xPOEhKRVFjNWFLcXZwSFZhNFlfZ1lKNUlwMHdBZVo5TTNPbWVyVjJxVF81dlA?oc=5)
 

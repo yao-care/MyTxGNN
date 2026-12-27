@@ -11,6 +11,30 @@
       "count": 15
     }
   ],
+  "/drugs/acitretin/": [
+    {
+      "url": "/news/acitretin/",
+      "title": "Berita berkaitan Acitretin",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
+      "count": 1
+    }
+  ],
+  "/drugs/ademetionine/": [
+    {
+      "url": "/news/ademetionine/",
+      "title": "Berita berkaitan Ademetionine",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/alprazolam/": [
     {
       "url": "/news/alprazolam/",
@@ -35,6 +59,18 @@
       "count": 1
     }
   ],
+  "/drugs/ampicillin/": [
+    {
+      "url": "/news/ampicillin/",
+      "title": "Berita berkaitan Ampicillin",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
+      "count": 1
+    }
+  ],
   "/drugs/aprepitant/": [
     {
       "url": "/news/aprepitant/",
@@ -45,6 +81,18 @@
       "url": "/news/leprosy/",
       "title": "Berita berkaitan Kusta (leprosy)",
       "count": 3
+    }
+  ],
+  "/drugs/artemether/": [
+    {
+      "url": "/news/artemether/",
+      "title": "Berita berkaitan Artemether",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
+      "count": 1
     }
   ],
   "/drugs/atosiban/": [
@@ -196,6 +244,18 @@
       "count": 1
     }
   ],
+  "/drugs/cimetidine/": [
+    {
+      "url": "/news/cimetidine/",
+      "title": "Berita berkaitan Cimetidine",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/clobazam/": [
     {
       "url": "/news/clobazam/",
@@ -295,6 +355,18 @@
       "count": 1
     }
   ],
+  "/drugs/clotrimazole/": [
+    {
+      "url": "/news/clotrimazole/",
+      "title": "Berita berkaitan Clotrimazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/clozapine/": [
     {
       "url": "/news/clozapine/",
@@ -328,6 +400,16 @@
     {
       "url": "/news/cycloserine/",
       "title": "Berita berkaitan Cycloserine",
+      "count": 3
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
       "count": 1
     },
     {
@@ -386,6 +468,18 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Berita berkaitan Jangkitan HIV (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/desogestrel/": [
+    {
+      "url": "/news/desogestrel/",
+      "title": "Berita berkaitan Desogestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
       "count": 1
     }
   ],
@@ -514,6 +608,18 @@
       "count": 50
     }
   ],
+  "/drugs/famotidine/": [
+    {
+      "url": "/news/famotidine/",
+      "title": "Berita berkaitan Famotidine",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/felodipine/": [
     {
       "url": "/news/felodipine/",
@@ -578,6 +684,11 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Berita berkaitan Fulvestrant",
+      "count": 2
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
       "count": 1
     },
     {
@@ -681,12 +792,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Berita berkaitan Iohexol",
-      "count": 34
+      "count": 42
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 33
+      "count": 41
     },
     {
       "url": "/news/insomnia/",
@@ -716,6 +827,30 @@
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Berita berkaitan kekurangan vitamin (vitamin deficiency disorder)",
       "count": 2
+    }
+  ],
+  "/drugs/isoniazid/": [
+    {
+      "url": "/news/isoniazid/",
+      "title": "Berita berkaitan Isoniazid",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/ketoconazole/": [
+    {
+      "url": "/news/ketoconazole/",
+      "title": "Berita berkaitan Ketoconazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
+      "count": 1
     }
   ],
   "/drugs/lacosamide/": [
@@ -776,6 +911,18 @@
       "count": 50
     }
   ],
+  "/drugs/levonorgestrel/": [
+    {
+      "url": "/news/levonorgestrel/",
+      "title": "Berita berkaitan Levonorgestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/lisinopril/": [
     {
       "url": "/news/lisinopril/",
@@ -786,6 +933,30 @@
       "url": "/news/heart-disease/",
       "title": "Berita berkaitan penyakit jantung (heart disease)",
       "count": 14
+    }
+  ],
+  "/drugs/loperamide/": [
+    {
+      "url": "/news/loperamide/",
+      "title": "Berita berkaitan Loperamide",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/mebendazole/": [
+    {
+      "url": "/news/mebendazole/",
+      "title": "Berita berkaitan Mebendazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
+      "count": 1
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -812,6 +983,18 @@
       "count": 1
     }
   ],
+  "/drugs/methionine/": [
+    {
+      "url": "/news/methionine/",
+      "title": "Berita berkaitan Methionine",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
+      "count": 1
+    }
+  ],
   "/drugs/methylphenidate/": [
     {
       "url": "/news/methylphenidate/",
@@ -822,6 +1005,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
       "count": 4
+    }
+  ],
+  "/drugs/miconazole/": [
+    {
+      "url": "/news/miconazole/",
+      "title": "Berita berkaitan Miconazole",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
+      "count": 1
     }
   ],
   "/drugs/midazolam/": [
@@ -936,12 +1131,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Berita berkaitan Pregabalin",
-      "count": 33
+      "count": 41
     },
     {
       "url": "/news/anxiety/",
       "title": "Berita berkaitan Kebimbangan (anxiety)",
-      "count": 33
+      "count": 41
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -1006,11 +1201,33 @@
     {
       "url": "/news/rifampicin/",
       "title": "Berita berkaitan Rifampicin",
+      "count": 3
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
       "count": 1
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "Berita berkaitan Jangkitan HIV (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/risdiplam/": [
+    {
+      "url": "/news/risdiplam/",
+      "title": "Berita berkaitan Risdiplam",
+      "count": 1
+    },
+    {
+      "url": "/news/acne/",
+      "title": "Berita berkaitan Jerawat (acne)",
       "count": 1
     }
   ],
@@ -1116,6 +1333,18 @@
       "url": "/news/cardiovascular-disease/",
       "title": "Berita berkaitan Penyakit kardiovaskular (cardiovascular disease)",
       "count": 9
+    }
+  ],
+  "/drugs/streptomycin/": [
+    {
+      "url": "/news/streptomycin/",
+      "title": "Berita berkaitan Streptomycin",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
+      "count": 1
     }
   ],
   "/drugs/sunitinib/": [
@@ -1275,6 +1504,18 @@
       "url": "/news/disease/",
       "title": "Berita berkaitan disease",
       "count": 2
+    }
+  ],
+  "/drugs/zonisamide/": [
+    {
+      "url": "/news/zonisamide/",
+      "title": "Berita berkaitan Zonisamide",
+      "count": 1
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
+      "count": 1
     }
   ]
 }

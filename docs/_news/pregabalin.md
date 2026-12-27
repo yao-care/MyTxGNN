@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Pregabalin. 6 indikasi diramal."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Berita berkaitan Pregabalin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Pregabalin?">
-<strong>Pregabalin</strong> kini mempunyai <strong>33 berita</strong> dan 6 indikasi diramal.
+<strong>Pregabalin</strong> kini mempunyai <strong>41 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,87 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Pregabalin dengan berita kesi
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (33)
+## Berita berkaitan (41)
+
+### [Perniagaan teragak-agak untuk menggaji graduan baru kerana kebimbangan tentang keupayaan mereka untuk kekal bersama syarikat.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkdwYTJGaG42UzVldmNCa19hY2czd2lyVE9DcFJIUW9XVjlyRHR1dzFmdWtoaFBSRDNsTFkzNktmdVNFMUZQbXVMc0lETXlDWHVwVWJSX2NpMVY2Q0hWclhIMFZkZnJkVEV4SGxEU2tROHNjZkNSeU5MS3BNNTRfeXpMWlYtMkRfTUt4cGVpd1NCVWUwYlo5d1NpWkZHWU0?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkdwYTJGaG42UzVldmNCa19hY2czd2lyVE9DcFJIUW9XVjlyRHR1dzFmdWtoaFBSRDNsTFkzNktmdVNFMUZQbXVMc0lETXlDWHVwVWJSX2NpMVY2Q0hWclhIMFZkZnJkVEV4SGxEU2tROHNjZkNSeU5MS3BNNTRfeXpMWlYtMkRfTUt4cGVpd1NCVWUwYlo5d1NpWkZHWU0?oc=5)
+
+---
+
+### [Rancangan mantan PM Bangladesh Sheikh Hasina pulang ke tanah air cetus kebimbangan peniaga di sempadan India - BERITA Mediacorp](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQTA4QnduS2ZOM1hkMmY2Zi1oLUtfVHlZZjQ5cnp1aHBOb2t6MENFd29za2tmamlDMWRIRnVuN0RoblI2LUFGb1d3R2ljYzExTWR0SmNQOFRKY3BhOUJtWFJjRHJfYk04bWxjUnVucll5ZVdPTUdxZ1JqeFQ4eV9qS3VjSjF2THJDYWlSQ0VkWURqWDlPbGgxQjV0Ul9FTHEzaVZoNlJpUUhTM2RpMEhlRTl5SDlNY2kzVUhkZXlZUWt0dmRnQi1PeE0wMXhxWEtvRXZrRzU2U1lKNDNWYzlYcXZxVWI?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [BERITA Mediacorp](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQTA4QnduS2ZOM1hkMmY2Zi1oLUtfVHlZZjQ5cnp1aHBOb2t6MENFd29za2tmamlDMWRIRnVuN0RoblI2LUFGb1d3R2ljYzExTWR0SmNQOFRKY3BhOUJtWFJjRHJfYk04bWxjUnVucll5ZVdPTUdxZ1JqeFQ4eV9qS3VjSjF2THJDYWlSQ0VkWURqWDlPbGgxQjV0Ul9FTHEzaVZoNlJpUUhTM2RpMEhlRTl5SDlNY2kzVUhkZXlZUWt0dmRnQi1PeE0wMXhxWEtvRXZrRzU2U1lKNDNWYzlYcXZxVWI?oc=5)
+
+---
+
+### [Yan Diomande dipaksa keluar dari konsert di Pantai Gading kerana kebimbangan keselamatan](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKbHNNVE1QRjBCODR5MFVCMDNhRjQxVExUZE95T3g3cTlrS2g0VU9leTNPcERuX09wRE1Oa1FXMVYzZlNPXy1nMVkyd28yTzBvNTlsNktCRQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKbHNNVE1QRjBCODR5MFVCMDNhRjQxVExUZE95T3g3cTlrS2g0VU9leTNPcERuX09wRE1Oa1FXMVYzZlNPXy1nMVkyd28yTzBvNTlsNktCRQ?oc=5)
+
+---
+
+### [Dapur hidangan percuma "Compassionate Hearts" membantu golongan miskin mengurangkan kebimbangan mereka.](https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUNzZ09DVHhHQ2lmU2ZPcDVvV2x4Zk03b2V5SjYyYkxsYmlmTUw2amlub18zYkpFVi1QVVlZMUFMajd1WUhOaVFyMHNETlhoTGtyd19waDh6ZUtQTWN0aG94ZFNoOElsbllsMjFsYzF6a3hOdzB3SFdDN2hoa1Nyb3F3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUNzZ09DVHhHQ2lmU2ZPcDVvV2x4Zk03b2V5SjYyYkxsYmlmTUw2amlub18zYkpFVi1QVVlZMUFMajd1WUhOaVFyMHNETlhoTGtyd19waDh6ZUtQTWN0aG94ZFNoOElsbllsMjFsYzF6a3hOdzB3SFdDN2hoa1Nyb3F3?oc=5)
+
+---
+
+### [Turkiye lindungi pemimpin Hamas susulan kebimbangan ancaman pembunuhan Israel - Astro Awani](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMDJDSjg1NkR4RWJjbl9nNUdpVGs1N05qMGdHclFLaVNWZzVKMUxaa2hYSmg3RHRFUUhNdzhxREpRSk9oUkR4elNfUFVqeHJkSEFwSUp0a2dtblIxM01INTkxSGpudHRYU2VYUi1iTWt4YkF4TDFBM2RxWWVoWVY0d2pSUXNCUTFWN21Jc1J0anZXS1dFR3hPb3pFb1U4WVNIMGFhQlAxU2F3aXNueTEtb3MzdVFzdkxK?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Astro Awani](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMDJDSjg1NkR4RWJjbl9nNUdpVGs1N05qMGdHclFLaVNWZzVKMUxaa2hYSmg3RHRFUUhNdzhxREpRSk9oUkR4elNfUFVqeHJkSEFwSUp0a2dtblIxM01INTkxSGpudHRYU2VYUi1iTWt4YkF4TDFBM2RxWWVoWVY0d2pSUXNCUTFWN21Jc1J0anZXS1dFR3hPb3pFb1U4WVNIMGFhQlAxU2F3aXNueTEtb3MzdVFzdkxK?oc=5)
+
+---
+
+### [Kebimbangan terbesar Wall Street pada tahun 2027](https://news.google.com/rss/articles/CBMicEFVX3lxTFBDaU1XYTVJdTZiTTJuM1dzYjFxY1RYeGlhaG1pUDVIUUQ2c3RRY1ZjaXF0MUhKdXZYNDI3bER2ajIwZzlzSmtyQVNOTklSUUFKNTdTak9yNnRGSVVDaWRBZnk2eUJYNWlWd1RaVkNSMlk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMicEFVX3lxTFBDaU1XYTVJdTZiTTJuM1dzYjFxY1RYeGlhaG1pUDVIUUQ2c3RRY1ZjaXF0MUhKdXZYNDI3bER2ajIwZzlzSmtyQVNOTklSUUFKNTdTak9yNnRGSVVDaWRBZnk2eUJYNWlWd1RaVkNSMlk?oc=5)
+
+---
+
+### [Menggabungkan sumber, mendengar kebimbangan – jambatan penghubung di Kolej Vokasional Can Tho.](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXF6Tzl0aGVUd0pSSVo4cVJ0UDc4dklLdlZ4eThlb3NiY2ltNG8wanVoSy1UTWJTbUtWMjRmVm1kTEh2eTI4aW5yeW9DVEFNNlZHZW00NFhFdm8xQUtWMGhydHZMcDR6dEM3ZEdfcHE2YVdsQ3JRTlpvSHU4S29pRHI1cGlaZWlKYmx3R0FZUjdrd2dHNHpkeDZ4UVVORkRBNE41QU1kTmNJN1lYTFd3VQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXF6Tzl0aGVUd0pSSVo4cVJ0UDc4dklLdlZ4eThlb3NiY2ltNG8wanVoSy1UTWJTbUtWMjRmVm1kTEh2eTI4aW5yeW9DVEFNNlZHZW00NFhFdm8xQUtWMGhydHZMcDR6dEM3ZEdfcHE2YVdsQ3JRTlpvSHU4S29pRHI1cGlaZWlKYmx3R0FZUjdrd2dHNHpkeDZ4UVVORkRBNE41QU1kTmNJN1lYTFd3VQ?oc=5)
+
+---
+
+### [Kapal perang AS muncul di perairan Cuba, cetus kebimbangan - Astro Awani](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGhiSVZqT0FBMmUtUWxsUzJYWnIycWVxbkczWjNQamRKNzhpd3FfX0VCM3RGT2p0Z1pnOUQtWFdvT2FuanQ1dWczNzN2MVdIaFZsdk5hTnotM21hZmVMbm9qTnI3cDJ2azAwMjJIWnpsQzFvTjg0Z0doeExkbE1hdTM0ZjFnaHhNUTNhTXNqYXJ0RDRlVi1uTDduQzBGQmJsbEFOcVdyNl96S1k?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Astro Awani](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGhiSVZqT0FBMmUtUWxsUzJYWnIycWVxbkczWjNQamRKNzhpd3FfX0VCM3RGT2p0Z1pnOUQtWFdvT2FuanQ1dWczNzN2MVdIaFZsdk5hTnotM21hZmVMbm9qTnI3cDJ2azAwMjJIWnpsQzFvTjg0Z0doeExkbE1hdTM0ZjFnaHhNUTNhTXNqYXJ0RDRlVi1uTDduQzBGQmJsbEFOcVdyNl96S1k?oc=5)
+
+---
 
 ### [Mahkamah Belanda larang jualan kaca mata Meta di negara itu atas kebimbangan privasi - Astro Awani](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmk5SDYwbG5XMDB5YXNTTUFZVjl2MTA5V2Y1Uk5jQ2VwYk5FVFpTVEpYS1dOTGEzSHgyNmYtNklRYWF1eWpkblpHM0w5Uld3TURiMkhoSVRLaU1rbjlBQVg4c0ZWN3BmZmpiWGo1UXNsOEZ3UVBVNEF6UG5Db3RkOG03c1ByQ2pybnVaejkwOVVJYlZzdGhySXNiRi0zSWkxRG4wUTVrYnUxSC1XN1JIRFVNSklLbWQxdk5CQ2RjaHVnZw?oc=5)
 

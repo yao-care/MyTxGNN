@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T06:33:00.341729",
+  "fetched": "2026-12-27T13:57:49.057597",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 10,
   "items": [
     {
       "title": "Muslim Medical Group Admits Female Circumcision Has No Health Benefits",
@@ -105,17 +105,6 @@
       "published": "2026-12-23T05:55:14",
       "summary": "Contract pharmacists can apply for permanent posts through a new Grade UF10 entry route from Q2 2027. MOH has 3,247 contract pharmacists and 352 reserve candidates awaiting permanent appointments. The post MOH Opens Permanent UF10 Route For Contract Pharmacists appeared first on CodeBlue .",
       "keywords_matched": []
-    },
-    {
-      "title": "Boy, 14, killed after motorcycle collides with car at Kuala Langat junction, schoolmate in hospital",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/27/boy-14-killed-after-motorcycle-collides-with-car-at-kuala-langat-junction-schoolmate-in-hospital/248636",
-      "source": "Malay Mail",
-      "published": "2026-12-27T06:28:00",
-      "summary": "SHAH ALAM, Dec 27 — A 14-year-old student was killed when the motorcycle he was riding collided with a car at KM31 of Ja...",
-      "keywords_matched": [
-        "hospital",
-        "hospital"
-      ]
     }
   ]
 }
