@@ -1,107 +1,43 @@
 {
-  "last_updated": "2026-12-27T23:16:15.738349+00:00",
-  "total_count": 306,
+  "last_updated": "2026-12-28T03:18:59.232276+00:00",
+  "total_count": 285,
   "matched_count": 271,
   "news": [
     {
-      "id": "21772a431b05",
-      "title": "Hospital Zootopia dunia sebenar - Harian Metro",
-      "published": "2026-12-27T11:00:23+00:00",
-      "summary": "Hospital Zootopia dunia sebenar&nbsp;&nbsp;Harian Metro",
+      "id": "2b695f32678a",
+      "title": "Female Genital Cutting: Why Are We Asking Women To Prove That They Were Harmed?",
+      "published": "2026-12-28T02:27:56+00:00",
+      "summary": "Due to the ongoing controversy, many are asking their mothers and grandmothers this question now. How does she or a doctor know to link current symptoms to a procedure done to her 25 years ago, if the young woman doesn't even know she was cut as a baby? The post Female Genital Cutting: Why Are We Asking Women To Prove That They Were Harmed? appeared first on CodeBlue .",
       "sources": [
         {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdC1PMGlkNkpuOGVZVUh2R25rckhpbGZ4VHk1cmxvNE1yYWFsdXVkc2V0bGVZQW1LY1lIM2JTc3g5eGFkOGhmUW5STXdseGRqSE1BSmlBSkNXLV9oeUJISHZxRWhKWUpTcXZVS1FqREFfNk5XOG5SS1MtOVNoS3pIbjd6YXc2SG9lb295SC1R0gGTAUFVX3lxTE5RNnFIcmNfUS14Zks5UFJyNkRqZkVBcDJlX2tZYUpsMXMwRTEzczVRMGc3RmN4TS1yYk5jc2NjMzZ4bk16Ym1PdE1BNllXdXF1X2JKYXVCU1BTZjhlOWtmSUY3R2UxZ19ScmZwVmxpbTY0bjFGenFjaDBvNDBta0NBN0JNcm5sV3A2dGVEeWVlRlFENA?oc=5"
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/female-genital-cutting-why-are-we-asking-women-to-prove-that-they-were-harmed/"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "c1f387c87c85",
-      "title": "Strok dalam cuaca sejuk: Siapakah yang perlu berhati-hati dan bagaimana risikonya boleh dikurangkan?",
-      "published": "2026-12-26T18:57:33+00:00",
-      "summary": "Strok dalam cuaca sejuk: Siapakah yang perlu berhati-hati dan bagaimana risikonya boleh dikurangkan?&nbsp;&nbsp;Vietnam.vn",
+      "id": "fd8f9f4b3187",
+      "title": "Medicalisation Doesn’t Render Female Circumcision Harmless: Ikram Health",
+      "published": "2026-12-28T02:00:00+00:00",
+      "summary": "Ikram Health says there's no medical or hygiene benefit from non-therapeutic female circumcision and that medicalisation doesn't render such procedures harmless. It urges doctors to follow MMC's ethics guide and decline requests for non-therapeutic FGC. The post Medicalisation Doesn’t Render Female Circumcision Harmless: Ikram Health appeared first on CodeBlue .",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLTA3bjQzTllpNTRFNnJhNVNHemJyMEFPMFN2V01uemJtT1h3dG9QUGJIalVvRnBnelJIbUlfUVE1bkVzTVRCd2x0QzBlYm1TWTNYRWk2bmNZbXZrdEJ6d0VWRnVRb3o1ZF9TdHhXNHMzNG9TeExhYXA0X3hTQjRNVkdqRkh1RmVGRWY0TmYyTmp5cnRC?oc=5"
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/medicalisation-doesnt-render-female-circumcision-harmless-ikram-health/"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "d2c3fdb329a0",
-      "title": "Bengkel saintifik \"Negeri Batu Berbunga\" mengenai diagnosis dan rawatan penyakit serebrovaskular dan strok.",
-      "published": "2026-12-26T15:19:48+00:00",
-      "summary": "Bengkel saintifik \"Negeri Batu Berbunga\" mengenai diagnosis dan rawatan penyakit serebrovaskular dan strok.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6cde2db24c48",
+      "title": "Satu perjalanan berkongsi keperitan mangsa Agent Orange.",
+      "published": "2026-12-27T13:44:02+00:00",
+      "summary": "Satu perjalanan berkongsi keperitan mangsa Agent Orange.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaElOekJHZVZrRzYtR19RNXdRTjU2U3NlYkhaeGZ2cFNjaWdhdGxFZDh2RlFKQUVMdkwtQ0o1enUtTUVZQS1qTkdEOEpMcVl5TUR4a1BOLWI4S21lVGJIalB0VTJIbzlKUnQzOXNQd3NBN0VtcTJ5NE5KWUM1aFNKTGJXd0pPRXNoNG0yVGhmVjE1YVhMMm9HUWVYRjNFZFVoZDJIazlyajh6TS15WHdPWnFB?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cerebrovascular disorder",
-          "keyword": "penyakit serebrovaskular"
-        }
-      ]
-    },
-    {
-      "id": "78b11c1f9ab4",
-      "title": "Intervensi kecemasan menyelamatkan pesakit strok yang tenat di Ha Tinh.",
-      "published": "2026-12-25T08:00:00+00:00",
-      "summary": "Intervensi kecemasan menyelamatkan pesakit strok yang tenat di Ha Tinh.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSFEtSkFxdklvVGNvNzBuMkNfMUxkTzNTdzVrSEp2dHEwajZEMTh6RkZ1SXUwYnlrZDVzcWw2T3YtRmpaODhTTXZ6OTV4ZmNZbjJfbUFvVS02VkJFYXltaFhBcTBkWENtc2lEc0JiaEdNRzFPQno3T2o1V0lIUHdrYlNLS1dYZVQ2Q1pXLTQ5Zw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1107dad5b338",
-      "title": "Sistem Mata Saigon dinaik taraf kepada piawaian antarabangsa, membuka lebih banyak pilihan untuk pesakit.",
-      "published": "2026-12-25T03:23:29+00:00",
-      "summary": "Sistem Mata Saigon dinaik taraf kepada piawaian antarabangsa, membuka lebih banyak pilihan untuk pesakit.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjVsQnBaZWtXVUpFYVl5UFRUcmRjVGIxNEFzNUdqODJmR2xtQzJhMmxLWkpuSE91NE03OVBiTGd1anhRSlpDN1Vua2FPOVJWNjBvbHVKLUlWbU15TVN5M2ZIWGFKWkRMSUNmWVc4czdYRTBvNE9DU3pzVWFZZWo0VU9tSFNZd0tQYWZ1LTBZWnBKdS0zTDFTMy1pWG84dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fb6dc2fd0115",
-      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
-      "published": "2026-12-25T03:23:27+00:00",
-      "summary": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema"
-        }
-      ]
-    },
-    {
-      "id": "0c076c6839a5",
-      "title": "Demi kesihatan awam, katakan tidak kepada tembakau.",
-      "published": "2026-12-25T03:14:20+00:00",
-      "summary": "Demi kesihatan awam, katakan tidak kepada tembakau.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FT1NSZmpGNVZ2TXZhMzJnVHNxRlZ6R25Ca2VGLUdGUW1oc0lub29SalBVX2o2SzVMbHhhd1d2UERqME0tQ1dxaU5WbEMweEFVSG9XYTVmaERiaG4tZ1d1bjNWZzgxN1BNem53eWd0eVlRVEFuYmRvWVhR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZZzVSOFdkVnhkMkNkSmk4SGlpYmN5b0dOMkx3WmNGc0txcGNXWTNseEtLOERxX0t5QnRkUExnZk5KV1JfRDBkRWJSRmRTZ0FKNXBUSXNKeHVxNlJJUHJBUlhLU1dqWllfQjdn?oc=5"
         }
       ],
       "matched_keywords": []
@@ -133,14 +69,14 @@
       "matched_keywords": []
     },
     {
-      "id": "3fea4495d5cf",
-      "title": "'Minta maaf jika terkejut tengok buaya' - Harian Metro",
-      "published": "2026-12-25T00:35:01+00:00",
-      "summary": "'Minta maaf jika terkejut tengok buaya'&nbsp;&nbsp;Harian Metro",
+      "id": "8eb58253e2c6",
+      "title": "4 Pilihan Face Wash untuk Kulit Berjerawat dan Berminyak",
+      "published": "2026-12-24T12:09:51+00:00",
+      "summary": "4 Pilihan Face Wash untuk Kulit Berjerawat dan Berminyak&nbsp;&nbsp;BertuahPos",
       "sources": [
         {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkNCR3Fwc0NoOUxWY2FtbFI4Tm1seS1qYjZqSzYwSFUzOURKRFRRNUtMVUFZWVY4aXNZd0VMZUJKcFNUYzZDNGwwUUgwY2dCeEtuUUN0WUs4amFMdkY0R3RBSldpa3dvQU8tY0NfWHlPekhBNWJtVWZEN1VobTNMUEw2d0l0alk?oc=5"
+          "name": "BertuahPos",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamxQNDgtY3RQeVU2T1ZOcHBRLXpfQk1fTUd6bjhKdngxT3IyQ0JBTEFqZWI4b29KbldhWjhPQ2Z6Z2w1VWtQOGFRc1ZjOTJTc2RwODcxRUdNN3BhTFc0eG8tdDZMckxLdUJKMnpxWnFxekJ5eXVaaGRuSEs2TDdveDNydmlVdFQ5aUJpZFVNNTVuR1g0bjIwS21B?oc=5"
         }
       ],
       "matched_keywords": []
@@ -154,19 +90,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/muslim-medical-group-admits-female-circumcision-has-no-health-benefits/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "238c18d3e735",
-      "title": "Sebelum peperiksaan, seorang pelajar lelaki di Bandar Raya Ho Chi Minh telah dimasukkan ke hospital akibat perut berlubang.",
-      "published": "2026-12-24T08:13:42+00:00",
-      "summary": "Sebelum peperiksaan, seorang pelajar lelaki di Bandar Raya Ho Chi Minh telah dimasukkan ke hospital akibat perut berlubang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWHVaeWUyYmswZXRKZjdkUndxUFZFX3ViNGFrNEVYM3RWdkFtT3lGbzdkMTZqd002d1Y3YTdPTE4yMFJpa1VBMlY4dVNwRllPRFpPMWdmNlA0b2dVclZjX3JEVldkRkNKOWY0emswUVFzRDZycnlIV1RIN1pwRGhQVkFaRFJPbVBqSnc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -211,19 +134,6 @@
       "matched_keywords": []
     },
     {
-      "id": "21ddb1e86aca",
-      "title": "Seorang pelajar lelaki dimasukkan ke hospital akibat perut berlubang selepas mengalami sakit perut yang berpanjangan sebelum peperiksaan.",
-      "published": "2026-12-24T05:30:01+00:00",
-      "summary": "Seorang pelajar lelaki dimasukkan ke hospital akibat perut berlubang selepas mengalami sakit perut yang berpanjangan sebelum peperiksaan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzFnaWhPRGVwV3NWYl8tWDNfQV9EbUVrLWVJTzViVkhONlRCTThXZVIybGJYMHFQOEJ6VUdNTThWODZGM25tTTNvXzhCeHk4Rm1LdUVta1JSMTFMMzBicXJRZFVoVUk1b3BPWm11eU93ZlROUktGd1FoeExKZTg1WXMwUHQya1pPUmVSZ19rR3hSSUdzVWZuODJET1dOb3M?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "c2a01b8aaf16",
       "title": "UNFPA-Unicef Programme Hails MMC’s Prohibition Against Female Circumcision",
       "published": "2026-12-24T04:00:00+00:00",
@@ -250,19 +160,6 @@
       "matched_keywords": []
     },
     {
-      "id": "1d091158a7ff",
-      "title": "Memperkukuh kapasiti penjagaan kesihatan primer.",
-      "published": "2026-12-24T02:44:59+00:00",
-      "summary": "Memperkukuh kapasiti penjagaan kesihatan primer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHcWZDSDVOSHV5cXNhNXVOTHFzMU9USHFzZUFNRzBwNW9aems0OXJUV01vSUJLeHZSOGxGMzlfZlkxVjV6Vm9sY2I3Zk1tZW9YTHdLSTFXdVBfS3I4dDBOMU92b3R5WktNOGhaX2NINHJ2cGRYckk0aTF5RTc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "c13aded8664b",
       "title": "Suhakam Commends MMC’s Prohibition Against ‘Harmful’ Female Circumcision",
       "published": "2026-12-24T02:00:00+00:00",
@@ -276,43 +173,23 @@
       "matched_keywords": []
     },
     {
-      "id": "8d6cba80364f",
-      "title": "Pasangan suami isteri dalam keadaan kritikal selepas membakar arang untuk pemanasan di dalam bilik tertutup.",
-      "published": "2026-12-23T16:50:26+00:00",
-      "summary": "Pasangan suami isteri dalam keadaan kritikal selepas membakar arang untuk pemanasan di dalam bilik tertutup.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6f1eff4e7db2",
+      "title": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat.",
+      "published": "2026-12-23T22:22:06+00:00",
+      "summary": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVBKdzg3Q2x6aTZXbEpQTUE0b05QNlBsWFBsVXQwVW9QMU1FTWV3MkNfNlpTeFpPSm4zbGFOLVBFQlJCYVZjc1FqVk41S25JUjFaRTJ1ZHN2VHBySV9GWGJLRnlqZ2R3N01NXzc5WEhsZTJlZWN6WHhubG9DWk4yVnY5UlVxOGZwcGJqWA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "74466981671f",
-      "title": "MSc. Dr. Doan Minh Trong membawa teknik canggih lebih dekat kepada pesakit yang menghidap penyakit kepala dan leher.",
-      "published": "2026-12-23T13:39:46+00:00",
-      "summary": "MSc. Dr. Doan Minh Trong membawa teknik canggih lebih dekat kepada pesakit yang menghidap penyakit kepala dan leher.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRWlNMEplcko5RDlobm5ZdXNIck83ZjhhSTlnOU9Qc2gwampRcnBZZTF0UVpHVnEyNGpfNHUxd3R0RlY3RGNub3Fqa1oyVTlpRXZQb25xNDVzb0ZsZkZJRUJuRVQyYnlCZG03bzFXcnhDY1ktTFhRdlA5UUdtVXVjTEloYkloRTRlNjRiME45ZkpIYjIxd0djaTA0eTdqdjRtU1UydXM0VnRHSUxSV1BsR1dLSQ?oc=5"
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Sindrom kaki resah"
         }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b2da076fab85",
-      "title": "Apa yang disangkanya hanya sakit perut biasa bertukar menjadi pembedahan kecemasan untuk perut yang berlubang.",
-      "published": "2026-12-23T11:26:37+00:00",
-      "summary": "Apa yang disangkanya hanya sakit perut biasa bertukar menjadi pembedahan kecemasan untuk perut yang berlubang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2NMeHFsX2IwcTZPWnE0SlA5ZmRTWWNfTVVZekNsbkhmd1U4YlN3X1BDMFJyRzVKQlZhRFpQblBvcmJWeUctR3QzWmZJUmJkc0otZnhTWVJiWkowT2xFVHlSMFZaNUFvaGljb2tLZTFKWWJyaXJqTC0zWDlXa0NCbEg0VVF0SVM5LU4wNUpSU0R4NkhrelNUVF92ZUxMbnRlQmE3WQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "449ec7f7fa44",
@@ -328,173 +205,42 @@
       "matched_keywords": []
     },
     {
-      "id": "f447a1c188e3",
-      "title": "Over 91,000 Hectares Of Idle Agricultural Land In Peninsula, Labuan: Minister",
-      "published": "2026-12-23T07:40:00+00:00",
-      "summary": "More than 91,000 hectares of idle agricultural land are recorded in Peninsular Malaysia and Labuan, but only 10,367 hectares have been brought back into production since 2007. The post Over 91,000 Hectares Of Idle Agricultural Land In Peninsula, Labuan: Minister appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/over-91000-hectares-of-idle-agricultural-land-in-peninsula-labuan-minister/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "04aa2e0a41d4",
-      "title": "Strok dalam cuaca sejuk: 7 perkara yang perlu dilakukan untuk melindungi otak dan sistem kardiovaskular anda.",
-      "published": "2026-12-23T06:28:32+00:00",
-      "summary": "Strok dalam cuaca sejuk: 7 perkara yang perlu dilakukan untuk melindungi otak dan sistem kardiovaskular anda.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d2c3fdb329a0",
+      "title": "Bengkel saintifik \"Negeri Batu Berbunga\" mengenai diagnosis dan rawatan penyakit serebrovaskular dan strok.",
+      "published": "2026-12-26T15:19:48+00:00",
+      "summary": "Bengkel saintifik \"Negeri Batu Berbunga\" mengenai diagnosis dan rawatan penyakit serebrovaskular dan strok.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOC1BbERNYkwwUHgwSEVDU1htTUhIZnAxUl92S0w0Z3BZVDJtQ29VTldlZjZlYnpLaE1ZNXFqb0llMUFGZnRYZ0ZJM0ZDWXBKc256c042eVZJX1ppWThVeUEwalVDd3JOTkxCTXRMbS1KeWMtdExhaHVIa1MzTTh6OW9vUUtvYjBSU2Nj?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaElOekJHZVZrRzYtR19RNXdRTjU2U3NlYkhaeGZ2cFNjaWdhdGxFZDh2RlFKQUVMdkwtQ0o1enUtTUVZQS1qTkdEOEpMcVl5TUR4a1BOLWI4S21lVGJIalB0VTJIbzlKUnQzOXNQd3NBN0VtcTJ5NE5KWUM1aFNKTGJXd0pPRXNoNG0yVGhmVjE1YVhMMm9HUWVYRjNFZFVoZDJIazlyajh6TS15WHdPWnFB?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cc5a8506e33e",
-      "title": "MOH Opens Permanent UF10 Route For Contract Pharmacists",
-      "published": "2026-12-23T05:55:14+00:00",
-      "summary": "Contract pharmacists can apply for permanent posts through a new Grade UF10 entry route from Q2 2027. MOH has 3,247 contract pharmacists and 352 reserve candidates awaiting permanent appointments. The post MOH Opens Permanent UF10 Route For Contract Pharmacists appeared first on CodeBlue .",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/moh-opens-permanent-uf10-route-for-contract-pharmacists/"
+          "type": "indication",
+          "name": "cerebrovascular disorder",
+          "keyword": "penyakit serebrovaskular"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
-      "id": "e4a9ba0a3b11",
-      "title": "Kemalangan semasa hubungan seks memerlukan lelaki berusia 22 tahun menjalani pembedahan kecemasan semalaman.",
-      "published": "2026-12-23T03:30:15+00:00",
-      "summary": "Kemalangan semasa hubungan seks memerlukan lelaki berusia 22 tahun menjalani pembedahan kecemasan semalaman.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fb6dc2fd0115",
+      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
+      "published": "2026-12-25T03:23:27+00:00",
+      "summary": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMS1vREI1TDZnV0Y1SWtBRTgyN0ZCaXBJRmZRX2JTbllmdGh0SGZOTDBWc3VGWGxsbEVzSGJmOGxrc1U5UE9OaG15YWlVSWdqb19Fem5sT1ljRm0tX0FjaVlLLUo2X2QxQ0RqVWZQWnBRdGNyUENQUXJHZ3VteVNQTFZJLXg2UDU3YmhCLTBNQU5aWHR6U2c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9abb7c23a641",
-      "title": "Suami terlantar akibat penyakit saraf, isteri rayu bantuan",
-      "published": "2026-12-22T22:30:41+00:00",
-      "summary": "Suami terlantar akibat penyakit saraf, isteri rayu bantuan&nbsp;&nbsp;Newswav",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOajEyYVR4SEFZeFk2eHgxQk5EX0xLWW1EYl8ySnBwMU5KNWNIOWdSWEh0bExoUjFzbWNsWHRHTzdRd0Z5eVpEaHMwTTVPRVBhQ1gwMy03SFhTc1VBSDVTMFRrakY4UXR3MkxxT0xtN1FrM3NFaGhMOHE2Ykc0ZHRRRUxaMk5TQ0xiYkVKc1ZVRzd5RENVOUdiOFEzVEQzWUU?oc=5"
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema"
         }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "31277e3377ef",
-      "title": "Pelakon Kim Nha sedang menghadapi tumor otaknya dengan cara yang positif.",
-      "published": "2026-12-22T13:18:13+00:00",
-      "summary": "Pelakon Kim Nha sedang menghadapi tumor otaknya dengan cara yang positif.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcFludndBeDhYZWRkM2pueEtBc3JWelJYNXhnMUxuUVZwenV2b1dRXzY4eUw5Y19wWGFQOGF4UmxGbUVmYW9OWVcwOWp1dDBrVExfX2UxTHZ4TWppTGJxTU1ueW1ibFoxZnM4ZWhVX01tNVdEM2NHVjdLdmw5YzhKbUplRUE2R216dTQyVk9n?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "423d929edf8b",
-      "title": "Hospital Besar Vinh Long telah berjaya merawat strok iskemia akut pertamanya yang disebabkan oleh penyumbatan saluran darah utama.",
-      "published": "2026-12-22T08:00:00+00:00",
-      "summary": "Hospital Besar Vinh Long telah berjaya merawat strok iskemia akut pertamanya yang disebabkan oleh penyumbatan saluran darah utama.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONkFrUTNhNEkwU1N6d2ppNl92Zy16clEwQ2k4bm90RHBVVl9lWkdDcFRwSmFhd19WQnN2Q0xMWnpTSVJJWXlidW1GTWphLXFJaURFUWlaT2s2SVJwRW9tLUthckh2NFlwWmRQbTd6SWU4Rjhtd0Y3clB1SXhTb2xvM3dlWmkxejNZRVRCRHhhR0E4NTZHQUZuQVVqY0ctVHhHVi1KNVBMR2FoeHpXZURiZW5veVZXUDZWM09hcmlQNF8?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "50dc53cf0b48",
-      "title": "Pelakon Kim Nha mengatakan dia menghidap tumor otak.",
-      "published": "2026-12-22T00:17:48+00:00",
-      "summary": "Pelakon Kim Nha mengatakan dia menghidap tumor otak.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TNEZDZ24ySE56LTY2amtFTVRtVldSUWMyUzhTdGszZHdPUG5OOHdrZElEcURBS0NCMThvQ2JYcUlXMktZNEl2WkJCeFNvUGd0TkRQc1NmXzdMVTJWdXNHN28wdUlDNGc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "aa59bf602905",
-      "title": "Ali XPDC dirawat di Hospital Serdang - Buletin TV3",
-      "published": "2026-12-21T10:37:13+00:00",
-      "summary": "Ali XPDC dirawat di Hospital Serdang&nbsp;&nbsp;Buletin TV3",
-      "sources": [
-        {
-          "name": "Buletin TV3",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44SkxCdF9pUUJJM0VVeUhGTndQaWFrOWRKUEhmRkk3by1DQXdUYjNYNWppeExCNmJKemdtS0Q3dnRfQTBSTHVOa0dMaXFlT3JQR1J2X0gzWTNPdWc3Ul9ja2o3NEl6bWFGZC1lMTAyOVdRQXJDNFJyVEhZWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e61d99154b98",
-      "title": "Demam dan tekanan darah rendah, Ali XPDC dirawat di Hospital Serdang - Berita Harian",
-      "published": "2026-12-21T10:01:09+00:00",
-      "summary": "Demam dan tekanan darah rendah, Ali XPDC dirawat di Hospital Serdang&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZVBSTkw1VnZ6OHNOU3FNUWNqM1FfdXRLNTJFTXdBWXFnVENHMG1Bb29OdTJfVi1CekpvMThZRHpGX2lxVUZsbEtIQ1pfTkQ2dG95Q3BqM0sxOFF4SUVCdWNaWFhjOEZSYnFJd3RCVkU0OTBqNDB1Mk5fQUNTcUtmZ1drNWdBNWFpZVhwUFJsRGVJQktWQ0Z1QTZGbUNpdXl6VGs4V2piZmRucGdxOTdHb0tOM1pQRW1TeWM3TdIBwgFBVV95cUxPSVUzVnIzbnJERi0zZ0lrY0EydDNRUGlMUXh0V3NmTnktT1BKaWg3blJXTDI3YldBZk1QQUtzNjVDNjVBSlRQbklsOVJhTGFmN2xQMHdQSDhvYjc4eXBMREtId1paelVmZ3JCLVYtNVNPVWQ1WlhEa0JDZG55RU1OTThkTGtaVHBXVkYtN1FHWHo1aHRwdUVUdkZyWnUwdDNjY0oyZUwzNU9SYkpJbjRhTVYza2ZaRXpiSzNmWXdwMVFVUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "acf017c97223",
-      "title": "Alami Komplikasi Jantung Dan Buah Pinggang, Ebby Yus Kini Dirawat Di HSIS",
-      "published": "2026-12-21T06:40:50+00:00",
-      "summary": "Alami Komplikasi Jantung Dan Buah Pinggang, Ebby Yus Kini Dirawat Di HSIS&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdk1LeDF0alV2dWtfZy1zc2NZaXFBNERQNnNNY0xhSDdENnNNUDdlbFBCeTdicnAtRmR0c1VkSmpwTVFtR0xPZ1VvY1VEUEVYQjZxYkR4ZnRQczBPYnBXMEZrc3dkMnZlZ0JrTkpaQndkaTlYX2hUQ2dKOS0xcnRMaDFmc0FQTGVLdGRnR016LXJRWHIyWUJ0S01nbEg4RWtTWjdDRWU1bmo3YW5mZV95bmhQUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6e5b2d42b61c",
-      "title": "Ebby Yus tak mampu cakap banyak, mudah penat dan mengah... Lebih seminggu dirawat di hospital",
-      "published": "2026-12-21T03:50:00+00:00",
-      "summary": "Ebby Yus tak mampu cakap banyak, mudah penat dan mengah... Lebih seminggu dirawat di hospital&nbsp;&nbsp;mStar",
-      "sources": [
-        {
-          "name": "mStar",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQThEYXd4X2NVRGJmQTM4cTd2Vk8ybXVrN3U0YkhOUnJZUmZ3U2pOMDF6LVFVV1dQbUhtTUNIeEgwNkdQS0dlSEJtS1NTZnktcnVPb2t6UWI2ZUZRdXo4NUFsdEl0MGJ2UjRxNzU1V21NN1BkbjNLVUZLNlJpeDRUUUdkMURVVU9NclpRUnBFelhKOUsyS3lGS2hSak5rUWZDUWg2X2ZSaTQ3eEhqYUJtdlA1eFpVbUhsdHc5R2FDaXJqd3oxU09HZXZKb0NCaVA5SVhVX2RIbWtKTkk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d483f9e6275d",
-      "title": "Ebby Yus ditahan di wad akibat komplikasi jantung, buah pinggang - Kosmo Online",
-      "published": "2026-12-21T01:57:00+00:00",
-      "summary": "Ebby Yus ditahan di wad akibat komplikasi jantung, buah pinggang&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVZvM2tjV041VTdwRVY0MXNKV05udkJSdXZlaXFXRmZJMll4Mnk5MHZsODd4UEIwMlVpbS1hTHRPWVF4anc1OUR1QTVNMDFTWGV2aGx4Z0lTZFFvZXlBX0lnZFk0SkFwWEVOQzI1XzdGT3ZYT2g4bFRoTng2Z3hxTEJWWkVCcDBIYmtuUnJ6aC1yak1YbFZ0WURKeTFYX1FtX2c?oc=5"
-        }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "0096cc5d0c85",
@@ -905,25 +651,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "barah"
-        }
-      ]
-    },
-    {
-      "id": "6f1eff4e7db2",
-      "title": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat.",
-      "published": "2026-12-23T22:22:06+00:00",
-      "summary": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "Sindrom kaki resah"
         }
       ]
     },

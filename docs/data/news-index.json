@@ -1,7 +1,57 @@
 {
-  "generated": "2026-12-27T23:16:15.915503+00:00",
+  "generated": "2026-12-28T03:18:59.439580+00:00",
   "count": 271,
   "news": [
+    {
+      "id": "6f1eff4e7db2",
+      "title": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat.",
+      "published": "2026-12-23T22:22:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "Sindrom kaki resah",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            },
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "oxcarbazepine",
+              "name": "Oxcarbazepine",
+              "url": "/drugs/oxcarbazepine/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            },
+            {
+              "slug": "urofollitropin",
+              "name": "Urofollitropin",
+              "url": "/drugs/urofollitropin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d2c3fdb329a0",
       "title": "Bengkel saintifik \"Negeri Batu Berbunga\" mengenai diagnosis dan rawatan penyakit serebrovaskular dan strok.",
@@ -1042,56 +1092,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6f1eff4e7db2",
-      "title": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat.",
-      "published": "2026-12-23T22:22:06+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "Sindrom kaki resah",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            },
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "oxcarbazepine",
-              "name": "Oxcarbazepine",
-              "url": "/drugs/oxcarbazepine/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
             }
           ]
         }

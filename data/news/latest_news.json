@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T23:14:52.662794",
+  "fetched": "2026-12-28T03:17:37.870496",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -9,6 +9,28 @@
   ],
   "total_items": 10,
   "items": [
+    {
+      "title": "Female Genital Cutting: Why Are We Asking Women To Prove That They Were Harmed?",
+      "url": "https://codeblue.galencentre.org/2026/12/female-genital-cutting-why-are-we-asking-women-to-prove-that-they-were-harmed/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-28T02:27:56",
+      "summary": "Due to the ongoing controversy, many are asking their mothers and grandmothers this question now. How does she or a doctor know to link current symptoms to a procedure done to her 25 years ago, if the young woman doesn't even know she was cut as a baby? The post Female Genital Cutting: Why Are We Asking Women To Prove That They Were Harmed? appeared first on CodeBlue .",
+      "keywords_matched": [
+        "doctor"
+      ]
+    },
+    {
+      "title": "Medicalisation Doesn’t Render Female Circumcision Harmless: Ikram Health",
+      "url": "https://codeblue.galencentre.org/2026/12/medicalisation-doesnt-render-female-circumcision-harmless-ikram-health/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-28T02:00:00",
+      "summary": "Ikram Health says there's no medical or hygiene benefit from non-therapeutic female circumcision and that medicalisation doesn't render such procedures harmless. It urges doctors to follow MMC's ethics guide and decline requests for non-therapeutic FGC. The post Medicalisation Doesn’t Render Female Circumcision Harmless: Ikram Health appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health",
+        "medical",
+        "doctor"
+      ]
+    },
     {
       "title": "Muslim Medical Group Admits Female Circumcision Has No Health Benefits",
       "url": "https://codeblue.galencentre.org/2026/12/muslim-medical-group-admits-female-circumcision-has-no-health-benefits/",
@@ -89,22 +111,6 @@
         "health",
         "doctor"
       ]
-    },
-    {
-      "title": "Over 91,000 Hectares Of Idle Agricultural Land In Peninsula, Labuan: Minister",
-      "url": "https://codeblue.galencentre.org/2026/12/over-91000-hectares-of-idle-agricultural-land-in-peninsula-labuan-minister/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-23T07:40:00",
-      "summary": "More than 91,000 hectares of idle agricultural land are recorded in Peninsular Malaysia and Labuan, but only 10,367 hectares have been brought back into production since 2007. The post Over 91,000 Hectares Of Idle Agricultural Land In Peninsula, Labuan: Minister appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "MOH Opens Permanent UF10 Route For Contract Pharmacists",
-      "url": "https://codeblue.galencentre.org/2026/12/moh-opens-permanent-uf10-route-for-contract-pharmacists/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-23T05:55:14",
-      "summary": "Contract pharmacists can apply for permanent posts through a new Grade UF10 entry route from Q2 2027. MOH has 3,247 contract pharmacists and 352 reserve candidates awaiting permanent appointments. The post MOH Opens Permanent UF10 Route For Contract Pharmacists appeared first on CodeBlue .",
-      "keywords_matched": []
     }
   ]
 }

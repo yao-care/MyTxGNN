@@ -1,343 +1,109 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-27T23:14:56.949698+00:00",
-  "count": 27,
+  "fetched_at": "2026-12-28T03:17:43.496808+00:00",
+  "count": 5,
   "queries": [
-    "spondilitis ankilosis",
-    "spondilosis serviks",
-    "stenosis spinal lumbar",
-    "stenosis trakea",
-    "stenosis tulang belakang lumbar",
-    "strok batang otak",
-    "strok iskemia",
-    "subarachnoid hemorrhage",
-    "subjenis karsinoma payudara seakan-normal",
-    "sumbatan duodenum",
-    "sumbatan usus",
-    "tag kulit",
-    "takikardia ventrikel",
-    "takikardia ventrikular",
-    "talasemia beta sel sabit",
-    "tekanan darah rendah",
-    "tekanan darah tinggi paru-paru",
-    "telinga bernanah",
-    "tendinitis kalsifik",
-    "teratoma sista",
-    "tiada lubang dubur",
-    "tifoid",
-    "tinea versikolor",
-    "tiroid berlebihan",
-    "toksoplasmosis",
-    "transient ischemic attack",
-    "tremor ortostatik",
-    "tricuspid valve prolapse",
-    "trikotilomania",
-    "trombastenia Glanzmann",
-    "tromboembolisme vena",
-    "trombofilia",
-    "trombofilia warisan",
-    "trombositopenia",
-    "trombositopenia akibat pemusnahan imun",
-    "tuberkulosis urogenital",
-    "tumor Brenner",
-    "tumor Pancoast",
-    "tumor berkaitan virus herpes manusia 8",
-    "tumor kelenjar air liur",
-    "tumor malignan",
-    "tumor payudara luminal A atau B",
-    "tumor rabdoid",
-    "tumor saraf trigeminal",
-    "ulser esofagus",
-    "ulser peptik",
-    "ulser peptik berlubang",
-    "ulser vulva",
-    "untut",
-    "urinary tract infection",
-    "urtikaria alergik",
-    "urtikaria papular",
-    "urtikaria sejuk",
-    "usus tersumbat",
-    "vaginitis atrofik",
-    "varis esofagus berdarah",
-    "venous insufficiency",
-    "virus imunodefisiensi simian",
-    "vulvar melanoma",
-    "wabak septisemik"
+    "Sindrom Tourette",
+    "Sindrom anggota kaku fokal",
+    "Sindrom antidiuresis tak wajar nefrogenik",
+    "Sindrom antidiuresis tidak wajar nefrogenik",
+    "Sindrom brakidaktili-sindaktili",
+    "Sindrom brakiolmia-amelogenesis imperfekta",
+    "Sindrom cauda equina",
+    "Sindrom displasia rizomelik-mikroftalmia kolobomatus",
+    "Sindrom epilepsi berkaitan jangkitan demam",
+    "Sindrom hiperkelikatan poliklonal",
+    "Sindrom hiperviskositi poliklonal",
+    "Sindrom imunodefisiensi diperoleh kucing",
+    "Sindrom kaki resah",
+    "Sindrom kekurangan imun diperoleh kucing",
+    "Sindrom kekurangan imun kucing yang diperoleh",
+    "Sindrom mielodisplastik",
+    "Sindrom sakit miofasial",
+    "Sindrom seperti isotretinoin",
+    "Sindrom usus rengsa",
+    "Sklerosis sistemik meresap",
+    "Takikardia ventrikel polimorfik katekolaminergik",
+    "Tortikolis paroksismal jinak pada bayi",
+    "Tortikolis paroksismal jinak zaman bayi",
+    "Tuberkulosis ureter",
+    "Tumor sel epitelioid perivaskular korpus uteri",
+    "Ulser duodenum",
+    "Uretritis Ureaplasma",
+    "Uretritis gonokokus",
+    "Vaskulitis pasca-jangkitan",
+    "Zink plasma meningkat",
+    "abses payudara",
+    "acne",
+    "adenokarsinoma gaster dan poliposis proksimal gaster",
+    "adenokarsinoma janin paru-paru berdiferensiasi baik",
+    "adenoma vilus sekum",
+    "adenosis payudara",
+    "aklorhidria",
+    "akne",
+    "alopesia musinosa",
+    "amiloidosis AL",
+    "amiloidosis primer",
+    "amyloidosis",
+    "anafilaksis",
+    "anemia defisiensi folat",
+    "anemia kekurangan asid folik",
+    "aneurisma otak",
+    "aneurisme otak",
+    "angina vasospastik",
+    "angiodisplasia",
+    "angioedema didapati",
+    "angioedema herediter",
+    "angioedema keturunan",
+    "anovulasi",
+    "anus tidak berlubang",
+    "arteriosklerosis Monckeberg",
+    "artritis idiopatik juvenil",
+    "artritis juvenil",
+    "artritis septik",
+    "asidosis tiub renal",
+    "asidosis tubular renal"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "c1f387c87c85",
-      "title": "Strok dalam cuaca sejuk: Siapakah yang perlu berhati-hati dan bagaimana risikonya boleh dikurangkan? - Vietnam.vn",
-      "published": "2026-12-26T18:57:33+00:00",
-      "summary": "Strok dalam cuaca sejuk: Siapakah yang perlu berhati-hati dan bagaimana risikonya boleh dikurangkan?&nbsp;&nbsp;Vietnam.vn",
+      "id": "6f1eff4e7db2",
+      "title": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat. - Vietnam.vn",
+      "published": "2026-12-23T22:22:06+00:00",
+      "summary": "Sindrom Kaki Resah: Orang ramai berasa letih tetapi kaki mereka masih mahu \"berlari\" walaupun mereka perlu berehat.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLTA3bjQzTllpNTRFNnJhNVNHemJyMEFPMFN2V01uemJtT1h3dG9QUGJIalVvRnBnelJIbUlfUVE1bkVzTVRCd2x0QzBlYm1TWTNYRWk2bmNZbXZrdEJ6d0VWRnVRb3o1ZF9TdHhXNHMzNG9TeExhYXA0X3hTQjRNVkdqRkh1RmVGRWY0TmYyTmp5cnRC?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnJqc3pQczRjNTVmaGQxLXU5OGcyVkJZNnZySFBPb3lKSGFhZ1NVZVpiOGlRY3FGTjNEa0JPSEFKZ1Ixd3k4U0JndGZzZUp1NU5aMW94MHlBRi1GOHVhR0lzSkdqdzdYQS1qb0NhTUJNdnlDRzNqNVB5dzRrUEkxeHRZYmdPWUlNV1k2ekF5enBWckVlSWVmX0FYYWxTRlBZcHlScHZUR3RjcVBwS1ROT1BzVQ?oc=5"
         }
       ],
-      "query": "strok iskemia"
+      "query": "Sindrom kaki resah"
     },
     {
-      "id": "d2c3fdb329a0",
-      "title": "Bengkel saintifik \"Negeri Batu Berbunga\" mengenai diagnosis dan rawatan penyakit serebrovaskular dan strok. - Vietnam.vn",
-      "published": "2026-12-26T15:19:48+00:00",
-      "summary": "Bengkel saintifik \"Negeri Batu Berbunga\" mengenai diagnosis dan rawatan penyakit serebrovaskular dan strok.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6cde2db24c48",
+      "title": "Satu perjalanan berkongsi keperitan mangsa Agent Orange. - Vietnam.vn",
+      "published": "2026-12-27T13:44:02+00:00",
+      "summary": "Satu perjalanan berkongsi keperitan mangsa Agent Orange.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaElOekJHZVZrRzYtR19RNXdRTjU2U3NlYkhaeGZ2cFNjaWdhdGxFZDh2RlFKQUVMdkwtQ0o1enUtTUVZQS1qTkdEOEpMcVl5TUR4a1BOLWI4S21lVGJIalB0VTJIbzlKUnQzOXNQd3NBN0VtcTJ5NE5KWUM1aFNKTGJXd0pPRXNoNG0yVGhmVjE1YVhMMm9HUWVYRjNFZFVoZDJIazlyajh6TS15WHdPWnFB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZZzVSOFdkVnhkMkNkSmk4SGlpYmN5b0dOMkx3WmNGc0txcGNXWTNseEtLOERxX0t5QnRkUExnZk5KV1JfRDBkRWJSRmRTZ0FKNXBUSXNKeHVxNlJJUHJBUlhLU1dqWllfQjdn?oc=5"
         }
       ],
-      "query": "strok iskemia"
+      "query": "Sindrom usus rengsa"
     },
     {
-      "id": "78b11c1f9ab4",
-      "title": "Intervensi kecemasan menyelamatkan pesakit strok yang tenat di Ha Tinh. - Vietnam.vn",
-      "published": "2026-12-25T08:00:00+00:00",
-      "summary": "Intervensi kecemasan menyelamatkan pesakit strok yang tenat di Ha Tinh.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8eb58253e2c6",
+      "title": "4 Pilihan Face Wash untuk Kulit Berjerawat dan Berminyak - BertuahPos",
+      "published": "2026-12-24T12:09:51+00:00",
+      "summary": "4 Pilihan Face Wash untuk Kulit Berjerawat dan Berminyak&nbsp;&nbsp;BertuahPos",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSFEtSkFxdklvVGNvNzBuMkNfMUxkTzNTdzVrSEp2dHEwajZEMTh6RkZ1SXUwYnlrZDVzcWw2T3YtRmpaODhTTXZ6OTV4ZmNZbjJfbUFvVS02VkJFYXltaFhBcTBkWENtc2lEc0JiaEdNRzFPQno3T2o1V0lIUHdrYlNLS1dYZVQ2Q1pXLTQ5Zw?oc=5"
+          "name": "BertuahPos",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamxQNDgtY3RQeVU2T1ZOcHBRLXpfQk1fTUd6bjhKdngxT3IyQ0JBTEFqZWI4b29KbldhWjhPQ2Z6Z2w1VWtQOGFRc1ZjOTJTc2RwODcxRUdNN3BhTFc0eG8tdDZMckxLdUJKMnpxWnFxekJ5eXVaaGRuSEs2TDdveDNydmlVdFQ5aUJpZFVNNTVuR1g0bjIwS21B?oc=5"
         }
       ],
-      "query": "strok iskemia"
-    },
-    {
-      "id": "fb6dc2fd0115",
-      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa. - Vietnam.vn",
-      "published": "2026-12-25T03:23:27+00:00",
-      "summary": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
-        }
-      ],
-      "query": "strok iskemia"
-    },
-    {
-      "id": "1d091158a7ff",
-      "title": "Memperkukuh kapasiti penjagaan kesihatan primer. - Vietnam.vn",
-      "published": "2026-12-24T02:44:59+00:00",
-      "summary": "Memperkukuh kapasiti penjagaan kesihatan primer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHcWZDSDVOSHV5cXNhNXVOTHFzMU9USHFzZUFNRzBwNW9aems0OXJUV01vSUJLeHZSOGxGMzlfZlkxVjV6Vm9sY2I3Zk1tZW9YTHdLSTFXdVBfS3I4dDBOMU92b3R5WktNOGhaX2NINHJ2cGRYckk0aTF5RTc?oc=5"
-        }
-      ],
-      "query": "strok iskemia"
-    },
-    {
-      "id": "04aa2e0a41d4",
-      "title": "Strok dalam cuaca sejuk: 7 perkara yang perlu dilakukan untuk melindungi otak dan sistem kardiovaskular anda. - Vietnam.vn",
-      "published": "2026-12-23T06:28:32+00:00",
-      "summary": "Strok dalam cuaca sejuk: 7 perkara yang perlu dilakukan untuk melindungi otak dan sistem kardiovaskular anda.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOC1BbERNYkwwUHgwSEVDU1htTUhIZnAxUl92S0w0Z3BZVDJtQ29VTldlZjZlYnpLaE1ZNXFqb0llMUFGZnRYZ0ZJM0ZDWXBKc256c042eVZJX1ppWThVeUEwalVDd3JOTkxCTXRMbS1KeWMtdExhaHVIa1MzTTh6OW9vUUtvYjBSU2Nj?oc=5"
-        }
-      ],
-      "query": "strok iskemia"
-    },
-    {
-      "id": "423d929edf8b",
-      "title": "Hospital Besar Vinh Long telah berjaya merawat strok iskemia akut pertamanya yang disebabkan oleh penyumbatan saluran darah utama. - Vietnam.vn",
-      "published": "2026-12-22T08:00:00+00:00",
-      "summary": "Hospital Besar Vinh Long telah berjaya merawat strok iskemia akut pertamanya yang disebabkan oleh penyumbatan saluran darah utama.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONkFrUTNhNEkwU1N6d2ppNl92Zy16clEwQ2k4bm90RHBVVl9lWkdDcFRwSmFhd19WQnN2Q0xMWnpTSVJJWXlidW1GTWphLXFJaURFUWlaT2s2SVJwRW9tLUthckh2NFlwWmRQbTd6SWU4Rjhtd0Y3clB1SXhTb2xvM3dlWmkxejNZRVRCRHhhR0E4NTZHQUZuQVVqY0ctVHhHVi1KNVBMR2FoeHpXZURiZW5veVZXUDZWM09hcmlQNF8?oc=5"
-        }
-      ],
-      "query": "strok iskemia"
-    },
-    {
-      "id": "9abb7c23a641",
-      "title": "Suami terlantar akibat penyakit saraf, isteri rayu bantuan - Newswav",
-      "published": "2026-12-22T22:30:41+00:00",
-      "summary": "Suami terlantar akibat penyakit saraf, isteri rayu bantuan&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOajEyYVR4SEFZeFk2eHgxQk5EX0xLWW1EYl8ySnBwMU5KNWNIOWdSWEh0bExoUjFzbWNsWHRHTzdRd0Z5eVpEaHMwTTVPRVBhQ1gwMy03SFhTc1VBSDVTMFRrakY4UXR3MkxxT0xtN1FrM3NFaGhMOHE2Ykc0ZHRRRUxaMk5TQ0xiYkVKc1ZVRzd5RENVOUdiOFEzVEQzWUU?oc=5"
-        }
-      ],
-      "query": "tekanan darah rendah"
-    },
-    {
-      "id": "aa59bf602905",
-      "title": "Ali XPDC dirawat di Hospital Serdang - Buletin TV3",
-      "published": "2026-12-21T10:37:13+00:00",
-      "summary": "Ali XPDC dirawat di Hospital Serdang&nbsp;&nbsp;Buletin TV3",
-      "sources": [
-        {
-          "name": "Buletin TV3",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44SkxCdF9pUUJJM0VVeUhGTndQaWFrOWRKUEhmRkk3by1DQXdUYjNYNWppeExCNmJKemdtS0Q3dnRfQTBSTHVOa0dMaXFlT3JQR1J2X0gzWTNPdWc3Ul9ja2o3NEl6bWFGZC1lMTAyOVdRQXJDNFJyVEhZWQ?oc=5"
-        }
-      ],
-      "query": "tekanan darah rendah"
-    },
-    {
-      "id": "e61d99154b98",
-      "title": "Demam dan tekanan darah rendah, Ali XPDC dirawat di Hospital Serdang - Berita Harian",
-      "published": "2026-12-21T10:01:09+00:00",
-      "summary": "Demam dan tekanan darah rendah, Ali XPDC dirawat di Hospital Serdang&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZVBSTkw1VnZ6OHNOU3FNUWNqM1FfdXRLNTJFTXdBWXFnVENHMG1Bb29OdTJfVi1CekpvMThZRHpGX2lxVUZsbEtIQ1pfTkQ2dG95Q3BqM0sxOFF4SUVCdWNaWFhjOEZSYnFJd3RCVkU0OTBqNDB1Mk5fQUNTcUtmZ1drNWdBNWFpZVhwUFJsRGVJQktWQ0Z1QTZGbUNpdXl6VGs4V2piZmRucGdxOTdHb0tOM1pQRW1TeWM3TdIBwgFBVV95cUxPSVUzVnIzbnJERi0zZ0lrY0EydDNRUGlMUXh0V3NmTnktT1BKaWg3blJXTDI3YldBZk1QQUtzNjVDNjVBSlRQbklsOVJhTGFmN2xQMHdQSDhvYjc4eXBMREtId1paelVmZ3JCLVYtNVNPVWQ1WlhEa0JDZG55RU1OTThkTGtaVHBXVkYtN1FHWHo1aHRwdUVUdkZyWnUwdDNjY0oyZUwzNU9SYkpJbjRhTVYza2ZaRXpiSzNmWXdwMVFVUQ?oc=5"
-        }
-      ],
-      "query": "tekanan darah rendah"
-    },
-    {
-      "id": "acf017c97223",
-      "title": "Alami Komplikasi Jantung Dan Buah Pinggang, Ebby Yus Kini Dirawat Di HSIS - Newswav",
-      "published": "2026-12-21T06:40:50+00:00",
-      "summary": "Alami Komplikasi Jantung Dan Buah Pinggang, Ebby Yus Kini Dirawat Di HSIS&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdk1LeDF0alV2dWtfZy1zc2NZaXFBNERQNnNNY0xhSDdENnNNUDdlbFBCeTdicnAtRmR0c1VkSmpwTVFtR0xPZ1VvY1VEUEVYQjZxYkR4ZnRQczBPYnBXMEZrc3dkMnZlZ0JrTkpaQndkaTlYX2hUQ2dKOS0xcnRMaDFmc0FQTGVLdGRnR016LXJRWHIyWUJ0S01nbEg4RWtTWjdDRWU1bmo3YW5mZV95bmhQUQ?oc=5"
-        }
-      ],
-      "query": "tekanan darah rendah"
-    },
-    {
-      "id": "6e5b2d42b61c",
-      "title": "Ebby Yus tak mampu cakap banyak, mudah penat dan mengah... Lebih seminggu dirawat di hospital - mStar",
-      "published": "2026-12-21T03:50:00+00:00",
-      "summary": "Ebby Yus tak mampu cakap banyak, mudah penat dan mengah... Lebih seminggu dirawat di hospital&nbsp;&nbsp;mStar",
-      "sources": [
-        {
-          "name": "mStar",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQThEYXd4X2NVRGJmQTM4cTd2Vk8ybXVrN3U0YkhOUnJZUmZ3U2pOMDF6LVFVV1dQbUhtTUNIeEgwNkdQS0dlSEJtS1NTZnktcnVPb2t6UWI2ZUZRdXo4NUFsdEl0MGJ2UjRxNzU1V21NN1BkbjNLVUZLNlJpeDRUUUdkMURVVU9NclpRUnBFelhKOUsyS3lGS2hSak5rUWZDUWg2X2ZSaTQ3eEhqYUJtdlA1eFpVbUhsdHc5R2FDaXJqd3oxU09HZXZKb0NCaVA5SVhVX2RIbWtKTkk?oc=5"
-        }
-      ],
-      "query": "tekanan darah rendah"
-    },
-    {
-      "id": "d483f9e6275d",
-      "title": "Ebby Yus ditahan di wad akibat komplikasi jantung, buah pinggang - Kosmo Online",
-      "published": "2026-12-21T01:57:00+00:00",
-      "summary": "Ebby Yus ditahan di wad akibat komplikasi jantung, buah pinggang&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVZvM2tjV041VTdwRVY0MXNKV05udkJSdXZlaXFXRmZJMll4Mnk5MHZsODd4UEIwMlVpbS1hTHRPWVF4anc1OUR1QTVNMDFTWGV2aGx4Z0lTZFFvZXlBX0lnZFk0SkFwWEVOQzI1XzdGT3ZYT2g4bFRoTng2Z3hxTEJWWkVCcDBIYmtuUnJ6aC1yak1YbFZ0WURKeTFYX1FtX2c?oc=5"
-        }
-      ],
-      "query": "tekanan darah rendah"
-    },
-    {
-      "id": "74466981671f",
-      "title": "MSc. Dr. Doan Minh Trong membawa teknik canggih lebih dekat kepada pesakit yang menghidap penyakit kepala dan leher. - Vietnam.vn",
-      "published": "2026-12-23T13:39:46+00:00",
-      "summary": "MSc. Dr. Doan Minh Trong membawa teknik canggih lebih dekat kepada pesakit yang menghidap penyakit kepala dan leher.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRWlNMEplcko5RDlobm5ZdXNIck83ZjhhSTlnOU9Qc2gwampRcnBZZTF0UVpHVnEyNGpfNHUxd3R0RlY3RGNub3Fqa1oyVTlpRXZQb25xNDVzb0ZsZkZJRUJuRVQyYnlCZG03bzFXcnhDY1ktTFhRdlA5UUdtVXVjTEloYkloRTRlNjRiME45ZkpIYjIxd0djaTA0eTdqdjRtU1UydXM0VnRHSUxSV1BsR1dLSQ?oc=5"
-        }
-      ],
-      "query": "tumor kelenjar air liur"
-    },
-    {
-      "id": "31277e3377ef",
-      "title": "Pelakon Kim Nha sedang menghadapi tumor otaknya dengan cara yang positif. - Vietnam.vn",
-      "published": "2026-12-22T13:18:13+00:00",
-      "summary": "Pelakon Kim Nha sedang menghadapi tumor otaknya dengan cara yang positif.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcFludndBeDhYZWRkM2pueEtBc3JWelJYNXhnMUxuUVZwenV2b1dRXzY4eUw5Y19wWGFQOGF4UmxGbUVmYW9OWVcwOWp1dDBrVExfX2UxTHZ4TWppTGJxTU1ueW1ibFoxZnM4ZWhVX01tNVdEM2NHVjdLdmw5YzhKbUplRUE2R216dTQyVk9n?oc=5"
-        }
-      ],
-      "query": "tumor malignan"
-    },
-    {
-      "id": "50dc53cf0b48",
-      "title": "Pelakon Kim Nha mengatakan dia menghidap tumor otak. - Vietnam.vn",
-      "published": "2026-12-22T00:17:48+00:00",
-      "summary": "Pelakon Kim Nha mengatakan dia menghidap tumor otak.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TNEZDZ24ySE56LTY2amtFTVRtVldSUWMyUzhTdGszZHdPUG5OOHdrZElEcURBS0NCMThvQ2JYcUlXMktZNEl2WkJCeFNvUGd0TkRQc1NmXzdMVTJWdXNHN28wdUlDNGc?oc=5"
-        }
-      ],
-      "query": "tumor malignan"
-    },
-    {
-      "id": "238c18d3e735",
-      "title": "Sebelum peperiksaan, seorang pelajar lelaki di Bandar Raya Ho Chi Minh telah dimasukkan ke hospital akibat perut berlubang. - Vietnam.vn",
-      "published": "2026-12-24T08:13:42+00:00",
-      "summary": "Sebelum peperiksaan, seorang pelajar lelaki di Bandar Raya Ho Chi Minh telah dimasukkan ke hospital akibat perut berlubang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWHVaeWUyYmswZXRKZjdkUndxUFZFX3ViNGFrNEVYM3RWdkFtT3lGbzdkMTZqd002d1Y3YTdPTE4yMFJpa1VBMlY4dVNwRllPRFpPMWdmNlA0b2dVclZjX3JEVldkRkNKOWY0emswUVFzRDZycnlIV1RIN1pwRGhQVkFaRFJPbVBqSnc?oc=5"
-        }
-      ],
-      "query": "ulser peptik"
-    },
-    {
-      "id": "21ddb1e86aca",
-      "title": "Seorang pelajar lelaki dimasukkan ke hospital akibat perut berlubang selepas mengalami sakit perut yang berpanjangan sebelum peperiksaan. - Vietnam.vn",
-      "published": "2026-12-24T05:30:01+00:00",
-      "summary": "Seorang pelajar lelaki dimasukkan ke hospital akibat perut berlubang selepas mengalami sakit perut yang berpanjangan sebelum peperiksaan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzFnaWhPRGVwV3NWYl8tWDNfQV9EbUVrLWVJTzViVkhONlRCTThXZVIybGJYMHFQOEJ6VUdNTThWODZGM25tTTNvXzhCeHk4Rm1LdUVta1JSMTFMMzBicXJRZFVoVUk1b3BPWm11eU93ZlROUktGd1FoeExKZTg1WXMwUHQya1pPUmVSZ19rR3hSSUdzVWZuODJET1dOb3M?oc=5"
-        }
-      ],
-      "query": "ulser peptik"
-    },
-    {
-      "id": "b2da076fab85",
-      "title": "Apa yang disangkanya hanya sakit perut biasa bertukar menjadi pembedahan kecemasan untuk perut yang berlubang. - Vietnam.vn",
-      "published": "2026-12-23T11:26:37+00:00",
-      "summary": "Apa yang disangkanya hanya sakit perut biasa bertukar menjadi pembedahan kecemasan untuk perut yang berlubang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2NMeHFsX2IwcTZPWnE0SlA5ZmRTWWNfTVVZekNsbkhmd1U4YlN3X1BDMFJyRzVKQlZhRFpQblBvcmJWeUctR3QzWmZJUmJkc0otZnhTWVJiWkowT2xFVHlSMFZaNUFvaGljb2tLZTFKWWJyaXJqTC0zWDlXa0NCbEg0VVF0SVM5LU4wNUpSU0R4NkhrelNUVF92ZUxMbnRlQmE3WQ?oc=5"
-        }
-      ],
-      "query": "ulser peptik"
-    },
-    {
-      "id": "1107dad5b338",
-      "title": "Sistem Mata Saigon dinaik taraf kepada piawaian antarabangsa, membuka lebih banyak pilihan untuk pesakit. - Vietnam.vn",
-      "published": "2026-12-25T03:23:29+00:00",
-      "summary": "Sistem Mata Saigon dinaik taraf kepada piawaian antarabangsa, membuka lebih banyak pilihan untuk pesakit.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjVsQnBaZWtXVUpFYVl5UFRUcmRjVGIxNEFzNUdqODJmR2xtQzJhMmxLWkpuSE91NE03OVBiTGd1anhRSlpDN1Vua2FPOVJWNjBvbHVKLUlWbU15TVN5M2ZIWGFKWkRMSUNmWVc4czdYRTBvNE9DU3pzVWFZZWo0VU9tSFNZd0tQYWZ1LTBZWnBKdS0zTDFTMy1pWG84dw?oc=5"
-        }
-      ],
-      "query": "urtikaria sejuk"
-    },
-    {
-      "id": "0c076c6839a5",
-      "title": "Demi kesihatan awam, katakan tidak kepada tembakau. - Vietnam.vn",
-      "published": "2026-12-25T03:14:20+00:00",
-      "summary": "Demi kesihatan awam, katakan tidak kepada tembakau.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FT1NSZmpGNVZ2TXZhMzJnVHNxRlZ6R25Ca2VGLUdGUW1oc0lub29SalBVX2o2SzVMbHhhd1d2UERqME0tQ1dxaU5WbEMweEFVSG9XYTVmaERiaG4tZ1d1bjNWZzgxN1BNem53eWd0eVlRVEFuYmRvWVhR?oc=5"
-        }
-      ],
-      "query": "urtikaria sejuk"
+      "query": "acne"
     },
     {
       "id": "b58a043937ec",
@@ -350,7 +116,7 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVdSYlVPLVVqaWs4N1dIY2d5cmV2RjVJUTVTT01WR0NaOFhDcE5jMjhUTFIyQXRDTFI3dFRYRHdMeU90Z203Q21OdkU4bW9WQXJobzg3eGg5YVZEcE5TMVJYTWsxT1RaQUQwalh4MDE2NlBUTzA3V1UtVzBLaEVfelpjVDdoN1ZQUTg1MmJoNklrRVl4NkFTNGFuZw?oc=5"
         }
       ],
-      "query": "urtikaria sejuk"
+      "query": "anafilaksis"
     },
     {
       "id": "e2be09438496",
@@ -363,59 +129,7 @@
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWhlRnFNbElVZTFPd1JpSmw1TV9IQnZuaS14bzFmY2IwLTF0QWtnZDNwQVIxSjduZlo0MVBMcUtnTlRMWXpUcW1BNVV0dWs4SEFpVWxsMGxnTE1RWDh1MXhaTkF0dThma2ZBRlZ5TjU0MVBPVzl1c3hfVS1URDJTR25TUQ?oc=5"
         }
       ],
-      "query": "urtikaria sejuk"
-    },
-    {
-      "id": "8d6cba80364f",
-      "title": "Pasangan suami isteri dalam keadaan kritikal selepas membakar arang untuk pemanasan di dalam bilik tertutup. - Vietnam.vn",
-      "published": "2026-12-23T16:50:26+00:00",
-      "summary": "Pasangan suami isteri dalam keadaan kritikal selepas membakar arang untuk pemanasan di dalam bilik tertutup.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVBKdzg3Q2x6aTZXbEpQTUE0b05QNlBsWFBsVXQwVW9QMU1FTWV3MkNfNlpTeFpPSm4zbGFOLVBFQlJCYVZjc1FqVk41S25JUjFaRTJ1ZHN2VHBySV9GWGJLRnlqZ2R3N01NXzc5WEhsZTJlZWN6WHhubG9DWk4yVnY5UlVxOGZwcGJqWA?oc=5"
-        }
-      ],
-      "query": "urtikaria sejuk"
-    },
-    {
-      "id": "e4a9ba0a3b11",
-      "title": "Kemalangan semasa hubungan seks memerlukan lelaki berusia 22 tahun menjalani pembedahan kecemasan semalaman. - Vietnam.vn",
-      "published": "2026-12-23T03:30:15+00:00",
-      "summary": "Kemalangan semasa hubungan seks memerlukan lelaki berusia 22 tahun menjalani pembedahan kecemasan semalaman.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMS1vREI1TDZnV0Y1SWtBRTgyN0ZCaXBJRmZRX2JTbllmdGh0SGZOTDBWc3VGWGxsbEVzSGJmOGxrc1U5UE9OaG15YWlVSWdqb19Fem5sT1ljRm0tX0FjaVlLLUo2X2QxQ0RqVWZQWnBRdGNyUENQUXJHZ3VteVNQTFZJLXg2UDU3YmhCLTBNQU5aWHR6U2c?oc=5"
-        }
-      ],
-      "query": "urtikaria sejuk"
-    },
-    {
-      "id": "21772a431b05",
-      "title": "Hospital Zootopia dunia sebenar - Harian Metro",
-      "published": "2026-12-27T11:00:23+00:00",
-      "summary": "Hospital Zootopia dunia sebenar&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdC1PMGlkNkpuOGVZVUh2R25rckhpbGZ4VHk1cmxvNE1yYWFsdXVkc2V0bGVZQW1LY1lIM2JTc3g5eGFkOGhmUW5STXdseGRqSE1BSmlBSkNXLV9oeUJISHZxRWhKWUpTcXZVS1FqREFfNk5XOG5SS1MtOVNoS3pIbjd6YXc2SG9lb295SC1R0gGTAUFVX3lxTE5RNnFIcmNfUS14Zks5UFJyNkRqZkVBcDJlX2tZYUpsMXMwRTEzczVRMGc3RmN4TS1yYk5jc2NjMzZ4bk16Ym1PdE1BNllXdXF1X2JKYXVCU1BTZjhlOWtmSUY3R2UxZ19ScmZwVmxpbTY0bjFGenFjaDBvNDBta0NBN0JNcm5sV3A2dGVEeWVlRlFENA?oc=5"
-        }
-      ],
-      "query": "usus tersumbat"
-    },
-    {
-      "id": "3fea4495d5cf",
-      "title": "'Minta maaf jika terkejut tengok buaya' - Harian Metro",
-      "published": "2026-12-25T00:35:01+00:00",
-      "summary": "'Minta maaf jika terkejut tengok buaya'&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkNCR3Fwc0NoOUxWY2FtbFI4Tm1seS1qYjZqSzYwSFUzOURKRFRRNUtMVUFZWVY4aXNZd0VMZUJKcFNUYzZDNGwwUUgwY2dCeEtuUUN0WUs4amFMdkY0R3RBSldpa3dvQU8tY0NfWHlPekhBNWJtVWZEN1VobTNMUEw2d0l0alk?oc=5"
-        }
-      ],
-      "query": "usus tersumbat"
+      "query": "anafilaksis"
     }
   ]
 }
