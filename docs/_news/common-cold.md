@@ -3,7 +3,7 @@ layout: default
 title: "Berita berkaitan selesema (common cold)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang selesema (common cold). 23 berita, 4 ubat berkaitan."
+description: "Berita kesihatan tentang selesema (common cold). 26 berita, 4 ubat berkaitan."
 permalink: /news/common-cold/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan selesema (common cold)?">
-<strong>selesema (common cold)</strong> kini mempunyai <strong>23 berita</strong> dan 4 ubat berkaitan.
+<strong>selesema (common cold)</strong> kini mempunyai <strong>26 berita</strong> dan 4 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “selesema” dan me
 </ul>
 </div>
 
-## Berita berkaitan (23)
+## Berita berkaitan (26)
+
+### [Hong Kong (China) berjaga-jaga terhadap risiko wabak selesema yang berlarutan sehingga Tahun Baru Cina.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmJUcTBRNjJTSG0yakRFb0dRcjBuTHlXZldpdjFqUUx0Q2NTdzZwRGZwQmJuN1VHbmdDRXJuTTdHZko3OV9QZVJlSWxzSTE4UnUzQTRudF9BeUhCbXdnNVl3c01CMWJfYXRiTnhfcWpaeVlXUGtWNEs4ZEg3X3ZEN1NuSDY2anZlZzhucDRILU5wNWk1VThtbWdWMFlYUE5LYlpUUkdkemc2QQ?oc=5)
+
+2026-12-27
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmJUcTBRNjJTSG0yakRFb0dRcjBuTHlXZldpdjFqUUx0Q2NTdzZwRGZwQmJuN1VHbmdDRXJuTTdHZko3OV9QZVJlSWxzSTE4UnUzQTRudF9BeUhCbXdnNVl3c01CMWJfYXRiTnhfcWpaeVlXUGtWNEs4ZEg3X3ZEN1NuSDY2anZlZzhucDRILU5wNWk1VThtbWdWMFlYUE5LYlpUUkdkemc2QQ?oc=5)
+
+---
+
+### [Dengan peningkatan selesema bermusim, doktor memberi amaran agar tidak mengubati diri sendiri dengan ubat antivirus dan antibiotik.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVZtdlkwcmVaS19CTkRRUkRFWUltbG83WkM5MW1BRUNhTmZYTkREMTZXbXEwSVFXNFV5ZGtiNDF0YVNRMHZvM29jRjh6alVRU2pTN2dvclRZTGFaSjU2dkRsNXlpNVFsSWwtZHJYZjVMVENaNlVhSHhXVjc2ZEdHSU5adFNQaURWeEc5eTUwX09WUGJBa3NmS2JDckVfeXE4VUpVT20wWUdkQQ?oc=5)
+
+2026-12-27
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVZtdlkwcmVaS19CTkRRUkRFWUltbG83WkM5MW1BRUNhTmZYTkREMTZXbXEwSVFXNFV5ZGtiNDF0YVNRMHZvM29jRjh6alVRU2pTN2dvclRZTGFaSjU2dkRsNXlpNVFsSWwtZHJYZjVMVENaNlVhSHhXVjc2ZEdHSU5adFNQaURWeEc5eTUwX09WUGJBa3NmS2JDckVfeXE4VUpVT20wWUdkQQ?oc=5)
+
+---
+
+### [Permaisuri Camilla tidak hadiri upacara Krismas akibat jangkitan selesema - Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTERlUlZWWEV6cmpJV1JLcUkwM1B5ank3UE9JR2wzeWxKX0F3c1NXMWhFcmtlaXZ3OEllQXZ2RlBrYXIwbksyQlRpS1JSbDhHOEpQNHZHdTZyM0lCcVBES2Rja1A2ZHZqTzRsbWE4QUlodDZCQVhDaW0yamlIcFlSX0hVYTB4TS12Tk9QQ1NJVlk5cF83QUlCOHJkdXlQVEg5NjdBamQ4Y1N2cGkyR3ZFQi1vYzZ3WFVZSEoycNIBwgFBVV95cUxOM1R3VkVULUlrczBCa2I5eHJQWWY2ZWNZWGZ5b2R3QllWeTFIaVZiVzBuZWExLXZkSENTb1QtTnNQUzNlWHZ2aEF0U3d6T2p5dlVRVjNvbmZfNHVCRFM1WHltY0JBUkJKaVZMUTEzTGxUQU1SWVVjekNUa3Zib1VkRVBfd3d5X3g5blZ5S2VXT0hFTjc2cWRpS0VpdWtRdWl0T0N6Um9HcHBDTXpzTlNhdFh1QU5fUHdleGI5MWdkNjA5Zw?oc=5)
+
+2026-12-25
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTERlUlZWWEV6cmpJV1JLcUkwM1B5ank3UE9JR2wzeWxKX0F3c1NXMWhFcmtlaXZ3OEllQXZ2RlBrYXIwbksyQlRpS1JSbDhHOEpQNHZHdTZyM0lCcVBES2Rja1A2ZHZqTzRsbWE4QUlodDZCQVhDaW0yamlIcFlSX0hVYTB4TS12Tk9QQ1NJVlk5cF83QUlCOHJkdXlQVEg5NjdBamQ4Y1N2cGkyR3ZFQi1vYzZ3WFVZSEoycNIBwgFBVV95cUxOM1R3VkVULUlrczBCa2I5eHJQWWY2ZWNZWGZ5b2R3QllWeTFIaVZiVzBuZWExLXZkSENTb1QtTnNQUzNlWHZ2aEF0U3d6T2p5dlVRVjNvbmZfNHVCRFM1WHltY0JBUkJKaVZMUTEzTGxUQU1SWVVjekNUa3Zib1VkRVBfd3d5X3g5blZ5S2VXT0hFTjc2cWRpS0VpdWtRdWl0T0N6Um9HcHBDTXpzTlNhdFh1QU5fUHdleGI5MWdkNjA5Zw?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE95WmpZUEhpbnU2dFRxQUlMYjlrbklHb3hWNEtuS212TVpzUnM0MVE5WTBjbTU4T0hjeTNya2lkdlRhcFRlQ2J5NExXaVdQN3Y5dHhEZEhIWkVTakFpanc?oc=5) · [Buletin TV3](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjQ5dzJIN2QtamdEWXJ2VDhwUllUcDV1RlRkdGR0d0l6cnNmN2M1cm9DYnlHcF9ELUZvenM3dlg3REREQmpQMUZTSkFDS1hZQmZqZVQ0dW1rWGtiOE1HYW5fcWxza3JYYkdaZElFYUpqVFJSQWFRZmNKT0JlRUtOSExRemRJdGdVVVdJamVVY1hvU1l6OXJzMzdRbHZpVE0?oc=5)
+
+---
 
 ### [Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.](https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5)
 
