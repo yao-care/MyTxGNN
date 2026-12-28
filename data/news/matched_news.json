@@ -1,8 +1,40 @@
 {
-  "last_updated": "2026-12-28T12:27:12.569802+00:00",
-  "total_count": 294,
-  "matched_count": 272,
+  "last_updated": "2026-12-28T19:28:45.094287+00:00",
+  "total_count": 330,
+  "matched_count": 277,
   "news": [
+    {
+      "id": "c66698078d62",
+      "title": "Doktor Amerika berkongsi 8 rahsia untuk menjalani kehidupan yang panjang dan sihat.",
+      "published": "2026-12-28T12:30:30+00:00",
+      "summary": "Doktor Amerika berkongsi 8 rahsia untuk menjalani kehidupan yang panjang dan sihat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ1pwdm5YYUMzUExVNG1pUUI5SGdBQ2lRTEMzTnFFNFE2R2FqekpvYWNJc0h1VkNMN01BWWctYnFjNU1Yb1lRYkk2V2JQSy1ON1Z2SGtQUkNYWS1RazJaSndrOXdpaEtwU0FZLXNOTWdyeXJrOEttMElUOWRFcVVMOER3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2abbd28f7976",
+      "title": "Tanda-tanda amaran kanser zakar daripada lesi kecil dan berterusan.",
+      "published": "2026-12-28T12:13:41+00:00",
+      "summary": "Tanda-tanda amaran kanser zakar daripada lesi kecil dan berterusan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHpXZ0RJdmRQbF9DZUZVTnVfUDFqTGJ1SWJ6VWZULTE4X25KMVMyMWhLSnZXWm9sMWJTbldYT0N2QXowYnJOc3FQTVIzWnN5NExvNHR0Q0N5OFdjdDZfNS1Va3pYYkZkZ3AybFFCWlpEYjl3aG40T0dLNkhvMDkxRWtFcVE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
     {
       "id": "46fecbb90364",
       "title": "Police open probe into drug syndicate after four Malaysians held in China over 230kg cocaine haul",
@@ -17,43 +49,236 @@
       "matched_keywords": []
     },
     {
-      "id": "af746d26a332",
-      "title": "Anak Aliff Syukri melecur teruk terkena air panas - Berita Harian",
-      "published": "2026-12-28T08:13:30+00:00",
-      "summary": "Anak Aliff Syukri melecur teruk terkena air panas&nbsp;&nbsp;Berita Harian",
+      "id": "6d972b31a0bb",
+      "title": "Penganjur konsert Dongker selesai beri keterangan",
+      "published": "2026-12-28T10:01:37+00:00",
+      "summary": "Penganjur konsert Dongker selesai beri keterangan&nbsp;&nbsp;Newswav",
       "sources": [
         {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczhZcjNOZ3g1ODJzVXJjQkh2bkFZUTczVE9yOWpmbTE0WWI0eC1EQ2pzZ2ZyMkZLT3NhNkU4M2hiSl9lVW5LTzlVU2c0YnljMXp4cUhpWVN2d1lhQmJfbnozZUZOVFdjWkx1bmd1TTdvdUtaLUtSQ1hCQlVzT1RKak9zYmpObUVCOW1jWXd3MEtjQ2h5MVlwcFlQZWJHc2E4RmpnR0l4TTdCVFMtRFVuMlNBeHDSAbQBQVVfeXFMUHM4WXIzTmd4NTgyc1VyY0JIdm5BWVE3M1RPcjlqZm0xNFliNHgtRENqc2dmcjJGS09zYTZFODNoYkpfZVVuS085VVNnNGJ5YzF6eHFIaVlTdndZYUJiX256M2VGTlRXY1pMdW5ndU03b3VLWi1LUkNYQkJVc09USmpPc2JqTm1FQjltY1l3dzBLY0NoeTFZcHBZUGViR3NhOEZqZ0dJeE03QlRTLURVbjJTQXhw?oc=5"
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXV6ZVhsc1h4VENOOFVXQjBmTXo1WUVkNVNWamdHRmQwYU1tTmxIX1BtZ1hrc3plVXJPX2VvWXc4Rm9VSVV2WGs5WkxoeEo4MGI2RkNSYXVjMzM1em5RdmN1ZVNfX2VTd1FHbW9MSFpFWlc1ZEsyY0VuV2J1X0w5WDFkS2JKU3o3MkdTeWxGWXB3YXZY?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "dd6d0580ad84",
-      "title": "Air quality improves in Kota Kinabalu as landfill fire continues - Borneo Bulletin",
-      "published": "2026-12-28T06:20:51+00:00",
-      "summary": "Air quality improves in Kota Kinabalu as landfill fire continues&nbsp;&nbsp;Borneo Bulletin",
+      "id": "c3f3415f6e1e",
+      "title": "Bandar Ho Chi Minh menggabungkan Pusat Perubatan Serantau Ho Tram menjadi Hospital Besar Wilayah Thu Duc.",
+      "published": "2026-12-28T09:40:10+00:00",
+      "summary": "Bandar Ho Chi Minh menggabungkan Pusat Perubatan Serantau Ho Tram menjadi Hospital Besar Wilayah Thu Duc.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN1JYdHlrRXE2cTVmMVprQk1SMnJqekFqcEx0MnBmWDU2VGdDM3FCX0hmRUdwQVFjQlRsLXFKeE9PSElPZ0ZfWWVjTUMxOERyYWszVGdVWUVoOXlsMUxfMm01NUw0QkZJVjBxdnp6VkRpYW90SHpfdkt5UzRQNzhXUUdjbDY3cmxDQnR6dG9WZ1RESXREMXViQVB4WQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcm1sU1JNUmdBMmNuUXdULUtVeUItREVEZUYtWXdTbmEzM0FvV2MxbV82NVZwakhGUUg4T1l4SzVPLU04ZGNoM0RmYTdBM0VTaWtLbmdlSF9tbm9WdS1ZSXhCc3VqTFlRRVlIUGhReXZYQ0wyS1hYSWVWRXRRcTlTVW1GbUktTXd5bnlFNG5PWnFPdUl2bHh4dlRQc05iNnFFMy1uYVJsaHAyaEVGUlE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "899d8eed5d12",
-      "title": "WTI climbs to near $81.00 amid Strait of Hormuz attacks, port blockade",
-      "published": "2026-12-28T02:52:18+00:00",
-      "summary": "WTI climbs to near $81.00 amid Strait of Hormuz attacks, port blockade&nbsp;&nbsp;tmgm.com",
+      "id": "b24864049dd2",
+      "title": "Sakit kaki dan bengkak pada warga emas: Berhati-hati dengan urat varikos.",
+      "published": "2026-12-28T08:00:43+00:00",
+      "summary": "Sakit kaki dan bengkak pada warga emas: Berhati-hati dengan urat varikos.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "tmgm.com",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaXlmeWp3UklxTkZ2bng0TjJaeGVyM0FQYUF6OVo5N1hkNC10TzZKdTMyQ0g1clg1U2pjRWc3ZXdISFRFdWVDckw3MkdvcnZ0SjVIanBaUzNpYmtGMjFsRkVXM2Qycy1aYUwycEMwbm1acDRkemdUTjVFSzFRb25HMUhhZG1uTlA3dGx4aGFrYmUxdXUxZU1sNjAwcGY2Z2ZWOFR3SVpSejl0Wkd1dWRIQXlOSS1EMjA0X0kwcnJVQVlianlXaU1oTmxzVzRMQQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY2pnOXpLeGlVWEFOUWpBNjMyMVRYYmRNUjNzTFFXZjB3UGJUSVhCN2t5Wlk4R05qQzc3UUEwbkJQT05HV0dZMjRvSl9IdDlib0x0QXp0Ym1DUEktTW9zWlUxUURDMXdoVkVBaVFEUWs1a2MyVEVMX3pENWxsNHpSaHh5SmkyTk8xeFdDZQ?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "3654ef04e5a1",
+      "title": "Menggalakkan transformasi digital, menuju ke arah sistem penjagaan kesihatan pintar.",
+      "published": "2026-12-28T08:00:21+00:00",
+      "summary": "Menggalakkan transformasi digital, menuju ke arah sistem penjagaan kesihatan pintar.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ0ptc1pWWXZjWGFXV3UtanBqZlhJNzNQaDZyTUJKYkczSzl3Uk1BN0dPbzZleDFHNXlDTjFpNWlMaEVBdWZyVkVEeV95SzlJb3dGSUFFdzZoY2dtZUI4UGw3RlRqd2R4N0plZVgtN2QyeG9JSjMtWFFBLXVYZlo0dVBtSUR2YXVXaTRB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "149c2f751ccc",
+      "title": "Terkandas di Kashmir, pelancong Malaysia terpaksa makan sekali sehari | Sinar Harian - Sinar Harian",
+      "published": "2026-12-28T07:25:00+00:00",
+      "summary": "Terkandas di Kashmir, pelancong Malaysia terpaksa makan sekali sehari | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPczJoV2hvcEdfLTBRdC0wQ1A3Q0NNWlBtMkxyVjBZR05VV1VnUTZmYUh3ZUZJb3FkY0x3bmpNUGo0bWdQakhOZmtXdlBkTExvYi1Sa29wWFNscWI2cm9GeE5yOHcxUENHYmFiLXNGRGwwOGwzMGp4WjdBUGo1MnlZTHpZWEdsMVhtVTk3UDRyeDZpNUVYNVJmOW1lUHlhSzdlVElJMlFzMjdESmtieWt6UUF2OHVXTUlPS3FVQjN0NTNYdTVkU1Vn0gFcQVVfeXFMUHlNUVEzZXhWUko0QTBvYkotdW9WUEtZZmpfcWFWRmlnMklqc081N2dMWmlsUEdsYVNIaTFrNkdUdDJCZjFQT1Z5Mk5ZRUlCUW9SNDBGSTBGWTgyeXA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "911b46f0b4c6",
+      "title": "Sakit perut yang teruk dan tiba-tiba pada warga emas: Berhati-hati dengan koyakan aorta.",
+      "published": "2026-12-28T07:20:25+00:00",
+      "summary": "Sakit perut yang teruk dan tiba-tiba pada warga emas: Berhati-hati dengan koyakan aorta.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGktc1VMNTZaTTI0bk1lSDBzOGl6bU1rMFZVM0ZTVmFGQXVNX1JEeFdVSnNqTWVYdGNUN210RWNwWEZHQUE0T1pEblA1UU9vS2UxSlJubEhvTXIwV0ZrNDdLekphdkhtWFBiRlZVRmNvRFNrTEVtZE9xMmlXS2haQ24waGtqLWp0OFA5X0VUWFJIY0Vtb0JzREJn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "af4923e4d81d",
+      "title": "Hampir 94 juta orang telah menjalani pemeriksaan kesihatan rutin.",
+      "published": "2026-12-28T06:18:25+00:00",
+      "summary": "Hampir 94 juta orang telah menjalani pemeriksaan kesihatan rutin.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb0VUcEg0a1g0NXZsTmhOcGM4TjIzRmQxaTRrNS1qMmczbDJVZFdUR2VsV1RZZ0hGLTFhRmJDNkRNVC1CbHJLckNMSElFM1J4aVFKeDV2NEVNTkh2a0M1WjBKWHNNUDVRSGl6VmFsekpaVHRPcjBCZXdiYXdPcXRyaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9c001a8ed3ef",
+      "title": "Seorang doktor di Hospital Besar Go Vap telah mendaftarkan dirinya sebagai bapa kepada seorang bayi perempuan yang ditinggalkan.",
+      "published": "2026-12-28T06:14:27+00:00",
+      "summary": "Seorang doktor di Hospital Besar Go Vap telah mendaftarkan dirinya sebagai bapa kepada seorang bayi perempuan yang ditinggalkan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLUxzQmVXcVVQMGN5Y1lFdkVDc2FOMEV5MUxFR3BYbGFTdm5iVVJfWV9kQURTdWl6Q3N2WXJiUDV3aDJ5MmtSR0NzMkRzTG5mMEYyQm5BUlU2c24tV0RBbC1raktOaWdUbnJ4UDhoWExaLVhiSFEtQy1hVGV6NmJYQXZtMGFzR200bWVNY1E0aUl2TGtnTUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5d04158da5cd",
+      "title": "Ini merupakan kali pertama ablasi radiofrequency digunakan untuk merawat epilepsi yang kebal ubat.",
+      "published": "2026-12-28T06:14:25+00:00",
+      "summary": "Ini merupakan kali pertama ablasi radiofrequency digunakan untuk merawat epilepsi yang kebal ubat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEI3MmhJMlp3V1hZaVFCV3cxZkJpNkUtak1XVkUxbEY5X0pPYXlBYnFpQkFJTmNSMkZNalVNYmZNNDFJazFOdkxwa1BlNWxkQWN6OWJmdV9DWnlkUkZoRVlkOGFUTnZuYmhYVW5CMmVpaU52bHRWU0xZSWgyQWJ3eWJEU25RUkRJNnEwd0RCLUtCYUpB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "epilepsy",
+          "keyword": "epilepsi"
+        }
+      ]
+    },
+    {
+      "id": "d9e21c642fec",
+      "title": "Tekanan: Bahaya tersembunyi di sebalik tekanan harian",
+      "published": "2026-12-28T06:10:58+00:00",
+      "summary": "Tekanan: Bahaya tersembunyi di sebalik tekanan harian&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rSE0ycG05QWhjOTRtbkxpc2ZFVlpMbmZ6a1BvX1hKa1QzeU16dlRCb1BnYWp3NnhZMU0zNjFlaGRMRklTRWU0ekFhQUpiQUxDMmxzT1ZWem1TckxocTBFZk9aaHROQkRFM3p5NGY1cTNUN1Z0bGFWM3pmMElQdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9d7344442d68",
+      "title": "Seorang remaja lelaki berusia 19 tahun yang didiagnosis menghidap kanser mengatakan sesuatu yang membuat seluruh keluarganya menitiskan air mata.",
+      "published": "2026-12-28T06:10:58+00:00",
+      "summary": "Seorang remaja lelaki berusia 19 tahun yang didiagnosis menghidap kanser mengatakan sesuatu yang membuat seluruh keluarganya menitiskan air mata.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0Uta0kycXFHWDRmOVVqX1lpcDVnZUowRnU0aUtJV0JYajQyc2VIOWp5WlhCRUVNVjVUUnRTU05ZdlB5MmZkQnpPUmJDdHBKU213UHpuaXBUcE9sa3E1NVpxNnB2ME5ET09xSDNCZi1nYlFEaTIySzBWQ2t5WXRJME5Pb3ZWRUhURXlCY0Jtam9oMGt5ZXBrOE5B?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "3e6a5b7eba86",
+      "title": "Kedutan mata, pipi, dan mulut yang berterusan tidak boleh dianggap ringan sebagai tanda penyakit neurologi.",
+      "published": "2026-12-28T06:08:24+00:00",
+      "summary": "Kedutan mata, pipi, dan mulut yang berterusan tidak boleh dianggap ringan sebagai tanda penyakit neurologi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTWhFeHNxS3VBU243emtuSVpDMUlSMGJITGNzS3Jnc2U4UVFkVFVVRXN4Y1VHM2hsaWRWMzg2OU9QV3BuSW9YZzVxZV94MFVrVndZcFdNS0ZNQ2Q5UVlLX0Ffam1Ra0toYmc0c1VaeU9aNEQ2c08yNjVyeFNWeElDc0ptdkp1TEhJUnktRzJwbnVxSVctakE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8f9ccb011c81",
+      "title": "Rumah-rumah yang terletak di tengah-tengah pergunungan",
+      "published": "2026-12-28T05:24:23+00:00",
+      "summary": "Rumah-rumah yang terletak di tengah-tengah pergunungan&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13emVNdUJwd2JTMzdfOGhYbXFwWnhVeGV3eVBvc0daeUhvUXdhVkNZeTdsaEpwVGo3eVdERmRmbmNoMDluZEs1WGg4Smg4a0UxZGJ1cGpaQ0RhbUpPY3l5bU9B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2fa295d9fcea",
+      "title": "Selepas mengalami ketumbuhan seperti bunga kobis selama 4 tahun, lelaki itu terkejut apabila mendapati dia menghidap kanser di bahagian kemaluannya.",
+      "published": "2026-12-28T05:17:12+00:00",
+      "summary": "Selepas mengalami ketumbuhan seperti bunga kobis selama 4 tahun, lelaki itu terkejut apabila mendapati dia menghidap kanser di bahagian kemaluannya.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc01GaUxoWjU4OVBFS3A5U2tqQi1FeGhQMFdQaEF6bm1SX3BwNDcteXJJRmdvZnMwSGktMGZkemUxcXg0ZzloLVEyOUlXTVF1U0FndjRDRkxjekh5U1k0YWxpeHM4eUUyN0R6QnVpeDluMnJBSUl4WV9IdWNqa0lLMHR5T3J3dXNvTlV1UGd4a2MteldfQzRFRHQ4eHpvbjdjYllXbC1EcXloNlJ0cGRfZQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "2f705741f458",
+      "title": "Media camp outside Istana Pasir Pelangi in the drizzle as Anwar set to meet King over political situation - Malay Mail",
+      "published": "2026-12-28T02:56:00+00:00",
+      "summary": "Media camp outside Istana Pasir Pelangi in the drizzle as Anwar set to meet King over political situation&nbsp;&nbsp;Malay Mail",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTWZUcGdzREhlWUpCNXdOOEEwdEtXS3RSQ09UMEctTHBDVXhjMGpfOE1OSEVKVXB1blZLM1U4UTVteDJEMjRRWFpjeGNkR3BLV3Rha2RjOV9YaHlHYS1sV0dmZzF2MWJOMmk0YktpMXJlNFRZUmFwczlaWE5LVDdqX1BOcUx1aFpOYzFKZ242eUtuT1pTdnp0ekh2Sjlyd0ZxVUNXTGF2U1Z0S3JvVU1BOXI4dE16dTBzZXpHWVlkUFEtNGM5UU12MVBnVTRfZ0Y4cVZfcGdQRFFidjlUbmJTNnpCTGhIVU5yS1NBenF4NlFvWl91WnfSAfsBQVVfeXFMTVFZQnRCa0lXd0M1QkdhRklNQ3I4bk9JZ1pGa1d6QUQ4dnpMOWFEUmgyMWFXRUJoMl82YXNudGdZOWpSMHRSMHowQ21sUk9tUjZRTGdFNEYyeTFROUs5Yi1NVVBtTGxJNHdXX2Rabk13RGJQN1hReUxETlZlSFBmaWRYOG1xbmxYNnBDZXdKR0F4M2c5VDBocnNQNThJZVJXdlQyZmM4eXdvUWN5UnZ3MDZ5My1VcHBZVE9xVU5iSzItSDFDWG5Wd2hIR0tfamVWRDg2RGJVMy1CSnFuWkxFcVE0RzhCejM2TEwyOVRVbnpaUEhGblM5ajg4WUk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c5d65c2e43e8",
+      "title": "Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja | SinarPlus",
+      "published": "2026-12-28T02:29:00+00:00",
+      "summary": "Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja | SinarPlus&nbsp;&nbsp;SinarPlus",
+      "sources": [
+        {
+          "name": "SinarPlus",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYTNqcWZlZXVhT0w3aHJsUXpLZnBmRGh2aU96SXYzMjJvQzZTeU1acEJoc3lsRTVhR3N2S1oyNHVILVZKY0pOYzVMR0M3aV9uUFBxRzlzeFJVVnhNT3AxTW5CbnVkV05CUUdNeXpPTVQyRE16QTBoWnVpTDBHTnU4NmU5OTZTSndVZE11SzEyX1o5Skt6U1VRYWZMcDJ6QW9YbG11Q1lnbkJLUEM4WXdZZ05KRHVuRUJXY3Ywd0lWODVzOTFMWFllbDRMR25PMDYzVjJDdVBBLUpvY2xubjV2WWpXNVpIRHVWQ09CTGNMQWxxNlJpMTlVR0drOUdCZ01zRUHSAWRBVV95cUxQMU5rRU1WV0tpMXphUC1HbEVQVzBzR09zVWJxaTMzZVpwdHFUMmF4ZUFZeDhxU1lzS2I1a1hCdVFNRGJoOS1IU2RuOU5tSUk0LWZZRjdMWk9rdGE3SGJ6T2Z6eG53?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "ketagihan nikotin"
+        }
+      ]
     },
     {
       "id": "2b695f32678a",
@@ -82,105 +307,286 @@
       "matched_keywords": []
     },
     {
-      "id": "e54c02bb4165",
-      "title": "DBKK launches KM-Care special team to monitor haze in Kayu Madang - TV Sabah News",
-      "published": "2026-12-27T15:28:07+00:00",
-      "summary": "DBKK launches KM-Care special team to monitor haze in Kayu Madang&nbsp;&nbsp;TV Sabah News",
+      "id": "8b985b23cebf",
+      "title": "Body of 20-year-old man found on Tumpat riverbank, no foul play so far, say police - Malay Mail",
+      "published": "2026-12-28T00:48:00+00:00",
+      "summary": "Body of 20-year-old man found on Tumpat riverbank, no foul play so far, say police&nbsp;&nbsp;Malay Mail",
       "sources": [
         {
-          "name": "TV Sabah News",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWI1WG0yU0dRN1dwa0dWX2Z2UXJ4TFZLalpfaEdmSndUem1aYXg5XzlkV0EwSlhYSHJJeU40WnJPaElfYVVYQW5BdU1TVjY2TWpUVi0tMXNuQ096RkJUY1pvejE2LWxUMU1BUXM0R0JGclNfV3RlZEd0MmRXNUZfYmUzWmw0MVJ4UDZ3cl92b1dBMWFh?oc=5"
+          "name": "Malay Mail",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaUNXdnY1ZXZVOXJuVk9zQXhDT3pRQ0htN2JjVFRkVjM3Mm1JY0ZWM3REdlYyd21oSExuRjNrLUlVVFVIM0E3d1BpS3JRbUZwdmZid2kwOGhGWGtlam1Na1JPZEJnbTZGdVI5anpZOWVyR013N3F4dzhkMGxUcDMwZE9lRktKNGlJaGRkd3VMZFByRTE5OWtWeUYxV1I2QlFucnhJUHNCeDh4UE5kU3dyRmYwWUdycVdZQzBTMXRXd3hkbUIwTmpKTkFaVHRsR2dJb0pUVtIB2gFBVV95cUxNQmZWUzRNcGxFZ1pwbm80QTNwWkdDVm51b3NUN0xQb0NycG13enhKRHVUSHhuaG5LaGtMa1k5QXdYSnp4Mmd2MWtLd2gwak9mRmhsam1ieVNjTHdZTzVKQlB5c0ZWTXZ6ODBubkR1amE1MDFNeVIybktxV0JPSUYxSTNjUmIzSzcxN0QtSGp2Rlk3eHlCbjdUbkdXWjhQeGdHMTlSTG8zTk9JR2RvVTlOQm5XTDZPRHVWMDlHZkFyNC1oSWpXRy0xUUo1YVo2ZHBxYTZfYUVaMV9nQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "93ff570291ac",
-      "title": "100 arrested, 31 police injured in Israel’s anti-govt riots - Free Malaysia Today",
-      "published": "2026-12-27T11:50:00+00:00",
-      "summary": "100 arrested, 31 police injured in Israel’s anti-govt riots&nbsp;&nbsp;Free Malaysia Today",
+      "id": "1c4856d86f61",
+      "title": "Penganjur Konsert Dongker Berdepan Siasatan Polis Aspek Keselamatan Dan Kesesakan - Demi Rakyat Channel",
+      "published": "2026-12-28T00:14:50+00:00",
+      "summary": "Penganjur Konsert Dongker Berdepan Siasatan Polis Aspek Keselamatan Dan Kesesakan&nbsp;&nbsp;Demi Rakyat Channel",
       "sources": [
         {
-          "name": "Free Malaysia Today",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXRSZW0wMnQzSWJoaHNHazdiOHRhZnZXRkt5ZVBzeXNRbUdjN3k5RmdEVXBmQm92LWtQdTFFLTJpb1dRVDlTQ1Nid0ZOTzhjT19Zd2JITnVOLXFBQkVzOWFocF85bU9NVUxZQW5wSUk2YzU1RHNyLTVUYjNrS0dVSUw5VnozNVJLdWxHSWJOT3FjRExwNHhfNmJsckoxNm95QldBOWtGYmJZSG9IUGlBU0xWOGVjNHplMlpDUTNHV0loZ2c?oc=5"
+          "name": "Demi Rakyat Channel",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTVqQ1FUTFRaMGZvWUtzRkhrMDNqTXFpTDNnLWhIVUhEOVljeGw4UFJ3QTFOMU9oMmFDX2tkWnhmbGtQR2JqX2lNOUNDY0ZGeWFId3F6Zy15cF9qWGxBaVhxem9qVEM2NWVkemI4VkRVclgtTzAtc0haMkJyUnhwOS0talVLb01HMEt0eGlvUmFOQnQtS0dvZkgzUDFOTmlRR2pzOWM0YTEyQTVxVmpVWE9lOUoxeFozNnA0?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "7106e28698da",
-      "title": "Aliff Syukri Anggap Bikin Podcast Sekadar Hobi & Tidak Perlu Untuk Serius",
-      "published": "2026-12-27T08:54:30+00:00",
-      "summary": "Aliff Syukri Anggap Bikin Podcast Sekadar Hobi & Tidak Perlu Untuk Serius&nbsp;&nbsp;Budiey",
+      "id": "ee068ce92dcc",
+      "title": "Saat jiwa mereka memerlukan sokongan - Portal Berita RTM",
+      "published": "2026-12-27T23:31:54+00:00",
+      "summary": "Saat jiwa mereka memerlukan sokongan&nbsp;&nbsp;Portal Berita RTM",
       "sources": [
         {
-          "name": "Budiey",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHY0NE12a3dkbmRIVnRXMzNISUlfLVFHcGF5cFpUN3BvcnRMdmlnX2RvWDI4dTdKTERfalM4Rm5zQ3ZWVzRkeEJzQlVsUGpiTFNteGZJalFYczZzd08yLXA4THdZSUxCMjUzTmt5UHdvOHgzNk1jZlpfc2lwOUpLRHhMRW1fOFhDUkJlc0lQaURKYnZ6SnZNN1VXcw?oc=5"
+          "name": "Portal Berita RTM",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0pRakJiaElmUUJQVTJRMFFoQlV2R3lrVEVBbnl6OTQ5LVVsVHJVRWZ5X25PZWpBa3kxVzgyWWk0Sm1XYXZfbzJjUmxrN0RMMzNWelpIWVk3WmozMHlob0pDaVZyZ3NfYTJYRHV0UXBoOWx3WFhuMDFKMXItejVnUG1MUGUxNU8zdmRhSW5xWVVOM3ZrWmlQbUM1UFQ1N3dHcENUVFZYb3I5WElGb0lPYk5hc0ZwSzl4VVVYdV9kRXpvRFhWeFc4?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "085350899561",
-      "title": "Kota Kinabalu air quality very unhealthy, landfill fire enters 11th day - Free Malaysia Today",
-      "published": "2026-12-26T09:49:00+00:00",
-      "summary": "Kota Kinabalu air quality very unhealthy, landfill fire enters 11th day&nbsp;&nbsp;Free Malaysia Today",
-      "sources": [
-        {
-          "name": "Free Malaysia Today",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbkdYME13aG9wS19ZMndlNHAxZUdpTUNocW1zek40aDVXaWRNbnpHdVhFQnJ2TUYyN25Va1ZJMGtQWmRqZjd5NFJTamNteF9xZzlLTmhXTnd0SDBZbEVENzlMSmJYUGIzWWZHT0hMbWJ2ZERwZ2xGS1cwVGVseGlWWm9iTl9GMGhzanNHbUwzbXBPM0hBUk9ma0JHZzQyWmY1d1M3NjBZa1ktNHF1Q0w4SDBLbHIzYkFENXpkeGhfNDdneVpOUDVaT2ZtNA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "61cfbe3ed2e9",
-      "title": "Sebab-sebab mengapa anda masih mempunyai kelemumur walaupun anda mandi secara berkala.",
-      "published": "2026-12-26T04:19:45+00:00",
-      "summary": "Sebab-sebab mengapa anda masih mempunyai kelemumur walaupun anda mandi secara berkala.&nbsp;&nbsp;Vietnam.vn",
+      "id": "32ec9feb8364",
+      "title": "Lelaki itu menyangka goutnya telah kambuh semula, dan terkejut apabila mendapati dia menghidap leukemia.",
+      "published": "2026-12-27T16:05:30+00:00",
+      "summary": "Lelaki itu menyangka goutnya telah kambuh semula, dan terkejut apabila mendapati dia menghidap leukemia.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WN1MzcnppVW1ZSDBrNmVHb01CS3lhMVpVUHFySWotNmJFMUtfZEJXM2JEcnFSOVpnTnQya09hMGpKc1M3ZjVIV1AycnplbmlkclVLRU52N3paM1BHZktQYnVyQlJER3A5bDJBNFZ2UXgwVm8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzJHTmFLWEtKQWFjV1JIbFlxRUxVQVRSM0NBMDlxRURJX0VFc1Y0MkxQSElEVUlDZnk2bkdHSGNpT0hXSFVuT1BsckJHd2hUb1ZVNlNjdmQzRm1HdUpQZFRKX081TjRLSm5UM3lLZGUxQ0g4WFZzTGZlbldYcGNKZnM0Z0NOWkx1SWp1X0VFRzRudDhKRDY5YXlyRTNPcTA?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "af4f791927a4",
-      "title": "Podcast dikritik hebat, Aliff Syukri padam episod Kak Liza - Harian Metro",
-      "published": "2026-12-25T09:17:00+00:00",
-      "summary": "Podcast dikritik hebat, Aliff Syukri padam episod Kak Liza&nbsp;&nbsp;Harian Metro",
+      "id": "447630181718",
+      "title": "Polis panggil penganjur konsert 'Dongker: Melankolia' - Astro Awani",
+      "published": "2026-12-27T15:40:52+00:00",
+      "summary": "Polis panggil penganjur konsert 'Dongker: Melankolia'&nbsp;&nbsp;Astro Awani",
       "sources": [
         {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdnB0YWl5Yk45OWgtb2RjRDVON0RfOVN0cjlBM090Mi13RndBVkNiOTVpRzllVDBpeVFIaUJ2TzVVendrSlBYOXJFNzJIc1VEMlA4cl9yeV8tQzVGc0J1U0RkNWdMOWljS1MzU1NWUFhROEVETExJajJPcU45bW5HVVAtVEdHWEl2YVgzX2JlRHFzRktNNHhHbjF1UE1iSDRDYU1TTHNFcmdvd3ZNOVBmajFB0gG3AUFVX3lxTE00SEROSFFrMUl4MG15UkRidlA5eHliSFRRa19IZVYxcXVaeFdzTll0NkRKbm9pRVQtTFJLOC13ZlRSV0FxSmd3THliOWVua0d3ZEVRbE4wMFJESnRDVkRsb09qX25yTGZKNjVDVm5JV3FROHJVWUxhWk9PU2ZodmZTdnRQbVl5SmdZdmF4dlBpV1ltaUJkRElrSTlSWDl4UnhFU3BRTUxjUGxLVkQ0LXhQUk5yZVhncw?oc=5"
+          "name": "Astro Awani",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM0ZTQjdnckJWOXRYa0E2aEFEeUdmODVndFljMmxlaEtOOE1lQkhDMDJMUXZVU0I5dnh3Q1hQancwSERoSlVvVUVwWTdVa3N2ZC1hTWtiM3R4azc0WExlWUk2N3RNSjQ0eWNTVEw4RzBaTUZrM3Jib1duSkxWUVhIWXo3VFJXaEJlQU9N?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "dd15bac20b55",
-      "title": "Hanya Mahu Jadi Diri Sendiri, Aliff Syukri Ulas Isu Podcast Dengan Liza Teluk Intan – “Saya Bukanlah Pengacara Profesional…”",
-      "published": "2026-12-25T06:18:00+00:00",
-      "summary": "Hanya Mahu Jadi Diri Sendiri, Aliff Syukri Ulas Isu Podcast Dengan Liza Teluk Intan – “Saya Bukanlah Pengacara Profesional…”&nbsp;&nbsp;Gempak",
-      "sources": [
-        {
-          "name": "Gempak",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVExsa0JHYmtBR2tkR3o4VjdEOHF0RG42Wm9DUzY4NEFTT0VHMUhua3BDVHNhNlFWTk42ZXQyUjR1aXFiRk9tbmpIX0FHTThVajRCbDBrbU4tSTN2WDBIUE40dU1PQjBUUmVKRGhBTk9PUHpTZUVNNGZJUGZMNXc4N1JJcy0tU1VPdDAzVk53QXZ0Tjk2eFF4N0pUb1ZyNlIwX1pGWlp5VlZTS1lKekJieVMzU25RRW5hQTF2cl9rTXk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7139d178b453",
-      "title": "Imbasan 2026: 12 tragedi menggemparkan negara",
-      "published": "2026-12-25T01:06:30+00:00",
-      "summary": "Imbasan 2026: 12 tragedi menggemparkan negara&nbsp;&nbsp;MalaysiaGazette",
+      "id": "3c14cde16a77",
+      "title": "Gagal kawal pengunjung, polis panggil penganjur konsert Dongker beri penjelasan",
+      "published": "2026-12-27T12:30:22+00:00",
+      "summary": "Gagal kawal pengunjung, polis panggil penganjur konsert Dongker beri penjelasan&nbsp;&nbsp;MalaysiaGazette",
       "sources": [
         {
           "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS0R5eXd6TDJQeWZEcTFNLUhsYkRKU1Nhbk81aGRYaUFuX0FMMFdacVNGSXlYdS03OVRydGpYZW44S1pGWW1WOGtMYk9ucHNqYnJYS0IwWkw4UTgwM1dxQ3JNMFF1am9tc1VkRk9aSmtGNl9MMFE3UTdoLUg1N1JzdWd0QXFSSDI1VTVYcw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYnlIdWR2dmpRYXhzUnpoZnNGSW5aZHlLcGhJcmU2UGcxd1phVlNZOUlYZ3JKODJBMXZlWDRTb3dCbVcwTHhORW1ILTdmQjFaZnQ4MGZPLThEb2gxbGZiUW1Zd1RhRTROUFd1RWo4YU5WeVl3UkZwbExIYVRDck9PVkdFbkdVbXFjdi1xb09OVjdYaWRGWmRuSWlrcTQzS3JXRFpLWFFPX0VYQWNxRVRSMzRZdWJ4VU9MLWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f1665be5e5a2",
+      "title": "Bukan Wang, Tapi Beras dan Buku! Dongker Bawa Misi Solidariti Ke Kuala Lumpur",
+      "published": "2026-12-27T12:01:00+00:00",
+      "summary": "Bukan Wang, Tapi Beras dan Buku! Dongker Bawa Misi Solidariti Ke Kuala Lumpur&nbsp;&nbsp;Gempak",
+      "sources": [
+        {
+          "name": "Gempak",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2plMkh1X3BCRW1BemhKQ3B1dUx6NnFPZHdFRGF6RFQ2OUtwdjlTWVBMcXU3UzFYcG1meGtJMmdGc1V4VVYtdDlKMWVyaDNsNGNJN2JxR21aNm9hcVlrbjRmRDVITklZY0tsaUkyUkkxVXhhVHpKSUppOXAyM0NoVXNFd2lWUTZmbTBTU1E3dXJCc0dyUnVSNVQ5OW5qTHBEcGpr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e4bccfbb5221",
+      "title": "Polis hentikan konsert ‘Dongker’, ada pengunjung panjat struktur jambatan - Kosmo Online",
+      "published": "2026-12-27T10:12:00+00:00",
+      "summary": "Polis hentikan konsert ‘Dongker’, ada pengunjung panjat struktur jambatan&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzNlcEluTWY4Vm9hTlk0MUhHTkhGc1VKaEhMTFFTM1h6T09OR1lwcWVUTl9fY0F5bzNfam1Yd0xiT2VxYmlSTkp0RWdfaWlvOHdNMzh0ZXJsbFZ5SGhIaHA5bnU3NjRFeTZLTDRZY2RSUE05TXYxako2LVBlYmRDeUlLaUlfYTUxam5HejVLUkl4WFZRb01QY1F3OVpnS2NGc3ZqSjdNS29hcDQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f73d5e834366",
+      "title": "Pengunjung panjat jambatan, polis arah konsert Dongker Melankolia dihentikan | Sinar Harian - Sinar Harian",
+      "published": "2026-12-27T09:28:00+00:00",
+      "summary": "Pengunjung panjat jambatan, polis arah konsert Dongker Melankolia dihentikan | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWVU1OF9JcWpoWWs0WlU0eEJOQ2ZpRVVSYnRiZWxJQllhRmtQeWZ0aW1INFlUbjFaTG9oRWRENms0M3ROMm9BQTRaVWtkWGpydkVEUzNVMGIxSGVhVzRkbGZWUzFuQVdzQ0ZZZEdKUUV6QXlVTklCem1mellaLTRKYkZqM1hGUTJpMnBfaEV3eWpoN1JQWnRscW5WQWdBdGJmMjA3MGxueHJhd3ZVcUhOUVYtQ1BVRjJIbm9NekxhVlFjNWkxSHp4Q2RuZWMyMHRV0gFcQVVfeXFMT0NQLUhQdXBra3hVZlJqOE5Oa3pxejZrNGFONG9oNmlldF9henQ0WTdqM1haWS1sYWVCMUlmUlJvYl9MZ2ZHYno5ZllRYWFULWdFaUp5c2pMWnNiQUw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f73406631488",
+      "title": "Polis henti konsert 'Dongker' di Jalan Parlimen, kesesakan lalu lintas, risiko keselamatan pengunjung antara punca - Berita Harian",
+      "published": "2026-12-27T09:20:30+00:00",
+      "summary": "Polis henti konsert 'Dongker' di Jalan Parlimen, kesesakan lalu lintas, risiko keselamatan pengunjung antara punca&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZHh1SjNkeU9sNFJwaTlfN3pRWWZmOXZnYnQxUnYzZW52ZnF6ZXgzZWRZN2gyRHE5Ym1IVGtvSkJXMjJRdVh5TkUwWEEwRTktdnI5a1puUno0ZjEwY25ZbUhtQV9LSmVlb3ZmNDRtUHJyclQyMWRJSHFBN3lpUTVzMUlWbTFQTExxN0ctMmtsQjRob1pwRTV5ZTVSNEcwSjBQS3lvbFNZUS0tMEgzYTJUdW9YQUJQOGZ5dkpaWTlXOENTU2fSAcMBQVVfeXFMT2R4dUozZHlPbDRScGk5Xzd6UVlmZjl2Z2J0MVJ2M2VudmZxemV4M2VkWTdoMkRxOWJtSFRrb0pCVzIyUXVYeU5FMFhBMEU5LXZyOWtablJ6NGYxMGNuWW1IbUFfS0plZW92ZjQ0bVBycnJUMjFkSUhxQTd5aVE1czFJVm0xUExMcTdHLTJrbEI0aG9acEU1eWU1UjRHMEowUEt5b2xTWVEtLTBIM2EyVHVvWEFCUDhmeXZKWlk5VzhDU1Nn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b287a319ebb6",
+      "title": "Hebat anak doktor pakar! Tak sia-sia belajar CPR, pelajar Tingkatan 3 berjaya selamatkan rakan kena serangan jantung",
+      "published": "2026-12-27T03:02:00+00:00",
+      "summary": "Hebat anak doktor pakar! Tak sia-sia belajar CPR, pelajar Tingkatan 3 berjaya selamatkan rakan kena serangan jantung&nbsp;&nbsp;mStar",
+      "sources": [
+        {
+          "name": "mStar",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYTBMM2RyUnRzd0ZhMFlIVXFJZzc0cVAwMUpfMTlZdGxLOXU2cnBoLWVDUFNtN205N3hQa2pDOGFpY0s0d0FhXzM1aW9BM0x4bHhiVHozcF9OMTN2Vm9udVNLUnhhZjVLeTNVVDl1R0NheloxYmVLcWFITDZ6S050cDZkY1VpVXhDYXJMLXBOYXVNdXdmWGg3RlVwZkdsR3FSblYwNFR3U3RDVkpFZlVqamVmVHdjRWZ1MXBKWi1oQUt5c21BQ1BHbGVKTVVjOXN4c0cwV3MzbHVLTzFJREM4TTFKaWUxX1pTeVY1d0M3cFFVZ1RhbUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0096cc5d0c85",
+      "title": "Doktor itu tersilap menganggapnya sebagai konjunktivitis biasa, lalu memberi amaran tentang risiko ulser kornea.",
+      "published": "2026-12-27T01:35:25+00:00",
+      "summary": "Doktor itu tersilap menganggapnya sebagai konjunktivitis biasa, lalu memberi amaran tentang risiko ulser kornea.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM21KeXJQUzI5cHBYcEtaUklxUFlNYTdNbDZtT3ZqUU9VbWtGYVphQnRHc05sY0RpVWE0RWJXM2tXWm1rSXRza0J5ZW01QWtIeXFIUExmUDVoeVUzS0d5N25tWnBRZVFhSXRYbm1KbzlkdVJjVWRlaVJ0b2NDTkE1YUdzOEVDWnpaQUlXSmFzUlFQbmZjMHRjeQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "conjunctivitis",
+          "keyword": "Konjunktivitis"
+        }
+      ]
+    },
+    {
+      "id": "fb7202695eef",
+      "title": "Ahli Parlimen Terengganu Gesa Putrajaya Bertindak Tegas Isu Rohingya, Bawa ke Parlimen",
+      "published": "2026-12-26T22:49:25+00:00",
+      "summary": "Ahli Parlimen Terengganu Gesa Putrajaya Bertindak Tegas Isu Rohingya, Bawa ke Parlimen&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjMzVzF1aE91ZV9WVWw5a2ZRUkZndU10QTV4S1MxS0pHTWpDSUNrM0VIY3I3emRDU0JHZEd1WDB3YnFyWWs3aDY0Ui1Ib2VNRHJRRnZqWTNNZTRVYVJwZTdQN0k1dFBUa1N2TVZLY1NFU0k1aExWVmM5U2lndnNTcGM1QmpzMHNydUFvaG1oWHd5TEZESEJzMXJ3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d4c4b3a3142d",
+      "title": "Dia melaksanakan larangan menjual produk tembakau kepada mereka yang lahir selepas 2009.",
+      "published": "2026-12-26T13:26:26+00:00",
+      "summary": "Dia melaksanakan larangan menjual produk tembakau kepada mereka yang lahir selepas 2009.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0F2WV9aZ05Zam5EZ3V5MUZXQkFHWHQyYV9jSm41WlY2N0hybnNVTE5kajJhXzFBQ2RZV0ZiT29uRVNoaUo3V2ZYanBGOWpjaW9fdk85YUFDbEpYY0xYa1FZQnBaNWVVQWdnd29kc3R1bFhxNHdXV0RQbGZfMHV1U2lCWHJJSTRFZElPdk5oaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e56496b41163",
+      "title": "Orang ramai kena ‘prank’, percaya penerjun melekat - Kosmo Online",
+      "published": "2026-12-26T10:34:00+00:00",
+      "summary": "Orang ramai kena ‘prank’, percaya penerjun melekat&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN0NfS3pvc2dxbk5Db21rVGN3TUowQzBTbWZKczl0QloyVjFmeXk4WGRubnRpOWlEeEkxcjlZbjBzVUdKRXpGdHcwRWo3bDhBcUFXUGM5ekZpYkNOZm5NajIydVJTbHZ2ZUVvVlplQzVqUEpXRkI1X2RjUGJ6QVJZckpkU2xqM2RScjdDaA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9bada86be4d1",
+      "title": "Sekadar mahu melihat dunia dari tingkap van, impian Biana akhirnya tertunai - Free Malaysia Today",
+      "published": "2026-12-25T15:00:00+00:00",
+      "summary": "Sekadar mahu melihat dunia dari tingkap van, impian Biana akhirnya tertunai&nbsp;&nbsp;Free Malaysia Today",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY0wxdkVuVndfbmIxdndlSFN0b3dPRTBUTEU3Ql9ueGVRUVFVS2tGX3k4QUcxSjBCM2FYQ1QtZ0hzeTRLclBNM2hXaWFqT2lfTWZXWDBwYkpOem1LZWdPV3R6R1JsLVNuSEZKSWJjS3ZvODJjTFROWWFSSXV2UU5DVlBYMHhsZ25zY05zSWo5azlxUU4ybUowVW03Ymp2aUc5QjNuWi1SOWpKRE1mSGhkWEVuTzUtVGRCNjhGNmktZ2NKRWxnVS1KdWVuUVhBX25yTFpBUVlveXB2RXZt?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "271dd36abd75",
+      "title": "'Seminggu halaman rumah dinaiki air' - Penduduk resah benteng pecah | Sinar Harian - Sinar Harian",
+      "published": "2026-12-25T10:25:00+00:00",
+      "summary": "'Seminggu halaman rumah dinaiki air' - Penduduk resah benteng pecah | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZWpqbzIwTV9NdGFwZUhqRnB0TENIMDIwZl84VkgtX3Bwc3FKbFMtbmliYnpPSTJhdjF4QWcwMFBSaGEyMWZmcWZOZGx3eG80N05DWm9xbmhQUVBvVUhZTUNwTmxMQ2c0OTVBclc3T1RDcloxYTRzeWE1OUtOTkd2MjdKenprSzBpMDYxTGVlTTBhSmpkb0owZGVyNzdKdEFZZVpnSXVQR0JIRzF2QjRXanN3YzFMUm5CSFFpemQxWXnSAVxBVV95cUxNbDdCN0UwOExUNEVRREtjN2ktcllzUEMtcHpfSWRXSFNBb29aQ1E0WjhqWnNOSmFkLVRLa3R1SEFwVzZlT0JZNXJrU2E3Yk43UF82U2ZSTWJJSEVsQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "552ab9888597",
+      "title": "Lelah Digital: Cabaran Kesihatan Mental Dan Kesejahteraan Manusia Dalam Era Teknologi",
+      "published": "2026-12-25T09:30:53+00:00",
+      "summary": "Lelah Digital: Cabaran Kesihatan Mental Dan Kesejahteraan Manusia Dalam Era Teknologi&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVJBUHdPb05xb3llVkJQTGo2V2J3RlZTZlFnR0hWN2lPSXlrRWNPT1B5QWNqNTBRV2pzalAwQ0dqcHVDV3N5N1N0SHZqaFB5NnRXOU9WdkFTM1RxRUlLUXF1X0M2OG9yejY4eXU3RVpJbTNqNTFUc2Mtb3dHaWEzQURZamhHbFFFZmE5QmlsR1I5UGJtWmd2dGRSZ2NEb2JNek5QMjRKNUpHQU9Yb052MktLeHpYdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "lelah"
+        }
+      ]
+    },
+    {
+      "id": "62ba4e55774c",
+      "title": "Pelajar jadi wira, selamatkan rakan dengan CPR selama 10 minit - Harian Metro",
+      "published": "2026-12-25T07:08:45+00:00",
+      "summary": "Pelajar jadi wira, selamatkan rakan dengan CPR selama 10 minit&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdmJaVmdrYWtybXJ4MG9MT0lQQ3BIY0huZ1g5a3dXX1BtUFllUW9hR2pvMGk4dENaY05oNW84MzlrZE1Wdm5YcUYtczNSc0Y3YkpZV2hBOEdCZ0xDeWJqY0tEUUIwQmMyYS04QnVFZTRFVkZkalc0TFdSYXBQZlRlSzBsei1oMlNtR1VoNUxpTTNRR2Y5VGtEY3JPd2JkeTF2YldxUU9PQUpCWUpOWTkzaFZ1S282QdIBuwFBVV95cUxPZEZlTE9iYUJ2aXR5ZmNzUjVXTmcyUjdxT29ETml2bzFyel8zNm1ZcFdWNG50eTd0QTBhN2VFQ0ViZThYaTZDV1MxbGNRX0U4ZlpkWHZfNjBPekRab1IxZUZMVllDN3VpakJ0VVhNanFGOXdtWkZWOTVEZVItUlRfdzMtemtmZ1NFazJQYkdWLWQ2S2VLWDRSc0UtOFhIUzdfVnZTXzMxa0l0bHNBN1lTWTRiNmVGMUxDd19B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5021f74fc6ad",
+      "title": "Pasaran saham susut lebih 34 mata, aliran wang paradoks menjelang 2027.",
+      "published": "2026-12-25T02:52:31+00:00",
+      "summary": "Pasaran saham susut lebih 34 mata, aliran wang paradoks menjelang 2027.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMkNiaXNrdVdYTUV3R1dHa0pza3g2U1NIX2dweDZSZnk4RmN6b19nMGV4QXEzLUI0aFFIVE0zOUsxT1JUYTVpLVBEWUNQV1pTNWlpRG11dDJkcVZoWW1ZaS11S2k0UDRodDJkR1A1cjVvOVBYZ29vcDc0SWRReFhKaU82WFQyX19SeElEMElBRWJZR1FpNktCcQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d9eb2cadb8a0",
+      "title": "Berjaga 36 jam siapkan roti, pengusaha bakeri kena strok - Harian Metro",
+      "published": "2026-12-25T02:16:12+00:00",
+      "summary": "Berjaga 36 jam siapkan roti, pengusaha bakeri kena strok&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFpud2kwZUs5V3l2RzVBMEhkWkluNEk5eHp3T1MwSTN0NEtfRVh2R1JRQ2RYeFlqaFJfeUJCeUpsSUJjeDNCZ3BOZ0lWWGEwU1dWQ3B4OUJkQUVKaEE0b0FtMWdDNXhkaEpzOHZ4b1llUmZ3TGJwaUtoMUFidUlDOXByWngxNGk5S1ptUlh4NU5GcTFtUnJDakVqNDVyOUNiTVlPWlAxaXNzZ9IBrwFBVV95cUxNa2NwUnJpM3E3RlpFVExzMWxldm55bDJDTFVPY3JVc2thTmVWSmtFR0w4cE1hX01uWkVqTnZjUW9sbm1naV84eWptZHB3dHlFb3ZHYVJhQ19LYTRGdjNLeHRaM2VaRzQ5YUdfcURpNGJVMTIwMGN2MVZaM2R2clJOd1doOFZEYlZBMFJzWDZycFVhamdZSFV5RksxT2xNclJOMUx1X2dpTDRMRGlwQVFj?oc=5"
         }
       ],
       "matched_keywords": []
@@ -194,6 +600,45 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/muslim-medical-group-admits-female-circumcision-has-no-health-benefits/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cf57e6b5b9bd",
+      "title": "Vaksin Covid-19 masih berkesan cegah komplikasi",
+      "published": "2026-12-24T10:14:24+00:00",
+      "summary": "Vaksin Covid-19 masih berkesan cegah komplikasi&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLXVtRWVValVSbXdWcTFJZTU3a1ZWVUsxQ3J5amN6M1dydG1qRTRtT1d2OGFOLXJjdUFtNHU0WV9TTVJwa0c2OHVxU29KOVMybGhtalJoaGRrZE9YOEpaS1Y2dmhmb0RTZ3Vfa3BDMG03NlZfMHh6M2dFNDVxUXFxclpqdmNWbFlqSnN5NFhLSG1jdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2d892dcee9dd",
+      "title": "Van Dijk diragui, Liverpool berdepan krisis pertahanan - Harian Metro",
+      "published": "2026-12-24T09:11:05+00:00",
+      "summary": "Van Dijk diragui, Liverpool berdepan krisis pertahanan&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOczQ2czIxNk9CemZubE5NeVlOT09iTTJua2d3ZEFHWm5scmFGVnF4Q2xoNFFfZ3I3dmpESG9JMC0zOFAyR1J0V0ZNX1VVelhpNHkwM3JnUnVLbkRGQWVjWUY4TnhpUWFXOWJIbE1TOGtJb3J5eGlDT1FHT3Jkd2NpOUd2LUxRVVlNSGtiT0NvYmN4R2U3Q0pxTzdkT1VTYUplRVEtbXJvdEFkeG9UZzRNRF9B0gG3AUFVX3lxTFB0Y2huTm9nUE1Xa2xfRDcxbGVPbXdJS1d2NmdSbjl6OXRrWC1DOHpmNXRHSndzOGNSX2MzdHBGVFNPeV82bHJ2SXhXYUJJMDZCWnlCSVV2VGpFTDJqSEk2NW50SWtYa2NieHZMQlJDNDlESkNLcndNOXJ0ZjQxbHBTeVdHdEhuZUdYM19NLUZJbWxBVkN6MTJqV25VYTNwc2ZxZUVJWEFlbTlyZXpUTzlqN01KLUoxcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0d3f916710a0",
+      "title": "Makin Kurus, Penampilan Terkini Shuk Sahar Curi Perhatian Netizen",
+      "published": "2026-12-24T08:54:38+00:00",
+      "summary": "Makin Kurus, Penampilan Terkini Shuk Sahar Curi Perhatian Netizen&nbsp;&nbsp;Budiey",
+      "sources": [
+        {
+          "name": "Budiey",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb0k4dzlvMk05VlZlVENfSTdjRDRtdmk4cEtsc0NheGk3M2xrNmdmTEZzMXY1ejcwZGFQRzM5R295SGJiX052WkJBUjFDbmZWclJ6VEZ1UG1Ca0tQejY3dUFuNldUUmJBMTF0Zng1NHlYOXZid2ZQeDhQdHVOQ1VYZFpaUnllSmZNdERLMUkxNGd0QQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -251,25 +696,6 @@
       "matched_keywords": []
     },
     {
-      "id": "dbf8a5858839",
-      "title": "TMJ fires up JDT with 'unleash hell' message before Selangor win - NST Online",
-      "published": "2026-12-24T03:59:56+00:00",
-      "summary": "TMJ fires up JDT with 'unleash hell' message before Selangor win&nbsp;&nbsp;NST Online",
-      "sources": [
-        {
-          "name": "NST Online",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM25DS2FDSWJCc3VGclRDYnVIV3pXQjJhSnlseVN0Q3lZclFuZzNJdW43cFJpS1lqWktpS2xHbHM2anh6RVVKSnB1Z0NGeUlNeDZLbW9FWDBEbHJMdzNoSzhRLTJtTjVENFZLOVJwVFl2Z1VWUzVTaHlYUk5fdnNEZVR0S3BpSXYxMUgwMm90bldKVkdhOU9DRlRrcklKU2JSd0pKWNIBqgFBVV95cUxNbGtodzdkcXk3dTRRb1pkQnU2bkJsalZoZXlqRTN4aEEydUpRX1NYVUpxd2lSRFp6RWk2dU9MdVZ4cTBJcnpuTHA2Wi1fQTJ6akdyQ1lfSGxxYjRJOV9aTmFJc1o2SUpUNlRfY2lZRnZTQ1RJQTlKeEZncDRtYV9qaFhFYUViZEE2WWl4UVVaWjVnZmtDN1JVc2x1SkVQZkVJbVlKYU5EdEZhUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES"
-        }
-      ]
-    },
-    {
       "id": "f463adae96d1",
       "title": "Doctors Must Provide Non-Judgemental Care To LGBTIQA+ Patients: MMC",
       "published": "2026-12-24T03:00:00+00:00",
@@ -296,6 +722,129 @@
       "matched_keywords": []
     },
     {
+      "id": "f63941daa85d",
+      "title": "Vaksin COVID-19 masih berkesan: WHO - BERITA Mediacorp",
+      "published": "2026-12-24T01:56:40+00:00",
+      "summary": "Vaksin COVID-19 masih berkesan: WHO&nbsp;&nbsp;BERITA Mediacorp",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPckhRRnZFYzY3dzJZMjZEOFZNSUl0N3ZuMVlPU0NsLUFZenpEX2ZPeERQZS00a2MxYXE1VjgySWNfendDLUF5eTZHT1FhekgwX19XNDlySDNkQXk5UmE4S0pMMjhsaTJ5VHJPMG9XRFp2cnloVExzYUpDN1BpSm1LTEF3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d6cb3e0e9ee4",
+      "title": "Kolam Renang Berbau Klorin Terlalu Kuat? Rupanya Ini Punca Yang Ramai Tak Tahu - Siakap Keli",
+      "published": "2026-12-24T00:15:28+00:00",
+      "summary": "Kolam Renang Berbau Klorin Terlalu Kuat? Rupanya Ini Punca Yang Ramai Tak Tahu&nbsp;&nbsp;Siakap Keli",
+      "sources": [
+        {
+          "name": "Siakap Keli",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wX3MySS12bnRwQVJKZ2I2Rkx1TDUyQlRvSXNSV2ZLSWo2a3F5NmJpWWdGaVp6VENpdnRJMkZmVDZFb01iOGlCT1Y1Q2xTaktlbXlJSnEtdFlEZkdQdkZwR29ablRZc0o4aTg0YTJ5TkpuRTJRWmEw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "449ec7f7fa44",
+      "title": "Review MMC Prohibition Against Female Circumcision, Says I",
+      "published": "2026-12-23T07:48:00+00:00",
+      "summary": "Without providing scientific evidence on the health benefits of female circumcision, I-Medik calls for a review of MMC's prohibition against doctors from performing the procedure, saying the review process should involve fatwa institutions. The post Review MMC Prohibition Against Female Circumcision, Says I-Medik appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/review-mmc-prohibition-against-female-circumcision-says-i-medik/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2919612ed416",
+      "title": "Bimbang tertuduh larikan diri, jaminan remaja Bangladesh digandakan kepada RM30,000",
+      "published": "2026-12-23T05:18:00+00:00",
+      "summary": "Bimbang tertuduh larikan diri, jaminan remaja Bangladesh digandakan kepada RM30,000&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTZpNXRIR25jdkl5RlFiZk5PdlBfZkNfaG12ZVVyYzZfZU1xR0FINVY1elA0SVlTbUU2VFlpVy1qU2JFbVdicVVmcGcweks0aVB0SUpEM0FJb2NBb3R5UFVBRmNqS01kYVdwU2xYdXRsSjAyeC1YaF9ibHJoN1VfUkd1c2RLdEF3MWJrOTRLd1RCVGFmN0FjRS1zNlBOdEtNVURmYzE4eWtJekJYb1ZRcW96VC1NUUU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e0af01af9e5f",
+      "title": "Negara bukan milik individu atau parti, elak ekonomi negara dan rakyat jadi mangsa - Harapan Daily",
+      "published": "2026-12-22T04:50:00+00:00",
+      "summary": "Negara bukan milik individu atau parti, elak ekonomi negara dan rakyat jadi mangsa&nbsp;&nbsp;Harapan Daily",
+      "sources": [
+        {
+          "name": "Harapan Daily",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdERUcFh4Y1UySm1NcERoSkRuZ1B5bWhvWlZrblVfSkIwMnBFMm00RUwwSkVXRnd6UFVPa1pmU2JXVExSamszd0xfUG1hMm5GUUhhUGlIdzh1VUNwQXZ2a1o5dWFJNUJic1NGSHRnZmQzZF93V2dvUEx4ckxNU0IzV0tCdFhGRVJDU2VUblM2SEJreWlVUlpvZTNiT0duTmxOTVhTM3F6RHBCNkZZMW9EYkNoQ1cxVUJYYWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0023a78dc8a2",
+      "title": "Ateynneil rebah sebelum meninggal dunia ketika menyolek rakan - Harian Metro",
+      "published": "2026-12-22T04:46:42+00:00",
+      "summary": "Ateynneil rebah sebelum meninggal dunia ketika menyolek rakan&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWpyOWhWT0d4WWZsVnZtTEp0Z3hwRkhOcklpa0Y0RHI1ZkR0V3RfOVBMZ0x0TTZ4Zzkwd3gzUVE3M0JIX0JyVDNZckp2S3I2ZWhOelRTd2pWR2ZHVGtHRWNVRUo3eHByYUxsV19QdzJjbndETkxob0ZZbG5kWmNXU3VSWlByU3Roa2R3Ni1wRllyR1M5alNxWmZ1Qk1udFduYngwWlVXdGNxdTBYUERxZER30gG3AUFVX3lxTE1VZ0hiUFBwRmNvVTZGVC1GN0MzUjRuNmowUFNvWWRIVnU1aXJsRzNOUnBzYzl6bjI5SE1jNUNJTXdhaVEyOTlMeUFHXzJ6cG0xYUtBeUhuQ0FwUDE5cF8xRHk5ck9mX1h2NkxTLXZ5UTB3WmNobGktaVc0Z05RR3N6OGtoTDk4Mklkdy11a1hoYlhfckhGU3lnMDlLNzYzUVNHdHpXWURaRGVvR0xxTkR1WFZIeUtPRQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e66bc395f284",
+      "title": "KKM Perketat Kawalan Rokok dan Vape Sitaan Cecah RM86,000 - One Tiger Arena",
+      "published": "2026-12-22T04:05:07+00:00",
+      "summary": "KKM Perketat Kawalan Rokok dan Vape Sitaan Cecah RM86,000&nbsp;&nbsp;One Tiger Arena",
+      "sources": [
+        {
+          "name": "One Tiger Arena",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONk5iNVJCRkp5Vmlkekc5YV9COGVfTmY3YjRPTlJmMTN6anhaMWtnaF9tQkdlOFhRelR5V3JTWWJzTUJnR3o1TTBoU1laanRUT2p3ekVqMktiMWh1SjY2VXJ5RzA5S1lzb0gzT0hIdS14RGRLY1U3ZkRNTXpHLVdLMGZnRFI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "44d25efb24d7",
+      "title": "RM86,324 produk merokok disita, 113 kertas siasatan dibuka - KKM - Suara Keadilan",
+      "published": "2026-12-22T01:12:24+00:00",
+      "summary": "RM86,324 produk merokok disita, 113 kertas siasatan dibuka - KKM&nbsp;&nbsp;Suara Keadilan",
+      "sources": [
+        {
+          "name": "Suara Keadilan",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZndNd0ppNVptcU5oTTRsV1FBNFV1RUxzcjVjMG1XeE9HbTZZbFY0V3pmZF9jbmx0a1h3YlBhTjVjVl90LWJ4Ri1IZ0NxMTJWLXpENENCRk1yQ2JkNUxsQUt5cWJHQ2xkdVlkNDI1OGRrMTJzc2taY3R6MlVWN19TZjdKRi1DX2dpOWFNVjhRcEJTOHNEdnhTdnBZWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dbf8a5858839",
+      "title": "TMJ fires up JDT with 'unleash hell' message before Selangor win - NST Online",
+      "published": "2026-12-24T03:59:56+00:00",
+      "summary": "TMJ fires up JDT with 'unleash hell' message before Selangor win&nbsp;&nbsp;NST Online",
+      "sources": [
+        {
+          "name": "NST Online",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM25DS2FDSWJCc3VGclRDYnVIV3pXQjJhSnlseVN0Q3lZclFuZzNJdW43cFJpS1lqWktpS2xHbHM2anh6RVVKSnB1Z0NGeUlNeDZLbW9FWDBEbHJMdzNoSzhRLTJtTjVENFZLOVJwVFl2Z1VWUzVTaHlYUk5fdnNEZVR0S3BpSXYxMUgwMm90bldKVkdhOU9DRlRrcklKU2JSd0pKWNIBqgFBVV95cUxNbGtodzdkcXk3dTRRb1pkQnU2bkJsalZoZXlqRTN4aEEydUpRX1NYVUpxd2lSRFp6RWk2dU9MdVZ4cTBJcnpuTHA2Wi1fQTJ6akdyQ1lfSGxxYjRJOV9aTmFJc1o2SUpUNlRfY2lZRnZTQ1RJQTlKeEZncDRtYV9qaFhFYUViZEE2WWl4UVVaWjVnZmtDN1JVc2x1SkVQZkVJbVlKYU5EdEZhUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES"
+        }
+      ]
+    },
+    {
       "id": "69b705f0d501",
       "title": "'Lipat baju tak siap, otak macam ada 17 mesyuarat serentak' - Hazeman Huzir dedah alami ADHD, GAD, akui penat berdepan fikiran sendiri",
       "published": "2026-12-23T09:17:00+00:00",
@@ -313,19 +862,6 @@
           "keyword": "ADHD"
         }
       ]
-    },
-    {
-      "id": "449ec7f7fa44",
-      "title": "Review MMC Prohibition Against Female Circumcision, Says I",
-      "published": "2026-12-23T07:48:00+00:00",
-      "summary": "Without providing scientific evidence on the health benefits of female circumcision, I-Medik calls for a review of MMC's prohibition against doctors from performing the procedure, saying the review process should involve fatwa institutions. The post Review MMC Prohibition Against Female Circumcision, Says I-Medik appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/review-mmc-prohibition-against-female-circumcision-says-i-medik/"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "10cf3f879531",
@@ -419,44 +955,6 @@
           "type": "indication",
           "name": "common cold",
           "keyword": "selesema"
-        }
-      ]
-    },
-    {
-      "id": "0096cc5d0c85",
-      "title": "Doktor itu tersilap menganggapnya sebagai konjunktivitis biasa, lalu memberi amaran tentang risiko ulser kornea.",
-      "published": "2026-12-27T01:35:25+00:00",
-      "summary": "Doktor itu tersilap menganggapnya sebagai konjunktivitis biasa, lalu memberi amaran tentang risiko ulser kornea.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM21KeXJQUzI5cHBYcEtaUklxUFlNYTdNbDZtT3ZqUU9VbWtGYVphQnRHc05sY0RpVWE0RWJXM2tXWm1rSXRza0J5ZW01QWtIeXFIUExmUDVoeVUzS0d5N25tWnBRZVFhSXRYbm1KbzlkdVJjVWRlaVJ0b2NDTkE1YUdzOEVDWnpaQUlXSmFzUlFQbmZjMHRjeQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "conjunctivitis",
-          "keyword": "Konjunktivitis"
-        }
-      ]
-    },
-    {
-      "id": "552ab9888597",
-      "title": "Lelah Digital: Cabaran Kesihatan Mental Dan Kesejahteraan Manusia Dalam Era Teknologi",
-      "published": "2026-12-25T09:30:53+00:00",
-      "summary": "Lelah Digital: Cabaran Kesihatan Mental Dan Kesejahteraan Manusia Dalam Era Teknologi&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVJBUHdPb05xb3llVkJQTGo2V2J3RlZTZlFnR0hWN2lPSXlrRWNPT1B5QWNqNTBRV2pzalAwQ0dqcHVDV3N5N1N0SHZqaFB5NnRXOU9WdkFTM1RxRUlLUXF1X0M2OG9yejY4eXU3RVpJbTNqNTFUc2Mtb3dHaWEzQURZamhHbFFFZmE5QmlsR1I5UGJtWmd2dGRSZ2NEb2JNek5QMjRKNUpHQU9Yb052MktLeHpYdw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "lelah"
         }
       ]
     },

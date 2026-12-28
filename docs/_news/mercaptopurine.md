@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Mercaptopurine. 8 indikasi diramal."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Berita berkaitan Mercaptopurine
@@ -41,6 +41,36 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Mercaptopurine dengan berita 
 </div>
 
 ## Berita berkaitan (50)
+
+### [Tanda-tanda amaran kanser zakar daripada lesi kecil dan berterusan.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHpXZ0RJdmRQbF9DZUZVTnVfUDFqTGJ1SWJ6VWZULTE4X25KMVMyMWhLSnZXWm9sMWJTbldYT0N2QXowYnJOc3FQTVIzWnN5NExvNHR0Q0N5OFdjdDZfNS1Va3pYYkZkZ3AybFFCWlpEYjl3aG40T0dLNkhvMDkxRWtFcVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHpXZ0RJdmRQbF9DZUZVTnVfUDFqTGJ1SWJ6VWZULTE4X25KMVMyMWhLSnZXWm9sMWJTbldYT0N2QXowYnJOc3FQTVIzWnN5NExvNHR0Q0N5OFdjdDZfNS1Va3pYYkZkZ3AybFFCWlpEYjl3aG40T0dLNkhvMDkxRWtFcVE?oc=5)
+
+---
+
+### [Seorang remaja lelaki berusia 19 tahun yang didiagnosis menghidap kanser mengatakan sesuatu yang membuat seluruh keluarganya menitiskan air mata.](https://news.google.com/rss/articles/CBMimgFBVV95cUxON0Uta0kycXFHWDRmOVVqX1lpcDVnZUowRnU0aUtJV0JYajQyc2VIOWp5WlhCRUVNVjVUUnRTU05ZdlB5MmZkQnpPUmJDdHBKU213UHpuaXBUcE9sa3E1NVpxNnB2ME5ET09xSDNCZi1nYlFEaTIySzBWQ2t5WXRJME5Pb3ZWRUhURXlCY0Jtam9oMGt5ZXBrOE5B?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxON0Uta0kycXFHWDRmOVVqX1lpcDVnZUowRnU0aUtJV0JYajQyc2VIOWp5WlhCRUVNVjVUUnRTU05ZdlB5MmZkQnpPUmJDdHBKU213UHpuaXBUcE9sa3E1NVpxNnB2ME5ET09xSDNCZi1nYlFEaTIySzBWQ2t5WXRJME5Pb3ZWRUhURXlCY0Jtam9oMGt5ZXBrOE5B?oc=5)
+
+---
+
+### [Selepas mengalami ketumbuhan seperti bunga kobis selama 4 tahun, lelaki itu terkejut apabila mendapati dia menghidap kanser di bahagian kemaluannya.](https://news.google.com/rss/articles/CBMisAFBVV95cUxNc01GaUxoWjU4OVBFS3A5U2tqQi1FeGhQMFdQaEF6bm1SX3BwNDcteXJJRmdvZnMwSGktMGZkemUxcXg0ZzloLVEyOUlXTVF1U0FndjRDRkxjekh5U1k0YWxpeHM4eUUyN0R6QnVpeDluMnJBSUl4WV9IdWNqa0lLMHR5T3J3dXNvTlV1UGd4a2MteldfQzRFRHQ4eHpvbjdjYllXbC1EcXloNlJ0cGRfZQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNc01GaUxoWjU4OVBFS3A5U2tqQi1FeGhQMFdQaEF6bm1SX3BwNDcteXJJRmdvZnMwSGktMGZkemUxcXg0ZzloLVEyOUlXTVF1U0FndjRDRkxjekh5U1k0YWxpeHM4eUUyN0R6QnVpeDluMnJBSUl4WV9IdWNqa0lLMHR5T3J3dXNvTlV1UGd4a2MteldfQzRFRHQ4eHpvbjdjYllXbC1EcXloNlJ0cGRfZQ?oc=5)
+
+---
 
 ### [Makmal Cina mencetuskan harapan untuk percubaan ubat kanser](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOHNaQlVKU255SERqWkgtUUtidGlyb1hlRjJTdFItSW45TUxSTkpuSDNsTlVEaEs3M0tsTVdRbUxCLVdMaWFJNzJwM2RfX3MwLXdwWTZYbU5MNllwcFlhU1Q1aWdhMXZuZmV1cUh2ZmpWWFZRbzNxdHZRZTVuY0VBeFczdE5seG5zMHdYdDBhSEZXa1NuYzZSOEtMYldWTWUyZmc?oc=5)
 
@@ -509,36 +539,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVV9nUH
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
 
 Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkx2WVVLaFZSSUNvZlhyR0RaOXJTSDBqQVNqNXkzb3poTWZ2ZmZsVTRCVkdIOVNxNGlLMEdldUhRZEt1bTJGYkoyNGRsMUJhbmdpd2I0ZGFWdDdLY0FVcHZqcG1MbU1aeTB4cnIzeFhLc2NpZ1l1TEV0X2dUaE5ESUpHem5PRk9SN0swd3BXTjJ1VnUyQ2tfcGUxRDFqd0NvRGxGcXFrY2ZfZkt60gGsAUFVX3lxTE5STHZZVUtoVlJJQ29mWHJHRFo5clNIMGpBU2o1eTNvemhNZnZmZmxVNEJWR0g5U3E0aUswR2V1SFFkS3VtMkZiSjI0ZGwxQmFuZ2l3YjRkYVZ0N0tjQVVwdmpwbUxtTVp5MHhycjN4WEtzY2lnWXVMRXRfZ1RoTkRJSkd6bk9GT1I3SzB3cFdOMnVWdTJDa19wZTFEMWp3Q29EbEZxcWtjZl9mS3o?oc=5)
-
----
-
-### [Doktor menunjukkan tanda-tanda amaran sebagai punca utama kanser hati.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzh6anJ1QmxKejNXUlVqX1lYTnVrQ1RJclBiUEcwWnMtYi14ZUM1VWFJbzZmRDkxUU9qdExZbjc5TUlNc1VkQWhHOUhmS01YcUxXa2U5NWZUWUF1Vzd2Z3RramNSV2lHN19BX1g2QW1OSGRzSHZvY3JTUkI4SzBkUmRJUFB5YnBySkpIcklYWUVRSk5wdWxr?oc=5)
-
-2026-12-13 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPZzh6anJ1QmxKejNXUlVqX1lYTnVrQ1RJclBiUEcwWnMtYi14ZUM1VWFJbzZmRDkxUU9qdExZbjc5TUlNc1VkQWhHOUhmS01YcUxXa2U5NWZUWUF1Vzd2Z3RramNSV2lHN19BX1g2QW1OSGRzSHZvY3JTUkI4SzBkUmRJUFB5YnBySkpIcklYWUVRSk5wdWxr?oc=5)
-
----
-
-### [Selepas membaca akhbar Tuoi Tre, guru itu telah mengumpul 40 juta VND untuk membantu seorang budak lelaki yang menghidap kanser yang ibunya lumpuh dan neneknya buta.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2QySzVULVZKQU1VV2xNNVlfbTdzZUs4MFNreE5HbXpkME82aVd0X2luQl93OHRoeE5FX3VraktSQ3BvN1Zham5YVWMyckZtdXpiWkMxY0hCMHAwTGxMcnRpUlhINFQ3ckEwX2t3UVFFTUV1WTVSVXkwNGFJRlFYemZWNWFwX2I4ZHVVZlhsNjlKTFpvYXJibHVGMGdiUTlwTTlQZmRNeUNDSXM?oc=5)
-
-2026-12-12 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2QySzVULVZKQU1VV2xNNVlfbTdzZUs4MFNreE5HbXpkME82aVd0X2luQl93OHRoeE5FX3VraktSQ3BvN1Zham5YVWMyckZtdXpiWkMxY0hCMHAwTGxMcnRpUlhINFQ3ckEwX2t3UVFFTUV1WTVSVXkwNGFJRlFYemZWNWFwX2I4ZHVVZlhsNjlKTFpvYXJibHVGMGdiUTlwTTlQZmRNeUNDSXM?oc=5)
-
----
-
-### [Batuk kering berterusan, diikuti dengan pemeriksaan perubatan yang mendedahkan diagnosis serentak dua jenis kanser paru-paru.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2l1UENadEtYc25EZ0syT3h3QTZGXzFWamtCSlpTZk92TkdtVHRQYUVFdEhzbXhHZTBGRGxpLU1iRVVDZzhQTGJyWEVlLTU0UE1qOWZCMnJRVkl3Xzc4LUJpUi1WRFhPbktTTVpoSEZUN2stTEZKMmk1V1ZiMWg0eU9JSTZyOEdpU2I0Qk1JSGJadnJYb0dV?oc=5)
-
-2026-12-12 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “leukemia mieloid (myeloid leukemia)” (L3)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2l1UENadEtYc25EZ0syT3h3QTZGXzFWamtCSlpTZk92TkdtVHRQYUVFdEhzbXhHZTBGRGxpLU1iRVVDZzhQTGJyWEVlLTU0UE1qOWZCMnJRVkl3Xzc4LUJpUi1WRFhPbktTTVpoSEZUN2stTEZKMmk1V1ZiMWg0eU9JSTZyOEdpU2I0Qk1JSGJadnJYb0dV?oc=5)
 
 ---
 

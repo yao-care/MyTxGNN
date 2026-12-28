@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Baclofen?">
-<strong>Baclofen</strong> kini mempunyai <strong>6 berita</strong> dan 2 indikasi diramal.
+<strong>Baclofen</strong> kini mempunyai <strong>7 berita</strong> dan 2 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -28,13 +28,23 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Baclofen dengan berita kesiha
 <li><strong>Tahap bukti</strong>: L5</li>
 <li><strong>Indikasi diramal (2)</strong>:<ul>
 <li>Gangguan Hiperaktiviti Kurang Perhatian (attention deficit-hyperactivity disorder)</li>
-<li>nicotine dependence</li>
+<li class="indication-matched">nicotine dependence<span class="indication-tag">📰 ketagihan nikotin</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (7)
+
+### [Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja | SinarPlus](https://news.google.com/rss/articles/CBMiggJBVV95cUxOYTNqcWZlZXVhT0w3aHJsUXpLZnBmRGh2aU96SXYzMjJvQzZTeU1acEJoc3lsRTVhR3N2S1oyNHVILVZKY0pOYzVMR0M3aV9uUFBxRzlzeFJVVnhNT3AxTW5CbnVkV05CUUdNeXpPTVQyRE16QTBoWnVpTDBHTnU4NmU5OTZTSndVZE11SzEyX1o5Skt6U1VRYWZMcDJ6QW9YbG11Q1lnbkJLUEM4WXdZZ05KRHVuRUJXY3Ywd0lWODVzOTFMWFllbDRMR25PMDYzVjJDdVBBLUpvY2xubjV2WWpXNVpIRHVWQ09CTGNMQWxxNlJpMTlVR0drOUdCZ01zRUHSAWRBVV95cUxQMU5rRU1WV0tpMXphUC1HbEVQVzBzR09zVWJxaTMzZVpwdHFUMmF4ZUFZeDhxU1lzS2I1a1hCdVFNRGJoOS1IU2RuOU5tSUk0LWZZRjdMWk9rdGE3SGJ6T2Z6eG53?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ketagihan nikotin</span>
+
+<span class="news-basis">Kaitan: “ketagihan nikotin” → indikasi ramalan “nicotine dependence” (L5)</span>
+
+Sumber: [SinarPlus](https://news.google.com/rss/articles/CBMiggJBVV95cUxOYTNqcWZlZXVhT0w3aHJsUXpLZnBmRGh2aU96SXYzMjJvQzZTeU1acEJoc3lsRTVhR3N2S1oyNHVILVZKY0pOYzVMR0M3aV9uUFBxRzlzeFJVVnhNT3AxTW5CbnVkV05CUUdNeXpPTVQyRE16QTBoWnVpTDBHTnU4NmU5OTZTSndVZE11SzEyX1o5Skt6U1VRYWZMcDJ6QW9YbG11Q1lnbkJLUEM4WXdZZ05KRHVuRUJXY3Ywd0lWODVzOTFMWFllbDRMR25PMDYzVjJDdVBBLUpvY2xubjV2WWpXNVpIRHVWQ09CTGNMQWxxNlJpMTlVR0drOUdCZ01zRUHSAWRBVV95cUxQMU5rRU1WV0tpMXphUC1HbEVQVzBzR09zVWJxaTMzZVpwdHFUMmF4ZUFZeDhxU1lzS2I1a1hCdVFNRGJoOS1IU2RuOU5tSUk0LWZZRjdMWk9rdGE3SGJ6T2Z6eG53?oc=5)
+
+---
 
 ### ['Lipat baju tak siap, otak macam ada 17 mesyuarat serentak' - Hazeman Huzir dedah alami ADHD, GAD, akui penat berdepan fikiran sendiri](https://news.google.com/rss/articles/CBMitwFBVV95cUxPV05uZGJQdGxSc2tKY0VhOHRCb0ZOMEkxTjEtNlpkSTFHRFlPMVEyeThtUjV0aWd6bkpkbFFNcW1Zcl9SLWtKZWJIQ1o5eUJwWTcyaG4ybWE4Tkc1RWdGWGQ0dVJxSmRsYW4zNks2THVWcFJxRGdFckl0NFF6eXR5dnhVVVFzdWtQb2ROTUdaanFXTXpmdWctckpHbVVzTU41djhTcG53a0RYSW1hYnpxeXlPLXFrUkE?oc=5)
 

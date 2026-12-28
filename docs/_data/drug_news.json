@@ -135,12 +135,17 @@
     {
       "url": "/news/baclofen/",
       "title": "Berita berkaitan Baclofen",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
       "count": 6
+    },
+    {
+      "url": "/news/nicotine-dependence/",
+      "title": "Berita berkaitan ketagihan nikotin (nicotine dependence)",
+      "count": 1
     }
   ],
   "/drugs/bicalutamide/": [
@@ -195,12 +200,17 @@
     {
       "url": "/news/carbamazepine/",
       "title": "Berita berkaitan Carbamazepine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bipolar-disorder/",
       "title": "Berita berkaitan bipolar (bipolar disorder)",
       "count": 3
+    },
+    {
+      "url": "/news/epilepsy/",
+      "title": "Berita berkaitan epilepsi (epilepsy)",
+      "count": 1
     }
   ],
   "/drugs/carbocisteine/": [
@@ -875,6 +885,18 @@
       "url": "/news/nephrolithiasis/",
       "title": "Berita berkaitan batu karang (nephrolithiasis)",
       "count": 12
+    }
+  ],
+  "/drugs/lamotrigine/": [
+    {
+      "url": "/news/lamotrigine/",
+      "title": "Berita berkaitan Lamotrigine",
+      "count": 1
+    },
+    {
+      "url": "/news/epilepsy/",
+      "title": "Berita berkaitan epilepsi (epilepsy)",
+      "count": 1
     }
   ],
   "/drugs/ledipasvir/": [

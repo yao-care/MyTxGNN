@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Carbamazepine. 3 indikasi diramal."
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Berita berkaitan Carbamazepine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Carbamazepine?">
-<strong>Carbamazepine</strong> kini mempunyai <strong>3 berita</strong> dan 3 indikasi diramal.
+<strong>Carbamazepine</strong> kini mempunyai <strong>4 berita</strong> dan 3 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Carbamazepine dengan berita k
 <p><a href="{{ '/drugs/carbamazepine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (4)
+
+### [Ini merupakan kali pertama ablasi radiofrequency digunakan untuk merawat epilepsi yang kebal ubat.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEI3MmhJMlp3V1hZaVFCV3cxZkJpNkUtak1XVkUxbEY5X0pPYXlBYnFpQkFJTmNSMkZNalVNYmZNNDFJazFOdkxwa1BlNWxkQWN6OWJmdV9DWnlkUkZoRVlkOGFUTnZuYmhYVW5CMmVpaU52bHRWU0xZSWgyQWJ3eWJEU25RUkRJNnEwd0RCLUtCYUpB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">epilepsi</span>
+
+<span class="news-basis">Kaitan: “epilepsi” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEI3MmhJMlp3V1hZaVFCV3cxZkJpNkUtak1XVkUxbEY5X0pPYXlBYnFpQkFJTmNSMkZNalVNYmZNNDFJazFOdkxwa1BlNWxkQWN6OWJmdV9DWnlkUkZoRVlkOGFUTnZuYmhYVW5CMmVpaU52bHRWU0xZSWgyQWJ3eWJEU25RUkRJNnEwd0RCLUtCYUpB?oc=5)
+
+---
 
 ### [Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar - Malaysia Tribune](https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3FiRWk3X3RPbEVjOGJjSTNLRGQ4VEM5YkNTbWY3bjVVbDhtU3FMQ1M1RjYxVU9vdUt2MWtoekhBUGpqN0gtX2tLYUVWQ0ZkM3JiRWJ4aFFGT1lEUV9wd192Ty0zcEk3aXZPRjUzWjhQc3BOdV9PRXY1MWloS0dWMlFTTGU1ZjhoakdwTmNub2VWMm8?oc=5)
 
