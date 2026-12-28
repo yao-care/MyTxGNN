@@ -135,12 +135,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Berita berkaitan Baclofen",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/bicalutamide/": [
@@ -159,12 +159,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Berita berkaitan Bupropion",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/busulfan/": [
@@ -313,12 +313,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Berita berkaitan Clomipramine",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -371,12 +371,12 @@
     {
       "url": "/news/clozapine/",
       "title": "Berita berkaitan Clozapine",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -487,12 +487,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Berita berkaitan Diazepam",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/insomnia/",
@@ -725,12 +725,12 @@
     {
       "url": "/news/guaiacol/",
       "title": "Berita berkaitan Guaiacol",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 24
+      "count": 23
     }
   ],
   "/drugs/hydroquinone/": [
@@ -999,12 +999,12 @@
     {
       "url": "/news/methylphenidate/",
       "title": "Berita berkaitan Methylphenidate",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/miconazole/": [
@@ -1252,12 +1252,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "Berita berkaitan Ropinirole",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Berita berkaitan ADHD (attention deficit-hyperactivity disorder)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/roxithromycin/": [
@@ -1276,7 +1276,7 @@
     {
       "url": "/news/common-cold/",
       "title": "Berita berkaitan selesema (common cold)",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/salbutamol/",

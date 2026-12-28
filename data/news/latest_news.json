@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T03:17:37.870496",
+  "fetched": "2026-12-28T12:25:48.972117",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 10,
+  "total_items": 11,
   "items": [
     {
       "title": "Female Genital Cutting: Why Are We Asking Women To Prove That They Were Harmed?",
@@ -110,6 +110,16 @@
       "keywords_matched": [
         "health",
         "doctor"
+      ]
+    },
+    {
+      "title": "Police open probe into drug syndicate after four Malaysians held in China over 230kg cocaine haul",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/28/police-open-probe-into-drug-syndicate-after-four-malaysians-held-in-china-over-230kg-cocaine-haul/248783",
+      "source": "Malay Mail",
+      "published": "2026-12-28T12:04:00",
+      "summary": "KUALA LUMPUR, Dec 28 — Police have opened an investigation paper to identify the syndicate involved following the detent...",
+      "keywords_matched": [
+        "drug"
       ]
     }
   ]

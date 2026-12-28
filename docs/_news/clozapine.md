@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clozapine. 9 indikasi diramal."
 permalink: /news/clozapine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Berita berkaitan Clozapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clozapine?">
-<strong>Clozapine</strong> kini mempunyai <strong>4 berita</strong> dan 9 indikasi diramal.
+<strong>Clozapine</strong> kini mempunyai <strong>6 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clozapine dengan berita kesih
 <p><a href="{{ '/drugs/clozapine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (4)
+## Berita berkaitan (6)
+
+### ['Lipat baju tak siap, otak macam ada 17 mesyuarat serentak' - Hazeman Huzir dedah alami ADHD, GAD, akui penat berdepan fikiran sendiri](https://news.google.com/rss/articles/CBMitwFBVV95cUxPV05uZGJQdGxSc2tKY0VhOHRCb0ZOMEkxTjEtNlpkSTFHRFlPMVEyeThtUjV0aWd6bkpkbFFNcW1Zcl9SLWtKZWJIQ1o5eUJwWTcyaG4ybWE4Tkc1RWdGWGQ0dVJxSmRsYW4zNks2THVWcFJxRGdFckl0NFF6eXR5dnhVVVFzdWtQb2ROTUdaanFXTXpmdWctckpHbVVzTU41djhTcG53a0RYSW1hYnpxeXlPLXFrUkE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Kaitan: “ADHD” → indikasi ramalan “Gangguan Hiperaktiviti Kurang Perhatian (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Sumber: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxPV05uZGJQdGxSc2tKY0VhOHRCb0ZOMEkxTjEtNlpkSTFHRFlPMVEyeThtUjV0aWd6bkpkbFFNcW1Zcl9SLWtKZWJIQ1o5eUJwWTcyaG4ybWE4Tkc1RWdGWGQ0dVJxSmRsYW4zNks2THVWcFJxRGdFckl0NFF6eXR5dnhVVVFzdWtQb2ROTUdaanFXTXpmdWctckpHbVVzTU41djhTcG53a0RYSW1hYnpxeXlPLXFrUkE?oc=5)
+
+---
+
+### [[VIDEO] Hazeman Huzir Dedah Hidap ADHD & GAD – ‘Aku Cuma Nak Sihat Macam Orang Lain’](https://news.google.com/rss/articles/CBMingFBVV95cUxPZE85SDFaM2IwZmJUeVA4WlVGdm5KZ0t4Z1dMdHYwRUFYMFVWOEctSm1nN0poMXBuNGNrRmRpY3pmQ0thcTJyMXhQX2NhTU1pcGgxLWY5M2E0YnVlNVlDM3JKZDlaODJDbWQwcDJndkxPdnFxWXpnUE9heGhKSzRkWXVGRWV5Si1xc1V3emJQNWRpRkw5OElqS0NHRFBqZ9IBpgFBVV95cUxQdHZETWYzQVlCLXFLaDBXZjhXY1BQaTdtMWVsTDdfQk9YTkNNTkhWYkdTbFRtVTQ1QTFfUUg0ZW9QUGxuMGlWNjNtNXZXM1pFWXBPWWVLRkNNb2dGeXg4X0VZVXVqUHd0NzRGWnE4c2hvWFlNQlNxdnBXLUtGY3NuWUZ1dWxqd2ZvMWloSEdNTURFNlYzalBSNWVMRUVBUEhINDE0MFhR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Kaitan: “ADHD” → indikasi ramalan “Gangguan Hiperaktiviti Kurang Perhatian (attention deficit-hyperactivity disorder)” (L5)</span>
+
+Sumber: [OHBULAN!](https://news.google.com/rss/articles/CBMingFBVV95cUxPZE85SDFaM2IwZmJUeVA4WlVGdm5KZ0t4Z1dMdHYwRUFYMFVWOEctSm1nN0poMXBuNGNrRmRpY3pmQ0thcTJyMXhQX2NhTU1pcGgxLWY5M2E0YnVlNVlDM3JKZDlaODJDbWQwcDJndkxPdnFxWXpnUE9heGhKSzRkWXVGRWV5Si1xc1V3emJQNWRpRkw5OElqS0NHRFBqZ9IBpgFBVV95cUxQdHZETWYzQVlCLXFLaDBXZjhXY1BQaTdtMWVsTDdfQk9YTkNNTkhWYkdTbFRtVTQ1QTFfUUg0ZW9QUGxuMGlWNjNtNXZXM1pFWXBPWWVLRkNNb2dGeXg4X0VZVXVqUHd0NzRGWnE4c2hvWFlNQlNxdnBXLUtGY3NuWUZ1dWxqd2ZvMWloSEdNTURFNlYzalBSNWVMRUVBUEhINDE0MFhR?oc=5)
+
+---
 
 ### [[VIDEO] Hazeman Huzir Dedah Hidap ADHD & GAD – ‘Aku Cuma Nak Sihat Macam Orang Lain’](https://news.google.com/rss/articles/CBMingFBVV95cUxPZE85SDFaM2IwZmJUeVA4WlVGdm5KZ0t4Z1dMdHYwRUFYMFVWOEctSm1nN0poMXBuNGNrRmRpY3pmQ0thcTJyMXhQX2NhTU1pcGgxLWY5M2E0YnVlNVlDM3JKZDlaODJDbWQwcDJndkxPdnFxWXpnUE9heGhKSzRkWXVGRWV5Si1xc1V3emJQNWRpRkw5OElqS0NHRFBqZ9IBsANBVV95cUxQNDI3eXNMalNRdjJjc2xtcEk4S3V6dm84Vi1meDU1a2I5cTBIazNKelg3d1FaeHZxOEVXQkF6YVBCXzl0bUdZeXUzQ3g2ZWJzWEZjYXRDOW14NVBicnpNLTByeDN2MXEtOGhha2p0VndnZFNhSDBkeXdhdm0zUWctWXFYVGRDRFM5NGpiRXFRd09Xbk0tOXJUOVVVNGFsY2w3WmNJSEc0Q1FVYlJDbFJDaXZpY3FCMHFXaEtpY3dlZDZjLUs1WWJ6ZUhXbkZidXl1a09YZVdJd3pTQVl2RGdXNGJELUtoMmhXb1lqVHNLV05jdjFUd2JNTzVIdmlzVFZ0NDFzWDdCTmhSSERYeHQ1N0s0MGltb1M3LTJYQS1aTEVhT2VyUFNNS3JaZnpXVk03V04wY0tJUG9fRUF0Z2UzS0F6ZE55TWJNZ3dBNmt0b1JtNTlPLVdKbWdoYVZuWnBPWFk4OTJCZkwtdE1YX3k5azZ2UlN3WmVOTG1sSElDU2pmaFlIOVdTWHRNc2kyeEs4ZExvQW1GcGZCY1ozTXJMejZPY1VpYmMzcEYzVnNOWW4?oc=5)
 

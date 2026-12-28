@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan selesema (common cold)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang selesema (common cold). 24 berita, 4 ubat berkaitan."
+description: "Berita kesihatan tentang selesema (common cold). 23 berita, 4 ubat berkaitan."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Berita berkaitan selesema (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan selesema (common cold)?">
-<strong>selesema (common cold)</strong> kini mempunyai <strong>24 berita</strong> dan 4 ubat berkaitan.
+<strong>selesema (common cold)</strong> kini mempunyai <strong>23 berita</strong> dan 4 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “selesema” dan me
 </ul>
 </div>
 
-## Berita berkaitan (24)
+## Berita berkaitan (23)
 
 ### [Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.](https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5)
 
@@ -221,14 +221,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUUza3
 2026-12-03
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE9OQjNuUl9jbWpLR3pHd3FOWjZMdjVXaWdURmxNZkJvTm11WDRnYnJPVkFxdm9JZ2ZkSG1WZV9YdGpOamRhdnpNSnk4UXRNYkE0SUtVXzlPSUNnaEhXRERTXzNOcTU3a0pZVWtXRjduVWlSUmpSQWc?oc=5)
-
----
-
-### [Wabak selesema telah berlaku di Jepun, menjejaskan lebih 1,700 sekolah.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHdvSWVEZ1JYVHRsNXl2eUI4VllIYmUzMjdNcDZYbHBqNFRqSGVpQU9fR3NJeUlGZmxJM3BFd2NSNkFaSzVjV0ZuLS11QndOX0dkdFFlSEU5VWlKMTVNZTFUSlJVQmR5OUw3TDhJZEtZN0lad2xzSlZ3aG1sS3B6RVM0cnAzY0ZrUl8tMEtkVEQySHZHOWc?oc=5)
-
-2026-11-28
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHdvSWVEZ1JYVHRsNXl2eUI4VllIYmUzMjdNcDZYbHBqNFRqSGVpQU9fR3NJeUlGZmxJM3BFd2NSNkFaSzVjV0ZuLS11QndOX0dkdFFlSEU5VWlKMTVNZTFUSlJVQmR5OUw3TDhJZEtZN0lad2xzSlZ3aG1sS3B6RVM0cnAzY0ZrUl8tMEtkVEQySHZHOWc?oc=5)
 
 ---
 
