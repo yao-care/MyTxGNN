@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Lactulose. 8 indikasi diramal."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Berita berkaitan Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Lactulose?">
-<strong>Lactulose</strong> kini mempunyai <strong>12 berita</strong> dan 8 indikasi diramal.
+<strong>Lactulose</strong> kini mempunyai <strong>14 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Lactulose dengan berita kesih
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (12)
+## Berita berkaitan (14)
+
+### [Adakah melangkau sarapan pagi meningkatkan risiko batu karang?](https://news.google.com/rss/articles/CBMidEFVX3lxTE5SX1JyRDBNN2RTenBHdm5iUVF5Sy1VdUk1MTlHTzFSSjdLVVFiaVktcy1kOFlERWRCOWw0ZmZSajVfZUV4RDZXZUFuekJCSnJZSzFqcV9sZ0tfdm1PLTRTVGxhVW9tS1VYeXpSNEdNeFJJVEE1?oc=5)
+
+2026-12-27 <span class="news-indication-tag">batu karang</span>
+
+<span class="news-basis">Kaitan: “batu karang” → indikasi ramalan “nephrolithiasis” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTE5SX1JyRDBNN2RTenBHdm5iUVF5Sy1VdUk1MTlHTzFSSjdLVVFiaVktcy1kOFlERWRCOWw0ZmZSajVfZUV4RDZXZUFuekJCSnJZSzFqcV9sZ0tfdm1PLTRTVGxhVW9tS1VYeXpSNEdNeFJJVEE1?oc=5)
+
+---
+
+### [Itali: Mengekalkan kraf tradisional pembuatan barang kemas daripada batu karang.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkdjbTVDRDV6aDBpRUlhVjV6X29mSEFKWlhiR1A0dm96eE84dFJhQ2FNTjNXQVFMQTlZbTJvRXBzTlNWYkFRLTRHWVFHNzZVTld2MEw1X3NIRGhoM1lmeUUwc1doX3o1dlkzUUZHOV85QURfSERKN3kweVpUS3ZOcXV2R3NPUkhJV2c?oc=5)
+
+2026-12-26 <span class="news-indication-tag">batu karang</span>
+
+<span class="news-basis">Kaitan: “batu karang” → indikasi ramalan “nephrolithiasis” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkdjbTVDRDV6aDBpRUlhVjV6X29mSEFKWlhiR1A0dm96eE84dFJhQ2FNTjNXQVFMQTlZbTJvRXBzTlNWYkFRLTRHWVFHNzZVTld2MEw1X3NIRGhoM1lmeUUwc1doX3o1dlkzUUZHOV85QURfSERKN3kweVpUS3ZOcXV2R3NPUkhJV2c?oc=5)
+
+---
 
 ### [Mengabaikan batu karang hempedunya, seorang wanita hamil berusia 36 tahun memerlukan campur tangan kecemasan akibat penyumbatan saluran hempedu.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHlXSEx1R0tya0RJQ0pieU1hbUt0eHNTWXpIZ1hrcTRqdkZSN2hXYXlURDUzTkdkMThyWjBpWVNVQzlmM0V1UkNWTklQUzNpRkVmSDFITmdfOUQ4Y0xMOGd4NTdxQl9NN1lHenpsMUxWWWxwR200aVNmcHFsazFIOVVGekx0SXRaUEZGYzBheFYzQUV5SzBSS1hzNU5FalpOSXRV?oc=5)
 

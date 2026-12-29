@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Miconazole. 1 indikasi diramal."
 permalink: /news/miconazole/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Berita berkaitan Miconazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Miconazole?">
-<strong>Miconazole</strong> kini mempunyai <strong>1 berita</strong> dan 1 indikasi diramal.
+<strong>Miconazole</strong> kini mempunyai <strong>2 berita</strong> dan 1 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Miconazole dengan berita kesi
 <p><a href="{{ '/drugs/miconazole/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Wanita membeli krim jerawat di salun rambut, mukanya berjerawat.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWQ5Rng4RGJPQlQ1U19zWVNGcmFqS3EwOXNQRkNscDRTQ2pjWW9OMkFEWnVqcGgyazU4RFoxSHNwQzVNLVhtVzhodThONV9WWjM2OHdxbllWOE5mNllnODVaM09idEFmdXN1TFFlU0FZRVNUREQzSDF5NnR6N3hBM2JKZEF1Qjg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Jerawat</span>
+
+<span class="news-basis">Kaitan: “Jerawat” → indikasi ramalan “Jerawat (acne (disease))” (L4)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWQ5Rng4RGJPQlQ1U19zWVNGcmFqS3EwOXNQRkNscDRTQ2pjWW9OMkFEWnVqcGgyazU4RFoxSHNwQzVNLVhtVzhodThONV9WWjM2OHdxbllWOE5mNllnODVaM09idEFmdXN1TFFlU0FZRVNUREQzSDF5NnR6N3hBM2JKZEF1Qjg?oc=5)
+
+---
 
 ### [Mengapa kulit anda menjadi lebih lemah apabila anda kerap merawat jerawat? Anda sememangnya melakukan kesilapan ini!](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbEdRYnM3bjRmOURjUG5Zd1BOcFRzVXhNblJkVXM0dnpxWS1CTmdQN3VKbWhyQ280eGE1T29uMWhIN2MtLTd6ek5jOFRRblo0RjJScFNaWWVTenZ2ZGFiLUY2Q3prajU1dDBqNVlaTF9lM1QwMkVYTzNWdWpHbkVtTzAzaHlPVFFheHpIOXB0NWxmY0hWMDNqTG5LbFBaQmM?oc=5)
 

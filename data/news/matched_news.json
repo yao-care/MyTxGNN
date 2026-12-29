@@ -1,60 +1,108 @@
 {
-  "last_updated": "2026-12-28T22:59:44.902082+00:00",
-  "total_count": 309,
-  "matched_count": 280,
+  "last_updated": "2026-12-29T04:58:24.043363+00:00",
+  "total_count": 306,
+  "matched_count": 284,
   "news": [
     {
-      "id": "aca2a9e6bd49",
-      "title": "Cadangan untuk mencegah dan mengawal virus respiratori syncytial (RSV) dalam kalangan kanak-kanak.",
-      "published": "2026-12-28T16:06:24+00:00",
-      "summary": "Cadangan untuk mencegah dan mengawal virus respiratori syncytial (RSV) dalam kalangan kanak-kanak.&nbsp;&nbsp;Vietnam.vn",
+      "id": "634d43586cf8",
+      "title": "Hukum Wuduk Guna Air Banjir: Ini Penjelasan Mufti - Oh! Media",
+      "published": "2026-12-29T04:15:19+00:00",
+      "summary": "Hukum Wuduk Guna Air Banjir: Ini Penjelasan Mufti&nbsp;&nbsp;Oh! Media",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE1IYU1yNklzOUR4c19qWjBmQ2RyUHliNDc1ckdHMlFhVjFvRWtaSkZGd01KeVE1QkhycjNrbkJha1ZVMmZjWUVqQ0xjWVZEWVp0bE5VeXVFUGNBcVhULVFRUmlBUnV3dk1QeG96aFFKVnNfUXVIbnROOVRnWndqQV9PeHB4S0JBclE?oc=5"
+          "name": "Oh! Media",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNYTZFaTFsZ1NZOFRwVjRZbThjU0RTUkhxMDlBTERWcVZVTmRZcVhyUnFoTkd3VlpEenNwWTFqSElTTkZqS2ZNQWI0NkhGMVVuVnRFNC1mUlo0SHFTaksyTF9sOHcyZw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "46fecbb90364",
-      "title": "Police open probe into drug syndicate after four Malaysians held in China over 230kg cocaine haul",
-      "published": "2026-12-28T12:04:00+00:00",
-      "summary": "KUALA LUMPUR, Dec 28 — Police have opened an investigation paper to identify the syndicate involved following the detent...",
+      "id": "b4f3f2cdd6c2",
+      "title": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun",
+      "published": "2026-12-29T03:29:40+00:00",
+      "summary": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXE1YllMTHg2VE1ESzdwQzJVcG9IRDhSOWRDWk5uNG55Z3VnVXlGSHJ2b0ZES0NDRVlta3lYYld1QkZBUVhyOXhoNUdFUGdYeWd5Zkh0UzFGNGpmRHpWbFQyaUt2T2IycXhYNzdyT1laOWJxX1EwR0hiUzR2TG5LZzNnLTRKck16?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9168b73942b1",
+      "title": "Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence",
+      "published": "2026-12-29T03:29:20+00:00",
+      "summary": "MMC says its responsibility is to ensure that medical practice is based on scientific evidence, professional ethics, and patient safety, adding that it will discuss the issue of female circumcision with MOH, religious authorities, and other stakeholders. The post Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/female-circumcision-mmc-says-medical-practice-must-follow-scientific-evidence/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b5ca5e5c2ede",
+      "title": "Public Health Malaysia Suggests Reviewing Female Circumcision After Egypt Ban",
+      "published": "2026-12-29T02:59:55+00:00",
+      "summary": "Public Health Malaysia suggests that Malaysia review female circumcision in a dialogue between religious scholars and medical experts, noting that Egypt has banned the practice, including minor cuts or needle pricks. The post Public Health Malaysia Suggests Reviewing Female Circumcision After Egypt Ban appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/public-health-malaysia-suggests-reviewing-female-circumcision-after-egypt-ban/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "848ba9453c0f",
+      "title": "MOH Raises Private Hospital Outsourcing Budget To RM200m As Costs Mount",
+      "published": "2026-12-29T02:47:35+00:00",
+      "summary": "MOH says its RM46.52b allocation for 2026 remains under pressure from rising drug, medical supply, and facility maintenance costs. MOH is expanding outsourcing to private hospitals, with an increased RM200m budget, to ease congestion in public hospitals. The post MOH Raises Private Hospital Outsourcing Budget To RM200m As Costs Mount appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/moh-raises-private-hospital-outsourcing-budget-to-rm200m-as-costs-mount/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "509a831a1a8a",
+      "title": "MOH Has Nearly 2,000 Specialist Vacancies, Sarawak Worst Hit",
+      "published": "2026-12-29T02:00:00+00:00",
+      "summary": "MOH has 1,967 unfilled permanent specialist posts, with Sarawak recording the highest vacancy at 33%. Cardiothoracic surgery has the highest specialty vacancy at 71%, followed by urology (44%), cardiology (41%), plastic surgery (38%), and nephrology (37%). The post MOH Has Nearly 2,000 Specialist Vacancies, Sarawak Worst Hit appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/moh-has-nearly-2000-specialist-vacancies-sarawak-worst-hit/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "54229f64f9ff",
+      "title": "‘We will track them to the ends of the earth’: Anwar vows no compromise on drug smugglers",
+      "published": "2026-12-29T00:54:00+00:00",
+      "summary": "IPOH, Dec 29 — Prime Minister Datuk Seri Anwar Ibrahim stressed that the government would not compromise in its efforts...",
       "sources": [
         {
           "name": "Malay Mail",
-          "link": "https://www.malaymail.com/news/malaysia/2026/12/28/police-open-probe-into-drug-syndicate-after-four-malaysians-held-in-china-over-230kg-cocaine-haul/248783"
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/29/we-will-track-them-to-the-ends-of-the-earth-anwar-vows-no-compromise-on-drug-smugglers/248797"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "6e33c987aeac",
-      "title": "Lelaki Dipercayai Pendakwah Terkenal Ditemukan Meninggal Dunia Dalam Kereta",
-      "published": "2026-12-28T10:09:52+00:00",
-      "summary": "Lelaki Dipercayai Pendakwah Terkenal Ditemukan Meninggal Dunia Dalam Kereta&nbsp;&nbsp;Newswav",
+      "id": "4f2561d90880",
+      "title": "Pulau Cham: Membangunkan pelancongan dalam had pemuliharaan.",
+      "published": "2026-12-28T06:08:26+00:00",
+      "summary": "Pulau Cham: Membangunkan pelancongan dalam had pemuliharaan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1J2YjFEN0RIUE1nR0lLM1pWUlFoc29jWjZKVmQyWW5yTVYwM0NHZFhrYXR4aEZzdmRJcTN1OHFCU3hSMjJyNVdEcDloRVlackMybkNlSi1lbFJycXllT0pMa1BTYlFiWXNjS0xxVmZyNDF0TGNocXhERkF5OXFLUEJMekVhZ3NwTTI0NTRsSHg4XzJfQmhuX0NsNG9EOU10blBqYnpGVzZGdWRlUG1rem5fQVp3VU0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ad61bb194936",
-      "title": "Lelaki Maut Akibat Serangan Jantung Ketika Aktiviti Bertali di Taman Tema",
-      "published": "2026-12-27T08:21:00+00:00",
-      "summary": "Lelaki Maut Akibat Serangan Jantung Ketika Aktiviti Bertali di Taman Tema&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWI3aGNQTS1pUWpGSWdwWFNESWVtRzNULUNJWU1najk4OUNsVVlqdkgwQ2dTbzJmSUF6NmVPY2ZYSXhhOTFvdU02RDVraF9JV3Q0S3p1aS1ZTUNFS0FNaFJOeVJiYzlQd2stMGdIQ3hLbEZkYWt5Um1obm9YUUZDSEZHTk12MmtSM3RBcEhWZEVBalNaeExXeXJEWGtQQVBNMVQycXBtS3FTNjBXNzJ2YUFBSEY?oc=5"
-        },
-        {
-          "name": "Astro Awani",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSUU0NlUtaGFPZXRZV1BZaXIxOEs4cmQ5WXdoNGFvR1JrR3BYdXNuZ2loMGVIZjR0YzVleEJSUUR1XzJzSzcwQWpITGp4UC0tTks2QTJWcDB3ZUwwWks2MnlYdVlHdFkwSHp6b0ZQWm8tbUZpM3N3eHBjbGhGV2Jia1BScTdMYldMMnV3cTNHMVl5bkpyUG5lZzRZaGZ0eTBobVpoVXJLOE9nbUVtT2JTUEdqYmx4QU0?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQem1POW1HWi1TQjBoSE1xOEZidktjVVRRM1JxQjJVcFNoOXV0ZGFJTm9adW5UU1ZQcmIwektqMnZBRVVTSmx3VlpfaWp6MVJFRjl2UkFTTGsyTHFoSEdjZlc5WnFFb1hKMko5ZFpKWUppbHVzdndqS0JCUWQtSVVZUEdHUWoyZw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -86,17 +134,321 @@
       "matched_keywords": []
     },
     {
-      "id": "bd93d7401517",
-      "title": "Mengundur Malam Tahun Baru: Di tengah-tengah orang ramai, bagaimana untuk mengelakkan jangkitan penyakit?",
-      "published": "2026-12-28T01:38:23+00:00",
-      "summary": "Mengundur Malam Tahun Baru: Di tengah-tengah orang ramai, bagaimana untuk mengelakkan jangkitan penyakit?&nbsp;&nbsp;Vietnam.vn",
+      "id": "8c11d03e6bd2",
+      "title": "Simptom-simptom luar biasa berterusan selama 3 bulan, menyebabkan lelaki itu mendapati bahawa dia menghidap kanser.",
+      "published": "2026-12-28T01:38:31+00:00",
+      "summary": "Simptom-simptom luar biasa berterusan selama 3 bulan, menyebabkan lelaki itu mendapati bahawa dia menghidap kanser.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcGtyUVVfLVlaQ21DSGJ5X2UxbHdsZW9IR1pHWTZQQTlKRDcwUWJ0TWZOTHlhaWVzbXBCRlo5YmJnWE1ta3daQVpfaHJnWGEzME5TTC1OMDA2REZ2aGtqbVA5WEUxNHdZclNCUW9McThYRjVlZFQtQnp3YUI2bHZQcW1rUmRUelB6enVtM2s4US0xR0ZHdk9fRmZn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUTM4aEJ6REZkcXVYRDFteWhSdnlMdHZVQTBwZDVSeE02ZUR5ZENrVUFmZ0wwRU1TTGg0ODNIaFp0MXVhazRaZ2xneFhyU0tudi00VlBDVlF5anpjNVN5cTlVdkFHN25WWk83dDNDTTVaZmNMMVRIRXRQclQ2VFBnaVBUbW5RdTdIOVNvQUVFbGN4VU45Q3dLbDln?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "a12a3852ab1b",
+      "title": "Wanita membeli krim jerawat di salun rambut, mukanya berjerawat.",
+      "published": "2026-12-28T01:35:52+00:00",
+      "summary": "Wanita membeli krim jerawat di salun rambut, mukanya berjerawat.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWQ5Rng4RGJPQlQ1U19zWVNGcmFqS3EwOXNQRkNscDRTQ2pjWW9OMkFEWnVqcGgyazU4RFoxSHNwQzVNLVhtVzhodThONV9WWjM2OHdxbllWOE5mNllnODVaM09idEFmdXN1TFFlU0FZRVNUREQzSDF5NnR6N3hBM2JKZEF1Qjg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Jerawat"
+        }
+      ]
+    },
+    {
+      "id": "0457037d9b5d",
+      "title": "Korean Air dan Asiana: 5 peraturan penting yang perlu diketahui",
+      "published": "2026-12-27T12:45:00+00:00",
+      "summary": "Korean Air dan Asiana: 5 peraturan penting yang perlu diketahui&nbsp;&nbsp;infostourisme.com",
+      "sources": [
+        {
+          "name": "infostourisme.com",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KRmtxSXUtNkVTMlJlU0xSaU42V2p2OTVuZzdSY1QtWmNELUZCdjhBT3VHaGZ5MnMyMXZXenRxS1VXZVlXWTdkdWZUcjRpcjZIR1pVVkZMcU9yd2lYM0F6UWxId0lMTnFINm9rcW5hQWVQcURyZXc?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "2439686ce2a7",
+      "title": "Adakah melangkau sarapan pagi meningkatkan risiko batu karang?",
+      "published": "2026-12-27T09:35:41+00:00",
+      "summary": "Adakah melangkau sarapan pagi meningkatkan risiko batu karang?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SX1JyRDBNN2RTenBHdm5iUVF5Sy1VdUk1MTlHTzFSSjdLVVFiaVktcy1kOFlERWRCOWw0ZmZSajVfZUV4RDZXZUFuekJCSnJZSzFqcV9sZ0tfdm1PLTRTVGxhVW9tS1VYeXpSNEdNeFJJVEE1?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang"
+        }
+      ]
+    },
+    {
+      "id": "7cf51f00a3c5",
+      "title": "Kapal perang AS muncul di luar pantai Cuba.",
+      "published": "2026-12-26T15:18:44+00:00",
+      "summary": "Kapal perang AS muncul di luar pantai Cuba.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NcG1OYWhJc2VIMEg4WUFma1A4S1BCNXZlYzRUTDd0WHlyNnU4NDFQZmNoUUxiLU9aRHpFNE9rVnFmVHdwVUZsMGgweTVXMjRQcUhsMURqOXE5cTVUTklzZld5MzZaNHYwTXUtbW1nOGRlQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5ce5339acb2b",
+      "title": "Itali: Mengekalkan kraf tradisional pembuatan barang kemas daripada batu karang.",
+      "published": "2026-12-26T11:16:00+00:00",
+      "summary": "Itali: Mengekalkan kraf tradisional pembuatan barang kemas daripada batu karang.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkdjbTVDRDV6aDBpRUlhVjV6X29mSEFKWlhiR1A0dm96eE84dFJhQ2FNTjNXQVFMQTlZbTJvRXBzTlNWYkFRLTRHWVFHNzZVTld2MEw1X3NIRGhoM1lmeUUwc1doX3o1dlkzUUZHOV85QURfSERKN3kweVpUS3ZOcXV2R3NPUkhJV2c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang"
+        }
+      ]
+    },
+    {
+      "id": "44634e133a68",
+      "title": "Luka Doncic hadiahkan kad hadiah $100 kepada kakitangan Crypto.com Arena",
+      "published": "2026-12-25T21:02:00+00:00",
+      "summary": "Luka Doncic hadiahkan kad hadiah $100 kepada kakitangan Crypto.com Arena&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kUHAzLUNPOGFRRVY1clY5ckFjNWZYbXJFQ3VvOGtIdzc1ODdWWGlaWXFfN0hxY1pwRzFGU2tuWEpTWS1QMnh0dFVacFJOM2s?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3e01df2bc604",
+      "title": "Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar - Malaysia Tribune",
+      "published": "2026-12-24T18:04:28+00:00",
+      "summary": "Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar&nbsp;&nbsp;Malaysia Tribune",
+      "sources": [
+        {
+          "name": "Malaysia Tribune",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3FiRWk3X3RPbEVjOGJjSTNLRGQ4VEM5YkNTbWY3bjVVbDhtU3FMQ1M1RjYxVU9vdUt2MWtoekhBUGpqN0gtX2tLYUVWQ0ZkM3JiRWJ4aFFGT1lEUV9wd192Ty0zcEk3aXZPRjUzWjhQc3BOdV9PRXY1MWloS0dWMlFTTGU1ZjhoakdwTmNub2VWMm8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "bipolar"
+        }
+      ]
+    },
+    {
+      "id": "9475c2932755",
+      "title": "Muslim Medical Group Admits Female Circumcision Has No Health Benefits",
+      "published": "2026-12-24T12:06:37+00:00",
+      "summary": "Muslim medical group Papisma acknowledges that \"female circumcision, as a non-medically indicated procedure, has no established health benefits\", but calls for engagement between MMC, religious authorities, Muslim medical groups, specialists, and others. The post Muslim Medical Group Admits Female Circumcision Has No Health Benefits appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/muslim-medical-group-admits-female-circumcision-has-no-health-benefits/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c10b65043cb1",
+      "title": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro",
+      "published": "2026-12-24T09:18:39+00:00",
+      "summary": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERsNkU3OVp4eGpMWUR1aHJXUW5lNUlUc3FvcmFscGJkV1hLdUxnV000VXllZFVsbEhzbFp1aG9BMmpVSTBSazBvcXRGdnRfQzktVFUyMjlwUFg4VEpROXJVcUJreUM3Y2tudTcwbWc5bW5WOFFTVVdQVUh3cFBpeV83aEhkNTQxeEdfYnpxVW8tUVNjMkM0TW9IUlg2c3RFd3BEcURPTVlqSUhzb1NNM3RKaERrMlU1VkRtZ2Q2YVTSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah"
+        }
+      ]
+    },
+    {
+      "id": "37fb136692eb",
+      "title": "Government Targets Cutting Out-Of-Pocket Health Spending To 32% By 2030",
+      "published": "2026-12-24T07:30:00+00:00",
+      "summary": "Malaysia recorded RM34.8 billion in out-of-pocket (OOP) health care expenditure in 2024, equivalent to about 39% of total health expenditure. The government targets reducing OOP spending to 32% by 2030 under the 13th Malaysia Plan (RMK13). The post Government Targets Cutting Out-Of-Pocket Health Spending To 32% By 2030 appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/government-targets-cutting-out-of-pocket-health-spending-to-32-by-2030/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a904141b0e79",
+      "title": "MOH Drafting Organ Transplant Bill To Replace 52-Year-Old Law: Minister",
+      "published": "2026-12-24T06:45:00+00:00",
+      "summary": "MOH is drafting a new Human Organ and Tissue Transplant Bill to replace the 52-year-old Human Tissues Act 1974, with the first draft targeted for completion this month, says Dr Dzul. Cabinet policy approval is expected in Q2 2027. The post MOH Drafting Organ Transplant Bill To Replace 52-Year-Old Law: Minister appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/moh-drafting-organ-transplant-bill-to-replace-52-year-old-law-minister/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "915d5cbd1fd9",
+      "title": "Only 17 Of Malaysia’s 103 Cardiothoracic Surgeons Work In MOH: Minister",
+      "published": "2026-12-24T05:45:00+00:00",
+      "summary": "Health Minister Dzulkefly Ahmad says only 17 of Malaysia’s 103 registered cardiothoracic surgeons serve in MOH, as the ministry targets 47 surgeons by 2030. MOH has deployed a new cardiothoracic surgeon to HRPZ II after its only one quit in October. The post Only 17 Of Malaysia’s 103 Cardiothoracic Surgeons Work In MOH: Minister appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/only-17-of-malaysias-103-cardiothoracic-surgeons-work-in-moh-minister/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ecd26d08f471",
+      "title": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri - Harian Metro",
+      "published": "2026-12-24T04:33:35+00:00",
+      "summary": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5"
+        },
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVhOZVc3S3E2cm13Z1lRRVJDZ3ltNjJfYUU1VTJaallZLWlPWjRXVDR1ZUtjY3RKbm1QcXQtRlBFdWJDSTAtYTI0NlNQSHVvVzlMcEc3R0JReXFVYlowSzk5YnhVbGUxRXJBZUtCNDVydGprM05MZ1NWZFcwUFI5a3BsOVZ6bW8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah"
+        }
+      ]
+    },
+    {
+      "id": "568e4fe1cbe9",
+      "title": "DI SEBALIK UJIAN MASALAH KESIHATAN, MELAKA SAYANG RAKYAT HADIR MEMBAWA HARAPAN - Melaka Hari Ini",
+      "published": "2026-12-23T07:21:02+00:00",
+      "summary": "DI SEBALIK UJIAN MASALAH KESIHATAN, MELAKA SAYANG RAKYAT HADIR MEMBAWA HARAPAN&nbsp;&nbsp;Melaka Hari Ini",
+      "sources": [
+        {
+          "name": "Melaka Hari Ini",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVnE0NGhMeGpoaDAybVpWSkFoNks3ZGppVWZkYmx5LUEtakJJS09DaWJ6YVg2SS1qcmk4WlQ0LWpBX0h2QWtzYmkzZnpPdXMtYm9XS0dtdDRBemwwSVNManhxc3kwSVFZUEd4d1NsSWVucmZ0ZUxLbmMteUZWcldKdlJOdFVNN0o2N0tBOTN6WUctSU9FM2k3b0JSTGRyWUtrZjdXSi1DN00xYzg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "10788fcb28f6",
+      "title": "Pas tidak campur kemelut politik, fokus persiapan PRU16 - Annuar Musa | Sinar Harian - Sinar Harian",
+      "published": "2026-12-23T03:33:00+00:00",
+      "summary": "Pas tidak campur kemelut politik, fokus persiapan PRU16 - Annuar Musa | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm83WjFHdjhrYjNJOTZYbjJsVXNzRi1aTHdCUzRhR3pPNDYyN21rZHFPQXIwSmFuc1ZfTWxtTzdONWphWTdvdHNtLTcwbXdJSUw1U3F5YkVJbmI4aGQ4SGw4MlRQNlpwUmhfLXdzTWpNZkVPNElYRkE1UjEtVEVuMTBPSW5UWTlGMDV4cTVhYlIwYlFWVnNUM1RtNXotdkJBS0tnaDRXd2hZX3pwVGtKc3NuM0VwZnpWWkVxanNKOVNXdGZSWWxrdNIBXEFVX3lxTE5kcmF3elBrLXR1ak45eWJVbTNhemQ2N1diaDVSUllGcHN1enhhZW1PNnlRTzJwNnRhdHpBblhOUE8waExqSmdQRjRpWDd3R0ZhdGx6Q0ZEdjhrSkg2?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "038b69ec4f3f",
+      "title": "Siang jadi cleaner, malam jual karipap demi besarkan tiga anak | Sinar Harian - Sinar Harian",
+      "published": "2026-12-23T01:40:00+00:00",
+      "summary": "Siang jadi cleaner, malam jual karipap demi besarkan tiga anak | Sinar Harian&nbsp;&nbsp;Sinar Harian",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbHljM3dDTHJLOHdxR2RCdkt3QnlmQk1TTnhVUnJsTTBjd21ZekFKS09GajJ0Y3BncTByeXpEYlFoVzNYNHc5eWF4U1RQX3MtSFdrSDR1UkJLWi1jN0xpWVA0d2J4dGpCR0NXZE9TVmxCNXdzc181SDBnR00wV0hqUU5DWm51TGQ3eWtQdktqR043XzVrbXpwMG1VN3o4ZlFDRkZ1cDlQbk1BbXNrUFdheURsQlQ3WkoyM242NHB4alVBWGPSAVxBVV95cUxQZXgzTUpVbDd6MmEyR3NuVVdaOXg0YmYxM196SmZsZTRKRFFBOUE4eko2SV9nZ2hwWTlUYVdtMk85c2xLWXNTWjZmdVRERXBDWmN4ZHhnRmVsdWpEMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1a82b8a9ba34",
+      "title": "‘Mama, tolong jangan tinggalkan Ariff’ - Kosmo Online",
+      "published": "2026-12-23T00:40:00+00:00",
+      "summary": "‘Mama, tolong jangan tinggalkan Ariff’&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYU0hfZDkxY0FNTDFfOWZsemtUTWowRU1LMGtsSUR4V19mb3FtLTcyb0h5SGRSWEVFWEN6TTdLV2JZSHI0dF9iSUllNjFwblFRRVYwYUkybWo2a1NjNUh5VHhNUzFfZWUzbklkY0tlQ05oeXQ0SkpPY2FKckY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5b125ef20e2c",
+      "title": "Penjawat awam kini boleh guna MC dari luar negara",
+      "published": "2026-12-22T08:45:35+00:00",
+      "summary": "Penjawat awam kini boleh guna MC dari luar negara&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWXFlNWFJcTRIcHNsVlp3REc3Rk02VXFieEhuTFUtMWZPRDN0LTRydE53UzkyYW5FUEtHaW84SF9JamxPNnotLUtzNFBxMi0xVWpnZ012ZEpyZTVpbXg0RmpUVVlTdmNYNzk2QlFaa3puT3NsNjFhblhhdDhUSVVpTkxVcHJMOHdFaVpIVHQ1YUozTUpU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b3fe4daba6e5",
+      "title": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?",
+      "published": "2026-12-22T08:30:49+00:00",
+      "summary": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        },
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang"
+        }
+      ]
     },
     {
       "id": "28f777943440",
@@ -135,136 +487,6 @@
           "keyword": "selesema"
         }
       ]
-    },
-    {
-      "id": "4e3716005897",
-      "title": "Dua buah hospital di Bandar Raya Ho Chi Minh bekerjasama untuk menyelamatkan nyawa seorang wanita berusia 40 tahun yang mengalami serangan jantung.",
-      "published": "2026-12-27T15:09:34+00:00",
-      "summary": "Dua buah hospital di Bandar Raya Ho Chi Minh bekerjasama untuk menyelamatkan nyawa seorang wanita berusia 40 tahun yang mengalami serangan jantung.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZHBta04tdDFqMV9VSE9VcUFjdk1RWVdpeDRCaWxIYXNsV3ZRcGhGU1hJVk8wMFZIbXZLeTdOMndOZWdKbzh3SFpneTBaRTkzc2U5ZW5kckMzUWVGYVJlWlljc2FzWFBNUjZLUVFmSjVNTDJZQmdFa1NHZVpqcnlwQ0NpcU85MDZNYUdRSzBIaXNuUWxHenZZRHRVcHA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0969ec0f6f91",
-      "title": "Jatuh Ketika Sertai Aktiviti Tali, Pemuda 23 Tahun Maut Akibat Serangan Jantung",
-      "published": "2026-12-27T13:00:00+00:00",
-      "summary": "Jatuh Ketika Sertai Aktiviti Tali, Pemuda 23 Tahun Maut Akibat Serangan Jantung&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNVVSSnQ5RGZvT3N5WGFaTTFFRTM1QkNEUE8xV3JHTjBjNGROOC12cjlWNGFaYktGd3RqQ0dEWEwtWDNmd2kxUk0xUnpEM3dLZjlFZU90MXJ0UnAwMjJ6R3g2c3d1aFFtRzNsTDNOTERZQzU3d0lkR3RuZzdNbUJiT3lJNldqUHc3bWhqNzcxR3h6WHNPWER3Qy1HRnlJV2NkR3NDdTNvc1Rhb042SGp6dnlJZlVETTA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "20c773609f03",
-      "title": "Malaysia Gazette. . Graduan USM Penerima Pingat Emas Maut Ketika Aktiviti Rekreasi #MGFlash\n\nSeorang graduan Universiti Sains Malaysia (USM) meninggal dunia selepas dipercayai mengalami serangan jantung ketika melakukan aktiviti menggunakan tali di pusat rekreasi Escape Ipoh, Batu Gajah, Perak, semalam.\n\n#malaysiagazette #USM #Perak #Graduan",
-      "published": "2026-12-27T11:15:19+00:00",
-      "summary": "Malaysia Gazette. . Graduan USM Penerima Pingat Emas Maut Ketika Aktiviti Rekreasi #MGFlash Seorang graduan Universiti Sains Malaysia (USM) meninggal dunia selepas dipercayai mengalami serangan jantung ketika melakukan aktiviti menggunakan tali di pusat rekreasi Escape Ipoh, Batu Gajah, Perak, semalam. #malaysiagazette #USM #Perak #Graduan&nbsp;&nbsp;Facebook",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWlXT2xEWVVyaUIxLUJkUkNlRFRSamR2Y2VQSDBKSGV0bWRIY2QwOHRhN01GbzkwVTJGOUpKd3NPZXEwV0JROTRwcGI1TzJpamhnc3BWRGNpaDNIOGpYUTFCTEZGYWd0RUNjRFYwd2VZVXVRUzNCNGFOODJvTnB2azZENmVqQ055aWZvTTd0RTF1eFdIR3NTRDRhZUFCdS1KZGQ5bzM0clBaMmtWNkpZb1VBTi1pa1Q2dDd5TnZYTG9sX1JrbVVWS0F4NFVaOVpldGdrQjF5QzltVERPdmRV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a9a3ad185929",
-      "title": "Melindungi masa depan sejak usia muda.",
-      "published": "2026-12-27T10:09:58+00:00",
-      "summary": "Melindungi masa depan sejak usia muda.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qMjVDVEU2U0lRNVNwZlZfVmtIdWlkQ3czaUwwcjBPRnhud0Jtbk1iODZvdEd1cDZENXAzV3AzZVFBV05aT2wxV3JrR1JveE5vQU55dzVNUXZCZUNYc1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "11f1be4cf7f5",
-      "title": "Punca Kematian Graduan Pingat Emas USM Ketika Aktiviti Menggunakan Tali Disahkan Serangan Jantung - Siakap Keli",
-      "published": "2026-12-27T09:29:02+00:00",
-      "summary": "Punca Kematian Graduan Pingat Emas USM Ketika Aktiviti Menggunakan Tali Disahkan Serangan Jantung&nbsp;&nbsp;Siakap Keli",
-      "sources": [
-        {
-          "name": "Siakap Keli",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qd1lwLTZ5cG9QY1pKdlB3cFhGMkp3MkowQ3YwUi1VNnhUaEhKNG05QzdHcFNUZUlFWUhKamx2VVdSb0ROUzJXa0Y3QXFGWWxFNWpUNURJbjZoVXluRVFkVHpsazMtZDZTSEwwZjFfM0tGc3RMdE1VbERCaFM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "65714fd34c1a",
-      "title": "'Alhamdulillah, mak sempat...' Suami meninggal dunia, Ruminah Sidek tatap wajah buat kali terakhir | Sinar Harian - Sinar Harian",
-      "published": "2026-12-27T09:12:00+00:00",
-      "summary": "'Alhamdulillah, mak sempat...' Suami meninggal dunia, Ruminah Sidek tatap wajah buat kali terakhir | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcUJYTGUzY1l2aTFlQTE1MmxQY1pqYV93Ry1LNFJMWklUSkJ4aVJJV1RCSWRaeGxqZ0JoYnF1a1pBTlJBZ3A2NE1yVEJFMWdfeFhpb3E2U194Wkk5WFg4bGRBSDRRZGJNdnU2bDM1aXNRU0FDUDUyMTE4SGlCc1F0UEtuVWl5bHZWbGlTNlZWVkJwcmFvWE84Wi1RU05vQTExMnFtay1IOGFQMWVQM3p2TmM1cng2RGxCSUVoWGczQXd3ZkV1SmhNWDNRMW9KTGNqY2toUzY4dVRtd0IwMUtsZDJScGU1bE3SAVxBVV95cUxOMnlYRUVYcFdad2RkX0RlZEhJRk4zeENXdWhwZEVLSG1NVE1OcGRSQ1dzRWI1OFc1Y2xZODdQZzZHd1BRMUk5QjNqVjRKQTg3X0gtWktheVBHYk9pWA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "75f5d0d11209",
-      "title": "Ajal mengundang ketika tanam pokok petai - Berita Harian",
-      "published": "2026-12-27T08:49:34+00:00",
-      "summary": "Ajal mengundang ketika tanam pokok petai&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWWk2VXlpWUVYSDgxWXV4bFNTWXliZjFRU3VjS3ZhNGI0Q01iUjIzaDFLLUtsVFAwNnJnaVpKai1TZmVLdHVKdnpYLTJoYnZabGdRODlzZk9sTUYtcW40S2N3LWoyMms4ek04WGMwcHQ0STVCelRQYVlrN0lWR2VTWFRubGdlN2JlQkMtb1NhVW50MkY0cExYZnJ4eDNXN3fSAZ8BQVVfeXFMTllpNlV5aVlFWEg4MVl1eGxTU1l5YmYxUVN1Y0t2YTRiNENNYlIyM2gxSy1LbFRQMDZyZ2laSmotU2ZlS3R1SnZ6WC0yaGJ2WmxnUTg5c2ZPbE1GLXFuNEtjdy1qMjJrOHpNOFhjMHB0NEk1QnpUUGFZazdJVkdlU1hUbmxnZTdiZUJDLW9TYVVudDJGNHBMWGZyeHgzVzd3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bde219321f7f",
-      "title": "Lelaki meninggal dunia akibat serangan jantung ketika beriadah - Malaysia Tribune",
-      "published": "2026-12-27T08:43:35+00:00",
-      "summary": "Lelaki meninggal dunia akibat serangan jantung ketika beriadah&nbsp;&nbsp;Malaysia Tribune",
-      "sources": [
-        {
-          "name": "Malaysia Tribune",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOXpkYWNGZHR0Z3FYVnczeVYwVlVqN3lZSXZFZS1tUjdxNjVwTjBVVVlxQjIwZDh4Y0JqeUdfUmZRQ3JmRGJQS01oSWRtN0NKZDFmX0JaTXAxWG5CY2ZvaTFpXzRNYWxVcnFkUHNRNF9wanVseUVVZ0pwcjF0cFF3Q2ZQODdCdld2MEV5eGJ3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cd1c7dcb6d4b",
-      "title": "Servais jaringan minit ke-19, Millwall tewaskan Cardiff 1-0",
-      "published": "2026-12-26T17:33:00+00:00",
-      "summary": "Servais jaringan minit ke-19, Millwall tewaskan Cardiff 1-0&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ONnRDZ2JERUxaVWxKd1E1R3lyZ1AydFBqSWlTX0RhTi04OVZvRm5za2NGSjVhbkFPWEZkenNnT00tbWVHSzA2allLVDNiNVU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3a42a420ece2",
-      "title": "Pemergian Ghazale satu kehilangan besar buat Melaka – Tun Mohd Ali",
-      "published": "2026-12-26T08:59:32+00:00",
-      "summary": "Pemergian Ghazale satu kehilangan besar buat Melaka – Tun Mohd Ali&nbsp;&nbsp;MalaysiaGazette",
-      "sources": [
-        {
-          "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGhpVmhEanh5QTRuWWpackRBRzZ6THMyaURJNEJKMkVYREEwTzY0NnI0Z1ZhTjF1WXN0TXduTkF1VkZQRUVVVFFySjVWTDM4ZUZwYVlJWWJKTUVvYmNBM0wxbHo3SmtNTVJUQ1dGR3FHOVNmSEt6WWFQZUhLano3OVJtZGEtaFhadGcxSGdPaGxkLWFsNWlVRUZPUEpwYzV5UmQ0Sm9Taw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "7f5b4ba9c8d4",
@@ -318,32 +540,6 @@
       ]
     },
     {
-      "id": "26e3b43a6a3b",
-      "title": "Itali rekod 835,000 kes jangkitan saluran pernafasan dalam seminggu - Berita Harian",
-      "published": "2026-12-25T07:56:35+00:00",
-      "summary": "Itali rekod 835,000 kes jangkitan saluran pernafasan dalam seminggu&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc0tadEVCbDQzUlBmTThNOVBOWkt4OS1SR3p1WGdBTWtkb1BXZlVYOFNMTEQxWU9LWmdpd3dDRXJJeEQ1RmthUGlQWmdsNllNaENmSTQ0ckkxVGw0c0x2RzhjVGVaZlRDQzRraW5wNEk5QVhGSEZuQmxoN0IwM0hxN2FWUVFCTVRybU5KcGl6LUlnR1ltSXBmYUJXZHZLdnJVS3J0UHVZZTQ1aEpUeE5vS0FJaTQ2NnkyaHNDU2Ruc3FvU2ZX0gHEAUFVX3lxTE5zS1p0RUJsNDNSUGZNOE05UE5aS3g5LVJHenVYZ0FNa2RvUFdmVVg4U0xMRDFZT0taZ2l3d0NFckl4RDVGa2FQaVBaZ2w2WU1oQ2ZJNDRySTFUbDRzTHZHOGNUZVpmVENDNGtpbnA0STlBWEZIRm5CbGg3QjAzSHE3YVZRUUJNVHJtTkpwaXotSWdHWW1JcGZhQldkdkt2clVLcnRQdVllNDVoSlR4Tm9LQUlpNDY2eTJoc0NTZG5zcW9TZlc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c13d4b9170b8",
-      "title": "'Maaf kalau terkejut tengok buaya tepi laut' | Sinar Harian - Sinar Harian",
-      "published": "2026-12-25T06:33:00+00:00",
-      "summary": "'Maaf kalau terkejut tengok buaya tepi laut' | Sinar Harian&nbsp;&nbsp;Sinar Harian",
-      "sources": [
-        {
-          "name": "Sinar Harian",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnp1ZkxZMFY4SmJKekVwbVdKcmZERlBhSjF0dzVGRUY3eHZHLWhBb3ZmOWMtaHA3WElTT0NtUDFidm1NbGx1c1BxZFNLY0ptc01tWGs0dDRxdVZQOHpwVWJwclhhT3pxVFVJUkcwbzdLQjRzSVdWQ0owckdQN2ZGYVFJYkk5ZFFCcHVkUXg0SjlHdzFOOFpfTTNiZ1gyWENTQlJpN3lETdIBXEFVX3lxTE5xZ1VlR2l5UVR0N2hYMUlzWkpVYXpldEdwRXVLVkRoRDNOaXh5bU1sZnROMUl1cjRONXJPQ0RDS0JnY1NZaWtOeGllOWhMT0RjQWJLd2lhaDcxSXVf?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "fb6dc2fd0115",
       "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
       "published": "2026-12-25T03:23:27+00:00",
@@ -361,136 +557,6 @@
           "keyword": "selesema"
         }
       ]
-    },
-    {
-      "id": "9475c2932755",
-      "title": "Muslim Medical Group Admits Female Circumcision Has No Health Benefits",
-      "published": "2026-12-24T12:06:37+00:00",
-      "summary": "Muslim medical group Papisma acknowledges that \"female circumcision, as a non-medically indicated procedure, has no established health benefits\", but calls for engagement between MMC, religious authorities, Muslim medical groups, specialists, and others. The post Muslim Medical Group Admits Female Circumcision Has No Health Benefits appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/muslim-medical-group-admits-female-circumcision-has-no-health-benefits/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "37fb136692eb",
-      "title": "Government Targets Cutting Out-Of-Pocket Health Spending To 32% By 2030",
-      "published": "2026-12-24T07:30:00+00:00",
-      "summary": "Malaysia recorded RM34.8 billion in out-of-pocket (OOP) health care expenditure in 2024, equivalent to about 39% of total health expenditure. The government targets reducing OOP spending to 32% by 2030 under the 13th Malaysia Plan (RMK13). The post Government Targets Cutting Out-Of-Pocket Health Spending To 32% By 2030 appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/government-targets-cutting-out-of-pocket-health-spending-to-32-by-2030/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a904141b0e79",
-      "title": "MOH Drafting Organ Transplant Bill To Replace 52-Year-Old Law: Minister",
-      "published": "2026-12-24T06:45:00+00:00",
-      "summary": "MOH is drafting a new Human Organ and Tissue Transplant Bill to replace the 52-year-old Human Tissues Act 1974, with the first draft targeted for completion this month, says Dr Dzul. Cabinet policy approval is expected in Q2 2027. The post MOH Drafting Organ Transplant Bill To Replace 52-Year-Old Law: Minister appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/moh-drafting-organ-transplant-bill-to-replace-52-year-old-law-minister/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "915d5cbd1fd9",
-      "title": "Only 17 Of Malaysia’s 103 Cardiothoracic Surgeons Work In MOH: Minister",
-      "published": "2026-12-24T05:45:00+00:00",
-      "summary": "Health Minister Dzulkefly Ahmad says only 17 of Malaysia’s 103 registered cardiothoracic surgeons serve in MOH, as the ministry targets 47 surgeons by 2030. MOH has deployed a new cardiothoracic surgeon to HRPZ II after its only one quit in October. The post Only 17 Of Malaysia’s 103 Cardiothoracic Surgeons Work In MOH: Minister appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/only-17-of-malaysias-103-cardiothoracic-surgeons-work-in-moh-minister/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c2a01b8aaf16",
-      "title": "UNFPA-Unicef Programme Hails MMC’s Prohibition Against Female Circumcision",
-      "published": "2026-12-24T04:00:00+00:00",
-      "summary": "UNFPA-Unicef Joint Programme on the Elimination of Female Genital Mutilation hails MMC’s prohibition against female circumcision as a “milestone for medical ethics and girls’ rights in Malaysia\", saying there's \"no safe form\" of female genital mutilation. The post UNFPA-Unicef Programme Hails MMC’s Prohibition Against Female Circumcision appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/unfpa-unicef-programme-hails-mmcs-prohibition-against-female-circumcision/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f463adae96d1",
-      "title": "Doctors Must Provide Non-Judgemental Care To LGBTIQA+ Patients: MMC",
-      "published": "2026-12-24T03:00:00+00:00",
-      "summary": "The Malaysian Medical Council requires doctors to provide non-judgemental care to LGBTIQA+ people in the best interest of the patient, saying this community experiences the same health problems as others and \"not everything is centred around their gender.\" The post Doctors Must Provide Non-Judgemental Care To LGBTIQA+ Patients: MMC appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/doctors-must-provide-non-judgemental-care-to-lgbtiqa-patients-mmc/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c13aded8664b",
-      "title": "Suhakam Commends MMC’s Prohibition Against ‘Harmful’ Female Circumcision",
-      "published": "2026-12-24T02:00:00+00:00",
-      "summary": "Suhakam says MMC's prohibition against female genital cutting (FGC)/ circumcision protects women and children from \"harmful\" practices. It's timely as Malaysia is up for a follow-up review by the Cedaw Committee in Feb 2027 on its efforts to eliminate FGC. The post Suhakam Commends MMC’s Prohibition Against ‘Harmful’ Female Circumcision appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/suhakam-commends-mmcs-prohibition-against-harmful-female-circumcision/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "449ec7f7fa44",
-      "title": "Review MMC Prohibition Against Female Circumcision, Says I",
-      "published": "2026-12-23T07:48:00+00:00",
-      "summary": "Without providing scientific evidence on the health benefits of female circumcision, I-Medik calls for a review of MMC's prohibition against doctors from performing the procedure, saying the review process should involve fatwa institutions. The post Review MMC Prohibition Against Female Circumcision, Says I-Medik appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/review-mmc-prohibition-against-female-circumcision-says-i-medik/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a453bc105440",
-      "title": "Membawa bakal doktor ke akar umbi: Menyumbang kepada penyiapan pemeriksaan kesihatan sejagat.",
-      "published": "2026-12-23T04:33:38+00:00",
-      "summary": "Membawa bakal doktor ke akar umbi: Menyumbang kepada penyiapan pemeriksaan kesihatan sejagat.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWGdBdmNuSnUwendyT3ZRbW9jNWhhd2piRDY0bmtYRm1CTkFzcUdjUmJGRG5QcVlJSTRySC1zaUxSYlpsQnR2RVNQcUR4MWxhNVAzQWI3aUtqcW4zYlI0eGhMaGFKeDB0VDFhYjNSNXFEUFY5cVAwUGN0SkNyMjdEUm1Rd3l6Zk1Iak5qcHdNWC1xeGxXMGx4N1F4bXNRUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3f06873b4811",
-      "title": "- Adakah Anak Anda “Kekok” atau Mungkin Ia Tanda Masalah Neurologi?",
-      "published": "2026-12-22T02:32:00+00:00",
-      "summary": "- Adakah Anak Anda “Kekok” atau Mungkin Ia Tanda Masalah Neurologi?&nbsp;&nbsp;Bernama",
-      "sources": [
-        {
-          "name": "Bernama",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLa3NHcEJlT1ctM1NBbEdVelhzMFRMNmtWbm1ZUWFrR3dDVU5OS25UZVlIeUl1cHRoOGlmaVYycjlkSlZmMzZNREs3SXlpZWlGTDBUY3RKb0cyNG5lczgtT1hiWGk1LTd6?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "2abbd28f7976",
@@ -1006,25 +1072,6 @@
       ]
     },
     {
-      "id": "3e01df2bc604",
-      "title": "Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar - Malaysia Tribune",
-      "published": "2026-12-24T18:04:28+00:00",
-      "summary": "Bapa mohon maaf kepada MB Kelantan, dakwa anak alami bipolar&nbsp;&nbsp;Malaysia Tribune",
-      "sources": [
-        {
-          "name": "Malaysia Tribune",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3FiRWk3X3RPbEVjOGJjSTNLRGQ4VEM5YkNTbWY3bjVVbDhtU3FMQ1M1RjYxVU9vdUt2MWtoekhBUGpqN0gtX2tLYUVWQ0ZkM3JiRWJ4aFFGT1lEUV9wd192Ty0zcEk3aXZPRjUzWjhQc3BOdV9PRXY1MWloS0dWMlFTTGU1ZjhoakdwTmNub2VWMm8?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "bipolar disorder",
-          "keyword": "bipolar"
-        }
-      ]
-    },
-    {
       "id": "d01fbab5ac4b",
       "title": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro",
       "published": "2026-12-24T09:18:39+00:00",
@@ -1044,53 +1091,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "barah"
-        }
-      ]
-    },
-    {
-      "id": "ecd26d08f471",
-      "title": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri - Harian Metro",
-      "published": "2026-12-24T04:33:35+00:00",
-      "summary": "Sangka 'slipped disc', rupanya barah payudara tahap empat, suami perlukan RM36,000 rawat isteri&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVF4dzFscjhQZ244ZWFoZjVpTlBLZ25kTklpQ21hT0xXd2pvb0pPSlVGa1NDaEF3TnF4SVotMno2REhhY2ZtT1YxdlpjTWdmTHhpWHZTZ1pOWTRYaVg2dEExb0NuRlBaNUthYU9HZlgtQjY2ZFdmTkpxY19nR2ZtS2xCb2Z6Wm9pZXh6QkFBZGd5ZDZRU1g3bHN4YmV4cG1HbFpYR0RjU2FycEtPWWVyNU51RmVCaTkzQWl6Y9IBwgFBVV95cUxNYnZZZXdydGl1LU1NREdtSlJ1QUZ0N1FnN2dCczdTNmlJR01xdm1rU01oUVpzNndwYUlKeWJyeVhYaUZ4Z3FPc3pMbnIxajAwamVIdm5Sc1JYTTNNSFl2bXlaS2NSREk5Z296bDBGT0JrYk01SVFLUmJfVmFZU0s5MGNmUGs0TzZaSGxNWUdzY0ZfZ2NqQ3hQRFladUkzSU0yc040ZDE1ZkpFNkVIY2N6MGw3N2FFbGRBVWhkLXRyUUx1Zw?oc=5"
-        },
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVhOZVc3S3E2cm13Z1lRRVJDZ3ltNjJfYUU1VTJaallZLWlPWjRXVDR1ZUtjY3RKbm1QcXQtRlBFdWJDSTAtYTI0NlNQSHVvVzlMcEc3R0JReXFVYlowSzk5YnhVbGUxRXJBZUtCNDVydGprM05MZ1NWZFcwUFI5a3BsOVZ6bW8?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "barah"
-        }
-      ]
-    },
-    {
-      "id": "b3fe4daba6e5",
-      "title": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?",
-      "published": "2026-12-22T08:30:49+00:00",
-      "summary": "Mengapakah warga emas dan penghidap diabetes perlu mengambil langkah berjaga-jaga khas terhadap batu karang dalam cuaca sejuk?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbm9WaXdkZ1NIbTREdFB2ajVySlZJRWQzbWRVMDJqSWx1cEE2dlNTM2RrVUtPYjdmVTVvQXhqa1RaWEZXaktBbmpCWlQ3VnNDVko5RWJJSC1kN3pTczZTcnRlVVNxSk1ZbXlzRndCZDg1Z2dfQXd4ZjBVaDJTakgzdVI2UDRlYWdnUFU1OWtfUGRCMGFlaTBReHRDOXA0S0NfSXBrY3Z6SWk?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes"
-        },
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "batu karang"
         }
       ]
     },
@@ -1457,25 +1457,6 @@
           "type": "indication",
           "name": "common cold",
           "keyword": "selesema"
-        }
-      ]
-    },
-    {
-      "id": "c10b65043cb1",
-      "title": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro",
-      "published": "2026-12-24T09:18:39+00:00",
-      "summary": "Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERsNkU3OVp4eGpMWUR1aHJXUW5lNUlUc3FvcmFscGJkV1hLdUxnV000VXllZFVsbEhzbFp1aG9BMmpVSTBSazBvcXRGdnRfQzktVFUyMjlwUFg4VEpROXJVcUJreUM3Y2tudTcwbWc5bW5WOFFTVVdQVUh3cFBpeV83aEhkNTQxeEdfYnpxVW8tUVNjMkM0TW9IUlg2c3RFd3BEcURPTVlqSUhzb1NNM3RKaERrMlU1VkRtZ2Q2YVTSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "barah"
         }
       ]
     },

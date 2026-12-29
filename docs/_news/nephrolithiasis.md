@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan batu karang (nephrolithiasis)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang batu karang (nephrolithiasis). 12 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang batu karang (nephrolithiasis). 14 berita, 1 ubat berkaitan."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Berita berkaitan batu karang (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan batu karang (nephrolithiasis)?">
-<strong>batu karang (nephrolithiasis)</strong> kini mempunyai <strong>12 berita</strong> dan 1 ubat berkaitan.
+<strong>batu karang (nephrolithiasis)</strong> kini mempunyai <strong>14 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “batu karang” dan
 </ul>
 </div>
 
-## Berita berkaitan (12)
+## Berita berkaitan (14)
+
+### [Adakah melangkau sarapan pagi meningkatkan risiko batu karang?](https://news.google.com/rss/articles/CBMidEFVX3lxTE5SX1JyRDBNN2RTenBHdm5iUVF5Sy1VdUk1MTlHTzFSSjdLVVFiaVktcy1kOFlERWRCOWw0ZmZSajVfZUV4RDZXZUFuekJCSnJZSzFqcV9sZ0tfdm1PLTRTVGxhVW9tS1VYeXpSNEdNeFJJVEE1?oc=5)
+
+2026-12-27
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTE5SX1JyRDBNN2RTenBHdm5iUVF5Sy1VdUk1MTlHTzFSSjdLVVFiaVktcy1kOFlERWRCOWw0ZmZSajVfZUV4RDZXZUFuekJCSnJZSzFqcV9sZ0tfdm1PLTRTVGxhVW9tS1VYeXpSNEdNeFJJVEE1?oc=5)
+
+---
+
+### [Itali: Mengekalkan kraf tradisional pembuatan barang kemas daripada batu karang.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkdjbTVDRDV6aDBpRUlhVjV6X29mSEFKWlhiR1A0dm96eE84dFJhQ2FNTjNXQVFMQTlZbTJvRXBzTlNWYkFRLTRHWVFHNzZVTld2MEw1X3NIRGhoM1lmeUUwc1doX3o1dlkzUUZHOV85QURfSERKN3kweVpUS3ZOcXV2R3NPUkhJV2c?oc=5)
+
+2026-12-26
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkdjbTVDRDV6aDBpRUlhVjV6X29mSEFKWlhiR1A0dm96eE84dFJhQ2FNTjNXQVFMQTlZbTJvRXBzTlNWYkFRLTRHWVFHNzZVTld2MEw1X3NIRGhoM1lmeUUwc1doX3o1dlkzUUZHOV85QURfSERKN3kweVpUS3ZOcXV2R3NPUkhJV2c?oc=5)
+
+---
 
 ### [Mengabaikan batu karang hempedunya, seorang wanita hamil berusia 36 tahun memerlukan campur tangan kecemasan akibat penyumbatan saluran hempedu.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHlXSEx1R0tya0RJQ0pieU1hbUt0eHNTWXpIZ1hrcTRqdkZSN2hXYXlURDUzTkdkMThyWjBpWVNVQzlmM0V1UkNWTklQUzNpRkVmSDFITmdfOUQ4Y0xMOGd4NTdxQl9NN1lHenpsMUxWWWxwR200aVNmcHFsazFIOVVGekx0SXRaUEZGYzBheFYzQUV5SzBSS1hzNU5FalpOSXRV?oc=5)
 

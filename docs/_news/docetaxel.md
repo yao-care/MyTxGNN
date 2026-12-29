@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Docetaxel. 7 indikasi diramal."
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Berita berkaitan Docetaxel
@@ -71,6 +71,16 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNc01GaU
 
 ---
 
+### [Simptom-simptom luar biasa berterusan selama 3 bulan, menyebabkan lelaki itu mendapati bahawa dia menghidap kanser.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUTM4aEJ6REZkcXVYRDFteWhSdnlMdHZVQTBwZDVSeE02ZUR5ZENrVUFmZ0wwRU1TTGg0ODNIaFp0MXVhazRaZ2xneFhyU0tudi00VlBDVlF5anpjNVN5cTlVdkFHN25WWk83dDNDTTVaZmNMMVRIRXRQclQ2VFBnaVBUbW5RdTdIOVNvQUVFbGN4VU45Q3dLbDln?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUTM4aEJ6REZkcXVYRDFteWhSdnlMdHZVQTBwZDVSeE02ZUR5ZENrVUFmZ0wwRU1TTGg0ODNIaFp0MXVhazRaZ2xneFhyU0tudi00VlBDVlF5anpjNVN5cTlVdkFHN25WWk83dDNDTTVaZmNMMVRIRXRQclQ2VFBnaVBUbW5RdTdIOVNvQUVFbGN4VU45Q3dLbDln?oc=5)
+
+---
+
 ### [Makmal Cina mencetuskan harapan untuk percubaan ubat kanser](https://news.google.com/rss/articles/CBMiogFBVV95cUxNOHNaQlVKU255SERqWkgtUUtidGlyb1hlRjJTdFItSW45TUxSTkpuSDNsTlVEaEs3M0tsTVdRbUxCLVdMaWFJNzJwM2RfX3MwLXdwWTZYbU5MNllwcFlhU1Q1aWdhMXZuZmV1cUh2ZmpWWFZRbzNxdHZRZTVuY0VBeFczdE5seG5zMHdYdDBhSEZXa1NuYzZSOEtMYldWTWUyZmc?oc=5)
 
 2026-12-26 <span class="news-indication-tag">kanser</span>
@@ -91,16 +101,6 @@ Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSDlG
 
 ---
 
-### [Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJ2Z0dNZi0yMm9QN0pGblZKdlhpMTZDLXhEbTJWdlZIbFdOZV9VUjJ4aHo4Q21EVlRucmtyNF9zTGNqWkhtRnk3Tmd2eWpmZXZIMUNHSEh0a0o5ekRZZDZaM0E1R0VSZ1UtcU1tLVFUSVRmV3BPcHMtVHkwbTJMM2hzR2FuSWhIUUNYbEtkdlVtUl9LNXdmX0hLa05zS2tVNWF6dEtsSUJnM0laWF90aWJiNVVWVG95UjNjWmxvSXZkZjRMelHSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5)
-
-2026-12-24 <span class="news-indication-tag">barah</span>
-
-<span class="news-basis">Kaitan: “barah” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJ2Z0dNZi0yMm9QN0pGblZKdlhpMTZDLXhEbTJWdlZIbFdOZV9VUjJ4aHo4Q21EVlRucmtyNF9zTGNqWkhtRnk3Tmd2eWpmZXZIMUNHSEh0a0o5ekRZZDZaM0E1R0VSZ1UtcU1tLVFUSVRmV3BPcHMtVHkwbTJMM2hzR2FuSWhIUUNYbEtkdlVtUl9LNXdmX0hLa05zS2tVNWF6dEtsSUJnM0laWF90aWJiNVVWVG95UjNjWmxvSXZkZjRMelHSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FSUVlTGRCbnVvbFMyemxqLWJOVUsxRG91b2JDVnhKRlJ3OGJpNlpGVnB0S2R1SlllWlIxWnJ3YWJ0eV9jb3FNbndJOEFTbEEzTUlaaFpjQlpMTXU2N2c?oc=5)
-
----
-
 ### [Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERsNkU3OVp4eGpMWUR1aHJXUW5lNUlUc3FvcmFscGJkV1hLdUxnV000VXllZFVsbEhzbFp1aG9BMmpVSTBSazBvcXRGdnRfQzktVFUyMjlwUFg4VEpROXJVcUJreUM3Y2tudTcwbWc5bW5WOFFTVVdQVUh3cFBpeV83aEhkNTQxeEdfYnpxVW8tUVNjMkM0TW9IUlg2c3RFd3BEcURPTVlqSUhzb1NNM3RKaERrMlU1VkRtZ2Q2YVTSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5)
 
 2026-12-24 <span class="news-indication-tag">barah</span>
@@ -108,6 +108,16 @@ Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJ2
 <span class="news-basis">Kaitan: “barah” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
 
 Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRERsNkU3OVp4eGpMWUR1aHJXUW5lNUlUc3FvcmFscGJkV1hLdUxnV000VXllZFVsbEhzbFp1aG9BMmpVSTBSazBvcXRGdnRfQzktVFUyMjlwUFg4VEpROXJVcUJreUM3Y2tudTcwbWc5bW5WOFFTVVdQVUh3cFBpeV83aEhkNTQxeEdfYnpxVW8tUVNjMkM0TW9IUlg2c3RFd3BEcURPTVlqSUhzb1NNM3RKaERrMlU1VkRtZ2Q2YVTSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5)
+
+---
+
+### [Tiada pertalian darah, wanita kongsi detik derma sel stem demi selamatkan pesakit barah - Harian Metro](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJ2Z0dNZi0yMm9QN0pGblZKdlhpMTZDLXhEbTJWdlZIbFdOZV9VUjJ4aHo4Q21EVlRucmtyNF9zTGNqWkhtRnk3Tmd2eWpmZXZIMUNHSEh0a0o5ekRZZDZaM0E1R0VSZ1UtcU1tLVFUSVRmV3BPcHMtVHkwbTJMM2hzR2FuSWhIUUNYbEtkdlVtUl9LNXdmX0hLa05zS2tVNWF6dEtsSUJnM0laWF90aWJiNVVWVG95UjNjWmxvSXZkZjRMelHSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">barah</span>
+
+<span class="news-basis">Kaitan: “barah” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTJ2Z0dNZi0yMm9QN0pGblZKdlhpMTZDLXhEbTJWdlZIbFdOZV9VUjJ4aHo4Q21EVlRucmtyNF9zTGNqWkhtRnk3Tmd2eWpmZXZIMUNHSEh0a0o5ekRZZDZaM0E1R0VSZ1UtcU1tLVFUSVRmV3BPcHMtVHkwbTJMM2hzR2FuSWhIUUNYbEtkdlVtUl9LNXdmX0hLa05zS2tVNWF6dEtsSUJnM0laWF90aWJiNVVWVG95UjNjWmxvSXZkZjRMelHSAcYBQVVfeXFMT20ydmdHTWYtMjJvUDdKRm5WSnZYaTE2Qy14RG0yVnZWSGxXTmVfVVIyeGh6OENtRFZUbnJrcjRfc0xjalpIbUZ5N05ndnlqZmV2SDFDR0hIdGtKOXpEWWQ2WjNBNUdFUmdVLXFNbS1RVElUZldwT3BzLVR5MG0yTDNoc0dhbkloSFFDWGxLZHZVbVJfSzV3Zl9IS2tOc0trVTVhenRLbElCZzNJWlhfdGliYjVVVlRveVIzY1psb0l2ZGY0THpR?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FSUVlTGRCbnVvbFMyemxqLWJOVUsxRG91b2JDVnhKRlJ3OGJpNlpGVnB0S2R1SlllWlIxWnJ3YWJ0eV9jb3FNbndJOEFTbEEzTUlaaFpjQlpMTXU2N2c?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxORTRzN2
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVV9nUHloSmowYlIwZWtPUGJLNlByRmF1WHlld2F5Y3l1R3F2MXIzeldSTlJEd1JXY01MUWdvS2dUNFE4QjJZODlWNERuSnc0ZGlaaGxYSEhTOXVyWlcydnpwM1RBenE3dTZwQWt1MlVSQUw3MVJJaFdzNHBPVjQ?oc=5)
-
----
-
-### [Rawatan kanser ketika hamil perlu utamakan ibu dan bayi - Berita Harian](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkx2WVVLaFZSSUNvZlhyR0RaOXJTSDBqQVNqNXkzb3poTWZ2ZmZsVTRCVkdIOVNxNGlLMEdldUhRZEt1bTJGYkoyNGRsMUJhbmdpd2I0ZGFWdDdLY0FVcHZqcG1MbU1aeTB4cnIzeFhLc2NpZ1l1TEV0X2dUaE5ESUpHem5PRk9SN0swd3BXTjJ1VnUyQ2tfcGUxRDFqd0NvRGxGcXFrY2ZfZkt60gGsAUFVX3lxTE5STHZZVUtoVlJJQ29mWHJHRFo5clNIMGpBU2o1eTNvemhNZnZmZmxVNEJWR0g5U3E0aUswR2V1SFFkS3VtMkZiSjI0ZGwxQmFuZ2l3YjRkYVZ0N0tjQVVwdmpwbUxtTVp5MHhycjN4WEtzY2lnWXVMRXRfZ1RoTkRJSkd6bk9GT1I3SzB3cFdOMnVWdTJDa19wZTFEMWp3Q29EbEZxcWtjZl9mS3o?oc=5)
-
-2026-12-14 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkx2WVVLaFZSSUNvZlhyR0RaOXJTSDBqQVNqNXkzb3poTWZ2ZmZsVTRCVkdIOVNxNGlLMEdldUhRZEt1bTJGYkoyNGRsMUJhbmdpd2I0ZGFWdDdLY0FVcHZqcG1MbU1aeTB4cnIzeFhLc2NpZ1l1TEV0X2dUaE5ESUpHem5PRk9SN0swd3BXTjJ1VnUyQ2tfcGUxRDFqd0NvRGxGcXFrY2ZfZkt60gGsAUFVX3lxTE5STHZZVUtoVlJJQ29mWHJHRFo5clNIMGpBU2o1eTNvemhNZnZmZmxVNEJWR0g5U3E0aUswR2V1SFFkS3VtMkZiSjI0ZGwxQmFuZ2l3YjRkYVZ0N0tjQVVwdmpwbUxtTVp5MHhycjN4WEtzY2lnWXVMRXRfZ1RoTkRJSkd6bk9GT1I3SzB3cFdOMnVWdTJDa19wZTFEMWp3Q29EbEZxcWtjZl9mS3o?oc=5)
 
 ---
 

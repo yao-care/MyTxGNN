@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan Jerawat (acne)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang Jerawat (acne). 1 berita, 17 ubat berkaitan."
+description: "Berita kesihatan tentang Jerawat (acne). 2 berita, 17 ubat berkaitan."
 permalink: /news/acne/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Berita berkaitan Jerawat (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Jerawat (acne)?">
-<strong>Jerawat (acne)</strong> kini mempunyai <strong>1 berita</strong> dan 17 ubat berkaitan.
+<strong>Jerawat (acne)</strong> kini mempunyai <strong>2 berita</strong> dan 17 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “Jerawat” dan men
 </ul>
 </div>
 
-## Berita berkaitan (1)
+## Berita berkaitan (2)
+
+### [Wanita membeli krim jerawat di salun rambut, mukanya berjerawat.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWQ5Rng4RGJPQlQ1U19zWVNGcmFqS3EwOXNQRkNscDRTQ2pjWW9OMkFEWnVqcGgyazU4RFoxSHNwQzVNLVhtVzhodThONV9WWjM2OHdxbllWOE5mNllnODVaM09idEFmdXN1TFFlU0FZRVNUREQzSDF5NnR6N3hBM2JKZEF1Qjg?oc=5)
+
+2026-12-28
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWQ5Rng4RGJPQlQ1U19zWVNGcmFqS3EwOXNQRkNscDRTQ2pjWW9OMkFEWnVqcGgyazU4RFoxSHNwQzVNLVhtVzhodThONV9WWjM2OHdxbllWOE5mNllnODVaM09idEFmdXN1TFFlU0FZRVNUREQzSDF5NnR6N3hBM2JKZEF1Qjg?oc=5)
+
+---
 
 ### [Mengapa kulit anda menjadi lebih lemah apabila anda kerap merawat jerawat? Anda sememangnya melakukan kesilapan ini!](https://news.google.com/rss/articles/CBMinwFBVV95cUxPbEdRYnM3bjRmOURjUG5Zd1BOcFRzVXhNblJkVXM0dnpxWS1CTmdQN3VKbWhyQ280eGE1T29uMWhIN2MtLTd6ek5jOFRRblo0RjJScFNaWWVTenZ2ZGFiLUY2Q3prajU1dDBqNVlaTF9lM1QwMkVYTzNWdWpHbkVtTzAzaHlPVFFheHpIOXB0NWxmY0hWMDNqTG5LbFBaQmM?oc=5)
 

@@ -15,24 +15,24 @@
     {
       "url": "/news/acitretin/",
       "title": "Berita berkaitan Acitretin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ademetionine/": [
     {
       "url": "/news/ademetionine/",
       "title": "Berita berkaitan Ademetionine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/alprazolam/": [
@@ -258,12 +258,12 @@
     {
       "url": "/news/cimetidine/",
       "title": "Berita berkaitan Cimetidine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/clobazam/": [
@@ -369,12 +369,12 @@
     {
       "url": "/news/clotrimazole/",
       "title": "Berita berkaitan Clotrimazole",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/clozapine/": [
@@ -410,16 +410,16 @@
     {
       "url": "/news/cycloserine/",
       "title": "Berita berkaitan Cycloserine",
-      "count": 3
-    },
-    {
-      "url": "/news/conjunctivitis/",
-      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
       "count": 1
     },
     {
@@ -485,12 +485,12 @@
     {
       "url": "/news/desogestrel/",
       "title": "Berita berkaitan Desogestrel",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/diazepam/": [
@@ -622,12 +622,12 @@
     {
       "url": "/news/famotidine/",
       "title": "Berita berkaitan Famotidine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/felodipine/": [
@@ -694,12 +694,12 @@
     {
       "url": "/news/fulvestrant/",
       "title": "Berita berkaitan Fulvestrant",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -855,12 +855,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Berita berkaitan Ketoconazole",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lacosamide/": [
@@ -879,12 +879,12 @@
     {
       "url": "/news/lactulose/",
       "title": "Berita berkaitan Lactulose",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "Berita berkaitan batu karang (nephrolithiasis)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/lamotrigine/": [
@@ -937,12 +937,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Berita berkaitan Levonorgestrel",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lisinopril/": [
@@ -973,12 +973,12 @@
     {
       "url": "/news/mebendazole/",
       "title": "Berita berkaitan Mebendazole",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -1009,12 +1009,12 @@
     {
       "url": "/news/methionine/",
       "title": "Berita berkaitan Methionine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/methylphenidate/": [
@@ -1033,12 +1033,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Berita berkaitan Miconazole",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/midazolam/": [
@@ -1223,16 +1223,16 @@
     {
       "url": "/news/rifampicin/",
       "title": "Berita berkaitan Rifampicin",
-      "count": 3
-    },
-    {
-      "url": "/news/conjunctivitis/",
-      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
+      "count": 2
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Berita berkaitan Konjunktivitis (conjunctivitis)",
       "count": 1
     },
     {
@@ -1245,12 +1245,12 @@
     {
       "url": "/news/risdiplam/",
       "title": "Berita berkaitan Risdiplam",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/acne/",
       "title": "Berita berkaitan Jerawat (acne)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/rivaroxaban/": [

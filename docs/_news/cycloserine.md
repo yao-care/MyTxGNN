@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Cycloserine. 7 indikasi diramal."
 permalink: /news/cycloserine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Berita berkaitan Cycloserine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Cycloserine?">
-<strong>Cycloserine</strong> kini mempunyai <strong>3 berita</strong> dan 7 indikasi diramal.
+<strong>Cycloserine</strong> kini mempunyai <strong>4 berita</strong> dan 7 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Cycloserine dengan berita kes
 <p><a href="{{ '/drugs/cycloserine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (4)
+
+### [Wanita membeli krim jerawat di salun rambut, mukanya berjerawat.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWQ5Rng4RGJPQlQ1U19zWVNGcmFqS3EwOXNQRkNscDRTQ2pjWW9OMkFEWnVqcGgyazU4RFoxSHNwQzVNLVhtVzhodThONV9WWjM2OHdxbllWOE5mNllnODVaM09idEFmdXN1TFFlU0FZRVNUREQzSDF5NnR6N3hBM2JKZEF1Qjg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Jerawat</span>
+
+<span class="news-basis">Kaitan: “Jerawat” → indikasi ramalan “Jerawat (acne (disease))” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWQ5Rng4RGJPQlQ1U19zWVNGcmFqS3EwOXNQRkNscDRTQ2pjWW9OMkFEWnVqcGgyazU4RFoxSHNwQzVNLVhtVzhodThONV9WWjM2OHdxbllWOE5mNllnODVaM09idEFmdXN1TFFlU0FZRVNUREQzSDF5NnR6N3hBM2JKZEF1Qjg?oc=5)
+
+---
 
 ### [Doktor itu tersilap menganggapnya sebagai konjunktivitis biasa, lalu memberi amaran tentang risiko ulser kornea.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM21KeXJQUzI5cHBYcEtaUklxUFlNYTdNbDZtT3ZqUU9VbWtGYVphQnRHc05sY0RpVWE0RWJXM2tXWm1rSXRza0J5ZW01QWtIeXFIUExmUDVoeVUzS0d5N25tWnBRZVFhSXRYbm1KbzlkdVJjVWRlaVJ0b2NDTkE1YUdzOEVDWnpaQUlXSmFzUlFQbmZjMHRjeQ?oc=5)
 
