@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Pregabalin?">
-<strong>Pregabalin</strong> kini mempunyai <strong>44 berita</strong> dan 6 indikasi diramal.
+<strong>Pregabalin</strong> kini mempunyai <strong>45 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Pregabalin dengan berita kesi
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (44)
+## Berita berkaitan (45)
 
 ### [Pengunduran UNIFIL bakal uji kestabilan lubnan, cetus kebimbangan konflik lebih meluas - Berita Harian](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd3VwMzEwZ2hvV05JTWZOYWhUTFBVTVBwWWsxcC1KOXJaRS13NURsaHdQUjhXMmVPbF8yWWJSV09yNGg3TGY5RjF3RUgwSTJMLTVsRXkxUzREZm1hMWtpaTFpTHo4MWd6SE5UTHRjLW5rVlBVNVhhcVZBbUZ3VVBrd2VjaHc4N3hO?oc=5)
 
@@ -67,6 +67,16 @@ Sumber: [www.tmgm.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMWlB
 <span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
 
 Sumber: [Traders Union](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNDJhT0NHQ0F2a3o2Qng2Vm5PVi03dDdnamRDcURkY2xacnFqeFplSTVJb0ZmWm9zZnVzT2ZQdTkycm1oSnc0ZFJTeWNpSjZXUWxYNmNubDJpU29VTjBDMjFya3VaUUw4Nkl3MHpmbkRWVllJYW0taXF6X0RyMHh2c0hNdFk?oc=5)
+
+---
+
+### [Media Indonesia melahirkan kebimbangan mengenai jemputan ke perlawanan persahabatan antara Vietnam dan Thailand: VFF masih belum memberi komen.](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPck1KZHk0OThOODZxZHpUUkpLelRLdTM1dG1vNFVvWmxpMkFmLUROMk5DUG12MFUwX3lCMWo2WXZQeUFhM3Fpb21Mdlc1Y003QS0wSlVmVGI0Qk5iWTdhTWt0WDVzSklTVkZ1SHdYbHJGMEtJZDBsLUFoWVpWME5oaGZGNEduaGZ1UWNMcHFyalJtMmNIb1JoZEYtT0N5czk2RS1SNzRmcXVVeGFJMnRfT2JCT1pDeHZXemRMUVdNRDc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Kebimbangan</span>
+
+<span class="news-basis">Kaitan: “Kebimbangan” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPck1KZHk0OThOODZxZHpUUkpLelRLdTM1dG1vNFVvWmxpMkFmLUROMk5DUG12MFUwX3lCMWo2WXZQeUFhM3Fpb21Mdlc1Y003QS0wSlVmVGI0Qk5iWTdhTWt0WDVzSklTVkZ1SHdYbHJGMEtJZDBsLUFoWVpWME5oaGZGNEduaGZ1UWNMcHFyalJtMmNIb1JoZEYtT0N5czk2RS1SNzRmcXVVeGFJMnRfT2JCT1pDeHZXemRMUVdNRDc?oc=5)
 
 ---
 
