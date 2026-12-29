@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T04:56:31.912778",
+  "fetched": "2026-12-29T13:05:05.705502",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 12,
   "items": [
     {
       "title": "Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence",
@@ -114,11 +114,23 @@
       ]
     },
     {
-      "title": "‘We will track them to the ends of the earth’: Anwar vows no compromise on drug smugglers",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/29/we-will-track-them-to-the-ends-of-the-earth-anwar-vows-no-compromise-on-drug-smugglers/248797",
+      "title": "MediAsas rollout to introduce new billing model aimed at curbing medical cost inflation",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/29/mediasas-rollout-to-introduce-new-billing-model-aimed-at-curbing-medical-cost-inflation/248873",
       "source": "Malay Mail",
-      "published": "2026-12-29T00:54:00",
-      "summary": "IPOH, Dec 29 — Prime Minister Datuk Seri Anwar Ibrahim stressed that the government would not compromise in its efforts...",
+      "published": "2026-12-29T08:23:00",
+      "summary": "KUALA LUMPUR, Dec 29 — More than 60 private hospitals are expected to participate in the first phase of MediAsas in Janu...",
+      "keywords_matched": [
+        "medical",
+        "hospital",
+        "hospital"
+      ]
+    },
+    {
+      "title": "Johor police cripple 31 drug syndicates, seize RM183.9m in drugs in 11 months",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/29/johor-police-cripple-31-drug-syndicates-seize-rm1839m-in-drugs-in-11-months/248835",
+      "source": "Malay Mail",
+      "published": "2026-12-29T05:16:00",
+      "summary": "JOHOR BAHRU, Dec 29 — Johor police seized drugs worth RM183.9 million in intensified operations between January 1 and No...",
       "keywords_matched": [
         "drug"
       ]

@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan Kebimbangan (anxiety)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang Kebimbangan (anxiety). 41 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang Kebimbangan (anxiety). 44 berita, 2 ubat berkaitan."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Berita berkaitan Kebimbangan (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Kebimbangan (anxiety)?">
-<strong>Kebimbangan (anxiety)</strong> kini mempunyai <strong>41 berita</strong> dan 2 ubat berkaitan.
+<strong>Kebimbangan (anxiety)</strong> kini mempunyai <strong>44 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “Kebimbangan” dan
 </ul>
 </div>
 
-## Berita berkaitan (41)
+## Berita berkaitan (44)
+
+### [Pengunduran UNIFIL bakal uji kestabilan lubnan, cetus kebimbangan konflik lebih meluas - Berita Harian](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd3VwMzEwZ2hvV05JTWZOYWhUTFBVTVBwWWsxcC1KOXJaRS13NURsaHdQUjhXMmVPbF8yWWJSV09yNGg3TGY5RjF3RUgwSTJMLTVsRXkxUzREZm1hMWtpaTFpTHo4MWd6SE5UTHRjLW5rVlBVNVhhcVZBbUZ3VVBrd2VjaHc4N3hO?oc=5)
+
+2026-12-29
+
+Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd3VwMzEwZ2hvV05JTWZOYWhUTFBVTVBwWWsxcC1KOXJaRS13NURsaHdQUjhXMmVPbF8yWWJSV09yNGg3TGY5RjF3RUgwSTJMLTVsRXkxUzREZm1hMWtpaTFpTHo4MWd6SE5UTHRjLW5rVlBVNVhhcVZBbUZ3VVBrd2VjaHc4N3hO?oc=5)
+
+---
+
+### [Harga minyak WTI susut ke bawah $80 apabila kebimbangan terhadap lebihan bekalan global mengatasi ketegangan geopolitik](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMWlBVEI1Vl9BQUpRT3hoVmNTRTdOV3I0ZDN3SEZFN3FPY1J0d2V2Z3VKX0FEM08tVnhOWGF5dHM2ZFFUNkprY2FWa1BVeldFSldtd2xEU2NfbGxFdDBZalhzemlOYXlfeHRxaVFZdjQ4TUVNTlNJXzhRR25rdE12YjBSUHJEOXBmNk9ua2F3R0dzZFdpbHl4UHYtcFlHZlpEaHBCNXJHajFtTzJLSzMxSkJ1bTJfLTFYMjVpSEdhVi13OTIxcm9OTDROZXM3a081UmlDbVhQdzlTY2hSMTd2N0p3?oc=5)
+
+2026-12-29
+
+Sumber: [www.tmgm.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMWlBVEI1Vl9BQUpRT3hoVmNTRTdOV3I0ZDN3SEZFN3FPY1J0d2V2Z3VKX0FEM08tVnhOWGF5dHM2ZFFUNkprY2FWa1BVeldFSldtd2xEU2NfbGxFdDBZalhzemlOYXlfeHRxaVFZdjQ4TUVNTlNJXzhRR25rdE12YjBSUHJEOXBmNk9ua2F3R0dzZFdpbHl4UHYtcFlHZlpEaHBCNXJHajFtTzJLSzMxSkJ1bTJfLTFYMjVpSEdhVi13OTIxcm9OTDROZXM3a081UmlDbVhQdzlTY2hSMTd2N0p3?oc=5)
+
+---
+
+### [Hasil Perbendaharaan A.S. meningkat susulan kebimbangan inflasi dan fiskal - Traders Union](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNDJhT0NHQ0F2a3o2Qng2Vm5PVi03dDdnamRDcURkY2xacnFqeFplSTVJb0ZmWm9zZnVzT2ZQdTkycm1oSnc0ZFJTeWNpSjZXUWxYNmNubDJpU29VTjBDMjFya3VaUUw4Nkl3MHpmbkRWVllJYW0taXF6X0RyMHh2c0hNdFk?oc=5)
+
+2026-12-29
+
+Sumber: [Traders Union](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNDJhT0NHQ0F2a3o2Qng2Vm5PVi03dDdnamRDcURkY2xacnFqeFplSTVJb0ZmWm9zZnVzT2ZQdTkycm1oSnc0ZFJTeWNpSjZXUWxYNmNubDJpU29VTjBDMjFya3VaUUw4Nkl3MHpmbkRWVllJYW0taXF6X0RyMHh2c0hNdFk?oc=5)
+
+---
 
 ### [Perniagaan teragak-agak untuk menggaji graduan baru kerana kebimbangan tentang keupayaan mereka untuk kekal bersama syarikat.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkdwYTJGaG42UzVldmNCa19hY2czd2lyVE9DcFJIUW9XVjlyRHR1dzFmdWtoaFBSRDNsTFkzNktmdVNFMUZQbXVMc0lETXlDWHVwVWJSX2NpMVY2Q0hWclhIMFZkZnJkVEV4SGxEU2tROHNjZkNSeU5MS3BNNTRfeXpMWlYtMkRfTUt4cGVpd1NCVWUwYlo5d1NpWkZHWU0?oc=5)
 

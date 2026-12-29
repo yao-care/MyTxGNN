@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clofazimine. 3 indikasi diramal."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-29
 ---
 
 # Berita berkaitan Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clofazimine?">
-<strong>Clofazimine</strong> kini mempunyai <strong>12 berita</strong> dan 3 indikasi diramal.
+<strong>Clofazimine</strong> kini mempunyai <strong>11 berita</strong> dan 3 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clofazimine dengan berita kes
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (12)
+## Berita berkaitan (11)
 
 ### [Dong Nai memperkukuh langkah kawalan malaria.](https://news.google.com/rss/articles/CBMicEFVX3lxTE80TWtZOWwtQlZ2THF3blpGZG5HWmlxNk1NTWNOV2JRWTEzWXZMZHYzWUxobmxoQ0s5N2J0dS0zZWpRY1UtcUlKYWQ4b2dPQUtCQmNVOHVzUmh6R0dmVnQ1c0ZITGRfUUo4YThNOUdsOWw?oc=5)
 
@@ -144,16 +144,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2FGdz
 <span class="news-basis">Kaitan: “malaria” → indikasi ramalan “malaria” (L5)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxORUoxaURoZ1NSeGtqZHVtYUh6Q3VOd3hYRzN3WW83Z2Vjb1ByNkNkZ0xSVW9UalZOVDczejctMDk1aTYzcGtLNVlRVmdLd043MEY1VHlBaURoQTUyd0pzaGlWRE56SVRMd1FucGpIcXRWY0xTYWJZM3FLQlN1NGY3cVNnTHFEWHlvSmxXVzdic2ZfRkktb3l3T1BJaUpJN08y?oc=5)
-
----
-
-### [Ha Tinh memperkukuh pemantauan risiko malaria.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMUhBNjQwY1B2WWN3TW9LX0dUWG5JTUt2ZjZMRVZRS3E0NDhzMGs2ZEM2bnhPNzV5NkJFSzRvSEgwWGRrbHA3OXRteVI1MDkwdFV1dE1DZTJsZm9pYWZQQUpleGFBb1B2RlZqcmRNT0pFc3ozcmR3eDRER1lVeGpIQUQxcFI?oc=5)
-
-2026-11-29 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Kaitan: “malaria” → indikasi ramalan “malaria” (L5)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMUhBNjQwY1B2WWN3TW9LX0dUWG5JTUt2ZjZMRVZRS3E0NDhzMGs2ZEM2bnhPNzV5NkJFSzRvSEgwWGRrbHA3OXRteVI1MDkwdFV1dE1DZTJsZm9pYWZQQUpleGFBb1B2RlZqcmRNT0pFc3ozcmR3eDRER1lVeGpIQUQxcFI?oc=5)
 
 ---
 

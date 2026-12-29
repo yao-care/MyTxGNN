@@ -43,6 +43,26 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Dasatinib dengan berita kesih
 
 ## Berita berkaitan (50)
 
+### [Ayie Floor 88 lega, pemeriksaan lanjut tiada tanda kanser - Harian Metro](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUxEb1hFR0t2TktRMXd3clYwaXZkdVZjSHhxMDJZVm5Ld3ZZX0Z0VkZmVnZna3EwUDhCdWRFYmFoZExFNmpIYmsxdTFva1J1RExGUWJBNjBJdTVKeF9lSzV4eTROOFlwV2hFRWltMU1sbExsVzBTSXFSdmYxY1Fyd0VIYmU2RGs5SW4xQnkwaTlOcFRIczlGQlBwUkkxbWdFNWpObGNqNHVpaFdYQXdrM9IBtgFBVV95cUxPTGF4YzlCdUhaWm0zcnR4VFVTY3BOZ0lJQzJrWXZMMkw2Nk00Q04zTEdyWkVuLUhCblBtM0pRTTBfVWcyeThWSDJfOEsyVEw4b0JXRDU3QVYzSnBaVWMzcUtqQjVjejJ6emJmX0dmUXBMbXRCenZpMW5idzZLcVpKTTVHUXU1TzMwSm1pM1c0SkR6YzZ4SDJqOHlfREppQUgtbWg2UTJxNkxUM2d4Zi1pQzJyYmtWUQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUxEb1hFR0t2TktRMXd3clYwaXZkdVZjSHhxMDJZVm5Ld3ZZX0Z0VkZmVnZna3EwUDhCdWRFYmFoZExFNmpIYmsxdTFva1J1RExGUWJBNjBJdTVKeF9lSzV4eTROOFlwV2hFRWltMU1sbExsVzBTSXFSdmYxY1Fyd0VIYmU2RGs5SW4xQnkwaTlOcFRIczlGQlBwUkkxbWdFNWpObGNqNHVpaFdYQXdrM9IBtgFBVV95cUxPTGF4YzlCdUhaWm0zcnR4VFVTY3BOZ0lJQzJrWXZMMkw2Nk00Q04zTEdyWkVuLUhCblBtM0pRTTBfVWcyeThWSDJfOEsyVEw4b0JXRDU3QVYzSnBaVWMzcUtqQjVjejJ6emJmX0dmUXBMbXRCenZpMW5idzZLcVpKTTVHUXU1TzMwSm1pM1c0SkR6YzZ4SDJqOHlfREppQUgtbWg2UTJxNkxUM2d4Zi1pQzJyYmtWUQ?oc=5)
+
+---
+
+### [Seorang budak perempuan kecil yang memakai beg galas yang lebih besar daripada dirinya berada di halaman Hospital K, tempat dia sedang menerima rawatan kanser.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTBvV2UyWXZob1h1TUdLWVFLX2tqOEp3NUpGNlNLblJiUVdCWDk5Q0Y0cWx0UEx0Mk5aVFZSaWRKV0lRcDRqa1VmZ2NZak5EQUhKbW9NVUx2NWgzeFRJME04ZzVNblNqZ0luRmxKaFZjMGF3U0QxM21wb3paN1JBZzNkQldNbDFrckJVMmpRMzJsM1pZZl83X3ozcmtrZnZ0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTBvV2UyWXZob1h1TUdLWVFLX2tqOEp3NUpGNlNLblJiUVdCWDk5Q0Y0cWx0UEx0Mk5aVFZSaWRKV0lRcDRqa1VmZ2NZak5EQUhKbW9NVUx2NWgzeFRJME04ZzVNblNqZ0luRmxKaFZjMGF3U0QxM21wb3paN1JBZzNkQldNbDFrckJVMmpRMzJsM1pZZl83X3ozcmtrZnZ0?oc=5)
+
+---
+
 ### [Tanda-tanda amaran kanser zakar daripada lesi kecil dan berterusan.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHpXZ0RJdmRQbF9DZUZVTnVfUDFqTGJ1SWJ6VWZULTE4X25KMVMyMWhLSnZXWm9sMWJTbldYT0N2QXowYnJOc3FQTVIzWnN5NExvNHR0Q0N5OFdjdDZfNS1Va3pYYkZkZ3AybFFCWlpEYjl3aG40T0dLNkhvMDkxRWtFcVE?oc=5)
 
 2026-12-28 <span class="news-indication-tag">kanser</span>
@@ -520,26 +540,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcElwWX
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkNBaFNLRU9tV1RFeHlTclZoYmVyMWd2TTJfNTBwWFNPV2V1RGp4NDZ5YVo0X28yU1JYX2k0YksxRTJDc0lfVnZQZjViRzRzdnhZclgyS1BGd2ZCQ04xUTNGMkZvNFNzT1liRnNITTBxbmpzOUtWanpLMm9BVG9FVEFYTVdxY2dLcDBNbV9WZTZId3RqN2hBY1p3WGhHZlhfTFRZNXpIa2FvNnB0bGtfSkdFaXRhSXdsT0l5ZjV2YnpMVkI2TWpmMmdHZ3hNM2NwTW5XanlVN1UtcThlY1VHOV96UQ?oc=5)
-
----
-
-### [Penyelidikan: Alat AI baharu membantu mengesan kanser buah pinggang melalui imbasan CT](https://news.google.com/rss/articles/CBMingFBVV95cUxORTRzN25Cd1FWSlZESC1VQV81aXN6a3NXdkZLdUo5dkUyOEkyaTJoaks4a2RIY1BQTWJuOHF5RkU5bWw1U2M3cGdJc1B4SDhUSmk2RXJVbjVCX283VlYyVXBEczRTYWN4TDhIRWVGb0dDRk9jNVByS0ZEU0E2VlhmNE9ZeS1hTVFNRFpqZllPQmxjUFl3RTFaTmdsbGJ2QQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxORTRzN25Cd1FWSlZESC1VQV81aXN6a3NXdkZLdUo5dkUyOEkyaTJoaks4a2RIY1BQTWJuOHF5RkU5bWw1U2M3cGdJc1B4SDhUSmk2RXJVbjVCX283VlYyVXBEczRTYWN4TDhIRWVGb0dDRk9jNVByS0ZEU0E2VlhmNE9ZeS1hTVFNRFpqZllPQmxjUFl3RTFaTmdsbGJ2QQ?oc=5)
-
----
-
-### [Da Nang membangunkan satu pelan untuk pencegahan dan kawalan kanser payudara.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVV9nUHloSmowYlIwZWtPUGJLNlByRmF1WHlld2F5Y3l1R3F2MXIzeldSTlJEd1JXY01MUWdvS2dUNFE4QjJZODlWNERuSnc0ZGlaaGxYSEhTOXVyWlcydnpwM1RBenE3dTZwQWt1MlVSQUw3MVJJaFdzNHBPVjQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVV9nUHloSmowYlIwZWtPUGJLNlByRmF1WHlld2F5Y3l1R3F2MXIzeldSTlJEd1JXY01MUWdvS2dUNFE4QjJZODlWNERuSnc0ZGlaaGxYSEhTOXVyWlcydnpwM1RBenE3dTZwQWt1MlVSQUw3MVJJaFdzNHBPVjQ?oc=5)
 
 ---
 

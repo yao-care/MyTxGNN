@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Felodipine. 5 indikasi diramal."
 permalink: /news/felodipine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Berita berkaitan Felodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Felodipine?">
-<strong>Felodipine</strong> kini mempunyai <strong>14 berita</strong> dan 5 indikasi diramal.
+<strong>Felodipine</strong> kini mempunyai <strong>13 berita</strong> dan 5 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Felodipine dengan berita kesi
 <p><a href="{{ '/drugs/felodipine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (14)
+## Berita berkaitan (13)
 
 ### [Tanpa memerlukan pembedahan terbuka, seorang pesakit berusia 73 tahun yang menghidap penyakit jantung yang teruk pulih dengan cepat selepas prosedur selama 3 jam.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODREV0NEbkhQOVctcTEzNlY5Sl8xNFllVlNPUjBGbzRsY3hSOG5acThPTFcxTGFWeV9GN0ZZREN6aDkyNjJXS3FVbTR4WWZVTlpQaWV1SjRieDRlNngtVjhicElDa29tSklyZXI1eFl4WTJDaC1wWVQxWWhNdDRPWTIzcG9PcHo5RHZkWHI1dkdDQlZVSVlPRXNrSm8zdDJ2ZHhMWkRQRWZlb3VxZzdNc3JXSWNUY09DVU5aOXJwaTJJVmxjbWV2OQ?oc=5)
 
@@ -172,16 +172,6 @@ Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHR
 <span class="news-basis">Kaitan: “sakit jantung” → indikasi ramalan “chronic pulmonary heart disease” (L4)</span>
 
 Sumber: [Buletin TV3](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVhxa2lES0VUU2hLU0ZEcVYxY1prQlh1cnJ5bDNFVndvRmR3aXBaa0hZUWExSG5GQS16SktPem5TWFowT3R3ZTd4RUhKUW5TNGdCdE1lUFFtQTR2UWtHdXUxZUdnRDlsLURNWUpjN2pwemhhSlhlRWRVOWlxVExSR1BKQUZIRzZpN0IycXQ1RnBNSnRrY3l4c0xxVQ?oc=5)
-
----
-
-### [Ujian Darah yang Menunjukkan Masalah Jantung? Penanda Utama - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5)
-
-2026-11-29 <span class="news-indication-tag">masalah jantung</span>
-
-<span class="news-basis">Kaitan: “masalah jantung” → indikasi ramalan “chronic pulmonary heart disease” (L4)</span>
-
-Sumber: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikAFBVV95cUxOM1p5eThmLUJTVXBZZXlCOWxnRjhFRXd2N2x2aEFUMWlHRUs5Nnh2cGNQbVExSEJTUmpvemZqRmJqd2l6bmp1V3Faa3VKclQzU1NCSVJvVDZMNHJ0dk5wUi1QUWNpRzRlR05uTGxMOWt5Yy0zQm9hM1hhTzZGYnczUGo4WFBQMjZTS3RLajhWYU0?oc=5)
 
 ---
 
