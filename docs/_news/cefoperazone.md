@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Cefoperazone. 9 indikasi diramal."
 permalink: /news/cefoperazone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # Berita berkaitan Cefoperazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Cefoperazone?">
-<strong>Cefoperazone</strong> kini mempunyai <strong>4 berita</strong> dan 9 indikasi diramal.
+<strong>Cefoperazone</strong> kini mempunyai <strong>5 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Cefoperazone dengan berita ke
 <p><a href="{{ '/drugs/cefoperazone/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (4)
+## Berita berkaitan (5)
+
+### [Penyakit meningokokus: Berhati-hati dengan sumber jangkitan asimptomatik.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjdxWG4zSU5JdWlITWxXVG1fXzNPMUVqUHNZQU00VDB3UFl1b1ppX1c0UXZtLUVBa0hFcXJzZ2RtcWhRbmhPQzJjNnRKaUo0R1VKT2pVUGdtUVBqYmduZEVOM1dKXzRXWjBNOVFmbmF5dlM0Q1FsWndmUHU2VEVnSmRRM2FPZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">penyakit meningokokus</span>
+
+<span class="news-basis">Kaitan: “penyakit meningokokus” → indikasi ramalan “meningococcal infection” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjdxWG4zSU5JdWlITWxXVG1fXzNPMUVqUHNZQU00VDB3UFl1b1ppX1c0UXZtLUVBa0hFcXJzZ2RtcWhRbmhPQzJjNnRKaUo0R1VKT2pVUGdtUVBqYmduZEVOM1dKXzRXWjBNOVFmbmF5dlM0Q1FsWndmUHU2VEVnSmRRM2FPZw?oc=5)
+
+---
 
 ### [Punca utama serangan gout akut pada akhir tahun.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNa1RzZGs0b3pfV21TckswazNRX1hhdnVPMWRrSHhuRlRxYXd1eTgwbURkUUZXeEFBaWJNRzlueGJYeHI2RFNXVDBrc3Q0d2E4VkJXbTZJWmR2clhkV2Rpd2RCWWgzUXcwWWVIV00taUJxdVlTbHdPSVRiVkZxUXBYU1ZGcE5fblJzNWYwQjhB?oc=5)
 
