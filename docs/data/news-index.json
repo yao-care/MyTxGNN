@@ -1,7 +1,76 @@
 {
-  "generated": "2026-12-30T02:16:11.474678+00:00",
-  "count": 293,
+  "generated": "2026-12-30T09:54:19.132622+00:00",
+  "count": 294,
   "news": [
+    {
+      "id": "f1eb5ed6b15f",
+      "title": "Health Ministry: No disease outbreaks, but mosquito breeding found at two flood evacuation centres",
+      "published": "2026-12-30T06:55:00+00:00",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2026/12/30/health-ministry-no-disease-outbreaks-but-mosquito-breeding-found-at-two-flood-evacuation-centres/248960"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "disease",
+          "keyword": "disease",
+          "related_drugs": [
+            {
+              "slug": "vonoprazan",
+              "name": "Vonoprazan",
+              "url": "/drugs/vonoprazan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1187459c0b35",
+      "title": "Penyakit meningokokus: Berhati-hati dengan sumber jangkitan asimptomatik.",
+      "published": "2026-12-28T05:07:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjdxWG4zSU5JdWlITWxXVG1fXzNPMUVqUHNZQU00VDB3UFl1b1ppX1c0UXZtLUVBa0hFcXJzZ2RtcWhRbmhPQzJjNnRKaUo0R1VKT2pVUGdtUVBqYmduZEVOM1dKXzRXWjBNOVFmbmF5dlM0Q1FsWndmUHU2VEVnSmRRM2FPZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "penyakit meningokokus",
+          "related_drugs": [
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb6dc2fd0115",
+      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
+      "published": "2026-12-25T03:23:27+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "e77aee4a7295",
       "title": "Kembali dari Angola selepas empat tahun, pemuda itu dijangkiti malaria yang teruk, dengan tahap parasit mencecah hampir 100,000/mm³ darah.",
@@ -141,50 +210,6 @@
               "slug": "streptokinase",
               "name": "Streptokinase",
               "url": "/drugs/streptokinase/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fb6dc2fd0115",
-      "title": "Vietnam Utara mengalami selsema yang teruk: Doktor di Hospital Bach Mai memberi amaran bahawa strok mudah disalah anggap sebagai selesema biasa.",
-      "published": "2026-12-25T03:23:27+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtNG9EcWlsRXg3MGlWWmt3TkRnX2hIcEdEMDdKT1BRNWlDSVNKUzhXZWVCQWtsMEE1RDJtN0tnTVRGZ1hYbzZYU1N2VndBU1ZJSm1iQnRhUGkzOHcxZFI2Ukwyc2tGYlkyRDRRZ0RzeHFHdEFVWThaU1NYZFVpeEtNN3ZLUGc4Z3pzeDVfRnVVUEc4dG9uQWpfVWpBUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1187459c0b35",
-      "title": "Penyakit meningokokus: Berhati-hati dengan sumber jangkitan asimptomatik.",
-      "published": "2026-12-28T05:07:33+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUjdxWG4zSU5JdWlITWxXVG1fXzNPMUVqUHNZQU00VDB3UFl1b1ppX1c0UXZtLUVBa0hFcXJzZ2RtcWhRbmhPQzJjNnRKaUo0R1VKT2pVUGdtUVBqYmduZEVOM1dKXzRXWjBNOVFmbmF5dlM0Q1FsWndmUHU2VEVnSmRRM2FPZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "penyakit meningokokus",
-          "related_drugs": [
-            {
-              "slug": "cefoperazone",
-              "name": "Cefoperazone",
-              "url": "/drugs/cefoperazone/"
             }
           ]
         }

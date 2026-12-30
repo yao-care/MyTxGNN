@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Vonoprazan. 8 indikasi diramal."
 permalink: /news/vonoprazan/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-30
 ---
 
 # Berita berkaitan Vonoprazan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Vonoprazan?">
-<strong>Vonoprazan</strong> kini mempunyai <strong>2 berita</strong> dan 8 indikasi diramal.
+<strong>Vonoprazan</strong> kini mempunyai <strong>3 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Vonoprazan dengan berita kesi
 <p><a href="{{ '/drugs/vonoprazan/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [Health Ministry: No disease outbreaks, but mosquito breeding found at two flood evacuation centres](https://www.malaymail.com/news/malaysia/2026/12/30/health-ministry-no-disease-outbreaks-but-mosquito-breeding-found-at-two-flood-evacuation-centres/248960)
+
+2026-12-30 <span class="news-indication-tag">disease</span>
+
+<span class="news-basis">Kaitan: “disease” → indikasi ramalan “hiatus hernia (disease)” (L3)</span>
+
+Sumber: [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/30/health-ministry-no-disease-outbreaks-but-mosquito-breeding-found-at-two-flood-evacuation-centres/248960)
+
+---
 
 ### [‘Vicious Cycle’ Of CRM Syndrome: Heart Failure Isn’t Just A Heart Problem](https://codeblue.galencentre.org/2026/12/vicious-cycle-of-crm-syndrome-heart-failure-isnt-just-a-heart-problem/)
 

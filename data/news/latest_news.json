@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T02:14:07.777497",
+  "fetched": "2026-12-30T09:52:38.047342",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,8 +7,46 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 12,
+  "total_items": 11,
   "items": [
+    {
+      "title": "Jakim Seeking AGC’s Legal Advice On Female Circumcision",
+      "url": "https://codeblue.galencentre.org/2026/12/jakim-seeking-agcs-legal-advice-on-female-circumcision/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-30T09:43:58",
+      "summary": "Jakim says it and MOH will seek legal advice from AGC about female circumcision, besides working on implementing a Muslim circumcision guideline developed by Shariah and medical experts and MOH. MMC is the regulator of the medical profession, not MOH. The post Jakim Seeking AGC’s Legal Advice On Female Circumcision appeared first on CodeBlue .",
+      "keywords_matched": [
+        "medical"
+      ]
+    },
+    {
+      "title": "Insufficient Data Doesn’t Prove ‘Zero Risk’ From Female Circumcision: MMC Council Member",
+      "url": "https://codeblue.galencentre.org/2026/12/insufficient-data-doesnt-prove-zero-risk-from-female-circumcision-mmc-council-member/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-30T07:27:20",
+      "summary": "MMC council member Dr Suhazeli Abdullah, in summarising local scientific literature on male and female circumcision in Malaysia, says insufficient data on acute complications and long-term function from female circumcision \"isn't proof of zero risk.\" The post Insufficient Data Doesn’t Prove ‘Zero Risk’ From Female Circumcision: MMC Council Member appeared first on CodeBlue .",
+      "keywords_matched": []
+    },
+    {
+      "title": "Perdim Advises GPs To Stop Performing Female Circumcision",
+      "url": "https://codeblue.galencentre.org/2026/12/perdim-advises-gps-to-stop-performing-female-circumcision/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-30T05:32:49",
+      "summary": "Perdim advises member GPs to follow MMC's prohibition on doctors performing female circumcision, but urges MOH and religious authorities to draft \"proper SOP\" on the practice. Turkish intellectual Mustafa Akyol says many Muslim countries don't practise it. The post Perdim Advises GPs To Stop Performing Female Circumcision appeared first on CodeBlue .",
+      "keywords_matched": [
+        "doctor"
+      ]
+    },
+    {
+      "title": "Nearly 2,800 Deaths From Suicide Reported In Malaysia From 2024 To Mid-2026",
+      "url": "https://codeblue.galencentre.org/2026/12/nearly-2800-deaths-from-suicide-reported-in-malaysia-from-2024-to-mid-2026/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-30T04:00:00",
+      "summary": "Malaysia recorded 2,762 deaths from suicide from 2024 to June 2026, with economic pressures, isolation, and public health crises cited as contributing factors. MOH is expanding mental health support and suicide prevention initiatives. The post Nearly 2,800 Deaths From Suicide Reported In Malaysia From 2024 To Mid-2026 appeared first on CodeBlue .",
+      "keywords_matched": [
+        "health"
+      ]
+    },
     {
       "title": "MOH Targets 75% Of Specialist Clinic Patients Seen Within 90 Minutes At Each Hospital",
       "url": "https://codeblue.galencentre.org/2026/12/moh-targets-75-of-specialist-clinic-patients-seen-within-90-minutes-at-each-hospital/",
@@ -75,66 +113,14 @@
       ]
     },
     {
-      "title": "Medicalisation Doesn’t Render Female Circumcision Harmless: Ikram Health",
-      "url": "https://codeblue.galencentre.org/2026/12/medicalisation-doesnt-render-female-circumcision-harmless-ikram-health/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-28T02:00:00",
-      "summary": "Ikram Health says there's no medical or hygiene benefit from non-therapeutic female circumcision and that medicalisation doesn't render such procedures harmless. It urges doctors to follow MMC's ethics guide and decline requests for non-therapeutic FGC. The post Medicalisation Doesn’t Render Female Circumcision Harmless: Ikram Health appeared first on CodeBlue .",
+      "title": "Health Ministry: No disease outbreaks, but mosquito breeding found at two flood evacuation centres",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/30/health-ministry-no-disease-outbreaks-but-mosquito-breeding-found-at-two-flood-evacuation-centres/248960",
+      "source": "Malay Mail",
+      "published": "2026-12-30T06:55:00",
+      "summary": "PUTRAJAYA, Dec 30 — No outbreaks of infectious diseases have been reported at evacuation centres following floods caused...",
       "keywords_matched": [
         "health",
-        "medical",
-        "doctor"
-      ]
-    },
-    {
-      "title": "Muslim Medical Group Admits Female Circumcision Has No Health Benefits",
-      "url": "https://codeblue.galencentre.org/2026/12/muslim-medical-group-admits-female-circumcision-has-no-health-benefits/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-24T12:06:37",
-      "summary": "Muslim medical group Papisma acknowledges that \"female circumcision, as a non-medically indicated procedure, has no established health benefits\", but calls for engagement between MMC, religious authorities, Muslim medical groups, specialists, and others. The post Muslim Medical Group Admits Female Circumcision Has No Health Benefits appeared first on CodeBlue .",
-      "keywords_matched": [
-        "health",
-        "medical"
-      ]
-    },
-    {
-      "title": "Government Targets Cutting Out-Of-Pocket Health Spending To 32% By 2030",
-      "url": "https://codeblue.galencentre.org/2026/12/government-targets-cutting-out-of-pocket-health-spending-to-32-by-2030/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-24T07:30:00",
-      "summary": "Malaysia recorded RM34.8 billion in out-of-pocket (OOP) health care expenditure in 2024, equivalent to about 39% of total health expenditure. The government targets reducing OOP spending to 32% by 2030 under the 13th Malaysia Plan (RMK13). The post Government Targets Cutting Out-Of-Pocket Health Spending To 32% By 2030 appeared first on CodeBlue .",
-      "keywords_matched": [
-        "health"
-      ]
-    },
-    {
-      "title": "MOH Drafting Organ Transplant Bill To Replace 52-Year-Old Law: Minister",
-      "url": "https://codeblue.galencentre.org/2026/12/moh-drafting-organ-transplant-bill-to-replace-52-year-old-law-minister/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-24T06:45:00",
-      "summary": "MOH is drafting a new Human Organ and Tissue Transplant Bill to replace the 52-year-old Human Tissues Act 1974, with the first draft targeted for completion this month, says Dr Dzul. Cabinet policy approval is expected in Q2 2027. The post MOH Drafting Organ Transplant Bill To Replace 52-Year-Old Law: Minister appeared first on CodeBlue .",
-      "keywords_matched": []
-    },
-    {
-      "title": "MediAsas rollout to introduce new billing model aimed at curbing medical cost inflation",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/29/mediasas-rollout-to-introduce-new-billing-model-aimed-at-curbing-medical-cost-inflation/248873",
-      "source": "Malay Mail",
-      "published": "2026-12-29T08:23:00",
-      "summary": "KUALA LUMPUR, Dec 29 — More than 60 private hospitals are expected to participate in the first phase of MediAsas in Janu...",
-      "keywords_matched": [
-        "medical",
-        "hospital",
-        "hospital"
-      ]
-    },
-    {
-      "title": "Johor police cripple 31 drug syndicates, seize RM183.9m in drugs in 11 months",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/29/johor-police-cripple-31-drug-syndicates-seize-rm1839m-in-drugs-in-11-months/248835",
-      "source": "Malay Mail",
-      "published": "2026-12-29T05:16:00",
-      "summary": "JOHOR BAHRU, Dec 29 — Johor police seized drugs worth RM183.9 million in intensified operations between January 1 and No...",
-      "keywords_matched": [
-        "drug"
+        "disease"
       ]
     }
   ]
