@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Pretomanid. 5 indikasi diramal."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-30
 ---
 
 # Berita berkaitan Pretomanid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Pretomanid?">
-<strong>Pretomanid</strong> kini mempunyai <strong>4 berita</strong> dan 5 indikasi diramal.
+<strong>Pretomanid</strong> kini mempunyai <strong>3 berita</strong> dan 5 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,14 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Pretomanid dengan berita kesi
 <li>kandidiasis (candidiasis)</li>
 <li>Kusta (leprosy)</li>
 <li>Penyakit arteri koronari (coronary artery disease)</li>
-<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 iskemia miokardium</span></li>
+<li>myocardial ischemia</li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (4)
+## Berita berkaitan (3)
 
 ### [Katak Pokok Kusta - 'Pakar' Penyamaran di Pergunungan dan Hutan Vietnam](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlR4QUF1ZXVyWk5hbllsdy1GZ3BUY3M2RUwtdmhfX25NRXVJOURFTmR2bmZDTGxKbGp1M2loaTktQ1hyNDRFanp6MUk4TmxCNUZYZUUzTmhNMXJoZmpQS3dtdHFrOHdHTm50aFdULVoyajRFSUUzb2RuUEc1ZGZkTDlRWFo4RlU?oc=5)
 
@@ -66,16 +66,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTg0TV
 <span class="news-basis">Kaitan: “Kusta” → indikasi ramalan “Kusta (leprosy)” (L5)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2Vac3BkdHI5dlVsNy1JbTJHUVVEclJNSjIxWVRseGlPRzZvT2hodkgtMzBFRWxiYVUtVC1IUU5HSkxYR01Gd2pYa0FlYUc4eHFvRG1EaGtIbVhSRmhNdzVESER0ZWRyRld6Y1lyMXY1MzltQmxIWU94RHM3YXJIbDR4LURGenZqSWFv?oc=5)
-
----
-
-### [Dua serangan jantung akibat fibrilasi ventrikel, risiko iskemia miokardium yang meluas tertangguh.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRNbjdaQWc2cloxVVZZOUZwVjBwd20tdUlXbFdHb3ZCWGtsWkJtajBIdU5Oc2k3ZnJ6SldJcmNSM09oSk9EQlhxU181TDRpbEFvRG5qbkNNZDhYNjQyOFZvR1pDTVlvR0VVRHdXQmlSdkUwcEZQQ0hIRm5CUkhoblFjai1mZVd4TjFiczhrRGdVcFZkZHgxOGg0VzN2UzlLdkE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">iskemia miokardium</span>
-
-<span class="news-basis">Kaitan: “iskemia miokardium” → indikasi ramalan “myocardial ischemia” (L5)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRNbjdaQWc2cloxVVZZOUZwVjBwd20tdUlXbFdHb3ZCWGtsWkJtajBIdU5Oc2k3ZnJ6SldJcmNSM09oSk9EQlhxU181TDRpbEFvRG5qbkNNZDhYNjQyOFZvR1pDTVlvR0VVRHdXQmlSdkUwcEZQQ0hIRm5CUkhoblFjai1mZVd4TjFiczhrRGdVcFZkZHgxOGg0VzN2UzlLdkE?oc=5)
 
 ---
 

@@ -558,18 +558,6 @@
       "count": 50
     }
   ],
-  "/drugs/ebastine/": [
-    {
-      "url": "/news/ebastine/",
-      "title": "Berita berkaitan Ebastine",
-      "count": 1
-    },
-    {
-      "url": "/news/myocardial-ischemia/",
-      "title": "Berita berkaitan iskemia miokardium (myocardial ischemia)",
-      "count": 1
-    }
-  ],
   "/drugs/eltrombopag/": [
     {
       "url": "/news/eltrombopag/",
@@ -1170,17 +1158,12 @@
     {
       "url": "/news/pretomanid/",
       "title": "Berita berkaitan Pretomanid",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/leprosy/",
       "title": "Berita berkaitan Kusta (leprosy)",
       "count": 3
-    },
-    {
-      "url": "/news/myocardial-ischemia/",
-      "title": "Berita berkaitan iskemia miokardium (myocardial ischemia)",
-      "count": 1
     }
   ],
   "/drugs/probenecid/": [

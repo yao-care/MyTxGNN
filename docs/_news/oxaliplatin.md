@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Oxaliplatin. 4 indikasi diramal."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Berita berkaitan Oxaliplatin
@@ -37,6 +37,76 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Oxaliplatin dengan berita kes
 </div>
 
 ## Berita berkaitan (50)
+
+### [Saham Moderna sasar tahun rekod susulan harapan vaksin kanser dan kemenangan litigasi](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2FCTWVQZS1EdHVBYTVCQjE4bllHSXdiVlpyalNZYTg5Z1FkcUxPSDZoT2dYbVp1VFBJQXNieEJNSldYSEwxYWQ5emtRTVktUjZGM0NIZ2pTNUJaRlNYNFpkLVNmSENOX0RNUUdTd1JqTHRTX1pEMzZXb21OZGdLNjJFZWNQVGJHdU5OUDJrc2hid3NsTHNYejdwN2NWbVNLQlZLcEdoeHFkSUw5LWR1RGxSSGFQZS16aks3MzFPdlZJV1dx?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Invezz](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2FCTWVQZS1EdHVBYTVCQjE4bllHSXdiVlpyalNZYTg5Z1FkcUxPSDZoT2dYbVp1VFBJQXNieEJNSldYSEwxYWQ5emtRTVktUjZGM0NIZ2pTNUJaRlNYNFpkLVNmSENOX0RNUUdTd1JqTHRTX1pEMzZXb21OZGdLNjJFZWNQVGJHdU5OUDJrc2hid3NsTHNYejdwN2NWbVNLQlZLcEdoeHFkSUw5LWR1RGxSSGFQZS16aks3MzFPdlZJV1dx?oc=5)
+
+---
+
+### [Nur Fatihah tangguh duduki SPM akibat kanser tulang, rindu kawan-kawan di sekolah - Harian Metro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnVaakhoVjY1MC1kenlEMk9QWUVxNnRLYVhWTXl3WFBuY05iUlQzM1NxdnJYS2dZcVo2WDZhNFFOLVAwSWVuSnBqWUhMVmdjcWZWYWkteFR1NTdIeXVyUThJQ3BCV19wcWpVOVNva3doajRtX2tEY1QxZFZtTHpKUHFXUXZfeUdVS0dGUHcwbTVwbDljdFRzTE9kQmtMR2Z5UExROS1wd2hlX2VxVmtXUFA5eEpmQmhxa2FxN2h3ZTXSAcYBQVVfeXFMTVRiYUp6NDhMMGhMYkJobS14U2FKLW44LWpvaGxFM0hIN0xEZm9ud25sOVJsNUJveW42MlgwWTRPMnM5RGNnZWp5RncxWnlUcWFqSnZHWkxKZG0wdkYxV1ltYVh2MkNwWDU3V0RFOVNscGtIeFdwV2UtQVR5VFk3Qnk0b1N1eXRnWjlRMlFfU2ZUVTBzRkRWTlBEaktiSm5heTlFTDAwMUUyV2IzU0hwaTFFTkxrWWJlOVlzbnpBY2VpVG81WHN3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnVaakhoVjY1MC1kenlEMk9QWUVxNnRLYVhWTXl3WFBuY05iUlQzM1NxdnJYS2dZcVo2WDZhNFFOLVAwSWVuSnBqWUhMVmdjcWZWYWkteFR1NTdIeXVyUThJQ3BCV19wcWpVOVNva3doajRtX2tEY1QxZFZtTHpKUHFXUXZfeUdVS0dGUHcwbTVwbDljdFRzTE9kQmtMR2Z5UExROS1wd2hlX2VxVmtXUFA5eEpmQmhxa2FxN2h3ZTXSAcYBQVVfeXFMTVRiYUp6NDhMMGhMYkJobS14U2FKLW44LWpvaGxFM0hIN0xEZm9ud25sOVJsNUJveW42MlgwWTRPMnM5RGNnZWp5RncxWnlUcWFqSnZHWkxKZG0wdkYxV1ltYVh2MkNwWDU3V0RFOVNscGtIeFdwV2UtQVR5VFk3Qnk0b1N1eXRnWjlRMlFfU2ZUVTBzRkRWTlBEaktiSm5heTlFTDAwMUUyV2IzU0hwaTFFTkxrWWJlOVlzbnpBY2VpVG81WHN3?oc=5)
+
+---
+
+### [Ketua Jabatan Onkologi di Hospital Bach Mai memberi amaran bahawa kanser tiroid semakin menjejaskan golongan muda.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzlkb1RYeDhyazVHSE9yVG5rQkpaVHJRRk1oamYwTWJOU0hqWTQzZldJems4WXpyXzRaa01GYnFqRHdyM25aZG1TNkZ5MHNDZVFGdjM2dkU2OFNfczgwOVJ1NHFGYVhyOUMyWERyNjdCQllDa0Y5bWJqT2JKMjZpbVFlNVRQWDVRVUxxazdGOXhIdWpnWm56dHpGQ0tWMDRHTS0w?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzlkb1RYeDhyazVHSE9yVG5rQkpaVHJRRk1oamYwTWJOU0hqWTQzZldJems4WXpyXzRaa01GYnFqRHdyM25aZG1TNkZ5MHNDZVFGdjM2dkU2OFNfczgwOVJ1NHFGYVhyOUMyWERyNjdCQllDa0Y5bWJqT2JKMjZpbVFlNVRQWDVRVUxxazdGOXhIdWpnWm56dHpGQ0tWMDRHTS0w?oc=5)
+
+---
+
+### [Mengabaikan simptom ini, lelaki berusia 29 tahun itu terkejut apabila mengetahui bahawa dia menghidap kanser.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0U0cFB6ZGhKZXNhS1FEc09QdlE0U1lidmRPUXhodHo1S3BFQWZEYWVoVXdSZW1lY1NNVDBQMGhQU1IzWXhUUUs5aVNGclJ0WktidmQ0X3Q3dUQwbEx2ZEpHYW9xa3lRSno2Tm0ydUxjWFk0bWtSczI2SjcwV25fRjFQQ0pfZGxOcnNiT2l1LVhoaldTRUFvNmJjN3pTR3c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0U0cFB6ZGhKZXNhS1FEc09QdlE0U1lidmRPUXhodHo1S3BFQWZEYWVoVXdSZW1lY1NNVDBQMGhQU1IzWXhUUUs5aVNGclJ0WktidmQ0X3Q3dUQwbEx2ZEpHYW9xa3lRSno2Tm0ydUxjWFk0bWtSczI2SjcwV25fRjFQQ0pfZGxOcnNiT2l1LVhoaldTRUFvNmJjN3pTR3c?oc=5)
+
+---
+
+### [Ayie Floor88 Lega Pemeriksaan Doktor Sahkan Bukan Penyakit Kanser](https://news.google.com/rss/articles/CBMinAFBVV95cUxOX2tlOU1qUWF5VEltdktVOVlCZEFNQmg2TlJBMUgtU1I4cTdDamZMeVFONE1ndE5FVjc2WXNTMVZaMHRPNXh3VnZTY1JFRzlZaGF4UGVFLVo2cXpuZnBfd3JrMVNQTDRkRzZ1a2RVemN3MHgtREJwd1RjNzlHTm1Da3N0RG5IMlJTTndBNlZ4WDdhcjZzc0hxOXRFY0o?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Budiey](https://news.google.com/rss/articles/CBMinAFBVV95cUxOX2tlOU1qUWF5VEltdktVOVlCZEFNQmg2TlJBMUgtU1I4cTdDamZMeVFONE1ndE5FVjc2WXNTMVZaMHRPNXh3VnZTY1JFRzlZaGF4UGVFLVo2cXpuZnBfd3JrMVNQTDRkRzZ1a2RVemN3MHgtREJwd1RjNzlHTm1Da3N0RG5IMlJTTndBNlZ4WDdhcjZzc0hxOXRFY0o?oc=5)
+
+---
+
+### [Ayie Floor 88 Tarik Nafas Lega, Pemeriksaan Lanjut Tidak Temui Petanda Kanser - Demi Rakyat Channel](https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0tkeEhHWGxzdWJ1N1VUc0Fwc2ROSDVHUElGVThiZGFrMmVYV1NoMGJ6Y2pRQzlhbUdIME4xVld5M2R5WnZXNUhMZUpXb3lHY25UVnBnTExzWGdTX1Bwdm8ySXZWalo2OGgycWI2d2xuTUFFT25GMVNSc2llZkduUThsRVdxRlRjNV9zMVdfdmRVX3N3VzQ4RWxKREdCb3NzcTEyM3FJWV9xb2wwZHVZdDdYTVU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Demi Rakyat Channel](https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0tkeEhHWGxzdWJ1N1VUc0Fwc2ROSDVHUElGVThiZGFrMmVYV1NoMGJ6Y2pRQzlhbUdIME4xVld5M2R5WnZXNUhMZUpXb3lHY25UVnBnTExzWGdTX1Bwdm8ySXZWalo2OGgycWI2d2xuTUFFT25GMVNSc2llZkduUThsRVdxRlRjNV9zMVdfdmRVX3N3VzQ4RWxKREdCb3NzcTEyM3FJWV9xb2wwZHVZdDdYTVU?oc=5)
+
+---
+
+### [Negara pertama yang melesenkan teknologi radiasi alfa untuk rawatan kanser pankreas.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmt2SnlTREdqaFFheWtkTjRtSi1ib1YyYURqeDEwUXRuSVhwX2lFSGs1SFFCakx2V0FDcjdkV2NZbXY2eENxa1UxS0d0dlNHc0FzWS1FSFA5bW1IeTJLU014UmtfV214UG5NT0RYVzlIN0x3S29vR3V5dmRYRThSUDdOWnpxcHloV1lEYl9pT1hDRXpja2pFaXFxS3o?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmt2SnlTREdqaFFheWtkTjRtSi1ib1YyYURqeDEwUXRuSVhwX2lFSGs1SFFCakx2V0FDcjdkV2NZbXY2eENxa1UxS0d0dlNHc0FzWS1FSFA5bW1IeTJLU014UmtfV214UG5NT0RYVzlIN0x3S29vR3V5dmRYRThSUDdOWnpxcHloV1lEYl9pT1hDRXpja2pFaXFxS3o?oc=5)
+
+---
 
 ### [Ayie Floor 88 lega, pemeriksaan lanjut tiada tanda kanser - Harian Metro](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUxEb1hFR0t2TktRMXd3clYwaXZkdVZjSHhxMDJZVm5Ld3ZZX0Z0VkZmVnZna3EwUDhCdWRFYmFoZExFNmpIYmsxdTFva1J1RExGUWJBNjBJdTVKeF9lSzV4eTROOFlwV2hFRWltMU1sbExsVzBTSXFSdmYxY1Fyd0VIYmU2RGs5SW4xQnkwaTlOcFRIczlGQlBwUkkxbWdFNWpObGNqNHVpaFdYQXdrM9IBtgFBVV95cUxPTGF4YzlCdUhaWm0zcnR4VFVTY3BOZ0lJQzJrWXZMMkw2Nk00Q04zTEdyWkVuLUhCblBtM0pRTTBfVWcyeThWSDJfOEsyVEw4b0JXRDU3QVYzSnBaVWMzcUtqQjVjejJ6emJmX0dmUXBMbXRCenZpMW5idzZLcVpKTTVHUXU1TzMwSm1pM1c0SkR6YzZ4SDJqOHlfREppQUgtbWg2UTJxNkxUM2d4Zi1pQzJyYmtWUQ?oc=5)
 
@@ -85,6 +155,16 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxON0Uta0
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNc01GaUxoWjU4OVBFS3A5U2tqQi1FeGhQMFdQaEF6bm1SX3BwNDcteXJJRmdvZnMwSGktMGZkemUxcXg0ZzloLVEyOUlXTVF1U0FndjRDRkxjekh5U1k0YWxpeHM4eUUyN0R6QnVpeDluMnJBSUl4WV9IdWNqa0lLMHR5T3J3dXNvTlV1UGd4a2MteldfQzRFRHQ4eHpvbjdjYllXbC1EcXloNlJ0cGRfZQ?oc=5)
+
+---
+
+### [Graduasi sebak siswa perubatan harungi kanser - Kosmo Online](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSE5qSlNNc2pKa1FzRURhOFk5VWJNWXVGSFdxSHJNUUlqMElYczNUaXBMRWJhNlhVb2ktYlpINHh3czdNWlBuZVhDTEpCRnFtY1BBcVVpRDZ3UDZ3MlV4QjBHVUtoQlR2cEw3TVNoZjJJZWh4Nm1KUXNYVWZUTXJHUG5fWThkenRQVWxMbXZmdw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
+
+Sumber: [Kosmo Online](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSE5qSlNNc2pKa1FzRURhOFk5VWJNWXVGSFdxSHJNUUlqMElYczNUaXBMRWJhNlhVb2ktYlpINHh3czdNWlBuZVhDTEpCRnFtY1BBcVVpRDZ3UDZ3MlV4QjBHVUtoQlR2cEw3TVNoZjJJZWh4Nm1KUXNYVWZUTXJHUG5fWThkenRQVWxMbXZmdw?oc=5)
 
 ---
 
@@ -455,86 +535,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFByX0ZZb0
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHZJU1REQkhydDg4bUE2clN0RUxFcjRzWFZlLUR3aG9yclFqSjZLbEFsWGZUZ2dlMzBreE9DcFhvQ3JseEVmcXFhMnEzQmY2cEFoVXJzVHhrbUJqQUhGQXF1LWRjVGNaNS1OQ2RaNVl6MzdUZ05rRElUb0xDeUNCdi1JUVVxMEU3QWJ4N2lUT0RpbmxqOWUwUg?oc=5)
-
----
-
-### [Pembedahan kanser payudara digabungkan dengan pembinaan semula payudara segera untuk pesakit berusia 60 tahun.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUF9EX3hwWFBwTUxrY3Vfb1hoeFhqb2w3OXRXdEJvd0ZtbVhJRktvc3BnVWQwS1E3dXpKRlBzUXotY29yNWp5WHRqdnFXMkI2RE5ma1NycFI2SEtZelF0aDBhd24zbUJ6TmpPLU9KQnRGM1IxX2pTVllHS0t3anFTTGhSeGt5UmNHalIwb1hzMjhteFVxX0l1NXhSRmVOMW5Z?oc=5)
-
-2026-12-15 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUF9EX3hwWFBwTUxrY3Vfb1hoeFhqb2w3OXRXdEJvd0ZtbVhJRktvc3BnVWQwS1E3dXpKRlBzUXotY29yNWp5WHRqdnFXMkI2RE5ma1NycFI2SEtZelF0aDBhd24zbUJ6TmpPLU9KQnRGM1IxX2pTVllHS0t3anFTTGhSeGt5UmNHalIwb1hzMjhteFVxX0l1NXhSRmVOMW5Z?oc=5)
-
----
-
-### [Long Chau, dengan kerjasama wilayah Lam Dong, sedang memperluaskan peluang saringan kanser untuk wanita di kawasan pergunungan.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQy1sS3pPM0dVQnBqbzlJbDF3cUZpOXZyd09tSWFfck9uWlNjb3dRN0tVX0NmdGpJWmFkbGdFU0Fsa3pqR01BeGd4Zmw2N05lMzlGNXI1V3ZhbW0xbjFmZ2Z0dmpidHh6Ukd5YXlIUmc1Q2VMdkl1SS01c1Zrc3hEVHkzODhFZUxoX2daOG5ieml6QVJLeHF3cUpxTTROT01IV3FaXzZ3ZTdfcjRLWGZ3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQy1sS3pPM0dVQnBqbzlJbDF3cUZpOXZyd09tSWFfck9uWlNjb3dRN0tVX0NmdGpJWmFkbGdFU0Fsa3pqR01BeGd4Zmw2N05lMzlGNXI1V3ZhbW0xbjFmZ2Z0dmpidHh6Ukd5YXlIUmc1Q2VMdkl1SS01c1Zrc3hEVHkzODhFZUxoX2daOG5ieml6QVJLeHF3cUpxTTROT01IV3FaXzZ3ZTdfcjRLWGZ3?oc=5)
-
----
-
-### [VNVC dan Moderna bekerjasama dalam penyelidikan vaksin dan pembangunan ubat kanser.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0ZBNVdRZFFRUF9BNVF0YnBEdDNQa0ZOcHlPZ0gzRm1WeklrMTdOV1VxLWNyX2hpNFRsQ0FNSW8wekpKWGExaHVsbVBFakNiekROSVQta3dxUXhqTzhCamd3eFNrMlpjanV5dE16YkJ3bVhmZDlLczlDM0I4YzZ5QXhYY1BsRzlWZ08yalU3UV9DVlZpTVQ3VDRIdVgzd1VxVTBvRQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0ZBNVdRZFFRUF9BNVF0YnBEdDNQa0ZOcHlPZ0gzRm1WeklrMTdOV1VxLWNyX2hpNFRsQ0FNSW8wekpKWGExaHVsbVBFakNiekROSVQta3dxUXhqTzhCamd3eFNrMlpjanV5dE16YkJ3bVhmZDlLczlDM0I4YzZ5QXhYY1BsRzlWZ08yalU3UV9DVlZpTVQ3VDRIdVgzd1VxVTBvRQ?oc=5)
-
----
-
-### [Raoni Metuktire meninggal dunia selepas bertarung dengan kanser - Utusan Malaysia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVBrS21TU2dSWHRJcmwwc19UeWhMbXJqX25KSnB1S2duN3RqOWxoX05ZTnBJZUltQmJhX1ExaDlQUHdsdm1xN1BQQnNRb2gtOWFKc0pVRk9ZbUVPTTN1c2VmY0owLVJtdFdoYVY3cjJmSFFJVEVQXzIxYXZ0NjRSdV9XM09OYUplUEJFbk5SaTFwMmFsVFpPZDhBeGQ4LU5DQVJuQ2NZWngwVFo4RS1v?oc=5)
-
-2026-12-15 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Utusan Malaysia](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVBrS21TU2dSWHRJcmwwc19UeWhMbXJqX25KSnB1S2duN3RqOWxoX05ZTnBJZUltQmJhX1ExaDlQUHdsdm1xN1BQQnNRb2gtOWFKc0pVRk9ZbUVPTTN1c2VmY0owLVJtdFdoYVY3cjJmSFFJVEVQXzIxYXZ0NjRSdV9XM09OYUplUEJFbk5SaTFwMmFsVFpPZDhBeGQ4LU5DQVJuQ2NZWngwVFo4RS1v?oc=5)
-
----
-
-### [Dua kali lawan kanser, Acerbi gantung but pada usia 38 tahun - Harian Metro](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWW5vc3VhMWZNWGFZcV93WnBtT2pfWUJaNXNydzZBQ1liTXdGblVaWTZEeC1weDhJTFdONG9YSnBabDd0RzJrZURpcGY4SHZPSVUzTmhwV2hjQUxIekdONV9TME5tR3cxUlBWdGd3RFhLTDhkSnVxV0Jlc19kaWFxWGF1VkpyWjF6V051N212RlZJSnZDaGRzQ2owTDZTMGYxNW4tZTl6Q3lmcEVjTklXaW1RRWzSAboBQVVfeXFMTm5FRW1TUTJfTGZnazNhRC1kTEhKZnZtdzllLVVKMC0wV0ZCQUtndGlLVlN0dVRZQWpBSGFxY2xOdG5ob2RURUYxZTM4ZExWXzl4dnBjeVpEcnRjZXNyQnphcGVIOF9DNDhjR0FRbXg1Q0hhT0tCU2VMdERReWNfcHBWQ2NFVFRGRVJ6RzBTeXZQSjRpa2dlZEJqd2R2MFFkcHpKaXVxWjhXTTRvQUFMUl9TR3MyRmFhMGdB?oc=5)
-
-2026-12-14 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMitAFBVV95cUxOWW5vc3VhMWZNWGFZcV93WnBtT2pfWUJaNXNydzZBQ1liTXdGblVaWTZEeC1weDhJTFdONG9YSnBabDd0RzJrZURpcGY4SHZPSVUzTmhwV2hjQUxIekdONV9TME5tR3cxUlBWdGd3RFhLTDhkSnVxV0Jlc19kaWFxWGF1VkpyWjF6V051N212RlZJSnZDaGRzQ2owTDZTMGYxNW4tZTl6Q3lmcEVjTklXaW1RRWzSAboBQVVfeXFMTm5FRW1TUTJfTGZnazNhRC1kTEhKZnZtdzllLVVKMC0wV0ZCQUtndGlLVlN0dVRZQWpBSGFxY2xOdG5ob2RURUYxZTM4ZExWXzl4dnBjeVpEcnRjZXNyQnphcGVIOF9DNDhjR0FRbXg1Q0hhT0tCU2VMdERReWNfcHBWQ2NFVFRGRVJ6RzBTeXZQSjRpa2dlZEJqd2R2MFFkcHpKaXVxWjhXTTRvQUFMUl9TR3MyRmFhMGdB?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XVmlaZjB2YmVfOEpSc1p1eFFZZTJuS2s3RXVKLUFuUktSRzUxamJIMElTZmhaWDFsWHdYUGF0TnhSSm9ibjA2WmxFdWlsZnJtQUZka3kycGxKSzlFRVE?oc=5)
-
----
-
-### [Rayan Cherki bawa kanak-kanak pesakit kanser tonton Man City 3-3 Chelsea](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xYk5uVTJ3UzRJSzd6VlZfSjFhQkJNZk5aS2ptVGxROWNOSDNjejJYZ0FOS3ZwNkNod1RFZjR6OWY2SzhXdm92cThqVDgtSjg?oc=5)
-
-2026-12-14 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xYk5uVTJ3UzRJSzd6VlZfSjFhQkJNZk5aS2ptVGxROWNOSDNjejJYZ0FOS3ZwNkNod1RFZjR6OWY2SzhXdm92cThqVDgtSjg?oc=5)
-
----
-
-### ["Wanita tercantik" pernah bertarung dengan kanser: Pada usia 52 tahun, dia kekal muda dan cantik, dan kehidupannya sekarang menarik perhatian.](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcElwWXdWZ2gzNlJkbjNSZ0ZMbHFOdHlBSmNnNGdrV2xNbXNWOHNiOVZydVdXODRDRFB2UWN0d0UwYld5N3pIU1pMX3F1TENTYXpPeDhkdzZITVJ6TUhDTGsyNHlLWGMxaDh3Y01lck5pczFwNi12Y2pYM1RKZmliclFVcTgyTTl4RnBRdHpLVkNoTmgyV29rbWlsaWtXRkV1akZfVnVR?oc=5)
-
-2026-12-14 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcElwWXdWZ2gzNlJkbjNSZ0ZMbHFOdHlBSmNnNGdrV2xNbXNWOHNiOVZydVdXODRDRFB2UWN0d0UwYld5N3pIU1pMX3F1TENTYXpPeDhkdzZITVJ6TUhDTGsyNHlLWGMxaDh3Y01lck5pczFwNi12Y2pYM1RKZmliclFVcTgyTTl4RnBRdHpLVkNoTmgyV29rbWlsaWtXRkV1akZfVnVR?oc=5)
-
----
-
-### [VNVC bekerjasama dengan Moderna, peneraju dunia dalam teknologi mRNA, membuka prospek untuk penyelidikan dan rawatan kanser di Vietnam.](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkNBaFNLRU9tV1RFeHlTclZoYmVyMWd2TTJfNTBwWFNPV2V1RGp4NDZ5YVo0X28yU1JYX2k0YksxRTJDc0lfVnZQZjViRzRzdnhZclgyS1BGd2ZCQ04xUTNGMkZvNFNzT1liRnNITTBxbmpzOUtWanpLMm9BVG9FVEFYTVdxY2dLcDBNbV9WZTZId3RqN2hBY1p3WGhHZlhfTFRZNXpIa2FvNnB0bGtfSkdFaXRhSXdsT0l5ZjV2YnpMVkI2TWpmMmdHZ3hNM2NwTW5XanlVN1UtcThlY1VHOV96UQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mesotelioma pleura malignan (malignant pleural mesothelioma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkNBaFNLRU9tV1RFeHlTclZoYmVyMWd2TTJfNTBwWFNPV2V1RGp4NDZ5YVo0X28yU1JYX2k0YksxRTJDc0lfVnZQZjViRzRzdnhZclgyS1BGd2ZCQ04xUTNGMkZvNFNzT1liRnNITTBxbmpzOUtWanpLMm9BVG9FVEFYTVdxY2dLcDBNbV9WZTZId3RqN2hBY1p3WGhHZlhfTFRZNXpIa2FvNnB0bGtfSkdFaXRhSXdsT0l5ZjV2YnpMVkI2TWpmMmdHZ3hNM2NwTW5XanlVN1UtcThlY1VHOV96UQ?oc=5)
 
 ---
 
