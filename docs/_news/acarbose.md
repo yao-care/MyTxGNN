@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Acarbose. 9 indikasi diramal."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Berita berkaitan Acarbose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Acarbose?">
-<strong>Acarbose</strong> kini mempunyai <strong>15 berita</strong> dan 9 indikasi diramal.
+<strong>Acarbose</strong> kini mempunyai <strong>16 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Acarbose dengan berita kesiha
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (15)
+## Berita berkaitan (16)
+
+### [Kementerian Kesihatan sedang menginovasi strateginya untuk merawat diabetes jenis 2.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWN4N3dzbkJqaHExMnM1Q2RyOUc2TzduQjQyWFpqQnlSYkRrMFhnNHpMSjNBUkxXQ3dKa29XQUstZWp3eUFPdjAxZVU4NUJ0ZnpGclp2N1pKR2JZNkd2b09LaDhoQnRxU3J3OUNmUTFmYjZtZGw5cjNLcWM1S1kyUkFWT3QtdXkzc0E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Kaitan: “diabetes” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWN4N3dzbkJqaHExMnM1Q2RyOUc2TzduQjQyWFpqQnlSYkRrMFhnNHpMSjNBUkxXQ3dKa29XQUstZWp3eUFPdjAxZVU4NUJ0ZnpGclp2N1pKR2JZNkd2b09LaDhoQnRxU3J3OUNmUTFmYjZtZGw5cjNLcWM1S1kyUkFWT3QtdXkzc0E?oc=5)
+
+---
 
 ### [Diabetes Jenis 2 Baharu: Ujian, Sasaran dan Remisi - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMingFBVV95cUxOblo5NHhWQ3JUbi1yeDJoUk1GQUE1LVlpbUQ3emk4ZFdtN09JY2xkam12b0ZSXzZpNXlhZ1FIc21QOWc0Z1pGY2ljVmhMYWItUFo1SUsxd3pfTEY4SVdQdFdIVjlscmwydU9QbUx0MndBQmlFVlJQVEhGNzZGcnhoZ3dIRzNJVUJWY1VzNk1iRkxzamcyOThjM3l0RDJ0QQ?oc=5)
 

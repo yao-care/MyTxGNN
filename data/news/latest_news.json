@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T21:32:47.214550",
+  "fetched": "2026-12-30T02:14:07.777497",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -9,6 +9,18 @@
   ],
   "total_items": 12,
   "items": [
+    {
+      "title": "MOH Targets 75% Of Specialist Clinic Patients Seen Within 90 Minutes At Each Hospital",
+      "url": "https://codeblue.galencentre.org/2026/12/moh-targets-75-of-specialist-clinic-patients-seen-within-90-minutes-at-each-hospital/",
+      "source": "CodeBlue (Health News)",
+      "published": "2026-12-30T02:00:00",
+      "summary": "MOH aims to improve specialist clinic waiting times and hospital bed access by 2029, with 45 hospitals remaining below the current specialist consultation KPI and only 72% of major hospitals meeting the eight-hour bed waiting-time target. The post MOH Targets 75% Of Specialist Clinic Patients Seen Within 90 Minutes At Each Hospital appeared first on CodeBlue .",
+      "keywords_matched": [
+        "hospital",
+        "patient",
+        "hospital"
+      ]
+    },
     {
       "title": "Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence",
       "url": "https://codeblue.galencentre.org/2026/12/female-circumcision-mmc-says-medical-practice-must-follow-scientific-evidence/",
@@ -102,16 +114,6 @@
       "published": "2026-12-24T06:45:00",
       "summary": "MOH is drafting a new Human Organ and Tissue Transplant Bill to replace the 52-year-old Human Tissues Act 1974, with the first draft targeted for completion this month, says Dr Dzul. Cabinet policy approval is expected in Q2 2027. The post MOH Drafting Organ Transplant Bill To Replace 52-Year-Old Law: Minister appeared first on CodeBlue .",
       "keywords_matched": []
-    },
-    {
-      "title": "Only 17 Of Malaysia’s 103 Cardiothoracic Surgeons Work In MOH: Minister",
-      "url": "https://codeblue.galencentre.org/2026/12/only-17-of-malaysias-103-cardiothoracic-surgeons-work-in-moh-minister/",
-      "source": "CodeBlue (Health News)",
-      "published": "2026-12-24T05:45:00",
-      "summary": "Health Minister Dzulkefly Ahmad says only 17 of Malaysia’s 103 registered cardiothoracic surgeons serve in MOH, as the ministry targets 47 surgeons by 2030. MOH has deployed a new cardiothoracic surgeon to HRPZ II after its only one quit in October. The post Only 17 Of Malaysia’s 103 Cardiothoracic Surgeons Work In MOH: Minister appeared first on CodeBlue .",
-      "keywords_matched": [
-        "health"
-      ]
     },
     {
       "title": "MediAsas rollout to introduce new billing model aimed at curbing medical cost inflation",

@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clofazimine. 3 indikasi diramal."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Berita berkaitan Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clofazimine?">
-<strong>Clofazimine</strong> kini mempunyai <strong>11 berita</strong> dan 3 indikasi diramal.
+<strong>Clofazimine</strong> kini mempunyai <strong>12 berita</strong> dan 3 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clofazimine dengan berita kes
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (11)
+## Berita berkaitan (12)
+
+### [Kembali dari Angola selepas empat tahun, pemuda itu dijangkiti malaria yang teruk, dengan tahap parasit mencecah hampir 100,000/mm³ darah.](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2tSM2cwYXJTa0hydEt3M2NuRG0xUzFja3h2SXBZVlE2ZDZjTm9QMi05REFPcXBwOFVabGhEV0ZQaXo1T3ZPSEtMX3I5SUw3OU4yM1FDWF8wQkwzZ3QtdDJNdVRMMC1faEU1UmdYRWJkaUxiaG5mTDdfbGFwd04xMnJNZTVQYTBBbDRSVXF6TEsyQmN2OXpnSDJZVXhIRUNMdkZXdmZYQXpzWTl4ZjVjdXEtd1Z5UTkxNVU2YWN3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Kaitan: “malaria” → indikasi ramalan “malaria” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2tSM2cwYXJTa0hydEt3M2NuRG0xUzFja3h2SXBZVlE2ZDZjTm9QMi05REFPcXBwOFVabGhEV0ZQaXo1T3ZPSEtMX3I5SUw3OU4yM1FDWF8wQkwzZ3QtdDJNdVRMMC1faEU1UmdYRWJkaUxiaG5mTDdfbGFwd04xMnJNZTVQYTBBbDRSVXF6TEsyQmN2OXpnSDJZVXhIRUNMdkZXdmZYQXpzWTl4ZjVjdXEtd1Z5UTkxNVU2YWN3?oc=5)
+
+---
 
 ### [Dong Nai memperkukuh langkah kawalan malaria.](https://news.google.com/rss/articles/CBMicEFVX3lxTE80TWtZOWwtQlZ2THF3blpGZG5HWmlxNk1NTWNOV2JRWTEzWXZMZHYzWUxobmxoQ0s5N2J0dS0zZWpRY1UtcUlKYWQ4b2dPQUtCQmNVOHVzUmh6R0dmVnQ1c0ZITGRfUUo4YThNOUdsOWw?oc=5)
 

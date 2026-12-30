@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan malaria"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang malaria. 11 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang malaria. 12 berita, 1 ubat berkaitan."
 permalink: /news/malaria/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Berita berkaitan malaria
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan malaria?">
-<strong>malaria</strong> kini mempunyai <strong>11 berita</strong> dan 1 ubat berkaitan.
+<strong>malaria</strong> kini mempunyai <strong>12 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “malaria” dan men
 </ul>
 </div>
 
-## Berita berkaitan (11)
+## Berita berkaitan (12)
+
+### [Kembali dari Angola selepas empat tahun, pemuda itu dijangkiti malaria yang teruk, dengan tahap parasit mencecah hampir 100,000/mm³ darah.](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2tSM2cwYXJTa0hydEt3M2NuRG0xUzFja3h2SXBZVlE2ZDZjTm9QMi05REFPcXBwOFVabGhEV0ZQaXo1T3ZPSEtMX3I5SUw3OU4yM1FDWF8wQkwzZ3QtdDJNdVRMMC1faEU1UmdYRWJkaUxiaG5mTDdfbGFwd04xMnJNZTVQYTBBbDRSVXF6TEsyQmN2OXpnSDJZVXhIRUNMdkZXdmZYQXpzWTl4ZjVjdXEtd1Z5UTkxNVU2YWN3?oc=5)
+
+2026-12-29
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2tSM2cwYXJTa0hydEt3M2NuRG0xUzFja3h2SXBZVlE2ZDZjTm9QMi05REFPcXBwOFVabGhEV0ZQaXo1T3ZPSEtMX3I5SUw3OU4yM1FDWF8wQkwzZ3QtdDJNdVRMMC1faEU1UmdYRWJkaUxiaG5mTDdfbGFwd04xMnJNZTVQYTBBbDRSVXF6TEsyQmN2OXpnSDJZVXhIRUNMdkZXdmZYQXpzWTl4ZjVjdXEtd1Z5UTkxNVU2YWN3?oc=5)
+
+---
 
 ### [Dong Nai memperkukuh langkah kawalan malaria.](https://news.google.com/rss/articles/CBMicEFVX3lxTE80TWtZOWwtQlZ2THF3blpGZG5HWmlxNk1NTWNOV2JRWTEzWXZMZHYzWUxobmxoQ0s5N2J0dS0zZWpRY1UtcUlKYWQ4b2dPQUtCQmNVOHVzUmh6R0dmVnQ1c0ZITGRfUUo4YThNOUdsOWw?oc=5)
 
