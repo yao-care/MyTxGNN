@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-31T07:20:09.366254",
+  "fetched": "2026-12-31T15:44:12.713795",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 10,
   "items": [
     {
       "title": "The Quiet Kindness Of Being Seen — Dr Loshi Rajen",
@@ -102,16 +102,6 @@
       "keywords_matched": [
         "medical",
         "patient"
-      ]
-    },
-    {
-      "title": "RMAF lieutenant-colonel remanded six days over alleged bribes to let drug smugglers use military assets",
-      "url": "https://www.malaymail.com/news/malaysia/2026/12/31/rmaf-lieutenant-colonel-remanded-six-days-over-alleged-bribes-to-let-drug-smugglers-use-military-assets/249064",
-      "source": "Malay Mail",
-      "published": "2026-12-31T05:11:00",
-      "summary": "PUTRAJAYA, Dec 31 — A senior Royal Malaysian Air Force (RMAF) officer, with the rank of lieutenant-colonel, has been rem...",
-      "keywords_matched": [
-        "drug"
       ]
     }
   ]

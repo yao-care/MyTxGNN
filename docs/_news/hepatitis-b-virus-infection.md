@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan hepatitis B (hepatitis b virus infection)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang hepatitis B (hepatitis b virus infection). 6 berita, 3 ubat berkaitan."
+description: "Berita kesihatan tentang hepatitis B (hepatitis b virus infection). 5 berita, 3 ubat berkaitan."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # Berita berkaitan hepatitis B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan hepatitis B (hepatitis b virus infection)?">
-<strong>hepatitis B (hepatitis b virus infection)</strong> kini mempunyai <strong>6 berita</strong> dan 3 ubat berkaitan.
+<strong>hepatitis B (hepatitis b virus infection)</strong> kini mempunyai <strong>5 berita</strong> dan 3 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “hepatitis B” dan
 </ul>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (5)
 
 ### [Ramai orang memerlukan pemindahan hati kerana mereka memandang rendah risiko hepatitis B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmRoSGJwUXU4ZnYwcnNvU3pzOU00OUhIcERoV1puSV9GWk95aEwweHNNSTNuVmkwd1hFMEZoT0NNS25JMGZlcHoxZm54dnFmTkg3M2lVNC12WUVENjBmNTlvdFlfTFVHU0JqcXpfNUluUlNYU3ZFZWpVbzg3OTBoNjFScHk?oc=5)
 
@@ -71,14 +71,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2pBRk
 2026-12-09
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNbUJZdG9aUFNMbXBRSkl3VkFBeVNnc0pXd3ZDZTNEWjI2RGhfdGZWYy1GcnVObW5YMDlwcm83bVlOSDFqaXp6SElIdUFGYUtlU0RYVlZxM1pTZjNSOHA5eFZxbTVqMEJpSGV0NDFnZ3BaMkQ5Ynk4N3oxRnY0VklSTjRkY3VnenlhZHlKakYyZTFXSTFUekdoVjRFVHpJeHpzcUZzdFViMWhHUDNZVnc?oc=5)
-
----
-
-### [Mengabaikan hepatitis B boleh menyebabkan perkembangan kanser hati secara senyap.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5)
-
-2026-12-01
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOZVd0aU9ZWi1yYjd2X05NekU5VU1PcUx1aFp3V3lLM1pXdFhGSUFOVVZrWDZrazBXMERXNGRzdC1CUmdEUDRib1JzY0k2cU9WTk12MTBkWWdwbnZXaG9rOElyVXI5YVRqWW1TcGJHcDBNOXViSFpjaERadGpRSUVva1ctakZzOW8?oc=5)
 
 ---
 
