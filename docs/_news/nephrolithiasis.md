@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan batu karang (nephrolithiasis)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang batu karang (nephrolithiasis). 14 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang batu karang (nephrolithiasis). 13 berita, 1 ubat berkaitan."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Berita berkaitan batu karang (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan batu karang (nephrolithiasis)?">
-<strong>batu karang (nephrolithiasis)</strong> kini mempunyai <strong>14 berita</strong> dan 1 ubat berkaitan.
+<strong>batu karang (nephrolithiasis)</strong> kini mempunyai <strong>13 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “batu karang” dan
 </ul>
 </div>
 
-## Berita berkaitan (14)
+## Berita berkaitan (13)
 
 ### [Adakah melangkau sarapan pagi meningkatkan risiko batu karang?](https://news.google.com/rss/articles/CBMidEFVX3lxTE5SX1JyRDBNN2RTenBHdm5iUVF5Sy1VdUk1MTlHTzFSSjdLVVFiaVktcy1kOFlERWRCOWw0ZmZSajVfZUV4RDZXZUFuekJCSnJZSzFqcV9sZ0tfdm1PLTRTVGxhVW9tS1VYeXpSNEdNeFJJVEE1?oc=5)
 
@@ -133,14 +133,6 @@ Sumber: [Sinar Harian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVFH
 2026-12-03
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQb3AxTWV0TlJHRk1FNmQ2cUxCelFHRmljUzdaaFVoRVlzNlRRT0ZsTkYtRTB4Tkg1UXBiZ2hHNHY3RHZ0dWFKS0pqNi12SlFNWUhYczlZeHVFcC1mLW43TjNPZV9mMFotNEpYa2FYTm9uR1NTY2FRSWkxWmlTVkR3UF9Ybw?oc=5)
-
----
-
-### [Apakah risiko yang diberi amaran oleh doktor jika batu karang tertangguh?](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY281SW1vdm5Yam1CblcyLUNiWW5nYWc2TzR5ZGhsdEh2dUNKc3hnam9qT0x6S3lNUWt1REU0YW53Ylg5X2hVXzctRjIzQmk1clNwdkFNRnhJUG8xRmN6UVJSTndsWDdOQUg5aGtWaDMyNklGcFNkZktlMEh1WVF1VHZtZVFmdG9zaUE?oc=5)
-
-2026-12-01
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY281SW1vdm5Yam1CblcyLUNiWW5nYWc2TzR5ZGhsdEh2dUNKc3hnam9qT0x6S3lNUWt1REU0YW53Ylg5X2hVXzctRjIzQmk1clNwdkFNRnhJUG8xRmN6UVJSTndsWDdOQUg5aGtWaDMyNklGcFNkZktlMEh1WVF1VHZtZVFmdG9zaUE?oc=5)
 
 ---
 

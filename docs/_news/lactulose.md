@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Lactulose. 8 indikasi diramal."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Berita berkaitan Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Lactulose?">
-<strong>Lactulose</strong> kini mempunyai <strong>14 berita</strong> dan 8 indikasi diramal.
+<strong>Lactulose</strong> kini mempunyai <strong>13 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Lactulose dengan berita kesih
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (14)
+## Berita berkaitan (13)
 
 ### [Adakah melangkau sarapan pagi meningkatkan risiko batu karang?](https://news.google.com/rss/articles/CBMidEFVX3lxTE5SX1JyRDBNN2RTenBHdm5iUVF5Sy1VdUk1MTlHTzFSSjdLVVFiaVktcy1kOFlERWRCOWw0ZmZSajVfZUV4RDZXZUFuekJCSnJZSzFqcV9sZ0tfdm1PLTRTVGxhVW9tS1VYeXpSNEdNeFJJVEE1?oc=5)
 
@@ -169,16 +169,6 @@ Sumber: [Sinar Harian](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVFH
 <span class="news-basis">Kaitan: “batu karang” → indikasi ramalan “nephrolithiasis” (L5)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQb3AxTWV0TlJHRk1FNmQ2cUxCelFHRmljUzdaaFVoRVlzNlRRT0ZsTkYtRTB4Tkg1UXBiZ2hHNHY3RHZ0dWFKS0pqNi12SlFNWUhYczlZeHVFcC1mLW43TjNPZV9mMFotNEpYa2FYTm9uR1NTY2FRSWkxWmlTVkR3UF9Ybw?oc=5)
-
----
-
-### [Apakah risiko yang diberi amaran oleh doktor jika batu karang tertangguh?](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY281SW1vdm5Yam1CblcyLUNiWW5nYWc2TzR5ZGhsdEh2dUNKc3hnam9qT0x6S3lNUWt1REU0YW53Ylg5X2hVXzctRjIzQmk1clNwdkFNRnhJUG8xRmN6UVJSTndsWDdOQUg5aGtWaDMyNklGcFNkZktlMEh1WVF1VHZtZVFmdG9zaUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">batu karang</span>
-
-<span class="news-basis">Kaitan: “batu karang” → indikasi ramalan “nephrolithiasis” (L5)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQY281SW1vdm5Yam1CblcyLUNiWW5nYWc2TzR5ZGhsdEh2dUNKc3hnam9qT0x6S3lNUWt1REU0YW53Ylg5X2hVXzctRjIzQmk1clNwdkFNRnhJUG8xRmN6UVJSTndsWDdOQUg5aGtWaDMyNklGcFNkZktlMEh1WVF1VHZtZVFmdG9zaUE?oc=5)
 
 ---
 

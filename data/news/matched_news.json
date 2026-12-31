@@ -1,34 +1,8 @@
 {
-  "last_updated": "2026-12-31T15:45:43.617100+00:00",
-  "total_count": 326,
-  "matched_count": 305,
+  "last_updated": "2026-12-31T21:42:08.403111+00:00",
+  "total_count": 312,
+  "matched_count": 302,
   "news": [
-    {
-      "id": "c62e42896bcf",
-      "title": "Mendekatkan cahaya kepada kanak-kanak kurang upaya.",
-      "published": "2026-12-31T09:08:47+00:00",
-      "summary": "Mendekatkan cahaya kepada kanak-kanak kurang upaya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLdXh1eW92RGdBWE9kSzVYUDFRZDNWM3hlcUdOckpKLUtLVTlkZW9KZ280LWo5dEM3bEdVOTBBUkg4eWNzWks0d2lGZkVyZ1BYX1U0Z0J6dWZBY3lVc3BlZTZYOUVRdlF0SWQzTXhZWjNKeWRudzZJTw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bca0c86d7206",
-      "title": "Pasangan cacat penglihatan itu amat risau tentang anak perempuan mereka yang semakin kehilangan penglihatannya.",
-      "published": "2026-12-31T06:28:44+00:00",
-      "summary": "Pasangan cacat penglihatan itu amat risau tentang anak perempuan mereka yang semakin kehilangan penglihatannya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1I3N0Z2R05HNG53WF9hekdYcEZDMEY0MlF6LUVSUUd6eWgtVC1GN2xQcXdkYnBXXzRFdXdxampxRXpHNldmdWRvZ1kzT0hBNktWc0M1V1NiRlp2YVQ0dXYwaldGZzQwOTRuYzVDWDJPTnhXVVQ2Nml6Y0VPQ0lpY1BSRnFCWGhsV3Zr?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
     {
       "id": "c011bdfde137",
       "title": "The Quiet Kindness Of Being Seen — Dr Loshi Rajen",
@@ -82,45 +56,6 @@
       "matched_keywords": []
     },
     {
-      "id": "3cbbd17eb827",
-      "title": "Lebih 1,900 orang miskin menerima pembedahan mata percuma, bernilai hampir 25 bilion VND.",
-      "published": "2026-12-30T19:02:51+00:00",
-      "summary": "Lebih 1,900 orang miskin menerima pembedahan mata percuma, bernilai hampir 25 bilion VND.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeWZFTnRzQlJoOUdYUllJa0gxVEx5azFZQUdnNFh5azJIV0lVbTE2RDloSnFla09aQk5uSzFLS3FsUG43Y3BjRzcwN3dmeUxraVhMT3dHMUxWcUZKbThnUTdSa3RsalFBVk1fQzZjLTA1LXEwejVSLWpfNUZGZXVucjQ0VmM2NFM3NlBMU1U5blBZaHhfZGVSa2U0WVpqeHRT?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4afb8fe71b33",
-      "title": "Thai Nguyen: 100% penduduk tempatan yang benar-benar berada di kawasan itu telah menjalani pemeriksaan kesihatan.",
-      "published": "2026-12-30T17:51:29+00:00",
-      "summary": "Thai Nguyen: 100% penduduk tempatan yang benar-benar berada di kawasan itu telah menjalani pemeriksaan kesihatan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTTZQOWJWc3QtNW1qa2lNUXdabWNXeHB2NmI4Q2pSNVdldWhOMjAzMlFFcEViTzE3aVJ0T0hfc2VqTm1Xenl0eV80NVZjdFRaclI3ekpROFRBcnNqV0hoS3RlMHdNeGZwWV9BSkZLcHlqZjJQRjMwbEJYc0hXa2dhWUZvN05kenFlckVGa1BBaFhOeUdwZm1yQ25FUlQtQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e909518bfe4c",
-      "title": "Lebih banyak peluang untuk pemeriksaan dan rawatan mata, dan kebajikan sosial untuk golongan miskin di Bandar Raya Ho Chi Minh.",
-      "published": "2026-12-30T17:45:34+00:00",
-      "summary": "Lebih banyak peluang untuk pemeriksaan dan rawatan mata, dan kebajikan sosial untuk golongan miskin di Bandar Raya Ho Chi Minh.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMnZ1UUtiSzJLaXdLazZGejV0eDk3dDRQeFg5YkpLX1Y1azZEZmwxem9ySnp4M0JzR1NTUjdwTlQ5ZjU4ekI2TWx5UVVONkltUGxWNDBmUlRzbnZxeUZVdUZIRjJwaFRBTXFxYjlzLXg2UW9nblQtNjRTa1VMd1RUOHhyVk50SXotaG5HVXl6ZGVDcWVobWJXSHFjdi1GVU00X3o0YXg2OVhUTWJwRHhKdA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "ddac5f5b46d7",
       "title": "Jakim Seeking AGC’s Legal Advice On Female Circumcision",
       "published": "2026-12-30T09:43:58+00:00",
@@ -134,19 +69,6 @@
       "matched_keywords": []
     },
     {
-      "id": "02c8a992c483",
-      "title": "Projek \"Million Bright Eyes\" menyediakan penjagaan penglihatan untuk kanak-kanak kurang upaya.",
-      "published": "2026-12-30T08:55:48+00:00",
-      "summary": "Projek \"Million Bright Eyes\" menyediakan penjagaan penglihatan untuk kanak-kanak kurang upaya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObVp5YW5WeGVHRWlzZzQ4TzRPOENRNlh2M01fSFY4aWg5b0E4U1ozUWFWRVlQeFBpVEVWUll0V2dkTEZhQmg4TWd5M21FbWg1bnR1UEJ5N0NPdER0Zk1IamM0QURKdER1Tmt3aXBSVkp6bl9aaVVscTlOejg0ejFMcHkzRG5hdXQ0bzQ3bDRpSQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "7b27e99b2b8d",
       "title": "Insufficient Data Doesn’t Prove ‘Zero Risk’ From Female Circumcision: MMC Council Member",
       "published": "2026-12-30T07:27:20+00:00",
@@ -155,19 +77,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/insufficient-data-doesnt-prove-zero-risk-from-female-circumcision-mmc-council-member/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9694df518f95",
-      "title": "Kemas kini berita perubatan, 30 Disember: Memperluas perjalanan untuk memulihkan penglihatan kanak-kanak kurang upaya.",
-      "published": "2026-12-30T06:21:49+00:00",
-      "summary": "Kemas kini berita perubatan, 30 Disember: Memperluas perjalanan untuk memulihkan penglihatan kanak-kanak kurang upaya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWTNIVXp0NWJRdG5LT2hmTE5fVTVpMEtWeUZvQ2MyVnZIRDlWY3JZNktqWWxETEEySWFhNWJYQ2xuWkw3LUR5QW1Bd1BVdEdORXNkel9aVUZBZnRWd2xZN21yY3UwUVlJMjNlUlFBUFF5LWtZYWo4cDRuWVg1VzBPblRUc1UtRndnaFFPSzFxYk9ab1FFaTRyWVJKZkVuLTUwWkdGaTd6VQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -212,45 +121,6 @@
       "matched_keywords": []
     },
     {
-      "id": "8122ac9b6b6d",
-      "title": "PhenikaaMec menguruskan kehamilan berisiko tinggi selepas intervensi laser, yang mengakibatkan kelahiran anak kembar yang sihat.",
-      "published": "2026-12-29T16:06:56+00:00",
-      "summary": "PhenikaaMec menguruskan kehamilan berisiko tinggi selepas intervensi laser, yang mengakibatkan kelahiran anak kembar yang sihat.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOF9Rdl9KY2wzaHBlb2NkRlVubXViQzhkRmNIaTBjNjhPeDBkRUJzZnBYM0FTSU9rb3NXQWI2MmQwd2NJbjBUdVNKd0cyTy1aZ1F0MWtVR2Q3OEdqVnJ1V281TUlSVE9QT0NLMDlwM1gzVjNRYkpBRTN4ZklxRVJmc2ZTNzZxSWZGTVhKZ2c1LUU4cmlKZi1KN2Q0SVhXb25uQU9OQ3ZzVGQ0dEV5SzBINnMyNG1UeUY4WWc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e8aaed551a1a",
-      "title": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan",
-      "published": "2026-12-29T14:25:00+00:00",
-      "summary": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMm15Y2xja2RxXzhBTTdGRldSY0t1eVhtU2cwOVBqN3d2Y19FZ0NnRnpnbEx5Nm91YU1NQTU1cUZlUkNMdmdkNkJsN2ZMU2xpT3Q1eHZQVzJPLWthYWpMTVE3NFFmcUdlUlM5eldRUzBuTVB4RWIxa0dBQ2xXNXFxYWtMWUh2dVNHS201ZHF5bnp4SDFwbEkyeQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "25aa2f5a5169",
-      "title": "Seorang lelaki berusia 37 tahun didiagnosis menghidap cakera herniasi selepas mengalami sakit belakang bawah yang merebak ke kakinya.",
-      "published": "2026-12-29T06:21:33+00:00",
-      "summary": "Seorang lelaki berusia 37 tahun didiagnosis menghidap cakera herniasi selepas mengalami sakit belakang bawah yang merebak ke kakinya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnZrb0tnMGF0d0N0VDRBd3JQMGs3THk5Sll6NERDQWdodmdnWEY2RVBzcW1qRFB0cWt3a2E5R3c4OFNOMngxQ0lFaVVrTlZzYUtHaWlseGU2cmFqUlVYZ0ZFb1pJRUpOVGM4dzlfdGpDOXEyS0FacWlzSzB6ZnFPVDNfMzB4RW8tOGtmY19DSXc1WG1IVUR1eW00WkdwZW1TNTVRcjlR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "9168b73942b1",
       "title": "Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence",
       "published": "2026-12-29T03:29:20+00:00",
@@ -259,19 +129,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/female-circumcision-mmc-says-medical-practice-must-follow-scientific-evidence/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c40a4f9ec940",
-      "title": "Lindungi mata anda daripada asap tembakau.",
-      "published": "2026-12-28T07:53:28+00:00",
-      "summary": "Lindungi mata anda daripada asap tembakau.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iWW15LUV5eVFpY1BKc3BWV2RPNU41NEhoMTF2WTRUOFAtVVZqOS1EdGVRY2NHOFlndUJmMjZXWU9hc0w5RUFRSUVBaWRVQUxNX3VRRFJzSVNGS2IyZHk1Mi1TdlM?oc=5"
         }
       ],
       "matched_keywords": []
@@ -5559,49 +5416,6 @@
       ]
     },
     {
-      "id": "f75febf58d46",
-      "title": "AI berpotensi ramal keberkesanan rawatan kanser ovari - Kajian - Astro Awani",
-      "published": "2026-12-01T20:30:00+00:00",
-      "summary": "AI berpotensi ramal keberkesanan rawatan kanser ovari - Kajian&nbsp;&nbsp;Astro Awani",
-      "sources": [
-        {
-          "name": "Astro Awani",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMmg0RzVQVXA2VGlyX2xDZ3dXanJ2aV80VWp2U2JGUGFmY01FRUcyaERCaklKNVhCS2VhWlJQMllDdDYyb2YtNTFYWlJIYUZFN1pQSlUzTnlTMkk3NnJiQktsYmpHVVdVaHZaaC1qRGN5bnBhd1ZWVFNPczJfSVFRSDJQZ09mRWJRampvbDZEejVPQmxXV3Nid3JsbjFJVVhERXloaXJTSDNsQmlGWEM4UUN3?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
-        },
-        {
-          "type": "indication",
-          "name": "ovarian cancer",
-          "keyword": "kanser ovari"
-        }
-      ]
-    },
-    {
-      "id": "8c7fc4f06d4f",
-      "title": "Doktor, saya ingin tahu bagaimana ICG boleh meningkatkan keselamatan dalam pembedahan kanser kolon.",
-      "published": "2026-12-01T17:16:42+00:00",
-      "summary": "Doktor, saya ingin tahu bagaimana ICG boleh meningkatkan keselamatan dalam pembedahan kanser kolon.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORFJURnpxOWRsdldVU1FWX2Y2ZVI3S0xtTXh5c3Fma3gxV1BXT2dtWFVjSFBkTmtaeHRDRS1DMWFYdlY1VVFtcHZLQlkzRmJDMGpGaGFURXEwcy1TOXUyb2JxbzdWeC1WX281X1RBRGhrSlhzSDZTTV9YUlJPUFpLQUNsSnIxOHpFZllwU2RLa1VEZ3Z6aHFrUWlGeF9RWTlW?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
-        }
-      ]
-    },
-    {
       "id": "e02120599f2f",
       "title": "Bandar Raya Ho Chi Minh: Lebih 3,000 orang menerima pemeriksaan kesihatan percuma dan saringan kanser gastrousus.",
       "published": "2026-12-06T21:08:02+00:00",
@@ -5921,25 +5735,6 @@
           "type": "indication",
           "name": "leprosy",
           "keyword": "Kusta"
-        }
-      ]
-    },
-    {
-      "id": "48051fff6a88",
-      "title": "Apakah risiko yang diberi amaran oleh doktor jika batu karang tertangguh?",
-      "published": "2026-12-01T21:32:26+00:00",
-      "summary": "Apakah risiko yang diberi amaran oleh doktor jika batu karang tertangguh?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY281SW1vdm5Yam1CblcyLUNiWW5nYWc2TzR5ZGhsdEh2dUNKc3hnam9qT0x6S3lNUWt1REU0YW53Ylg5X2hVXzctRjIzQmk1clNwdkFNRnhJUG8xRmN6UVJSTndsWDdOQUg5aGtWaDMyNklGcFNkZktlMEh1WVF1VHZtZVFmdG9zaUE?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "nephrolithiasis",
-          "keyword": "batu karang"
         }
       ]
     },

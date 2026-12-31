@@ -1,213 +1,69 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-31T15:44:17.681105+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-31T21:33:34.543984+00:00",
+  "count": 0,
   "queries": [
-    "Penyakit mata",
-    "Penyakit paru obstruktif",
-    "Penyakit renal hipertensi malignan",
-    "Penyakit renal hipertensif malignan",
-    "Penyakit simpanan lisosom dengan penglibatan rangka",
-    "Penyakit trombotik",
-    "Penyumbatan duodenum",
-    "Pleural empyema",
-    "Pneumosistosis",
-    "Polio bulbar",
-    "Porfiria hepatik",
-    "Preeklampsia",
-    "Prionopati sensitif-protease berubah-ubah",
-    "Rabdomiosarkoma",
-    "Rabdomiosarkoma embrionil jenis botrioid pada faraj",
-    "Radang paru-paru streptokokus",
-    "Refluks duodenogastrik",
-    "Retinopati diabetes non-proliferatif teruk",
-    "Retinopati diabetik bukan proliferatif teruk",
-    "Sarkoma Ewing",
-    "Sindrom Hurler",
-    "Sindrom Laubry-Pezzi",
-    "Sindrom Ohdo dan varian",
-    "Sindrom Ohdo dan variannya",
-    "Sindrom Plummer-Vinson",
-    "Sindrom Richter",
-    "Sindrom Sanfilippo",
-    "Sindrom Scheie",
-    "Sindrom Tourette",
-    "Sindrom anggota kaku fokal",
-    "Sindrom antidiuresis tak wajar nefrogenik",
-    "Sindrom antidiuresis tidak wajar nefrogenik",
-    "Sindrom brakidaktili-sindaktili",
-    "Sindrom brakiolmia-amelogenesis imperfekta",
-    "Sindrom cauda equina",
-    "Sindrom displasia rizomelik-mikroftalmia kolobomatus",
-    "Sindrom epilepsi berkaitan jangkitan demam",
-    "Sindrom hiperkelikatan poliklonal",
-    "Sindrom hiperviskositi poliklonal",
-    "Sindrom imunodefisiensi diperoleh kucing",
-    "Sindrom kaki resah",
-    "Sindrom kekurangan imun diperoleh kucing",
-    "Sindrom kekurangan imun kucing yang diperoleh",
-    "Sindrom mielodisplastik",
-    "Sindrom sakit miofasial",
-    "Sindrom seperti isotretinoin",
-    "Sindrom usus rengsa",
-    "Sklerosis sistemik meresap",
-    "Takikardia ventrikel polimorfik katekolaminergik",
-    "Tortikolis paroksismal jinak pada bayi",
-    "Tortikolis paroksismal jinak zaman bayi",
-    "Tuberkulosis ureter",
-    "Tumor sel epitelioid perivaskular korpus uteri",
-    "Ulser duodenum",
-    "Uretritis Ureaplasma",
-    "Uretritis gonokokus",
-    "Vaskulitis pasca-jangkitan",
-    "Zink plasma meningkat",
-    "abses payudara",
-    "acne"
+    "panau",
+    "panuveitis",
+    "papilitis optik",
+    "paranasal sinus neoplasm",
+    "paratifoid",
+    "payudara fibrosistik",
+    "pembesaran prostat benigna",
+    "pemisahan vitreus",
+    "pendarahan dalam otak",
+    "pendarahan intraserebrum",
+    "pendarahan varis esofagus",
+    "penyakit Addison",
+    "penyakit Dupuytren",
+    "penyakit Hansen",
+    "penyakit Kummell",
+    "penyakit Ledderhose",
+    "penyakit Lyme",
+    "penyakit Paget tulang",
+    "penyakit Raynaud",
+    "penyakit arteri periferi",
+    "penyakit autoimun sistem saraf periferi",
+    "penyakit buah pinggang diabetik",
+    "penyakit gout",
+    "penyakit hemolitik bayi baru lahir",
+    "penyakit hidatid",
+    "penyakit hutan Kyasanur",
+    "penyakit iatrogenik",
+    "penyakit jantung",
+    "penyakit jantung koronari",
+    "penyakit kaki gajah",
+    "penyakit kawasan orbit",
+    "penyakit meningokokus",
+    "penyakit paru-paru obstruktif",
+    "penyakit pendarahan bayi baru lahir",
+    "penyakit perut",
+    "penyakit rongga hidung",
+    "penyakit salur darah",
+    "penyakit serebrovaskular",
+    "penyakit tulang belakang",
+    "penyakit ulser peptik",
+    "penyakit urat vena",
+    "penyakit vaskular",
+    "penyakit vaskular periferi",
+    "penyakit vena",
+    "penyakit veno-oklusif hati",
+    "penyakit von Willebrand jenis platelet",
+    "penyakit von Willebrand palsu",
+    "penyalahgunaan barbiturat",
+    "penyalahgunaan halusinogen",
+    "penyempitan arteri koronari",
+    "perforasi ulser peptik",
+    "pergantungan nikotin",
+    "perikoronitis",
+    "pielitis",
+    "pielonefritis",
+    "pielonefritis xantogranulomatosa",
+    "pilorospasma",
+    "pitiriasis versikolor",
+    "plag septisemik",
+    "platelet rendah"
   ],
-  "failed": 2,
-  "news": [
-    {
-      "id": "c62e42896bcf",
-      "title": "Mendekatkan cahaya kepada kanak-kanak kurang upaya. - Vietnam.vn",
-      "published": "2026-12-31T09:08:47+00:00",
-      "summary": "Mendekatkan cahaya kepada kanak-kanak kurang upaya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLdXh1eW92RGdBWE9kSzVYUDFRZDNWM3hlcUdOckpKLUtLVTlkZW9KZ280LWo5dEM3bEdVOTBBUkg4eWNzWks0d2lGZkVyZ1BYX1U0Z0J6dWZBY3lVc3BlZTZYOUVRdlF0SWQzTXhZWjNKeWRudzZJTw?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "bca0c86d7206",
-      "title": "Pasangan cacat penglihatan itu amat risau tentang anak perempuan mereka yang semakin kehilangan penglihatannya. - Vietnam.vn",
-      "published": "2026-12-31T06:28:44+00:00",
-      "summary": "Pasangan cacat penglihatan itu amat risau tentang anak perempuan mereka yang semakin kehilangan penglihatannya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1I3N0Z2R05HNG53WF9hekdYcEZDMEY0MlF6LUVSUUd6eWgtVC1GN2xQcXdkYnBXXzRFdXdxampxRXpHNldmdWRvZ1kzT0hBNktWc0M1V1NiRlp2YVQ0dXYwaldGZzQwOTRuYzVDWDJPTnhXVVQ2Nml6Y0VPQ0lpY1BSRnFCWGhsV3Zr?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "3cbbd17eb827",
-      "title": "Lebih 1,900 orang miskin menerima pembedahan mata percuma, bernilai hampir 25 bilion VND. - Vietnam.vn",
-      "published": "2026-12-30T19:02:51+00:00",
-      "summary": "Lebih 1,900 orang miskin menerima pembedahan mata percuma, bernilai hampir 25 bilion VND.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeWZFTnRzQlJoOUdYUllJa0gxVEx5azFZQUdnNFh5azJIV0lVbTE2RDloSnFla09aQk5uSzFLS3FsUG43Y3BjRzcwN3dmeUxraVhMT3dHMUxWcUZKbThnUTdSa3RsalFBVk1fQzZjLTA1LXEwejVSLWpfNUZGZXVucjQ0VmM2NFM3NlBMU1U5blBZaHhfZGVSa2U0WVpqeHRT?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "4afb8fe71b33",
-      "title": "Thai Nguyen: 100% penduduk tempatan yang benar-benar berada di kawasan itu telah menjalani pemeriksaan kesihatan. - Vietnam.vn",
-      "published": "2026-12-30T17:51:29+00:00",
-      "summary": "Thai Nguyen: 100% penduduk tempatan yang benar-benar berada di kawasan itu telah menjalani pemeriksaan kesihatan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTTZQOWJWc3QtNW1qa2lNUXdabWNXeHB2NmI4Q2pSNVdldWhOMjAzMlFFcEViTzE3aVJ0T0hfc2VqTm1Xenl0eV80NVZjdFRaclI3ekpROFRBcnNqV0hoS3RlMHdNeGZwWV9BSkZLcHlqZjJQRjMwbEJYc0hXa2dhWUZvN05kenFlckVGa1BBaFhOeUdwZm1yQ25FUlQtQQ?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "e909518bfe4c",
-      "title": "Lebih banyak peluang untuk pemeriksaan dan rawatan mata, dan kebajikan sosial untuk golongan miskin di Bandar Raya Ho Chi Minh. - Vietnam.vn",
-      "published": "2026-12-30T17:45:34+00:00",
-      "summary": "Lebih banyak peluang untuk pemeriksaan dan rawatan mata, dan kebajikan sosial untuk golongan miskin di Bandar Raya Ho Chi Minh.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMnZ1UUtiSzJLaXdLazZGejV0eDk3dDRQeFg5YkpLX1Y1azZEZmwxem9ySnp4M0JzR1NTUjdwTlQ5ZjU4ekI2TWx5UVVONkltUGxWNDBmUlRzbnZxeUZVdUZIRjJwaFRBTXFxYjlzLXg2UW9nblQtNjRTa1VMd1RUOHhyVk50SXotaG5HVXl6ZGVDcWVobWJXSHFjdi1GVU00X3o0YXg2OVhUTWJwRHhKdA?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "02c8a992c483",
-      "title": "Projek \"Million Bright Eyes\" menyediakan penjagaan penglihatan untuk kanak-kanak kurang upaya. - Vietnam.vn",
-      "published": "2026-12-30T08:55:48+00:00",
-      "summary": "Projek \"Million Bright Eyes\" menyediakan penjagaan penglihatan untuk kanak-kanak kurang upaya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObVp5YW5WeGVHRWlzZzQ4TzRPOENRNlh2M01fSFY4aWg5b0E4U1ozUWFWRVlQeFBpVEVWUll0V2dkTEZhQmg4TWd5M21FbWg1bnR1UEJ5N0NPdER0Zk1IamM0QURKdER1Tmt3aXBSVkp6bl9aaVVscTlOejg0ejFMcHkzRG5hdXQ0bzQ3bDRpSQ?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "9694df518f95",
-      "title": "Kemas kini berita perubatan, 30 Disember: Memperluas perjalanan untuk memulihkan penglihatan kanak-kanak kurang upaya. - Vietnam.vn",
-      "published": "2026-12-30T06:21:49+00:00",
-      "summary": "Kemas kini berita perubatan, 30 Disember: Memperluas perjalanan untuk memulihkan penglihatan kanak-kanak kurang upaya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWTNIVXp0NWJRdG5LT2hmTE5fVTVpMEtWeUZvQ2MyVnZIRDlWY3JZNktqWWxETEEySWFhNWJYQ2xuWkw3LUR5QW1Bd1BVdEdORXNkel9aVUZBZnRWd2xZN21yY3UwUVlJMjNlUlFBUFF5LWtZYWo4cDRuWVg1VzBPblRUc1UtRndnaFFPSzFxYk9ab1FFaTRyWVJKZkVuLTUwWkdGaTd6VQ?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "e8aaed551a1a",
-      "title": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan - TRDI.my",
-      "published": "2026-12-29T14:25:00+00:00",
-      "summary": "KMI Kuala Terengganu Tawar Promosi Bilik Persendirian RM180 Selama Lima Bulan&nbsp;&nbsp;TRDI.my",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMm15Y2xja2RxXzhBTTdGRldSY0t1eVhtU2cwOVBqN3d2Y19FZ0NnRnpnbEx5Nm91YU1NQTU1cUZlUkNMdmdkNkJsN2ZMU2xpT3Q1eHZQVzJPLWthYWpMTVE3NFFmcUdlUlM5eldRUzBuTVB4RWIxa0dBQ2xXNXFxYWtMWUh2dVNHS201ZHF5bnp4SDFwbEkyeQ?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "c40a4f9ec940",
-      "title": "Lindungi mata anda daripada asap tembakau. - Vietnam.vn",
-      "published": "2026-12-28T07:53:28+00:00",
-      "summary": "Lindungi mata anda daripada asap tembakau.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iWW15LUV5eVFpY1BKc3BWV2RPNU41NEhoMTF2WTRUOFAtVVZqOS1EdGVRY2NHOFlndUJmMjZXWU9hc0w5RUFRSUVBaWRVQUxNX3VRRFJzSVNGS2IyZHk1Mi1TdlM?oc=5"
-        }
-      ],
-      "query": "Penyakit mata"
-    },
-    {
-      "id": "8122ac9b6b6d",
-      "title": "PhenikaaMec menguruskan kehamilan berisiko tinggi selepas intervensi laser, yang mengakibatkan kelahiran anak kembar yang sihat. - Vietnam.vn",
-      "published": "2026-12-29T16:06:56+00:00",
-      "summary": "PhenikaaMec menguruskan kehamilan berisiko tinggi selepas intervensi laser, yang mengakibatkan kelahiran anak kembar yang sihat.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOF9Rdl9KY2wzaHBlb2NkRlVubXViQzhkRmNIaTBjNjhPeDBkRUJzZnBYM0FTSU9rb3NXQWI2MmQwd2NJbjBUdVNKd0cyTy1aZ1F0MWtVR2Q3OEdqVnJ1V281TUlSVE9QT0NLMDlwM1gzVjNRYkpBRTN4ZklxRVJmc2ZTNzZxSWZGTVhKZ2c1LUU4cmlKZi1KN2Q0SVhXb25uQU9OQ3ZzVGQ0dEV5SzBINnMyNG1UeUY4WWc?oc=5"
-        }
-      ],
-      "query": "Preeklampsia"
-    },
-    {
-      "id": "25aa2f5a5169",
-      "title": "Seorang lelaki berusia 37 tahun didiagnosis menghidap cakera herniasi selepas mengalami sakit belakang bawah yang merebak ke kakinya. - Vietnam.vn",
-      "published": "2026-12-29T06:21:33+00:00",
-      "summary": "Seorang lelaki berusia 37 tahun didiagnosis menghidap cakera herniasi selepas mengalami sakit belakang bawah yang merebak ke kakinya.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnZrb0tnMGF0d0N0VDRBd3JQMGs3THk5Sll6NERDQWdodmdnWEY2RVBzcW1qRFB0cWt3a2E5R3c4OFNOMngxQ0lFaVVrTlZzYUtHaWlseGU2cmFqUlVYZ0ZFb1pJRUpOVGM4dzlfdGpDOXEyS0FacWlzSzB6ZnFPVDNfMzB4RW8tOGtmY19DSXc1WG1IVUR1eW00WkdwZW1TNTVRcjlR?oc=5"
-        }
-      ],
-      "query": "Sindrom cauda equina"
-    }
-  ]
+  "failed": 60,
+  "news": []
 }
