@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Dasatinib. 9 indikasi diramal."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Berita berkaitan Dasatinib
@@ -160,6 +160,16 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxON0Uta0
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNc01GaUxoWjU4OVBFS3A5U2tqQi1FeGhQMFdQaEF6bm1SX3BwNDcteXJJRmdvZnMwSGktMGZkemUxcXg0ZzloLVEyOUlXTVF1U0FndjRDRkxjekh5U1k0YWxpeHM4eUUyN0R6QnVpeDluMnJBSUl4WV9IdWNqa0lLMHR5T3J3dXNvTlV1UGd4a2MteldfQzRFRHQ4eHpvbjdjYllXbC1EcXloNlJ0cGRfZQ?oc=5)
+
+---
+
+### [Kerosakan paru-paru dan risiko kanser pada warga emas akibat asap rokok.](https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDljXzdINzM4NmlIdHp5dFB6YU1WZ21MSWJVQnpOZkZNbm9ONlB6a0hGRF9meF8xTW9hM2lfdVdwOWM5ZzRYRTlHSmt0UnlqbWc5MXU0V1VyVURUM0EtLW5WdS1KY04wQU5QLWZ3MmlLTGM5b2VsWmtydnZLZHZEN0JTZGdNR2FkcGZGeVlsNzRUVjU4cndpajR3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDljXzdINzM4NmlIdHp5dFB6YU1WZ21MSWJVQnpOZkZNbm9ONlB6a0hGRF9meF8xTW9hM2lfdVdwOWM5ZzRYRTlHSmt0UnlqbWc5MXU0V1VyVURUM0EtLW5WdS1KY04wQU5QLWZ3MmlLTGM5b2VsWmtydnZLZHZEN0JTZGdNR2FkcGZGeVlsNzRUVjU4cndpajR3?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURn
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFByX0ZZb0Vud21ER2QwTmUtd3Q1M3VGLXJnVGJwYXFtNHVHTDFuNGh3VFJCbG5ST2V6SFFtellpb1dyVTJWUFNIdS04MzVnT1ZwQVEzX29QTHR2cFVjVXBtVlJZY1pBUno3cVhaVkF4THBzSWRH?oc=5)
-
----
-
-### [Amerika Syarikat meluluskan ujian darah untuk membantu mengesan tanda-tanda awal kanser.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHZJU1REQkhydDg4bUE2clN0RUxFcjRzWFZlLUR3aG9yclFqSjZLbEFsWGZUZ2dlMzBreE9DcFhvQ3JseEVmcXFhMnEzQmY2cEFoVXJzVHhrbUJqQUhGQXF1LWRjVGNaNS1OQ2RaNVl6MzdUZ05rRElUb0xDeUNCdi1JUVVxMEU3QWJ4N2lUT0RpbmxqOWUwUg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHZJU1REQkhydDg4bUE2clN0RUxFcjRzWFZlLUR3aG9yclFqSjZLbEFsWGZUZ2dlMzBreE9DcFhvQ3JseEVmcXFhMnEzQmY2cEFoVXJzVHhrbUJqQUhGQXF1LWRjVGNaNS1OQ2RaNVl6MzdUZ05rRElUb0xDeUNCdi1JUVVxMEU3QWJ4N2lUT0RpbmxqOWUwUg?oc=5)
 
 ---
 
