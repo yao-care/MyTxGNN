@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Iohexol. 2 indikasi diramal."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Berita berkaitan Iohexol
@@ -73,6 +73,16 @@ Sumber: [Traders Union](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNDJ
 <span class="news-basis">Kaitan: “Kebimbangan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPck1KZHk0OThOODZxZHpUUkpLelRLdTM1dG1vNFVvWmxpMkFmLUROMk5DUG12MFUwX3lCMWo2WXZQeUFhM3Fpb21Mdlc1Y003QS0wSlVmVGI0Qk5iWTdhTWt0WDVzSklTVkZ1SHdYbHJGMEtJZDBsLUFoWVpWME5oaGZGNEduaGZ1UWNMcHFyalJtMmNIb1JoZEYtT0N5czk2RS1SNzRmcXVVeGFJMnRfT2JCT1pDeHZXemRMUVdNRDc?oc=5)
+
+---
+
+### [Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">keresahan</span>
+
+<span class="news-basis">Kaitan: “keresahan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
+
+Sumber: [TRDI.my](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
 
 ---
 
@@ -373,16 +383,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDRwZk
 <span class="news-basis">Kaitan: “anxiety” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
 
 Sumber: [TRDI.my](https://news.google.com/rss/articles/CBMid0FVX3lxTE5TSjlOTDBqeTdqYjRPUjJXbnNZNm90aHNNUVBrRl9sMHN3V0RLalVmZWk2NVBvT0JLek1NVGZqWlUyYnFMUnJiYThFN3UtZzBMR1JodUdFc0FsVXBoeUJqYlJSb21QVnljc3pUUzFUT2NjbVVIbE9z?oc=5)
-
----
-
-### [Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">keresahan</span>
-
-<span class="news-basis">Kaitan: “keresahan” → indikasi ramalan “Kebimbangan (anxiety)” (L5)</span>
-
-Sumber: [TRDI.my](https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5)
 
 ---
 

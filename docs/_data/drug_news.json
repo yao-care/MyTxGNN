@@ -3,12 +3,12 @@
     {
       "url": "/news/acarbose/",
       "title": "Berita berkaitan Acarbose",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Berita berkaitan diabetes (diabetes mellitus)",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/acitretin/": [
@@ -44,18 +44,6 @@
     {
       "url": "/news/insomnia/",
       "title": "Berita berkaitan insomnia",
-      "count": 1
-    }
-  ],
-  "/drugs/alprostadil/": [
-    {
-      "url": "/news/alprostadil/",
-      "title": "Berita berkaitan Alprostadil",
-      "count": 1
-    },
-    {
-      "url": "/news/heart-septal-defect/",
-      "title": "Berita berkaitan jantung berlubang (heart septal defect)",
       "count": 1
     }
   ],
@@ -287,12 +275,12 @@
     {
       "url": "/news/clobetasone/",
       "title": "Berita berkaitan Clobetasone",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/adrenocortical-insufficiency/",
       "title": "Berita berkaitan kekurangan adrenal (adrenocortical insufficiency)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/clofarabine/": [
@@ -311,12 +299,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "Berita berkaitan Clofazimine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/malaria/",
       "title": "Berita berkaitan malaria",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/clomipramine/": [

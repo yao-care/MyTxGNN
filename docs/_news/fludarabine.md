@@ -44,6 +44,16 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Fludarabine dengan berita kes
 
 ## Berita berkaitan (50)
 
+### [Seorang lelaki perasan simptom-simptom luar biasa pada bahagian kemaluannya lalu pergi menjalani pemeriksaan kesihatan, dan mendapati dia menghidap kanser.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNbjFlMEpDRk9JNUZDYTA4ejYyQl9tazVnRFhpWHJXR1RiemRzZmJnME5wbkxrQVBQb1NRZXlVTnBRV2hBeHdvWmZETlZKY3o2TEFHZUxJVnN0TGR4MkdOTlFnYkctNkRpd25RV29lMWI1WXhEMzRqRmFkakRRaThSdWE3TDlzZXh0QmcxX0UydG1qRm0wd3c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNbjFlMEpDRk9JNUZDYTA4ejYyQl9tazVnRFhpWHJXR1RiemRzZmJnME5wbkxrQVBQb1NRZXlVTnBRV2hBeHdvWmZETlZKY3o2TEFHZUxJVnN0TGR4MkdOTlFnYkctNkRpd25RV29lMWI1WXhEMzRqRmFkakRRaThSdWE3TDlzZXh0QmcxX0UydG1qRm0wd3c?oc=5)
+
+---
+
 ### [Saham Moderna sasar tahun rekod susulan harapan vaksin kanser dan kemenangan litigasi](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2FCTWVQZS1EdHVBYTVCQjE4bllHSXdiVlpyalNZYTg5Z1FkcUxPSDZoT2dYbVp1VFBJQXNieEJNSldYSEwxYWQ5emtRTVktUjZGM0NIZ2pTNUJaRlNYNFpkLVNmSENOX0RNUUdTd1JqTHRTX1pEMzZXb21OZGdLNjJFZWNQVGJHdU5OUDJrc2hid3NsTHNYejdwN2NWbVNLQlZLcEdoeHFkSUw5LWR1RGxSSGFQZS16aks3MzFPdlZJV1dx?oc=5)
 
 2026-12-30 <span class="news-indication-tag">kanser</span>
@@ -104,6 +114,16 @@ Sumber: [Demi Rakyat Channel](https://news.google.com/rss/articles/CBMitAFBVV95c
 
 ---
 
+### [Daripada benjolan kecil yang tidak menyakitkan, lelaki itu mendapati dia menghidap kanser zakar.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNXpoYnRoSk9fcW10WndGUDExVEZ2NGhDdVlPYXpnWktQcnRQMGxjeHduMW9QX2M1U2tydWtIX3FDbmEzd1l1TU1vM0h1NlpZR2l5RFBnYlNaSXRlUjdKUFNaN1ZENjhYM0NWcTJBZ2o0dTRBUVZwZFdPLUEySUhfdkNDZ0ZCWTNUOXQ0aFBEbFpQNnlqeC1j?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNXpoYnRoSk9fcW10WndGUDExVEZ2NGhDdVlPYXpnWktQcnRQMGxjeHduMW9QX2M1U2tydWtIX3FDbmEzd1l1TU1vM0h1NlpZR2l5RFBnYlNaSXRlUjdKUFNaN1ZENjhYM0NWcTJBZ2o0dTRBUVZwZFdPLUEySUhfdkNDZ0ZCWTNUOXQ0aFBEbFpQNnlqeC1j?oc=5)
+
+---
+
 ### [Negara pertama yang melesenkan teknologi radiasi alfa untuk rawatan kanser pankreas.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmt2SnlTREdqaFFheWtkTjRtSi1ib1YyYURqeDEwUXRuSVhwX2lFSGs1SFFCakx2V0FDcjdkV2NZbXY2eENxa1UxS0d0dlNHc0FzWS1FSFA5bW1IeTJLU014UmtfV214UG5NT0RYVzlIN0x3S29vR3V5dmRYRThSUDdOWnpxcHloV1lEYl9pT1hDRXpja2pFaXFxS3o?oc=5)
 
 2026-12-29 <span class="news-indication-tag">kanser</span>
@@ -121,6 +141,16 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmt2Sn
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
 
 Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUxEb1hFR0t2TktRMXd3clYwaXZkdVZjSHhxMDJZVm5Ld3ZZX0Z0VkZmVnZna3EwUDhCdWRFYmFoZExFNmpIYmsxdTFva1J1RExGUWJBNjBJdTVKeF9lSzV4eTROOFlwV2hFRWltMU1sbExsVzBTSXFSdmYxY1Fyd0VIYmU2RGs5SW4xQnkwaTlOcFRIczlGQlBwUkkxbWdFNWpObGNqNHVpaFdYQXdrM9IBtgFBVV95cUxPTGF4YzlCdUhaWm0zcnR4VFVTY3BOZ0lJQzJrWXZMMkw2Nk00Q04zTEdyWkVuLUhCblBtM0pRTTBfVWcyeThWSDJfOEsyVEw4b0JXRDU3QVYzSnBaVWMzcUtqQjVjejJ6emJmX0dmUXBMbXRCenZpMW5idzZLcVpKTTVHUXU1TzMwSm1pM1c0SkR6YzZ4SDJqOHlfREppQUgtbWg2UTJxNkxUM2d4Zi1pQzJyYmtWUQ?oc=5)
+
+---
+
+### [Suara hilang akibat batuk berpanjangan, rupanya hidap kanser peti suara - Harian Metro](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlhmQng2OFpLRUt0SWZJSFJCY2s2Skh3NzRDY3gxdWRZWnd6WWdfZEZMWGZyZlZkMFhwVkxxcnBfY1ZraFRUV0JfeDRmaGNNRmlfV3o3bzkxYUNVcUhzX3hrZ3lZeElNVWhtQ3BJekE4eDlHNHdHSHlZcVdxZ18wOWx3NDctWjVaekFkR2RfckhKUWNRVEowWm1GU0ExNkk0Wlo3NDZrZlJRb0lYb1hNcHVTR0Ruak9BRTlmeDVn0gHDAUFVX3lxTE1MTnRRSGdBb3FTQzE1QVZ4ZXNRMEhmU1dfNjMwd0dWRVpjaDJkcURETk9SVDhtSWkzUEJRbWhFVHhVTDlFdG9jb29lN1d0QnFmSDQ1V3ZoS0lpeFE5R3hYOEpvWUZ5elJwZVRJOEJGYTV0Z0NmemRqTE9lVkRMeERwRlZxMmxmZU1KdXN5V3NMdTRmWkJLMWlOZ185dE5NVVdsQVIzZDFyeHR2clNmMW5tQTM0dzhkYmE1b0ZJWjBRbTE4dw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlhmQng2OFpLRUt0SWZJSFJCY2s2Skh3NzRDY3gxdWRZWnd6WWdfZEZMWGZyZlZkMFhwVkxxcnBfY1ZraFRUV0JfeDRmaGNNRmlfV3o3bzkxYUNVcUhzX3hrZ3lZeElNVWhtQ3BJekE4eDlHNHdHSHlZcVdxZ18wOWx3NDctWjVaekFkR2RfckhKUWNRVEowWm1GU0ExNkk0Wlo3NDZrZlJRb0lYb1hNcHVTR0Ruak9BRTlmeDVn0gHDAUFVX3lxTE1MTnRRSGdBb3FTQzE1QVZ4ZXNRMEhmU1dfNjMwd0dWRVpjaDJkcURETk9SVDhtSWkzUEJRbWhFVHhVTDlFdG9jb29lN1d0QnFmSDQ1V3ZoS0lpeFE5R3hYOEpvWUZ5elJwZVRJOEJGYTV0Z0NmemRqTE9lVkRMeERwRlZxMmxmZU1KdXN5V3NMdTRmWkJLMWlOZ185dE5NVVdsQVIzZDFyeHR2clNmMW5tQTM0dzhkYmE1b0ZJWjBRbTE4dw?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVl
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
 
 Sumber: [Kosmo Online](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3h1YTdLVHJMQzFFczg2ZGxjU1MxZFB4cW9sSWNZOFBHd1dtMjRPMmdxdnhqaTF5al90cEZDMFVUYXJ2RDVKYno5U2M0SENvRkxFMU5IZ0Ryc2FhbnRSVU55QnBHOG5VYThoZUxXM2RVMlF2TEJQUkNEa2tsTk1nMlVZNzk2LWhSSFlOeGc3cmJQQ2NfekE?oc=5)
-
----
-
-### [Kanser dikesan daripada tahi lalat di kawasan sensitif; rawatan selama 9 bulan menelan belanja 700 juta VND.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpBem1Ra2VCblpxRWRZcTF3V0dSTjlUQzlLV2pGSHFJRE5SUUkxRHVjTjQzX1NPRF9mSFJYcmh6Y2xnbk4wOWNHOEhFRXI2QjM1N3N4VnFHSzJoS1RFM0wyem5ieTFheGFWUmU0bE5EeGpVell4RTZJcFktUE44bDFHcmV0b3BiOWxmTFFRLWtVUTBlcjE1MVVsVG9UOXR1VXpUcG1xclk?oc=5)
-
-2026-12-16 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpBem1Ra2VCblpxRWRZcTF3V0dSTjlUQzlLV2pGSHFJRE5SUUkxRHVjTjQzX1NPRF9mSFJYcmh6Y2xnbk4wOWNHOEhFRXI2QjM1N3N4VnFHSzJoS1RFM0wyem5ieTFheGFWUmU0bE5EeGpVell4RTZJcFktUE44bDFHcmV0b3BiOWxmTFFRLWtVUTBlcjE1MVVsVG9UOXR1VXpUcG1xclk?oc=5)
-
----
-
-### [Seorang lelaki berusia 20 tahun menemui tumor malignan yang jarang ditemui selepas berhari-hari mengalami sakit dada.](https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURnp3bkVtWm03bmVLQUxsblo1RjY5RFZWci1LdU5wa0RQbERBTktBZEQxSWRpY3ZRQ1FENS00ZVFUU2pqWGY5V0ZGRlBxUWZXMUdUVGRvaUR3dzJDdFhvVXhOc2hkQ0lucHlLa0dZS1ZuSzVMSUMtZEtwZkhzdXVoTEk2dzFUMm9zYjlSLVRGR1RhanJBYVlTNGFLdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">tumor malignan</span>
-
-<span class="news-basis">Kaitan: “tumor malignan” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPUmVURnp3bkVtWm03bmVLQUxsblo1RjY5RFZWci1LdU5wa0RQbERBTktBZEQxSWRpY3ZRQ1FENS00ZVFUU2pqWGY5V0ZGRlBxUWZXMUdUVGRvaUR3dzJDdFhvVXhOc2hkQ0lucHlLa0dZS1ZuSzVMSUMtZEtwZkhzdXVoTEk2dzFUMm9zYjlSLVRGR1RhanJBYVlTNGFLdw?oc=5)
-
----
-
-### [Kumpulan darah dengan risiko tertinggi menghidap kanser](https://news.google.com/rss/articles/CBMidEFVX3lxTFByX0ZZb0Vud21ER2QwTmUtd3Q1M3VGLXJnVGJwYXFtNHVHTDFuNGh3VFJCbG5ST2V6SFFtellpb1dyVTJWUFNIdS04MzVnT1ZwQVEzX29QTHR2cFVjVXBtVlJZY1pBUno3cVhaVkF4THBzSWRH?oc=5)
-
-2026-12-15 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Mieloma sel plasma (plasma cell myeloma)” (L1)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFByX0ZZb0Vud21ER2QwTmUtd3Q1M3VGLXJnVGJwYXFtNHVHTDFuNGh3VFJCbG5ST2V6SFFtellpb1dyVTJWUFNIdS04MzVnT1ZwQVEzX29QTHR2cFVjVXBtVlJZY1pBUno3cVhaVkF4THBzSWRH?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan malaria"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang malaria. 12 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang malaria. 13 berita, 1 ubat berkaitan."
 permalink: /news/malaria/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Berita berkaitan malaria
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan malaria?">
-<strong>malaria</strong> kini mempunyai <strong>12 berita</strong> dan 1 ubat berkaitan.
+<strong>malaria</strong> kini mempunyai <strong>13 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “malaria” dan men
 </ul>
 </div>
 
-## Berita berkaitan (12)
+## Berita berkaitan (13)
 
 ### [Kembali dari Angola selepas empat tahun, pemuda itu dijangkiti malaria yang teruk, dengan tahap parasit mencecah hampir 100,000/mm³ darah.](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2tSM2cwYXJTa0hydEt3M2NuRG0xUzFja3h2SXBZVlE2ZDZjTm9QMi05REFPcXBwOFVabGhEV0ZQaXo1T3ZPSEtMX3I5SUw3OU4yM1FDWF8wQkwzZ3QtdDJNdVRMMC1faEU1UmdYRWJkaUxiaG5mTDdfbGFwd04xMnJNZTVQYTBBbDRSVXF6TEsyQmN2OXpnSDJZVXhIRUNMdkZXdmZYQXpzWTl4ZjVjdXEtd1Z5UTkxNVU2YWN3?oc=5)
 
 2026-12-29
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2tSM2cwYXJTa0hydEt3M2NuRG0xUzFja3h2SXBZVlE2ZDZjTm9QMi05REFPcXBwOFVabGhEV0ZQaXo1T3ZPSEtMX3I5SUw3OU4yM1FDWF8wQkwzZ3QtdDJNdVRMMC1faEU1UmdYRWJkaUxiaG5mTDdfbGFwd04xMnJNZTVQYTBBbDRSVXF6TEsyQmN2OXpnSDJZVXhIRUNMdkZXdmZYQXpzWTl4ZjVjdXEtd1Z5UTkxNVU2YWN3?oc=5)
+
+---
+
+### [Pulang dari Angola, seorang pemuda berada dalam keadaan kritikal dengan hampir 100,000 parasit malaria setiap milimeter persegi.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFlJSld5aFlYaV9jb0RRNEcyTmNlS1R1OE1TNXlnNUNIV0M3QUhyaWFkMG5zSlo4U0lza25VTmJsczU3Tm9sNjMzSll4WG1KWms3RHdoM3JyaFJTVlZSODMxSFpEN1o2cmZtNTVtX1lJbFFTcmt3NXhNZjRmZ1RkNGtmZlVLSHo0YS1xWmhhdHRBMTcxSlQxbHp0NjI5LXNYemNiX3NFdkQ?oc=5)
+
+2026-12-29
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFlJSld5aFlYaV9jb0RRNEcyTmNlS1R1OE1TNXlnNUNIV0M3QUhyaWFkMG5zSlo4U0lza25VTmJsczU3Tm9sNjMzSll4WG1KWms3RHdoM3JyaFJTVlZSODMxSFpEN1o2cmZtNTVtX1lJbFFTcmt3NXhNZjRmZ1RkNGtmZlVLSHo0YS1xWmhhdHRBMTcxSlQxbHp0NjI5LXNYemNiX3NFdkQ?oc=5)
 
 ---
 
