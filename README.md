@@ -24,18 +24,18 @@ Ramalan penggunaan semula ubat untuk ubat yang diluluskan NPRA (Malaysia) menggu
 | **Ubat unik** | 1,061 |
 | **Petunjuk unik** | 17,041 |
 | **Data DDI** | 160,235 |
-| **Sumber FHIR** | 818 MK / 4,573 CUD |
+| **Sumber FHIR** | 781 MK / 4,263 CUD |
 
 ### Taburan tahap bukti
 
 | Tahap bukti | Bilangan laporan | Penerangan |
 |---------|-------|------|
-| **L1** | 14 | Pelbagai RCT Fasa 3 |
+| **L1** | 13 | Pelbagai RCT Fasa 3 |
 | **L2** | 32 | RCT tunggal atau pelbagai Fasa 2 |
-| **L3** | 20 | Kajian pemerhatian |
-| **L4** | 38 | Kajian praklinikal / mekanistik |
-| **L5** | 679 | Ramalan pengkomputeran sahaja |
-| **N/A** | 39 | Kegunaan diketahui sahaja (tiada ramalan baharu) |
+| **L3** | 18 | Kajian pemerhatian |
+| **L4** | 37 | Kajian praklinikal / mekanistik |
+| **L5** | 646 | Ramalan pengkomputeran sahaja |
+| **N/A** | 37 | Kegunaan diketahui sahaja (tiada ramalan baharu) |
 
 ### Mengikut sumber
 
