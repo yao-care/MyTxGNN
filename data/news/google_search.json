@@ -1,69 +1,213 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-31T21:33:34.543984+00:00",
-  "count": 0,
+  "fetched_at": "2027-01-01T02:07:12.768031+00:00",
+  "count": 11,
   "queries": [
-    "panau",
-    "panuveitis",
-    "papilitis optik",
-    "paranasal sinus neoplasm",
-    "paratifoid",
-    "payudara fibrosistik",
-    "pembesaran prostat benigna",
-    "pemisahan vitreus",
-    "pendarahan dalam otak",
-    "pendarahan intraserebrum",
-    "pendarahan varis esofagus",
-    "penyakit Addison",
-    "penyakit Dupuytren",
-    "penyakit Hansen",
-    "penyakit Kummell",
-    "penyakit Ledderhose",
-    "penyakit Lyme",
-    "penyakit Paget tulang",
-    "penyakit Raynaud",
-    "penyakit arteri periferi",
-    "penyakit autoimun sistem saraf periferi",
-    "penyakit buah pinggang diabetik",
-    "penyakit gout",
-    "penyakit hemolitik bayi baru lahir",
-    "penyakit hidatid",
-    "penyakit hutan Kyasanur",
-    "penyakit iatrogenik",
-    "penyakit jantung",
-    "penyakit jantung koronari",
-    "penyakit kaki gajah",
-    "penyakit kawasan orbit",
-    "penyakit meningokokus",
-    "penyakit paru-paru obstruktif",
-    "penyakit pendarahan bayi baru lahir",
-    "penyakit perut",
-    "penyakit rongga hidung",
-    "penyakit salur darah",
-    "penyakit serebrovaskular",
-    "penyakit tulang belakang",
-    "penyakit ulser peptik",
-    "penyakit urat vena",
-    "penyakit vaskular",
-    "penyakit vaskular periferi",
-    "penyakit vena",
-    "penyakit veno-oklusif hati",
-    "penyakit von Willebrand jenis platelet",
-    "penyakit von Willebrand palsu",
-    "penyalahgunaan barbiturat",
-    "penyalahgunaan halusinogen",
-    "penyempitan arteri koronari",
-    "perforasi ulser peptik",
-    "pergantungan nikotin",
-    "perikoronitis",
-    "pielitis",
-    "pielonefritis",
-    "pielonefritis xantogranulomatosa",
-    "pilorospasma",
-    "pitiriasis versikolor",
-    "plag septisemik",
-    "platelet rendah"
+    "Kekurangan protrombin kongenital",
+    "Keratitis pendedahan",
+    "Keratokonjunktivitis epitelium berbintik",
+    "Keratokonjunktivitis epitelium berpunktum",
+    "Keratosis seborea",
+    "Koarktasi aorta atipikal",
+    "Kolangitis sklerosis",
+    "Konjunktivitis",
+    "Konjunktivitis berjangkit akut",
+    "Konjunktivitis papilari",
+    "Konjunktivitis rosasea",
+    "Kurap badan",
+    "Kusta",
+    "Laringitis",
+    "Leukemia mieloid",
+    "Limfoma folikular",
+    "Limfoma paru-paru primer",
+    "Limfoma sel mantel",
+    "Limfoma sel-T kutaneus primer",
+    "Lipoma kolon",
+    "Liposarkoma",
+    "Malaria Plasmodium falciparum",
+    "Malformasi aorta",
+    "Malformasi arteriovenus pulmonari",
+    "Malformasi esofagus bukan sindrom",
+    "Malformasi esofagus bukan sindromik",
+    "Mania gangguan afektif bipolar",
+    "Mastositoma ekstrakutaneus",
+    "Mesotelioma pleura malignan",
+    "Miasis",
+    "Mieloma sel plasma",
+    "Migrain dengan aura batang otak",
+    "Miopati distal jenis Tateyama",
+    "Miopati visera familial",
+    "Miopati viseral keluarga",
+    "Myeloma sel plasma",
+    "Neoplasma cauda equina",
+    "Neoplasma epiglotis",
+    "Neoplasma kolon",
+    "Neoplasma mieloproliferatif",
+    "Neoplasma pra-malignan",
+    "Neoplasma saluran aerodigestif atas",
+    "Neoplasma saraf trigeminal",
+    "Neoplasma sel B",
+    "Opsismodisplasia",
+    "Osteoartritis",
+    "Osteoporosis aruhan ubat",
+    "Osteoporosis pascamenopaus",
+    "Otitis media berjangkit",
+    "POTS",
+    "PRES",
+    "Pankreatitis",
+    "Pelekatan vitreus",
+    "Penyakit Crohn usus kecil",
+    "Penyakit Paget payudara",
+    "Penyakit arteri koronari",
+    "Penyakit berjangkit ektotriks",
+    "Penyakit buah pinggang hipertensi malignan",
+    "Penyakit buah pinggang hipertensif malignan",
+    "Penyakit esofagus"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 1,
+  "news": [
+    {
+      "id": "4c56d1411f81",
+      "title": "Wartawan derita penyakit CML terima sumbangan Tabung Kasih@HAWANA - Malaysia Tribune",
+      "published": "2026-12-30T08:37:45+00:00",
+      "summary": "Wartawan derita penyakit CML terima sumbangan Tabung Kasih@HAWANA&nbsp;&nbsp;Malaysia Tribune",
+      "sources": [
+        {
+          "name": "Malaysia Tribune",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPejdlNVl5Umxtc09fWXB5YXMzYndkajl1RHN5ZkxtUi1NdzZudzRNdXUxS3F1dm1OQ3FBbjhzOFZfWjZ5UXpjRE95XzBCT3psYy1nN3N1emd4N0ZxZ2pYVUtJZ1UyRmMzZGh5c1l4TXltM0FWWW9ZdE52MVFPN2hqS1c5eWdtMnVsSGQwVVZsQmhCSWRBNlhwNFVn?oc=5"
+        }
+      ],
+      "query": "Leukemia mieloid"
+    },
+    {
+      "id": "6f66ccf98fb1",
+      "title": "Krismas ini, Zuliana hanya mahu lebih masa bersama anak - Free Malaysia Today",
+      "published": "2026-12-27T07:00:00+00:00",
+      "summary": "Krismas ini, Zuliana hanya mahu lebih masa bersama anak&nbsp;&nbsp;Free Malaysia Today",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTGNiMDk1eEpvaXNQYjNRQ0NsYkNtdFIzVjRWUWdsVGZlQTMxdWlscDhMOEhpWU5sTERxNFdaN0lzZEhKaWdaNlkxa190Z2ZySFJiV213a0RDbm1XTW12WkFRRkRibExuQ0ZrdW4tRFNPYVExaVRUZEpIVXM2ZVN6R3NXRjUybXpSemxSZEJlUjlndDlwbzJ2NF9UV29YNVpXNXFfMVVvaGZzeldNS1I4YTBPUjItTGppbmNydWc4YUdIUQ?oc=5"
+        }
+      ],
+      "query": "Leukemia mieloid"
+    },
+    {
+      "id": "e77aee4a7295",
+      "title": "Kembali dari Angola selepas empat tahun, pemuda itu dijangkiti malaria yang teruk, dengan tahap parasit mencecah hampir 100,000/mm³ darah. - Vietnam.vn",
+      "published": "2026-12-29T17:43:58+00:00",
+      "summary": "Kembali dari Angola selepas empat tahun, pemuda itu dijangkiti malaria yang teruk, dengan tahap parasit mencecah hampir 100,000/mm³ darah.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2tSM2cwYXJTa0hydEt3M2NuRG0xUzFja3h2SXBZVlE2ZDZjTm9QMi05REFPcXBwOFVabGhEV0ZQaXo1T3ZPSEtMX3I5SUw3OU4yM1FDWF8wQkwzZ3QtdDJNdVRMMC1faEU1UmdYRWJkaUxiaG5mTDdfbGFwd04xMnJNZTVQYTBBbDRSVXF6TEsyQmN2OXpnSDJZVXhIRUNMdkZXdmZYQXpzWTl4ZjVjdXEtd1Z5UTkxNVU2YWN3?oc=5"
+        }
+      ],
+      "query": "Malaria Plasmodium falciparum"
+    },
+    {
+      "id": "00574a5c02a9",
+      "title": "Pulang dari Angola, seorang pemuda berada dalam keadaan kritikal dengan hampir 100,000 parasit malaria setiap milimeter persegi. - Vietnam.vn",
+      "published": "2026-12-29T08:00:00+00:00",
+      "summary": "Pulang dari Angola, seorang pemuda berada dalam keadaan kritikal dengan hampir 100,000 parasit malaria setiap milimeter persegi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFlJSld5aFlYaV9jb0RRNEcyTmNlS1R1OE1TNXlnNUNIV0M3QUhyaWFkMG5zSlo4U0lza25VTmJsczU3Tm9sNjMzSll4WG1KWms3RHdoM3JyaFJTVlZSODMxSFpEN1o2cmZtNTVtX1lJbFFTcmt3NXhNZjRmZ1RkNGtmZlVLSHo0YS1xWmhhdHRBMTcxSlQxbHp0NjI5LXNYemNiX3NFdkQ?oc=5"
+        }
+      ],
+      "query": "Malaria Plasmodium falciparum"
+    },
+    {
+      "id": "99815323018d",
+      "title": "Membuka jalan baharu untuk pembangunan pelancongan perubatan di ibu kota. - Vietnam.vn",
+      "published": "2026-12-29T13:05:02+00:00",
+      "summary": "Membuka jalan baharu untuk pembangunan pelancongan perubatan di ibu kota.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OWW5XTU5sb2Z6RkpXNGFHSHl4OVFuYzRyS2IxV3c2VGc1OFh1Z3UwZlg2MmV2OFBkVENfOUxYN2h3RmJ0VW5JTEZfVVI2dER1MWdqRTlnTDYyOWEybUtPYU9HcU9lWUlPQTNqOVo0X3ZkTG9YLXlXdHNrdXlGQQ?oc=5"
+        }
+      ],
+      "query": "Osteoartritis"
+    },
+    {
+      "id": "ee4b119bc8c6",
+      "title": "Zhenneng Marks 40 Years of Cookware Manufacturing, Bringing Custom Product Development to Global Brands - Kosmo Online",
+      "published": "2026-12-31T06:00:00+00:00",
+      "summary": "Zhenneng Marks 40 Years of Cookware Manufacturing, Bringing Custom Product Development to Global Brands&nbsp;&nbsp;Kosmo Online",
+      "sources": [
+        {
+          "name": "Kosmo Online",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMlRhRVlvUnFYbDBQQXhsSWpaTHNyQjRyVE5udUtuSm5Ha1ZZeW5iRmFMVmJKLXBwbVhMVEM4eWF4dDZoZEI1dlBtaFduLVktUHJzbUVpNXNXN3ZWV2RfckRiS0huZ2NOUU9EV1hlQU9IdFNYZlVWbWJuNktvMDdDWWhxd0w2RVJfOFB0YlA2RHloRW9LSXB2N25nci1pOUJUWElSbDZVYkZLaW0wUTQ1R1JQSTNwM0lXdXRRMTdRNWE0NHVlNENUMDUxem1fNHh1em9EM09B?oc=5"
+        }
+      ],
+      "query": "POTS"
+    },
+    {
+      "id": "0bad27571545",
+      "title": "CGTN: Delivering For the People: How China Puts Governance Performance To The Test - Bernama",
+      "published": "2026-12-28T04:39:52+00:00",
+      "summary": "CGTN: Delivering For the People: How China Puts Governance Performance To The Test&nbsp;&nbsp;Bernama",
+      "sources": [
+        {
+          "name": "Bernama",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pajFpZ1hxSmNIOURBNl92bEVfRjZoaEktYTJQN3BvNjlEMGpJVDA4ZVRuc2VaZ2w3aV81cXlSamYwbW1kYnV5UFo3dlA0ZDFGbW1vWnNUOTU5Q3c5aVRBWGJB?oc=5"
+        }
+      ],
+      "query": "POTS"
+    },
+    {
+      "id": "fe62f03614e9",
+      "title": "Muzik di telefon bimbit: Daripada lagu majalah hingga penstriman - Letem světem Applem",
+      "published": "2026-12-30T15:02:12+00:00",
+      "summary": "Muzik di telefon bimbit: Daripada lagu majalah hingga penstriman&nbsp;&nbsp;Letem světem Applem",
+      "sources": [
+        {
+          "name": "Letem světem Applem",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZmRNQ1pGd3h2QmpWbTc3aU5LTEU0YmVvX1pYZzQzQjJLRGFfcE1nY29jdXhRRzBmcDNvSFJUUjZINzNaRzhFT1dSWWFUZ2RFdnZSZGVkU1NOR2JfYmtjR1V0TmtqeEh2SjFSLWlqNDVrX05wQ2c2dWhCSGM5TWI5UU41YlUwTFphemVCVmx3TTk1UUg4aGNFdjc2cWY3OE9xeHZGdUtCSTJpZjdibFdKNWFTQnFPZzU2S1ZSQXh1UHgyYl9zSkJycGdIQjZIbVVqYWNJTEJTSHI0Y0RfWkdHVENaMHg?oc=5"
+        }
+      ],
+      "query": "PRES"
+    },
+    {
+      "id": "c730e1bf7c30",
+      "title": "Infarksi miokardium pada usia 41 tahun: Risiko daripada dislipidemia sering diabaikan. - Vietnam.vn",
+      "published": "2026-12-30T16:18:14+00:00",
+      "summary": "Infarksi miokardium pada usia 41 tahun: Risiko daripada dislipidemia sering diabaikan.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTFHZGVSSDlwYnBvUmlIQ0FvOFAwNnBveV9OTTJla0Y2eDZ6N2M0LXZpX01IWjV5VGdyaDZLVWV3a2xLLXJxOUdzcVpHQmtUMjNiQ1JITmxTXzh4bDRCODFCdEtpTmZuNXR5V0pNNzljN2x5U2xvemJGVklkcWdFV25KYlRwRExxUEQ4RTBZMUg2a3k5ZTVV?oc=5"
+        }
+      ],
+      "query": "Penyakit arteri koronari"
+    },
+    {
+      "id": "426772d0c9c6",
+      "title": "Abbott bekerjasama dengan doktor Vietnam untuk mengaplikasikan teknologi canggih dalam rawatan kardiovaskular. - Vietnam.vn",
+      "published": "2026-12-30T15:42:34+00:00",
+      "summary": "Abbott bekerjasama dengan doktor Vietnam untuk mengaplikasikan teknologi canggih dalam rawatan kardiovaskular.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdEtfcndXbXctX0R0LVdVc1VfSklBLWpvRWNxVHRTRnIwdnhrZ0M1SnV0aFg5VjlMTjJDMTJqT3FPcUFtYnRzbE1ua3ctcld3clFXTjZMb3lPeFhwckVwUFJHM3c4T0EzZGVScjdRTWUybENHUE9weFowZ0x6TW1PaVZrODlMYnBBdUxyZGlKMmZUQXhJTXFKbGZzejBDSWxtZWlCU0huVmxrSU9DelpfY1Z6TmJBVzQ?oc=5"
+        }
+      ],
+      "query": "Penyakit arteri koronari"
+    },
+    {
+      "id": "6c4924b4d993",
+      "title": "Mengapakah terdapat lebih ramai warga emas yang bersenam berbanding orang muda di taman-taman di Bandar Raya Ho Chi Minh? - Vietnam.vn",
+      "published": "2026-12-30T05:23:33+00:00",
+      "summary": "Mengapakah terdapat lebih ramai warga emas yang bersenam berbanding orang muda di taman-taman di Bandar Raya Ho Chi Minh?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWkxQV9ibXRDem53Q2lFWUxzdUlLNWNzenJBTExla2lWZkpLdXdYMWxPRFJoTmdEY0NkcGtTUHhOaGt5SHpPMEFjbmdLYzRMVEpMSjZRMXBTanN5R0xhWWtOMy1jcmdtYnhjSEUzVWxTRnRfRThCdEdpbUMxWGNFMDdPMHByTER3QTEzQmM0MlNMdXVRcXVYU1RYLVdqeDh2RndZ?oc=5"
+        }
+      ],
+      "query": "Penyakit arteri koronari"
+    }
+  ]
 }
