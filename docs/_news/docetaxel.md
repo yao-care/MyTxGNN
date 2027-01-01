@@ -41,6 +41,76 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Docetaxel dengan berita kesih
 
 ## Berita berkaitan (50)
 
+### [Ketepi rasa malu cari dana rawat bapa derita kanser - Harian Metro](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUHlwaWRvQzh0VHBMQ3lUUmdiOHhWeU9oUTkwV2dhQ2hQQ19vd3JNdmJveEI2c0IwR1FJUVBKaWlNTl9wOTlqOUxFOVdCMGlzUGFIaS1HbzlDX0tJZGJ6ODRuMDA4MWpUNzB4S2tqZmZiMUkyY0FHcnFQUWxHcURHdERxR0tVdWFMYWo0NllXclhfc1RmVjhyUGdRRTFjY1BHcnRLY9IBqgFBVV95cUxNMWY3bjB6clRVLVQyaEpWTWxLSkFRSEVuRDZPMTZWVGR6Z3Q3eE1ya21aMXNtYlgwR2dqc1V6RXI2UWVfWmpyN2RId0laVDlRQkZDeExwVFM1VGIyTVF0Rk5GTFMwQXJlMjVhZ1ZvczhHeDdhalRpMWlrWjZfTDBoUGdiZjhKQXNVOE5CbWd4VVRabUIwMlh5T19iY3FOeE9seDV0ZW4zenoxUQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUHlwaWRvQzh0VHBMQ3lUUmdiOHhWeU9oUTkwV2dhQ2hQQ19vd3JNdmJveEI2c0IwR1FJUVBKaWlNTl9wOTlqOUxFOVdCMGlzUGFIaS1HbzlDX0tJZGJ6ODRuMDA4MWpUNzB4S2tqZmZiMUkyY0FHcnFQUWxHcURHdERxR0tVdWFMYWo0NllXclhfc1RmVjhyUGdRRTFjY1BHcnRLY9IBqgFBVV95cUxNMWY3bjB6clRVLVQyaEpWTWxLSkFRSEVuRDZPMTZWVGR6Z3Q3eE1ya21aMXNtYlgwR2dqc1V6RXI2UWVfWmpyN2RId0laVDlRQkZDeExwVFM1VGIyTVF0Rk5GTFMwQXJlMjVhZ1ZvczhHeDdhalRpMWlrWjZfTDBoUGdiZjhKQXNVOE5CbWd4VVRabUIwMlh5T19iY3FOeE9seDV0ZW4zenoxUQ?oc=5)
+
+---
+
+### [Arahan untuk membangunkan vaksin bagi mencegah kanser kolorektal.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYnFzLUV2anQteHNEeHFYZDR6ZVl5b0JHeTVNMWxEVWlHZ3JDdWltVENYYmdQQ2pQbThsR3lUS1pCdzY3dlpKUjRtOXNZakdjdk9sXzhWOGxrb3ZEbHZYcmltMW5DMldxaGlOcjlXX18zZkRHVEdLbi11c2R4MlRIN1VsUE16QQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYnFzLUV2anQteHNEeHFYZDR6ZVl5b0JHeTVNMWxEVWlHZ3JDdWltVENYYmdQQ2pQbThsR3lUS1pCdzY3dlpKUjRtOXNZakdjdk9sXzhWOGxrb3ZEbHZYcmltMW5DMldxaGlOcjlXX18zZkRHVEdLbi11c2R4MlRIN1VsUE16QQ?oc=5)
+
+---
+
+### [Membangunkan vaksin terhadap H. pylori untuk mencegah kanser perut.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQdDFLRFRFd0hrSDNsYzQ4VjdwN1hlN3FBeGhtWUdoVUFKN0k0VEx5QlpQbzhlQ1hqV3oxb3RSSHEzLWlrQld2b3ZhOXlNTEJpM1JOUkhWclZobnQ3MDg1UEx2ZG5FRnZMUmxqU0pCWkc4cXNuQzlmb3E3dzNZcm1lS3NMclA0dw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQdDFLRFRFd0hrSDNsYzQ4VjdwN1hlN3FBeGhtWUdoVUFKN0k0VEx5QlpQbzhlQ1hqV3oxb3RSSHEzLWlrQld2b3ZhOXlNTEJpM1JOUkhWclZobnQ3MDg1UEx2ZG5FRnZMUmxqU0pCWkc4cXNuQzlmb3E3dzNZcm1lS3NMclA0dw?oc=5)
+
+---
+
+### [Kaedah baharu untuk diagnosis kanser awal](https://news.google.com/rss/articles/CBMieEFVX3lxTE9td2FvLU13bm5IRXZ3dWVTY0pDTU8tdUVlN01UZ1FiTXRUVDJ0WF9zSXZhSTZkREEwaUQ0RFozYlJ4QkRxUVI1XzFCOGUwbG9WcHVydTZwaTlxaWdXcUNDS1BMbjU5NjZObWQ0YTJtZXc4WHkybmpCNA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE9td2FvLU13bm5IRXZ3dWVTY0pDTU8tdUVlN01UZ1FiTXRUVDJ0WF9zSXZhSTZkREEwaUQ0RFozYlJ4QkRxUVI1XzFCOGUwbG9WcHVydTZwaTlxaWdXcUNDS1BMbjU5NjZObWQ0YTJtZXc4WHkybmpCNA?oc=5)
+
+---
+
+### [Hospital Besar Dong Thap berjaya menjalankan pembedahan ke atas satu kes kanser saluran hempedu menggunakan teknik pankreatodunektomi.](https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGxoOXJzdEhsN1JMQ2ZxaXNlaVpqT1N5N1pIOGNrRHBaVVZBZmd0SXBVOG1aVlZobjRWeV9meG5HN0tkdTdPeEQxakhLZ3Y4bEk1NUQ5UXRoYURkNmFnLXFNaUtONHg1SU1qWHBkaS1fdTdvVHdnZUdQaGZWZlluRlp5cl9nd1JKbzFvRldoOGtHSzdfc09KbjhYcGQzUHpkWU5BNWx1NUV1TXphYUcyTWFIMlVPalNJUW94YnlndWNYSVZ2?oc=5)
+
+2026-12-31 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGxoOXJzdEhsN1JMQ2ZxaXNlaVpqT1N5N1pIOGNrRHBaVVZBZmd0SXBVOG1aVlZobjRWeV9meG5HN0tkdTdPeEQxakhLZ3Y4bEk1NUQ5UXRoYURkNmFnLXFNaUtONHg1SU1qWHBkaS1fdTdvVHdnZUdQaGZWZlluRlp5cl9nd1JKbzFvRldoOGtHSzdfc09KbjhYcGQzUHpkWU5BNWx1NUV1TXphYUcyTWFIMlVPalNJUW94YnlndWNYSVZ2?oc=5)
+
+---
+
+### [Seorang wanita berusia 51 tahun menerima hasil yang tidak dijangka selepas makan bawang putih mentah selama enam bulan untuk melawan kanser.](https://news.google.com/rss/articles/CBMirgFBVV95cUxONkM5aWtPSWotRkJxcWJBeDRiTkhZX2xQaFlLSGZmMHdPOHdDdUJrWWhmRjNVUVBLS3NSak94V2FzTlFyQV9pSHVPMGJXSW1yeVZUN0RtU2ctRWFybDBvU1pxWmtpLWk4WmxIMWFQcGpSb0FXSDlmZkRQTnA0cDJuaDR2Zm5NSWU1LTVaUXBsclpGbm04d3kta3A1emNhRzhPajg1TkFCb01qWm5NVXc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxONkM5aWtPSWotRkJxcWJBeDRiTkhZX2xQaFlLSGZmMHdPOHdDdUJrWWhmRjNVUVBLS3NSak94V2FzTlFyQV9pSHVPMGJXSW1yeVZUN0RtU2ctRWFybDBvU1pxWmtpLWk4WmxIMWFQcGpSb0FXSDlmZkRQTnA0cDJuaDR2Zm5NSWU1LTVaUXBsclpGbm04d3kta3A1emNhRzhPajg1TkFCb01qWm5NVXc?oc=5)
+
+---
+
+### [Makan dan menjalani kehidupan normal: Penemuan polip yang tidak dijangka yang disyaki sebagai kanser invasif](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTWE2ODhHS2pSUnNuRGpSa2k0azFRa1FrSkFUTEZoaVBvWHhPOWZmSUhJVFNaV3BLUlNWdW01Zmc2eWlmekV3eDd3bXFLaXh6bXJWM0VmSXlWdndBNngydzFyNXRQTEFkTWVURFVtcXpPNVdaMGZ5WFZfMEVibDBZVDFDcmVTVkItVjRVSjBqUU1iTm5fb3VRdDB0LWIxZ1VvLUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTWE2ODhHS2pSUnNuRGpSa2k0azFRa1FrSkFUTEZoaVBvWHhPOWZmSUhJVFNaV3BLUlNWdW01Zmc2eWlmekV3eDd3bXFLaXh6bXJWM0VmSXlWdndBNngydzFyNXRQTEFkTWVURFVtcXpPNVdaMGZ5WFZfMEVibDBZVDFDcmVTVkItVjRVSjBqUU1iTm5fb3VRdDB0LWIxZ1VvLUE?oc=5)
+
+---
+
 ### [Seorang lelaki perasan simptom-simptom luar biasa pada bahagian kemaluannya lalu pergi menjalani pemeriksaan kesihatan, dan mendapati dia menghidap kanser.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNbjFlMEpDRk9JNUZDYTA4ejYyQl9tazVnRFhpWHJXR1RiemRzZmJnME5wbkxrQVBQb1NRZXlVTnBRV2hBeHdvWmZETlZKY3o2TEFHZUxJVnN0TGR4MkdOTlFnYkctNkRpd25RV29lMWI1WXhEMzRqRmFkakRRaThSdWE3TDlzZXh0QmcxX0UydG1qRm0wd3c?oc=5)
 
 2026-12-30 <span class="news-indication-tag">kanser</span>
@@ -468,76 +538,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFdqN2
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG9UdWlJSS1iZzhfYVd5LWxGdVhGUm1LMWN4dXFNWV80bFh4eGJhRmJITUgwbkt4bUNEd1ZRUUowNVNPbzZDeE4wVEljZTJMZjVUVm15SHBPLTA3ZWhxYVhqS1VpazYzNWROV1VzUDNvUW4zQWo4b1RMclpKMDhLaGg1aXp2a3lta0t3ZmtvSU8?oc=5)
-
----
-
-### [Sebanyak 2,010 pemeriksaan kanser percuma telah diberikan kepada wanita dalam keadaan sukar.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNN2hGT0Vfd0JwRDg2MnZKYlBZSzRFTjdMdHRHQ2RvQUFQdURkT0ZDX0MzUUxiQ0lmMlAtMEVBU2FPVHFZV2MwOGp5ZGswcEhzeE1DUnV1X09LaUdqbnU5Q1llTTZCLUZFeFVQTFVOZjNpZnI5T2YtcUJDb1hoazVEeUlBbTNmQURqSklLa2o1YVdjbjhVV0tOSWxVV2h1eklnN0E?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNN2hGT0Vfd0JwRDg2MnZKYlBZSzRFTjdMdHRHQ2RvQUFQdURkT0ZDX0MzUUxiQ0lmMlAtMEVBU2FPVHFZV2MwOGp5ZGswcEhzeE1DUnV1X09LaUdqbnU5Q1llTTZCLUZFeFVQTFVOZjNpZnI5T2YtcUJDb1hoazVEeUlBbTNmQURqSklLa2o1YVdjbjhVV0tOSWxVV2h1eklnN0E?oc=5)
-
----
-
-### [Menyahkod mekanisme rintangan anti-hormon: Arah rawatan baharu untuk kanser payudara peringkat lanjut.](https://news.google.com/rss/articles/CBMingFBVV95cUxObUVXbTFORDE5N25mRmpJUTQtMGgzU3h4cmVxOXhEU2JNQ0xpSjdoVUpTR2w0cDRHdkd0RFY4VEFqc0tOUUxxWVpHNWNHcmxnTVVacFlDQkpBNFc1Z2dSQ0N1OG9GQjB4RWFVOWUxYzFlWXktdkpoSGE2bmVKWnMwWUJYLURvWW5hUU9lUFRUQ09vWVhoRmtGMlpRcHF4UQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxObUVXbTFORDE5N25mRmpJUTQtMGgzU3h4cmVxOXhEU2JNQ0xpSjdoVUpTR2w0cDRHdkd0RFY4VEFqc0tOUUxxWVpHNWNHcmxnTVVacFlDQkpBNFc1Z2dSQ0N1OG9GQjB4RWFVOWUxYzFlWXktdkpoSGE2bmVKWnMwWUJYLURvWW5hUU9lUFRUQ09vWVhoRmtGMlpRcHF4UQ?oc=5)
-
----
-
-### [Menderma lebih 2,210 saringan kanser kepada wanita yang kurang bernasib baik.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzdFUTUtZjYtOWJaQlBwWlUzOTJmZ25aMHE0MkIxLWpVTmtzV3piVVNtM1FHWnJ2Y3V6VGIteWstLS1CbzkwQmNxcHNUMWptajAxQVFxN0pzaWJTRXJFcmJxMlhNOVFFUU5pSXBRNnlTb1F5aEF1azd5aDBRa2Y4MDFFWUhKeWNQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzdFUTUtZjYtOWJaQlBwWlUzOTJmZ25aMHE0MkIxLWpVTmtzV3piVVNtM1FHWnJ2Y3V6VGIteWstLS1CbzkwQmNxcHNUMWptajAxQVFxN0pzaWJTRXJFcmJxMlhNOVFFUU5pSXBRNnlTb1F5aEF1azd5aDBRa2Y4MDFFWUhKeWNQ?oc=5)
-
----
-
-### [Hospital Gia An 115 menandatangani perjanjian dengan Siemens Healthineers, mengembangkan kapasitinya untuk rawatan kanser peringkat lanjut.](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVZSVDhpTmtCeFlUanNJbjNKYXh3MmJnZXJxRTNEWFdyQTI5NzVJcncwUzFEZGVBWEI5dmplMkMwT2N6QmRNSUVIbDFYMzJqeUtIOHhtVkt2RFZsdkNkbUhhYzBhM29CWkJJaWVMTGFGdHlKNENNNmh4ZzhBR1hwQml2WkZsczZmbUtrUEcySXJSc05JLW5sZURDekN1S0oyNENjbVgtUzc3QkZfQUlqa1RFd0twMHhkQTJGMWkzMXpDdw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVZSVDhpTmtCeFlUanNJbjNKYXh3MmJnZXJxRTNEWFdyQTI5NzVJcncwUzFEZGVBWEI5dmplMkMwT2N6QmRNSUVIbDFYMzJqeUtIOHhtVkt2RFZsdkNkbUhhYzBhM29CWkJJaWVMTGFGdHlKNENNNmh4ZzhBR1hwQml2WkZsczZmbUtrUEcySXJSc05JLW5sZURDekN1S0oyNENjbVgtUzc3QkZfQUlqa1RFd0twMHhkQTJGMWkzMXpDdw?oc=5)
-
----
-
-### [Kanser hati boleh berkembang walaupun tanpa sirosis; jangan leka jika anda membawa virus hepatitis B.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">kanser</span> <span class="news-indication-tag">hepatitis B</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjBUbXR2NUlhQ2NadThqMnVGN3htZHRrYVowMDNkZ1NlYWQzUXdLN2cwdElNTmxOT0VETF9qS0FtbFp5QlN3cFJyWmtYVjlIOHZ4VzVYYzBOQ0ZYLUtOcUU0U2JiYXVUQzBwQm1NMlFZWnNVTlJjbmM1VnVOOXA1eFY1S3BsUDhyS0U4VjRXRGFYclUxU0VfZTdXdWRtMHc?oc=5)
-
----
-
-### [Suara serak yang berterusan: Tanda amaran kanser laring.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5)
-
-2026-12-17 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSlVsMFNhNUU1WU1sSzFpSFdNX29FZ25DdUpwdXB0UGhybDlkb0pNMnN1b2JObnhPQXR2QWNfcGNxVl9UX2VnS1VMaGRkeldXaEN4ajFQRnNLQ0h2UHdsQ0NrQnFOaWlZcDlteV9zWHUwb2VnQThpcmpPUFJMRXg2bkJTMy1H?oc=5)
-
----
-
-### [Seorang remaja perempuan berusia 17 tahun telah berjumpa doktor kerana terdapat darah dalam air kencingnya dan terkejut apabila mendapati dia menghidap sejenis kanser buah pinggang yang jarang berlaku.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVlFrVUlnRWxkcF9FeUdtSlFIRzg3aXZBVmpZMjYxZ04yOE1YWmVTbFlFT1FCemNGamZpTExqcmQ3Wl9HQWxteGxvZjQ2NF95aU96d2NDXzlVdU11eHJJUjV0Z3pEOE5mTWp2akEzZVFwaUlLRTRZS19pLTRwSTlVcVFySjJqeEVlLU5FSE9OamJZS0J4WVRaeTUtVFRmcXlLVXAwU1Rublk?oc=5)
-
-2026-12-17 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Sarkoma Ewing (Ewing sarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVlFrVUlnRWxkcF9FeUdtSlFIRzg3aXZBVmpZMjYxZ04yOE1YWmVTbFlFT1FCemNGamZpTExqcmQ3Wl9HQWxteGxvZjQ2NF95aU96d2NDXzlVdU11eHJJUjV0Z3pEOE5mTWp2akEzZVFwaUlLRTRZS19pLTRwSTlVcVFySjJqeEVlLU5FSE9OamJZS0J4WVRaeTUtVFRmcXlLVXAwU1Rublk?oc=5)
 
 ---
 

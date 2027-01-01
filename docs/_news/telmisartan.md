@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Telmisartan. 9 indikasi diramal."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Berita berkaitan Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Telmisartan?">
-<strong>Telmisartan</strong> kini mempunyai <strong>7 berita</strong> dan 9 indikasi diramal.
+<strong>Telmisartan</strong> kini mempunyai <strong>8 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Telmisartan dengan berita kes
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (7)
+## Berita berkaitan (8)
+
+### [Timbalan Pengarah Kardiologi di Hospital Bach Mai memberi amaran tentang bahaya kolesterol darah tinggi.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNczB3MExwcFJSdW9sUnpBakdzd3paMTlxVlFZY2lSTTMtNzNxbEdWYkMtc2lLdWlFN1l0M3lQYVY3dFEzQ2tfcElDZ0s1S2ZkUGRGeWlkaFNTREg2b3VQNm9GSFkwZ2g1YVNsY1BMOVh1ZHFKNnlhS0hqa3c0cWNudEpRRGlsSDZjbnRCb3Q3WnZORU4wZ3c?oc=5)
+
+2026-12-31 <span class="news-indication-tag">darah tinggi</span>
+
+<span class="news-basis">Kaitan: “darah tinggi” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNczB3MExwcFJSdW9sUnpBakdzd3paMTlxVlFZY2lSTTMtNzNxbEdWYkMtc2lLdWlFN1l0M3lQYVY3dFEzQ2tfcElDZ0s1S2ZkUGRGeWlkaFNTREg2b3VQNm9GSFkwZ2g1YVNsY1BMOVh1ZHFKNnlhS0hqa3c0cWNudEpRRGlsSDZjbnRCb3Q3WnZORU4wZ3c?oc=5)
+
+---
 
 ### [Bengkel saintifik "Negeri Batu Berbunga" mengenai diagnosis dan rawatan penyakit serebrovaskular dan strok.](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaElOekJHZVZrRzYtR19RNXdRTjU2U3NlYkhaeGZ2cFNjaWdhdGxFZDh2RlFKQUVMdkwtQ0o1enUtTUVZQS1qTkdEOEpMcVl5TUR4a1BOLWI4S21lVGJIalB0VTJIbzlKUnQzOXNQd3NBN0VtcTJ5NE5KWUM1aFNKTGJXd0pPRXNoNG0yVGhmVjE1YVhMMm9HUWVYRjNFZFVoZDJIazlyajh6TS15WHdPWnFB?oc=5)
 

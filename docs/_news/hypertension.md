@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan hipertensi (hypertension)"
+title: "Berita berkaitan darah tinggi (hypertension)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang hipertensi (hypertension). 6 berita, 4 ubat berkaitan."
+description: "Berita kesihatan tentang darah tinggi (hypertension). 7 berita, 4 ubat berkaitan."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
-# Berita berkaitan hipertensi (hypertension)
+# Berita berkaitan darah tinggi (hypertension)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan hipertensi (hypertension)?">
-<strong>hipertensi (hypertension)</strong> kini mempunyai <strong>6 berita</strong> dan 4 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan darah tinggi (hypertension)?">
+<strong>darah tinggi (hypertension)</strong> kini mempunyai <strong>7 berita</strong> dan 4 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “hipertensi” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “darah tinggi” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “hipertensi” dan 
 </ul>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (7)
+
+### [Timbalan Pengarah Kardiologi di Hospital Bach Mai memberi amaran tentang bahaya kolesterol darah tinggi.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNczB3MExwcFJSdW9sUnpBakdzd3paMTlxVlFZY2lSTTMtNzNxbEdWYkMtc2lLdWlFN1l0M3lQYVY3dFEzQ2tfcElDZ0s1S2ZkUGRGeWlkaFNTREg2b3VQNm9GSFkwZ2g1YVNsY1BMOVh1ZHFKNnlhS0hqa3c0cWNudEpRRGlsSDZjbnRCb3Q3WnZORU4wZ3c?oc=5)
+
+2026-12-31
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNczB3MExwcFJSdW9sUnpBakdzd3paMTlxVlFZY2lSTTMtNzNxbEdWYkMtc2lLdWlFN1l0M3lQYVY3dFEzQ2tfcElDZ0s1S2ZkUGRGeWlkaFNTREg2b3VQNm9GSFkwZ2g1YVNsY1BMOVh1ZHFKNnlhS0hqa3c0cWNudEpRRGlsSDZjbnRCb3Q3WnZORU4wZ3c?oc=5)
+
+---
 
 ### [Hospital Besar Bandar Can Tho melancarkan program untuk mengawal hipertensi dan diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2U4TFN3Z3haNkpBVVVyWHNESVlyQThTbjBXamJHLVF4ZGo2eW5xZk1UcjVtMUVDa25zd0h5UXVzeVRVSkdqeHk1eHd2UndvNlZTYmpGZjBaNVowWnQydmxHMnAxLXFYS1VPeFpIQTRmRVlCM1ZkZjhGNklSRVRNN1dxdTF2RzlRekFwcDJEOU1ZXzhDV0swVzFqOEZ6MWRMbUY4WE50V2ZpZ2pMbHpGa2hDc0UweGZVVWxN?oc=5)
 

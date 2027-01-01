@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Theophylline?">
-<strong>Theophylline</strong> kini mempunyai <strong>6 berita</strong> dan 6 indikasi diramal.
+<strong>Theophylline</strong> kini mempunyai <strong>8 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Theophylline dengan berita ke
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (6)
+## Berita berkaitan (8)
 
 ### [Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5)
 
@@ -50,6 +50,16 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi
 
 ---
 
+### [Sakit dada dan sesak nafas pada usia 65 tahun secara tidak dijangka membawa kepada penemuan duktus arteriosus kongenital.](https://news.google.com/rss/articles/CBMiowFBVV95cUxONVVsMUhXNDFxTW5hV1J3dkp3OUw5TWVoaGFHYjJtQ2JWWUZqNmZzazd3MDhSVHo2S3l0b3BmN2x1U09uVl9Ha25uZVZPMXV2WEtiN3R2Q1Q5c2ZfdzVEQ0JtN21oeVRsdVByeVR3OXA5RnJyMGZDdEcydkNvR3ppV0k4c25aUkwtOHNfakVxeFVxV3FXNjRlX0oyazVKbG9TVnBV?oc=5)
+
+2026-12-31 <span class="news-indication-tag">sesak nafas</span>
+
+<span class="news-basis">Kaitan: “sesak nafas” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxONVVsMUhXNDFxTW5hV1J3dkp3OUw5TWVoaGFHYjJtQ2JWWUZqNmZzazd3MDhSVHo2S3l0b3BmN2x1U09uVl9Ha25uZVZPMXV2WEtiN3R2Q1Q5c2ZfdzVEQ0JtN21oeVRsdVByeVR3OXA5RnJyMGZDdEcydkNvR3ppV0k4c25aUkwtOHNfakVxeFVxV3FXNjRlX0oyazVKbG9TVnBV?oc=5)
+
+---
+
 ### [Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVJUVEhZVWdGR1Z6aUI3WV9tUGVfbmxlZmNjMEUxT21JVzVmaHRtcktUdHVKOHd4azBibmdkTjdGOURXNDh1SFpwYngtVjBMSEk5emVmREFvMk5PXzVXVU4tZzYwa2NRTEhwcWxSNUg5dWlxdnpJdFNUelNCMHNXWEVCVk1IdG93d2RtSEJONnAxTnM0bDVuLXp2bw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">sesak nafas</span>
@@ -57,6 +67,16 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi
 <span class="news-basis">Kaitan: “sesak nafas” → indikasi asal</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVJUVEhZVWdGR1Z6aUI3WV9tUGVfbmxlZmNjMEUxT21JVzVmaHRtcktUdHVKOHd4azBibmdkTjdGOURXNDh1SFpwYngtVjBMSEk5emVmREFvMk5PXzVXVU4tZzYwa2NRTEhwcWxSNUg5dWlxdnpJdFNUelNCMHNXWEVCVk1IdG93d2RtSEJONnAxTnM0bDVuLXp2bw?oc=5)
+
+---
+
+### [Kesakitan dada dan sesak nafas harus diperhatikan pada pesakit yang mengalami kegagalan jantung atau iskemia miokardium, yang meningkatkan syak wasangka terhadap kejutan kardiogenik.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkVLZ3JITkRKeDBMZ1hsYnFTT3JlTXJ5QzFibktGX0UxbHBVSVVwTVppWEVJNWFTNlI0WVpyeW5KY3UyTXRqc1NiYXU2SzVOZ3k3ZmpNMkFGOFRINk9BUG8tenpnWThRcWc3YTQxUDBBMXhMaTcyNlRGQVFUV0JjTS1jS0lKaG1NY0lzSkJDLVhYZWhCUUp5Qw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sesak nafas</span> <span class="news-indication-tag">iskemia miokardium</span>
+
+<span class="news-basis">Kaitan: “sesak nafas” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkVLZ3JITkRKeDBMZ1hsYnFTT3JlTXJ5QzFibktGX0UxbHBVSVVwTVppWEVJNWFTNlI0WVpyeW5KY3UyTXRqc1NiYXU2SzVOZ3k3ZmpNMkFGOFRINk9BUG8tenpnWThRcWc3YTQxUDBBMXhMaTcyNlRGQVFUV0JjTS1jS0lKaG1NY0lzSkJDLVhYZWhCUUp5Qw?oc=5)
 
 ---
 
