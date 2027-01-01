@@ -200,6 +200,9 @@ def records(cfg):
     return d["records"] if isinstance(d, dict) else d
 
 
+T_WITHDRAWN = "快照已經沒有可列的在地事實（本藥在本站資料裡沒有現行有效的登記），區塊撤下。"
+
+
 def is_live(cfg, r):
     return (r.get("action") == "section" and r.get("id", "").startswith(cfg.prefix + "-")
             and r.get("status") not in ("withdrawn", "superseded", "resolved_by_regeneration", "resolved_by_program"))
@@ -284,20 +287,34 @@ def run(cfg, argv=None):
     recs = d["records"] if isinstance(d, dict) else d
     by_file = {r["file"]: r for r in recs if is_live(cfg, r)}
     pages = [(p, t, fm) for p, t, fm in public_pages(cfg.root) if not a.drugs or p.stem in a.drugs]
-    added, updated, skipped = [], 0, 0
+    added, updated, skipped, retired = [], 0, 0, []
     for p, text, fm in pages:
         local = (snap.get(p.stem) or {}).get("local")
         if not local or not rows_of(cfg, local):
             skipped += 1
+            # 2027-01-01 修：快照已經沒有可列的在地事實，這頁的區塊要撤掉。以前只加不改，
+            # 紀錄留著、區塊也留在頁面上，gate 報「在地事實表跟許可證快照不一致（區塊要撤掉）」，
+            # 每週排程因此 exit 4（KrTxGNN pexidartinib 2027-01-01）。標 withdrawn 後 apply 會移除區塊。
+            old = by_file.get(p.name)
+            if a.refresh and old is not None:
+                old["status"] = "withdrawn"
+                old["withdrawn_on"] = a.date
+                old["withdrawn_note"] = T_WITHDRAWN
+                retired.append(p.name)
             continue
         name = front(fm, "title") or p.stem.replace("_", " ")
         old = by_file.get(p.name)
         if old is not None:
             # --refresh：快照的 local 變了、或字樣／欄位寫法改過（markdown 不等於依現行設定重算）就重寫這筆
+            # 2027-01-01 修：比對用的那份要沿用這筆原本的取用日期。原本拿「取用日期＝今天」的版本去比，
+            # 事實一字沒變也永遠判成有變，每週排程會把整站的事實表重寫一遍，停損（exit 3）每週都擋。
             if a.refresh:
-                new = make_record(cfg, p.stem, p.name, name, local, old["before"], a.date)
+                old_acc = ((old.get("sources") or [{}])[0].get("accessed")
+                           or old.get("checked") or a.date)
+                same = make_record(cfg, p.stem, p.name, name, local, old["before"], old_acc)
                 if (old["sources"][0].get("local") != local
-                        or old["markdown"].strip() != new["markdown"].strip()):
+                        or old["markdown"].strip() != same["markdown"].strip()):
+                    new = make_record(cfg, p.stem, p.name, name, local, old["before"], a.date)
                     old.update({k: new[k] for k in ("markdown", "summary", "sources", "checked")})
                     updated += 1
             continue
@@ -306,7 +323,8 @@ def run(cfg, argv=None):
             print(f"  ✗ {p.name}：找不到插入位置", file=sys.stderr)
             continue
         added.append(make_record(cfg, p.stem, p.name, name, local, before, a.date))
-    print(f"公開頁 {len(pages)}；新區塊 {len(added)}；依快照更新 {updated}；沒有可列的在地事實 {skipped}")
+    print(f"公開頁 {len(pages)}；新區塊 {len(added)}；依快照更新 {updated}；"
+          f"撤掉區塊 {len(retired)}；沒有可列的在地事實 {skipped}")
     if a.dry_run:
         return 0
     recs.extend(added)
