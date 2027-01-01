@@ -1,7 +1,132 @@
 {
-  "generated": "2027-01-01T10:13:56.975062+00:00",
-  "count": 307,
+  "generated": "2027-01-01T16:57:14.548863+00:00",
+  "count": 308,
   "news": [
+    {
+      "id": "f0d7b236340d",
+      "title": "Pembedahan untuk membuang 7 batu karang pundi kencing daripada seorang lelaki berusia 76 tahun.",
+      "published": "2026-12-31T09:52:20+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0FOTVJWX3dFVkdnandZUnhfUHl4emZqMDZNSDhRSXBQZzN2RklYWVJEWERTREw3RXJKRkdkNV9KRXB4MTZfRjZQVmNsR1BjdENva1NNTEN0UFFjaWk1OXltZGNYUTRCOUZTTHJIRWFqQmJyc0hRSUgxSDZ5N3dvNmFSUEgtU3dC?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrolithiasis",
+          "keyword": "batu karang",
+          "related_drugs": [
+            {
+              "slug": "lactulose",
+              "name": "Lactulose",
+              "url": "/drugs/lactulose/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ee7f2d2083a",
+      "title": "Barah by Barah (2024)",
+      "published": "2026-12-29T20:09:47+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1U2RVZFNGdMeDVZcVFpWWJYRy05NkRGalNrdXFBSFhNT1Y0TnYxZXNyOE5STnpwWTV0V2NsOHQ2SkNxNkpTZjY3UzYtWE5XdjBEZHREZTduVlN5blltQWlPTWpVcVhhUU1wS2xiTWRsUTB1SVJmWGtsajhpcU15dWg2RnBQa2kxY3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3b0cd42f9c6e",
       "title": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.",
@@ -13556,31 +13681,6 @@
           "name": "common cold",
           "keyword": "selesema",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "dc7de27fc74b",
-      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
-      "published": "2026-12-02T13:31:46+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "Kebimbangan",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
         }
       ]
     },

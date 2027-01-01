@@ -1,8 +1,47 @@
 {
-  "last_updated": "2027-01-01T10:13:56.816792+00:00",
-  "total_count": 334,
-  "matched_count": 307,
+  "last_updated": "2027-01-01T16:57:14.265283+00:00",
+  "total_count": 331,
+  "matched_count": 308,
   "news": [
+    {
+      "id": "4b46183fbebd",
+      "title": "Melaka police check UTeM hostel over drug claims, three students test negative",
+      "published": "2027-01-01T12:02:00+00:00",
+      "summary": "ALOR GAJAH, Jan 1 — Three Universiti Teknikal Malaysia Melaka (UTeM) students tested negative for drugs following inform...",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "71ba8851e08e",
+      "title": "Five suspects, including Indonesian, remanded in Tawau until Jan 7 over drug syndicate using RMAF assets",
+      "published": "2027-01-01T10:15:00+00:00",
+      "summary": "TAWAU, Jan 1 — Five more men, including an Indonesian national, have been remanded for six days until January 7 to assis...",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "link": "https://www.malaymail.com/news/malaysia/2027/01/01/five-suspects-including-indonesian-remanded-in-tawau-until-jan-7-over-drug-syndicate-using-rmaf-assets/249205"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fade7e673ea5",
+      "title": "Isteri dibebani hutang, patah hati ketika dia dan suaminya yang lumpuh menyambut Tet (Tahun Baru Cina) di hospital.",
+      "published": "2027-01-01T09:50:59+00:00",
+      "summary": "Isteri dibebani hutang, patah hati ketika dia dan suaminya yang lumpuh menyambut Tet (Tahun Baru Cina) di hospital.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEpKVWlkdEtGUUk1RHF0aG5pQi1tRkxUcDF4cU5KOWh4TjFyb2syUzAzSTU2LXJNUHNjZXgxNmRLU3lBN0Vkb3MwRnM3c181SjJpN09WcS1ETC1fRHU3ZmZuY19JUXlLaW5LZDBuMUVwWDBKbEN2QlFmVlc4em9IVWpvRDRUZzZKREgzRDgzX2FTSHpO?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "95c5313d2b13",
       "title": "Using military planes to smuggle drugs? Two RMAF officers remanded by MACC",
@@ -17,85 +56,59 @@
       "matched_keywords": []
     },
     {
-      "id": "5bc556dc2cce",
-      "title": "Tahap kolesterol jahat yang tinggi, walaupun tanpa gejala, masih boleh meningkatkan risiko serangan jantung.",
-      "published": "2027-01-01T07:44:49+00:00",
-      "summary": "Tahap kolesterol jahat yang tinggi, walaupun tanpa gejala, masih boleh meningkatkan risiko serangan jantung.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b4f3f2cdd6c2",
+      "title": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun",
+      "published": "2027-01-01T01:20:38+00:00",
+      "summary": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun&nbsp;&nbsp;TRDI.my",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXE1YllMTHg2VE1ESzdwQzJVcG9IRDhSOWRDWk5uNG55Z3VnVXlGSHJ2b0ZES0NDRVlta3lYYld1QkZBUVhyOXhoNUdFUGdYeWd5Zkh0UzFGNGpmRHpWbFQyaUt2T2IycXhYNzdyT1laOWJxX1EwR0hiUzR2TG5LZzNnLTRKck16?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "584310cb54f6",
+      "title": "Apabila amaran perubahan iklim bukan lagi sekadar ramalan.",
+      "published": "2026-12-31T13:33:50+00:00",
+      "summary": "Apabila amaran perubahan iklim bukan lagi sekadar ramalan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnBvVnE5WXg0aTZjWVZYZmZIdjV5akVBSjUxRHhNODhQU1lhX2lTbGMxYWlnOXF3clBzYlV4Zk8tSzRfN0x5MVhRRWt5ZmVmQV9rVjdYR3BtV0VaM2hJY0o3QnZfVWxBLWdBemFlMlJSbE5Ub1dRbXVrQVZJdFFzN3lyWlZwNjl1OV8wNGhfcjhKZk5mLXBqN2U4VmwwYUh6VXdsMw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY3p6djhHRzM4QUVtU2l6cl96eG16QkpCWTdEQTJ6RHY1bnpFb3VKR3RldklueWVyeW5VbDRCUGlDLS1CQ0lHbWhOcWJjQzQwZzRQSHNwcFVXbDBTNHpESkhnczFneFR4WUFjQWhvUkRFeUY5NDFpR2hGM21fZzlmaWxiOVlNSm95?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "a8c1429ecfff",
-      "title": "Piala Dunia: Bekas pemain antarabangsa Jepun Atsuhiro Miura kongsi pengalaman serangan jantung",
-      "published": "2027-01-01T02:33:00+00:00",
-      "summary": "Piala Dunia: Bekas pemain antarabangsa Jepun Atsuhiro Miura kongsi pengalaman serangan jantung&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IM0x6UXRacURWbXZyaFh3c0MxaWJVbjFLZWFZcG02bFNTZmk4Y18yc1NRMXJhVXp6Q3VISlFTQ1AyQWx6VXlvNzlmdGZnRHRDVk9kb1Zrcw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1aa985e24ac1",
-      "title": "Imbas 2026: Deretan Selebriti Tempatan Dan Antarabangsa Yang Pergi",
-      "published": "2026-12-31T16:52:37+00:00",
-      "summary": "Imbas 2026: Deretan Selebriti Tempatan Dan Antarabangsa Yang Pergi&nbsp;&nbsp;Budiey",
-      "sources": [
-        {
-          "name": "Budiey",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQjJ6SzhUWFlUVHJHSXRxRUFZTGlnUjJVUmNlT3Yyd0tPeUt5OGh2UmhrVjcwaEJZWERyOTB5a3pfeTZEeDNyNEkyTU51WmtHbzNfbnpkQ1JiNXRVSktDV2pjX0F3MU1wTkI4eVlBZl8tYkJZbXd5enZ6bWJLSm01X21BR3NCenRkaU5SWGlNaHpVSDA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "be6da6c69f88",
-      "title": "Kanak-kanak meraikan Hari Tahun Baru dalam cuaca sejuk beku; doktor menunjukkan 7 penyakit yang perlu diberi perhatian.",
-      "published": "2026-12-31T12:26:08+00:00",
-      "summary": "Kanak-kanak meraikan Hari Tahun Baru dalam cuaca sejuk beku; doktor menunjukkan 7 penyakit yang perlu diberi perhatian.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f0d7b236340d",
+      "title": "Pembedahan untuk membuang 7 batu karang pundi kencing daripada seorang lelaki berusia 76 tahun.",
+      "published": "2026-12-31T09:52:20+00:00",
+      "summary": "Pembedahan untuk membuang 7 batu karang pundi kencing daripada seorang lelaki berusia 76 tahun.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNblY1VDdfcnZ0bzZ0cWJtUTZ5eDQ5aXVMSE5hdWtndFIzWG5kSzMxVUZyTGNwbkUzdkl1bkZvbW1VUTZGQ1hFQzRnWXFoZ0ZQSVNBV3BLcmIwTVBMM054cjhtaVUyTFdnR2x2anNuYVFjV0NTMkl1cnFEdm02Ykl1OE1paHJRQWNWaERjNE1LbEVKMk9RcUxyT2FLUDI5aHREUGRF?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3b0cd42f9c6e",
-      "title": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.",
-      "published": "2026-12-31T09:52:19+00:00",
-      "summary": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0FOTVJWX3dFVkdnandZUnhfUHl4emZqMDZNSDhRSXBQZzN2RklYWVJEWERTREw3RXJKRkdkNV9KRXB4MTZfRjZQVmNsR1BjdENva1NNTEN0UFFjaWk1OXltZGNYUTRCOUZTTHJIRWFqQmJyc0hRSUgxSDZ5N3dvNmFSUEgtU3dC?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "asthma",
-          "keyword": "asma"
+          "name": "nephrolithiasis",
+          "keyword": "batu karang"
         }
       ]
     },
     {
-      "id": "ccb0f5416c86",
-      "title": "Serangan jantung dalam kalangan warga emas: Walaupun tanpa sakit dada, ia masih boleh menjadi kritikal.",
-      "published": "2026-12-31T09:52:19+00:00",
-      "summary": "Serangan jantung dalam kalangan warga emas: Walaupun tanpa sakit dada, ia masih boleh menjadi kritikal.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3f09a8e0dd06",
+      "title": "Penjagaan kesihatan sejagat: Memberi tumpuan kepada pencegahan penyakit.",
+      "published": "2026-12-31T06:42:16+00:00",
+      "summary": "Penjagaan kesihatan sejagat: Memberi tumpuan kepada pencegahan penyakit.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNkpJNDRXYmplQW5fX3ROUHAtV3drVjlNRm1td25uUVRhZEdaTl9hR25nMk9GcURqQUhjN1JibXFjUW9zTzltVFdrV1dCZldOOUVUSERLLWVrOWRDSmJOU19JSGRoVl8yWWhmVVdfTDVRU04xc3BBaFhWdS1fTFdDRTBicXZFaGY5bHEyZVByN0hRYWc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeTItc2F1bER4SUdnelZOTHdtWUxWSldjMGhhSzg0Zm9TTzFhdGYzdnUyaERpM2Y0bklfLU5zQkhEN0RIT0tVOFVfWmVXd0RPZjF5RGdES0RtS2wtM3RKdTgxdnVaWmtmRFU3RTZBeVFIV3d5cHlEWEN2azlLSllOSQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -112,25 +125,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "62bc51a628ec",
-      "title": "BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema - BERITA Mediacorp",
-      "published": "2026-12-31T04:01:00+00:00",
-      "summary": "BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema&nbsp;&nbsp;BERITA Mediacorp",
-      "sources": [
-        {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpaNWJzYkdUaUhPR0dNRnZsRWt6RUZSb1Z3Q29RLWNCTWliNl9ZdXpjcHV3NmdPTzlEb2Fpc2Z4NUJwTVVOb25HQTkwRmpCM2t2TXVEV0lBWW5rcng2QjJ2NWxybTJGMy1GelFOaG40SlpJV1Q5cWx4OXN3ODJyclcxYUpVY3pHUzhtclRGNzZZOUtNUml5UUN1UEwzODg0S2tYeTJqLTg4NTFpVmVKMDNoa2N0dDRBSEtrdk5n?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "demam selesema"
-        }
-      ]
     },
     {
       "id": "7ee96cdf784f",
@@ -172,49 +166,30 @@
       "matched_keywords": []
     },
     {
-      "id": "a41f479d7d18",
-      "title": "Liga J1: Bekas pemain antarabangsa Jepun dan jurulatih Vissel Kobe, Atsuhiro Miura dibenarkan pulang selepas serangan jantung",
-      "published": "2026-12-31T01:29:00+00:00",
-      "summary": "Liga J1: Bekas pemain antarabangsa Jepun dan jurulatih Vissel Kobe, Atsuhiro Miura dibenarkan pulang selepas serangan jantung&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XcTNqSHN6MTVOQlNmQU1rS2duajl4d0xSRnBLRXpJTGpnbDUwbjlLOHdiS0txeWNKQjZYRm5NZlAzSF9ZeENlV0wybl9qTThtMHhSMWl3dw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c51ff48224af",
-      "title": "Warga emas maut kena serangan jatung ketika berurut",
-      "published": "2026-12-30T14:08:37+00:00",
-      "summary": "Warga emas maut kena serangan jatung ketika berurut&nbsp;&nbsp;Newswav",
+      "id": "469a1f036207",
+      "title": "‘Saya rindu kawan-kawan di sekolah’",
+      "published": "2026-12-30T10:23:16+00:00",
+      "summary": "‘Saya rindu kawan-kawan di sekolah’&nbsp;&nbsp;Newswav",
       "sources": [
         {
           "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakNfd1U5TFloWjhsLTdhUWNCVXUzZ1ZwU2toWnVZVTR1U2dGdF9YX210WHBfNDhNU0ZHeFhzenc1VThIN3NoNXdpWFZoemFvR1hjLUhlQTNlcFVTUTktZ2llQUw3NHg4dm5rd1dFQVI4R0tLdXNrcl9QdS1KZXhxRGZTUXFvRmdWUUFNNWtzcEdqOUxIbzJB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tbURHUFYwTHBURHlwVFVxbjQyeklONEJuc1FoakQyZ21qcUFKX285dlFFV1FUWWJncEY4WVJDTGJQOUYwWXo3T1hvN0R6YWZKZGtSNXBQSjdkZmdsR0NRRDAwdko1NFJwTktlSVRFOWlzNEE2dXAwNzVGSXBrM0E?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "c494771a318e",
-      "title": "Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital.",
-      "published": "2026-12-30T09:46:01+00:00",
-      "summary": "Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital.&nbsp;&nbsp;Vietnam.vn",
+      "id": "72e15797edcb",
+      "title": "Golongan muda sedang membina minat terhadap kajian Sino-Vietnam.",
+      "published": "2026-12-30T09:57:48+00:00",
+      "summary": "Golongan muda sedang membina minat terhadap kajian Sino-Vietnam.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVJUVEhZVWdGR1Z6aUI3WV9tUGVfbmxlZmNjMEUxT21JVzVmaHRtcktUdHVKOHd4azBibmdkTjdGOURXNDh1SFpwYngtVjBMSEk5emVmREFvMk5PXzVXVU4tZzYwa2NRTEhwcWxSNUg5dWlxdnpJdFNUelNCMHNXWEVCVk1IdG93d2RtSEJONnAxTnM0bDVuLXp2bw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzQVVrSzMwa3VQWm1zcVhJNEktN2dEUTFQUFVXSThVeGxySXZEMk9EeHQyS0ZOYWlUbXlteW1iOVdCOXN6SXlRcmM4Z0lHV0x2blBxdWNaSkFIWDVKcUY2UG9vT1lLcUdY?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "sesak nafas"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "ddac5f5b46d7",
@@ -225,19 +200,6 @@
         {
           "name": "CodeBlue (Health News)",
           "link": "https://codeblue.galencentre.org/2026/12/jakim-seeking-agcs-legal-advice-on-female-circumcision/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2981a901703a",
-      "title": "Melindungi kanak-kanak daripada penyakit pernafasan semasa musim sejuk.",
-      "published": "2026-12-30T09:41:41+00:00",
-      "summary": "Melindungi kanak-kanak daripada penyakit pernafasan semasa musim sejuk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PU3E0cHpPWXc2VHIzZnBCang4eHNLS2x2NDdOd2lpc2FIM3ZkRXhtS21VTlRMX2hVZDJmMWJ1WjZPS29heTdrZUNUUTM1UnA3NkhEVERGTWZicVZfcGVXbmg1LTRQREg1M0lsVVdMQl8?oc=5"
         }
       ],
       "matched_keywords": []
@@ -269,19 +231,6 @@
       "matched_keywords": []
     },
     {
-      "id": "f91fd6122079",
-      "title": "MERS-CoV mudah disalah anggap sebagai influenza bermusim; berhati-hatilah dengan risiko komplikasi yang teruk.",
-      "published": "2026-12-30T05:00:15+00:00",
-      "summary": "MERS-CoV mudah disalah anggap sebagai influenza bermusim; berhati-hatilah dengan risiko komplikasi yang teruk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNlMzWHg2U0ZVa0l6bjRPV1NzTDQyLXA1TjF6T1JLN0FNdnVyTy1mWUNqclJta0hWd05OQnNlNF9iOGZaZnRKdzJfRUFaRTVPeGhuZEFsWVRVaVlJSFpOMFlEeHBOWDd4R0dBQ0UyQnktbWNEcVdPZmpmSjVqTHRNWWdGanlMSGNfQWxlVk9TUDdDQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "aba5ef033094",
       "title": "Nearly 2,800 Deaths From Suicide Reported In Malaysia From 2024 To Mid",
       "published": "2026-12-30T04:00:00+00:00",
@@ -308,17 +257,145 @@
       "matched_keywords": []
     },
     {
-      "id": "b9e784a117e7",
-      "title": "Menjadi tua semakin mahal, cukupkah duit KWSP? - Kosmo Online",
-      "published": "2026-12-30T00:00:00+00:00",
-      "summary": "Menjadi tua semakin mahal, cukupkah duit KWSP?&nbsp;&nbsp;Kosmo Online",
+      "id": "8ee7f2d2083a",
+      "title": "Barah by Barah (2024)",
+      "published": "2026-12-29T20:09:47+00:00",
+      "summary": "Barah by Barah (2024)&nbsp;&nbsp;IMDb",
       "sources": [
         {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YWk0xakpJSUNwWkg4cjhXQkdrVWVRc19DSk5XR0czQ1J1eUpEZS1XbTRfNTVZT2Nib284YjRKNUhFNUNLNkJhR2FJVQ?oc=5"
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1U2RVZFNGdMeDVZcVFpWWJYRy05NkRGalNrdXFBSFhNT1Y0TnYxZXNyOE5STnpwWTV0V2NsOHQ2SkNxNkpTZjY3UzYtWE5XdjBEZHREZTduVlN5blltQWlPTWpVcVhhUU1wS2xiTWRsUTB1SVJmWGtsajhpcU15dWg2RnBQa2kxY3c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "barah"
+        }
+      ]
+    },
+    {
+      "id": "d04cc2ceaa5c",
+      "title": "[VIDEO] Disangka Mencarut Ketika ‘Live’ GV, Vince Tampil Beri Penjelasan – ‘Yang K ...",
+      "published": "2026-12-29T08:22:12+00:00",
+      "summary": "[VIDEO] Disangka Mencarut Ketika ‘Live’ GV, Vince Tampil Beri Penjelasan – ‘Yang K ...&nbsp;&nbsp;OHBULAN!",
+      "sources": [
+        {
+          "name": "OHBULAN!",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWJ0U1RyRHhBVktfbU5CVWRHM3BVZW94Y01EMEV3WHo5RDNaMFpQSm91V21PVFlreC1VeWZudUVvX29XRndpaVVyZTBNUHNlaEN1NGE5Rlh6Y2NqWXBFWThjOWpTUVlFcllxWW5VZDBIcEVlOGJJV2VLUnZuSmZjbTRsckZPU2hncXBOay1Sa0ZhTVRGaDljQXFYWlRKbkVCS2hDLUF6ZEZzbjBmRTlmUVhsU2pMUdIBvgFBVV95cUxPMHd3OFQzdU5JVmdfTExJZl8zSGtlUXJZamxpd0hHTkpwc29kS0tLVEw5MmdhendKbk1oTFFET1psRl9hZFM0cm1mQ215M0dYX3hGQ0l3eWluT1AtVzVLTllYdnNBbDBWeFNEa3lOb2lNQ1BPS3dERVZuN0ZrZWdHd0ZXVHlCZkYyemZOdUNXalR4OWs1cnUzNEpMS0ZSeTRXbUk1c0o4c2ZXYWpldDc2ZkE1QzRjWlE1VGZJc1Jn?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "2913d44b0f83",
+      "title": "Chery catat tahun cemerlang, terus utamakan keluarga Malaysia - Berita Harian",
+      "published": "2026-12-29T07:08:27+00:00",
+      "summary": "Chery catat tahun cemerlang, terus utamakan keluarga Malaysia&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSUZVejRXek0tMldHdXJYODZMaGhuZnN2aHhqb21WbV9GZUE2V1l6UW5OcW93S0tBSnZJTmhtSjVmcWY0UG9lTTB1aTVJTndqQWJrR0FJQ0NnNzdfamxxVVdDV3NJM245MUd0WVMwaU9nS2MwRjhQVkpNV2xHQlZpcC1OX3ZoZE41aElleERnTUdfdGlCTkpyZWhGOTF6RHdaMnhyeDhwcGxvcWpLeFYxX0FXY3hWUVpQNXdN0gG7AUFVX3lxTE1JRlV6NFd6TS0yV0d1clg4NkxoaG5mc3ZoeGpvbVZtX0ZlQTZXWXpRbk5xb3dLS0FKdklOaG1KNWZxZjRQb2VNMHVpNUlOd2pBYmtHQUlDQ2c3N19qbHFVV0NXc0kzbjkxR3RZUzBpT2dLYzBGOFBWSk1XbEdCVmlwLU5fdmhkTjVoSWV4RGdNR190aUJOSnJlaEY5MXpEd1oyeHJ4OHBwbG9xakt4VjFfQVdjeFZRWlA1d00?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "99d65a8fc58c",
+      "title": "Boleh Ke Guna Air Banjir Untuk Wuduk? Ini Penjelasan Mufti - Oh! Media",
+      "published": "2026-12-29T04:15:19+00:00",
+      "summary": "Boleh Ke Guna Air Banjir Untuk Wuduk? Ini Penjelasan Mufti&nbsp;&nbsp;Oh! Media",
+      "sources": [
+        {
+          "name": "Oh! Media",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNYTZFaTFsZ1NZOFRwVjRZbThjU0RTUkhxMDlBTERWcVZVTmRZcVhyUnFoTkd3VlpEenNwWTFqSElTTkZqS2ZNQWI0NkhGMVVuVnRFNC1mUlo0SHFTaksyTF9sOHcyZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9168b73942b1",
+      "title": "Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence",
+      "published": "2026-12-29T03:29:20+00:00",
+      "summary": "MMC says its responsibility is to ensure that medical practice is based on scientific evidence, professional ethics, and patient safety, adding that it will discuss the issue of female circumcision with MOH, religious authorities, and other stakeholders. The post Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/female-circumcision-mmc-says-medical-practice-must-follow-scientific-evidence/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7cf51f00a3c5",
+      "title": "Kapal perang AS muncul di luar pantai Cuba.",
+      "published": "2026-12-26T15:18:44+00:00",
+      "summary": "Kapal perang AS muncul di luar pantai Cuba.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NcG1OYWhJc2VIMEg4WUFma1A4S1BCNXZlYzRUTDd0WHlyNnU4NDFQZmNoUUxiLU9aRHpFNE9rVnFmVHdwVUZsMGgweTVXMjRQcUhsMURqOXE5cTVUTklzZld5MzZaNHYwTXUtbW1nOGRlQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3b0cd42f9c6e",
+      "title": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.",
+      "published": "2026-12-31T09:52:19+00:00",
+      "summary": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asma"
+        }
+      ]
+    },
+    {
+      "id": "62bc51a628ec",
+      "title": "BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema - BERITA Mediacorp",
+      "published": "2026-12-31T04:01:00+00:00",
+      "summary": "BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema&nbsp;&nbsp;BERITA Mediacorp",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpaNWJzYkdUaUhPR0dNRnZsRWt6RUZSb1Z3Q29RLWNCTWliNl9ZdXpjcHV3NmdPTzlEb2Fpc2Z4NUJwTVVOb25HQTkwRmpCM2t2TXVEV0lBWW5rcng2QjJ2NWxybTJGMy1GelFOaG40SlpJV1Q5cWx4OXN3ODJyclcxYUpVY3pHUzhtclRGNzZZOUtNUml5UUN1UEwzODg0S2tYeTJqLTg4NTFpVmVKMDNoa2N0dDRBSEtrdk5n?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "demam selesema"
+        }
+      ]
+    },
+    {
+      "id": "c494771a318e",
+      "title": "Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital.",
+      "published": "2026-12-30T09:46:01+00:00",
+      "summary": "Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVJUVEhZVWdGR1Z6aUI3WV9tUGVfbmxlZmNjMEUxT21JVzVmaHRtcktUdHVKOHd4azBibmdkTjdGOURXNDh1SFpwYngtVjBMSEk5emVmREFvMk5PXzVXVU4tZzYwa2NRTEhwcWxSNUg5dWlxdnpJdFNUelNCMHNXWEVCVk1IdG93d2RtSEJONnAxTnM0bDVuLXp2bw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "sesak nafas"
+        }
+      ]
     },
     {
       "id": "7838971b6c01",
@@ -338,19 +415,6 @@
           "keyword": "selesema"
         }
       ]
-    },
-    {
-      "id": "c63244cff42e",
-      "title": "Imbas 2026: Jalil Hamid, Kamarool Yusoff, Joey BPR & Cico Harahap dalam kenangan... Perginya legenda Hollywood Clint Eastwood & Chuck Norris - Suria FM",
-      "published": "2026-12-29T12:41:40+00:00",
-      "summary": "Imbas 2026: Jalil Hamid, Kamarool Yusoff, Joey BPR & Cico Harahap dalam kenangan... Perginya legenda Hollywood Clint Eastwood & Chuck Norris&nbsp;&nbsp;Suria FM",
-      "sources": [
-        {
-          "name": "Suria FM",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeEZoZko1MDFXSFNfMU0tWm9WRVNNRGRwdXhhT3AyMU5MM2J6UmxJeXc1Y3RxLU9yMmJndnJnd2ViZlpEZlRhaXExcFVodHdzaFM5NnFPNEJEODFRS0Q3eElQRU44aktYNmFaV3MtajhTSjhOUFhlT0VVV21WWWZlczFseVBtWW52cW1SMHphRzFqNFRmc2pLdTVhaHpnWjZDNGtFUlZnYmJJOF83bktIdnhodTZFa21sSE5kRXRNWkl4aGY1N0tnU1c4cUpVS3otNjFLZGY3aUhBZG1seDBPZWlwQUZaWHZvbDZPcGFGUFhpY200N09v?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "364314d9d918",
@@ -391,45 +455,6 @@
       ]
     },
     {
-      "id": "46b488985919",
-      "title": "Ini Tanda-Tanda Awal RSV Perlu Diawasi Oleh First Time Parents Jika Anak Selsema - TRP | The Rakyat Post",
-      "published": "2026-12-29T07:57:36+00:00",
-      "summary": "Ini Tanda-Tanda Awal RSV Perlu Diawasi Oleh First Time Parents Jika Anak Selsema&nbsp;&nbsp;TRP | The Rakyat Post",
-      "sources": [
-        {
-          "name": "TRP | The Rakyat Post",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGhhLU5zZ0F4M29iNzZSekUtT04tWnV4aFRHTTg5YzE3T1MzYmc0WVUyVUE3U09BWjBmajBOR1dqVFRDai1YVmVDNHZsTzU2NVR6SUI4ZUMxeHBxb2ZLeDJUUzU1Ym82eHBBcDREc3NlTUxJYWJXMHk3TG9FVXJSeG5DOUo2OU5keklEdnpwRFNkeHVLZExvSTAtUHdxYTFUSjI2TEY5anMxVE1EWmRkTy1DOGJBSmhmaXdIOEdSMHN4a2tCYmVMbDBXY1BkZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9168b73942b1",
-      "title": "Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence",
-      "published": "2026-12-29T03:29:20+00:00",
-      "summary": "MMC says its responsibility is to ensure that medical practice is based on scientific evidence, professional ethics, and patient safety, adding that it will discuss the issue of female circumcision with MOH, religious authorities, and other stakeholders. The post Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/female-circumcision-mmc-says-medical-practice-must-follow-scientific-evidence/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ad61bb194936",
-      "title": "Lelaki Maut Akibat Serangan Jantung Ketika Aktiviti Bertali di Taman Tema",
-      "published": "2026-12-28T03:20:03+00:00",
-      "summary": "Lelaki Maut Akibat Serangan Jantung Ketika Aktiviti Bertali di Taman Tema&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWI3aGNQTS1pUWpGSWdwWFNESWVtRzNULUNJWU1najk4OUNsVVlqdkgwQ2dTbzJmSUF6NmVPY2ZYSXhhOTFvdU02RDVraF9JV3Q0S3p1aS1ZTUNFS0FNaFJOeVJiYzlQd2stMGdIQ3hLbEZkYWt5Um1obm9YUUZDSEZHTk12MmtSM3RBcEhWZEVBalNaeExXeXJEWGtQQVBNMVQycXBtS3FTNjBXNzJ2YUFBSEY?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "c5d65c2e43e8",
       "title": "Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja | SinarPlus",
       "published": "2026-12-28T02:29:00+00:00",
@@ -449,32 +474,6 @@
       ]
     },
     {
-      "id": "0969ec0f6f91",
-      "title": "Jatuh Ketika Sertai Aktiviti Tali, Pemuda 23 Tahun Maut Akibat Serangan Jantung",
-      "published": "2026-12-27T13:00:00+00:00",
-      "summary": "Jatuh Ketika Sertai Aktiviti Tali, Pemuda 23 Tahun Maut Akibat Serangan Jantung&nbsp;&nbsp;Newswav",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNVVSSnQ5RGZvT3N5WGFaTTFFRTM1QkNEUE8xV3JHTjBjNGROOC12cjlWNGFaYktGd3RqQ0dEWEwtWDNmd2kxUk0xUnpEM3dLZjlFZU90MXJ0UnAwMjJ6R3g2c3d1aFFtRzNsTDNOTERZQzU3d0lkR3RuZzdNbUJiT3lJNldqUHc3bWhqNzcxR3h6WHNPWER3Qy1HRnlJV2NkR3NDdTNvc1Rhb042SGp6dnlJZlVETTA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "20c773609f03",
-      "title": "Malaysia Gazette. . Graduan USM Penerima Pingat Emas Maut Ketika Aktiviti Rekreasi #MGFlash\n\nSeorang graduan Universiti Sains Malaysia (USM) meninggal dunia selepas dipercayai mengalami serangan jantung ketika melakukan aktiviti menggunakan tali di pusat rekreasi Escape Ipoh, Batu Gajah, Perak, semalam.\n\n#malaysiagazette #USM #Perak #Graduan",
-      "published": "2026-12-27T11:15:19+00:00",
-      "summary": "Malaysia Gazette. . Graduan USM Penerima Pingat Emas Maut Ketika Aktiviti Rekreasi #MGFlash Seorang graduan Universiti Sains Malaysia (USM) meninggal dunia selepas dipercayai mengalami serangan jantung ketika melakukan aktiviti menggunakan tali di pusat rekreasi Escape Ipoh, Batu Gajah, Perak, semalam. #malaysiagazette #USM #Perak #Graduan&nbsp;&nbsp;Facebook",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWlXT2xEWVVyaUIxLUJkUkNlRFRSamR2Y2VQSDBKSGV0bWRIY2QwOHRhN01GbzkwVTJGOUpKd3NPZXEwV0JROTRwcGI1TzJpamhnc3BWRGNpaDNIOGpYUTFCTEZGYWd0RUNjRFYwd2VZVXVRUzNCNGFOODJvTnB2azZENmVqQ055aWZvTTd0RTF1eFdIR3NTRDRhZUFCdS1KZGQ5bzM0clBaMmtWNkpZb1VBTi1pa1Q2dDd5TnZYTG9sX1JrbVVWS0F4NFVaOVpldGdrQjF5QzltVERPdmRV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "fdf5c9467269",
       "title": "Selesema bermusim semakin meningkat: 7 cara berkesan untuk mencegah selesema.",
       "published": "2026-12-27T08:00:00+00:00",
@@ -492,19 +491,6 @@
           "keyword": "selesema"
         }
       ]
-    },
-    {
-      "id": "3a42a420ece2",
-      "title": "Pemergian Ghazale satu kehilangan besar buat Melaka – Tun Mohd Ali",
-      "published": "2026-12-26T08:59:32+00:00",
-      "summary": "Pemergian Ghazale satu kehilangan besar buat Melaka – Tun Mohd Ali&nbsp;&nbsp;MalaysiaGazette",
-      "sources": [
-        {
-          "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGhpVmhEanh5QTRuWWpackRBRzZ6THMyaURJNEJKMkVYREEwTzY0NnI0Z1ZhTjF1WXN0TXduTkF1VkZQRUVVVFFySjVWTDM4ZUZwYVlJWWJKTUVvYmNBM0wxbHo3SmtNTVJUQ1dGR3FHOVNmSEt6WWFQZUhLano3OVJtZGEtaFhadGcxSGdPaGxkLWFsNWlVRUZPUEpwYzV5UmQ0Sm9Taw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "7f5b4ba9c8d4",
@@ -5475,25 +5461,6 @@
           "type": "indication",
           "name": "common cold",
           "keyword": "selesema"
-        }
-      ]
-    },
-    {
-      "id": "dc7de27fc74b",
-      "title": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.",
-      "published": "2026-12-02T13:31:46+00:00",
-      "summary": "Kebimbangan meningkatkan risiko strok sebanyak 71%: Pesakit jantung tidak seharusnya leka.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDdfWERTUE9CcWxjelF4ZHUyaHAwNndWQlBoSFltMjhyZ1l6WHFnVXRKRUdFaFpleEFfalExVHlJejNTYjkzWVJCYjJweG85azNHalhCR2pJR1V5ZXJ4Q1RSamlBSVRGbGJITzZVUGlpRVBNZEVmdlc2YnJhdkNfQjc5SDFXa1FVWmZpZ0g0eVY?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "Kebimbangan"
         }
       ]
     },

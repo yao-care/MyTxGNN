@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan batu karang (nephrolithiasis)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang batu karang (nephrolithiasis). 13 berita, 1 ubat berkaitan."
+description: "Berita kesihatan tentang batu karang (nephrolithiasis). 14 berita, 1 ubat berkaitan."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Berita berkaitan batu karang (nephrolithiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan batu karang (nephrolithiasis)?">
-<strong>batu karang (nephrolithiasis)</strong> kini mempunyai <strong>13 berita</strong> dan 1 ubat berkaitan.
+<strong>batu karang (nephrolithiasis)</strong> kini mempunyai <strong>14 berita</strong> dan 1 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “batu karang” dan
 </ul>
 </div>
 
-## Berita berkaitan (13)
+## Berita berkaitan (14)
+
+### [Pembedahan untuk membuang 7 batu karang pundi kencing daripada seorang lelaki berusia 76 tahun.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0FOTVJWX3dFVkdnandZUnhfUHl4emZqMDZNSDhRSXBQZzN2RklYWVJEWERTREw3RXJKRkdkNV9KRXB4MTZfRjZQVmNsR1BjdENva1NNTEN0UFFjaWk1OXltZGNYUTRCOUZTTHJIRWFqQmJyc0hRSUgxSDZ5N3dvNmFSUEgtU3dC?oc=5)
+
+2026-12-31
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0FOTVJWX3dFVkdnandZUnhfUHl4emZqMDZNSDhRSXBQZzN2RklYWVJEWERTREw3RXJKRkdkNV9KRXB4MTZfRjZQVmNsR1BjdENva1NNTEN0UFFjaWk1OXltZGNYUTRCOUZTTHJIRWFqQmJyc0hRSUgxSDZ5N3dvNmFSUEgtU3dC?oc=5)
+
+---
 
 ### [Adakah melangkau sarapan pagi meningkatkan risiko batu karang?](https://news.google.com/rss/articles/CBMidEFVX3lxTE5SX1JyRDBNN2RTenBHdm5iUVF5Sy1VdUk1MTlHTzFSSjdLVVFiaVktcy1kOFlERWRCOWw0ZmZSajVfZUV4RDZXZUFuekJCSnJZSzFqcV9sZ0tfdm1PLTRTVGxhVW9tS1VYeXpSNEdNeFJJVEE1?oc=5)
 
