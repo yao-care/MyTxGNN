@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Lactulose. 8 indikasi diramal."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Berita berkaitan Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Lactulose?">
-<strong>Lactulose</strong> kini mempunyai <strong>13 berita</strong> dan 8 indikasi diramal.
+<strong>Lactulose</strong> kini mempunyai <strong>14 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Lactulose dengan berita kesih
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (13)
+## Berita berkaitan (14)
+
+### [Pembedahan untuk membuang 7 batu karang pundi kencing daripada seorang lelaki berusia 76 tahun.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0FOTVJWX3dFVkdnandZUnhfUHl4emZqMDZNSDhRSXBQZzN2RklYWVJEWERTREw3RXJKRkdkNV9KRXB4MTZfRjZQVmNsR1BjdENva1NNTEN0UFFjaWk1OXltZGNYUTRCOUZTTHJIRWFqQmJyc0hRSUgxSDZ5N3dvNmFSUEgtU3dC?oc=5)
+
+2026-12-31 <span class="news-indication-tag">batu karang</span>
+
+<span class="news-basis">Kaitan: “batu karang” → indikasi ramalan “nephrolithiasis” (L5)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0FOTVJWX3dFVkdnandZUnhfUHl4emZqMDZNSDhRSXBQZzN2RklYWVJEWERTREw3RXJKRkdkNV9KRXB4MTZfRjZQVmNsR1BjdENva1NNTEN0UFFjaWk1OXltZGNYUTRCOUZTTHJIRWFqQmJyc0hRSUgxSDZ5N3dvNmFSUEgtU3dC?oc=5)
+
+---
 
 ### [Adakah melangkau sarapan pagi meningkatkan risiko batu karang?](https://news.google.com/rss/articles/CBMidEFVX3lxTE5SX1JyRDBNN2RTenBHdm5iUVF5Sy1VdUk1MTlHTzFSSjdLVVFiaVktcy1kOFlERWRCOWw0ZmZSajVfZUV4RDZXZUFuekJCSnJZSzFqcV9sZ0tfdm1PLTRTVGxhVW9tS1VYeXpSNEdNeFJJVEE1?oc=5)
 

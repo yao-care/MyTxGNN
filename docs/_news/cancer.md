@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan tentang kanser (cancer). 50 berita, 21 ubat berkaitan."
 permalink: /news/cancer/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Berita berkaitan kanser (cancer)
@@ -84,6 +84,14 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzlkb1
 2026-12-29
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0U0cFB6ZGhKZXNhS1FEc09QdlE0U1lidmRPUXhodHo1S3BFQWZEYWVoVXdSZW1lY1NNVDBQMGhQU1IzWXhUUUs5aVNGclJ0WktidmQ0X3Q3dUQwbEx2ZEpHYW9xa3lRSno2Tm0ydUxjWFk0bWtSczI2SjcwV25fRjFQQ0pfZGxOcnNiT2l1LVhoaldTRUFvNmJjN3pTR3c?oc=5)
+
+---
+
+### [Barah by Barah (2024)](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1U2RVZFNGdMeDVZcVFpWWJYRy05NkRGalNrdXFBSFhNT1Y0TnYxZXNyOE5STnpwWTV0V2NsOHQ2SkNxNkpTZjY3UzYtWE5XdjBEZHREZTduVlN5blltQWlPTWpVcVhhUU1wS2xiTWRsUTB1SVJmWGtsajhpcU15dWg2RnBQa2kxY3c?oc=5)
+
+2026-12-29
+
+Sumber: [IMDb](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1U2RVZFNGdMeDVZcVFpWWJYRy05NkRGalNrdXFBSFhNT1Y0TnYxZXNyOE5STnpwWTV0V2NsOHQ2SkNxNkpTZjY3UzYtWE5XdjBEZHREZTduVlN5blltQWlPTWpVcVhhUU1wS2xiTWRsUTB1SVJmWGtsajhpcU15dWg2RnBQa2kxY3c?oc=5)
 
 ---
 
@@ -436,14 +444,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmNPSl
 2026-12-17
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1wVlFrVUlnRWxkcF9FeUdtSlFIRzg3aXZBVmpZMjYxZ04yOE1YWmVTbFlFT1FCemNGamZpTExqcmQ3Wl9HQWxteGxvZjQ2NF95aU96d2NDXzlVdU11eHJJUjV0Z3pEOE5mTWp2akEzZVFwaUlLRTRZS19pLTRwSTlVcVFySjJqeEVlLU5FSE9OamJZS0J4WVRaeTUtVFRmcXlLVXAwU1Rublk?oc=5)
-
----
-
-### [Duit lesap, sakit tak hilang akibat ditipu bomoh kanser - Kosmo Online](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3h1YTdLVHJMQzFFczg2ZGxjU1MxZFB4cW9sSWNZOFBHd1dtMjRPMmdxdnhqaTF5al90cEZDMFVUYXJ2RDVKYno5U2M0SENvRkxFMU5IZ0Ryc2FhbnRSVU55QnBHOG5VYThoZUxXM2RVMlF2TEJQUkNEa2tsTk1nMlVZNzk2LWhSSFlOeGc3cmJQQ2NfekE?oc=5)
-
-2026-12-17
-
-Sumber: [Kosmo Online](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3h1YTdLVHJMQzFFczg2ZGxjU1MxZFB4cW9sSWNZOFBHd1dtMjRPMmdxdnhqaTF5al90cEZDMFVUYXJ2RDVKYno5U2M0SENvRkxFMU5IZ0Ryc2FhbnRSVU55QnBHOG5VYThoZUxXM2RVMlF2TEJQUkNEa2tsTk1nMlVZNzk2LWhSSFlOeGc3cmJQQ2NfekE?oc=5)
 
 ---
 

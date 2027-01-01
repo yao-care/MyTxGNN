@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T10:12:31.684489",
+  "fetched": "2027-01-01T16:55:40.879672",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 11,
+  "total_items": 13,
   "items": [
     {
       "title": "The Quiet Kindness Of Being Seen — Dr Loshi Rajen",
@@ -102,6 +102,26 @@
       "keywords_matched": [
         "medical",
         "patient"
+      ]
+    },
+    {
+      "title": "Melaka police check UTeM hostel over drug claims, three students test negative",
+      "url": "https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213",
+      "source": "Malay Mail",
+      "published": "2027-01-01T12:02:00",
+      "summary": "ALOR GAJAH, Jan 1 — Three Universiti Teknikal Malaysia Melaka (UTeM) students tested negative for drugs following inform...",
+      "keywords_matched": [
+        "drug"
+      ]
+    },
+    {
+      "title": "Five suspects, including Indonesian, remanded in Tawau until Jan 7 over drug syndicate using RMAF assets",
+      "url": "https://www.malaymail.com/news/malaysia/2027/01/01/five-suspects-including-indonesian-remanded-in-tawau-until-jan-7-over-drug-syndicate-using-rmaf-assets/249205",
+      "source": "Malay Mail",
+      "published": "2027-01-01T10:15:00",
+      "summary": "TAWAU, Jan 1 — Five more men, including an Indonesian national, have been remanded for six days until January 7 to assis...",
+      "keywords_matched": [
+        "drug"
       ]
     },
     {

@@ -1,408 +1,226 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-01T10:12:35.770008+00:00",
-  "count": 26,
+  "fetched_at": "2027-01-01T16:55:45.569905+00:00",
+  "count": 12,
   "queries": [
-    "pilorospasma",
-    "pitiriasis versikolor",
-    "plag septisemik",
-    "platelet rendah",
-    "pneumonia streptokokus",
-    "polimikrogiria parieto-oksipital parasagital bilateral",
-    "polip dubur",
-    "polip endometrium",
-    "polip pita suara",
-    "polip rahim",
-    "porfiria berselang akut",
-    "porfiria intermiten akut",
-    "pra-eklampsia",
-    "pre-eklampsia teruk",
-    "preeklampsia ringan",
-    "priapisme",
-    "proktitis",
-    "pseudoakondroplasia",
-    "psikosis",
-    "purpura trombositopenik",
-    "purpura trombositopenik trombotik",
-    "rabdomiosarkoma embrionik parameningeal",
-    "radang gusi",
-    "radang konjunktiva",
-    "radang larinks",
-    "radang pankreas",
-    "radang paru-paru pneumocystis",
-    "radang peritoneum",
-    "radang sendi reumatoid",
-    "radang tekak",
-    "radang tendon",
-    "renal hypoplasia",
-    "retinopati diabetik",
-    "reumatoid artritis",
-    "rhabdomyosarcoma",
-    "riket hipofosfatemia keturunan",
-    "rinitis",
-    "rinosinusitis kronik",
-    "sakit jantung",
-    "sakit kepala migrain",
-    "sakit tulang ekor",
-    "salmonelosis",
-    "sariawan mulut",
-    "sarkoma Kaposi",
-    "sarkoma hati",
-    "sarkoma vulva",
-    "sciatica",
-    "scleroderma",
-    "sekatan duodenum",
-    "selesema",
-    "selsema biasa",
-    "senak perut",
-    "serangan jantung",
-    "siatika",
-    "sindrom Aarskog",
-    "sindrom Lesch-Nyhan",
-    "sindrom Malan",
-    "sindrom May-Thurner",
-    "sindrom Ohdo",
-    "sindrom PAPA"
+    "Tumor sel epitelioid perivaskular korpus uteri",
+    "Ulser duodenum",
+    "Uretritis Ureaplasma",
+    "Uretritis gonokokus",
+    "Vaskulitis pasca-jangkitan",
+    "Zink plasma meningkat",
+    "abses payudara",
+    "acne",
+    "adenokarsinoma gaster dan poliposis proksimal gaster",
+    "adenokarsinoma janin paru-paru berdiferensiasi baik",
+    "adenoma vilus sekum",
+    "adenosis payudara",
+    "aklorhidria",
+    "akne",
+    "alopesia musinosa",
+    "amiloidosis AL",
+    "amiloidosis primer",
+    "amyloidosis",
+    "anafilaksis",
+    "anemia defisiensi folat",
+    "anemia kekurangan asid folik",
+    "aneurisma otak",
+    "aneurisme otak",
+    "angina vasospastik",
+    "angiodisplasia",
+    "angioedema didapati",
+    "angioedema herediter",
+    "angioedema keturunan",
+    "anovulasi",
+    "anus tidak berlubang",
+    "arteriosklerosis Monckeberg",
+    "artritis idiopatik juvenil",
+    "artritis juvenil",
+    "artritis septik",
+    "asidosis tiub renal",
+    "asidosis tubular renal",
+    "asma alahan",
+    "asma alergik",
+    "asma intrinsik",
+    "atrofi faraj",
+    "atrofi sistem berbilang",
+    "barah",
+    "barah ovari",
+    "batu buah pinggang",
+    "batu karang",
+    "beguk endemik",
+    "bipolar",
+    "bisul payudara",
+    "blefarokonjunktivitis",
+    "blefarospasme",
+    "blok sinoatrial",
+    "botak keturunan",
+    "bronchial neoplasm",
+    "bronkitis",
+    "congenital Horner syndrome",
+    "congenital isolated adrenocorticotropic hormone deficiency",
+    "conjunctivitis",
+    "croup",
+    "demam berdarah Omsk",
+    "demam kepialu"
   ],
-  "failed": 3,
+  "failed": 4,
   "news": [
     {
-      "id": "c5d65c2e43e8",
-      "title": "Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja | SinarPlus - SinarPlus",
-      "published": "2026-12-28T02:29:00+00:00",
-      "summary": "Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja | SinarPlus&nbsp;&nbsp;SinarPlus",
-      "sources": [
-        {
-          "name": "SinarPlus",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYTNqcWZlZXVhT0w3aHJsUXpLZnBmRGh2aU96SXYzMjJvQzZTeU1acEJoc3lsRTVhR3N2S1oyNHVILVZKY0pOYzVMR0M3aV9uUFBxRzlzeFJVVnhNT3AxTW5CbnVkV05CUUdNeXpPTVQyRE16QTBoWnVpTDBHTnU4NmU5OTZTSndVZE11SzEyX1o5Skt6U1VRYWZMcDJ6QW9YbG11Q1lnbkJLUEM4WXdZZ05KRHVuRUJXY3Ywd0lWODVzOTFMWFllbDRMR25PMDYzVjJDdVBBLUpvY2xubjV2WWpXNVpIRHVWQ09CTGNMQWxxNlJpMTlVR0drOUdCZ01zRUHSAWRBVV95cUxQMU5rRU1WV0tpMXphUC1HbEVQVzBzR09zVWJxaTMzZVpwdHFUMmF4ZUFZeDhxU1lzS2I1a1hCdVFNRGJoOS1IU2RuOU5tSUk0LWZZRjdMWk9rdGE3SGJ6T2Z6eG53?oc=5"
-        }
-      ],
-      "query": "psikosis"
-    },
-    {
-      "id": "1aa985e24ac1",
-      "title": "Imbas 2026: Deretan Selebriti Tempatan Dan Antarabangsa Yang Pergi - Budiey",
-      "published": "2026-12-31T16:52:37+00:00",
-      "summary": "Imbas 2026: Deretan Selebriti Tempatan Dan Antarabangsa Yang Pergi&nbsp;&nbsp;Budiey",
-      "sources": [
-        {
-          "name": "Budiey",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQjJ6SzhUWFlUVHJHSXRxRUFZTGlnUjJVUmNlT3Yyd0tPeUt5OGh2UmhrVjcwaEJZWERyOTB5a3pfeTZEeDNyNEkyTU51WmtHbzNfbnpkQ1JiNXRVSktDV2pjX0F3MU1wTkI4eVlBZl8tYkJZbXd5enZ6bWJLSm01X21BR3NCenRkaU5SWGlNaHpVSDA?oc=5"
-        }
-      ],
-      "query": "sakit jantung"
-    },
-    {
-      "id": "b9e784a117e7",
-      "title": "Menjadi tua semakin mahal, cukupkah duit KWSP? - Kosmo Online",
-      "published": "2026-12-30T00:00:00+00:00",
-      "summary": "Menjadi tua semakin mahal, cukupkah duit KWSP?&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YWk0xakpJSUNwWkg4cjhXQkdrVWVRc19DSk5XR0czQ1J1eUpEZS1XbTRfNTVZT2Nib284YjRKNUhFNUNLNkJhR2FJVQ?oc=5"
-        }
-      ],
-      "query": "sakit jantung"
-    },
-    {
-      "id": "c63244cff42e",
-      "title": "Imbas 2026: Jalil Hamid, Kamarool Yusoff, Joey BPR & Cico Harahap dalam kenangan... Perginya legenda Hollywood Clint Eastwood & Chuck Norris - Suria FM",
-      "published": "2026-12-29T12:41:40+00:00",
-      "summary": "Imbas 2026: Jalil Hamid, Kamarool Yusoff, Joey BPR & Cico Harahap dalam kenangan... Perginya legenda Hollywood Clint Eastwood & Chuck Norris&nbsp;&nbsp;Suria FM",
-      "sources": [
-        {
-          "name": "Suria FM",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeEZoZko1MDFXSFNfMU0tWm9WRVNNRGRwdXhhT3AyMU5MM2J6UmxJeXc1Y3RxLU9yMmJndnJnd2ViZlpEZlRhaXExcFVodHdzaFM5NnFPNEJEODFRS0Q3eElQRU44aktYNmFaV3MtajhTSjhOUFhlT0VVV21WWWZlczFseVBtWW52cW1SMHphRzFqNFRmc2pLdTVhaHpnWjZDNGtFUlZnYmJJOF83bktIdnhodTZFa21sSE5kRXRNWkl4aGY1N0tnU1c4cUpVS3otNjFLZGY3aUhBZG1seDBPZWlwQUZaWHZvbDZPcGFGUFhpY200N09v?oc=5"
-        }
-      ],
-      "query": "sakit jantung"
-    },
-    {
-      "id": "3a42a420ece2",
-      "title": "Pemergian Ghazale satu kehilangan besar buat Melaka – Tun Mohd Ali - MalaysiaGazette",
-      "published": "2026-12-26T08:59:32+00:00",
-      "summary": "Pemergian Ghazale satu kehilangan besar buat Melaka – Tun Mohd Ali&nbsp;&nbsp;MalaysiaGazette",
-      "sources": [
-        {
-          "name": "MalaysiaGazette",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGhpVmhEanh5QTRuWWpackRBRzZ6THMyaURJNEJKMkVYREEwTzY0NnI0Z1ZhTjF1WXN0TXduTkF1VkZQRUVVVFFySjVWTDM4ZUZwYVlJWWJKTUVvYmNBM0wxbHo3SmtNTVJUQ1dGR3FHOVNmSEt6WWFQZUhLano3OVJtZGEtaFhadGcxSGdPaGxkLWFsNWlVRUZPUEpwYzV5UmQ0Sm9Taw?oc=5"
-        }
-      ],
-      "query": "sakit jantung"
-    },
-    {
-      "id": "62bc51a628ec",
-      "title": "BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema - BERITA Mediacorp",
-      "published": "2026-12-31T04:01:00+00:00",
-      "summary": "BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema&nbsp;&nbsp;BERITA Mediacorp",
-      "sources": [
-        {
-          "name": "BERITA Mediacorp",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpaNWJzYkdUaUhPR0dNRnZsRWt6RUZSb1Z3Q29RLWNCTWliNl9ZdXpjcHV3NmdPTzlEb2Fpc2Z4NUJwTVVOb25HQTkwRmpCM2t2TXVEV0lBWW5rcng2QjJ2NWxybTJGMy1GelFOaG40SlpJV1Q5cWx4OXN3ODJyclcxYUpVY3pHUzhtclRGNzZZOUtNUml5UUN1UEwzODg0S2tYeTJqLTg4NTFpVmVKMDNoa2N0dDRBSEtrdk5n?oc=5"
-        }
-      ],
-      "query": "selesema"
-    },
-    {
-      "id": "2981a901703a",
-      "title": "Melindungi kanak-kanak daripada penyakit pernafasan semasa musim sejuk. - Vietnam.vn",
-      "published": "2026-12-30T09:41:41+00:00",
-      "summary": "Melindungi kanak-kanak daripada penyakit pernafasan semasa musim sejuk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PU3E0cHpPWXc2VHIzZnBCang4eHNLS2x2NDdOd2lpc2FIM3ZkRXhtS21VTlRMX2hVZDJmMWJ1WjZPS29heTdrZUNUUTM1UnA3NkhEVERGTWZicVZfcGVXbmg1LTRQREg1M0lsVVdMQl8?oc=5"
-        }
-      ],
-      "query": "selesema"
-    },
-    {
-      "id": "f91fd6122079",
-      "title": "MERS-CoV mudah disalah anggap sebagai influenza bermusim; berhati-hatilah dengan risiko komplikasi yang teruk. - Vietnam.vn",
-      "published": "2026-12-30T05:00:15+00:00",
-      "summary": "MERS-CoV mudah disalah anggap sebagai influenza bermusim; berhati-hatilah dengan risiko komplikasi yang teruk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNlMzWHg2U0ZVa0l6bjRPV1NzTDQyLXA1TjF6T1JLN0FNdnVyTy1mWUNqclJta0hWd05OQnNlNF9iOGZaZnRKdzJfRUFaRTVPeGhuZEFsWVRVaVlJSFpOMFlEeHBOWDd4R0dBQ0UyQnktbWNEcVdPZmpmSjVqTHRNWWdGanlMSGNfQWxlVk9TUDdDQQ?oc=5"
-        }
-      ],
-      "query": "selesema"
-    },
-    {
-      "id": "7838971b6c01",
-      "title": "Iraola: Pemain Liverpool yang menentang Hull tidak berlatih sepanjang minggu kerana selesema - 懂球帝",
-      "published": "2026-12-29T19:17:00+00:00",
-      "summary": "Iraola: Pemain Liverpool yang menentang Hull tidak berlatih sepanjang minggu kerana selesema&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pYklNcTAyN0IzeTZ5SFlxRUlfcVgwbnJNVlF1Vi10QVNCVGtpWk12aXpxNVY4QXpnSXRnXzZJVmVNVFU3bE13VS0xTlNnMlk?oc=5"
-        }
-      ],
-      "query": "selesema"
-    },
-    {
-      "id": "364314d9d918",
-      "title": "Portugal sahkan dua wabak baharu selesema burung jejaskan hampir 110,000 haiwan - Astro Awani",
-      "published": "2026-12-29T10:36:00+00:00",
-      "summary": "Portugal sahkan dua wabak baharu selesema burung jejaskan hampir 110,000 haiwan&nbsp;&nbsp;Astro Awani",
-      "sources": [
-        {
-          "name": "Astro Awani",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0paOXE4NXhRWERUYThhdm1kRE8ya09JN3pRRlB6THNfMWVOakd4RzVBek9rQmQxbDFFeTBKRnBBdVhGeWFIaXRsU1N4N251N1lOTWR3N01hZGdXTGNHWVVkSHFCTERrU3k1My1md2pKNDV4ajVldWt4cFN6cVctN0IxcTZJN1c5clByaXdwZno5d2pWSWhHUkZZd0ZYM2hxakVUVVBqVkpHdzFZbWw0TzdUYng0TXlQLXc?oc=5"
-        }
-      ],
-      "query": "selesema"
-    },
-    {
-      "id": "aad7f84ec225",
-      "title": "Adakah \"selesema lelaki\" benar-benar wujud? - Vietnam.vn",
-      "published": "2026-12-29T08:00:00+00:00",
-      "summary": "Adakah \"selesema lelaki\" benar-benar wujud?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQSm5HSjBBR0prT1YxRmlVeHNGaUMzZF9MXzd6aVJxYlJDUTZEX3JIRWpxQU9TVnpuMkpIRGJuTF81ZmRsTjN2WUczODBrOFVkdERzYlhhRUp3SmF1Z085MkRkdVoybEU?oc=5"
-        }
-      ],
-      "query": "selesema"
-    },
-    {
-      "id": "fdf5c9467269",
-      "title": "Selesema bermusim semakin meningkat: 7 cara berkesan untuk mencegah selesema. - Vietnam.vn",
-      "published": "2026-12-27T08:00:00+00:00",
-      "summary": "Selesema bermusim semakin meningkat: 7 cara berkesan untuk mencegah selesema.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BelBUeGJtM3Q4NUpRcEhyek54ajFFczBmMmZaRzJIMWstOE9UUjlTVUR2VnpMZU1Hbk1XenZtcXpqVjN1dDhxV0RSVDNCOWFiS2dTTDVyTlhadUp6ZHFjeWlYZVlWZW0zVnVad0lSZWczU2RWY0RIZXhxQ3o?oc=5"
-        }
-      ],
-      "query": "selesema"
-    },
-    {
-      "id": "7f5b4ba9c8d4",
-      "title": "Permaisuri Camilla tidak hadiri upacara Krismas akibat jangkitan selesema - Harian Metro",
-      "published": "2026-12-26T05:42:41+00:00",
-      "summary": "Permaisuri Camilla tidak hadiri upacara Krismas akibat jangkitan selesema&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTERlUlZWWEV6cmpJV1JLcUkwM1B5ank3UE9JR2wzeWxKX0F3c1NXMWhFcmtlaXZ3OEllQXZ2RlBrYXIwbksyQlRpS1JSbDhHOEpQNHZHdTZyM0lCcVBES2Rja1A2ZHZqTzRsbWE4QUlodDZCQVhDaW0yamlIcFlSX0hVYTB4TS12Tk9QQ1NJVlk5cF83QUlCOHJkdXlQVEg5NjdBamQ4Y1N2cGkyR3ZFQi1vYzZ3WFVZSEoycNIBwgFBVV95cUxOM1R3VkVULUlrczBCa2I5eHJQWWY2ZWNZWGZ5b2R3QllWeTFIaVZiVzBuZWExLXZkSENTb1QtTnNQUzNlWHZ2aEF0U3d6T2p5dlVRVjNvbmZfNHVCRFM1WHltY0JBUkJKaVZMUTEzTGxUQU1SWVVjekNUa3Zib1VkRVBfd3d5X3g5blZ5S2VXT0hFTjc2cWRpS0VpdWtRdWl0T0N6Um9HcHBDTXpzTlNhdFh1QU5fUHdleGI5MWdkNjA5Zw?oc=5"
-        }
-      ],
-      "query": "selesema"
-    },
-    {
-      "id": "8117d9646314",
-      "title": "Permaisuri Camilla tidak hadir upacara Krismas akibat selesema - Buletin TV3",
-      "published": "2026-12-25T11:49:25+00:00",
-      "summary": "Permaisuri Camilla tidak hadir upacara Krismas akibat selesema&nbsp;&nbsp;Buletin TV3",
-      "sources": [
-        {
-          "name": "Buletin TV3",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjQ5dzJIN2QtamdEWXJ2VDhwUllUcDV1RlRkdGR0d0l6cnNmN2M1cm9DYnlHcF9ELUZvenM3dlg3REREQmpQMUZTSkFDS1hZQmZqZVQ0dW1rWGtiOE1HYW5fcWxza3JYYkdaZElFYUpqVFJSQWFRZmNKT0JlRUtOSExRemRJdGdVVVdJamVVY1hvU1l6OXJzMzdRbHZpVE0?oc=5"
-        }
-      ],
-      "query": "selesema"
-    },
-    {
-      "id": "be6da6c69f88",
-      "title": "Kanak-kanak meraikan Hari Tahun Baru dalam cuaca sejuk beku; doktor menunjukkan 7 penyakit yang perlu diberi perhatian. - Vietnam.vn",
-      "published": "2026-12-31T12:26:08+00:00",
-      "summary": "Kanak-kanak meraikan Hari Tahun Baru dalam cuaca sejuk beku; doktor menunjukkan 7 penyakit yang perlu diberi perhatian.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNblY1VDdfcnZ0bzZ0cWJtUTZ5eDQ5aXVMSE5hdWtndFIzWG5kSzMxVUZyTGNwbkUzdkl1bkZvbW1VUTZGQ1hFQzRnWXFoZ0ZQSVNBV3BLcmIwTVBMM054cjhtaVUyTFdnR2x2anNuYVFjV0NTMkl1cnFEdm02Ykl1OE1paHJRQWNWaERjNE1LbEVKMk9RcUxyT2FLUDI5aHREUGRF?oc=5"
-        }
-      ],
-      "query": "selsema biasa"
-    },
-    {
-      "id": "46b488985919",
-      "title": "Ini Tanda-Tanda Awal RSV Perlu Diawasi Oleh First Time Parents Jika Anak Selsema - TRP | The Rakyat Post",
-      "published": "2026-12-29T07:57:36+00:00",
-      "summary": "Ini Tanda-Tanda Awal RSV Perlu Diawasi Oleh First Time Parents Jika Anak Selsema&nbsp;&nbsp;TRP | The Rakyat Post",
-      "sources": [
-        {
-          "name": "TRP | The Rakyat Post",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGhhLU5zZ0F4M29iNzZSekUtT04tWnV4aFRHTTg5YzE3T1MzYmc0WVUyVUE3U09BWjBmajBOR1dqVFRDai1YVmVDNHZsTzU2NVR6SUI4ZUMxeHBxb2ZLeDJUUzU1Ym82eHBBcDREc3NlTUxJYWJXMHk3TG9FVXJSeG5DOUo2OU5keklEdnpwRFNkeHVLZExvSTAtUHdxYTFUSjI2TEY5anMxVE1EWmRkTy1DOGJBSmhmaXdIOEdSMHN4a2tCYmVMbDBXY1BkZw?oc=5"
-        }
-      ],
-      "query": "selsema biasa"
-    },
-    {
-      "id": "5bc556dc2cce",
-      "title": "Tahap kolesterol jahat yang tinggi, walaupun tanpa gejala, masih boleh meningkatkan risiko serangan jantung. - Vietnam.vn",
-      "published": "2027-01-01T07:44:49+00:00",
-      "summary": "Tahap kolesterol jahat yang tinggi, walaupun tanpa gejala, masih boleh meningkatkan risiko serangan jantung.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnBvVnE5WXg0aTZjWVZYZmZIdjV5akVBSjUxRHhNODhQU1lhX2lTbGMxYWlnOXF3clBzYlV4Zk8tSzRfN0x5MVhRRWt5ZmVmQV9rVjdYR3BtV0VaM2hJY0o3QnZfVWxBLWdBemFlMlJSbE5Ub1dRbXVrQVZJdFFzN3lyWlZwNjl1OV8wNGhfcjhKZk5mLXBqN2U4VmwwYUh6VXdsMw?oc=5"
-        }
-      ],
-      "query": "serangan jantung"
-    },
-    {
-      "id": "a8c1429ecfff",
-      "title": "Piala Dunia: Bekas pemain antarabangsa Jepun Atsuhiro Miura kongsi pengalaman serangan jantung - 懂球帝",
-      "published": "2027-01-01T02:33:00+00:00",
-      "summary": "Piala Dunia: Bekas pemain antarabangsa Jepun Atsuhiro Miura kongsi pengalaman serangan jantung&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IM0x6UXRacURWbXZyaFh3c0MxaWJVbjFLZWFZcG02bFNTZmk4Y18yc1NRMXJhVXp6Q3VISlFTQ1AyQWx6VXlvNzlmdGZnRHRDVk9kb1Zrcw?oc=5"
-        }
-      ],
-      "query": "serangan jantung"
-    },
-    {
-      "id": "3b0cd42f9c6e",
-      "title": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk. - Vietnam.vn",
-      "published": "2026-12-31T09:52:19+00:00",
-      "summary": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5"
-        }
-      ],
-      "query": "serangan jantung"
-    },
-    {
-      "id": "ccb0f5416c86",
-      "title": "Serangan jantung dalam kalangan warga emas: Walaupun tanpa sakit dada, ia masih boleh menjadi kritikal. - Vietnam.vn",
-      "published": "2026-12-31T09:52:19+00:00",
-      "summary": "Serangan jantung dalam kalangan warga emas: Walaupun tanpa sakit dada, ia masih boleh menjadi kritikal.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNkpJNDRXYmplQW5fX3ROUHAtV3drVjlNRm1td25uUVRhZEdaTl9hR25nMk9GcURqQUhjN1JibXFjUW9zTzltVFdrV1dCZldOOUVUSERLLWVrOWRDSmJOU19JSGRoVl8yWWhmVVdfTDVRU04xc3BBaFhWdS1fTFdDRTBicXZFaGY5bHEyZVByN0hRYWc?oc=5"
-        }
-      ],
-      "query": "serangan jantung"
-    },
-    {
-      "id": "a41f479d7d18",
-      "title": "Liga J1: Bekas pemain antarabangsa Jepun dan jurulatih Vissel Kobe, Atsuhiro Miura dibenarkan pulang selepas serangan jantung - 懂球帝",
-      "published": "2026-12-31T01:29:00+00:00",
-      "summary": "Liga J1: Bekas pemain antarabangsa Jepun dan jurulatih Vissel Kobe, Atsuhiro Miura dibenarkan pulang selepas serangan jantung&nbsp;&nbsp;懂球帝",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XcTNqSHN6MTVOQlNmQU1rS2duajl4d0xSRnBLRXpJTGpnbDUwbjlLOHdiS0txeWNKQjZYRm5NZlAzSF9ZeENlV0wybl9qTThtMHhSMWl3dw?oc=5"
-        }
-      ],
-      "query": "serangan jantung"
-    },
-    {
-      "id": "c51ff48224af",
-      "title": "Warga emas maut kena serangan jatung ketika berurut - Newswav",
-      "published": "2026-12-30T14:08:37+00:00",
-      "summary": "Warga emas maut kena serangan jatung ketika berurut&nbsp;&nbsp;Newswav",
+      "id": "469a1f036207",
+      "title": "‘Saya rindu kawan-kawan di sekolah’ - Newswav",
+      "published": "2026-12-30T10:23:16+00:00",
+      "summary": "‘Saya rindu kawan-kawan di sekolah’&nbsp;&nbsp;Newswav",
       "sources": [
         {
           "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakNfd1U5TFloWjhsLTdhUWNCVXUzZ1ZwU2toWnVZVTR1U2dGdF9YX210WHBfNDhNU0ZHeFhzenc1VThIN3NoNXdpWFZoemFvR1hjLUhlQTNlcFVTUTktZ2llQUw3NHg4dm5rd1dFQVI4R0tLdXNrcl9QdS1KZXhxRGZTUXFvRmdWUUFNNWtzcEdqOUxIbzJB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tbURHUFYwTHBURHlwVFVxbjQyeklONEJuc1FoakQyZ21qcUFKX285dlFFV1FUWWJncEY4WVJDTGJQOUYwWXo3T1hvN0R6YWZKZGtSNXBQSjdkZmdsR0NRRDAwdko1NFJwTktlSVRFOWlzNEE2dXAwNzVGSXBrM0E?oc=5"
         }
       ],
-      "query": "serangan jantung"
+      "query": "barah"
     },
     {
-      "id": "c494771a318e",
-      "title": "Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital. - Vietnam.vn",
-      "published": "2026-12-30T09:46:01+00:00",
-      "summary": "Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8ee7f2d2083a",
+      "title": "Barah by Barah (2024) - IMDb",
+      "published": "2026-12-29T20:09:47+00:00",
+      "summary": "Barah by Barah (2024)&nbsp;&nbsp;IMDb",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1U2RVZFNGdMeDVZcVFpWWJYRy05NkRGalNrdXFBSFhNT1Y0TnYxZXNyOE5STnpwWTV0V2NsOHQ2SkNxNkpTZjY3UzYtWE5XdjBEZHREZTduVlN5blltQWlPTWpVcVhhUU1wS2xiTWRsUTB1SVJmWGtsajhpcU15dWg2RnBQa2kxY3c?oc=5"
+        }
+      ],
+      "query": "barah"
+    },
+    {
+      "id": "fade7e673ea5",
+      "title": "Isteri dibebani hutang, patah hati ketika dia dan suaminya yang lumpuh menyambut Tet (Tahun Baru Cina) di hospital. - Vietnam.vn",
+      "published": "2027-01-01T09:50:59+00:00",
+      "summary": "Isteri dibebani hutang, patah hati ketika dia dan suaminya yang lumpuh menyambut Tet (Tahun Baru Cina) di hospital.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVJUVEhZVWdGR1Z6aUI3WV9tUGVfbmxlZmNjMEUxT21JVzVmaHRtcktUdHVKOHd4azBibmdkTjdGOURXNDh1SFpwYngtVjBMSEk5emVmREFvMk5PXzVXVU4tZzYwa2NRTEhwcWxSNUg5dWlxdnpJdFNUelNCMHNXWEVCVk1IdG93d2RtSEJONnAxTnM0bDVuLXp2bw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEpKVWlkdEtGUUk1RHF0aG5pQi1tRkxUcDF4cU5KOWh4TjFyb2syUzAzSTU2LXJNUHNjZXgxNmRLU3lBN0Vkb3MwRnM3c181SjJpN09WcS1ETC1fRHU3ZmZuY19JUXlLaW5LZDBuMUVwWDBKbEN2QlFmVlc4em9IVWpvRDRUZzZKREgzRDgzX2FTSHpO?oc=5"
         }
       ],
-      "query": "serangan jantung"
+      "query": "batu karang"
     },
     {
-      "id": "ad61bb194936",
-      "title": "Lelaki Maut Akibat Serangan Jantung Ketika Aktiviti Bertali di Taman Tema - Newswav",
-      "published": "2026-12-28T03:20:03+00:00",
-      "summary": "Lelaki Maut Akibat Serangan Jantung Ketika Aktiviti Bertali di Taman Tema&nbsp;&nbsp;Newswav",
+      "id": "b4f3f2cdd6c2",
+      "title": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun - TRDI.my",
+      "published": "2027-01-01T01:20:38+00:00",
+      "summary": "Empat Lokasi Snorkeling Pulau Redang Dicadang Tutup Dua Tahun&nbsp;&nbsp;TRDI.my",
       "sources": [
         {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWI3aGNQTS1pUWpGSWdwWFNESWVtRzNULUNJWU1najk4OUNsVVlqdkgwQ2dTbzJmSUF6NmVPY2ZYSXhhOTFvdU02RDVraF9JV3Q0S3p1aS1ZTUNFS0FNaFJOeVJiYzlQd2stMGdIQ3hLbEZkYWt5Um1obm9YUUZDSEZHTk12MmtSM3RBcEhWZEVBalNaeExXeXJEWGtQQVBNMVQycXBtS3FTNjBXNzJ2YUFBSEY?oc=5"
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXE1YllMTHg2VE1ESzdwQzJVcG9IRDhSOWRDWk5uNG55Z3VnVXlGSHJ2b0ZES0NDRVlta3lYYld1QkZBUVhyOXhoNUdFUGdYeWd5Zkh0UzFGNGpmRHpWbFQyaUt2T2IycXhYNzdyT1laOWJxX1EwR0hiUzR2TG5LZzNnLTRKck16?oc=5"
         }
       ],
-      "query": "serangan jantung"
+      "query": "batu karang"
     },
     {
-      "id": "0969ec0f6f91",
-      "title": "Jatuh Ketika Sertai Aktiviti Tali, Pemuda 23 Tahun Maut Akibat Serangan Jantung - Newswav",
-      "published": "2026-12-27T13:00:00+00:00",
-      "summary": "Jatuh Ketika Sertai Aktiviti Tali, Pemuda 23 Tahun Maut Akibat Serangan Jantung&nbsp;&nbsp;Newswav",
+      "id": "584310cb54f6",
+      "title": "Apabila amaran perubahan iklim bukan lagi sekadar ramalan. - Vietnam.vn",
+      "published": "2026-12-31T13:33:50+00:00",
+      "summary": "Apabila amaran perubahan iklim bukan lagi sekadar ramalan.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNVVSSnQ5RGZvT3N5WGFaTTFFRTM1QkNEUE8xV3JHTjBjNGROOC12cjlWNGFaYktGd3RqQ0dEWEwtWDNmd2kxUk0xUnpEM3dLZjlFZU90MXJ0UnAwMjJ6R3g2c3d1aFFtRzNsTDNOTERZQzU3d0lkR3RuZzdNbUJiT3lJNldqUHc3bWhqNzcxR3h6WHNPWER3Qy1HRnlJV2NkR3NDdTNvc1Rhb042SGp6dnlJZlVETTA?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY3p6djhHRzM4QUVtU2l6cl96eG16QkpCWTdEQTJ6RHY1bnpFb3VKR3RldklueWVyeW5VbDRCUGlDLS1CQ0lHbWhOcWJjQzQwZzRQSHNwcFVXbDBTNHpESkhnczFneFR4WUFjQWhvUkRFeUY5NDFpR2hGM21fZzlmaWxiOVlNSm95?oc=5"
         }
       ],
-      "query": "serangan jantung"
+      "query": "batu karang"
     },
     {
-      "id": "20c773609f03",
-      "title": "Malaysia Gazette. . Graduan USM Penerima Pingat Emas Maut Ketika Aktiviti Rekreasi #MGFlash\n\nSeorang graduan Universiti Sains Malaysia (USM) meninggal dunia selepas dipercayai mengalami serangan jantung ketika melakukan aktiviti menggunakan tali di pusat rekreasi Escape Ipoh, Batu Gajah, Perak, semalam.\n\n#malaysiagazette #USM #Perak #Graduan - Facebook",
-      "published": "2026-12-27T11:15:19+00:00",
-      "summary": "Malaysia Gazette. . Graduan USM Penerima Pingat Emas Maut Ketika Aktiviti Rekreasi #MGFlash Seorang graduan Universiti Sains Malaysia (USM) meninggal dunia selepas dipercayai mengalami serangan jantung ketika melakukan aktiviti menggunakan tali di pusat rekreasi Escape Ipoh, Batu Gajah, Perak, semalam. #malaysiagazette #USM #Perak #Graduan&nbsp;&nbsp;Facebook",
+      "id": "f0d7b236340d",
+      "title": "Pembedahan untuk membuang 7 batu karang pundi kencing daripada seorang lelaki berusia 76 tahun. - Vietnam.vn",
+      "published": "2026-12-31T09:52:20+00:00",
+      "summary": "Pembedahan untuk membuang 7 batu karang pundi kencing daripada seorang lelaki berusia 76 tahun.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWlXT2xEWVVyaUIxLUJkUkNlRFRSamR2Y2VQSDBKSGV0bWRIY2QwOHRhN01GbzkwVTJGOUpKd3NPZXEwV0JROTRwcGI1TzJpamhnc3BWRGNpaDNIOGpYUTFCTEZGYWd0RUNjRFYwd2VZVXVRUzNCNGFOODJvTnB2azZENmVqQ055aWZvTTd0RTF1eFdIR3NTRDRhZUFCdS1KZGQ5bzM0clBaMmtWNkpZb1VBTi1pa1Q2dDd5TnZYTG9sX1JrbVVWS0F4NFVaOVpldGdrQjF5QzltVERPdmRV?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0FOTVJWX3dFVkdnandZUnhfUHl4emZqMDZNSDhRSXBQZzN2RklYWVJEWERTREw3RXJKRkdkNV9KRXB4MTZfRjZQVmNsR1BjdENva1NNTEN0UFFjaWk1OXltZGNYUTRCOUZTTHJIRWFqQmJyc0hRSUgxSDZ5N3dvNmFSUEgtU3dC?oc=5"
         }
       ],
-      "query": "serangan jantung"
+      "query": "batu karang"
+    },
+    {
+      "id": "3f09a8e0dd06",
+      "title": "Penjagaan kesihatan sejagat: Memberi tumpuan kepada pencegahan penyakit. - Vietnam.vn",
+      "published": "2026-12-31T06:42:16+00:00",
+      "summary": "Penjagaan kesihatan sejagat: Memberi tumpuan kepada pencegahan penyakit.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeTItc2F1bER4SUdnelZOTHdtWUxWSldjMGhhSzg0Zm9TTzFhdGYzdnUyaERpM2Y0bklfLU5zQkhEN0RIT0tVOFVfWmVXd0RPZjF5RGdES0RtS2wtM3RKdTgxdnVaWmtmRFU3RTZBeVFIV3d5cHlEWEN2azlLSllOSQ?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "72e15797edcb",
+      "title": "Golongan muda sedang membina minat terhadap kajian Sino-Vietnam. - Vietnam.vn",
+      "published": "2026-12-30T09:57:48+00:00",
+      "summary": "Golongan muda sedang membina minat terhadap kajian Sino-Vietnam.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzQVVrSzMwa3VQWm1zcVhJNEktN2dEUTFQUFVXSThVeGxySXZEMk9EeHQyS0ZOYWlUbXlteW1iOVdCOXN6SXlRcmM4Z0lHV0x2blBxdWNaSkFIWDVKcUY2UG9vT1lLcUdY?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "2913d44b0f83",
+      "title": "Chery catat tahun cemerlang, terus utamakan keluarga Malaysia - Berita Harian",
+      "published": "2026-12-29T07:08:27+00:00",
+      "summary": "Chery catat tahun cemerlang, terus utamakan keluarga Malaysia&nbsp;&nbsp;Berita Harian",
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSUZVejRXek0tMldHdXJYODZMaGhuZnN2aHhqb21WbV9GZUE2V1l6UW5OcW93S0tBSnZJTmhtSjVmcWY0UG9lTTB1aTVJTndqQWJrR0FJQ0NnNzdfamxxVVdDV3NJM245MUd0WVMwaU9nS2MwRjhQVkpNV2xHQlZpcC1OX3ZoZE41aElleERnTUdfdGlCTkpyZWhGOTF6RHdaMnhyeDhwcGxvcWpLeFYxX0FXY3hWUVpQNXdN0gG7AUFVX3lxTE1JRlV6NFd6TS0yV0d1clg4NkxoaG5mc3ZoeGpvbVZtX0ZlQTZXWXpRbk5xb3dLS0FKdklOaG1KNWZxZjRQb2VNMHVpNUlOd2pBYmtHQUlDQ2c3N19qbHFVV0NXc0kzbjkxR3RZUzBpT2dLYzBGOFBWSk1XbEdCVmlwLU5fdmhkTjVoSWV4RGdNR190aUJOSnJlaEY5MXpEd1oyeHJ4OHBwbG9xakt4VjFfQVdjeFZRWlA1d00?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "7cf51f00a3c5",
+      "title": "Kapal perang AS muncul di luar pantai Cuba. - Vietnam.vn",
+      "published": "2026-12-26T15:18:44+00:00",
+      "summary": "Kapal perang AS muncul di luar pantai Cuba.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NcG1OYWhJc2VIMEg4WUFma1A4S1BCNXZlYzRUTDd0WHlyNnU4NDFQZmNoUUxiLU9aRHpFNE9rVnFmVHdwVUZsMGgweTVXMjRQcUhsMURqOXE5cTVUTklzZld5MzZaNHYwTXUtbW1nOGRlQQ?oc=5"
+        }
+      ],
+      "query": "batu karang"
+    },
+    {
+      "id": "d04cc2ceaa5c",
+      "title": "[VIDEO] Disangka Mencarut Ketika ‘Live’ GV, Vince Tampil Beri Penjelasan – ‘Yang K ... - OHBULAN!",
+      "published": "2026-12-29T08:22:12+00:00",
+      "summary": "[VIDEO] Disangka Mencarut Ketika ‘Live’ GV, Vince Tampil Beri Penjelasan – ‘Yang K ...&nbsp;&nbsp;OHBULAN!",
+      "sources": [
+        {
+          "name": "OHBULAN!",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWJ0U1RyRHhBVktfbU5CVWRHM3BVZW94Y01EMEV3WHo5RDNaMFpQSm91V21PVFlreC1VeWZudUVvX29XRndpaVVyZTBNUHNlaEN1NGE5Rlh6Y2NqWXBFWThjOWpTUVlFcllxWW5VZDBIcEVlOGJJV2VLUnZuSmZjbTRsckZPU2hncXBOay1Sa0ZhTVRGaDljQXFYWlRKbkVCS2hDLUF6ZEZzbjBmRTlmUVhsU2pMUdIBvgFBVV95cUxPMHd3OFQzdU5JVmdfTExJZl8zSGtlUXJZamxpd0hHTkpwc29kS0tLVEw5MmdhendKbk1oTFFET1psRl9hZFM0cm1mQ215M0dYX3hGQ0l3eWluT1AtVzVLTllYdnNBbDBWeFNEa3lOb2lNQ1BPS3dERVZuN0ZrZWdHd0ZXVHlCZkYyemZOdUNXalR4OWs1cnUzNEpMS0ZSeTRXbUk1c0o4c2ZXYWpldDc2ZkE1QzRjWlE1VGZJc1Jn?oc=5"
+        }
+      ],
+      "query": "bipolar"
+    },
+    {
+      "id": "99d65a8fc58c",
+      "title": "Boleh Ke Guna Air Banjir Untuk Wuduk? Ini Penjelasan Mufti - Oh! Media",
+      "published": "2026-12-29T04:15:19+00:00",
+      "summary": "Boleh Ke Guna Air Banjir Untuk Wuduk? Ini Penjelasan Mufti&nbsp;&nbsp;Oh! Media",
+      "sources": [
+        {
+          "name": "Oh! Media",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNYTZFaTFsZ1NZOFRwVjRZbThjU0RTUkhxMDlBTERWcVZVTmRZcVhyUnFoTkd3VlpEenNwWTFqSElTTkZqS2ZNQWI0NkhGMVVuVnRFNC1mUlo0SHFTaksyTF9sOHcyZw?oc=5"
+        }
+      ],
+      "query": "demam kepialu"
     }
   ]
 }
