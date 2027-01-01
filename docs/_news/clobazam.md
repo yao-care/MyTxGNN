@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Clobazam. 10 indikasi diramal."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Berita berkaitan Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Clobazam?">
-<strong>Clobazam</strong> kini mempunyai <strong>13 berita</strong> dan 10 indikasi diramal.
+<strong>Clobazam</strong> kini mempunyai <strong>12 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Clobazam dengan berita kesiha
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (13)
+## Berita berkaitan (12)
 
 ### [TMJ fires up JDT with 'unleash hell' message before Selangor win - NST Online](https://news.google.com/rss/articles/CBMipAFBVV95cUxPM25DS2FDSWJCc3VGclRDYnVIV3pXQjJhSnlseVN0Q3lZclFuZzNJdW43cFJpS1lqWktpS2xHbHM2anh6RVVKSnB1Z0NGeUlNeDZLbW9FWDBEbHJMdzNoSzhRLTJtTjVENFZLOVJwVFl2Z1VWUzVTaHlYUk5fdnNEZVR0S3BpSXYxMUgwMm90bldKVkdhOU9DRlRrcklKU2JSd0pKWNIBqgFBVV95cUxNbGtodzdkcXk3dTRRb1pkQnU2bkJsalZoZXlqRTN4aEEydUpRX1NYVUpxd2lSRFp6RWk2dU9MdVZ4cTBJcnpuTHA2Wi1fQTJ6akdyQ1lfSGxxYjRJOV9aTmFJc1o2SUpUNlRfY2lZRnZTQ1RJQTlKeEZncDRtYV9qaFhFYUViZEE2WWl4UVVaWjVnZmtDN1JVc2x1SkVQZkVJbVlKYU5EdEZhUQ?oc=5)
 
@@ -161,16 +161,6 @@ Sumber: [DayakDaily](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ3NrZm
 <span class="news-basis">Kaitan: “FIRES” → indikasi ramalan “Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)” (L5)</span>
 
 Sumber: [NST Online](https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHZZQmp2bk55eVZ4UW9UZXpsLTE4Sjl0Z292MmQyWHVYY3o4ZVJQbWdPQi13elMwdlE0aDZYLXU5NnN1RDJUV1A0Z05aUmVoX1otZ2Q5bUFER0w5WTVlRWFKSUhCSnY2SFd6akgzOWV3cjhHMmRTNjh2QUZRSGxRbFg2OEFHTHF2b2RQc3h6Rmh5bHl3cXNMLXNXVnlxQ2RYVGpfR2pwT2JaTGRPb2haTlRUZ1E1NVJJcFHSAb8BQVVfeXFMTjBGVGZUUVJuamdfV3JHQTdDdlU4UHl0ODBLaE5OdWVmRjJoUDBIMWUycUZuUWViWFFXMHhLMEVUTVBUQ1FXeUFjWTQ2dkdGSTJ1SkVjVVFuM2hQUXZSVkI5SXhJVUV6UzRhdXZfTEcxZ2l5SXZLd081Y3JqY3ZINzktMnBnQS0tZ0ZjVTU2R0x2Rk1ZRlhwcnZpcWRRZFZUVDh6SnppRnUyYTNtS3NiSlF3ZFJ6TW1tZHZ5TDd6Q28?oc=5)
-
----
-
-### [Fires destroy orang utan habitat in West Kalimantan - Borneo Bulletin](https://news.google.com/rss/articles/CBMiigFBVV95cUxNamxNYTZFVzJiVDl0aTVGY1hENlFaelhzNWluRHNxQ1hwTDFOU3pJcFNYNDF5Smt3d2dIejE1ZGdGOGVSM0RLVUt0NlA0czZHdzg5WE1lRkZDOGkxaDhqU2NXUHdpN0Rtc0F0aGNZaWY4bWZGbzhGeUNKTlFXV3YzZmg3THZ6bXBDYUE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">FIRES</span>
-
-<span class="news-basis">Kaitan: “FIRES” → indikasi ramalan “Sindrom epilepsi berkaitan jangkitan demam (febrile infection-related epilepsy syndrome)” (L5)</span>
-
-Sumber: [Borneo Bulletin](https://news.google.com/rss/articles/CBMiigFBVV95cUxNamxNYTZFVzJiVDl0aTVGY1hENlFaelhzNWluRHNxQ1hwTDFOU3pJcFNYNDF5Smt3d2dIejE1ZGdGOGVSM0RLVUt0NlA0czZHdzg5WE1lRkZDOGkxaDhqU2NXUHdpN0Rtc0F0aGNZaWY4bWZGbzhGeUNKTlFXV3YzZmg3THZ6bXBDYUE?oc=5)
 
 ---
 

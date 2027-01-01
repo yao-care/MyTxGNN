@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan lelah (asthma)"
+title: "Berita berkaitan asma (asthma)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang lelah (asthma). 4 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang asma (asthma). 6 berita, 2 ubat berkaitan."
 permalink: /news/asthma/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
-# Berita berkaitan lelah (asthma)
+# Berita berkaitan asma (asthma)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan lelah (asthma)?">
-<strong>lelah (asthma)</strong> kini mempunyai <strong>4 berita</strong> dan 2 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan asma (asthma)?">
+<strong>asma (asthma)</strong> kini mempunyai <strong>6 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “lelah” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “asma” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “lelah” dan menye
 </ul>
 </div>
 
-## Berita berkaitan (4)
+## Berita berkaitan (6)
+
+### [Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5)
+
+2026-12-31
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5)
+
+---
+
+### [Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVJUVEhZVWdGR1Z6aUI3WV9tUGVfbmxlZmNjMEUxT21JVzVmaHRtcktUdHVKOHd4azBibmdkTjdGOURXNDh1SFpwYngtVjBMSEk5emVmREFvMk5PXzVXVU4tZzYwa2NRTEhwcWxSNUg5dWlxdnpJdFNUelNCMHNXWEVCVk1IdG93d2RtSEJONnAxTnM0bDVuLXp2bw?oc=5)
+
+2026-12-30
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVJUVEhZVWdGR1Z6aUI3WV9tUGVfbmxlZmNjMEUxT21JVzVmaHRtcktUdHVKOHd4azBibmdkTjdGOURXNDh1SFpwYngtVjBMSEk5emVmREFvMk5PXzVXVU4tZzYwa2NRTEhwcWxSNUg5dWlxdnpJdFNUelNCMHNXWEVCVk1IdG93d2RtSEJONnAxTnM0bDVuLXp2bw?oc=5)
+
+---
 
 ### [Lelah Digital: Cabaran Kesihatan Mental Dan Kesejahteraan Manusia Dalam Era Teknologi](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVJBUHdPb05xb3llVkJQTGo2V2J3RlZTZlFnR0hWN2lPSXlrRWNPT1B5QWNqNTBRV2pzalAwQ0dqcHVDV3N5N1N0SHZqaFB5NnRXOU9WdkFTM1RxRUlLUXF1X0M2OG9yejY4eXU3RVpJbTNqNTFUc2Mtb3dHaWEzQURZamhHbFFFZmE5QmlsR1I5UGJtWmd2dGRSZ2NEb2JNek5QMjRKNUpHQU9Yb052MktLeHpYdw?oc=5)
 

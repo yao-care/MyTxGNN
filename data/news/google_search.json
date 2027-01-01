@@ -1,213 +1,408 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-01T02:07:12.768031+00:00",
-  "count": 11,
+  "fetched_at": "2027-01-01T10:12:35.770008+00:00",
+  "count": 26,
   "queries": [
-    "Kekurangan protrombin kongenital",
-    "Keratitis pendedahan",
-    "Keratokonjunktivitis epitelium berbintik",
-    "Keratokonjunktivitis epitelium berpunktum",
-    "Keratosis seborea",
-    "Koarktasi aorta atipikal",
-    "Kolangitis sklerosis",
-    "Konjunktivitis",
-    "Konjunktivitis berjangkit akut",
-    "Konjunktivitis papilari",
-    "Konjunktivitis rosasea",
-    "Kurap badan",
-    "Kusta",
-    "Laringitis",
-    "Leukemia mieloid",
-    "Limfoma folikular",
-    "Limfoma paru-paru primer",
-    "Limfoma sel mantel",
-    "Limfoma sel-T kutaneus primer",
-    "Lipoma kolon",
-    "Liposarkoma",
-    "Malaria Plasmodium falciparum",
-    "Malformasi aorta",
-    "Malformasi arteriovenus pulmonari",
-    "Malformasi esofagus bukan sindrom",
-    "Malformasi esofagus bukan sindromik",
-    "Mania gangguan afektif bipolar",
-    "Mastositoma ekstrakutaneus",
-    "Mesotelioma pleura malignan",
-    "Miasis",
-    "Mieloma sel plasma",
-    "Migrain dengan aura batang otak",
-    "Miopati distal jenis Tateyama",
-    "Miopati visera familial",
-    "Miopati viseral keluarga",
-    "Myeloma sel plasma",
-    "Neoplasma cauda equina",
-    "Neoplasma epiglotis",
-    "Neoplasma kolon",
-    "Neoplasma mieloproliferatif",
-    "Neoplasma pra-malignan",
-    "Neoplasma saluran aerodigestif atas",
-    "Neoplasma saraf trigeminal",
-    "Neoplasma sel B",
-    "Opsismodisplasia",
-    "Osteoartritis",
-    "Osteoporosis aruhan ubat",
-    "Osteoporosis pascamenopaus",
-    "Otitis media berjangkit",
-    "POTS",
-    "PRES",
-    "Pankreatitis",
-    "Pelekatan vitreus",
-    "Penyakit Crohn usus kecil",
-    "Penyakit Paget payudara",
-    "Penyakit arteri koronari",
-    "Penyakit berjangkit ektotriks",
-    "Penyakit buah pinggang hipertensi malignan",
-    "Penyakit buah pinggang hipertensif malignan",
-    "Penyakit esofagus"
+    "pilorospasma",
+    "pitiriasis versikolor",
+    "plag septisemik",
+    "platelet rendah",
+    "pneumonia streptokokus",
+    "polimikrogiria parieto-oksipital parasagital bilateral",
+    "polip dubur",
+    "polip endometrium",
+    "polip pita suara",
+    "polip rahim",
+    "porfiria berselang akut",
+    "porfiria intermiten akut",
+    "pra-eklampsia",
+    "pre-eklampsia teruk",
+    "preeklampsia ringan",
+    "priapisme",
+    "proktitis",
+    "pseudoakondroplasia",
+    "psikosis",
+    "purpura trombositopenik",
+    "purpura trombositopenik trombotik",
+    "rabdomiosarkoma embrionik parameningeal",
+    "radang gusi",
+    "radang konjunktiva",
+    "radang larinks",
+    "radang pankreas",
+    "radang paru-paru pneumocystis",
+    "radang peritoneum",
+    "radang sendi reumatoid",
+    "radang tekak",
+    "radang tendon",
+    "renal hypoplasia",
+    "retinopati diabetik",
+    "reumatoid artritis",
+    "rhabdomyosarcoma",
+    "riket hipofosfatemia keturunan",
+    "rinitis",
+    "rinosinusitis kronik",
+    "sakit jantung",
+    "sakit kepala migrain",
+    "sakit tulang ekor",
+    "salmonelosis",
+    "sariawan mulut",
+    "sarkoma Kaposi",
+    "sarkoma hati",
+    "sarkoma vulva",
+    "sciatica",
+    "scleroderma",
+    "sekatan duodenum",
+    "selesema",
+    "selsema biasa",
+    "senak perut",
+    "serangan jantung",
+    "siatika",
+    "sindrom Aarskog",
+    "sindrom Lesch-Nyhan",
+    "sindrom Malan",
+    "sindrom May-Thurner",
+    "sindrom Ohdo",
+    "sindrom PAPA"
   ],
-  "failed": 1,
+  "failed": 3,
   "news": [
     {
-      "id": "4c56d1411f81",
-      "title": "Wartawan derita penyakit CML terima sumbangan Tabung Kasih@HAWANA - Malaysia Tribune",
-      "published": "2026-12-30T08:37:45+00:00",
-      "summary": "Wartawan derita penyakit CML terima sumbangan Tabung Kasih@HAWANA&nbsp;&nbsp;Malaysia Tribune",
+      "id": "c5d65c2e43e8",
+      "title": "Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja | SinarPlus - SinarPlus",
+      "published": "2026-12-28T02:29:00+00:00",
+      "summary": "Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja | SinarPlus&nbsp;&nbsp;SinarPlus",
       "sources": [
         {
-          "name": "Malaysia Tribune",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPejdlNVl5Umxtc09fWXB5YXMzYndkajl1RHN5ZkxtUi1NdzZudzRNdXUxS3F1dm1OQ3FBbjhzOFZfWjZ5UXpjRE95XzBCT3psYy1nN3N1emd4N0ZxZ2pYVUtJZ1UyRmMzZGh5c1l4TXltM0FWWW9ZdE52MVFPN2hqS1c5eWdtMnVsSGQwVVZsQmhCSWRBNlhwNFVn?oc=5"
+          "name": "SinarPlus",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYTNqcWZlZXVhT0w3aHJsUXpLZnBmRGh2aU96SXYzMjJvQzZTeU1acEJoc3lsRTVhR3N2S1oyNHVILVZKY0pOYzVMR0M3aV9uUFBxRzlzeFJVVnhNT3AxTW5CbnVkV05CUUdNeXpPTVQyRE16QTBoWnVpTDBHTnU4NmU5OTZTSndVZE11SzEyX1o5Skt6U1VRYWZMcDJ6QW9YbG11Q1lnbkJLUEM4WXdZZ05KRHVuRUJXY3Ywd0lWODVzOTFMWFllbDRMR25PMDYzVjJDdVBBLUpvY2xubjV2WWpXNVpIRHVWQ09CTGNMQWxxNlJpMTlVR0drOUdCZ01zRUHSAWRBVV95cUxQMU5rRU1WV0tpMXphUC1HbEVQVzBzR09zVWJxaTMzZVpwdHFUMmF4ZUFZeDhxU1lzS2I1a1hCdVFNRGJoOS1IU2RuOU5tSUk0LWZZRjdMWk9rdGE3SGJ6T2Z6eG53?oc=5"
         }
       ],
-      "query": "Leukemia mieloid"
+      "query": "psikosis"
     },
     {
-      "id": "6f66ccf98fb1",
-      "title": "Krismas ini, Zuliana hanya mahu lebih masa bersama anak - Free Malaysia Today",
-      "published": "2026-12-27T07:00:00+00:00",
-      "summary": "Krismas ini, Zuliana hanya mahu lebih masa bersama anak&nbsp;&nbsp;Free Malaysia Today",
+      "id": "1aa985e24ac1",
+      "title": "Imbas 2026: Deretan Selebriti Tempatan Dan Antarabangsa Yang Pergi - Budiey",
+      "published": "2026-12-31T16:52:37+00:00",
+      "summary": "Imbas 2026: Deretan Selebriti Tempatan Dan Antarabangsa Yang Pergi&nbsp;&nbsp;Budiey",
       "sources": [
         {
-          "name": "Free Malaysia Today",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTGNiMDk1eEpvaXNQYjNRQ0NsYkNtdFIzVjRWUWdsVGZlQTMxdWlscDhMOEhpWU5sTERxNFdaN0lzZEhKaWdaNlkxa190Z2ZySFJiV213a0RDbm1XTW12WkFRRkRibExuQ0ZrdW4tRFNPYVExaVRUZEpIVXM2ZVN6R3NXRjUybXpSemxSZEJlUjlndDlwbzJ2NF9UV29YNVpXNXFfMVVvaGZzeldNS1I4YTBPUjItTGppbmNydWc4YUdIUQ?oc=5"
+          "name": "Budiey",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQjJ6SzhUWFlUVHJHSXRxRUFZTGlnUjJVUmNlT3Yyd0tPeUt5OGh2UmhrVjcwaEJZWERyOTB5a3pfeTZEeDNyNEkyTU51WmtHbzNfbnpkQ1JiNXRVSktDV2pjX0F3MU1wTkI4eVlBZl8tYkJZbXd5enZ6bWJLSm01X21BR3NCenRkaU5SWGlNaHpVSDA?oc=5"
         }
       ],
-      "query": "Leukemia mieloid"
+      "query": "sakit jantung"
     },
     {
-      "id": "e77aee4a7295",
-      "title": "Kembali dari Angola selepas empat tahun, pemuda itu dijangkiti malaria yang teruk, dengan tahap parasit mencecah hampir 100,000/mm³ darah. - Vietnam.vn",
-      "published": "2026-12-29T17:43:58+00:00",
-      "summary": "Kembali dari Angola selepas empat tahun, pemuda itu dijangkiti malaria yang teruk, dengan tahap parasit mencecah hampir 100,000/mm³ darah.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2tSM2cwYXJTa0hydEt3M2NuRG0xUzFja3h2SXBZVlE2ZDZjTm9QMi05REFPcXBwOFVabGhEV0ZQaXo1T3ZPSEtMX3I5SUw3OU4yM1FDWF8wQkwzZ3QtdDJNdVRMMC1faEU1UmdYRWJkaUxiaG5mTDdfbGFwd04xMnJNZTVQYTBBbDRSVXF6TEsyQmN2OXpnSDJZVXhIRUNMdkZXdmZYQXpzWTl4ZjVjdXEtd1Z5UTkxNVU2YWN3?oc=5"
-        }
-      ],
-      "query": "Malaria Plasmodium falciparum"
-    },
-    {
-      "id": "00574a5c02a9",
-      "title": "Pulang dari Angola, seorang pemuda berada dalam keadaan kritikal dengan hampir 100,000 parasit malaria setiap milimeter persegi. - Vietnam.vn",
-      "published": "2026-12-29T08:00:00+00:00",
-      "summary": "Pulang dari Angola, seorang pemuda berada dalam keadaan kritikal dengan hampir 100,000 parasit malaria setiap milimeter persegi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFlJSld5aFlYaV9jb0RRNEcyTmNlS1R1OE1TNXlnNUNIV0M3QUhyaWFkMG5zSlo4U0lza25VTmJsczU3Tm9sNjMzSll4WG1KWms3RHdoM3JyaFJTVlZSODMxSFpEN1o2cmZtNTVtX1lJbFFTcmt3NXhNZjRmZ1RkNGtmZlVLSHo0YS1xWmhhdHRBMTcxSlQxbHp0NjI5LXNYemNiX3NFdkQ?oc=5"
-        }
-      ],
-      "query": "Malaria Plasmodium falciparum"
-    },
-    {
-      "id": "99815323018d",
-      "title": "Membuka jalan baharu untuk pembangunan pelancongan perubatan di ibu kota. - Vietnam.vn",
-      "published": "2026-12-29T13:05:02+00:00",
-      "summary": "Membuka jalan baharu untuk pembangunan pelancongan perubatan di ibu kota.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OWW5XTU5sb2Z6RkpXNGFHSHl4OVFuYzRyS2IxV3c2VGc1OFh1Z3UwZlg2MmV2OFBkVENfOUxYN2h3RmJ0VW5JTEZfVVI2dER1MWdqRTlnTDYyOWEybUtPYU9HcU9lWUlPQTNqOVo0X3ZkTG9YLXlXdHNrdXlGQQ?oc=5"
-        }
-      ],
-      "query": "Osteoartritis"
-    },
-    {
-      "id": "ee4b119bc8c6",
-      "title": "Zhenneng Marks 40 Years of Cookware Manufacturing, Bringing Custom Product Development to Global Brands - Kosmo Online",
-      "published": "2026-12-31T06:00:00+00:00",
-      "summary": "Zhenneng Marks 40 Years of Cookware Manufacturing, Bringing Custom Product Development to Global Brands&nbsp;&nbsp;Kosmo Online",
+      "id": "b9e784a117e7",
+      "title": "Menjadi tua semakin mahal, cukupkah duit KWSP? - Kosmo Online",
+      "published": "2026-12-30T00:00:00+00:00",
+      "summary": "Menjadi tua semakin mahal, cukupkah duit KWSP?&nbsp;&nbsp;Kosmo Online",
       "sources": [
         {
           "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMlRhRVlvUnFYbDBQQXhsSWpaTHNyQjRyVE5udUtuSm5Ha1ZZeW5iRmFMVmJKLXBwbVhMVEM4eWF4dDZoZEI1dlBtaFduLVktUHJzbUVpNXNXN3ZWV2RfckRiS0huZ2NOUU9EV1hlQU9IdFNYZlVWbWJuNktvMDdDWWhxd0w2RVJfOFB0YlA2RHloRW9LSXB2N25nci1pOUJUWElSbDZVYkZLaW0wUTQ1R1JQSTNwM0lXdXRRMTdRNWE0NHVlNENUMDUxem1fNHh1em9EM09B?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YWk0xakpJSUNwWkg4cjhXQkdrVWVRc19DSk5XR0czQ1J1eUpEZS1XbTRfNTVZT2Nib284YjRKNUhFNUNLNkJhR2FJVQ?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "sakit jantung"
     },
     {
-      "id": "0bad27571545",
-      "title": "CGTN: Delivering For the People: How China Puts Governance Performance To The Test - Bernama",
-      "published": "2026-12-28T04:39:52+00:00",
-      "summary": "CGTN: Delivering For the People: How China Puts Governance Performance To The Test&nbsp;&nbsp;Bernama",
+      "id": "c63244cff42e",
+      "title": "Imbas 2026: Jalil Hamid, Kamarool Yusoff, Joey BPR & Cico Harahap dalam kenangan... Perginya legenda Hollywood Clint Eastwood & Chuck Norris - Suria FM",
+      "published": "2026-12-29T12:41:40+00:00",
+      "summary": "Imbas 2026: Jalil Hamid, Kamarool Yusoff, Joey BPR & Cico Harahap dalam kenangan... Perginya legenda Hollywood Clint Eastwood & Chuck Norris&nbsp;&nbsp;Suria FM",
       "sources": [
         {
-          "name": "Bernama",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pajFpZ1hxSmNIOURBNl92bEVfRjZoaEktYTJQN3BvNjlEMGpJVDA4ZVRuc2VaZ2w3aV81cXlSamYwbW1kYnV5UFo3dlA0ZDFGbW1vWnNUOTU5Q3c5aVRBWGJB?oc=5"
+          "name": "Suria FM",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeEZoZko1MDFXSFNfMU0tWm9WRVNNRGRwdXhhT3AyMU5MM2J6UmxJeXc1Y3RxLU9yMmJndnJnd2ViZlpEZlRhaXExcFVodHdzaFM5NnFPNEJEODFRS0Q3eElQRU44aktYNmFaV3MtajhTSjhOUFhlT0VVV21WWWZlczFseVBtWW52cW1SMHphRzFqNFRmc2pLdTVhaHpnWjZDNGtFUlZnYmJJOF83bktIdnhodTZFa21sSE5kRXRNWkl4aGY1N0tnU1c4cUpVS3otNjFLZGY3aUhBZG1seDBPZWlwQUZaWHZvbDZPcGFGUFhpY200N09v?oc=5"
         }
       ],
-      "query": "POTS"
+      "query": "sakit jantung"
     },
     {
-      "id": "fe62f03614e9",
-      "title": "Muzik di telefon bimbit: Daripada lagu majalah hingga penstriman - Letem světem Applem",
-      "published": "2026-12-30T15:02:12+00:00",
-      "summary": "Muzik di telefon bimbit: Daripada lagu majalah hingga penstriman&nbsp;&nbsp;Letem světem Applem",
+      "id": "3a42a420ece2",
+      "title": "Pemergian Ghazale satu kehilangan besar buat Melaka – Tun Mohd Ali - MalaysiaGazette",
+      "published": "2026-12-26T08:59:32+00:00",
+      "summary": "Pemergian Ghazale satu kehilangan besar buat Melaka – Tun Mohd Ali&nbsp;&nbsp;MalaysiaGazette",
       "sources": [
         {
-          "name": "Letem světem Applem",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZmRNQ1pGd3h2QmpWbTc3aU5LTEU0YmVvX1pYZzQzQjJLRGFfcE1nY29jdXhRRzBmcDNvSFJUUjZINzNaRzhFT1dSWWFUZ2RFdnZSZGVkU1NOR2JfYmtjR1V0TmtqeEh2SjFSLWlqNDVrX05wQ2c2dWhCSGM5TWI5UU41YlUwTFphemVCVmx3TTk1UUg4aGNFdjc2cWY3OE9xeHZGdUtCSTJpZjdibFdKNWFTQnFPZzU2S1ZSQXh1UHgyYl9zSkJycGdIQjZIbVVqYWNJTEJTSHI0Y0RfWkdHVENaMHg?oc=5"
+          "name": "MalaysiaGazette",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGhpVmhEanh5QTRuWWpackRBRzZ6THMyaURJNEJKMkVYREEwTzY0NnI0Z1ZhTjF1WXN0TXduTkF1VkZQRUVVVFFySjVWTDM4ZUZwYVlJWWJKTUVvYmNBM0wxbHo3SmtNTVJUQ1dGR3FHOVNmSEt6WWFQZUhLano3OVJtZGEtaFhadGcxSGdPaGxkLWFsNWlVRUZPUEpwYzV5UmQ0Sm9Taw?oc=5"
         }
       ],
-      "query": "PRES"
+      "query": "sakit jantung"
     },
     {
-      "id": "c730e1bf7c30",
-      "title": "Infarksi miokardium pada usia 41 tahun: Risiko daripada dislipidemia sering diabaikan. - Vietnam.vn",
-      "published": "2026-12-30T16:18:14+00:00",
-      "summary": "Infarksi miokardium pada usia 41 tahun: Risiko daripada dislipidemia sering diabaikan.&nbsp;&nbsp;Vietnam.vn",
+      "id": "62bc51a628ec",
+      "title": "BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema - BERITA Mediacorp",
+      "published": "2026-12-31T04:01:00+00:00",
+      "summary": "BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema&nbsp;&nbsp;BERITA Mediacorp",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTFHZGVSSDlwYnBvUmlIQ0FvOFAwNnBveV9OTTJla0Y2eDZ6N2M0LXZpX01IWjV5VGdyaDZLVWV3a2xLLXJxOUdzcVpHQmtUMjNiQ1JITmxTXzh4bDRCODFCdEtpTmZuNXR5V0pNNzljN2x5U2xvemJGVklkcWdFV25KYlRwRExxUEQ4RTBZMUg2a3k5ZTVV?oc=5"
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpaNWJzYkdUaUhPR0dNRnZsRWt6RUZSb1Z3Q29RLWNCTWliNl9ZdXpjcHV3NmdPTzlEb2Fpc2Z4NUJwTVVOb25HQTkwRmpCM2t2TXVEV0lBWW5rcng2QjJ2NWxybTJGMy1GelFOaG40SlpJV1Q5cWx4OXN3ODJyclcxYUpVY3pHUzhtclRGNzZZOUtNUml5UUN1UEwzODg0S2tYeTJqLTg4NTFpVmVKMDNoa2N0dDRBSEtrdk5n?oc=5"
         }
       ],
-      "query": "Penyakit arteri koronari"
+      "query": "selesema"
     },
     {
-      "id": "426772d0c9c6",
-      "title": "Abbott bekerjasama dengan doktor Vietnam untuk mengaplikasikan teknologi canggih dalam rawatan kardiovaskular. - Vietnam.vn",
-      "published": "2026-12-30T15:42:34+00:00",
-      "summary": "Abbott bekerjasama dengan doktor Vietnam untuk mengaplikasikan teknologi canggih dalam rawatan kardiovaskular.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdEtfcndXbXctX0R0LVdVc1VfSklBLWpvRWNxVHRTRnIwdnhrZ0M1SnV0aFg5VjlMTjJDMTJqT3FPcUFtYnRzbE1ua3ctcld3clFXTjZMb3lPeFhwckVwUFJHM3c4T0EzZGVScjdRTWUybENHUE9weFowZ0x6TW1PaVZrODlMYnBBdUxyZGlKMmZUQXhJTXFKbGZzejBDSWxtZWlCU0huVmxrSU9DelpfY1Z6TmJBVzQ?oc=5"
-        }
-      ],
-      "query": "Penyakit arteri koronari"
-    },
-    {
-      "id": "6c4924b4d993",
-      "title": "Mengapakah terdapat lebih ramai warga emas yang bersenam berbanding orang muda di taman-taman di Bandar Raya Ho Chi Minh? - Vietnam.vn",
-      "published": "2026-12-30T05:23:33+00:00",
-      "summary": "Mengapakah terdapat lebih ramai warga emas yang bersenam berbanding orang muda di taman-taman di Bandar Raya Ho Chi Minh?&nbsp;&nbsp;Vietnam.vn",
+      "id": "2981a901703a",
+      "title": "Melindungi kanak-kanak daripada penyakit pernafasan semasa musim sejuk. - Vietnam.vn",
+      "published": "2026-12-30T09:41:41+00:00",
+      "summary": "Melindungi kanak-kanak daripada penyakit pernafasan semasa musim sejuk.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWkxQV9ibXRDem53Q2lFWUxzdUlLNWNzenJBTExla2lWZkpLdXdYMWxPRFJoTmdEY0NkcGtTUHhOaGt5SHpPMEFjbmdLYzRMVEpMSjZRMXBTanN5R0xhWWtOMy1jcmdtYnhjSEUzVWxTRnRfRThCdEdpbUMxWGNFMDdPMHByTER3QTEzQmM0MlNMdXVRcXVYU1RYLVdqeDh2RndZ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PU3E0cHpPWXc2VHIzZnBCang4eHNLS2x2NDdOd2lpc2FIM3ZkRXhtS21VTlRMX2hVZDJmMWJ1WjZPS29heTdrZUNUUTM1UnA3NkhEVERGTWZicVZfcGVXbmg1LTRQREg1M0lsVVdMQl8?oc=5"
         }
       ],
-      "query": "Penyakit arteri koronari"
+      "query": "selesema"
+    },
+    {
+      "id": "f91fd6122079",
+      "title": "MERS-CoV mudah disalah anggap sebagai influenza bermusim; berhati-hatilah dengan risiko komplikasi yang teruk. - Vietnam.vn",
+      "published": "2026-12-30T05:00:15+00:00",
+      "summary": "MERS-CoV mudah disalah anggap sebagai influenza bermusim; berhati-hatilah dengan risiko komplikasi yang teruk.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNlMzWHg2U0ZVa0l6bjRPV1NzTDQyLXA1TjF6T1JLN0FNdnVyTy1mWUNqclJta0hWd05OQnNlNF9iOGZaZnRKdzJfRUFaRTVPeGhuZEFsWVRVaVlJSFpOMFlEeHBOWDd4R0dBQ0UyQnktbWNEcVdPZmpmSjVqTHRNWWdGanlMSGNfQWxlVk9TUDdDQQ?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "7838971b6c01",
+      "title": "Iraola: Pemain Liverpool yang menentang Hull tidak berlatih sepanjang minggu kerana selesema - 懂球帝",
+      "published": "2026-12-29T19:17:00+00:00",
+      "summary": "Iraola: Pemain Liverpool yang menentang Hull tidak berlatih sepanjang minggu kerana selesema&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pYklNcTAyN0IzeTZ5SFlxRUlfcVgwbnJNVlF1Vi10QVNCVGtpWk12aXpxNVY4QXpnSXRnXzZJVmVNVFU3bE13VS0xTlNnMlk?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "364314d9d918",
+      "title": "Portugal sahkan dua wabak baharu selesema burung jejaskan hampir 110,000 haiwan - Astro Awani",
+      "published": "2026-12-29T10:36:00+00:00",
+      "summary": "Portugal sahkan dua wabak baharu selesema burung jejaskan hampir 110,000 haiwan&nbsp;&nbsp;Astro Awani",
+      "sources": [
+        {
+          "name": "Astro Awani",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0paOXE4NXhRWERUYThhdm1kRE8ya09JN3pRRlB6THNfMWVOakd4RzVBek9rQmQxbDFFeTBKRnBBdVhGeWFIaXRsU1N4N251N1lOTWR3N01hZGdXTGNHWVVkSHFCTERrU3k1My1md2pKNDV4ajVldWt4cFN6cVctN0IxcTZJN1c5clByaXdwZno5d2pWSWhHUkZZd0ZYM2hxakVUVVBqVkpHdzFZbWw0TzdUYng0TXlQLXc?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "aad7f84ec225",
+      "title": "Adakah \"selesema lelaki\" benar-benar wujud? - Vietnam.vn",
+      "published": "2026-12-29T08:00:00+00:00",
+      "summary": "Adakah \"selesema lelaki\" benar-benar wujud?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQSm5HSjBBR0prT1YxRmlVeHNGaUMzZF9MXzd6aVJxYlJDUTZEX3JIRWpxQU9TVnpuMkpIRGJuTF81ZmRsTjN2WUczODBrOFVkdERzYlhhRUp3SmF1Z085MkRkdVoybEU?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "fdf5c9467269",
+      "title": "Selesema bermusim semakin meningkat: 7 cara berkesan untuk mencegah selesema. - Vietnam.vn",
+      "published": "2026-12-27T08:00:00+00:00",
+      "summary": "Selesema bermusim semakin meningkat: 7 cara berkesan untuk mencegah selesema.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BelBUeGJtM3Q4NUpRcEhyek54ajFFczBmMmZaRzJIMWstOE9UUjlTVUR2VnpMZU1Hbk1XenZtcXpqVjN1dDhxV0RSVDNCOWFiS2dTTDVyTlhadUp6ZHFjeWlYZVlWZW0zVnVad0lSZWczU2RWY0RIZXhxQ3o?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "7f5b4ba9c8d4",
+      "title": "Permaisuri Camilla tidak hadiri upacara Krismas akibat jangkitan selesema - Harian Metro",
+      "published": "2026-12-26T05:42:41+00:00",
+      "summary": "Permaisuri Camilla tidak hadiri upacara Krismas akibat jangkitan selesema&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTERlUlZWWEV6cmpJV1JLcUkwM1B5ank3UE9JR2wzeWxKX0F3c1NXMWhFcmtlaXZ3OEllQXZ2RlBrYXIwbksyQlRpS1JSbDhHOEpQNHZHdTZyM0lCcVBES2Rja1A2ZHZqTzRsbWE4QUlodDZCQVhDaW0yamlIcFlSX0hVYTB4TS12Tk9QQ1NJVlk5cF83QUlCOHJkdXlQVEg5NjdBamQ4Y1N2cGkyR3ZFQi1vYzZ3WFVZSEoycNIBwgFBVV95cUxOM1R3VkVULUlrczBCa2I5eHJQWWY2ZWNZWGZ5b2R3QllWeTFIaVZiVzBuZWExLXZkSENTb1QtTnNQUzNlWHZ2aEF0U3d6T2p5dlVRVjNvbmZfNHVCRFM1WHltY0JBUkJKaVZMUTEzTGxUQU1SWVVjekNUa3Zib1VkRVBfd3d5X3g5blZ5S2VXT0hFTjc2cWRpS0VpdWtRdWl0T0N6Um9HcHBDTXpzTlNhdFh1QU5fUHdleGI5MWdkNjA5Zw?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "8117d9646314",
+      "title": "Permaisuri Camilla tidak hadir upacara Krismas akibat selesema - Buletin TV3",
+      "published": "2026-12-25T11:49:25+00:00",
+      "summary": "Permaisuri Camilla tidak hadir upacara Krismas akibat selesema&nbsp;&nbsp;Buletin TV3",
+      "sources": [
+        {
+          "name": "Buletin TV3",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjQ5dzJIN2QtamdEWXJ2VDhwUllUcDV1RlRkdGR0d0l6cnNmN2M1cm9DYnlHcF9ELUZvenM3dlg3REREQmpQMUZTSkFDS1hZQmZqZVQ0dW1rWGtiOE1HYW5fcWxza3JYYkdaZElFYUpqVFJSQWFRZmNKT0JlRUtOSExRemRJdGdVVVdJamVVY1hvU1l6OXJzMzdRbHZpVE0?oc=5"
+        }
+      ],
+      "query": "selesema"
+    },
+    {
+      "id": "be6da6c69f88",
+      "title": "Kanak-kanak meraikan Hari Tahun Baru dalam cuaca sejuk beku; doktor menunjukkan 7 penyakit yang perlu diberi perhatian. - Vietnam.vn",
+      "published": "2026-12-31T12:26:08+00:00",
+      "summary": "Kanak-kanak meraikan Hari Tahun Baru dalam cuaca sejuk beku; doktor menunjukkan 7 penyakit yang perlu diberi perhatian.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNblY1VDdfcnZ0bzZ0cWJtUTZ5eDQ5aXVMSE5hdWtndFIzWG5kSzMxVUZyTGNwbkUzdkl1bkZvbW1VUTZGQ1hFQzRnWXFoZ0ZQSVNBV3BLcmIwTVBMM054cjhtaVUyTFdnR2x2anNuYVFjV0NTMkl1cnFEdm02Ykl1OE1paHJRQWNWaERjNE1LbEVKMk9RcUxyT2FLUDI5aHREUGRF?oc=5"
+        }
+      ],
+      "query": "selsema biasa"
+    },
+    {
+      "id": "46b488985919",
+      "title": "Ini Tanda-Tanda Awal RSV Perlu Diawasi Oleh First Time Parents Jika Anak Selsema - TRP | The Rakyat Post",
+      "published": "2026-12-29T07:57:36+00:00",
+      "summary": "Ini Tanda-Tanda Awal RSV Perlu Diawasi Oleh First Time Parents Jika Anak Selsema&nbsp;&nbsp;TRP | The Rakyat Post",
+      "sources": [
+        {
+          "name": "TRP | The Rakyat Post",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGhhLU5zZ0F4M29iNzZSekUtT04tWnV4aFRHTTg5YzE3T1MzYmc0WVUyVUE3U09BWjBmajBOR1dqVFRDai1YVmVDNHZsTzU2NVR6SUI4ZUMxeHBxb2ZLeDJUUzU1Ym82eHBBcDREc3NlTUxJYWJXMHk3TG9FVXJSeG5DOUo2OU5keklEdnpwRFNkeHVLZExvSTAtUHdxYTFUSjI2TEY5anMxVE1EWmRkTy1DOGJBSmhmaXdIOEdSMHN4a2tCYmVMbDBXY1BkZw?oc=5"
+        }
+      ],
+      "query": "selsema biasa"
+    },
+    {
+      "id": "5bc556dc2cce",
+      "title": "Tahap kolesterol jahat yang tinggi, walaupun tanpa gejala, masih boleh meningkatkan risiko serangan jantung. - Vietnam.vn",
+      "published": "2027-01-01T07:44:49+00:00",
+      "summary": "Tahap kolesterol jahat yang tinggi, walaupun tanpa gejala, masih boleh meningkatkan risiko serangan jantung.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnBvVnE5WXg0aTZjWVZYZmZIdjV5akVBSjUxRHhNODhQU1lhX2lTbGMxYWlnOXF3clBzYlV4Zk8tSzRfN0x5MVhRRWt5ZmVmQV9rVjdYR3BtV0VaM2hJY0o3QnZfVWxBLWdBemFlMlJSbE5Ub1dRbXVrQVZJdFFzN3lyWlZwNjl1OV8wNGhfcjhKZk5mLXBqN2U4VmwwYUh6VXdsMw?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "a8c1429ecfff",
+      "title": "Piala Dunia: Bekas pemain antarabangsa Jepun Atsuhiro Miura kongsi pengalaman serangan jantung - 懂球帝",
+      "published": "2027-01-01T02:33:00+00:00",
+      "summary": "Piala Dunia: Bekas pemain antarabangsa Jepun Atsuhiro Miura kongsi pengalaman serangan jantung&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IM0x6UXRacURWbXZyaFh3c0MxaWJVbjFLZWFZcG02bFNTZmk4Y18yc1NRMXJhVXp6Q3VISlFTQ1AyQWx6VXlvNzlmdGZnRHRDVk9kb1Zrcw?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "3b0cd42f9c6e",
+      "title": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk. - Vietnam.vn",
+      "published": "2026-12-31T09:52:19+00:00",
+      "summary": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "ccb0f5416c86",
+      "title": "Serangan jantung dalam kalangan warga emas: Walaupun tanpa sakit dada, ia masih boleh menjadi kritikal. - Vietnam.vn",
+      "published": "2026-12-31T09:52:19+00:00",
+      "summary": "Serangan jantung dalam kalangan warga emas: Walaupun tanpa sakit dada, ia masih boleh menjadi kritikal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNkpJNDRXYmplQW5fX3ROUHAtV3drVjlNRm1td25uUVRhZEdaTl9hR25nMk9GcURqQUhjN1JibXFjUW9zTzltVFdrV1dCZldOOUVUSERLLWVrOWRDSmJOU19JSGRoVl8yWWhmVVdfTDVRU04xc3BBaFhWdS1fTFdDRTBicXZFaGY5bHEyZVByN0hRYWc?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "a41f479d7d18",
+      "title": "Liga J1: Bekas pemain antarabangsa Jepun dan jurulatih Vissel Kobe, Atsuhiro Miura dibenarkan pulang selepas serangan jantung - 懂球帝",
+      "published": "2026-12-31T01:29:00+00:00",
+      "summary": "Liga J1: Bekas pemain antarabangsa Jepun dan jurulatih Vissel Kobe, Atsuhiro Miura dibenarkan pulang selepas serangan jantung&nbsp;&nbsp;懂球帝",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XcTNqSHN6MTVOQlNmQU1rS2duajl4d0xSRnBLRXpJTGpnbDUwbjlLOHdiS0txeWNKQjZYRm5NZlAzSF9ZeENlV0wybl9qTThtMHhSMWl3dw?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "c51ff48224af",
+      "title": "Warga emas maut kena serangan jatung ketika berurut - Newswav",
+      "published": "2026-12-30T14:08:37+00:00",
+      "summary": "Warga emas maut kena serangan jatung ketika berurut&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakNfd1U5TFloWjhsLTdhUWNCVXUzZ1ZwU2toWnVZVTR1U2dGdF9YX210WHBfNDhNU0ZHeFhzenc1VThIN3NoNXdpWFZoemFvR1hjLUhlQTNlcFVTUTktZ2llQUw3NHg4dm5rd1dFQVI4R0tLdXNrcl9QdS1KZXhxRGZTUXFvRmdWUUFNNWtzcEdqOUxIbzJB?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "c494771a318e",
+      "title": "Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital. - Vietnam.vn",
+      "published": "2026-12-30T09:46:01+00:00",
+      "summary": "Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVJUVEhZVWdGR1Z6aUI3WV9tUGVfbmxlZmNjMEUxT21JVzVmaHRtcktUdHVKOHd4azBibmdkTjdGOURXNDh1SFpwYngtVjBMSEk5emVmREFvMk5PXzVXVU4tZzYwa2NRTEhwcWxSNUg5dWlxdnpJdFNUelNCMHNXWEVCVk1IdG93d2RtSEJONnAxTnM0bDVuLXp2bw?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "ad61bb194936",
+      "title": "Lelaki Maut Akibat Serangan Jantung Ketika Aktiviti Bertali di Taman Tema - Newswav",
+      "published": "2026-12-28T03:20:03+00:00",
+      "summary": "Lelaki Maut Akibat Serangan Jantung Ketika Aktiviti Bertali di Taman Tema&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWI3aGNQTS1pUWpGSWdwWFNESWVtRzNULUNJWU1najk4OUNsVVlqdkgwQ2dTbzJmSUF6NmVPY2ZYSXhhOTFvdU02RDVraF9JV3Q0S3p1aS1ZTUNFS0FNaFJOeVJiYzlQd2stMGdIQ3hLbEZkYWt5Um1obm9YUUZDSEZHTk12MmtSM3RBcEhWZEVBalNaeExXeXJEWGtQQVBNMVQycXBtS3FTNjBXNzJ2YUFBSEY?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "0969ec0f6f91",
+      "title": "Jatuh Ketika Sertai Aktiviti Tali, Pemuda 23 Tahun Maut Akibat Serangan Jantung - Newswav",
+      "published": "2026-12-27T13:00:00+00:00",
+      "summary": "Jatuh Ketika Sertai Aktiviti Tali, Pemuda 23 Tahun Maut Akibat Serangan Jantung&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNVVSSnQ5RGZvT3N5WGFaTTFFRTM1QkNEUE8xV3JHTjBjNGROOC12cjlWNGFaYktGd3RqQ0dEWEwtWDNmd2kxUk0xUnpEM3dLZjlFZU90MXJ0UnAwMjJ6R3g2c3d1aFFtRzNsTDNOTERZQzU3d0lkR3RuZzdNbUJiT3lJNldqUHc3bWhqNzcxR3h6WHNPWER3Qy1HRnlJV2NkR3NDdTNvc1Rhb042SGp6dnlJZlVETTA?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
+    },
+    {
+      "id": "20c773609f03",
+      "title": "Malaysia Gazette. . Graduan USM Penerima Pingat Emas Maut Ketika Aktiviti Rekreasi #MGFlash\n\nSeorang graduan Universiti Sains Malaysia (USM) meninggal dunia selepas dipercayai mengalami serangan jantung ketika melakukan aktiviti menggunakan tali di pusat rekreasi Escape Ipoh, Batu Gajah, Perak, semalam.\n\n#malaysiagazette #USM #Perak #Graduan - Facebook",
+      "published": "2026-12-27T11:15:19+00:00",
+      "summary": "Malaysia Gazette. . Graduan USM Penerima Pingat Emas Maut Ketika Aktiviti Rekreasi #MGFlash Seorang graduan Universiti Sains Malaysia (USM) meninggal dunia selepas dipercayai mengalami serangan jantung ketika melakukan aktiviti menggunakan tali di pusat rekreasi Escape Ipoh, Batu Gajah, Perak, semalam. #malaysiagazette #USM #Perak #Graduan&nbsp;&nbsp;Facebook",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWlXT2xEWVVyaUIxLUJkUkNlRFRSamR2Y2VQSDBKSGV0bWRIY2QwOHRhN01GbzkwVTJGOUpKd3NPZXEwV0JROTRwcGI1TzJpamhnc3BWRGNpaDNIOGpYUTFCTEZGYWd0RUNjRFYwd2VZVXVRUzNCNGFOODJvTnB2azZENmVqQ055aWZvTTd0RTF1eFdIR3NTRDRhZUFCdS1KZGQ5bzM0clBaMmtWNkpZb1VBTi1pa1Q2dDd5TnZYTG9sX1JrbVVWS0F4NFVaOVpldGdrQjF5QzltVERPdmRV?oc=5"
+        }
+      ],
+      "query": "serangan jantung"
     }
   ]
 }

@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Theophylline. 6 indikasi diramal."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Berita berkaitan Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Theophylline?">
-<strong>Theophylline</strong> kini mempunyai <strong>4 berita</strong> dan 6 indikasi diramal.
+<strong>Theophylline</strong> kini mempunyai <strong>6 berita</strong> dan 6 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Theophylline dengan berita ke
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (4)
+## Berita berkaitan (6)
+
+### [Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5)
+
+2026-12-31 <span class="news-indication-tag">asma</span>
+
+<span class="news-basis">Kaitan: “asma” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5)
+
+---
+
+### [Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital.](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVJUVEhZVWdGR1Z6aUI3WV9tUGVfbmxlZmNjMEUxT21JVzVmaHRtcktUdHVKOHd4azBibmdkTjdGOURXNDh1SFpwYngtVjBMSEk5emVmREFvMk5PXzVXVU4tZzYwa2NRTEhwcWxSNUg5dWlxdnpJdFNUelNCMHNXWEVCVk1IdG93d2RtSEJONnAxTnM0bDVuLXp2bw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">sesak nafas</span>
+
+<span class="news-basis">Kaitan: “sesak nafas” → indikasi asal</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVJUVEhZVWdGR1Z6aUI3WV9tUGVfbmxlZmNjMEUxT21JVzVmaHRtcktUdHVKOHd4azBibmdkTjdGOURXNDh1SFpwYngtVjBMSEk5emVmREFvMk5PXzVXVU4tZzYwa2NRTEhwcWxSNUg5dWlxdnpJdFNUelNCMHNXWEVCVk1IdG93d2RtSEJONnAxTnM0bDVuLXp2bw?oc=5)
+
+---
 
 ### [Lelah Digital: Cabaran Kesihatan Mental Dan Kesejahteraan Manusia Dalam Era Teknologi](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVJBUHdPb05xb3llVkJQTGo2V2J3RlZTZlFnR0hWN2lPSXlrRWNPT1B5QWNqNTBRV2pzalAwQ0dqcHVDV3N5N1N0SHZqaFB5NnRXOU9WdkFTM1RxRUlLUXF1X0M2OG9yejY4eXU3RVpJbTNqNTFUc2Mtb3dHaWEzQURZamhHbFFFZmE5QmlsR1I5UGJtWmd2dGRSZ2NEb2JNek5QMjRKNUpHQU9Yb052MktLeHpYdw?oc=5)
 

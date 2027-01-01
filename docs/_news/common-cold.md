@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Berita berkaitan selesema (common cold)"
+title: "Berita berkaitan demam selesema (common cold)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang selesema (common cold). 26 berita, 4 ubat berkaitan."
+description: "Berita kesihatan tentang demam selesema (common cold). 31 berita, 4 ubat berkaitan."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
-# Berita berkaitan selesema (common cold)
+# Berita berkaitan demam selesema (common cold)
 
 [← Kembali ke ringkasan berita]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Apakah berita berkaitan selesema (common cold)?">
-<strong>selesema (common cold)</strong> kini mempunyai <strong>26 berita</strong> dan 4 ubat berkaitan.
+<p class="key-answer" data-question="Apakah berita berkaitan demam selesema (common cold)?">
+<strong>demam selesema (common cold)</strong> kini mempunyai <strong>31 berita</strong> dan 4 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
-Halaman ini menghimpunkan berita kesihatan terkini tentang “selesema” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
+Halaman ini menghimpunkan berita kesihatan terkini tentang “demam selesema” dan menyenaraikan secara berasingan ubat dalam pangkalan data MyTxGNN yang indikasi ramalannya merangkumi penyakit ini serta ubat yang indikasi asalnya menyebut penyakit ini.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,39 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “selesema” dan me
 </ul>
 </div>
 
-## Berita berkaitan (26)
+## Berita berkaitan (31)
+
+### [BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema - BERITA Mediacorp](https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpaNWJzYkdUaUhPR0dNRnZsRWt6RUZSb1Z3Q29RLWNCTWliNl9ZdXpjcHV3NmdPTzlEb2Fpc2Z4NUJwTVVOb25HQTkwRmpCM2t2TXVEV0lBWW5rcng2QjJ2NWxybTJGMy1GelFOaG40SlpJV1Q5cWx4OXN3ODJyclcxYUpVY3pHUzhtclRGNzZZOUtNUml5UUN1UEwzODg0S2tYeTJqLTg4NTFpVmVKMDNoa2N0dDRBSEtrdk5n?oc=5)
+
+2026-12-31
+
+Sumber: [BERITA Mediacorp](https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpaNWJzYkdUaUhPR0dNRnZsRWt6RUZSb1Z3Q29RLWNCTWliNl9ZdXpjcHV3NmdPTzlEb2Fpc2Z4NUJwTVVOb25HQTkwRmpCM2t2TXVEV0lBWW5rcng2QjJ2NWxybTJGMy1GelFOaG40SlpJV1Q5cWx4OXN3ODJyclcxYUpVY3pHUzhtclRGNzZZOUtNUml5UUN1UEwzODg0S2tYeTJqLTg4NTFpVmVKMDNoa2N0dDRBSEtrdk5n?oc=5)
+
+---
+
+### [Iraola: Pemain Liverpool yang menentang Hull tidak berlatih sepanjang minggu kerana selesema](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pYklNcTAyN0IzeTZ5SFlxRUlfcVgwbnJNVlF1Vi10QVNCVGtpWk12aXpxNVY4QXpnSXRnXzZJVmVNVFU3bE13VS0xTlNnMlk?oc=5)
+
+2026-12-29
+
+Sumber: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pYklNcTAyN0IzeTZ5SFlxRUlfcVgwbnJNVlF1Vi10QVNCVGtpWk12aXpxNVY4QXpnSXRnXzZJVmVNVFU3bE13VS0xTlNnMlk?oc=5)
+
+---
+
+### [Portugal sahkan dua wabak baharu selesema burung jejaskan hampir 110,000 haiwan - Astro Awani](https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0paOXE4NXhRWERUYThhdm1kRE8ya09JN3pRRlB6THNfMWVOakd4RzVBek9rQmQxbDFFeTBKRnBBdVhGeWFIaXRsU1N4N251N1lOTWR3N01hZGdXTGNHWVVkSHFCTERrU3k1My1md2pKNDV4ajVldWt4cFN6cVctN0IxcTZJN1c5clByaXdwZno5d2pWSWhHUkZZd0ZYM2hxakVUVVBqVkpHdzFZbWw0TzdUYng0TXlQLXc?oc=5)
+
+2026-12-29
+
+Sumber: [Astro Awani](https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0paOXE4NXhRWERUYThhdm1kRE8ya09JN3pRRlB6THNfMWVOakd4RzVBek9rQmQxbDFFeTBKRnBBdVhGeWFIaXRsU1N4N251N1lOTWR3N01hZGdXTGNHWVVkSHFCTERrU3k1My1md2pKNDV4ajVldWt4cFN6cVctN0IxcTZJN1c5clByaXdwZno5d2pWSWhHUkZZd0ZYM2hxakVUVVBqVkpHdzFZbWw0TzdUYng0TXlQLXc?oc=5)
+
+---
+
+### [Adakah "selesema lelaki" benar-benar wujud?](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQSm5HSjBBR0prT1YxRmlVeHNGaUMzZF9MXzd6aVJxYlJDUTZEX3JIRWpxQU9TVnpuMkpIRGJuTF81ZmRsTjN2WUczODBrOFVkdERzYlhhRUp3SmF1Z085MkRkdVoybEU?oc=5)
+
+2026-12-29
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQSm5HSjBBR0prT1YxRmlVeHNGaUMzZF9MXzd6aVJxYlJDUTZEX3JIRWpxQU9TVnpuMkpIRGJuTF81ZmRsTjN2WUczODBrOFVkdERzYlhhRUp3SmF1Z085MkRkdVoybEU?oc=5)
+
+---
 
 ### [Hong Kong (China) berjaga-jaga terhadap risiko wabak selesema yang berlarutan sehingga Tahun Baru Cina.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmJUcTBRNjJTSG0yakRFb0dRcjBuTHlXZldpdjFqUUx0Q2NTdzZwRGZwQmJuN1VHbmdDRXJuTTdHZko3OV9QZVJlSWxzSTE4UnUzQTRudF9BeUhCbXdnNVl3c01CMWJfYXRiTnhfcWpaeVlXUGtWNEs4ZEg3X3ZEN1NuSDY2anZlZzhucDRILU5wNWk1VThtbWdWMFlYUE5LYlpUUkdkemc2QQ?oc=5)
 
@@ -56,11 +88,19 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVZtdl
 
 ---
 
+### [Selesema bermusim semakin meningkat: 7 cara berkesan untuk mencegah selesema.](https://news.google.com/rss/articles/CBMifEFVX3lxTE9BelBUeGJtM3Q4NUpRcEhyek54ajFFczBmMmZaRzJIMWstOE9UUjlTVUR2VnpMZU1Hbk1XenZtcXpqVjN1dDhxV0RSVDNCOWFiS2dTTDVyTlhadUp6ZHFjeWlYZVlWZW0zVnVad0lSZWczU2RWY0RIZXhxQ3o?oc=5)
+
+2026-12-27
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE9BelBUeGJtM3Q4NUpRcEhyek54ajFFczBmMmZaRzJIMWstOE9UUjlTVUR2VnpMZU1Hbk1XenZtcXpqVjN1dDhxV0RSVDNCOWFiS2dTTDVyTlhadUp6ZHFjeWlYZVlWZW0zVnVad0lSZWczU2RWY0RIZXhxQ3o?oc=5)
+
+---
+
 ### [Permaisuri Camilla tidak hadiri upacara Krismas akibat jangkitan selesema - Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTERlUlZWWEV6cmpJV1JLcUkwM1B5ank3UE9JR2wzeWxKX0F3c1NXMWhFcmtlaXZ3OEllQXZ2RlBrYXIwbksyQlRpS1JSbDhHOEpQNHZHdTZyM0lCcVBES2Rja1A2ZHZqTzRsbWE4QUlodDZCQVhDaW0yamlIcFlSX0hVYTB4TS12Tk9QQ1NJVlk5cF83QUlCOHJkdXlQVEg5NjdBamQ4Y1N2cGkyR3ZFQi1vYzZ3WFVZSEoycNIBwgFBVV95cUxOM1R3VkVULUlrczBCa2I5eHJQWWY2ZWNZWGZ5b2R3QllWeTFIaVZiVzBuZWExLXZkSENTb1QtTnNQUzNlWHZ2aEF0U3d6T2p5dlVRVjNvbmZfNHVCRFM1WHltY0JBUkJKaVZMUTEzTGxUQU1SWVVjekNUa3Zib1VkRVBfd3d5X3g5blZ5S2VXT0hFTjc2cWRpS0VpdWtRdWl0T0N6Um9HcHBDTXpzTlNhdFh1QU5fUHdleGI5MWdkNjA5Zw?oc=5)
 
 2026-12-25
 
-Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTERlUlZWWEV6cmpJV1JLcUkwM1B5ank3UE9JR2wzeWxKX0F3c1NXMWhFcmtlaXZ3OEllQXZ2RlBrYXIwbksyQlRpS1JSbDhHOEpQNHZHdTZyM0lCcVBES2Rja1A2ZHZqTzRsbWE4QUlodDZCQVhDaW0yamlIcFlSX0hVYTB4TS12Tk9QQ1NJVlk5cF83QUlCOHJkdXlQVEg5NjdBamQ4Y1N2cGkyR3ZFQi1vYzZ3WFVZSEoycNIBwgFBVV95cUxOM1R3VkVULUlrczBCa2I5eHJQWWY2ZWNZWGZ5b2R3QllWeTFIaVZiVzBuZWExLXZkSENTb1QtTnNQUzNlWHZ2aEF0U3d6T2p5dlVRVjNvbmZfNHVCRFM1WHltY0JBUkJKaVZMUTEzTGxUQU1SWVVjekNUa3Zib1VkRVBfd3d5X3g5blZ5S2VXT0hFTjc2cWRpS0VpdWtRdWl0T0N6Um9HcHBDTXpzTlNhdFh1QU5fUHdleGI5MWdkNjA5Zw?oc=5) · [Harian Metro](https://news.google.com/rss/articles/CBMiXkFVX3lxTE95WmpZUEhpbnU2dFRxQUlMYjlrbklHb3hWNEtuS212TVpzUnM0MVE5WTBjbTU4T0hjeTNya2lkdlRhcFRlQ2J5NExXaVdQN3Y5dHhEZEhIWkVTakFpanc?oc=5) · [Buletin TV3](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjQ5dzJIN2QtamdEWXJ2VDhwUllUcDV1RlRkdGR0d0l6cnNmN2M1cm9DYnlHcF9ELUZvenM3dlg3REREQmpQMUZTSkFDS1hZQmZqZVQ0dW1rWGtiOE1HYW5fcWxza3JYYkdaZElFYUpqVFJSQWFRZmNKT0JlRUtOSExRemRJdGdVVVdJamVVY1hvU1l6OXJzMzdRbHZpVE0?oc=5)
+Sumber: [Harian Metro](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTERlUlZWWEV6cmpJV1JLcUkwM1B5ank3UE9JR2wzeWxKX0F3c1NXMWhFcmtlaXZ3OEllQXZ2RlBrYXIwbksyQlRpS1JSbDhHOEpQNHZHdTZyM0lCcVBES2Rja1A2ZHZqTzRsbWE4QUlodDZCQVhDaW0yamlIcFlSX0hVYTB4TS12Tk9QQ1NJVlk5cF83QUlCOHJkdXlQVEg5NjdBamQ4Y1N2cGkyR3ZFQi1vYzZ3WFVZSEoycNIBwgFBVV95cUxOM1R3VkVULUlrczBCa2I5eHJQWWY2ZWNZWGZ5b2R3QllWeTFIaVZiVzBuZWExLXZkSENTb1QtTnNQUzNlWHZ2aEF0U3d6T2p5dlVRVjNvbmZfNHVCRFM1WHltY0JBUkJKaVZMUTEzTGxUQU1SWVVjekNUa3Zib1VkRVBfd3d5X3g5blZ5S2VXT0hFTjc2cWRpS0VpdWtRdWl0T0N6Um9HcHBDTXpzTlNhdFh1QU5fUHdleGI5MWdkNjA5Zw?oc=5) · [Buletin TV3](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjQ5dzJIN2QtamdEWXJ2VDhwUllUcDV1RlRkdGR0d0l6cnNmN2M1cm9DYnlHcF9ELUZvenM3dlg3REREQmpQMUZTSkFDS1hZQmZqZVQ0dW1rWGtiOE1HYW5fcWxza3JYYkdaZElFYUpqVFJSQWFRZmNKT0JlRUtOSExRemRJdGdVVVdJamVVY1hvU1l6OXJzMzdRbHZpVE0?oc=5)
 
 ---
 

@@ -1,7 +1,194 @@
 {
-  "generated": "2027-01-01T02:08:35.487664+00:00",
-  "count": 302,
+  "generated": "2027-01-01T10:13:56.975062+00:00",
+  "count": 307,
   "news": [
+    {
+      "id": "3b0cd42f9c6e",
+      "title": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.",
+      "published": "2026-12-31T09:52:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "62bc51a628ec",
+      "title": "BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema - BERITA Mediacorp",
+      "published": "2026-12-31T04:01:00+00:00",
+      "sources": [
+        {
+          "name": "BERITA Mediacorp",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpaNWJzYkdUaUhPR0dNRnZsRWt6RUZSb1Z3Q29RLWNCTWliNl9ZdXpjcHV3NmdPTzlEb2Fpc2Z4NUJwTVVOb25HQTkwRmpCM2t2TXVEV0lBWW5rcng2QjJ2NWxybTJGMy1GelFOaG40SlpJV1Q5cWx4OXN3ODJyclcxYUpVY3pHUzhtclRGNzZZOUtNUml5UUN1UEwzODg0S2tYeTJqLTg4NTFpVmVKMDNoa2N0dDRBSEtrdk5n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "demam selesema",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c494771a318e",
+      "title": "Mengalami sesak nafas yang teruk selepas bekerja, lelaki berusia 47 tahun itu mengalami serangan jantung di luar hospital.",
+      "published": "2026-12-30T09:46:01+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVJUVEhZVWdGR1Z6aUI3WV9tUGVfbmxlZmNjMEUxT21JVzVmaHRtcktUdHVKOHd4azBibmdkTjdGOURXNDh1SFpwYngtVjBMSEk5emVmREFvMk5PXzVXVU4tZzYwa2NRTEhwcWxSNUg5dWlxdnpJdFNUelNCMHNXWEVCVk1IdG93d2RtSEJONnAxTnM0bDVuLXp2bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "sesak nafas",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7838971b6c01",
+      "title": "Iraola: Pemain Liverpool yang menentang Hull tidak berlatih sepanjang minggu kerana selesema",
+      "published": "2026-12-29T19:17:00+00:00",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pYklNcTAyN0IzeTZ5SFlxRUlfcVgwbnJNVlF1Vi10QVNCVGtpWk12aXpxNVY4QXpnSXRnXzZJVmVNVFU3bE13VS0xTlNnMlk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "364314d9d918",
+      "title": "Portugal sahkan dua wabak baharu selesema burung jejaskan hampir 110,000 haiwan - Astro Awani",
+      "published": "2026-12-29T10:36:00+00:00",
+      "sources": [
+        {
+          "name": "Astro Awani",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0paOXE4NXhRWERUYThhdm1kRE8ya09JN3pRRlB6THNfMWVOakd4RzVBek9rQmQxbDFFeTBKRnBBdVhGeWFIaXRsU1N4N251N1lOTWR3N01hZGdXTGNHWVVkSHFCTERrU3k1My1md2pKNDV4ajVldWt4cFN6cVctN0IxcTZJN1c5clByaXdwZno5d2pWSWhHUkZZd0ZYM2hxakVUVVBqVkpHdzFZbWw0TzdUYng0TXlQLXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "aad7f84ec225",
+      "title": "Adakah \"selesema lelaki\" benar-benar wujud?",
+      "published": "2026-12-29T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQSm5HSjBBR0prT1YxRmlVeHNGaUMzZF9MXzd6aVJxYlJDUTZEX3JIRWpxQU9TVnpuMkpIRGJuTF81ZmRsTjN2WUczODBrOFVkdERzYlhhRUp3SmF1Z085MkRkdVoybEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c5d65c2e43e8",
+      "title": "Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja | SinarPlus",
+      "published": "2026-12-28T02:29:00+00:00",
+      "sources": [
+        {
+          "name": "SinarPlus",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYTNqcWZlZXVhT0w3aHJsUXpLZnBmRGh2aU96SXYzMjJvQzZTeU1acEJoc3lsRTVhR3N2S1oyNHVILVZKY0pOYzVMR0M3aV9uUFBxRzlzeFJVVnhNT3AxTW5CbnVkV05CUUdNeXpPTVQyRE16QTBoWnVpTDBHTnU4NmU5OTZTSndVZE11SzEyX1o5Skt6U1VRYWZMcDJ6QW9YbG11Q1lnbkJLUEM4WXdZZ05KRHVuRUJXY3Ywd0lWODVzOTFMWFllbDRMR25PMDYzVjJDdVBBLUpvY2xubjV2WWpXNVpIRHVWQ09CTGNMQWxxNlJpMTlVR0drOUdCZ01zRUHSAWRBVV95cUxQMU5rRU1WV0tpMXphUC1HbEVQVzBzR09zVWJxaTMzZVpwdHFUMmF4ZUFZeDhxU1lzS2I1a1hCdVFNRGJoOS1IU2RuOU5tSUk0LWZZRjdMWk9rdGE3SGJ6T2Z6eG53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "ketagihan nikotin",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fdf5c9467269",
+      "title": "Selesema bermusim semakin meningkat: 7 cara berkesan untuk mencegah selesema.",
+      "published": "2026-12-27T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BelBUeGJtM3Q4NUpRcEhyek54ajFFczBmMmZaRzJIMWstOE9UUjlTVUR2VnpMZU1Hbk1XenZtcXpqVjN1dDhxV0RSVDNCOWFiS2dTTDVyTlhadUp6ZHFjeWlYZVlWZW0zVnVad0lSZWczU2RWY0RIZXhxQ3o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7f5b4ba9c8d4",
+      "title": "Permaisuri Camilla tidak hadiri upacara Krismas akibat jangkitan selesema - Harian Metro",
+      "published": "2026-12-25T11:49:25+00:00",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTERlUlZWWEV6cmpJV1JLcUkwM1B5ank3UE9JR2wzeWxKX0F3c1NXMWhFcmtlaXZ3OEllQXZ2RlBrYXIwbksyQlRpS1JSbDhHOEpQNHZHdTZyM0lCcVBES2Rja1A2ZHZqTzRsbWE4QUlodDZCQVhDaW0yamlIcFlSX0hVYTB4TS12Tk9QQ1NJVlk5cF83QUlCOHJkdXlQVEg5NjdBamQ4Y1N2cGkyR3ZFQi1vYzZ3WFVZSEoycNIBwgFBVV95cUxOM1R3VkVULUlrczBCa2I5eHJQWWY2ZWNZWGZ5b2R3QllWeTFIaVZiVzBuZWExLXZkSENTb1QtTnNQUzNlWHZ2aEF0U3d6T2p5dlVRVjNvbmZfNHVCRFM1WHltY0JBUkJKaVZMUTEzTGxUQU1SWVVjekNUa3Zib1VkRVBfd3d5X3g5blZ5S2VXT0hFTjc2cWRpS0VpdWtRdWl0T0N6Um9HcHBDTXpzTlNhdFh1QU5fUHdleGI5MWdkNjA5Zw?oc=5"
+        },
+        {
+          "name": "Buletin TV3",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjQ5dzJIN2QtamdEWXJ2VDhwUllUcDV1RlRkdGR0d0l6cnNmN2M1cm9DYnlHcF9ELUZvenM3dlg3REREQmpQMUZTSkFDS1hZQmZqZVQ0dW1rWGtiOE1HYW5fcWxza3JYYkdaZElFYUpqVFJSQWFRZmNKT0JlRUtOSExRemRJdGdVVVdJamVVY1hvU1l6OXJzMzdRbHZpVE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "selesema",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "e77aee4a7295",
       "title": "Kembali dari Angola selepas empat tahun, pemuda itu dijangkiti malaria yang teruk, dengan tahap parasit mencecah hampir 100,000/mm³ darah.",
@@ -522,31 +709,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c5d65c2e43e8",
-      "title": "Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja | SinarPlus",
-      "published": "2026-12-28T02:29:00+00:00",
-      "sources": [
-        {
-          "name": "SinarPlus",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYTNqcWZlZXVhT0w3aHJsUXpLZnBmRGh2aU96SXYzMjJvQzZTeU1acEJoc3lsRTVhR3N2S1oyNHVILVZKY0pOYzVMR0M3aV9uUFBxRzlzeFJVVnhNT3AxTW5CbnVkV05CUUdNeXpPTVQyRE16QTBoWnVpTDBHTnU4NmU5OTZTSndVZE11SzEyX1o5Skt6U1VRYWZMcDJ6QW9YbG11Q1lnbkJLUEM4WXdZZ05KRHVuRUJXY3Ywd0lWODVzOTFMWFllbDRMR25PMDYzVjJDdVBBLUpvY2xubjV2WWpXNVpIRHVWQ09CTGNMQWxxNlJpMTlVR0drOUdCZ01zRUHSAWRBVV95cUxQMU5rRU1WV0tpMXphUC1HbEVQVzBzR09zVWJxaTMzZVpwdHFUMmF4ZUFZeDhxU1lzS2I1a1hCdVFNRGJoOS1IU2RuOU5tSUk0LWZZRjdMWk9rdGE3SGJ6T2Z6eG53?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "ketagihan nikotin",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
             }
           ]
         }
@@ -2466,33 +2628,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVZtdlkwcmVaS19CTkRRUkRFWUltbG83WkM5MW1BRUNhTmZYTkREMTZXbXEwSVFXNFV5ZGtiNDF0YVNRMHZvM29jRjh6alVRU2pTN2dvclRZTGFaSjU2dkRsNXlpNVFsSWwtZHJYZjVMVENaNlVhSHhXVjc2ZEdHSU5adFNQaURWeEc5eTUwX09WUGJBa3NmS2JDckVfeXE4VUpVT20wWUdkQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "selesema",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "7f5b4ba9c8d4",
-      "title": "Permaisuri Camilla tidak hadiri upacara Krismas akibat jangkitan selesema - Harian Metro",
-      "published": "2026-12-25T11:49:25+00:00",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTERlUlZWWEV6cmpJV1JLcUkwM1B5ank3UE9JR2wzeWxKX0F3c1NXMWhFcmtlaXZ3OEllQXZ2RlBrYXIwbksyQlRpS1JSbDhHOEpQNHZHdTZyM0lCcVBES2Rja1A2ZHZqTzRsbWE4QUlodDZCQVhDaW0yamlIcFlSX0hVYTB4TS12Tk9QQ1NJVlk5cF83QUlCOHJkdXlQVEg5NjdBamQ4Y1N2cGkyR3ZFQi1vYzZ3WFVZSEoycNIBwgFBVV95cUxOM1R3VkVULUlrczBCa2I5eHJQWWY2ZWNZWGZ5b2R3QllWeTFIaVZiVzBuZWExLXZkSENTb1QtTnNQUzNlWHZ2aEF0U3d6T2p5dlVRVjNvbmZfNHVCRFM1WHltY0JBUkJKaVZMUTEzTGxUQU1SWVVjekNUa3Zib1VkRVBfd3d5X3g5blZ5S2VXT0hFTjc2cWRpS0VpdWtRdWl0T0N6Um9HcHBDTXpzTlNhdFh1QU5fUHdleGI5MWdkNjA5Zw?oc=5"
-        },
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95WmpZUEhpbnU2dFRxQUlMYjlrbklHb3hWNEtuS212TVpzUnM0MVE5WTBjbTU4T0hjeTNya2lkdlRhcFRlQ2J5NExXaVdQN3Y5dHhEZEhIWkVTakFpanc?oc=5"
-        },
-        {
-          "name": "Buletin TV3",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjQ5dzJIN2QtamdEWXJ2VDhwUllUcDV1RlRkdGR0d0l6cnNmN2M1cm9DYnlHcF9ELUZvenM3dlg3REREQmpQMUZTSkFDS1hZQmZqZVQ0dW1rWGtiOE1HYW5fcWxza3JYYkdaZElFYUpqVFJSQWFRZmNKT0JlRUtOSExRemRJdGdVVVdJamVVY1hvU1l6OXJzMzdRbHZpVE0?oc=5"
         }
       ],
       "keywords": [
@@ -15395,106 +15530,6 @@
       ]
     },
     {
-      "id": "80bb73793761",
-      "title": "Assunta Hospital Collaborates With Curie Oncology To Offer Cancer Care Services",
-      "published": "2026-12-02T03:30:00+00:00",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/assunta-hospital-collaborates-with-curie-oncology-to-offer-cancer-care-services/"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d5c9f4e3e763",
       "title": "Seorang lelaki berusia 34 tahun telah didiagnosis menghidap kanser kolorektal kerana dia mengabaikan tanda-tanda amaran.",
       "published": "2026-12-06T03:16:22+00:00",
@@ -15861,31 +15896,6 @@
         {
           "name": "NST Online",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHZZQmp2bk55eVZ4UW9UZXpsLTE4Sjl0Z292MmQyWHVYY3o4ZVJQbWdPQi13elMwdlE0aDZYLXU5NnN1RDJUV1A0Z05aUmVoX1otZ2Q5bUFER0w5WTVlRWFKSUhCSnY2SFd6akgzOWV3cjhHMmRTNjh2QUZRSGxRbFg2OEFHTHF2b2RQc3h6Rmh5bHl3cXNMLXNXVnlxQ2RYVGpfR2pwT2JaTGRPb2haTlRUZ1E1NVJJcFHSAb8BQVVfeXFMTjBGVGZUUVJuamdfV3JHQTdDdlU4UHl0ODBLaE5OdWVmRjJoUDBIMWUycUZuUWViWFFXMHhLMEVUTVBUQ1FXeUFjWTQ2dkdGSTJ1SkVjVVFuM2hQUXZSVkI5SXhJVUV6UzRhdXZfTEcxZ2l5SXZLd081Y3JqY3ZINzktMnBnQS0tZ0ZjVTU2R0x2Rk1ZRlhwcnZpcWRRZFZUVDh6SnppRnUyYTNtS3NiSlF3ZFJ6TW1tZHZ5TDd6Q28?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "157939276747",
-      "title": "Fires destroy orang utan habitat in West Kalimantan - Borneo Bulletin",
-      "published": "2026-12-02T04:45:52+00:00",
-      "sources": [
-        {
-          "name": "Borneo Bulletin",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamxNYTZFVzJiVDl0aTVGY1hENlFaelhzNWluRHNxQ1hwTDFOU3pJcFNYNDF5Smt3d2dIejE1ZGdGOGVSM0RLVUt0NlA0czZHdzg5WE1lRkZDOGkxaDhqU2NXUHdpN0Rtc0F0aGNZaWY4bWZGbzhGeUNKTlFXV3YzZmg3THZ6bXBDYUE?oc=5"
         }
       ],
       "keywords": [

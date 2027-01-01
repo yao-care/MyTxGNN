@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Salbutamol. 8 indikasi diramal."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
 # Berita berkaitan Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Salbutamol?">
-<strong>Salbutamol</strong> kini mempunyai <strong>2 berita</strong> dan 8 indikasi diramal.
+<strong>Salbutamol</strong> kini mempunyai <strong>3 berita</strong> dan 8 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Salbutamol dengan berita kesi
 <li>pharyngitis</li>
 <li>acute laryngopharyngitis</li>
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anafilaksis</span></li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 demam selesema</span></li>
 <li>atopic conjunctivitis</li>
 <li>anorectal stricture</li>
 </ul></li>
@@ -40,7 +40,17 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Salbutamol dengan berita kesi
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (2)
+## Berita berkaitan (3)
+
+### [BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema - BERITA Mediacorp](https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpaNWJzYkdUaUhPR0dNRnZsRWt6RUZSb1Z3Q29RLWNCTWliNl9ZdXpjcHV3NmdPTzlEb2Fpc2Z4NUJwTVVOb25HQTkwRmpCM2t2TXVEV0lBWW5rcng2QjJ2NWxybTJGMy1GelFOaG40SlpJV1Q5cWx4OXN3ODJyclcxYUpVY3pHUzhtclRGNzZZOUtNUml5UUN1UEwzODg0S2tYeTJqLTg4NTFpVmVKMDNoa2N0dDRBSEtrdk5n?oc=5)
+
+2026-12-31 <span class="news-indication-tag">demam selesema</span>
+
+<span class="news-basis">Kaitan: “demam selesema” → indikasi ramalan “common cold” (L5)</span>
+
+Sumber: [BERITA Mediacorp](https://news.google.com/rss/articles/CBMivgFBVV95cUxORHpaNWJzYkdUaUhPR0dNRnZsRWt6RUZSb1Z3Q29RLWNCTWliNl9ZdXpjcHV3NmdPTzlEb2Fpc2Z4NUJwTVVOb25HQTkwRmpCM2t2TXVEV0lBWW5rcng2QjJ2NWxybTJGMy1GelFOaG40SlpJV1Q5cWx4OXN3ODJyclcxYUpVY3pHUzhtclRGNzZZOUtNUml5UUN1UEwzODg0S2tYeTJqLTg4NTFpVmVKMDNoa2N0dDRBSEtrdk5n?oc=5)
+
+---
 
 ### [Cuaca sejuk yang teruk boleh menyebabkan akronekrosis pada bahagian kaki dan kejutan anafilaksis pada penghidap penyakit autoimun.](https://news.google.com/rss/articles/CBMingFBVV95cUxQdGhpSjUwZTJxSzIwYkpxVWFrLUV1aGw1TXRNcDZjcEY1UEpCTk5HeTdVSncxNGNESklneHNZcGpZNk9uRy1ZR1I4aVJMQjJfRnY2WnZYaEdiOER4dmVUOE5idFRtdURCay14dE5VWU1MMHNqMllmYTRwSzlVbnZRT2Mwakw0RFJUV0FZYU9GRzdvUXEta0lSTW0wT3U0Zw?oc=5)
 
