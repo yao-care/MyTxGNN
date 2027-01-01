@@ -122,10 +122,16 @@ Sebagai rujukan tambahan, graf pengetahuan TxGNN (bukan teks label rasmi) mengai
 
 - **Gastrousus**: ileus, ileus lumpuh, halangan usus, megakolon toksik, stenosis pilorus, miopati visera familial, apendisitis
 - **Kardiovaskular**: hipertensi, gangguan hipertensif, kegagalan jantung kongestif, penyakit kardiovaskular, penyakit jantung
-- **Renal dan metabolik**: penyakit buah pinggang, anuria, hiperglisemia, diabetes mellitus, ketoasidosis diabetes, kekurangan kalium, hiperkalsemia, nefrokalsinosis, gangguan metabolisme fosforus, piouretер
+- **Renal dan metabolik**: penyakit buah pinggang, anuria, hiperglisemia, diabetes mellitus, ketoasidosis diabetes, kekurangan kalium, hiperkalsemia, nefrokalsinosis, gangguan metabolisme fosforus, pioureter
 - **Tiroid**: hipertiroidisme, penyakit Graves, tirotoksikosis
 - **Mata**: glaukoma sudut tertutup, jangkitan mata, konjunktivitis
 - **Neurologi**: epilepsi
+
+<!-- review:begin my-lang-20270101-polyethylene_glycol-1 -->
+
+> **Pembetulan semakan (2027-01-01)**: Asalnya dinyatakan: "**Renal dan metabolik**: penyakit buah pinggang, anuria, hiperglisemia, diabetes mellitus, ketoasidosis diabetes, kekurangan kalium, hiperkalsemia, nefrokalsinosis, gangguan metabolisme fosforus, piouretер" Pembetulan: teks mengandungi perkataan dalam bahasa lain yang masuk semasa laporan dijana. Hanya perkataannya diubah; fakta, ramalan model, tahap bukti dan keputusan kekal sama. Sumber: [本站語言設定 MyTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/MyTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end my-lang-20270101-polyethylene_glycol-1 -->
 
 Senarai ini perlu disahkan dengan sumber label rasmi sebelum digunakan dalam keputusan klinikal.
 
@@ -162,6 +168,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 | 2026-11-05 | Dipadam: "Tiada pendaftaran tempatan, dan" | Dibetulkan (disemak 2026-11-24; versi terdahulu disimpan dalam rekod) | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-12-25 | Ringkasan fakta pendaftaran NPRA di Malaysia (dikira daripada 3 pendaftaran yang sah) | Bahagian bersumber ditambah | [NPRA — Pendaftaran produk (QUEST3+)](https://npra.gov.my/index.php/en/) |
 | 2026-12-25 | Ujian berdaftar di Malaysia: 1 (dipilih daripada ClinicalTrials.gov mengikut negara pusat kajian) | Bahagian bersumber ditambah | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2027-01-01 | **Renal dan metabolik**: penyakit buah pinggang, anuria, hiperglisemia, diabetes mellitus, ketoasidosis diabetes, kekurangan kalium, hiperkalsemia, nefrokalsinosis, gangguan metabolisme fosforus, piouretер | Dibetulkan | [本站語言設定 MyTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/MyTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

@@ -109,7 +109,13 @@ Semua medan keselamatan (amaran utama, kontraindikasi, interaksi ubat-ubat) dita
 - Interaksi ubat yang ketara wujud dengan beta-penyekat (pendepresan jantung aditif), substrat CYP3A4 (Diltiazem ialah perencat CYP3A4 sederhana), siklosporin, simvastatin, dan agen lain.
 - Kesan buruk yang biasa termasuk bradikardia, edema, pusing-pusing, dan sakit kepala.
 
-> **Tindakan diperlukan:** Muat turun dan analisis sisipan pakej (仿單) dari pihak berkuasa kawal selia dan isi medan keselamatan.
+> **Tindakan diperlukan:** Muat turun dan analisis sisipan pakej dari pihak berkuasa kawal selia dan isi medan keselamatan.
+
+<!-- review:begin my-lang-20270101-diltiazem_hydrochloride-1 -->
+
+> **Pembetulan semakan (2027-01-01)**: Asalnya dinyatakan: "**Tindakan diperlukan:** Muat turun dan analisis sisipan pakej (仿單) dari pihak berkuasa kawal selia dan isi medan keselamatan." Pembetulan: teks mengandungi perkataan dalam bahasa lain yang masuk semasa laporan dijana. Hanya perkataannya diubah; fakta, ramalan model, tahap bukti dan keputusan kekal sama. Sumber: [本站語言設定 MyTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/MyTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end my-lang-20270101-diltiazem_hydrochloride-1 -->
 
 ---
 
@@ -142,6 +148,7 @@ Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pe
 |------|------|------|------|
 | 2026-11-24 | Dipadam: "Walau bagaimanapun, semua butir peringkat lesen (nombor kelulusan, nama produk, bentuk dos, dan teks petunjukan yang diluluskan) sedang hilang dari data pada masa ini." | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
 | 2026-11-24 | Dibetulkan: "untuk mengisi nombor kelulusan, nama produk, bentuk dos, dan teks petunjukan yang diluluskan" → "untuk mengisi bentuk dos dan teks petunjukan yang diluluskan" | Dibetulkan | [NPRA pharmaceutical product registrations (data.gov.my)](https://data.gov.my/data-catalogue/pharmaceutical_products) |
+| 2027-01-01 | **Tindakan diperlukan:** Muat turun dan analisis sisipan pakej (仿單) dari pihak berkuasa kawal selia dan isi medan keselamatan. | Dibetulkan | [本站語言設定 MyTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/MyTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

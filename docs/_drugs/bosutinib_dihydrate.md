@@ -108,8 +108,26 @@ Pakej bukti untuk bosutinib dihydrate adalah tidak lengkap secara ketara. Tiada 
 - **Pemetaan ID DrugBank** — Soal DrugBank untuk "bosutinib" (berkemungkinan DB06616) dan kemas kini medan `drugbank_id` untuk membolehkan padanan graf pengetahuan TxGNN
 - **Jalankan semula ramalan TxGNN** — Setelah ID DrugBank dimeta, jalankan semula aliran paip ramalan KG dan DL untuk menghasilkan calon penggunaan kembali
 - **Butir lesen NPRA** — Soal semula pangkalan data NPRA untuk menangkap nombor kebenaran, nama produk, bentuk dos, dan teks indikasi diluluskan untuk 2 produk terdaftar
-- **Penghuraian sisipan bungkusan** — Perolehi dan huraikan sisipan bungkusan bosutinib (仿單) untuk mengekstrak amaran utama, kontraindikasi, dan data interaksi ubat (menyelesaikan DG001)
+- **Penghuraian sisipan bungkusan** — Perolehi dan huraikan sisipan bungkusan bosutinib untuk mengekstrak amaran utama, kontraindikasi, dan data interaksi ubat (menyelesaikan DG001)
 - **Data MOA** — Perolehi mekanisme tindakan terperinci daripada API DrugBank (menyelesaikan DG002)
+
+<!-- review:begin my-lang-20270101-bosutinib_dihydrate-1 -->
+
+> **Pembetulan semakan (2027-01-01)**: Asalnya dinyatakan: "**Penghuraian sisipan bungkusan** — Perolehi dan huraikan sisipan bungkusan bosutinib (仿單) untuk mengekstrak amaran utama, kontraindikasi, dan data interaksi ubat (menyelesaikan DG001)" Pembetulan: teks mengandungi perkataan dalam bahasa lain yang masuk semasa laporan dijana. Hanya perkataannya diubah; fakta, ramalan model, tahap bukti dan keputusan kekal sama. Sumber: [本站語言設定 MyTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/MyTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end my-lang-20270101-bosutinib_dihydrate-1 -->
+
+<!-- review:begin log -->
+
+## Rekod Semakan
+
+Berikut ialah rekod semakan halaman ini: kenyataan yang disemak terhadap data pendaftaran produk NPRA (data.gov.my). Pembetulan terhad kepada kenyataan fakta asas; ramalan model, tahap bukti dan kesimpulan tidak ditulis semula.
+
+| Tarikh semakan | Perkara | Tindakan | Sumber |
+|------|------|------|------|
+| 2027-01-01 | **Penghuraian sisipan bungkusan** — Perolehi dan huraikan sisipan bungkusan bosutinib (仿單) untuk mengekstrak amaran utama, kontraindikasi, dan data interaksi ubat (menyelesaikan DG001) | Dibetulkan | [本站語言設定 MyTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/MyTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+
+<!-- review:end log -->
 
 ## Penafian
 
