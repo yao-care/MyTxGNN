@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-01T18:33:06.048421+00:00",
-  "total_count": 341,
-  "matched_count": 319,
+  "last_updated": "2027-01-02T00:11:55.287804+00:00",
+  "total_count": 337,
+  "matched_count": 320,
   "news": [
     {
       "id": "4b46183fbebd",
@@ -43,14 +43,240 @@
       "matched_keywords": []
     },
     {
-      "id": "5bc556dc2cce",
-      "title": "Tahap kolesterol jahat yang tinggi, walaupun tanpa gejala, masih boleh meningkatkan risiko serangan jantung.",
-      "published": "2027-01-01T07:44:49+00:00",
-      "summary": "Tahap kolesterol jahat yang tinggi, walaupun tanpa gejala, masih boleh meningkatkan risiko serangan jantung.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9d8d77d9d5f9",
+      "title": "Arahan untuk membangunkan vaksin bagi mencegah kanser kolorektal.",
+      "published": "2027-01-01T01:48:25+00:00",
+      "summary": "Arahan untuk membangunkan vaksin bagi mencegah kanser kolorektal.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnBvVnE5WXg0aTZjWVZYZmZIdjV5akVBSjUxRHhNODhQU1lhX2lTbGMxYWlnOXF3clBzYlV4Zk8tSzRfN0x5MVhRRWt5ZmVmQV9rVjdYR3BtV0VaM2hJY0o3QnZfVWxBLWdBemFlMlJSbE5Ub1dRbXVrQVZJdFFzN3lyWlZwNjl1OV8wNGhfcjhKZk5mLXBqN2U4VmwwYUh6VXdsMw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYnFzLUV2anQteHNEeHFYZDR6ZVl5b0JHeTVNMWxEVWlHZ3JDdWltVENYYmdQQ2pQbThsR3lUS1pCdzY3dlpKUjRtOXNZakdjdk9sXzhWOGxrb3ZEbHZYcmltMW5DMldxaGlOcjlXX18zZkRHVEdLbi11c2R4MlRIN1VsUE16QQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "76473df5c010",
+      "title": "Merawat tumor payudara di rumah dengan perubatan tradisional, tumor itu 'membengkak' sehingga 9 kg.",
+      "published": "2027-01-01T01:48:24+00:00",
+      "summary": "Merawat tumor payudara di rumah dengan perubatan tradisional, tumor itu 'membengkak' sehingga 9 kg.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPakFzbDM2MndISGI5a0tCQjdudHBJVmlYeXlpYWx5TXhDdXRDWUJMT2R1WGlsN2VIc2Y5dGl3SzlSdjVHcVJ2RGJXSk94QjFGaW5Oa1MyQWlKTGhRUXFVWnJ1NWN5a0thWEdDUFlWOE1WLWI4Q2pVVGN2VzZaVnViWFpyelI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "efec9c6b73f4",
+      "title": "Hospital Besar Dong Thap berjaya menjalankan pembedahan ke atas satu kes kanser saluran hempedu menggunakan teknik pankreatodunektomi.",
+      "published": "2026-12-31T17:52:58+00:00",
+      "summary": "Hospital Besar Dong Thap berjaya menjalankan pembedahan ke atas satu kes kanser saluran hempedu menggunakan teknik pankreatodunektomi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGxoOXJzdEhsN1JMQ2ZxaXNlaVpqT1N5N1pIOGNrRHBaVVZBZmd0SXBVOG1aVlZobjRWeV9meG5HN0tkdTdPeEQxakhLZ3Y4bEk1NUQ5UXRoYURkNmFnLXFNaUtONHg1SU1qWHBkaS1fdTdvVHdnZUdQaGZWZlluRlp5cl9nd1JKbzFvRldoOGtHSzdfc09KbjhYcGQzUHpkWU5BNWx1NUV1TXphYUcyTWFIMlVPalNJUW94YnlndWNYSVZ2?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "c011bdfde137",
+      "title": "The Quiet Kindness Of Being Seen — Dr Loshi Rajen",
+      "published": "2026-12-31T04:04:00+00:00",
+      "summary": "There is something deeply comforting about being afforded that kind of attention in a profession in which we spend so much of our time attending to the needs of others. The post The Quiet Kindness Of Being Seen — Dr Loshi Rajen appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/the-quiet-kindness-of-being-seen-dr-loshi-rajen/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7ee96cdf784f",
+      "title": "Is ‘Khitan’ Necessary? — Nik Elin Nik Rashid",
+      "published": "2026-12-31T03:51:23+00:00",
+      "summary": "They were practising what they had inherited, just as I did when I was a young mother. But tradition deserves scrutiny. Religious claims deserve examination. And practices involving children's bodies deserve an especially high standard of justification. The post Is ‘Khitan’ Necessary? — Nik Elin Nik Rashid appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/is-khitan-necessary-nik-elin-nik-rashid/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2168835d0dd0",
+      "title": "IJN Sabah Project Still At Feasibility Study Stage, No Construction Date Set",
+      "published": "2026-12-31T03:02:02+00:00",
+      "summary": "More than eight months after an MoU was signed, an IJN Sabah project remains at the planning stage, with a feasibility study expected to be completed by March 2027. No financing details or construction date have been confirmed. The post IJN Sabah Project Still At Feasibility Study Stage, No Construction Date Set appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/ijn-sabah-project-still-at-feasibility-study-stage-no-construction-date-set/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f63086a527dd",
+      "title": "A Practical Starting Point For Health Care Reform In 2028 — Dr Mohamed Rafick Khan",
+      "published": "2026-12-31T02:00:00+00:00",
+      "summary": "A National Health Fund can be a more transparent, accountable, and efficient way of purchasing health care. The post A Practical Starting Point For Health Care Reform In 2028 — Dr Mohamed Rafick Khan appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/a-practical-starting-point-for-health-care-reform-in-2028-dr-mohamed-rafick-khan/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ddac5f5b46d7",
+      "title": "Jakim Seeking AGC’s Legal Advice On Female Circumcision",
+      "published": "2026-12-30T09:43:58+00:00",
+      "summary": "Jakim says it and MOH will seek legal advice from AGC about female circumcision, besides working on implementing a Muslim circumcision guideline developed by Shariah and medical experts and MOH. MMC is the regulator of the medical profession, not MOH. The post Jakim Seeking AGC’s Legal Advice On Female Circumcision appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/jakim-seeking-agcs-legal-advice-on-female-circumcision/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7b27e99b2b8d",
+      "title": "Insufficient Data Doesn’t Prove ‘Zero Risk’ From Female Circumcision: MMC Council Member",
+      "published": "2026-12-30T07:27:20+00:00",
+      "summary": "MMC council member Dr Suhazeli Abdullah, in summarising local scientific literature on male and female circumcision in Malaysia, says insufficient data on acute complications and long-term function from female circumcision \"isn't proof of zero risk.\" The post Insufficient Data Doesn’t Prove ‘Zero Risk’ From Female Circumcision: MMC Council Member appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/insufficient-data-doesnt-prove-zero-risk-from-female-circumcision-mmc-council-member/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ecede689a923",
+      "title": "Perdim Advises GPs To Stop Performing Female Circumcision",
+      "published": "2026-12-30T05:32:49+00:00",
+      "summary": "Perdim advises member GPs to follow MMC's prohibition on doctors performing female circumcision, but urges MOH and religious authorities to draft \"proper SOP\" on the practice. Turkish intellectual Mustafa Akyol says many Muslim countries don't practise it. The post Perdim Advises GPs To Stop Performing Female Circumcision appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/perdim-advises-gps-to-stop-performing-female-circumcision/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "aba5ef033094",
+      "title": "Nearly 2,800 Deaths From Suicide Reported In Malaysia From 2024 To Mid",
+      "published": "2026-12-30T04:00:00+00:00",
+      "summary": "Malaysia recorded 2,762 deaths from suicide from 2024 to June 2026, with economic pressures, isolation, and public health crises cited as contributing factors. MOH is expanding mental health support and suicide prevention initiatives. The post Nearly 2,800 Deaths From Suicide Reported In Malaysia From 2024 To Mid-2026 appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/nearly-2800-deaths-from-suicide-reported-in-malaysia-from-2024-to-mid-2026/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6df9e6191e86",
+      "title": "MOH Targets 75% Of Specialist Clinic Patients Seen Within 90 Minutes At Each Hospital",
+      "published": "2026-12-30T02:00:00+00:00",
+      "summary": "MOH aims to improve specialist clinic waiting times and hospital bed access by 2029, with 45 hospitals remaining below the current specialist consultation KPI and only 72% of major hospitals meeting the eight-hour bed waiting-time target. The post MOH Targets 75% Of Specialist Clinic Patients Seen Within 90 Minutes At Each Hospital appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/moh-targets-75-of-specialist-clinic-patients-seen-within-90-minutes-at-each-hospital/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9168b73942b1",
+      "title": "Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence",
+      "published": "2026-12-29T03:29:20+00:00",
+      "summary": "MMC says its responsibility is to ensure that medical practice is based on scientific evidence, professional ethics, and patient safety, adding that it will discuss the issue of female circumcision with MOH, religious authorities, and other stakeholders. The post Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence appeared first on CodeBlue .",
+      "sources": [
+        {
+          "name": "CodeBlue (Health News)",
+          "link": "https://codeblue.galencentre.org/2026/12/female-circumcision-mmc-says-medical-practice-must-follow-scientific-evidence/"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c890e6611509",
+      "title": "Satu kejayaan baharu dalam rawatan kanser pankreas: Israel melesenkan teknologi Alpha DaRT.",
+      "published": "2026-12-28T08:00:00+00:00",
+      "summary": "Satu kejayaan baharu dalam rawatan kanser pankreas: Israel melesenkan teknologi Alpha DaRT.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDJBS1dpbGFhTnJreS1lbEJ1MDBPMmJSNTNWRTZUd0hKcHd3ZVpNVVg3clZDVVE2YmZPOHFyUkNyMFk1TTNIb2NZeUt3cHRtWDVjVTRrTEdyVzRSQllGYkg5Mkc2ZjFKWkZmZF9iRzdXMzNqVXRQNlh4UlhIUEhjbFhUZjJHS09PNUY2d0FwOXhUNUh3Q2VucnhXcGF2Y3R6ODc4SWNR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser"
+        }
+      ]
+    },
+    {
+      "id": "ad4a0e01d109",
+      "title": "Petugas kesihatan dari Unit Keselamatan dan Kualiti Makanan, Pejabat Kesihatan Daerah Kuala Krai sedang memeriksa tahap kebersih...",
+      "published": "2026-12-28T02:31:42+00:00",
+      "summary": "Petugas kesihatan dari Unit Keselamatan dan Kualiti Makanan, Pejabat Kesihatan Daerah Kuala Krai sedang memeriksa tahap kebersih...&nbsp;&nbsp;Newswav",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZV85QWQ0WXFDRGRPRXl6WXRZV3pqa2ZTd0JhaWtiUW9rVWxON0prYlhCNjZUeFhuNS1OV0cwZG1abk4tdm9FeUxyMElreE9uZ0RvYzhGOHhSNFpSXy1DTEJlb0xEdmczcjZJa3hSUUcxeEU1MU1ENXR1SFVybFUtNFdNWlpOWnR1NzJ5WlUwU3hhT1lYMkthWk1FMmVJLWlFZWM5MEt3OEtYSFFUZHp0bU9TZmo?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "abd2e53c1d31",
+      "title": "Hospital Zootopia dunia sebenar - Harian Metro",
+      "published": "2026-12-27T11:00:23+00:00",
+      "summary": "Hospital Zootopia dunia sebenar&nbsp;&nbsp;Harian Metro",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFloZXM4aVQ3bUNmX0NweHoyWHVKbzFWV25CeWlQTXItWno2TXNvRjFVaUhMVHNnS2lnb3VoejltTFhFcm5EaTZxZThkR21RUEtFdVNPbEIxWnk0RHQ1MEV3cU5ybXNrR3dkZ0FzNjVwYTZBVUd1cXRxQ04xQWh5SktrVm5WaWNia2Q5OUs0dUtnWERzQmNLNmRtY2JieGs20gGTAUFVX3lxTE5RNnFIcmNfUS14Zks5UFJyNkRqZkVBcDJlX2tZYUpsMXMwRTEzczVRMGc3RmN4TS1yYk5jc2NjMzZ4bk16Ym1PdE1BNllXdXF1X2JKYXVCU1BTZjhlOWtmSUY3R2UxZ19ScmZwVmxpbTY0bjFGenFjaDBvNDBta0NBN0JNcm5sV3A2dGVEeWVlRlFENA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7106e28698da",
+      "title": "Aliff Syukri Anggap Bikin Podcast Sekadar Hobi & Tidak Perlu Untuk Serius",
+      "published": "2026-12-27T08:54:30+00:00",
+      "summary": "Aliff Syukri Anggap Bikin Podcast Sekadar Hobi & Tidak Perlu Untuk Serius&nbsp;&nbsp;Budiey",
+      "sources": [
+        {
+          "name": "Budiey",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHY0NE12a3dkbmRIVnRXMzNISUlfLVFHcGF5cFpUN3BvcnRMdmlnX2RvWDI4dTdKTERfalM4Rm5zQ3ZWVzRkeEJzQlVsUGpiTFNteGZJalFYczZzd08yLXA4THdZSUxCMjUzTmt5UHdvOHgzNk1jZlpfc2lwOUpLRHhMRW1fOFhDUkJlc0lQaURKYnZ6SnZNN1VXcw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -64,25 +290,6 @@
         {
           "name": "Harian Metro",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUHlwaWRvQzh0VHBMQ3lUUmdiOHhWeU9oUTkwV2dhQ2hQQ19vd3JNdmJveEI2c0IwR1FJUVBKaWlNTl9wOTlqOUxFOVdCMGlzUGFIaS1HbzlDX0tJZGJ6ODRuMDA4MWpUNzB4S2tqZmZiMUkyY0FHcnFQUWxHcURHdERxR0tVdWFMYWo0NllXclhfc1RmVjhyUGdRRTFjY1BHcnRLY9IBqgFBVV95cUxNMWY3bjB6clRVLVQyaEpWTWxLSkFRSEVuRDZPMTZWVGR6Z3Q3eE1ya21aMXNtYlgwR2dqc1V6RXI2UWVfWmpyN2RId0laVDlRQkZDeExwVFM1VGIyTVF0Rk5GTFMwQXJlMjVhZ1ZvczhHeDdhalRpMWlrWjZfTDBoUGdiZjhKQXNVOE5CbWd4VVRabUIwMlh5T19iY3FOeE9seDV0ZW4zenoxUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
-        }
-      ]
-    },
-    {
-      "id": "9d8d77d9d5f9",
-      "title": "Arahan untuk membangunkan vaksin bagi mencegah kanser kolorektal.",
-      "published": "2027-01-01T01:48:25+00:00",
-      "summary": "Arahan untuk membangunkan vaksin bagi mencegah kanser kolorektal.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYnFzLUV2anQteHNEeHFYZDR6ZVl5b0JHeTVNMWxEVWlHZ3JDdWltVENYYmdQQ2pQbThsR3lUS1pCdzY3dlpKUjRtOXNZakdjdk9sXzhWOGxrb3ZEbHZYcmltMW5DMldxaGlOcjlXX18zZkRHVEdLbi11c2R4MlRIN1VsUE16QQ?oc=5"
         }
       ],
       "matched_keywords": [
@@ -132,25 +339,6 @@
       ]
     },
     {
-      "id": "efec9c6b73f4",
-      "title": "Hospital Besar Dong Thap berjaya menjalankan pembedahan ke atas satu kes kanser saluran hempedu menggunakan teknik pankreatodunektomi.",
-      "published": "2026-12-31T17:52:58+00:00",
-      "summary": "Hospital Besar Dong Thap berjaya menjalankan pembedahan ke atas satu kes kanser saluran hempedu menggunakan teknik pankreatodunektomi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGxoOXJzdEhsN1JMQ2ZxaXNlaVpqT1N5N1pIOGNrRHBaVVZBZmd0SXBVOG1aVlZobjRWeV9meG5HN0tkdTdPeEQxakhLZ3Y4bEk1NUQ5UXRoYURkNmFnLXFNaUtONHg1SU1qWHBkaS1fdTdvVHdnZUdQaGZWZlluRlp5cl9nd1JKbzFvRldoOGtHSzdfc09KbjhYcGQzUHpkWU5BNWx1NUV1TXphYUcyTWFIMlVPalNJUW94YnlndWNYSVZ2?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser"
-        }
-      ]
-    },
-    {
       "id": "06f82672f088",
       "title": "Seorang wanita berusia 51 tahun menerima hasil yang tidak dijangka selepas makan bawang putih mentah selama enam bulan untuk melawan kanser.",
       "published": "2026-12-31T17:52:58+00:00",
@@ -170,32 +358,6 @@
       ]
     },
     {
-      "id": "0c0d8560c9a3",
-      "title": "Kim Khairii kongsi perkembangan positif kesihatan Sahronizam Noor - Berita Harian",
-      "published": "2026-12-31T15:12:54+00:00",
-      "summary": "Kim Khairii kongsi perkembangan positif kesihatan Sahronizam Noor&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYjRLenJxYzZ5R3NiQjVVbHlkMDJrNzJrTEJYQnpnSUswTE1zaF8zdjRoZ0Q2dU9nSFRLNFpzUHdHNW5fRC1yT3U3a0RZVmVkN3FjclhnQ19ZbTYtSWwwX3U5ZW9JQmFnLURvbEx0aklfUlB4N2ZuRFFtTWs2TDZMOTg1dHZ2NFVrRG81QnR5YTBmM216RHloejQtU0stSjViSjhYWDZ3bmMwcWgwTTRwN19RUUlyYkhpcVc1ZEQ0aUNJNkYz0gHKAUFVX3lxTE13VzFBSW84S1lOQzk3aFhrMk94RGN1cngzVjJyNXFaMUhVakQ0TTRfMkVtTG8xLWM2WjdhZjNQUkRfdlZBdEpyODU1TGxCRmhHSGsyZmtjQ1BDbnNJcVdSRVZzaEVnd0J5YVhvWS0zd0JxeHY3cEhUNUo1a2pnbDd1VGpsWkx0VHQtSXVCcm5RTi1IY3ZhdXYwSmV2TmJQYldRMUt1cjFYS2dVN3ZjeXBpZWxKSXRVXzJadXZfYzdXUzM5SzM5LVk1SlE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dc7c4cae537d",
-      "title": "Pembedahan menyelamatkan pesakit daripada kerosakan lewat yang disebabkan oleh terapi radiasi.",
-      "published": "2026-12-31T14:16:36+00:00",
-      "summary": "Pembedahan menyelamatkan pesakit daripada kerosakan lewat yang disebabkan oleh terapi radiasi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXhnNFUxVm91YVZHT2I4enhfTnZfbG5lV3VLT3FYdnpDNFM4b0hJbzNBTnMybkxaQ3ZBc2ZxTGxiMkwtVzdueFdEZDgwMFcxc3YzTExiRnF0LWk3dVF4ZFRZLWF0cVdiaDRhaDFjSDV6Q21ONGIxTHNMYWxNUDhGWDFXdFI0QmtZdnc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "fc39f4913b99",
       "title": "Makan dan menjalani kehidupan normal: Penemuan polip yang tidak dijangka yang disyaki sebagai kanser invasif",
       "published": "2026-12-31T12:17:00+00:00",
@@ -213,32 +375,6 @@
           "keyword": "kanser"
         }
       ]
-    },
-    {
-      "id": "c125967ec95f",
-      "title": "Menyelamatkan nyawa seorang ibu muda yang mengalami kehilangan darah yang teruk akibat tumor metastatik.",
-      "published": "2026-12-31T12:16:58+00:00",
-      "summary": "Menyelamatkan nyawa seorang ibu muda yang mengalami kehilangan darah yang teruk akibat tumor metastatik.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMjV4NzJOSFFlTGVMTzlIb3pWWFdFY2NHSGtyNDNUZGVtZU1DV2dkWFVuS25CZlVKa3V5MDJBZzdUdmhzdEN2THJMa0lVWWh2U2lYSUVCdUN1dUxvYi1md182dEtUalZVWXNpS1ZVdnhUVlBzcGN4VEpMVWdHaDd6Ykt3S0hKQW95VTUzOEMxR3RuUXM2ek9YN0lR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "15d5321cb8ef",
-      "title": "Perubahan besar kepada faedah insurans kesihatan mulai tahun 2027.",
-      "published": "2026-12-31T09:52:19+00:00",
-      "summary": "Perubahan besar kepada faedah insurans kesihatan mulai tahun 2027.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zSy11N3lndS1nRk95QzlKdS1VWWNmVDc1VVdSY1lVUlB3RGZ0Zmtnc2lnbFltU0c5czltSFFjcDFYUXhLamFHZnFOZkQxX2UxSS1uTmVkY2dCeXhhbjgwc3ctOV9GMWhKdTVuMHJQOHVQU0Y0OHRpSlpkN19GZ0U?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "e1d5685c9930",
@@ -298,175 +434,6 @@
       ]
     },
     {
-      "id": "c011bdfde137",
-      "title": "The Quiet Kindness Of Being Seen — Dr Loshi Rajen",
-      "published": "2026-12-31T04:04:00+00:00",
-      "summary": "There is something deeply comforting about being afforded that kind of attention in a profession in which we spend so much of our time attending to the needs of others. The post The Quiet Kindness Of Being Seen — Dr Loshi Rajen appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/the-quiet-kindness-of-being-seen-dr-loshi-rajen/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7ee96cdf784f",
-      "title": "Is ‘Khitan’ Necessary? — Nik Elin Nik Rashid",
-      "published": "2026-12-31T03:51:23+00:00",
-      "summary": "They were practising what they had inherited, just as I did when I was a young mother. But tradition deserves scrutiny. Religious claims deserve examination. And practices involving children's bodies deserve an especially high standard of justification. The post Is ‘Khitan’ Necessary? — Nik Elin Nik Rashid appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/is-khitan-necessary-nik-elin-nik-rashid/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2168835d0dd0",
-      "title": "IJN Sabah Project Still At Feasibility Study Stage, No Construction Date Set",
-      "published": "2026-12-31T03:02:02+00:00",
-      "summary": "More than eight months after an MoU was signed, an IJN Sabah project remains at the planning stage, with a feasibility study expected to be completed by March 2027. No financing details or construction date have been confirmed. The post IJN Sabah Project Still At Feasibility Study Stage, No Construction Date Set appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/ijn-sabah-project-still-at-feasibility-study-stage-no-construction-date-set/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f63086a527dd",
-      "title": "A Practical Starting Point For Health Care Reform In 2028 — Dr Mohamed Rafick Khan",
-      "published": "2026-12-31T02:00:00+00:00",
-      "summary": "A National Health Fund can be a more transparent, accountable, and efficient way of purchasing health care. The post A Practical Starting Point For Health Care Reform In 2028 — Dr Mohamed Rafick Khan appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/a-practical-starting-point-for-health-care-reform-in-2028-dr-mohamed-rafick-khan/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "acc567d2852d",
-      "title": "Menyediakan lebih 327 juta VND untuk menyokong 4 pesakit kegagalan buah pinggang yang kurang bernasib baik.",
-      "published": "2026-12-30T22:00:29+00:00",
-      "summary": "Menyediakan lebih 327 juta VND untuk menyokong 4 pesakit kegagalan buah pinggang yang kurang bernasib baik.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblp5VkVEZmlKT29qcnFMTURmY0dUT09ScmFhTi14bkNNZTdpd3IzQ3NQRlB5VjhLekFyWV9MNGcwcmxpZHowMXdULXR2aDR1VUhwOG16TUtmUGZ6ME9tNklxZVJ6cFJTTXJEcXJGR0ZtWVdZWjJ6VTIxN0FlRzRIQzdMUHhkMUdqVU0ycV9n?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4acbd619d093",
-      "title": "Undang-undang - Perkara Baharu: Membantu pesakit mengakses teknik lanjutan dengan lebih cepat",
-      "published": "2026-12-30T20:43:33+00:00",
-      "summary": "Undang-undang - Perkara Baharu: Membantu pesakit mengakses teknik lanjutan dengan lebih cepat&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUGtqb1JjSGFIZl9XSzB4NWM5a2NZR2lKVnJzc3pXSDdnckUxZHdxYzVCemo0dUctOTNpbllZejExLVdjbzM2XzNoYTBTRTNsakR4dEdPdzAzOGM2ek5PNTktMTlINTR6YV9lSVlYX3lMOFZfRzNjTC10LThwM0haVTdCakhtZTl2cW91dGxaMTNTaDNmakhWbA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4eda33d211b9",
-      "title": "Wilayah Lai Chau sedang merekrut 144 pekerja bermusim untuk bekerja di Korea Selatan.",
-      "published": "2026-12-30T12:37:29+00:00",
-      "summary": "Wilayah Lai Chau sedang merekrut 144 pekerja bermusim untuk bekerja di Korea Selatan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbkpSZmVvR1RLd2dKQ3U0TXZjS0hBbk9SOThQeUNnbktjVXJuMXNoRHV3SUtLd2N1U1h4U002ZTlJdllMYXhzc3F6MG9hNGc1d211MkdtT1ZfMVhqYV9JVnQ3X1lWN09FWjF6SGhnd0RGUkFBQnlDczFNXzNlTHBuaHZZNkUzOUhxeHIzUllCRWdmUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ddac5f5b46d7",
-      "title": "Jakim Seeking AGC’s Legal Advice On Female Circumcision",
-      "published": "2026-12-30T09:43:58+00:00",
-      "summary": "Jakim says it and MOH will seek legal advice from AGC about female circumcision, besides working on implementing a Muslim circumcision guideline developed by Shariah and medical experts and MOH. MMC is the regulator of the medical profession, not MOH. The post Jakim Seeking AGC’s Legal Advice On Female Circumcision appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/jakim-seeking-agcs-legal-advice-on-female-circumcision/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4903e73761a8",
-      "title": "2026: Sektor kesihatan Hai Phong akan memperkukuh penjagaan kesihatan sejagat dan membangunkan teknik perubatan canggih.",
-      "published": "2026-12-30T08:00:00+00:00",
-      "summary": "2026: Sektor kesihatan Hai Phong akan memperkukuh penjagaan kesihatan sejagat dan membangunkan teknik perubatan canggih.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3E2eWZQeHAxOG5SNjNWOXI3c01sVWtURUp2dmRRVHhMVlVaNTRZcXlnVnZDTnc0NnFFZmZLWllCY2tZX1VoSU1XSjNSQkNXOHN1M2U3dGRGbHdrN0QtUjJLMW1SOERVQ1BzQU9Xc0MwTFdhN1VjeFl6UG9tRURBNVVlcjVrajJQY19rSW9ucGp4RHRnMkJJVGl0eEVsbFdnZmxkeWdRaWpmY1oxeUtrWVZ4d2pOWi0xUFRrbWVLcXpOenhLR2c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7b27e99b2b8d",
-      "title": "Insufficient Data Doesn’t Prove ‘Zero Risk’ From Female Circumcision: MMC Council Member",
-      "published": "2026-12-30T07:27:20+00:00",
-      "summary": "MMC council member Dr Suhazeli Abdullah, in summarising local scientific literature on male and female circumcision in Malaysia, says insufficient data on acute complications and long-term function from female circumcision \"isn't proof of zero risk.\" The post Insufficient Data Doesn’t Prove ‘Zero Risk’ From Female Circumcision: MMC Council Member appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/insufficient-data-doesnt-prove-zero-risk-from-female-circumcision-mmc-council-member/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ecede689a923",
-      "title": "Perdim Advises GPs To Stop Performing Female Circumcision",
-      "published": "2026-12-30T05:32:49+00:00",
-      "summary": "Perdim advises member GPs to follow MMC's prohibition on doctors performing female circumcision, but urges MOH and religious authorities to draft \"proper SOP\" on the practice. Turkish intellectual Mustafa Akyol says many Muslim countries don't practise it. The post Perdim Advises GPs To Stop Performing Female Circumcision appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/perdim-advises-gps-to-stop-performing-female-circumcision/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "aba5ef033094",
-      "title": "Nearly 2,800 Deaths From Suicide Reported In Malaysia From 2024 To Mid",
-      "published": "2026-12-30T04:00:00+00:00",
-      "summary": "Malaysia recorded 2,762 deaths from suicide from 2024 to June 2026, with economic pressures, isolation, and public health crises cited as contributing factors. MOH is expanding mental health support and suicide prevention initiatives. The post Nearly 2,800 Deaths From Suicide Reported In Malaysia From 2024 To Mid-2026 appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/nearly-2800-deaths-from-suicide-reported-in-malaysia-from-2024-to-mid-2026/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6df9e6191e86",
-      "title": "MOH Targets 75% Of Specialist Clinic Patients Seen Within 90 Minutes At Each Hospital",
-      "published": "2026-12-30T02:00:00+00:00",
-      "summary": "MOH aims to improve specialist clinic waiting times and hospital bed access by 2029, with 45 hospitals remaining below the current specialist consultation KPI and only 72% of major hospitals meeting the eight-hour bed waiting-time target. The post MOH Targets 75% Of Specialist Clinic Patients Seen Within 90 Minutes At Each Hospital appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/moh-targets-75-of-specialist-clinic-patients-seen-within-90-minutes-at-each-hospital/"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f530b8bf5322",
       "title": "Ketua Jabatan Onkologi di Hospital Bach Mai memberi amaran bahawa kanser tiroid semakin menjejaskan golongan muda.",
       "published": "2026-12-30T01:43:54+00:00",
@@ -508,19 +475,6 @@
           "keyword": "iskemia miokardium"
         }
       ]
-    },
-    {
-      "id": "9168b73942b1",
-      "title": "Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence",
-      "published": "2026-12-29T03:29:20+00:00",
-      "summary": "MMC says its responsibility is to ensure that medical practice is based on scientific evidence, professional ethics, and patient safety, adding that it will discuss the issue of female circumcision with MOH, religious authorities, and other stakeholders. The post Female Circumcision: MMC Says Medical Practice Must Follow Scientific Evidence appeared first on CodeBlue .",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/female-circumcision-mmc-says-medical-practice-must-follow-scientific-evidence/"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "dd60bd37d6c8",

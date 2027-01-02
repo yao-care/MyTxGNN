@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Sunitinib. 5 indikasi diramal."
 permalink: /news/sunitinib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Berita berkaitan Sunitinib
@@ -246,6 +246,16 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTBvV2
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHpXZ0RJdmRQbF9DZUZVTnVfUDFqTGJ1SWJ6VWZULTE4X25KMVMyMWhLSnZXWm9sMWJTbldYT0N2QXowYnJOc3FQTVIzWnN5NExvNHR0Q0N5OFdjdDZfNS1Va3pYYkZkZ3AybFFCWlpEYjl3aG40T0dLNkhvMDkxRWtFcVE?oc=5)
+
+---
+
+### [Satu kejayaan baharu dalam rawatan kanser pankreas: Israel melesenkan teknologi Alpha DaRT.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDJBS1dpbGFhTnJreS1lbEJ1MDBPMmJSNTNWRTZUd0hKcHd3ZVpNVVg3clZDVVE2YmZPOHFyUkNyMFk1TTNIb2NZeUt3cHRtWDVjVTRrTEdyVzRSQllGYkg5Mkc2ZjFKWkZmZF9iRzdXMzNqVXRQNlh4UlhIUEhjbFhUZjJHS09PNUY2d0FwOXhUNUh3Q2VucnhXcGF2Y3R6ODc4SWNR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kanser</span>
+
+<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
+
+Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDJBS1dpbGFhTnJreS1lbEJ1MDBPMmJSNTNWRTZUd0hKcHd3ZVpNVVg3clZDVVE2YmZPOHFyUkNyMFk1TTNIb2NZeUt3cHRtWDVjVTRrTEdyVzRSQllGYkg5Mkc2ZjFKWkZmZF9iRzdXMzNqVXRQNlh4UlhIUEhjbFhUZjJHS09PNUY2d0FwOXhUNUh3Q2VucnhXcGF2Y3R6ODc4SWNR?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Sumber: [www.beritaharian.sg](https://news.google.com/rss/articles/CBMiqAFBVV95c
 <span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFdqN2NfQWZIT0RYemFhMjJxcHVqTC00a2d6dkpiaGJVeWJSa0Rxdy10SlV4M2ZONkt6clRJSWFqR2lfNkFmOS0wYTJqMW5VT3lrOFMwNGJ2NDhzRjZDYWRVLVpEWFVzZGI2UXdQSXF0RFdCS1VpMHJ0c280dUp4UWFSb1V1QnhhOFMtQ3NobUFubk9sZnFFeGJRTGZ3NnRZOEVmUlluaXlZMThjZnZqTHFLVQ?oc=5)
-
----
-
-### [Kehilangan berat badan sebanyak 18 kg dalam masa beberapa bulan sahaja menyukarkan rawatan kanser.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG9UdWlJSS1iZzhfYVd5LWxGdVhGUm1LMWN4dXFNWV80bFh4eGJhRmJITUgwbkt4bUNEd1ZRUUowNVNPbzZDeE4wVEljZTJMZjVUVm15SHBPLTA3ZWhxYVhqS1VpazYzNWROV1VzUDNvUW4zQWo4b1RMclpKMDhLaGg1aXp2a3lta0t3ZmtvSU8?oc=5)
-
-2026-12-19 <span class="news-indication-tag">kanser</span>
-
-<span class="news-basis">Kaitan: “kanser” → indikasi ramalan “Liposarkoma (liposarcoma)” (L2)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWG9UdWlJSS1iZzhfYVd5LWxGdVhGUm1LMWN4dXFNWV80bFh4eGJhRmJITUgwbkt4bUNEd1ZRUUowNVNPbzZDeE4wVEljZTJMZjVUVm15SHBPLTA3ZWhxYVhqS1VpazYzNWROV1VzUDNvUW4zQWo4b1RMclpKMDhLaGg1aXp2a3lta0t3ZmtvSU8?oc=5)
 
 ---
 

@@ -1,226 +1,83 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-01T18:31:40.972601+00:00",
-  "count": 22,
+  "fetched_at": "2027-01-02T00:10:08.076593+00:00",
+  "count": 7,
   "queries": [
-    "goiter endemik",
-    "hemangioendotelioma",
-    "hematopoiesis kitaran",
-    "hemofilia",
-    "hemofilia C",
-    "hepatitis A",
-    "hepatitis B",
-    "hepatitis B kronik",
-    "hepatitis C",
-    "hepatitis C kronik",
-    "hepatitis E",
-    "hiatus hernia",
-    "hiperlipidemia gabungan keluarga",
-    "hiperoksaluria primer",
-    "hipertensi arteri pulmonari",
-    "hipertensi pulmonari",
-    "hipertermia malignan akibat senaman",
-    "hipertiroidisme",
-    "hipokalemia",
-    "hipotensi",
-    "hipotrikosis simpleks kulit kepala",
-    "histrionic personality disorder",
-    "hydranencephaly",
-    "hyperphosphatemia",
-    "hypersplenism",
-    "hypertrichosis",
-    "infark batang otak",
-    "infarksi hati",
-    "infarksi serebrum",
-    "iskemia miokardium",
-    "jangkitan CMV",
-    "jangkitan Staphylococcus aureus",
-    "jangkitan buah pinggang",
-    "jangkitan hepatitis B kronik",
-    "jangkitan meningokokus",
-    "jangkitan salmonela",
-    "jangkitan sitomegalovirus",
-    "jangkitan staph",
-    "jangkitan telinga luar",
-    "jangkitan telinga tengah",
-    "jangkitan telinga tengah kronik",
-    "jangkitan virus hepatitis C",
-    "jangkitan yis",
-    "jangkitan yis faraj",
-    "jantung berlubang",
-    "jaundis obstruktif",
-    "kandidiasis",
-    "kandidiasis esofagus",
-    "kandidiasis mulut",
-    "kandidiasis oral",
-    "kandidiasis vulvovaginal",
-    "kanser",
-    "kanser kepala dan leher",
-    "kanser kulit melanoma",
-    "kanser metastatik",
-    "kanser ovari",
-    "kanser ovarium",
-    "kanser paru-paru sel kecil",
-    "kanser payudara HER2 positif",
-    "kanser payudara negatif reseptor progesteron"
+    "tiada lubang dubur",
+    "tifoid",
+    "tinea versikolor",
+    "tiroid berlebihan",
+    "toksoplasmosis",
+    "transient ischemic attack",
+    "tremor ortostatik",
+    "tricuspid valve prolapse",
+    "trikotilomania",
+    "trombastenia Glanzmann",
+    "tromboembolisme vena",
+    "trombofilia",
+    "trombofilia warisan",
+    "trombositopenia",
+    "trombositopenia akibat pemusnahan imun",
+    "tuberkulosis urogenital",
+    "tumor Brenner",
+    "tumor Pancoast",
+    "tumor berkaitan virus herpes manusia 8",
+    "tumor kelenjar air liur",
+    "tumor malignan",
+    "tumor payudara luminal A atau B",
+    "tumor rabdoid",
+    "tumor saraf trigeminal",
+    "ulser esofagus",
+    "ulser peptik",
+    "ulser peptik berlubang",
+    "ulser vulva",
+    "untut",
+    "urinary tract infection",
+    "urtikaria alergik",
+    "urtikaria papular",
+    "urtikaria sejuk",
+    "usus tersumbat",
+    "vaginitis atrofik",
+    "varis esofagus berdarah",
+    "venous insufficiency",
+    "virus imunodefisiensi simian",
+    "vulvar melanoma",
+    "wabak septisemik",
+    "ADHD",
+    "ADHD jenis kurang perhatian",
+    "AIDS felin",
+    "AIDS kucing",
+    "ALCAPA",
+    "Adenokarsinoma mucinous rektum",
+    "Adenokarsinoma mukinus rektum",
+    "Adenokarsinoma sel jernih ovari",
+    "Agorafobia",
+    "Akrodermatitis kronik atrofikans",
+    "Alopesia",
+    "Alopesia areata",
+    "Amenorea",
+    "Anemia pramatang",
+    "Aneurisma septum interventrikular",
+    "Angina Prinzmetal",
+    "Arteriosklerosis intrakranial",
+    "Artritis bakteria",
+    "Artritis reumatoid",
+    "Atrofoderma vermikulata"
   ],
-  "failed": 5,
+  "failed": 0,
   "news": [
     {
-      "id": "15d5321cb8ef",
-      "title": "Perubahan besar kepada faedah insurans kesihatan mulai tahun 2027. - Vietnam.vn",
-      "published": "2026-12-31T09:52:19+00:00",
-      "summary": "Perubahan besar kepada faedah insurans kesihatan mulai tahun 2027.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ad4a0e01d109",
+      "title": "Petugas kesihatan dari Unit Keselamatan dan Kualiti Makanan, Pejabat Kesihatan Daerah Kuala Krai sedang memeriksa tahap kebersih... - Newswav",
+      "published": "2026-12-28T02:31:42+00:00",
+      "summary": "Petugas kesihatan dari Unit Keselamatan dan Kualiti Makanan, Pejabat Kesihatan Daerah Kuala Krai sedang memeriksa tahap kebersih...&nbsp;&nbsp;Newswav",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zSy11N3lndS1nRk95QzlKdS1VWWNmVDc1VVdSY1lVUlB3RGZ0Zmtnc2lnbFltU0c5czltSFFjcDFYUXhLamFHZnFOZkQxX2UxSS1uTmVkY2dCeXhhbjgwc3ctOV9GMWhKdTVuMHJQOHVQU0Y0OHRpSlpkN19GZ0U?oc=5"
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZV85QWQ0WXFDRGRPRXl6WXRZV3pqa2ZTd0JhaWtiUW9rVWxON0prYlhCNjZUeFhuNS1OV0cwZG1abk4tdm9FeUxyMElreE9uZ0RvYzhGOHhSNFpSXy1DTEJlb0xEdmczcjZJa3hSUUcxeEU1MU1ENXR1SFVybFUtNFdNWlpOWnR1NzJ5WlUwU3hhT1lYMkthWk1FMmVJLWlFZWM5MEt3OEtYSFFUZHp0bU9TZmo?oc=5"
         }
       ],
-      "query": "hepatitis B"
-    },
-    {
-      "id": "4acbd619d093",
-      "title": "Undang-undang - Perkara Baharu: Membantu pesakit mengakses teknik lanjutan dengan lebih cepat - Vietnam.vn",
-      "published": "2026-12-30T20:43:33+00:00",
-      "summary": "Undang-undang - Perkara Baharu: Membantu pesakit mengakses teknik lanjutan dengan lebih cepat&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUGtqb1JjSGFIZl9XSzB4NWM5a2NZR2lKVnJzc3pXSDdnckUxZHdxYzVCemo0dUctOTNpbllZejExLVdjbzM2XzNoYTBTRTNsakR4dEdPdzAzOGM2ek5PNTktMTlINTR6YV9lSVlYX3lMOFZfRzNjTC10LThwM0haVTdCakhtZTl2cW91dGxaMTNTaDNmakhWbA?oc=5"
-        }
-      ],
-      "query": "hepatitis B"
-    },
-    {
-      "id": "4eda33d211b9",
-      "title": "Wilayah Lai Chau sedang merekrut 144 pekerja bermusim untuk bekerja di Korea Selatan. - Vietnam.vn",
-      "published": "2026-12-30T12:37:29+00:00",
-      "summary": "Wilayah Lai Chau sedang merekrut 144 pekerja bermusim untuk bekerja di Korea Selatan.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbkpSZmVvR1RLd2dKQ3U0TXZjS0hBbk9SOThQeUNnbktjVXJuMXNoRHV3SUtLd2N1U1h4U002ZTlJdllMYXhzc3F6MG9hNGc1d211MkdtT1ZfMVhqYV9JVnQ3X1lWN09FWjF6SGhnd0RGUkFBQnlDczFNXzNlTHBuaHZZNkUzOUhxeHIzUllCRWdmUQ?oc=5"
-        }
-      ],
-      "query": "hepatitis B"
-    },
-    {
-      "id": "4903e73761a8",
-      "title": "2026: Sektor kesihatan Hai Phong akan memperkukuh penjagaan kesihatan sejagat dan membangunkan teknik perubatan canggih. - Vietnam.vn",
-      "published": "2026-12-30T08:00:00+00:00",
-      "summary": "2026: Sektor kesihatan Hai Phong akan memperkukuh penjagaan kesihatan sejagat dan membangunkan teknik perubatan canggih.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3E2eWZQeHAxOG5SNjNWOXI3c01sVWtURUp2dmRRVHhMVlVaNTRZcXlnVnZDTnc0NnFFZmZLWllCY2tZX1VoSU1XSjNSQkNXOHN1M2U3dGRGbHdrN0QtUjJLMW1SOERVQ1BzQU9Xc0MwTFdhN1VjeFl6UG9tRURBNVVlcjVrajJQY19rSW9ucGp4RHRnMkJJVGl0eEVsbFdnZmxkeWdRaWpmY1oxeUtrWVZ4d2pOWi0xUFRrbWVLcXpOenhLR2c?oc=5"
-        }
-      ],
-      "query": "hepatitis B"
-    },
-    {
-      "id": "acc567d2852d",
-      "title": "Menyediakan lebih 327 juta VND untuk menyokong 4 pesakit kegagalan buah pinggang yang kurang bernasib baik. - Vietnam.vn",
-      "published": "2026-12-30T22:00:29+00:00",
-      "summary": "Menyediakan lebih 327 juta VND untuk menyokong 4 pesakit kegagalan buah pinggang yang kurang bernasib baik.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblp5VkVEZmlKT29qcnFMTURmY0dUT09ScmFhTi14bkNNZTdpd3IzQ3NQRlB5VjhLekFyWV9MNGcwcmxpZHowMXdULXR2aDR1VUhwOG16TUtmUGZ6ME9tNklxZVJ6cFJTTXJEcXJGR0ZtWVdZWjJ6VTIxN0FlRzRIQzdMUHhkMUdqVU0ycV9n?oc=5"
-        }
-      ],
-      "query": "hepatitis C"
-    },
-    {
-      "id": "1950be9f0aca",
-      "title": "Sakit dada dan sesak nafas pada usia 65 tahun secara tidak dijangka membawa kepada penemuan duktus arteriosus kongenital. - Vietnam.vn",
-      "published": "2026-12-31T07:01:09+00:00",
-      "summary": "Sakit dada dan sesak nafas pada usia 65 tahun secara tidak dijangka membawa kepada penemuan duktus arteriosus kongenital.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONVVsMUhXNDFxTW5hV1J3dkp3OUw5TWVoaGFHYjJtQ2JWWUZqNmZzazd3MDhSVHo2S3l0b3BmN2x1U09uVl9Ha25uZVZPMXV2WEtiN3R2Q1Q5c2ZfdzVEQ0JtN21oeVRsdVByeVR3OXA5RnJyMGZDdEcydkNvR3ppV0k4c25aUkwtOHNfakVxeFVxV3FXNjRlX0oyazVKbG9TVnBV?oc=5"
-        }
-      ],
-      "query": "hipertensi pulmonari"
-    },
-    {
-      "id": "5bc556dc2cce",
-      "title": "Tahap kolesterol jahat yang tinggi, walaupun tanpa gejala, masih boleh meningkatkan risiko serangan jantung. - Vietnam.vn",
-      "published": "2027-01-01T07:44:49+00:00",
-      "summary": "Tahap kolesterol jahat yang tinggi, walaupun tanpa gejala, masih boleh meningkatkan risiko serangan jantung.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnBvVnE5WXg0aTZjWVZYZmZIdjV5akVBSjUxRHhNODhQU1lhX2lTbGMxYWlnOXF3clBzYlV4Zk8tSzRfN0x5MVhRRWt5ZmVmQV9rVjdYR3BtV0VaM2hJY0o3QnZfVWxBLWdBemFlMlJSbE5Ub1dRbXVrQVZJdFFzN3lyWlZwNjl1OV8wNGhfcjhKZk5mLXBqN2U4VmwwYUh6VXdsMw?oc=5"
-        }
-      ],
-      "query": "iskemia miokardium"
-    },
-    {
-      "id": "7667710b36da",
-      "title": "Timbalan Pengarah Kardiologi di Hospital Bach Mai memberi amaran tentang bahaya kolesterol darah tinggi. - Vietnam.vn",
-      "published": "2026-12-31T04:40:29+00:00",
-      "summary": "Timbalan Pengarah Kardiologi di Hospital Bach Mai memberi amaran tentang bahaya kolesterol darah tinggi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNczB3MExwcFJSdW9sUnpBakdzd3paMTlxVlFZY2lSTTMtNzNxbEdWYkMtc2lLdWlFN1l0M3lQYVY3dFEzQ2tfcElDZ0s1S2ZkUGRGeWlkaFNTREg2b3VQNm9GSFkwZ2g1YVNsY1BMOVh1ZHFKNnlhS0hqa3c0cWNudEpRRGlsSDZjbnRCb3Q3WnZORU4wZ3c?oc=5"
-        }
-      ],
-      "query": "iskemia miokardium"
-    },
-    {
-      "id": "a15bc15bc035",
-      "title": "Kesakitan dada dan sesak nafas harus diperhatikan pada pesakit yang mengalami kegagalan jantung atau iskemia miokardium, yang meningkatkan syak wasangka terhadap kejutan kardiogenik. - Vietnam.vn",
-      "published": "2026-12-29T08:00:00+00:00",
-      "summary": "Kesakitan dada dan sesak nafas harus diperhatikan pada pesakit yang mengalami kegagalan jantung atau iskemia miokardium, yang meningkatkan syak wasangka terhadap kejutan kardiogenik.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkVLZ3JITkRKeDBMZ1hsYnFTT3JlTXJ5QzFibktGX0UxbHBVSVVwTVppWEVJNWFTNlI0WVpyeW5KY3UyTXRqc1NiYXU2SzVOZ3k3ZmpNMkFGOFRINk9BUG8tenpnWThRcWc3YTQxUDBBMXhMaTcyNlRGQVFUV0JjTS1jS0lKaG1NY0lzSkJDLVhYZWhCUUp5Qw?oc=5"
-        }
-      ],
-      "query": "iskemia miokardium"
-    },
-    {
-      "id": "e1d5685c9930",
-      "title": "Lumpuh muka akibat komplikasi daripada jangkitan telinga tengah. - Vietnam.vn",
-      "published": "2026-12-31T08:22:18+00:00",
-      "summary": "Lumpuh muka akibat komplikasi daripada jangkitan telinga tengah.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SbkNtY1B3dWptODF1Q3Q4Y1RBcHFmV1Rqa20zU2FzeFdiZ2RJZEZ4dXlmWVBHOFJ5cEJTQ3J6aHg3cUptQkM4ODRybjY3NkZfR3dwZVljWjVGZ095RXJqUFBCdV9tbnBwSmMtblZGZw?oc=5"
-        }
-      ],
-      "query": "jangkitan telinga tengah"
-    },
-    {
-      "id": "efec9c6b73f4",
-      "title": "Hospital Besar Dong Thap berjaya menjalankan pembedahan ke atas satu kes kanser saluran hempedu menggunakan teknik pankreatodunektomi. - Vietnam.vn",
-      "published": "2026-12-31T17:52:58+00:00",
-      "summary": "Hospital Besar Dong Thap berjaya menjalankan pembedahan ke atas satu kes kanser saluran hempedu menggunakan teknik pankreatodunektomi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGxoOXJzdEhsN1JMQ2ZxaXNlaVpqT1N5N1pIOGNrRHBaVVZBZmd0SXBVOG1aVlZobjRWeV9meG5HN0tkdTdPeEQxakhLZ3Y4bEk1NUQ5UXRoYURkNmFnLXFNaUtONHg1SU1qWHBkaS1fdTdvVHdnZUdQaGZWZlluRlp5cl9nd1JKbzFvRldoOGtHSzdfc09KbjhYcGQzUHpkWU5BNWx1NUV1TXphYUcyTWFIMlVPalNJUW94YnlndWNYSVZ2?oc=5"
-        }
-      ],
-      "query": "jaundis obstruktif"
-    },
-    {
-      "id": "8ff7f707a4b3",
-      "title": "Ketepi rasa malu cari dana rawat bapa derita kanser - Harian Metro",
-      "published": "2027-01-01T04:56:26+00:00",
-      "summary": "Ketepi rasa malu cari dana rawat bapa derita kanser&nbsp;&nbsp;Harian Metro",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUHlwaWRvQzh0VHBMQ3lUUmdiOHhWeU9oUTkwV2dhQ2hQQ19vd3JNdmJveEI2c0IwR1FJUVBKaWlNTl9wOTlqOUxFOVdCMGlzUGFIaS1HbzlDX0tJZGJ6ODRuMDA4MWpUNzB4S2tqZmZiMUkyY0FHcnFQUWxHcURHdERxR0tVdWFMYWo0NllXclhfc1RmVjhyUGdRRTFjY1BHcnRLY9IBqgFBVV95cUxNMWY3bjB6clRVLVQyaEpWTWxLSkFRSEVuRDZPMTZWVGR6Z3Q3eE1ya21aMXNtYlgwR2dqc1V6RXI2UWVfWmpyN2RId0laVDlRQkZDeExwVFM1VGIyTVF0Rk5GTFMwQXJlMjVhZ1ZvczhHeDdhalRpMWlrWjZfTDBoUGdiZjhKQXNVOE5CbWd4VVRabUIwMlh5T19iY3FOeE9seDV0ZW4zenoxUQ?oc=5"
-        }
-      ],
-      "query": "kanser"
+      "query": "tifoid"
     },
     {
       "id": "9d8d77d9d5f9",
@@ -233,124 +90,72 @@
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYnFzLUV2anQteHNEeHFYZDR6ZVl5b0JHeTVNMWxEVWlHZ3JDdWltVENYYmdQQ2pQbThsR3lUS1pCdzY3dlpKUjRtOXNZakdjdk9sXzhWOGxrb3ZEbHZYcmltMW5DMldxaGlOcjlXX18zZkRHVEdLbi11c2R4MlRIN1VsUE16QQ?oc=5"
         }
       ],
-      "query": "kanser"
+      "query": "tumor malignan"
     },
     {
-      "id": "18d75d076d94",
-      "title": "Membangunkan vaksin terhadap H. pylori untuk mencegah kanser perut. - Vietnam.vn",
-      "published": "2027-01-01T01:18:24+00:00",
-      "summary": "Membangunkan vaksin terhadap H. pylori untuk mencegah kanser perut.&nbsp;&nbsp;Vietnam.vn",
+      "id": "76473df5c010",
+      "title": "Merawat tumor payudara di rumah dengan perubatan tradisional, tumor itu 'membengkak' sehingga 9 kg. - Vietnam.vn",
+      "published": "2027-01-01T01:48:24+00:00",
+      "summary": "Merawat tumor payudara di rumah dengan perubatan tradisional, tumor itu 'membengkak' sehingga 9 kg.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdDFLRFRFd0hrSDNsYzQ4VjdwN1hlN3FBeGhtWUdoVUFKN0k0VEx5QlpQbzhlQ1hqV3oxb3RSSHEzLWlrQld2b3ZhOXlNTEJpM1JOUkhWclZobnQ3MDg1UEx2ZG5FRnZMUmxqU0pCWkc4cXNuQzlmb3E3dzNZcm1lS3NMclA0dw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPakFzbDM2MndISGI5a0tCQjdudHBJVmlYeXlpYWx5TXhDdXRDWUJMT2R1WGlsN2VIc2Y5dGl3SzlSdjVHcVJ2RGJXSk94QjFGaW5Oa1MyQWlKTGhRUXFVWnJ1NWN5a0thWEdDUFlWOE1WLWI4Q2pVVGN2VzZaVnViWFpyelI?oc=5"
         }
       ],
-      "query": "kanser"
+      "query": "tumor malignan"
     },
     {
-      "id": "63cdc0c0d838",
-      "title": "Kaedah baharu untuk diagnosis kanser awal - Vietnam.vn",
-      "published": "2026-12-31T17:56:19+00:00",
-      "summary": "Kaedah baharu untuk diagnosis kanser awal&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9td2FvLU13bm5IRXZ3dWVTY0pDTU8tdUVlN01UZ1FiTXRUVDJ0WF9zSXZhSTZkREEwaUQ0RFozYlJ4QkRxUVI1XzFCOGUwbG9WcHVydTZwaTlxaWdXcUNDS1BMbjU5NjZObWQ0YTJtZXc4WHkybmpCNA?oc=5"
-        }
-      ],
-      "query": "kanser"
-    },
-    {
-      "id": "06f82672f088",
-      "title": "Seorang wanita berusia 51 tahun menerima hasil yang tidak dijangka selepas makan bawang putih mentah selama enam bulan untuk melawan kanser. - Vietnam.vn",
+      "id": "efec9c6b73f4",
+      "title": "Hospital Besar Dong Thap berjaya menjalankan pembedahan ke atas satu kes kanser saluran hempedu menggunakan teknik pankreatodunektomi. - Vietnam.vn",
       "published": "2026-12-31T17:52:58+00:00",
-      "summary": "Seorang wanita berusia 51 tahun menerima hasil yang tidak dijangka selepas makan bawang putih mentah selama enam bulan untuk melawan kanser.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Hospital Besar Dong Thap berjaya menjalankan pembedahan ke atas satu kes kanser saluran hempedu menggunakan teknik pankreatodunektomi.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONkM5aWtPSWotRkJxcWJBeDRiTkhZX2xQaFlLSGZmMHdPOHdDdUJrWWhmRjNVUVBLS3NSak94V2FzTlFyQV9pSHVPMGJXSW1yeVZUN0RtU2ctRWFybDBvU1pxWmtpLWk4WmxIMWFQcGpSb0FXSDlmZkRQTnA0cDJuaDR2Zm5NSWU1LTVaUXBsclpGbm04d3kta3A1emNhRzhPajg1TkFCb01qWm5NVXc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGxoOXJzdEhsN1JMQ2ZxaXNlaVpqT1N5N1pIOGNrRHBaVVZBZmd0SXBVOG1aVlZobjRWeV9meG5HN0tkdTdPeEQxakhLZ3Y4bEk1NUQ5UXRoYURkNmFnLXFNaUtONHg1SU1qWHBkaS1fdTdvVHdnZUdQaGZWZlluRlp5cl9nd1JKbzFvRldoOGtHSzdfc09KbjhYcGQzUHpkWU5BNWx1NUV1TXphYUcyTWFIMlVPalNJUW94YnlndWNYSVZ2?oc=5"
         }
       ],
-      "query": "kanser"
+      "query": "tumor malignan"
     },
     {
-      "id": "0c0d8560c9a3",
-      "title": "Kim Khairii kongsi perkembangan positif kesihatan Sahronizam Noor - Berita Harian",
-      "published": "2026-12-31T15:12:54+00:00",
-      "summary": "Kim Khairii kongsi perkembangan positif kesihatan Sahronizam Noor&nbsp;&nbsp;Berita Harian",
-      "sources": [
-        {
-          "name": "Berita Harian",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYjRLenJxYzZ5R3NiQjVVbHlkMDJrNzJrTEJYQnpnSUswTE1zaF8zdjRoZ0Q2dU9nSFRLNFpzUHdHNW5fRC1yT3U3a0RZVmVkN3FjclhnQ19ZbTYtSWwwX3U5ZW9JQmFnLURvbEx0aklfUlB4N2ZuRFFtTWs2TDZMOTg1dHZ2NFVrRG81QnR5YTBmM216RHloejQtU0stSjViSjhYWDZ3bmMwcWgwTTRwN19RUUlyYkhpcVc1ZEQ0aUNJNkYz0gHKAUFVX3lxTE13VzFBSW84S1lOQzk3aFhrMk94RGN1cngzVjJyNXFaMUhVakQ0TTRfMkVtTG8xLWM2WjdhZjNQUkRfdlZBdEpyODU1TGxCRmhHSGsyZmtjQ1BDbnNJcVdSRVZzaEVnd0J5YVhvWS0zd0JxeHY3cEhUNUo1a2pnbDd1VGpsWkx0VHQtSXVCcm5RTi1IY3ZhdXYwSmV2TmJQYldRMUt1cjFYS2dVN3ZjeXBpZWxKSXRVXzJadXZfYzdXUzM5SzM5LVk1SlE?oc=5"
-        }
-      ],
-      "query": "kanser"
-    },
-    {
-      "id": "dc7c4cae537d",
-      "title": "Pembedahan menyelamatkan pesakit daripada kerosakan lewat yang disebabkan oleh terapi radiasi. - Vietnam.vn",
-      "published": "2026-12-31T14:16:36+00:00",
-      "summary": "Pembedahan menyelamatkan pesakit daripada kerosakan lewat yang disebabkan oleh terapi radiasi.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c890e6611509",
+      "title": "Satu kejayaan baharu dalam rawatan kanser pankreas: Israel melesenkan teknologi Alpha DaRT. - Vietnam.vn",
+      "published": "2026-12-28T08:00:00+00:00",
+      "summary": "Satu kejayaan baharu dalam rawatan kanser pankreas: Israel melesenkan teknologi Alpha DaRT.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXhnNFUxVm91YVZHT2I4enhfTnZfbG5lV3VLT3FYdnpDNFM4b0hJbzNBTnMybkxaQ3ZBc2ZxTGxiMkwtVzdueFdEZDgwMFcxc3YzTExiRnF0LWk3dVF4ZFRZLWF0cVdiaDRhaDFjSDV6Q21ONGIxTHNMYWxNUDhGWDFXdFI0QmtZdnc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDJBS1dpbGFhTnJreS1lbEJ1MDBPMmJSNTNWRTZUd0hKcHd3ZVpNVVg3clZDVVE2YmZPOHFyUkNyMFk1TTNIb2NZeUt3cHRtWDVjVTRrTEdyVzRSQllGYkg5Mkc2ZjFKWkZmZF9iRzdXMzNqVXRQNlh4UlhIUEhjbFhUZjJHS09PNUY2d0FwOXhUNUh3Q2VucnhXcGF2Y3R6ODc4SWNR?oc=5"
         }
       ],
-      "query": "kanser"
+      "query": "tumor malignan"
     },
     {
-      "id": "fc39f4913b99",
-      "title": "Makan dan menjalani kehidupan normal: Penemuan polip yang tidak dijangka yang disyaki sebagai kanser invasif - Vietnam.vn",
-      "published": "2026-12-31T12:17:00+00:00",
-      "summary": "Makan dan menjalani kehidupan normal: Penemuan polip yang tidak dijangka yang disyaki sebagai kanser invasif&nbsp;&nbsp;Vietnam.vn",
+      "id": "abd2e53c1d31",
+      "title": "Hospital Zootopia dunia sebenar - Harian Metro",
+      "published": "2026-12-27T11:00:23+00:00",
+      "summary": "Hospital Zootopia dunia sebenar&nbsp;&nbsp;Harian Metro",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTWE2ODhHS2pSUnNuRGpSa2k0azFRa1FrSkFUTEZoaVBvWHhPOWZmSUhJVFNaV3BLUlNWdW01Zmc2eWlmekV3eDd3bXFLaXh6bXJWM0VmSXlWdndBNngydzFyNXRQTEFkTWVURFVtcXpPNVdaMGZ5WFZfMEVibDBZVDFDcmVTVkItVjRVSjBqUU1iTm5fb3VRdDB0LWIxZ1VvLUE?oc=5"
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFloZXM4aVQ3bUNmX0NweHoyWHVKbzFWV25CeWlQTXItWno2TXNvRjFVaUhMVHNnS2lnb3VoejltTFhFcm5EaTZxZThkR21RUEtFdVNPbEIxWnk0RHQ1MEV3cU5ybXNrR3dkZ0FzNjVwYTZBVUd1cXRxQ04xQWh5SktrVm5WaWNia2Q5OUs0dUtnWERzQmNLNmRtY2JieGs20gGTAUFVX3lxTE5RNnFIcmNfUS14Zks5UFJyNkRqZkVBcDJlX2tZYUpsMXMwRTEzczVRMGc3RmN4TS1yYk5jc2NjMzZ4bk16Ym1PdE1BNllXdXF1X2JKYXVCU1BTZjhlOWtmSUY3R2UxZ19ScmZwVmxpbTY0bjFGenFjaDBvNDBta0NBN0JNcm5sV3A2dGVEeWVlRlFENA?oc=5"
         }
       ],
-      "query": "kanser"
+      "query": "usus tersumbat"
     },
     {
-      "id": "c125967ec95f",
-      "title": "Menyelamatkan nyawa seorang ibu muda yang mengalami kehilangan darah yang teruk akibat tumor metastatik. - Vietnam.vn",
-      "published": "2026-12-31T12:16:58+00:00",
-      "summary": "Menyelamatkan nyawa seorang ibu muda yang mengalami kehilangan darah yang teruk akibat tumor metastatik.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7106e28698da",
+      "title": "Aliff Syukri Anggap Bikin Podcast Sekadar Hobi & Tidak Perlu Untuk Serius - Budiey",
+      "published": "2026-12-27T08:54:30+00:00",
+      "summary": "Aliff Syukri Anggap Bikin Podcast Sekadar Hobi & Tidak Perlu Untuk Serius&nbsp;&nbsp;Budiey",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMjV4NzJOSFFlTGVMTzlIb3pWWFdFY2NHSGtyNDNUZGVtZU1DV2dkWFVuS25CZlVKa3V5MDJBZzdUdmhzdEN2THJMa0lVWWh2U2lYSUVCdUN1dUxvYi1md182dEtUalZVWXNpS1ZVdnhUVlBzcGN4VEpMVWdHaDd6Ykt3S0hKQW95VTUzOEMxR3RuUXM2ek9YN0lR?oc=5"
+          "name": "Budiey",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdHY0NE12a3dkbmRIVnRXMzNISUlfLVFHcGF5cFpUN3BvcnRMdmlnX2RvWDI4dTdKTERfalM4Rm5zQ3ZWVzRkeEJzQlVsUGpiTFNteGZJalFYczZzd08yLXA4THdZSUxCMjUzTmt5UHdvOHgzNk1jZlpfc2lwOUpLRHhMRW1fOFhDUkJlc0lQaURKYnZ6SnZNN1VXcw?oc=5"
         }
       ],
-      "query": "kanser"
-    },
-    {
-      "id": "dd60bd37d6c8",
-      "title": "Graduasi sebak siswa perubatan harungi kanser - Kosmo Online",
-      "published": "2026-12-28T02:07:00+00:00",
-      "summary": "Graduasi sebak siswa perubatan harungi kanser&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSE5qSlNNc2pKa1FzRURhOFk5VWJNWXVGSFdxSHJNUUlqMElYczNUaXBMRWJhNlhVb2ktYlpINHh3czdNWlBuZVhDTEpCRnFtY1BBcVVpRDZ3UDZ3MlV4QjBHVUtoQlR2cEw3TVNoZjJJZWh4Nm1KUXNYVWZUTXJHUG5fWThkenRQVWxMbXZmdw?oc=5"
-        }
-      ],
-      "query": "kanser kepala dan leher"
-    },
-    {
-      "id": "f530b8bf5322",
-      "title": "Ketua Jabatan Onkologi di Hospital Bach Mai memberi amaran bahawa kanser tiroid semakin menjejaskan golongan muda. - Vietnam.vn",
-      "published": "2026-12-30T01:43:54+00:00",
-      "summary": "Ketua Jabatan Onkologi di Hospital Bach Mai memberi amaran bahawa kanser tiroid semakin menjejaskan golongan muda.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzlkb1RYeDhyazVHSE9yVG5rQkpaVHJRRk1oamYwTWJOU0hqWTQzZldJems4WXpyXzRaa01GYnFqRHdyM25aZG1TNkZ5MHNDZVFGdjM2dkU2OFNfczgwOVJ1NHFGYVhyOUMyWERyNjdCQllDa0Y5bWJqT2JKMjZpbVFlNVRQWDVRVUxxazdGOXhIdWpnWm56dHpGQ0tWMDRHTS0w?oc=5"
-        }
-      ],
-      "query": "kanser metastatik"
+      "query": "ADHD"
     }
   ]
 }

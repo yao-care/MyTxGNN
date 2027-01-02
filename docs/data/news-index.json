@@ -1,15 +1,15 @@
 {
-  "generated": "2027-01-01T18:33:06.286956+00:00",
-  "count": 319,
+  "generated": "2027-01-02T00:11:55.494082+00:00",
+  "count": 320,
   "news": [
     {
-      "id": "8ff7f707a4b3",
-      "title": "Ketepi rasa malu cari dana rawat bapa derita kanser - Harian Metro",
-      "published": "2027-01-01T04:56:26+00:00",
+      "id": "9d8d77d9d5f9",
+      "title": "Arahan untuk membangunkan vaksin bagi mencegah kanser kolorektal.",
+      "published": "2027-01-01T01:48:25+00:00",
       "sources": [
         {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUHlwaWRvQzh0VHBMQ3lUUmdiOHhWeU9oUTkwV2dhQ2hQQ19vd3JNdmJveEI2c0IwR1FJUVBKaWlNTl9wOTlqOUxFOVdCMGlzUGFIaS1HbzlDX0tJZGJ6ODRuMDA4MWpUNzB4S2tqZmZiMUkyY0FHcnFQUWxHcURHdERxR0tVdWFMYWo0NllXclhfc1RmVjhyUGdRRTFjY1BHcnRLY9IBqgFBVV95cUxNMWY3bjB6clRVLVQyaEpWTWxLSkFRSEVuRDZPMTZWVGR6Z3Q3eE1ya21aMXNtYlgwR2dqc1V6RXI2UWVfWmpyN2RId0laVDlRQkZDeExwVFM1VGIyTVF0Rk5GTFMwQXJlMjVhZ1ZvczhHeDdhalRpMWlrWjZfTDBoUGdiZjhKQXNVOE5CbWd4VVRabUIwMlh5T19iY3FOeE9seDV0ZW4zenoxUQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYnFzLUV2anQteHNEeHFYZDR6ZVl5b0JHeTVNMWxEVWlHZ3JDdWltVENYYmdQQ2pQbThsR3lUS1pCdzY3dlpKUjRtOXNZakdjdk9sXzhWOGxrb3ZEbHZYcmltMW5DMldxaGlOcjlXX18zZkRHVEdLbi11c2R4MlRIN1VsUE16QQ?oc=5"
         }
       ],
       "keywords": [
@@ -103,13 +103,213 @@
       ]
     },
     {
-      "id": "9d8d77d9d5f9",
-      "title": "Arahan untuk membangunkan vaksin bagi mencegah kanser kolorektal.",
-      "published": "2027-01-01T01:48:25+00:00",
+      "id": "efec9c6b73f4",
+      "title": "Hospital Besar Dong Thap berjaya menjalankan pembedahan ke atas satu kes kanser saluran hempedu menggunakan teknik pankreatodunektomi.",
+      "published": "2026-12-31T17:52:58+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYnFzLUV2anQteHNEeHFYZDR6ZVl5b0JHeTVNMWxEVWlHZ3JDdWltVENYYmdQQ2pQbThsR3lUS1pCdzY3dlpKUjRtOXNZakdjdk9sXzhWOGxrb3ZEbHZYcmltMW5DMldxaGlOcjlXX18zZkRHVEdLbi11c2R4MlRIN1VsUE16QQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGxoOXJzdEhsN1JMQ2ZxaXNlaVpqT1N5N1pIOGNrRHBaVVZBZmd0SXBVOG1aVlZobjRWeV9meG5HN0tkdTdPeEQxakhLZ3Y4bEk1NUQ5UXRoYURkNmFnLXFNaUtONHg1SU1qWHBkaS1fdTdvVHdnZUdQaGZWZlluRlp5cl9nd1JKbzFvRldoOGtHSzdfc09KbjhYcGQzUHpkWU5BNWx1NUV1TXphYUcyTWFIMlVPalNJUW94YnlndWNYSVZ2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c890e6611509",
+      "title": "Satu kejayaan baharu dalam rawatan kanser pankreas: Israel melesenkan teknologi Alpha DaRT.",
+      "published": "2026-12-28T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDJBS1dpbGFhTnJreS1lbEJ1MDBPMmJSNTNWRTZUd0hKcHd3ZVpNVVg3clZDVVE2YmZPOHFyUkNyMFk1TTNIb2NZeUt3cHRtWDVjVTRrTEdyVzRSQllGYkg5Mkc2ZjFKWkZmZF9iRzdXMzNqVXRQNlh4UlhIUEhjbFhUZjJHS09PNUY2d0FwOXhUNUh3Q2VucnhXcGF2Y3R6ODc4SWNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ff7f707a4b3",
+      "title": "Ketepi rasa malu cari dana rawat bapa derita kanser - Harian Metro",
+      "published": "2027-01-01T04:56:26+00:00",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUHlwaWRvQzh0VHBMQ3lUUmdiOHhWeU9oUTkwV2dhQ2hQQ19vd3JNdmJveEI2c0IwR1FJUVBKaWlNTl9wOTlqOUxFOVdCMGlzUGFIaS1HbzlDX0tJZGJ6ODRuMDA4MWpUNzB4S2tqZmZiMUkyY0FHcnFQUWxHcURHdERxR0tVdWFMYWo0NllXclhfc1RmVjhyUGdRRTFjY1BHcnRLY9IBqgFBVV95cUxNMWY3bjB6clRVLVQyaEpWTWxLSkFRSEVuRDZPMTZWVGR6Z3Q3eE1ya21aMXNtYlgwR2dqc1V6RXI2UWVfWmpyN2RId0laVDlRQkZDeExwVFM1VGIyTVF0Rk5GTFMwQXJlMjVhZ1ZvczhHeDdhalRpMWlrWjZfTDBoUGdiZjhKQXNVOE5CbWd4VVRabUIwMlh5T19iY3FOeE9seDV0ZW4zenoxUQ?oc=5"
         }
       ],
       "keywords": [
@@ -310,106 +510,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9td2FvLU13bm5IRXZ3dWVTY0pDTU8tdUVlN01UZ1FiTXRUVDJ0WF9zSXZhSTZkREEwaUQ0RFozYlJ4QkRxUVI1XzFCOGUwbG9WcHVydTZwaTlxaWdXcUNDS1BMbjU5NjZObWQ0YTJtZXc4WHkybmpCNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "efec9c6b73f4",
-      "title": "Hospital Besar Dong Thap berjaya menjalankan pembedahan ke atas satu kes kanser saluran hempedu menggunakan teknik pankreatodunektomi.",
-      "published": "2026-12-31T17:52:58+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGxoOXJzdEhsN1JMQ2ZxaXNlaVpqT1N5N1pIOGNrRHBaVVZBZmd0SXBVOG1aVlZobjRWeV9meG5HN0tkdTdPeEQxakhLZ3Y4bEk1NUQ5UXRoYURkNmFnLXFNaUtONHg1SU1qWHBkaS1fdTdvVHdnZUdQaGZWZlluRlp5cl9nd1JKbzFvRldoOGtHSzdfc09KbjhYcGQzUHpkWU5BNWx1NUV1TXphYUcyTWFIMlVPalNJUW94YnlndWNYSVZ2?oc=5"
         }
       ],
       "keywords": [
