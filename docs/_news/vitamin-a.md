@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Vitamin A. 10 indikasi diramal."
 permalink: /news/vitamin-a/
-last_modified_at: 2026-12-12
+last_modified_at: 2027-01-02
 ---
 
 # Berita berkaitan Vitamin A
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Vitamin A?">
-<strong>Vitamin A</strong> kini mempunyai <strong>4 berita</strong> dan 10 indikasi diramal.
+<strong>Vitamin A</strong> kini mempunyai <strong>3 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Vitamin A dengan berita kesih
 
 </div>
 
-## Berita berkaitan (4)
+## Berita berkaitan (3)
 
 ### [Tay Ninh sedang bersedia untuk melancarkan fasa kedua kempen suplemen vitamin A 2026 untuk kanak-kanak.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjRwcEZRZG1IdEM4M1dWV285Zjl1cEpvYWtDbnp2MkhwQXZxaUtwVUMtSzZsenBjRk9ndHNYZjVza2tpa29ZRWk5VWxaNkozTnEtWWgzSHI5VG5kbVpWZHhJSkpFWVZFUTNCYWtZQVMyb1VvbG4zWFZGQjRtcXVNMEhHb2FmRGdjc1N5bWE0bUdteDl1ZG4zUlFXdHI1aTJkVm5kMXJyWWFCb1ZCSHc?oc=5)
 
@@ -71,16 +71,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxORDdsNl
 <span class="news-basis">Kaitan: “vitamin a” → berita menyebut ubat ini</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ2JRcmtLTGUzcUQ1cTVEZy01WkpRckZ6akVNYmROY2pNNU9qd2EzWE9LUk80WHFBSU1DUmVKWlNOTm9Xb3FrZ1oyWGtZNF9iMWlMVFVnbEhJbHBGMm43WVNRMUVxbm1iMTY0cmVWM1puSEpfZVlHQXRKTGVxYXBoV284V1hhVDNJWjVhR29OaTBfaFo2OXVrakY1NTY2UnNFSFVTOFRhZTZ1Nk0?oc=5)
-
----
-
-### [Can Tho melancarkan fasa kedua kempen suplemen vitamin A dos tinggi pada tahun 2026.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQR1pTWkxVWC1EdFRlRHZ4a1FtRTdsVTFOXzFfRDNsalJLa09FY2xUQnZrMUVseHY5SEdUQnVYb3R1UW1XNDJLT25YMUxDN3d3NjFGRENfWXh4enlsc2MtblAyaDdvampCakNLTTNoVUU2LVBSYVdZMDNXbEZ5aVhFQjM3OHRHYnlpT1U5SXVZTDZ5TXpn?oc=5)
-
-2026-12-03 <span class="news-drug-tag">Vitamin A</span>
-
-<span class="news-basis">Kaitan: “vitamin a” → berita menyebut ubat ini</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQR1pTWkxVWC1EdFRlRHZ4a1FtRTdsVTFOXzFfRDNsalJLa09FY2xUQnZrMUVseHY5SEdUQnVYb3R1UW1XNDJLT25YMUxDN3d3NjFGRENfWXh4enlsc2MtblAyaDdvampCakNLTTNoVUU2LVBSYVdZMDNXbEZ5aVhFQjM3OHRHYnlpT1U5SXVZTDZ5TXpn?oc=5)
 
 ---
 

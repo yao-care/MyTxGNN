@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Bicalutamide. 10 indikasi diramal."
 permalink: /news/bicalutamide/
-last_modified_at: 2026-12-10
+last_modified_at: 2027-01-02
 ---
 
 # Berita berkaitan Bicalutamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Bicalutamide?">
-<strong>Bicalutamide</strong> kini mempunyai <strong>3 berita</strong> dan 10 indikasi diramal.
+<strong>Bicalutamide</strong> kini mempunyai <strong>2 berita</strong> dan 10 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Bicalutamide dengan berita ke
 <p><a href="{{ '/drugs/bicalutamide/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (3)
+## Berita berkaitan (2)
 
 ### [Katak Pokok Kusta - 'Pakar' Penyamaran di Pergunungan dan Hutan Vietnam](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlR4QUF1ZXVyWk5hbllsdy1GZ3BUY3M2RUwtdmhfX25NRXVJOURFTmR2bmZDTGxKbGp1M2loaTktQ1hyNDRFanp6MUk4TmxCNUZYZUUzTmhNMXJoZmpQS3dtdHFrOHdHTm50aFdULVoyajRFSUUzb2RuUEc1ZGZkTDlRWFo4RlU?oc=5)
 
@@ -61,16 +61,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlR4QU
 <span class="news-basis">Kaitan: “Kusta” → indikasi ramalan “Kusta (leprosy)” (L5)</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQaTg0TVFYT3JrazRzVmVIdlgxam5ZdmhkVlRvekwxQjhPbHNQeUJhNUtJczA0YjN5VjR6OGJGa1d0SVZWTFBUNWtEMEJoUXBJWVNjMHNpbExMcERxUzNpa0piU2JfY21HNHc0blFzV0NSYzV4NG5jeGJORjhGVjhuaE1vYjNDc0pXVzRWVWJRWjZhTE1PZGJTVTFjcFJpT1Vr?oc=5)
-
----
-
-### [Tompok-tompok merah yang tidak menyakitkan yang bertahan selama dua tahun ternyata adalah kusta.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2Vac3BkdHI5dlVsNy1JbTJHUVVEclJNSjIxWVRseGlPRzZvT2hodkgtMzBFRWxiYVUtVC1IUU5HSkxYR01Gd2pYa0FlYUc4eHFvRG1EaGtIbVhSRmhNdzVESER0ZWRyRld6Y1lyMXY1MzltQmxIWU94RHM3YXJIbDR4LURGenZqSWFv?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Kusta</span>
-
-<span class="news-basis">Kaitan: “Kusta” → indikasi ramalan “Kusta (leprosy)” (L5)</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2Vac3BkdHI5dlVsNy1JbTJHUVVEclJNSjIxWVRseGlPRzZvT2hodkgtMzBFRWxiYVUtVC1IUU5HSkxYR01Gd2pYa0FlYUc4eHFvRG1EaGtIbVhSRmhNdzVESER0ZWRyRld6Y1lyMXY1MzltQmxIWU94RHM3YXJIbDR4LURGenZqSWFv?oc=5)
 
 ---
 

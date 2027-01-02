@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T00:10:00.597881",
+  "fetched": "2027-01-02T07:07:07.731922",
   "sources": [
     "CodeBlue (Health News)",
     "The Star Health",
@@ -7,7 +7,7 @@
     "Malay Mail",
     "Free Malaysia Today"
   ],
-  "total_items": 13,
+  "total_items": 11,
   "items": [
     {
       "title": "The Quiet Kindness Of Being Seen — Dr Loshi Rajen",
@@ -105,33 +105,13 @@
       ]
     },
     {
-      "title": "Melaka police check UTeM hostel over drug claims, three students test negative",
-      "url": "https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213",
+      "title": "Malaysia welcomes 724 New Year babies; Selangor leads with 140 births, says Health Ministry",
+      "url": "https://www.malaymail.com/news/malaysia/2027/01/02/malaysia-welcomes-724-new-year-babies-selangor-leads-with-140-births-says-health-ministry/249295",
       "source": "Malay Mail",
-      "published": "2027-01-01T12:02:00",
-      "summary": "ALOR GAJAH, Jan 1 — Three Universiti Teknikal Malaysia Melaka (UTeM) students tested negative for drugs following inform...",
+      "published": "2027-01-02T06:15:00",
+      "summary": "PUTRAJAYA, Jan 2 — A total of 724 babies were born nationwide to mark the arrival of 2027 as of midnight yesterday, acco...",
       "keywords_matched": [
-        "drug"
-      ]
-    },
-    {
-      "title": "Five suspects, including Indonesian, remanded in Tawau until Jan 7 over drug syndicate using RMAF assets",
-      "url": "https://www.malaymail.com/news/malaysia/2027/01/01/five-suspects-including-indonesian-remanded-in-tawau-until-jan-7-over-drug-syndicate-using-rmaf-assets/249205",
-      "source": "Malay Mail",
-      "published": "2027-01-01T10:15:00",
-      "summary": "TAWAU, Jan 1 — Five more men, including an Indonesian national, have been remanded for six days until January 7 to assis...",
-      "keywords_matched": [
-        "drug"
-      ]
-    },
-    {
-      "title": "Using military planes to smuggle drugs? Two RMAF officers remanded by MACC",
-      "url": "https://www.malaymail.com/news/malaysia/2027/01/01/using-military-planes-to-smuggle-drugs-two-rmaf-officers-remanded-by-macc/249195",
-      "source": "Malay Mail",
-      "published": "2027-01-01T08:24:00",
-      "summary": "KUALA LUMPUR, Jan 1 — Two Royal Malaysian Air Force (RMAF) officers have been remanded for five days until next Tuesday...",
-      "keywords_matched": [
-        "drug"
+        "health"
       ]
     }
   ]

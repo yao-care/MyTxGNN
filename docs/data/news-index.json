@@ -1,7 +1,326 @@
 {
-  "generated": "2027-01-02T00:11:55.494082+00:00",
-  "count": 320,
+  "generated": "2027-01-02T07:08:38.863836+00:00",
+  "count": 316,
   "news": [
+    {
+      "id": "8ff7f707a4b3",
+      "title": "Ketepi rasa malu cari dana rawat bapa derita kanser - Harian Metro",
+      "published": "2027-01-01T04:56:26+00:00",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUHlwaWRvQzh0VHBMQ3lUUmdiOHhWeU9oUTkwV2dhQ2hQQ19vd3JNdmJveEI2c0IwR1FJUVBKaWlNTl9wOTlqOUxFOVdCMGlzUGFIaS1HbzlDX0tJZGJ6ODRuMDA4MWpUNzB4S2tqZmZiMUkyY0FHcnFQUWxHcURHdERxR0tVdWFMYWo0NllXclhfc1RmVjhyUGdRRTFjY1BHcnRLY9IBqgFBVV95cUxNMWY3bjB6clRVLVQyaEpWTWxLSkFRSEVuRDZPMTZWVGR6Z3Q3eE1ya21aMXNtYlgwR2dqc1V6RXI2UWVfWmpyN2RId0laVDlRQkZDeExwVFM1VGIyTVF0Rk5GTFMwQXJlMjVhZ1ZvczhHeDdhalRpMWlrWjZfTDBoUGdiZjhKQXNVOE5CbWd4VVRabUIwMlh5T19iY3FOeE9seDV0ZW4zenoxUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b0cd42f9c6e",
+      "title": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.",
+      "published": "2026-12-31T09:52:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "asma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "be424abd7310",
+      "title": "Amaran: Kekurangan adrenal kritikal daripada rawatan kecantikan yang tidak diketahui asal usulnya.",
+      "published": "2026-12-30T15:23:43+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGphUlpiYUxHZXFCYUk3S21HZ2tZdy1UU01KMUFkeldGdFpxbHBkZmU1YkpxWDN2b2lvWXdNbFoycUJONmcwS2ZDb1VVTzZFNVdrVHhJanYtb1h2RHgxNDY2djctalZIbjVzQ19ROWhoM045MEFra19TdFItVFk4cVJSZHVtcTVxLTlaQ1NybEROdVhraW1kbUFJZjFoWC1ZSjRJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "adrenocortical insufficiency",
+          "keyword": "kekurangan adrenal",
+          "related_drugs": [
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "283f1d6914b5",
+      "title": "Seorang gadis mengalami kekurangan adrenal akut selepas menyalahgunakan produk kecantikan yang mengandungi bahan-bahan yang tidak diketahui.",
+      "published": "2026-12-30T01:43:54+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDVuZGJDR3JMVnhFal9XblF0N2FNTXhnUWk4NnhNaDdzM2ZvYWFZa0Z4REJ0RFpVckdRbFA1WXczYUNMUG5VZE11cUZrUHd0TGdlcE1fU0RjQjl5RVBQYVZMSG1PbmQzamR4OGRVVHhIV3VDMWVmcmVGdXFvdm5uS3FTUmdCb05DSm5vVWxuRnI2V3FmQW1PT0VzQUpWcEVpY24ybWg2dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "adrenocortical insufficiency",
+          "keyword": "kekurangan adrenal",
+          "related_drugs": [
+            {
+              "slug": "clobetasone",
+              "name": "Clobetasone",
+              "url": "/drugs/clobetasone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "512a75996582",
+      "title": "Suara hilang akibat batuk berpanjangan, rupanya hidap kanser peti suara - Harian Metro",
+      "published": "2026-12-29T01:35:44+00:00",
+      "sources": [
+        {
+          "name": "Harian Metro",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlhmQng2OFpLRUt0SWZJSFJCY2s2Skh3NzRDY3gxdWRZWnd6WWdfZEZMWGZyZlZkMFhwVkxxcnBfY1ZraFRUV0JfeDRmaGNNRmlfV3o3bzkxYUNVcUhzX3hrZ3lZeElNVWhtQ3BJekE4eDlHNHdHSHlZcVdxZ18wOWx3NDctWjVaekFkR2RfckhKUWNRVEowWm1GU0ExNkk0Wlo3NDZrZlJRb0lYb1hNcHVTR0Ruak9BRTlmeDVn0gHDAUFVX3lxTE1MTnRRSGdBb3FTQzE1QVZ4ZXNRMEhmU1dfNjMwd0dWRVpjaDJkcURETk9SVDhtSWkzUEJRbWhFVHhVTDlFdG9jb29lN1d0QnFmSDQ1V3ZoS0lpeFE5R3hYOEpvWUZ5elJwZVRJOEJGYTV0Z0NmemRqTE9lVkRMeERwRlZxMmxmZU1KdXN5V3NMdTRmWkJLMWlOZ185dE5NVVdsQVIzZDFyeHR2clNmMW5tQTM0dzhkYmE1b0ZJWjBRbTE4dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kanser",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "imiquimod",
+              "name": "Imiquimod",
+              "url": "/drugs/imiquimod/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9038c2bba490",
+      "title": "Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir",
+      "published": "2026-12-28T07:32:29+00:00",
+      "sources": [
+        {
+          "name": "TRDI.my",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "keresahan",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48fea0c37e75",
+      "title": "Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja",
+      "published": "2026-12-28T02:29:00+00:00",
+      "sources": [
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmd6U0JSYWZCQmszMTQ3NmU4SnFSdzdrX1l1OUVJMFBPMW9VejAwcVVaUzBRbDMyQTA0VXdzbm9BZ25QbUNyWjJ2ZnYxRUYxT0xqei1sSk5YZGQtWEpUVm1Od1FZdDZ1OENXT0MyM2o0MjZtbElQVGRKMXI4am1Uc1oybTdCSHVlbEYzbXpxcE8zV1k5Z0JHYTVGY0otOThSUG81eWZLMV83c0RzOWtjWW4wR2pXVVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "ketagihan nikotin",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9d8d77d9d5f9",
       "title": "Arahan untuk membangunkan vaksin bagi mencegah kanser kolorektal.",
@@ -210,106 +529,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNDJBS1dpbGFhTnJreS1lbEJ1MDBPMmJSNTNWRTZUd0hKcHd3ZVpNVVg3clZDVVE2YmZPOHFyUkNyMFk1TTNIb2NZeUt3cHRtWDVjVTRrTEdyVzRSQllGYkg5Mkc2ZjFKWkZmZF9iRzdXMzNqVXRQNlh4UlhIUEhjbFhUZjJHS09PNUY2d0FwOXhUNUh3Q2VucnhXcGF2Y3R6ODc4SWNR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8ff7f707a4b3",
-      "title": "Ketepi rasa malu cari dana rawat bapa derita kanser - Harian Metro",
-      "published": "2027-01-01T04:56:26+00:00",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUHlwaWRvQzh0VHBMQ3lUUmdiOHhWeU9oUTkwV2dhQ2hQQ19vd3JNdmJveEI2c0IwR1FJUVBKaWlNTl9wOTlqOUxFOVdCMGlzUGFIaS1HbzlDX0tJZGJ6ODRuMDA4MWpUNzB4S2tqZmZiMUkyY0FHcnFQUWxHcURHdERxR0tVdWFMYWo0NllXclhfc1RmVjhyUGdRRTFjY1BHcnRLY9IBqgFBVV95cUxNMWY3bjB6clRVLVQyaEpWTWxLSkFRSEVuRDZPMTZWVGR6Z3Q3eE1ya21aMXNtYlgwR2dqc1V6RXI2UWVfWmpyN2RId0laVDlRQkZDeExwVFM1VGIyTVF0Rk5GTFMwQXJlMjVhZ1ZvczhHeDdhalRpMWlrWjZfTDBoUGdiZjhKQXNVOE5CbWd4VVRabUIwMlh5T19iY3FOeE9seDV0ZW4zenoxUQ?oc=5"
         }
       ],
       "keywords": [
@@ -1237,25 +1456,6 @@
       ]
     },
     {
-      "id": "3b0cd42f9c6e",
-      "title": "Serangan jantung berlaku di bilik kecemasan akibat serangan asma yang teruk.",
-      "published": "2026-12-31T09:52:19+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS0ZnWi1oQTAtTmhDOHJ5dFk5bUxDY0h4ODFoa3RILThqajJOWkRIZ0ZTSEFIY3VFcFQtVFVnNlpTM0d6S1VOLVNGbTMzNGNqY1NxbV95UktudC1HRmpIZWRDTzU4b0Y1ZUZSX2M3dk5oWjFRVnRuOTR4bTJ0QnpQSWNIdFBhcE5qX2JMNXlSUl9aVzhH?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "asthma",
-          "keyword": "asma",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "62bc51a628ec",
       "title": "BERITA (19 Dis) | Beberapa klinik GP catat lonjakan sehingga 30% kes demam selesema - BERITA Mediacorp",
       "published": "2026-12-31T04:01:00+00:00",
@@ -1574,56 +1774,6 @@
       ]
     },
     {
-      "id": "be424abd7310",
-      "title": "Amaran: Kekurangan adrenal kritikal daripada rawatan kecantikan yang tidak diketahui asal usulnya.",
-      "published": "2026-12-30T15:23:43+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGphUlpiYUxHZXFCYUk3S21HZ2tZdy1UU01KMUFkeldGdFpxbHBkZmU1YkpxWDN2b2lvWXdNbFoycUJONmcwS2ZDb1VVTzZFNVdrVHhJanYtb1h2RHgxNDY2djctalZIbjVzQ19ROWhoM045MEFra19TdFItVFk4cVJSZHVtcTVxLTlaQ1NybEROdVhraW1kbUFJZjFoWC1ZSjRJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "adrenocortical insufficiency",
-          "keyword": "kekurangan adrenal",
-          "related_drugs": [
-            {
-              "slug": "clobetasone",
-              "name": "Clobetasone",
-              "url": "/drugs/clobetasone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "283f1d6914b5",
-      "title": "Seorang gadis mengalami kekurangan adrenal akut selepas menyalahgunakan produk kecantikan yang mengandungi bahan-bahan yang tidak diketahui.",
-      "published": "2026-12-30T01:43:54+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDVuZGJDR3JMVnhFal9XblF0N2FNTXhnUWk4NnhNaDdzM2ZvYWFZa0Z4REJ0RFpVckdRbFA1WXczYUNMUG5VZE11cUZrUHd0TGdlcE1fU0RjQjl5RVBQYVZMSG1PbmQzamR4OGRVVHhIV3VDMWVmcmVGdXFvdm5uS3FTUmdCb05DSm5vVWxuRnI2V3FmQW1PT0VzQUpWcEVpY24ybWg2dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "adrenocortical insufficiency",
-          "keyword": "kekurangan adrenal",
-          "related_drugs": [
-            {
-              "slug": "clobetasone",
-              "name": "Clobetasone",
-              "url": "/drugs/clobetasone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4ce8f4dfd08b",
       "title": "Daripada benjolan kecil yang tidak menyakitkan, lelaki itu mendapati dia menghidap kanser zakar.",
       "published": "2026-12-29T11:07:36+00:00",
@@ -1718,131 +1868,6 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "512a75996582",
-      "title": "Suara hilang akibat batuk berpanjangan, rupanya hidap kanser peti suara - Harian Metro",
-      "published": "2026-12-29T01:35:44+00:00",
-      "sources": [
-        {
-          "name": "Harian Metro",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlhmQng2OFpLRUt0SWZJSFJCY2s2Skh3NzRDY3gxdWRZWnd6WWdfZEZMWGZyZlZkMFhwVkxxcnBfY1ZraFRUV0JfeDRmaGNNRmlfV3o3bzkxYUNVcUhzX3hrZ3lZeElNVWhtQ3BJekE4eDlHNHdHSHlZcVdxZ18wOWx3NDctWjVaekFkR2RfckhKUWNRVEowWm1GU0ExNkk0Wlo3NDZrZlJRb0lYb1hNcHVTR0Ruak9BRTlmeDVn0gHDAUFVX3lxTE1MTnRRSGdBb3FTQzE1QVZ4ZXNRMEhmU1dfNjMwd0dWRVpjaDJkcURETk9SVDhtSWkzUEJRbWhFVHhVTDlFdG9jb29lN1d0QnFmSDQ1V3ZoS0lpeFE5R3hYOEpvWUZ5elJwZVRJOEJGYTV0Z0NmemRqTE9lVkRMeERwRlZxMmxmZU1KdXN5V3NMdTRmWkJLMWlOZ185dE5NVVdsQVIzZDFyeHR2clNmMW5tQTM0dzhkYmE1b0ZJWjBRbTE4dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kanser",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9038c2bba490",
-      "title": "Pembinaan Saluran Baharu Di Kampung Tasek Bantu Redakan Keresahan Penduduk Hadapi Banjir",
-      "published": "2026-12-28T07:32:29+00:00",
-      "sources": [
-        {
-          "name": "TRDI.my",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjBUN2xEMkltT2hmeHc0UThiMVJZeTIyWUlySndZOTRkeGU1MnVnTFBfMXVIMEJ4LVdFRjVDWTJsUDBwYUhoWV9jT25kTDlwdmQzWXFEUnJGcV9qZS1nZW5KM1h4WExoZC1OVzBXV3pLd092ZkFDYk5ucFhpdUh4M0pSTVFwX1NmVG9RWHc2RDlOX2lHV3J4N01mZEQwajYyZGZQMVA4dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "keresahan",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
             }
           ]
         }
@@ -14048,56 +14073,6 @@
       ]
     },
     {
-      "id": "fde7ffad3e3a",
-      "title": "- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar",
-      "published": "2026-12-03T05:17:05+00:00",
-      "sources": [
-        {
-          "name": "Bernama",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b31b6dcc2cd5",
       "title": "New Zealand membantu penternak ayam berwaspada terhadap selesema burung",
       "published": "2026-12-08T11:42:00+00:00",
@@ -16339,106 +16314,6 @@
       ]
     },
     {
-      "id": "6bdac7d4e735",
-      "title": "Patients Can Get Their Life Back With Innovative Medicines: PhAMA",
-      "published": "2026-12-03T02:00:00+00:00",
-      "sources": [
-        {
-          "name": "CodeBlue (Health News)",
-          "link": "https://codeblue.galencentre.org/2026/12/patients-can-get-their-life-back-with-innovative-medicines-phama/"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "imiquimod",
-              "name": "Imiquimod",
-              "url": "/drugs/imiquimod/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "485c9ac13eeb",
       "title": "Setelah hanya membuang air besar sekali setiap tiga hari, pemeriksaan perubatan mendedahkan kanser pada usia 32 tahun.",
       "published": "2026-12-04T01:16:43+00:00",
@@ -16828,51 +16703,6 @@
       ]
     },
     {
-      "id": "b8a235464919",
-      "title": "Tompok-tompok merah yang tidak menyakitkan yang bertahan selama dua tahun ternyata adalah kusta.",
-      "published": "2026-12-03T03:43:39+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2Vac3BkdHI5dlVsNy1JbTJHUVVEclJNSjIxWVRseGlPRzZvT2hodkgtMzBFRWxiYVUtVC1IUU5HSkxYR01Gd2pYa0FlYUc4eHFvRG1EaGtIbVhSRmhNdzVESER0ZWRyRld6Y1lyMXY1MzltQmxIWU94RHM3YXJIbDR4LURGenZqSWFv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "Kusta",
-          "related_drugs": [
-            {
-              "slug": "aprepitant",
-              "name": "Aprepitant",
-              "url": "/drugs/aprepitant/"
-            },
-            {
-              "slug": "bicalutamide",
-              "name": "Bicalutamide",
-              "url": "/drugs/bicalutamide/"
-            },
-            {
-              "slug": "ergometrine",
-              "name": "Ergometrine",
-              "url": "/drugs/ergometrine/"
-            },
-            {
-              "slug": "pretomanid",
-              "name": "Pretomanid",
-              "url": "/drugs/pretomanid/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "af3da8028e41",
       "title": "Beratus-ratus orang terpaksa mengambil antibiotik profilaktik untuk mencegah penyakit meningokokal, sekali gus menimbulkan kebimbangan tentang risiko jangkitan.",
       "published": "2026-12-05T13:53:44+00:00",
@@ -16963,45 +16793,6 @@
               "url": "/drugs/streptokinase/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "6680e5b59f06",
-      "title": "Diabetes meningkatkan beban: Berhati-hati dengan risiko menghidap penyakit ini sejak remaja.",
-      "published": "2026-12-03T04:16:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWxGdTJ4VWJNWmYwMmVjOFhTeW9nRWdkVlo1X0Q5UEJxQ28wNU01SW1FU0F4djJWX0JXYTFpcGNMYnZKcm01dWYtbXBxcjYxVFd1bnJVblptWnlyOGJlNGVqTFI4TWRpUHRreUxtSWp0MktTd0VJM25sZFpyWFE3RWpBRGtETFQ2OTc5WVlEbjVFUEt1VEtMak5XaGR1OXA0c05ncVliOGE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "84d701d7af1e",
-      "title": "Can Tho melancarkan fasa kedua kempen suplemen vitamin A dos tinggi pada tahun 2026.",
-      "published": "2026-12-03T02:25:09+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR1pTWkxVWC1EdFRlRHZ4a1FtRTdsVTFOXzFfRDNsalJLa09FY2xUQnZrMUVseHY5SEdUQnVYb3R1UW1XNDJLT25YMUxDN3d3NjFGRENfWXh4enlsc2MtblAyaDdvampCakNLTTNoVUU2LVBSYVdZMDNXbEZ5aVhFQjM3OHRHYnlpT1U5SXVZTDZ5TXpn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "vitamin a",
-          "name": "Vitamin A",
-          "slug": "vitamin-a",
-          "url": "/drugs/vitamin-a/"
         }
       ]
     },

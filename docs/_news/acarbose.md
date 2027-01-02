@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Acarbose. 9 indikasi diramal."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Berita berkaitan Acarbose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan Acarbose?">
-<strong>Acarbose</strong> kini mempunyai <strong>15 berita</strong> dan 9 indikasi diramal.
+<strong>Acarbose</strong> kini mempunyai <strong>14 berita</strong> dan 9 indikasi diramal.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Acarbose dengan berita kesiha
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">Lihat laporan penuh ubat →</a></p>
 </div>
 
-## Berita berkaitan (15)
+## Berita berkaitan (14)
 
 ### [Kementerian Kesihatan sedang menginovasi strateginya untuk merawat diabetes jenis 2.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWN4N3dzbkJqaHExMnM1Q2RyOUc2TzduQjQyWFpqQnlSYkRrMFhnNHpMSjNBUkxXQ3dKa29XQUstZWp3eUFPdjAxZVU4NUJ0ZnpGclp2N1pKR2JZNkd2b09LaDhoQnRxU3J3OUNmUTFmYjZtZGw5cjNLcWM1S1kyUkFWT3QtdXkzc0E?oc=5)
 
@@ -180,16 +180,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEZkMm
 <span class="news-basis">Kaitan: “diabetes” → indikasi asal</span>
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPc1Z5dHlpY0JIQ21OTmNMbklEZHFUNlpIZGhYNFlaZExSWGJoSDkyYV9faUdOYllRVWk0QV8tbzcyYTY2YkMxQXlncWpxUEoxSHU1dWt4eWF4LXMtOG9QNmJIZVlnWGZtZkFlb0tYbGpRNEhJdjJlY3ROdDBIVzBtcXZzWHN1NjhvMW5DYjhCNF9kM1g3Z0FpUXpKbjE1MnpUOTVFNVR4T1Z0S1JO?oc=5)
-
----
-
-### [Diabetes meningkatkan beban: Berhati-hati dengan risiko menghidap penyakit ini sejak remaja.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWxGdTJ4VWJNWmYwMmVjOFhTeW9nRWdkVlo1X0Q5UEJxQ28wNU01SW1FU0F4djJWX0JXYTFpcGNMYnZKcm01dWYtbXBxcjYxVFd1bnJVblptWnlyOGJlNGVqTFI4TWRpUHRreUxtSWp0MktTd0VJM25sZFpyWFE3RWpBRGtETFQ2OTc5WVlEbjVFUEt1VEtMak5XaGR1OXA0c05ncVliOGE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Kaitan: “diabetes” → indikasi asal</span>
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWxGdTJ4VWJNWmYwMmVjOFhTeW9nRWdkVlo1X0Q5UEJxQ28wNU01SW1FU0F4djJWX0JXYTFpcGNMYnZKcm01dWYtbXBxcjYxVFd1bnJVblptWnlyOGJlNGVqTFI4TWRpUHRreUxtSWp0MktTd0VJM25sZFpyWFE3RWpBRGtETFQ2OTc5WVlEbjVFUEt1VEtMak5XaGR1OXA0c05ncVliOGE?oc=5)
 
 ---
 

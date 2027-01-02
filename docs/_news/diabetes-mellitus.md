@@ -3,9 +3,9 @@ layout: default
 title: "Berita berkaitan diabetes (diabetes mellitus)"
 parent: Berita Kesihatan
 nav_exclude: true
-description: "Berita kesihatan tentang diabetes (diabetes mellitus). 15 berita, 2 ubat berkaitan."
+description: "Berita kesihatan tentang diabetes (diabetes mellitus). 14 berita, 2 ubat berkaitan."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Berita berkaitan diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Apakah berita berkaitan diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>15 berita</strong> dan 2 ubat berkaitan.
+<strong>diabetes (diabetes mellitus)</strong> kini mempunyai <strong>14 berita</strong> dan 2 ubat berkaitan.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Halaman ini menghimpunkan berita kesihatan terkini tentang “diabetes” dan me
 </ul>
 </div>
 
-## Berita berkaitan (15)
+## Berita berkaitan (14)
 
 ### [Kementerian Kesihatan sedang menginovasi strateginya untuk merawat diabetes jenis 2.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWN4N3dzbkJqaHExMnM1Q2RyOUc2TzduQjQyWFpqQnlSYkRrMFhnNHpMSjNBUkxXQ3dKa29XQUstZWp3eUFPdjAxZVU4NUJ0ZnpGclp2N1pKR2JZNkd2b09LaDhoQnRxU3J3OUNmUTFmYjZtZGw5cjNLcWM1S1kyUkFWT3QtdXkzc0E?oc=5)
 
@@ -141,14 +141,6 @@ Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaEZkMm
 2026-12-04
 
 Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPc1Z5dHlpY0JIQ21OTmNMbklEZHFUNlpIZGhYNFlaZExSWGJoSDkyYV9faUdOYllRVWk0QV8tbzcyYTY2YkMxQXlncWpxUEoxSHU1dWt4eWF4LXMtOG9QNmJIZVlnWGZtZkFlb0tYbGpRNEhJdjJlY3ROdDBIVzBtcXZzWHN1NjhvMW5DYjhCNF9kM1g3Z0FpUXpKbjE1MnpUOTVFNVR4T1Z0S1JO?oc=5)
-
----
-
-### [Diabetes meningkatkan beban: Berhati-hati dengan risiko menghidap penyakit ini sejak remaja.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWxGdTJ4VWJNWmYwMmVjOFhTeW9nRWdkVlo1X0Q5UEJxQ28wNU01SW1FU0F4djJWX0JXYTFpcGNMYnZKcm01dWYtbXBxcjYxVFd1bnJVblptWnlyOGJlNGVqTFI4TWRpUHRreUxtSWp0MktTd0VJM25sZFpyWFE3RWpBRGtETFQ2OTc5WVlEbjVFUEt1VEtMak5XaGR1OXA0c05ncVliOGE?oc=5)
-
-2026-12-03
-
-Sumber: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWxGdTJ4VWJNWmYwMmVjOFhTeW9nRWdkVlo1X0Q5UEJxQ28wNU01SW1FU0F4djJWX0JXYTFpcGNMYnZKcm01dWYtbXBxcjYxVFd1bnJVblptWnlyOGJlNGVqTFI4TWRpUHRreUxtSWp0MktTd0VJM25sZFpyWFE3RWpBRGtETFQ2OTc5WVlEbjVFUEt1VEtMak5XaGR1OXA0c05ncVliOGE?oc=5)
 
 ---
 

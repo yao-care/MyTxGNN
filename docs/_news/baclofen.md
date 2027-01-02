@@ -5,7 +5,7 @@ parent: Berita Kesihatan
 nav_exclude: true
 description: "Berita kesihatan berkaitan Baclofen. 2 indikasi diramal."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Berita berkaitan Baclofen
@@ -35,6 +35,16 @@ Halaman ini menggabungkan indikasi ramalan AI bagi Baclofen dengan berita kesiha
 </div>
 
 ## Berita berkaitan (7)
+
+### [Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmd6U0JSYWZCQmszMTQ3NmU4SnFSdzdrX1l1OUVJMFBPMW9VejAwcVVaUzBRbDMyQTA0VXdzbm9BZ25QbUNyWjJ2ZnYxRUYxT0xqei1sSk5YZGQtWEpUVm1Od1FZdDZ1OENXT0MyM2o0MjZtbElQVGRKMXI4am1Uc1oybTdCSHVlbEYzbXpxcE8zV1k5Z0JHYTVGY0otOThSUG81eWZLMV83c0RzOWtjWW4wR2pXVVU?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ketagihan nikotin</span>
+
+<span class="news-basis">Kaitan: “ketagihan nikotin” → indikasi ramalan “nicotine dependence” (L5)</span>
+
+Sumber: [Newswav](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmd6U0JSYWZCQmszMTQ3NmU4SnFSdzdrX1l1OUVJMFBPMW9VejAwcVVaUzBRbDMyQTA0VXdzbm9BZ25QbUNyWjJ2ZnYxRUYxT0xqei1sSk5YZGQtWEpUVm1Od1FZdDZ1OENXT0MyM2o0MjZtbElQVGRKMXI4am1Uc1oybTdCSHVlbEYzbXpxcE8zV1k5Z0JHYTVGY0otOThSUG81eWZLMV83c0RzOWtjWW4wR2pXVVU?oc=5)
+
+---
 
 ### [Bukan sekadar ketagihan nikotin, pakar dedah bahaya vape bercampur dadah sintetik terhadap otak remaja | SinarPlus](https://news.google.com/rss/articles/CBMiggJBVV95cUxOYTNqcWZlZXVhT0w3aHJsUXpLZnBmRGh2aU96SXYzMjJvQzZTeU1acEJoc3lsRTVhR3N2S1oyNHVILVZKY0pOYzVMR0M3aV9uUFBxRzlzeFJVVnhNT3AxTW5CbnVkV05CUUdNeXpPTVQyRE16QTBoWnVpTDBHTnU4NmU5OTZTSndVZE11SzEyX1o5Skt6U1VRYWZMcDJ6QW9YbG11Q1lnbkJLUEM4WXdZZ05KRHVuRUJXY3Ywd0lWODVzOTFMWFllbDRMR25PMDYzVjJDdVBBLUpvY2xubjV2WWpXNVpIRHVWQ09CTGNMQWxxNlJpMTlVR0drOUdCZ01zRUHSAWRBVV95cUxQMU5rRU1WV0tpMXphUC1HbEVQVzBzR09zVWJxaTMzZVpwdHFUMmF4ZUFZeDhxU1lzS2I1a1hCdVFNRGJoOS1IU2RuOU5tSUk0LWZZRjdMWk9rdGE3SGJ6T2Z6eG53?oc=5)
 
@@ -93,16 +103,6 @@ Sumber: [Gempak](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdndnS1lQcW
 <span class="news-basis">Kaitan: “ADHD” → indikasi ramalan “Gangguan Hiperaktiviti Kurang Perhatian (attention deficit-hyperactivity disorder)” (L5)</span>
 
 Sumber: [Berita Harian](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRy1KRjRGV0RtcDY4SHFWTFRUUkd2RjhuV2RjLXBqd0QxOXVacWJOQ2pEQ3hib2MwdHBMQkUteHVDQXBxdllyWGt4WnVmYkRLUF96ajFjMFRWbDBKdXoyY2xyVmpjT01sa05ueEd4cmxET3hoRnVEYjM4VlN3TGdTakJOaDh1eGZZcWFxdXJtMFlCZ1FvYVoyUtIBngFBVV95cUxQa0EtRnIxeTBMSUI2cWp1N09KTHJwWTRKdmtYYmZqaFk5YzVIQjV0SV92Q1NGOW1iYUxJbjd4S2VpU0dnX3g2amJGS1hWY0hfSC1JR212czZzbjVEVjk3ZVhoY2lpaDhqck95d2FJeS1tUTlWNENDRVJtUWUtS25vZkQwRlktWDlUR3c1czNNRzJRS3V5T2lwZDRzZHQ4QQ?oc=5)
-
----
-
-### [- Adhd Yang Tidak Didiagnosis Berisiko Bawa Individu Kepada Dadah - Pakar](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Kaitan: “ADHD” → indikasi ramalan “Gangguan Hiperaktiviti Kurang Perhatian (attention deficit-hyperactivity disorder)” (L5)</span>
-
-Sumber: [Bernama](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pYVgwMmlIUFEycDFCdmRkdEtTUVlDeElSN2thbFV6NHVIZm5faFJ5SzlLZExPclFNQmtLaE02SVRrRzhldGFiU0Z5UnE1MkpnTmNMdFZoZVZHY0FYUVduckd2Zw?oc=5)
 
 ---
 
